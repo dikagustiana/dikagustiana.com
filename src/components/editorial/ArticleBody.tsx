@@ -682,6 +682,24 @@ export function ArticleBody({ content, fontSizeClass, className, headingIds }: A
     return null;
   }, [content, headingIds]);
 
+  // Deep links (#section-N-…) from the heading copy-link button. The body
+  // arrives after the page's first paint (the essay is fetched), so the
+  // browser's own jump-to-hash finds no element and the reader lands at the
+  // top. Once the headings exist, jump to the one the URL names.
+  useEffect(() => {
+    if (!rendered || typeof window === 'undefined' || !window.location.hash) return;
+    let id: string;
+    try {
+      id = decodeURIComponent(window.location.hash.slice(1));
+    } catch {
+      return;
+    }
+    const frame = requestAnimationFrame(() => {
+      document.getElementById(id)?.scrollIntoView?.({ block: 'start', behavior: 'instant' });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [rendered]);
+
   if (!rendered) {
     return <article className={cn('prose-editorial', fontSizeClass, className)} />;
   }
