@@ -6,7 +6,7 @@
     { "source": "/development-finance", "destination": "/the-next-big-thing?theme=development-finance", "statusCode": 301 },
     { "source": "/development-finance/:path*", "destination": "/the-next-big-thing?theme=development-finance", "statusCode": 301 }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }],
   "headers": [
     {
       "source": "/(.*)",
