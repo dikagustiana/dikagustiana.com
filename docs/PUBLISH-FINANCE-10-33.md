@@ -44,7 +44,7 @@ Sumber: salinan `Essay Finance 10-33 (11 Des 2026)` (zip yang diunggah). Folder 
 Total: 136.655 kata di luar front matter (sudah termasuk In brief, Least-confident dan References), 121 tabel.
 Kolom "badan" = teks sebelum `### Least-confident assertions`.
 
-Isi yang **tidak ada** di ke-24 essay: footnote (0), LaTeX/math (0; semua `$` adalah "US$"), gambar (0), tautan (0), HTML mentah (0), heading H4+ (0).
+Isi yang **tidak ada** di ke-24 essay: footnote (0), gambar (0), tautan (0), HTML mentah (0), heading H4+ (0). *Koreksi sesudah langkah 2:* sensus awal melewatkan persamaan LaTeX dalam blok ```` ```latex ```` (essay 10: 4, essay 12: 1) dan tanda `*` yang dipakai sebagai simbol (lihat bawah).
 
 ## Elemen dan usulan penanganan
 
@@ -73,6 +73,64 @@ Isi yang **tidak ada** di ke-24 essay: footnote (0), LaTeX/math (0; semua `$` ad
    - (b) saya siapkan skrip impor dan SQL per essay di cabang, lalu Dika (atau sesi lokal di `C:\work\dikagustiana.com` yang punya Supabase MCP) menjalankannya;
    - (c) sambungkan folder lokal lewat Remote Control.
 5. **Kode:** skrip impor Finance (turunan `scripts/accounting-import`) akan dibuat di cabang baru dari `main` dengan PR. Tidak ada perubahan pada editor atau skema yang dibutuhkan.
+
+## Keputusan Dika (11 Des 2026)
+
+- Cakupan: **semua 24**, mulai dari **29** sebagai percobaan.
+- Slug: **slug front matter**. 18 slug stub diganti lewat SQL.
+- Jalan ke database: **(b)**. Skrip di repo menghasilkan SQL; SQL dijalankan dari mesin Dika atau sesi lokal yang punya Supabase MCP.
+
+## Cara menjalankan (langkah 2–3)
+
+```bash
+npm ci
+VITE_SUPABASE_URL=http://127.0.0.1:9 VITE_SUPABASE_PUBLISHABLE_KEY=x npx vite-node scripts/finance-import/import.ts -- --src "C:/Users/USER/writing" --out <folder di luar repo> --only 29
+```
+
+Lalu jalankan di database, berurutan: `sql/00-preflight.sql` (hanya baca; periksa bahwa stub `ff-11-01` kosong dan belum terbit), `sql/29-cash-conversion-cycle.sql`, `sql/99-verify.sql`. Kolom `source md5` di `report.md` harus sama dengan nilai di bawah. Kalau berbeda, file sumber utama sudah berubah sejak salinan 11 Des.
+
+Untuk 23 essay lainnya caranya sama, tanpa `--only`. File `NN-*.sql` boleh dijalankan dalam urutan apa pun dan boleh diulang.
+
+## Apa yang dicek skrip (setiap essay, sebelum menulis SQL)
+
+- Judul dan deck di badan sama dengan front matter. `url` = `/finance/fundamentals/{slug}`. `code` dan `module` menunjuk module yang sama.
+- Heading (level dan jumlah), tabel (baris × kolom), blockquote beserta paragrafnya, dan persamaan (sumber LaTeX byte demi byte; tiap persamaan di-parse KaTeX mode ketat) utuh.
+- Teks kata demi kata dan angka berurutan sama dengan sumber. Ini dicek di dokumen yang disimpan **dan** di halaman yang dirender komponen `ArticleBody`, komponen yang sama yang dipakai halaman essay (artinya preview = sumber).
+- HTML ↔ JSON stabil.
+
+SQL per essay hanya mengisi stub yang ditemukan lewat `essays.code`. SQL itu batal tanpa mengubah apa pun kalau stub tidak ada, sudah terbit, ada di module atau urutan lain, sudah berisi konten lain, atau slug-nya dipakai baris lain. Kolom `published`, `status` dan `date` tidak pernah disentuh. Setiap pengisian menulis satu revisi `migration`. Label `draft vX` hanya disimpan di `change_summary` revisi itu (khusus admin).
+
+**Uji lokal** (Postgres 16 dari migration repo, ditambah kolom `code` dan slug judul seperti migration live): 24/24 terisi sebagai draf, md5 konten 24/24 cocok, `anon` melihat 0 baris, jalan ulang tidak mengubah apa pun. Empat pengaman (konten lain, sudah terbit, slug terpakai, module salah) masing-masing membatalkan tanpa perubahan.
+
+## Konversi format yang dicatat
+
+| konversi | essay | isi berubah? |
+|---|---|---|
+| CRLF → LF | 22 file | tidak |
+| H1 + deck → `title` + `snippet`/`presentation.deck` | semua | tidak; dipindah |
+| butir In brief → juga ke `presentation.key_takeaways` | semua | tidak; disalin. **Catatan:** di halaman, Key Takeaways tampil lagi di akhir essay, jadi In brief terbaca dua kali (sama dengan pola accounting). |
+| ```` ```latex ```` → persamaan tampilan (blockMath, KaTeX) | 10 (4), 12 (1) | tidak; sumber LaTeX identik |
+| `*` simbol di baris rumus tebal di-escape (`x_1*` → `x_1\*`) | 14 (2 baris) | tidak; tanpa escape, pembaca akan melihat "x_1" dan `*` nyasar di ujung baris. Essay 17 sudah menulis `s\*`. |
+
+## Pertanyaan terbuka: rujukan ke file lokal penulis
+
+Ke-24 essay menyebut file kerja penulis dengan namanya: `NN-calc.py`, `fakta-*.md`, `_referensi/...`, `damodaran_ctryprem.xlsx`, `29-30-data.out.txt`. Sebagian besar ada di References, sebagian di badan atau keterangan tabel. Contoh dari essay 29, References no. 8: "Calculation script `_referensi/calc/29-30-data.py` …". Pembaca tidak bisa membuka file itu, dan brief melarang menerbitkan isi `_referensi`. Menghapus atau mengganti nama itu berarti mengubah teks, jadi skrip **tidak** mengubahnya. Draf berisi teks persis seperti sumber. Keputusan ada di Dika (lihat pesan sesi).
+
+| essay | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| nama file dalam `code` | 4 | 4 | 5 | 4 | 6 | 9 | 9 | 10 | 13 | 11 | 2 | 2 | 1 | 5 | 6 | 3 | 7 | 6 | 5 | 4 | 4 | 6 | 5 | 4 |
+
+## Langkah 2: status essay 29
+
+SQL siap dan sudah diuji lokal. **Belum dijalankan di database produksi.** Menunggu Dika menjalankannya, melihat draf di `/admin/writer`, lalu memberi kata "terbitkan".
+
+| | nilai |
+|---|---|
+| stub | `ff-11-01` (t1-m10, urutan 1) |
+| slug | `the-cash-conversion-cycle-as-a-capital-decision` → `cash-conversion-cycle` |
+| md5 sumber (salinan zip) | `41288d5473190346cafc24e1b61644a5` |
+| md5 `content` | `fb8eac32197a1e01ca93025a06791ec3` |
+| sumber lawan tampilan | 5.642 kata, 739 angka, 11 h2 / 1 h3, 1 tabel (9 baris), 1 blockquote; **selisih 0** |
 
 ## Log hasil terbit
 
