@@ -100,7 +100,7 @@ Untuk 23 essay lainnya caranya sama, tanpa `--only`. File `NN-*.sql` boleh dijal
 
 SQL per essay hanya mengisi stub yang ditemukan lewat `essays.code`. SQL itu batal tanpa mengubah apa pun kalau stub tidak ada, sudah terbit, ada di module atau urutan lain, sudah berisi konten lain, atau slug-nya dipakai baris lain. Kolom `published`, `status` dan `date` tidak pernah disentuh. Setiap pengisian menulis satu revisi `migration`. Label `draft vX` hanya disimpan di `change_summary` revisi itu (khusus admin).
 
-**Uji lokal** (Postgres 16 dari migration repo, ditambah kolom `code` dan slug judul seperti migration live): 24/24 terisi sebagai draf, md5 konten 24/24 cocok, `anon` melihat 0 baris, jalan ulang tidak mengubah apa pun. Empat pengaman (konten lain, sudah terbit, slug terpakai, module salah) masing-masing membatalkan tanpa perubahan.
+**Uji lokal, diulang 12 Des sesudah aturan path** (Postgres 16 dari migration repo, ditambah kolom `code` dan slug judul seperti migration live): 24/24 terisi sebagai draf, md5 konten 24/24 cocok, `anon` melihat 0 baris, jalan ulang tidak mengubah apa pun. Empat pengaman (konten lain, sudah terbit, slug terpakai, module salah) masing-masing membatalkan tanpa perubahan. Stub 29 yang berisi versi 11 Des ditimpa versi baru; stub 30 yang berisi konten lain ditolak. Tidak ada `_referensi` di konten tersimpan.
 
 ## Konversi format yang dicatat
 
@@ -110,15 +110,24 @@ SQL per essay hanya mengisi stub yang ditemukan lewat `essays.code`. SQL itu bat
 | H1 + deck → `title` + `snippet`/`presentation.deck` | semua | tidak; dipindah |
 | butir In brief → juga ke `presentation.key_takeaways` | semua | tidak; disalin. **Catatan:** di halaman, Key Takeaways tampil lagi di akhir essay, jadi In brief terbaca dua kali (sama dengan pola accounting). |
 | ```` ```latex ```` → persamaan tampilan (blockMath, KaTeX) | 10 (4), 12 (1) | tidak; sumber LaTeX identik |
+| path `_referensi/…` dibuang, nama file disisakan (keputusan Dika 12 Des) | 20 essay, 42× | **ya, sesuai keputusan Dika**; tercatat per path |
 | `*` simbol di baris rumus tebal di-escape (`x_1*` → `x_1\*`) | 14 (2 baris) | tidak; tanpa escape, pembaca akan melihat "x_1" dan `*` nyasar di ujung baris. Essay 17 sudah menulis `s\*`. |
 
-## Pertanyaan terbuka: rujukan ke file lokal penulis
+## Rujukan ke file lokal penulis: keputusan Dika (12 Des 2026)
 
-Ke-24 essay menyebut file kerja penulis dengan namanya: `NN-calc.py`, `fakta-*.md`, `_referensi/...`, `damodaran_ctryprem.xlsx`, `29-30-data.out.txt`. Sebagian besar ada di References, sebagian di badan atau keterangan tabel. Contoh dari essay 29, References no. 8: "Calculation script `_referensi/calc/29-30-data.py` …". Pembaca tidak bisa membuka file itu, dan brief melarang menerbitkan isi `_referensi`. Menghapus atau mengganti nama itu berarti mengubah teks, jadi skrip **tidak** mengubahnya. Draf berisi teks persis seperti sumber. Keputusan ada di Dika (lihat pesan sesi).
+Pertanyaannya: ke-24 essay menyebut file kerja penulis. Keputusan Dika: **(c) hapus path `_referensi`, sisakan nama file.**
 
-| essay | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| nama file dalam `code` | 4 | 4 | 5 | 4 | 6 | 9 | 9 | 10 | 13 | 11 | 2 | 2 | 1 | 5 | 6 | 3 | 7 | 6 | 5 | 4 | 4 | 6 | 5 | 4 |
+Diterapkan oleh `stripLocalPaths` (`scripts/finance-import/convert.ts`). Hanya code span yang diawali `_referensi/` yang diubah:
+- `_referensi/calc/29-30-data.py` → `29-30-data.py`
+- folder: `_referensi/renewables/src/capm45/` → `capm45/` (17), `…/src/french/` → `french/` (18). Folder tidak punya nama file, jadi aturan yang sama dipakai untuk nama foldernya sendiri. **Mohon konfirmasi** dua kasus ini.
+
+Nama file yang sejak awal ditulis tanpa path (`10-calc.py`, `fakta-pgeo.md`, `29-30-data.out.txt`, …) tidak diubah. Impor berhenti kalau masih ada `_referensi` atau `_arsip` di badan. Aturan ini juga dicek tidak menghapus angka apa pun selain yang ada di nama folder yang dibuang.
+
+| essay | 10 | 11 | 12 | 13–16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| path dibuang | 2 | 1 | 1 | 0 | 1 | 1 | 1 | 2 | 2 | 1 | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 5 | 3 | 4 | **42** |
+
+Setiap perubahan tercatat per essay di `report.json` (`local_paths`) dan di `change_summary` revisi `migration`.
 
 ## Langkah 2: status essay 29
 
@@ -129,8 +138,8 @@ SQL siap dan sudah diuji lokal. **Belum dijalankan di database produksi.** Menun
 | stub | `ff-11-01` (t1-m10, urutan 1) |
 | slug | `the-cash-conversion-cycle-as-a-capital-decision` → `cash-conversion-cycle` |
 | md5 sumber (salinan zip) | `41288d5473190346cafc24e1b61644a5` |
-| md5 `content` | `fb8eac32197a1e01ca93025a06791ec3` |
-| sumber lawan tampilan | 5.642 kata, 739 angka, 11 h2 / 1 h3, 1 tabel (9 baris), 1 blockquote; **selisih 0** |
+| md5 `content` | `696dfd2594ad3e2fb6f2662afe1274b9` (versi 11 Des sebelum aturan path: `fb8eac32…`; SQL baru boleh menimpa versi itu saja) |
+| sumber lawan tampilan | 5.642 kata, 739 angka, 11 h2 / 1 h3, 1 tabel (9 baris), 1 blockquote; **selisih 0** di luar 2 path yang dibuang |
 
 ## Log hasil terbit
 

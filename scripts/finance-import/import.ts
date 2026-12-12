@@ -22,7 +22,8 @@
  *    markdown's in order, both in the stored document AND in the page the
  *    site renders from it (ArticleBody, the component the essay page uses);
  *  - HTML ↔ JSON must round-trip.
- * No text is corrected: the batch has no corrections manifest.
+ * One text rule, the owner's of 12 Dec 2026: a `_referensi/…` path keeps only
+ * its file name (convert.ts stripLocalPaths). Nothing else is corrected.
  *
  * Output in --out: report.md / report.json, and sql/:
  *  - 00-preflight.sql  read-only: the stubs as they are now, slug clashes.
@@ -141,7 +142,15 @@ async function main() {
     seenStubs.add(place.stubCode);
 
     // Title and deck go to their columns; the body starts at "In brief".
-    const stars = conv.escapeFormulaStars(conv.stripHeader(body, title, deck));
+    const stripped = conv.stripHeader(body, title, deck);
+    const paths = conv.stripLocalPaths(stripped);
+    // The path rule removes words and folder names, never a figure of the essay.
+    const removedNumbers = conv.multisetMinus(conv.numbersOf(stripped), conv.numbersOf(paths.text));
+    const expectedRemoved = paths.changed.flatMap((c) => conv.numbersOf(c.from.slice(0, c.from.length - c.to.length + 1)));
+    if (conv.multisetMinus(removedNumbers, expectedRemoved).length || conv.numbersOf(paths.text).length + removedNumbers.length !== conv.numbersOf(stripped).length) {
+      throw new Error(`${file}: the path rule removed numbers ${removedNumbers.join(' ')}`);
+    }
+    const stars = conv.escapeFormulaStars(paths.text);
     const markdown = stars.text;
     const takeaways = conv.keyTakeaways(markdown);
 
@@ -220,6 +229,7 @@ async function main() {
       `In brief: kept in the body; its ${takeaways.length} bullets copied to presentation.key_takeaways (emphasis marks dropped there)`,
       `markdown → TipTap (app schema): ## → h2, ### → h3, unchanged`,
       `${want.tables.length} tables, ${want.blockquotes} blockquotes as blocks of the same kind`,
+      paths.changed.length ? `owner rule of 12 Dec 2026, _referensi path removed and file name kept, ${paths.changed.length}×: ${paths.changed.map((c) => `${c.from} → ${c.to}`).join(', ')}` : null,
       stars.escaped.length ? `literal * escaped in ${stars.escaped.length} bold formula line(s) so it prints as typed: ${stars.escaped.map((l) => JSON.stringify(l.slice(0, 40))).join(', ')}` : null,
       latex.length ? `${latex.length} \`\`\`latex fences → display equations (blockMath, KaTeX), LaTeX source byte-identical` : null,
     ].filter(Boolean) as string[];
@@ -249,6 +259,7 @@ async function main() {
       tables: want.tables,
       blockquotes: want.blockquotes,
       equations: latex.length,
+      local_paths: paths.changed,
       rendered: page.census,
       conversions,
       change_summary: `Imported from Finance essays 10–33 of 11 Dec 2026 (${file}, author's label "${conv.str(fm, 'status')}"). Format conversions only: ${conversions.join('; ')}.`,
@@ -305,12 +316,12 @@ rollback;
   writeFileSync(join(out, 'report.json'), JSON.stringify(rows.map(strip), null, 1));
   writeFileSync(join(out, 'payload.json'), JSON.stringify(rows, null, 1));
   const lines = [
-    '| No | stub | slug | words | numbers | h2/h3 | tables | blockquotes | rendered h2/h3/tables/rows/bq | source md5 | content md5 |',
-    '|---|---|---|---|---|---|---|---|---|---|---|',
+    '| No | stub | slug | words | numbers | h2/h3 | tables | blockquotes | rendered h2/h3/tables/rows/bq | paths stripped | source md5 | content md5 |',
+    '|---|---|---|---|---|---|---|---|---|---|---|---|',
     ...rows.map((r) => {
       const h = r.headings as { h2: number; h3: number };
       const p = r.rendered as Record<string, number>;
-      return `| ${r.no} | ${r.stub_code} | ${r.slug} | ${r.words} | ${r.numbers} | ${h.h2}/${h.h3} | ${(r.tables as unknown[]).length} | ${r.blockquotes} | ${p.h2}/${p.h3}/${p.tables}/${p.rows}/${p.blockquotes} | ${r.source_md5} | ${r.content_md5} |`;
+      return `| ${r.no} | ${r.stub_code} | ${r.slug} | ${r.words} | ${r.numbers} | ${h.h2}/${h.h3} | ${(r.tables as unknown[]).length} | ${r.blockquotes} | ${p.h2}/${p.h3}/${p.tables}/${p.rows}/${p.blockquotes} | ${(r.local_paths as unknown[]).length} | ${r.source_md5} | ${r.content_md5} |`;
     }),
   ];
   writeFileSync(join(out, 'report.md'), lines.join('\n') + '\n');
@@ -318,8 +329,19 @@ rollback;
   console.log(`\n${rows.length} essays converted and checked; SQL in ${join(out, 'sql')}`);
 }
 
+/**
+ * Bodies this import wrote earlier and handed to the owner, by stub: a stub
+ * holding exactly one of these may be overwritten by the current output (the
+ * md5 names the whole body, so nothing hand-edited since matches). The
+ * 11 Dec 2026 SQL for essay 29 predates the owner's path rule of 12 Dec.
+ */
+const SUPERSEDES: Readonly<Record<string, readonly string[]>> = {
+  'ff-11-01': ['fb8eac32197a1e01ca93025a06791ec3'],
+};
+
 function fillSql(r: Record<string, unknown>): string {
   const code = quoted(r.stub_code);
+  const superseded = (SUPERSEDES[String(r.stub_code)] ?? []).map(quoted).join(', ') || "''";
   return `-- ${r.file} → stub ${r.stub_code} (${r.module_slug}, order ${r.finance_order}) → /finance/fundamentals/${r.slug}
 -- Fills a draft. Never sets published, status or date. Aborts with no change on any guard.
 begin;
@@ -348,8 +370,8 @@ begin
   if s.module_slug is distinct from ${quoted(r.module_slug)} then raise exception 'stub ${r.stub_code} is in module %', s.module_slug; end if;
   if s.finance_order is distinct from ${Number(r.finance_order)} then raise exception 'stub ${r.stub_code} has order %', s.finance_order; end if;
   if s.published is true or s.status = 'published' then raise exception 'stub ${r.stub_code} is published; not touching it'; end if;
-  if coalesce(s.content, '') <> '' and s.content <> f.content then raise exception 'stub ${r.stub_code} already has other content (md5 %)', md5(s.content); end if;
-  if s.presentation is not null and s.presentation <> '{}'::jsonb and s.presentation <> f.presentation then raise exception 'stub ${r.stub_code} already has other presentation'; end if;
+  if coalesce(s.content, '') <> '' and s.content <> f.content and md5(s.content) not in (${superseded}) then raise exception 'stub ${r.stub_code} already has other content (md5 %)', md5(s.content); end if;
+  if s.presentation is not null and s.presentation <> '{}'::jsonb and s.presentation <> f.presentation and md5(coalesce(s.content, '')) not in (${superseded}) then raise exception 'stub ${r.stub_code} already has other presentation'; end if;
   if exists (select 1 from public.essays where slug = f.slug and id <> s.id) then raise exception 'slug % is taken by another row', f.slug; end if;
 end
 $guard$;

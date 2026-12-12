@@ -157,6 +157,29 @@ export function docMath(doc: JSONContent): string[] {
 }
 
 // ---------------------------------------------------------------------------
+// The author's local paths (owner decision, 12 Dec 2026)
+// ---------------------------------------------------------------------------
+
+/**
+ * "Hapus path _referensi, sisakan nama file": a code span naming a file under
+ * the author's `_referensi/` folder keeps only the last segment.
+ * `_referensi/calc/29-30-data.py` → `29-30-data.py`. A folder keeps its own
+ * name with the slash (`_referensi/renewables/src/french/` → `french/`), the
+ * same rule where there is no file. Returns the markdown and every change.
+ */
+export function stripLocalPaths(markdown: string): { text: string; changed: Array<{ from: string; to: string }> } {
+  const changed: Array<{ from: string; to: string }> = [];
+  const text = markdown.replace(/`_referensi\/((?:[^`/\n]+\/)*?)([^`/\n]+\/?)`/g, (whole, _dirs: string, last: string) => {
+    const to = `\`${last}\``;
+    changed.push({ from: whole, to });
+    return to;
+  });
+  const left = text.match(/_referensi|_arsip/g);
+  if (left) throw new Error(`a local path is left after stripping (${left.length}× ${left[0]})`);
+  return { text, changed };
+}
+
+// ---------------------------------------------------------------------------
 // Literal asterisks
 // ---------------------------------------------------------------------------
 

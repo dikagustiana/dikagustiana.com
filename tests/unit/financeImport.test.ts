@@ -20,6 +20,7 @@ import {
   normaliseRendered,
   placement,
   protectLiteralStars,
+  stripLocalPaths,
   withoutLatexFences,
 } from '../../scripts/finance-import/convert';
 
@@ -86,6 +87,23 @@ describe('display equations', () => {
   });
   it('refuses any other code block', () => {
     expect(() => latexFencesToMath(htmlToDoc(markdownToHtml('```python\nx = 1\n```')))).toThrow(/python/);
+  });
+});
+
+describe('stripLocalPaths (owner rule, 12 Dec 2026)', () => {
+  it('removes the _referensi path and keeps the file name', () => {
+    const { text, changed } = stripLocalPaths('8. Calculation script `_referensi/calc/29-30-data.py` and output `29-30-data.out.txt`.');
+    expect(text).toBe('8. Calculation script `29-30-data.py` and output `29-30-data.out.txt`.');
+    expect(changed).toEqual([{ from: '`_referensi/calc/29-30-data.py`', to: '`29-30-data.py`' }]);
+  });
+  it('keeps a folder its own name, and a file directly under _referensi its name', () => {
+    expect(stripLocalPaths('raw files in `_referensi/renewables/src/french/`.').text).toBe('raw files in `french/`.');
+    expect(stripLocalPaths('`_referensi/fakta-kasus-renewables.md`').text).toBe('`fakta-kasus-renewables.md`');
+    expect(stripLocalPaths('`_referensi/renewables/src/returns/yahoo_*_1d.json`').text).toBe('`yahoo_*_1d.json`');
+  });
+  it('refuses a local path it cannot strip', () => {
+    expect(() => stripLocalPaths('see _referensi/calc/x.py')).toThrow(/local path/);
+    expect(() => stripLocalPaths('old drafts in `_arsip`')).toThrow(/local path/);
   });
 });
 
