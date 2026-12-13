@@ -45,7 +45,7 @@ afterEach(() => {
 
 describe('coverageOf', () => {
   it('totals equal the slate’s count per sub-industry', () => {
-    for (const code of ['A121', 'B121', 'J411']) {
+    for (const code of new Set(slate.companies.map((c) => c.subIndustry))) {
       expect(of(none, code).total).toBe(slate.companies.filter((c) => c.subIndustry === code).length);
       expect(of(coal, code).total).toBe(slate.companies.filter((c) => c.subIndustry === code).length);
     }
@@ -90,12 +90,18 @@ describe('the tracker on the index', () => {
     });
     await screen.findByRole('heading', { level: 2, name: 'Company models' });
     const lines = [...document.querySelectorAll<HTMLElement>('[data-fia-coverage]')];
-    expect(lines.map((l) => l.querySelector('p')?.textContent)).toEqual([
-      '4 of 4 modelled',
-      '0 of 2 modelled · 1 queued · 1 not started',
-      '0 of 2 modelled · 2 not started',
-    ]);
-    const b121 = lines[1];
+    const byCode = new Map(lines.map((l) => [l.closest('[id^="sub-"]')!.id.slice('sub-'.length), l]));
+    // One line per sub-industry on the current slate (19 sub-industries, 40 companies as of December 2026).
+    const slateCodes = new Set(slate.companies.map((c) => c.subIndustry));
+    expect(new Set(byCode.keys())).toEqual(slateCodes);
+    for (const code of slateCodes) {
+      const total = slate.companies.filter((c) => c.subIndustry === code).length;
+      expect(byCode.get(code)!.querySelector('p')?.textContent).toMatch(new RegExp(`^\\d+ of ${total} modelled`));
+    }
+    expect(byCode.get('A121')!.querySelector('p')?.textContent).toBe('4 of 4 modelled');
+    expect(byCode.get('B121')!.querySelector('p')?.textContent).toBe('0 of 2 modelled · 1 queued · 1 not started');
+    expect(byCode.get('J411')!.querySelector('p')?.textContent).toBe('0 of 2 modelled · 2 not started');
+    const b121 = byCode.get('B121')!;
     expect(within(b121).getByText('Not modelled yet (2)').closest('details')).not.toHaveAttribute('open');
     expect(b121).toHaveTextContent('INTP Indocement Tunggal Prakarsa · queued');
   });
