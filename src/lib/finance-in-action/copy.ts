@@ -20,6 +20,8 @@ export const COPY = {
   openCapitalInMotion: 'Read the conditions',
   noCompanyTagged: 'No company tagged yet',
   companyModels: 'Company models',
+  /** Subsection B's door to /finance/kawasan, drawn only with VITE_WORLD_KAWASAN (docs/prd/finance-restructure/v2.md §2 D). */
+  walkTheEstate: 'Walk the industrial estate →',
   /** OWNER-REPLACEABLE: the PRD gives no intro line for subsection B. */
   companyModelsIntro: 'IDX companies rebuilt from their own filings, along the chain. Every company on the slate is listed, modelled or not.',
   alongTheChain: 'Models along the chain',

@@ -2,7 +2,9 @@
  * Finance in Action, section 06: the index (brief §5.1, §5.2), in two
  * stacked subsections since docs/prd/finance-restructure §1 B: A, Capital in
  * Motion (the 21 conditions with their modules and tagged companies,
- * ConditionList), then B, Company models (the chain, as before).
+ * ConditionList), then B, Company models (the chain, as before). With
+ * VITE_WORLD_KAWASAN on, B's header also opens the industrial estate,
+ * /finance/kawasan (v2 §2 D); with it off nothing is drawn there.
  *
  * The page body. It takes its registry hook as a prop so that this module
  * imports no data: FiaIndexPage (preview, __FIA_PREVIEW__) hands it the
@@ -40,6 +42,8 @@ import { COMPANY_MODELS_ANCHOR } from '@/lib/finance-in-action/routes';
 import { CoverageLine } from '@/components/finance-in-action/viewer/CoverageLine';
 import { coverageOf, type Coverage } from '@/lib/finance-in-action/coverage';
 import { useSlateProgress } from '@/lib/finance-in-action/slateProgress';
+import { WORLD_KAWASAN } from '@/lib/world/flag';
+import { WORLD_PATH } from '@/lib/world/constants';
 
 export const PARAM = { query: 'q', condition: 'condition', lens: 'connections', link: 'link' } as const;
 
@@ -125,10 +129,19 @@ export function FiaIndex({ useRegistry }: { useRegistry: RegistryHook }) {
         <ConditionList index={byCondition} />
 
         <section id={COMPANY_MODELS_ANCHOR} aria-labelledby={`${COMPANY_MODELS_ANCHOR}-heading`} className="scroll-mt-24">
-          <div className="mb-6 border-b border-border pb-2">
+          <div className="mb-6 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-border pb-2">
             <h2 id={`${COMPANY_MODELS_ANCHOR}-heading`} className="text-xl font-semibold text-foreground">
               {COPY.companyModels}
             </h2>
+            {WORLD_KAWASAN && (
+              <Link
+                to={WORLD_PATH}
+                className="inline-flex min-h-11 items-center text-sm text-accent underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                data-fia-kawasan
+              >
+                {COPY.walkTheEstate}
+              </Link>
+            )}
           </div>
           <p className="mb-4 text-sm text-muted-foreground">{COPY.companyModelsIntro}</p>
           <div className="mb-8">
