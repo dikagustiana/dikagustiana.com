@@ -7,7 +7,11 @@
  *      row: the four curriculum tracks, 01-04, one per finance_sections row
  *      in sort_order (DB-backed and admin-editable, as before); then
  *      05 Finance in Action, with its two sub-entries, Capital in Motion and
- *      Company models, and 06 Toolkits. 05 and 06 are pages of their own,
+ *      Company models, and 06 Toolkits, drawn only once at least one
+ *      toolkit is published (docs/prd/finance-restructure/v2.md §2 E: an
+ *      empty public page costs more than no card; until then the grid has
+ *      five cards, and /finance/toolkits stays reachable by its address).
+ *      05 and 06 are pages of their own,
  *      not tracks, so their cards are written here with the PRD's copy. The
  *      capital-allocation row (and a finance-in-action row, should migration
  *      20261010110000 ever be applied) is not drawn: its page moved under
@@ -26,7 +30,7 @@ import { useFeaturedFinanceEssay, useFinanceSections } from '@/hooks/queries/use
 import { essayUrl, essayUrlInputFromRow, universalEssayUrl } from '@/lib/essayUrl';
 import { CAPITAL_IN_MOTION_PATH } from '@/lib/finance-in-action/conditions';
 import { COMPANY_MODELS_ANCHOR, INDEX_PATH } from '@/lib/finance-in-action/routes';
-import { TOOLKITS_PATH } from '@/hooks/queries/useToolkits';
+import { TOOLKITS_PATH, useToolkits } from '@/hooks/queries/useToolkits';
 
 /** Rows of finance_sections that are not tracks any more: their pages live under 05. */
 const NOT_A_TRACK = new Set(['capital-allocation', 'finance-in-action']);
@@ -97,6 +101,9 @@ function FinanceInActionCard() {
 export default function FinanceLanding() {
   const { data: featured, isLoading: featuredLoading } = useFeaturedFinanceEssay();
   const { data: sections, isLoading: sectionsLoading, isError: sectionsError, refetch: refetchSections } = useFinanceSections();
+  // Card 06 waits for the first published toolkit; a failed or pending read draws no card rather than an empty page's door.
+  const { data: toolkits } = useToolkits();
+  const anyToolkit = (toolkits?.length ?? 0) > 0;
 
   return (
     <PageLayout
@@ -173,7 +180,7 @@ export default function FinanceLanding() {
           />
         ) : sectionsLoading ? (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {Array.from({ length: 6 }).map((_, i) => (
+            {Array.from({ length: 5 }).map((_, i) => (
               <Skeleton key={i} className="h-24 rounded-xl" />
             ))}
           </div>
@@ -198,11 +205,13 @@ export default function FinanceLanding() {
                 </Link>
               ))}
             <FinanceInActionCard />
-            <Link to={TOOLKITS_CARD.href} className="group" data-finance-card={TOOLKITS_CARD.number}>
-              <div className={CARD}>
-                <CardBody number={TOOLKITS_CARD.number} title={TOOLKITS_CARD.title} line={TOOLKITS_CARD.line} />
-              </div>
-            </Link>
+            {anyToolkit && (
+              <Link to={TOOLKITS_CARD.href} className="group" data-finance-card={TOOLKITS_CARD.number}>
+                <div className={CARD}>
+                  <CardBody number={TOOLKITS_CARD.number} title={TOOLKITS_CARD.title} line={TOOLKITS_CARD.line} />
+                </div>
+              </Link>
+            )}
           </div>
         ) : null}
       </div>
