@@ -4,7 +4,8 @@ import { mockSupabase } from './mockSupabase';
 /**
  * docs/prd/finance-restructure §4 Tests, in the browser over the production
  * bundle (playwright.config.ts: a dead Supabase URL, every call intercepted
- * here): the six cards on /finance, the old Capital in Motion addresses
+ * here): the cards on /finance (five until a toolkit is published, six
+ * after: v2 §2 E), the old Capital in Motion addresses
  * redirecting, and Toolkits end to end: the admin's publish with both
  * checks, the download link answering 200 with an attachment header, and a
  * v1 link still opening v1 after v2 is published.
@@ -31,9 +32,29 @@ async function base(page: Page, tables: Record<string, unknown[]> = {}) {
   await mockSupabase(page, { tables: { finance_sections: SECTIONS, ...tables } });
 }
 
+/** One published toolkit with a file, as RLS hands it to a reader. */
+const PUBLISHED = {
+  id: 't1', slug: 'driver-tree', title: 'Driver tree', purpose: 'Rebuild revenue from volume and price.', module_id: 'm7', format: 'xlsx', status: 'published',
+  checks: { no_client_data: true, verified_model: true }, created_at: '2026-10-24T00:00:00Z', updated_at: '2026-10-24T00:00:00Z', finance_modules: MODULE,
+  toolkit_versions: [{ id: 'v1', toolkit_id: 't1', version: '1.0', changelog: null, file_key: 'toolkits/driver-tree/1.0/driver-tree-v1.0.xlsx', size_bytes: 16, sha256: 'a'.repeat(64), published_at: '2026-10-24T05:00:00Z' }],
+};
+
 test.describe('/finance', () => {
-  test('six cards; every link opens a page, not the 404', async ({ page }) => {
-    await base(page);
+  test('five cards while no toolkit is published; /finance/toolkits still opens its empty state', async ({ page }) => {
+    await base(page, { toolkits: [] });
+    await page.goto('/finance');
+    const cards = page.locator('main [data-finance-card]');
+    await expect(cards.locator('h3')).toHaveText([
+      'Fundamentals', 'Strategic Finance', 'Planning & Forecasting', 'Financial Analytics', 'Finance in Action',
+    ]);
+    await expect(page.locator('main a[href="/finance/toolkits"]')).toHaveCount(0);
+    await page.goto('/finance/toolkits');
+    await expect(page.getByRole('heading', { level: 1, name: 'Toolkits' })).toBeVisible();
+    await expect(page.getByText(/page not found|doesn.t exist/i)).toHaveCount(0);
+  });
+
+  test('six cards once one is published; every link opens a page, not the 404', async ({ page }) => {
+    await base(page, { toolkits: [PUBLISHED] });
     await page.goto('/finance');
     const cards = page.locator('main [data-finance-card]');
     await expect(cards).toHaveCount(6);

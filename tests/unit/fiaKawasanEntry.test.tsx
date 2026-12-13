@@ -31,7 +31,7 @@ vi.mock('@/lib/world/flag', () => ({
 vi.mock('@/components/world/WorldFrame', () => ({ default: () => <p>the world</p> }));
 
 import FiaIndexPage from '@/pages/finance-in-action/FiaIndexPage';
-import KawasanPage, { BREADCRUMBS } from '@/pages/world/KawasanPage';
+import KawasanPage from '@/pages/world/KawasanPage';
 import { COPY } from '@/lib/finance-in-action/copy';
 
 const INDEX = '/finance/finance-in-action';
@@ -67,17 +67,14 @@ describe('"Walk the industrial estate" in subsection B', () => {
 
 describe('the Kawasan page breadcrumb', () => {
   it('reads Finance › Finance in Action › Industrial estate, at the same address', async () => {
-    expect(BREADCRUMBS).toEqual([
-      { label: 'Finance', path: '/finance' },
-      { label: 'Finance in Action', path: INDEX },
-      { label: 'Industrial estate', path: '/finance/kawasan' },
-    ]);
     flag.on = true;
     renderFiaPage(<KawasanPage />, { path: '/finance/kawasan', url: '/finance/kawasan' });
     await screen.findByText('the world');
     const trail = screen.getByText('Industrial estate').closest('nav') as HTMLElement;
     expect(within(trail).getByRole('link', { name: 'Finance' })).toHaveAttribute('href', '/finance');
     expect(within(trail).getByRole('link', { name: 'Finance in Action' })).toHaveAttribute('href', INDEX);
+    // The last crumb is the page itself, drawn as text, in this order.
+    expect([...trail.children].map((c) => c.textContent)).toEqual(['Finance', 'Finance in Action', 'Industrial estate']);
     expect(trail).not.toHaveTextContent('Kawasan Industri');
   });
 });

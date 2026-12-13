@@ -11,7 +11,7 @@ import { WORLD_PATH, boardPath } from '@/lib/world/constants';
 import { INDEX_PATH } from '@/lib/finance-in-action/routes';
 
 /** Under Finance in Action's company models since docs/prd/finance-restructure/v2.md §2 D; the address is unchanged. */
-export const BREADCRUMBS = [
+const BREADCRUMBS = [
   { label: 'Finance', path: '/finance' },
   { label: 'Finance in Action', path: INDEX_PATH },
   { label: 'Industrial estate', path: WORLD_PATH },
