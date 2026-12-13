@@ -220,8 +220,10 @@ Suites on this branch: `eslint` 0 errors; `tsc -b` clean; `vitest` 1787/1787 (fl
 (`books.spec.ts:71`, `fsli.spec.ts:218`, `glimpse.spec.ts:703` ×2) fail on `main` in the same
 environment. FIA suite 17/17. World suite: 3 failures (`world.spec.ts:35`, `:184`, `:321`) that
 fail on `main` too; `:68` timed out under the full parallel run and passed alone (1.9 min, as on
-`main`). A build with `VITE_WORLD_KAWASAN=true` trips `assert-no-synthetic` on the world's
-`Board` chunk, on `main` as well.
+`main`). A build with `VITE_WORLD_KAWASAN=true` and without `VITE_FIA_LIVE` used to trip
+`assert-no-synthetic` on the viewer's own SYNTHETIC labels in the world's `Board` chunk (on `main`
+as well); the guard now holds a world build to the live build's fixture-value proof, and
+`npm run build` is green in all four combinations of the two flags.
 
 ## Method
 

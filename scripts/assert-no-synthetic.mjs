@@ -23,6 +23,15 @@
  * time) must be absent from dist/, and so must a chunk of the preview page
  * modules. The two flags together are refused outright, on every
  * environment: a live build that carries fixtures is not a build anyone meant.
+ *
+ * VITE_WORLD_KAWASAN=true (src/lib/world/flag.ts) brings the same viewer in
+ * by another door: the world's company board draws the model page's parts
+ * (Board.tsx: the condition line, the copy, the provenance rule), so their
+ * SYNTHETIC labels are in the bundle whether or not VITE_FIA_LIVE is set,
+ * and the world reads published packages through its own data boundary,
+ * never a fixture. A world build is therefore held to the live build's
+ * proof, the fixture values and the preview page chunks, and not to the bare
+ * marker, which it cannot pass and which would prove nothing about it.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -78,6 +87,7 @@ if (!fs.existsSync(DIST)) {
 
 const preview = flagFromEnv('VITE_FIA_PREVIEW');
 const live = flagFromEnv('VITE_FIA_LIVE');
+const world = flagFromEnv('VITE_WORLD_KAWASAN');
 
 if (preview && live) {
   console.error('assert-no-synthetic: VITE_FIA_LIVE=true together with VITE_FIA_PREVIEW=true. The live section carries no fixture; unset one of them.');
@@ -94,7 +104,8 @@ if (preview) {
   process.exit(0);
 }
 
-if (live) {
+if (live || world) {
+  const kind = [live && 'live (VITE_FIA_LIVE=true)', world && 'world (VITE_WORLD_KAWASAN=true)'].filter(Boolean).join(' and ');
   const markers = fixtureMarkers();
   const carried = [];
   const chunks = [];
@@ -104,10 +115,10 @@ if (live) {
     for (const marker of markers) if (text.includes(marker.value)) carried.push(`${path.relative(process.cwd(), file)} carries ${marker.label}`);
   }
   if (chunks.length || carried.length) {
-    console.error(`assert-no-synthetic: a live build (VITE_FIA_LIVE=true) carries a fixture:\n  ${[...chunks.map((c) => `${c} is a preview page chunk`), ...carried].join('\n  ')}`);
+    console.error(`assert-no-synthetic: a ${kind} build carries a fixture:\n  ${[...chunks.map((c) => `${c} is a preview page chunk`), ...carried].join('\n  ')}`);
     process.exit(1);
   }
-  console.log(`assert-no-synthetic: live build; none of ${markers.length} fixture values and no preview page chunk in dist/.`);
+  console.log(`assert-no-synthetic: ${kind} build; none of ${markers.length} fixture values and no preview page chunk in dist/.`);
   process.exit(0);
 }
 
