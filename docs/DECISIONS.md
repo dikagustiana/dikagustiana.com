@@ -5,6 +5,38 @@ alternatives. Newest first.
 
 ---
 
+# 2026-12-13 — Finance restructure v2: rebased, not rewritten
+
+PRD: `docs/prd/finance-restructure/v2.md` (owner, 13 December 2026); the October design reference
+is `docs/prd/finance-restructure/README.md`. Verification: `docs/ROUTE_VERIFICATION.md`, "Finance
+restructure v2".
+
+- **Rebase over rewrite.** `feat/finance-restructure` (built and production-verified 24 October 2026,
+  never merged) was rebased onto `main` at `5ffd1e8`. About 80% of the work was done and verified;
+  the two Toolkits commits applied cleanly. Rewriting would have redone that work to resolve three
+  conflicts.
+- **Main wins on conflicts; the branch's additions go on top.** `FiaIndex.tsx` keeps #90's layout
+  (groups, nested positions, distribution and retail) with Capital in Motion (subsection A) above
+  and the coverage line under each sub-industry. The tracker reads `registry.companies`, which
+  merges the current slate: 19 sub-industries and 40 companies today, more than #90's 16 and 32.
+  `ConditionPanel.tsx` keeps the 2026-10-29 rule: no chain-map link, and nothing drawn for a model
+  that informs no condition. "Conditions present: 03 Commodity Windfall · 09 Strategic
+  Downstreaming" goes on top of that. `fiaModelPage.test.tsx` asserts both.
+- **Card 06 is hidden until the first toolkit is published.** An empty public page costs more
+  credibility than no page. `FinanceLanding` reads the same reader-side list the Toolkits page
+  draws (published, with a file); a pending or failed read draws no card. The grid shows five
+  cards until then, and card 06 appears on its own once one is published. `/finance/toolkits` stays
+  reachable by its address so the admin can test. The `capital-allocation` and `finance-in-action`
+  rows of `finance_sections` stay in the database, not drawn, so the change is reversible without a
+  migration.
+- **Kawasan sits under 05-B, behind its flag.** Subsection B's header carries "Walk the industrial
+  estate →" to `/finance/kawasan` only when `VITE_WORLD_KAWASAN` is on (`src/lib/world/flag.ts`).
+  The breadcrumb reads Finance › Finance in Action › Industrial estate. The address does not
+  change. With the flag off (production as of today) nothing renders and the route behaves as
+  before.
+
+---
+
 # 2026-10-30 — Glimpse: three pinned columns beside the running row
 
 Owner request, 30 October 2026.

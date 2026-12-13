@@ -99,7 +99,9 @@ Converted to `.maybeSingle()` across seven query modules.
 | `/finance/finance-in-action/capital-in-motion/:conditionSlug` | CapitalConditionDetail | `fia.model_packages` (with `VITE_FIA_LIVE`) | public | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
 | `/finance/capital-allocation` | Navigate (replace) → `/finance/finance-in-action/capital-in-motion` | — | public | redirect | redirect | redirect | — | Redirect since 2026-10-24; see "Finance restructure" |
 | `/finance/capital-allocation/:conditionSlug` | Navigate (replace) → `/finance/finance-in-action/capital-in-motion/:conditionSlug` | — | public | redirect | redirect | redirect | — | Redirect since 2026-10-24; see "Finance restructure" |
-| `/finance/toolkits` | ToolkitsPage | `toolkits`, `toolkit_versions`, `finance_modules` (migration pending) | public | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
+| `/finance/toolkits` | ToolkitsPage | `toolkits`, `toolkit_versions`, `finance_modules` (applied; confirmed 2026-12-13) | public | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
+| `/finance/kawasan` | KawasanPage (VITE_WORLD_KAWASAN) / NotFound (flag off) | `fia.model_packages` through the world's data boundary | public | see below | see below | see below | — | Address unchanged; entry from Finance in Action's company models and the Finance › Finance in Action › Industrial estate breadcrumb since 2026-12-13 (v2 §2 D); see "Finance restructure v2" |
+| `/finance/kawasan/:ticker` | KawasanPage (VITE_WORLD_KAWASAN) / NotFound (flag off) | as above | public | see below | see below | see below | — | As above |
 | `/finance/:track` | FinanceTrackIndex | finance_* | public | OK (1364) | OK (1371) | OK (1404) | ok | OK |
 | `/finance/:track/:moduleSlug` | FinanceModulePage | essays, finance_* | public | OK (1018) | OK (1025) | OK (1437) | ok | OK |
 | `/finance/:track/:moduleSlug/:essaySlug` | FinanceEssayPage | essays, finance_* | public | OK (454) | OK (23435) | OK (23468) | ok | OK |
@@ -148,7 +150,7 @@ Converted to `.maybeSingle()` across seven query modules.
 | `/admin/writer/:section/list` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (37297) | ok | OK — gated correctly |
 | `/admin/writer/:section/:slug` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (44713) | ok | OK — gated correctly |
 | `/admin/content/:id` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (21745) | ok | OK — gated correctly |
-| `/admin/toolkits` | RequireAdmin → AdminToolkits | `toolkits`, `toolkit_versions`, `finance_modules` (migration pending) | admin | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
+| `/admin/toolkits` | RequireAdmin → AdminToolkits | `toolkits`, `toolkit_versions`, `finance_modules` (applied; confirmed 2026-12-13) | admin | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
 | `/the-next-big-thing` | TheNextBigThing | — | public | OK (1107) | OK (1114) | OK (1157) | ok | OK |
 | `/the-next-big-thing/:slug` | NextBigThingEssayPage | essays | public | 404 | 404 | 404 | ok | OK — 404 by design |
 
@@ -186,6 +188,40 @@ were applied and `toolkit-file` (new) and `book-file` (v2, on `_shared/r2.ts`) d
   download 200/206 with the same Content-Disposition).
 - The QA files stay in R2 (`toolkits/qa-toolkit-test/1.0/…`, `…/2.0/…`): no function deletes
   a toolkit file, by design.
+
+## Finance restructure v2 (2026-12-13, docs/prd/finance-restructure/v2.md)
+
+The October branch rebased onto `main` at `5ffd1e8` (main's behaviour kept on every conflict),
+plus card 06 waiting for the first published toolkit and the industrial estate under 05-B.
+Production preconditions, read-only, 2026-12-13: `public.toolkits` and
+`public.toolkit_versions` answer the Data API as anon (200, no published rows);
+`fia.slate_progress` answers (200, no rows); `toolkit-file` is deployed (OPTIONS 204, an empty
+POST 400 `action must be read or upload.`). The production bundle has no Kawasan chunk
+(`KawasanPage` resolves to `NotFound`), so `VITE_WORLD_KAWASAN` is off there.
+
+Walked in Playwright over two `vite build`s with `VITE_FIA_LIVE=true` reading production as anon
+(`main` before, this branch after), and in the suites named:
+
+| route | how verified | result |
+|---|---|---|
+| `/finance` | live build; `finance-restructure.spec.ts`; `financeLandingSection06.test.tsx` | five cards (01–04, 05 Finance in Action) while no toolkit is published, which is production today; six once one is (mocked); no Capital Allocation card |
+| `/finance/finance-in-action` | live build; `fiaCoverage.test.tsx`, `conditionIndex.test.tsx`, `fiaKawasanEntry.test.tsx` | subsection A, 21 conditions: 01 INTP, SMGR · 03 ADRO, INDY, ITMG, PTBA · 04 BREN, PGEO · 06 BREN, PGEO, SMGR · 08 INDY · 09 ADRO · the other 15 "No company tagged yet", matching the eight published packages' `conditionIds`. Subsection B on main's layout, one coverage line per slate sub-industry: 19 lines, 40 companies, 8 modelled (A121 4 of 4, B121 2 of 2, J411 2 of 2). No chain-map link. No Kawasan link (flag off) |
+| `/finance/finance-in-action/capital-in-motion/:conditionSlug` | live build, each of 01, 03, 04, 06, 08, 09 | "Companies exhibiting this condition" lists the same tickers as subsection A |
+| `/finance/finance-in-action/adro` | live build; `fiaModelPage.test.tsx`; FIA suite 17/17 | "Conditions present: 03 Commodity Windfall · 09 Strategic Downstreaming"; no chain-map link; a model with no condition draws nothing |
+| `/finance/capital-allocation`, `/finance/capital-allocation/commodity-windfall`, `/finance/capital-in-motion/commodity-windfall`, `/finance/finance-in-motion` | live build; `finance-restructure.spec.ts` | each lands on `/finance/finance-in-action/capital-in-motion[/…]` in one replace |
+| `/finance/toolkits` | live build; `finance-restructure.spec.ts` | the empty state, reachable by address with no card pointing at it |
+| `/admin/toolkits` | mocked admin; `finance-restructure.spec.ts` | Publish disabled until every field and both attestations |
+| `/finance/kawasan` | `fiaKawasanEntry.test.tsx`; world suite (flag on) | with the flag on: the link in subsection B's header, and the breadcrumb Finance › Finance in Action › Industrial estate; with it off: no link, and the route renders NotFound as before |
+
+Screenshots: `docs/prd/finance-restructure/screenshots/v2/{before,after}/`.
+
+Suites on this branch: `eslint` 0 errors; `tsc -b` clean; `vitest` 1787/1787 (floor 1783);
+`npm run build` green (flag off). Default Playwright suite 103 passed, 4 failed; the same 4
+(`books.spec.ts:71`, `fsli.spec.ts:218`, `glimpse.spec.ts:703` ×2) fail on `main` in the same
+environment. FIA suite 17/17. World suite: 3 failures (`world.spec.ts:35`, `:184`, `:321`) that
+fail on `main` too; `:68` timed out under the full parallel run and passed alone (1.9 min, as on
+`main`). A build with `VITE_WORLD_KAWASAN=true` trips `assert-no-synthetic` on the world's
+`Board` chunk, on `main` as well.
 
 ## Method
 
