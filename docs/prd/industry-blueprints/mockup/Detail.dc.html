@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8">
+<title>Unggas dan telur — Industry Blueprints</title>
+<script src="414dbdc0-f013-4af1-9118-949adb036dcf"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("1f03018a-11e7-4781-a610-939702193e14") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("eb460a92-53f9-407e-8483-f1a336842704") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("acb395ec-0c5a-404b-a66d-77dbeed10182") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("38b72915-408c-4286-aac3-453dd634e3be") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("1f03018a-11e7-4781-a610-939702193e14") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("eb460a92-53f9-407e-8483-f1a336842704") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("acb395ec-0c5a-404b-a66d-77dbeed10182") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("38b72915-408c-4286-aac3-453dd634e3be") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("1f03018a-11e7-4781-a610-939702193e14") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("eb460a92-53f9-407e-8483-f1a336842704") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("acb395ec-0c5a-404b-a66d-77dbeed10182") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("38b72915-408c-4286-aac3-453dd634e3be") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("1f03018a-11e7-4781-a610-939702193e14") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("eb460a92-53f9-407e-8483-f1a336842704") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("acb395ec-0c5a-404b-a66d-77dbeed10182") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("38b72915-408c-4286-aac3-453dd634e3be") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M0knj-SA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M9knj-SA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M2knj-SA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M3knj-SA.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M5kng.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt23MafadWQ.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt23FafadWQ.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt23OafadWQ.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt23PafadWQ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("e713d738-6646-485f-a826-4577e6a27527") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0;background:#fafafa}
+a{color:#214983}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,a:focus-visible{outline:2px solid #214983;outline-offset:2px}
+.tab{min-height:48px;padding:0 4px;margin-right:24px;border:0;border-bottom:3px solid transparent;background:none;font-size:15px;font-weight:600;color:#627084}
+.tab.on{color:#212a36;border-bottom-color:#214983}
+.pill{min-height:44px;padding:0 14px;border:1px solid #dadfe7;border-radius:8px;background:#fff;font-size:13px;font-weight:500;text-align:left}
+.pill:hover{background:#ebf1f4}
+.pill.on{background:#1f2937;border-color:#1f2937;color:#fff}
+.tg{min-height:36px;padding:0 12px;border:1px solid #dadfe7;border-radius:999px;background:#fff;font-size:12px;font-weight:600;color:#627084}
+.tg.on{background:#ebf1f4;border-color:#214983;color:#214983}
+.step{display:grid;grid-template-columns:44px 170px minmax(0,1fr);gap:12px;padding:14px 12px;border-bottom:1px solid #dadfe7}
+.step.hl{background:#fff3c2;box-shadow:inset 3px 0 0 #214983}
+.lnk{border:0;background:none;padding:0;color:#214983;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.gr{display:grid;grid-template-columns:minmax(220px,1.6fr) 64px repeat(5,minmax(84px,1fr));border-bottom:1px solid #dadfe7;font-size:13px}
+.gr.hd{background:#f1f6f9;color:#627084;font-weight:600}
+.gr.b{font-weight:700}
+.c{border:0;border-left:1px solid #dadfe7;background:#fff;text-align:right;padding:0 8px;min-height:34px;font-variant-numeric:tabular-nums;font-size:13px;font-weight:inherit}
+.c.g{background:#dff6e8;color:#0f572d}
+.c.fy{background:#f1f6f9}
+.c.sel{outline:2px solid #212a36;outline-offset:-2px}
+.lab{padding:8px 10px;background:#fff}
+.un{padding:8px 6px;color:#627084;background:#fff;border-left:1px solid #dadfe7}
+table.t{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+table.t th{background:#f1f6f9;color:#627084;font-weight:600;text-align:right;padding:8px 10px;border-bottom:1px solid #dadfe7}
+table.t td{text-align:right;padding:8px 10px;border-bottom:1px solid #dadfe7;background:#fff}
+table.t th:first-child,table.t td:first-child{text-align:left}
+table.t tr.tot td{font-weight:700;border-top:1px solid #212a36}
+.neg{color:#cf3030}
+.kp{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1px;background:#e1e5ec;border:1px solid #e1e5ec;border-radius:10px;overflow:hidden;margin-top:20px}
+.kp>div{background:#fff;padding:12px 16px 14px;min-width:0}
+.kl{font-size:13px;color:#56617a}.kv{font-size:22px;font-weight:600;line-height:1.25;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}.ks{font-size:12.5px;color:#56617a;margin-top:2px}
+.chipk{font-variant-numeric:tabular-nums;font-size:12.5px;padding:1px 6px;border:1px solid #e1e5ec;border-radius:4px;color:#16213a}
+.chipk.asm{background:#e2f2e7;color:#0b6636;border-color:transparent;font-weight:500}
+.btnw{min-height:36px;padding:0 12px;border:1px solid #c7cfdb;border-radius:8px;background:#fff;font-weight:500;font-size:13px;display:inline-flex;align-items:center;text-decoration:none;color:#16213a}
+.btnw:hover{background:#f5f6f9}.btnw.pri{background:#1c2f57;border-color:#1c2f57;color:#fff}
+.sheet{min-height:36px;padding:0 14px;border:1px solid #e1e5ec;border-bottom:0;border-radius:8px 8px 0 0;background:#f5f6f9;color:#56617a;font-weight:500;font-size:13px;white-space:nowrap}
+.sheet.on{background:#fff;color:#16213a;font-weight:600;box-shadow:inset 0 2px 0 #1c2f57}
+.jump{font-size:12.5px;border:1px solid #c7cfdb;background:#f5f6f9;border-radius:6px;padding:1px 8px;min-height:24px;color:#16213a}
+.jump:hover{border-color:#1c2f57}
+.gw{border:1px solid #e1e5ec;border-radius:0 0 10px 10px;overflow:auto;max-height:620px;background:#fff;position:relative;overscroll-behavior:contain}
+.gw:focus-visible{outline:2px solid #214983;outline-offset:-2px}
+.gx{display:grid;grid-template-columns:40px 272px 76px repeat(9,84px);width:max-content;min-width:100%}
+.gx>*{height:22px;line-height:21px;padding:0 6px;margin:0;border:0;border-radius:0;border-right:1px solid #e1e5ec;border-bottom:1px solid #e1e5ec;background:#fff;font-size:12.5px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#16213a;cursor:default;font-variant-numeric:tabular-nums;box-sizing:border-box}
+.gx>.rn{position:sticky;left:0;z-index:2;background:#f5f6f9;color:#7d879b;text-align:center;padding:0}
+.gx>.la{position:sticky;left:40px;z-index:2;text-align:left}
+.gx>.un{text-align:left;color:#7d879b;border-right:2px solid #c7cfdb}
+.gx.top{position:sticky;top:0;z-index:6}.gx.top>*{background:#f5f6f9;color:#7d879b;text-align:center;font-weight:500}
+.gx.h1{position:sticky;top:22px;z-index:5}.gx.h2{position:sticky;top:44px;z-index:5}.gx.h3{position:sticky;top:66px;z-index:5}.gx.h4{position:sticky;top:88px;z-index:5}
+.gx.h4>*{border-bottom-color:#c7cfdb}
+.gx.h1>*,.gx.h2>*{font-weight:600}
+.gx.h2>.fy{background:#16213a;color:#fff}
+.gx.h3>.p,.gx.h4>.p,.gx.tag>.p{color:#56617a;font-weight:400}
+.gx.sec>*:not(.rn){background:#1c2f57;color:#fff;font-weight:600}
+.gx.bold>*:not(.rn):not(.un){font-weight:600}
+.gx.ratio>*:not(.rn){font-style:italic;color:#56617a}
+.gx.ratio>.la{padding-left:18px}
+.gx.total>.p{box-shadow:inset 0 1px 0 #56617a}
+.gx>.fy{background:#f0f2f6}
+.gx>.as{background:#e2f2e7;color:#0b6636;font-weight:500;cursor:text}
+.gx>.as.ed{box-shadow:inset 0 -2px 0 #0b6636}
+.gx>.nr{box-shadow:inset 2px 0 0 #1c2f57}
+.gx.total>.nr{box-shadow:inset 2px 0 0 #1c2f57,inset 0 1px 0 #56617a}
+.gx>.prec{outline:1.5px dashed #b45309;outline-offset:-3px}
+.gx>.sel{outline:2px solid #16213a;outline-offset:-2px}
+.gx>.hl{background:#e1e5ec;color:#16213a}
+.gx>input.cellin{border:0;outline:2px solid #0b6636;outline-offset:-2px;text-align:right;font:inherit;font-size:12.5px;color:#16213a;background:#fff}
+.model.fs{position:fixed;inset:0;z-index:50;background:#fff;margin:0;padding:12px;overflow:auto}
+.model.fs .gw{max-height:none}
+.w0{width:0%}.w1{width:5%}.w2{width:10%}.w3{width:15%}.w4{width:20%}.w5{width:25%}.w6{width:30%}.w7{width:35%}.w8{width:40%}.w9{width:45%}.w10{width:50%}.w11{width:55%}.w12{width:60%}.w13{width:65%}.w14{width:70%}.w15{width:75%}.w16{width:80%}.w17{width:85%}.w18{width:90%}.w19{width:95%}.w20{width:100%}
+.bar{height:12px;border-radius:2px}
+.b1{background:#0070c0}.b2{background:#eb6834}.b3{background:#214983}
+.gr.sec .lab{font-weight:700;background:#f1f6f9;grid-column:1/-1}
+.gr.sec{background:#f1f6f9}
+.sr{display:grid;grid-template-columns:minmax(160px,1.4fr) repeat(3,minmax(110px,1fr));gap:8px;padding:9px 14px;border-bottom:1px solid #dadfe7;font-size:13px;background:#fff;font-variant-numeric:tabular-nums}
+.sr>div+div{text-align:right}
+.sr.in{color:#627084;background:#fafafa}
+.sr.b{font-weight:700}
+.sr.hd{background:#f1f6f9;color:#627084;font-weight:600}
+.rk{display:grid;grid-template-columns:minmax(200px,1.3fr) 150px 120px minmax(260px,2fr);gap:12px;padding:10px 14px;border-bottom:1px solid #dadfe7;font-size:13px;line-height:1.45;background:#fff}
+.rk.hd{background:#f1f6f9;color:#627084;font-weight:600;font-size:12px}
+.tn{background:#fff;border:1px solid #c7cfdb;border-radius:8px;color:#212a36}
+.tn:hover{border-color:#214983}
+.tn.on{background:#fff3c2;border:2px solid #eda100}
+.tn.root{background:#1f2937;border-color:#1f2937;color:#fff}
+.fr{display:grid;grid-template-columns:minmax(200px,1.6fr) 56px minmax(170px,1.2fr) minmax(170px,1.3fr) minmax(130px,1fr);gap:12px;padding:10px 14px;border-bottom:1px solid #dadfe7;font-size:13px;line-height:1.45;background:#fff;align-items:start}
+.fr.hd,.cr.hd{background:#f1f6f9;color:#627084;font-weight:600;font-size:12px}
+.fr.on{background:#fff8e6}
+.cr{display:grid;grid-template-columns:minmax(200px,1.2fr) minmax(200px,1.4fr) minmax(200px,1.4fr) 120px;gap:12px;padding:10px 14px;border-bottom:1px solid #dadfe7;font-size:13px;line-height:1.45;background:#fff}
+.sc{min-height:28px;padding:0 8px;border:1px solid #c7cfdb;border-radius:4px;background:#fff;font-size:12px;font-family:ui-monospace,monospace;color:#214983}
+.sc.on{background:#fde7b0;border-color:#eda100;color:#3d2a00}
+.sc.x{color:#627084;background:#e7ecef;border-color:#e7ecef;cursor:default}
+.nd{background:#fff;border:1px solid #c7cfdb;border-radius:8px;color:#212a36}
+.nd:hover{border-color:#214983}
+.nd.on{background:#1f2937;border-color:#1f2937;color:#fff}
+.sb{background:#fff;border:1px solid #c7cfdb;border-radius:8px}
+.sb.hl{background:#fff3c2;border:2px solid #214983}
+</style>
+</helmet>
+<div style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #212a36; background: #fafafa; min-height: 100%">
+<header style="background: #1f2937"><div style="max-width: 1440px; margin: 0 auto; padding: 0 16px; min-height: 64px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap">
+<div aria-hidden="true" style="width: 32px; height: 32px; border-radius: 6px; background: #f4f1ea; margin-right: 16px"></div>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); text-decoration: none">Home</a>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); text-decoration: none">Accounting</a>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: #fff; background: rgba(255,255,255,.1); border-radius: 6px; text-decoration: none">Finance</a>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); text-decoration: none">Green Transition</a>
+</div></header>
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px 64px">
+<nav aria-label="Breadcrumb" style="font-size: 13px; color: #627084"><a href="#" style="color: #627084">Finance</a> › <a href="Index.dc.html" style="color: #627084">Industry Blueprints</a> › Produksi › <span style="color: #212a36">Unggas dan telur</span></nav>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-top: 16px">
+<div>
+<div style="font-size: 12px; color: #627084; font-family: ui-monospace, monospace">PRD-06 · 6 tahap · v1.0</div>
+<h1 style="margin: 4px 0 4px; font-family: Spectral, Georgia, serif; font-size: 40px; font-weight: 700; line-height: 1.15">Unggas dan telur</h1>
+<div style="font-size: 14px; color: #627084">Poultry and eggs · ayam petelur, pedaging, dan breeder</div>
+</div>
+<div style="font-size: 13px; color: #627084; max-width: 380px; line-height: 1.5">Perusahaan di Finance in Action: belum ada model di sub-industri ini. Angka di halaman ini ilustratif, bukan data perusahaan mana pun.</div>
+</div>
+<div role="tablist" aria-label="Bagian blueprint" style="display: flex; flex-wrap: wrap; margin-top: 24px; border-bottom: 1px solid #dadfe7">
+<button role="tab" class="{{tabs.process}}" sc-camel-on-click="{{toProcess}}">Value creation process</button>
+<button role="tab" class="{{tabs.budget}}" sc-camel-on-click="{{toBudget}}">Business plan</button>
+<button role="tab" class="{{tabs.kontribusi}}" sc-camel-on-click="{{toKontribusi}}">Kontribusi</button>
+</div>
+
+<sc-if value="{{isProcess}}" hint-placeholder-val="{{ true }}">
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<h2 style="margin: 0; font-size: 18px; font-weight: 700">Peta siklus</h2>
+<div style="display: flex; gap: 6px; flex-wrap: wrap">
+<button class="{{ov.p}}" sc-camel-on-click="{{ov.tp}}" aria-pressed="{{ov.pp}}">Pasangan tersembunyi</button>
+<button class="{{ov.u}}" sc-camel-on-click="{{ov.tu}}" aria-pressed="{{ov.up}}">Pohon driver</button>
+<button class="{{ov.f}}" sc-camel-on-click="{{ov.tf}}" aria-pressed="{{ov.fp}}">Peta FSLI</button>
+</div>
+</div>
+<div style="margin-top: 12px; overflow-x: auto; background: #ffffff; border: 1px solid #dadfe7; border-radius: 8px; padding: 16px">
+<div style="position: relative; width: 1120px; height: 392px">
+<svg role="img" aria-label="Dari P2P ke PR-E1: DOC, pakan, OVK" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 120px; top: 116px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-18" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 43 4" marker-end="url(#dc-arrow-head-filled-18)"></path></svg>
+<svg role="img" aria-label="Dari PR-E1 ke PR-E2" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 328px; top: 116px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-19" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 43 4" marker-end="url(#dc-arrow-head-filled-19)"></path></svg>
+<svg role="img" aria-label="Dari PR-E2 ke PR-E3, untuk ayam petelur" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 536px; top: 116px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-20" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 43 4" marker-end="url(#dc-arrow-head-filled-20)"></path></svg>
+<svg role="img" aria-label="Dari PR-E3 ke PR-E4" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 744px; top: 116px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-21" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 43 4" marker-end="url(#dc-arrow-head-filled-21)"></path></svg>
+<svg role="img" aria-label="Dari PR-E4 ke persediaan telur" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 952px; top: 116px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-22" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 43 4" marker-end="url(#dc-arrow-head-filled-22)"></path></svg>
+<svg role="img" aria-label="Dari persediaan telur ke R2C" width="8" height="63" sc-camel-view-box="0 0 8 63" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 1056px; top: 144px; width: 8px; height: 63px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-23" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 4 0 L 4 59" marker-end="url(#dc-arrow-head-filled-23)"></path></svg>
+<svg aria-hidden="true" width="8" height="80" sc-camel-view-box="0 0 8 80" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 452px; top: 152px; width: 8px; height: 80px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 80"></path></svg>
+<svg role="img" aria-label="Dari PR-E2 ke PR-E5, untuk panen broiler dan afkir layer" width="127" height="8" sc-camel-view-box="0 0 127 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 456px; top: 228px; width: 127px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-24" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 123 4" marker-end="url(#dc-arrow-head-filled-24)"></path></svg>
+<svg role="img" aria-label="Dari PR-E5 ke R2C" width="255" height="8" sc-camel-view-box="0 0 255 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 744px; top: 228px; width: 255px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-25" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 251 4" marker-end="url(#dc-arrow-head-filled-25)"></path></svg>
+<svg role="img" aria-label="Dari aset tetap ke PR-E6: penyusutan kandang" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 953px; top: 336px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-26" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 47 4 L 4 4" marker-end="url(#dc-arrow-head-filled-26)"></path></svg>
+<svg role="img" aria-label="Biaya tetap PR-E6 dibebankan ke PR-E1" width="8" height="159" sc-camel-view-box="0 0 8 159" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 244px; top: 153px; width: 8px; height: 159px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6 6"><defs><marker id="dc-arrow-head-filled-27" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 4 159 L 4 4" marker-end="url(#dc-arrow-head-filled-27)"></path></svg>
+<svg role="img" aria-label="Biaya tetap PR-E6 dibebankan ke PR-E5" width="8" height="47" sc-camel-view-box="0 0 8 47" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 660px; top: 265px; width: 8px; height: 47px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6 6"><defs><marker id="dc-arrow-head-filled-28" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 4 47 L 4 4" marker-end="url(#dc-arrow-head-filled-28)"></path></svg>
+<div style="position: absolute; width: 120px; height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px; background: #e7ecef; color: #263140; border-radius: 6px; left: 0px; top: 96px"><span><b>P2P</b><br>DOC, pakan, OVK</span></div>
+<div style="position: absolute; width: 120px; height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px; background: #e7ecef; color: #263140; border-radius: 6px; left: 1000px; top: 96px"><span><b>INV</b><br>persediaan telur</span></div>
+<div style="position: absolute; width: 120px; height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px; background: #e7ecef; color: #263140; border-radius: 6px; left: 1000px; top: 208px"><span><b>R2C</b><br>penjualan, kas masuk</span></div>
+<div style="position: absolute; width: 120px; height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px; background: #e7ecef; color: #263140; border-radius: 6px; left: 1000px; top: 316px"><span><b>FA</b><br>kandang, peralatan</span></div>
+<button class="{{nd.E1}}" sc-camel-on-click="{{pk.E1}}" style="position: absolute; left: 168px; top: 88px; width: 160px; height: 64px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px"><span><b>PR-E1</b><br>Chick-in dan pembentukan flok</span></button>
+<button class="{{nd.E2}}" sc-camel-on-click="{{pk.E2}}" style="position: absolute; left: 376px; top: 88px; width: 160px; height: 64px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px"><span><b>PR-E2</b><br>Pemeliharaan harian</span></button>
+<button class="{{nd.E3}}" sc-camel-on-click="{{pk.E3}}" style="position: absolute; left: 584px; top: 88px; width: 160px; height: 64px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px"><span><b>PR-E3</b><br>Produksi telur harian · layer</span></button>
+<button class="{{nd.E4}}" sc-camel-on-click="{{pk.E4}}" style="position: absolute; left: 792px; top: 88px; width: 160px; height: 64px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px"><span><b>PR-E4</b><br>Grading dan gudang telur · layer</span></button>
+<button class="{{nd.E5}}" sc-camel-on-click="{{pk.E5}}" style="position: absolute; left: 584px; top: 200px; width: 160px; height: 64px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px"><span><b>PR-E5</b><br>Panen broiler dan afkir layer</span></button>
+<button class="{{nd.E6}}" sc-camel-on-click="{{pk.E6}}" style="position: absolute; left: 168px; top: 312px; width: 784px; height: 56px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; line-height: 15px"><span><b>PR-E6</b><br>Kandang, kapasitas, dan biaya tetap · upah, listrik, penyusutan dibagi ke flok di E1–E5</span></button>
+<sc-if value="{{showP}}" hint-placeholder-val="{{ true }}">
+<div style="position: absolute; left: 248px; top: 76px; width: 76px; height: 20px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; background: #fff3c2; color: #6b4a00; border: 1px solid #eda100; border-radius: 4px">PRD-06-01</div>
+<div style="position: absolute; left: 456px; top: 76px; width: 76px; height: 20px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; background: #fff3c2; color: #6b4a00; border: 1px solid #eda100; border-radius: 4px">PRD-06-02</div>
+<div style="position: absolute; left: 664px; top: 76px; width: 76px; height: 20px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; background: #fff3c2; color: #6b4a00; border: 1px solid #eda100; border-radius: 4px">PRD-06-04</div>
+<div style="position: absolute; left: 872px; top: 76px; width: 76px; height: 20px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; background: #fff3c2; color: #6b4a00; border: 1px solid #eda100; border-radius: 4px">PRD-06-05</div>
+<div style="position: absolute; left: 872px; top: 300px; width: 76px; height: 20px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; background: #fff3c2; color: #6b4a00; border: 1px solid #eda100; border-radius: 4px">PRD-06-03</div>
+</sc-if>
+<div style="position: absolute; left: 472px; top: 244px; width: 96px; text-align: center; font-size: 12px; line-height: 16px; color: #627084">broiler / afkir</div>
+<div style="position: absolute; left: 256px; top: 272px; width: 152px; text-align: center; font-size: 12px; line-height: 16px; color: #627084">biaya tetap dibebankan</div>
+</div>
+</div>
+<p style="margin: 8px 0 0; font-size: 12px; color: #627084">Klik satu tahap untuk membuka flowchart-nya. Kotak abu adalah siklus lain (P2P, INV, R2C, FA). Panah putus-putus: biaya tetap kandang dibagi ke flok.</p>
+<div style="margin-top: 28px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 700">{{st.id}} {{st.name}}</h2>
+<p style="margin: 6px 0 12px; font-size: 14px; color: #627084">{{st.goal}}</p>
+</div>
+<div style="overflow-x: auto; background: #ffffff; border: 1px solid #dadfe7; border-radius: 8px">
+<sc-if value="{{isS.E1}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; width: 760px; height: 584px">
+<div style="position: absolute; left: 0px; top: 0px; width: 760px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 128px; width: 760px; height: 128px; box-sizing: border-box; background: #f6f9fb; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 256px; width: 760px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 392px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 456px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 520px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 296px; top: 60px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 316px; top: 64px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E1.1 ke PR-E1.2" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 320px; top: 188px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-1" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-1)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 504px; top: 188px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 524px; top: 192px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E1.2 ke PR-E1.3" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 528px; top: 316px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-2" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-2)"></path></svg>
+<div style="position: absolute; left: 12px; top: 12px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Kepala kandang</div>
+<div style="position: absolute; left: 12px; top: 140px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Sistem</div>
+<div style="position: absolute; left: 12px; top: 268px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Kepala farm</div>
+<div style="position: absolute; left: 12px; top: 400px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #627084">Data lahir</div>
+<div style="position: absolute; left: 136px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">ekor diterima, ekor mati tiba, berat DOC</div>
+<div style="position: absolute; left: 344px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">nomor flok, umur 0</div>
+<div style="position: absolute; left: 552px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">kurva standar per umur</div>
+<sc-if value="{{showF}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 464px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0d4f9c">FSLI</div>
+<div style="position: absolute; left: 136px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 344px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Aset biologis, ternak belum menghasilkan</div>
+<div style="position: absolute; left: 552px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+</sc-if>
+<sc-if value="{{showU}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 528px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0f572d">Rumus UE</div>
+<div style="position: absolute; left: 136px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">populasi awal flok</div>
+<div style="position: absolute; left: 344px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">biaya DOC per ekor</div>
+<div style="position: absolute; left: 552px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+</sc-if>
+<div class="{{h.E1_1}}" style="position: absolute; left: 136px; top: 16px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E1.1</b><br>Menghitung DOC per boks, mencatat DOC mati di perjalanan dan kualitasnya.</span></div>
+<div class="{{h.E1_2}}" style="position: absolute; left: 344px; top: 144px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E1.2</b><br>Membuka flok: kandang, tanggal masuk, strain, populasi awal.</span></div>
+<div class="{{h.E1_3}}" style="position: absolute; left: 552px; top: 272px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E1.3</b><br>Menetapkan standar performa strain per minggu umur.</span></div>
+</div>
+</sc-if>
+<sc-if value="{{isS.E2}}" hint-placeholder-val="{{ true }}">
+<div style="position: relative; width: 1384px; height: 712px">
+<div style="position: absolute; left: 0px; top: 0px; width: 1384px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 128px; width: 1384px; height: 128px; box-sizing: border-box; background: #f6f9fb; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 256px; width: 1384px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 384px; width: 1384px; height: 128px; box-sizing: border-box; background: #f6f9fb; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 520px; width: 1384px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 584px; width: 1384px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 648px; width: 1384px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<svg role="img" aria-label="Dari PR-E2.1 ke PR-E2.2" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 296px; top: 60px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-3" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 43 4" marker-end="url(#dc-arrow-head-filled-3)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 504px; top: 60px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 524px; top: 64px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E2.2 ke PR-E2.3" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 528px; top: 188px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-4" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-4)"></path></svg>
+<svg role="img" aria-label="Dari PR-E2.3 ke keputusan" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 712px; top: 188px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-5" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 43 4" marker-end="url(#dc-arrow-head-filled-5)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 920px; top: 188px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 940px; top: 192px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari keputusan ke PR-E2.5, bila menyimpang" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 944px; top: 316px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-6" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-6)"></path></svg>
+<div style="position: absolute; left: 924px; top: 164px; width: 28px; text-align: center; font-size: 12px; line-height: 16px; color: #627084">Ya</div>
+<svg aria-hidden="true" width="128" height="8" sc-camel-view-box="0 0 128 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 1128px; top: 316px; width: 128px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 128 4"></path></svg>
+<svg role="img" aria-label="Dari PR-E2.5 ke PR-E2.6" width="8" height="79" sc-camel-view-box="0 0 8 79" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 1252px; top: 320px; width: 8px; height: 79px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-7" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 4 0 L 4 75" marker-end="url(#dc-arrow-head-filled-7)"></path></svg>
+<svg aria-hidden="true" width="8" height="208" sc-camel-view-box="0 0 8 208" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 836px; top: 240px; width: 8px; height: 208px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 208"></path></svg>
+<svg role="img" aria-label="Dari keputusan ke PR-E2.6, bila tidak menyimpang" width="335" height="8" sc-camel-view-box="0 0 335 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 840px; top: 444px; width: 335px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-8" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 331 4" marker-end="url(#dc-arrow-head-filled-8)"></path></svg>
+<div style="position: absolute; left: 852px; top: 248px; width: 48px; text-align: center; font-size: 12px; line-height: 16px; color: #627084">Tidak</div>
+<div style="position: absolute; left: 12px; top: 12px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Anak kandang</div>
+<div style="position: absolute; left: 12px; top: 140px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Kepala kandang</div>
+<div style="position: absolute; left: 12px; top: 268px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Dokter hewan</div>
+<div style="position: absolute; left: 12px; top: 396px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Sistem</div>
+<div style="position: absolute; left: 12px; top: 528px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #627084">Data lahir</div>
+<div style="position: absolute; left: 136px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">kg pakan per flok</div>
+<div style="position: absolute; left: 344px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">ekor mati, ekor culling</div>
+<div style="position: absolute; left: 552px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">berat, keseragaman, OVK terpakai</div>
+<div style="position: absolute; left: 968px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 1176px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">biaya akumulasi</div>
+<sc-if value="{{showF}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 592px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0d4f9c">FSLI</div>
+<div style="position: absolute; left: 136px; top: 592px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Persediaan pakan → aset biologis</div>
+<div style="position: absolute; left: 344px; top: 592px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 552px; top: 592px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Persediaan OVK → aset biologis</div>
+<div style="position: absolute; left: 968px; top: 592px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 1176px; top: 592px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Aset biologis</div>
+</sc-if>
+<sc-if value="{{showU}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 656px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0f572d">Rumus UE</div>
+<div style="position: absolute; left: 136px; top: 656px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">pakan per ekor per hari</div>
+<div style="position: absolute; left: 344px; top: 656px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">deplesi = (mati + culling) ÷ populasi awal</div>
+<div style="position: absolute; left: 552px; top: 656px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">ADG = Δberat ÷ hari</div>
+<div style="position: absolute; left: 968px; top: 656px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 1176px; top: 656px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">biaya akumulasi per ekor hidup</div>
+</sc-if>
+<div class="{{h.E2_1}}" style="position: absolute; left: 136px; top: 16px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E2.1</b><br>Mencatat sak pakan yang diberikan dan sisanya.</span></div>
+<div class="{{h.E2_2}}" style="position: absolute; left: 344px; top: 16px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E2.2</b><br>Mencatat ekor mati dan diafkir harian beserta sebabnya.</span></div>
+<div class="{{h.E2_3}}" style="position: absolute; left: 552px; top: 144px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E2.3</b><br>Menimbang sampel berat mingguan, mencatat vaksin dan obat.</span></div>
+<div style="position: absolute; left: 752px; top: 136px; width: 176px; height: 112px; box-sizing: border-box; padding: 16px 30px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 11px; line-height: 14px; background: #fde7b0; color: #3d2a00; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%)">Mortalitas atau berat menyimpang dari standar?</div>
+<div class="{{h.E2_5}}" style="position: absolute; left: 968px; top: 272px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E2.5</b><br>Memeriksa flok yang menyimpang dari standar, menetapkan tindakan.</span></div>
+<div class="{{h.E2_6}}" style="position: absolute; left: 1176px; top: 400px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E2.6</b><br>Mengakumulasi biaya flok: DOC, pakan, OVK, upah, overhead kandang.</span></div>
+</div>
+</sc-if>
+<sc-if value="{{isS.E3}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; width: 760px; height: 584px">
+<div style="position: absolute; left: 0px; top: 0px; width: 760px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 128px; width: 760px; height: 128px; box-sizing: border-box; background: #f6f9fb; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 256px; width: 760px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 392px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 456px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 520px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 296px; top: 60px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 316px; top: 64px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E3.1 ke PR-E3.2" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 320px; top: 188px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-9" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-9)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 504px; top: 188px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 524px; top: 192px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E3.2 ke PR-E3.3" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 528px; top: 316px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-10" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-10)"></path></svg>
+<div style="position: absolute; left: 12px; top: 12px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Anak kandang</div>
+<div style="position: absolute; left: 12px; top: 140px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Sistem</div>
+<div style="position: absolute; left: 12px; top: 268px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Kepala farm</div>
+<div style="position: absolute; left: 12px; top: 400px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #627084">Data lahir</div>
+<div style="position: absolute; left: 136px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">butir, kg, butir retak</div>
+<div style="position: absolute; left: 344px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">selisih HDP (butir)</div>
+<div style="position: absolute; left: 552px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<sc-if value="{{showF}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 464px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0d4f9c">FSLI</div>
+<div style="position: absolute; left: 136px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 344px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 552px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+</sc-if>
+<sc-if value="{{showU}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 528px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0f572d">Rumus UE</div>
+<div style="position: absolute; left: 136px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">HDP = butir ÷ populasi hidup</div>
+<div style="position: absolute; left: 344px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 552px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">FCR telur = kg pakan ÷ kg telur</div>
+</sc-if>
+<div class="{{h.E3_1}}" style="position: absolute; left: 136px; top: 16px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E3.1</b><br>Menghitung butir dan menimbang kg telur per flok, memisahkan yang retak.</span></div>
+<div class="{{h.E3_2}}" style="position: absolute; left: 344px; top: 144px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E3.2</b><br>Membandingkan HDP dan berat telur dengan standar strain.</span></div>
+<div class="{{h.E3_3}}" style="position: absolute; left: 552px; top: 272px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E3.3</b><br>Meninjau flok di bawah standar, memutuskan tindakan atau afkir dini.</span></div>
+</div>
+</sc-if>
+<sc-if value="{{isS.E4}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; width: 760px; height: 584px">
+<div style="position: absolute; left: 0px; top: 0px; width: 760px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 128px; width: 760px; height: 128px; box-sizing: border-box; background: #f6f9fb; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 256px; width: 760px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 392px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 456px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 520px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 296px; top: 60px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 316px; top: 64px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E4.1 ke PR-E4.2" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 320px; top: 188px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-11" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-11)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 504px; top: 188px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 524px; top: 192px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E4.2 ke PR-E4.3" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 528px; top: 316px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-12" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-12)"></path></svg>
+<div style="position: absolute; left: 12px; top: 12px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Petugas grading</div>
+<div style="position: absolute; left: 12px; top: 140px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Sistem</div>
+<div style="position: absolute; left: 12px; top: 268px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Staf gudang telur</div>
+<div style="position: absolute; left: 12px; top: 400px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #627084">Data lahir</div>
+<div style="position: absolute; left: 136px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">kg per grade, kg retak</div>
+<div style="position: absolute; left: 344px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 552px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">kg stok, kg susut</div>
+<sc-if value="{{showF}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 464px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0d4f9c">FSLI</div>
+<div style="position: absolute; left: 136px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 344px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Persediaan telur; aset biologis</div>
+<div style="position: absolute; left: 552px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Beban pokok, susut persediaan</div>
+</sc-if>
+<sc-if value="{{showU}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 528px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0f572d">Rumus UE</div>
+<div style="position: absolute; left: 136px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">bauran grade %</div>
+<div style="position: absolute; left: 344px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">biaya per kg telur</div>
+<div style="position: absolute; left: 552px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">umur stok telur</div>
+</sc-if>
+<div class="{{h.E4_1}}" style="position: absolute; left: 136px; top: 16px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E4.1</b><br>Menyortir per grade berat dan kondisi; telur retak dijual murah.</span></div>
+<div class="{{h.E4_2}}" style="position: absolute; left: 344px; top: 144px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E4.2</b><br>Membebankan biaya flok periode ke telur (amortisasi aset biologis).</span></div>
+<div class="{{h.E4_3}}" style="position: absolute; left: 552px; top: 272px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E4.3</b><br>Menghitung fisik harian dan mencatat susut (pecah, busuk).</span></div>
+</div>
+</sc-if>
+<sc-if value="{{isS.E5}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; width: 968px; height: 584px">
+<div style="position: absolute; left: 0px; top: 0px; width: 968px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 128px; width: 968px; height: 128px; box-sizing: border-box; background: #f6f9fb; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 256px; width: 968px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 392px; width: 968px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 456px; width: 968px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 520px; width: 968px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 296px; top: 60px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 316px; top: 64px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E5.1 ke PR-E5.2" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 320px; top: 188px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-13" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-13)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 504px; top: 188px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 524px; top: 192px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E5.2 ke PR-E5.4" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 528px; top: 316px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-14" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-14)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 712px; top: 316px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 732px; top: 192px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 128 L 4 0"></path></svg>
+<svg role="img" aria-label="Dari PR-E5.4 ke PR-E5.5" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 736px; top: 188px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-15" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-15)"></path></svg>
+<div style="position: absolute; left: 12px; top: 12px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Petugas timbang</div>
+<div style="position: absolute; left: 12px; top: 140px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Sistem</div>
+<div style="position: absolute; left: 12px; top: 268px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Admin kemitraan</div>
+<div style="position: absolute; left: 12px; top: 400px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #627084">Data lahir</div>
+<div style="position: absolute; left: 136px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">ekor panen, kg hidup</div>
+<div style="position: absolute; left: 344px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">FCR, IP</div>
+<div style="position: absolute; left: 552px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 760px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<sc-if value="{{showF}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 464px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0d4f9c">FSLI</div>
+<div style="position: absolute; left: 136px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 344px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 552px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Beban pokok, biaya kemitraan</div>
+<div style="position: absolute; left: 760px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Aset biologis → beban pokok</div>
+</sc-if>
+<sc-if value="{{showU}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 528px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0f572d">Rumus UE</div>
+<div style="position: absolute; left: 136px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">berat panen rata-rata</div>
+<div style="position: absolute; left: 344px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">IP = (1 − deplesi) × berat ÷ (FCR × umur) × 10,000</div>
+<div style="position: absolute; left: 552px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">biaya plasma per kg</div>
+<div style="position: absolute; left: 760px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">nilai afkir per ekor</div>
+</sc-if>
+<div class="{{h.E5_1}}" style="position: absolute; left: 136px; top: 16px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E5.1</b><br>Menimbang ayam per keranjang dan menghitung ekor.</span></div>
+<div class="{{h.E5_2}}" style="position: absolute; left: 344px; top: 144px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E5.2</b><br>Menghitung FCR, deplesi, umur panen, dan indeks performa.</span></div>
+<div class="{{h.E5_4}}" style="position: absolute; left: 552px; top: 272px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E5.4</b><br>Menghitung bagi hasil peternak plasma menurut kontrak.</span></div>
+<div class="{{h.E5_5}}" style="position: absolute; left: 760px; top: 144px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E5.5</b><br>Menutup flok: biaya akumulasi dipindah ke persediaan atau beban pokok.</span></div>
+</div>
+</sc-if>
+<sc-if value="{{isS.E6}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; width: 760px; height: 584px">
+<div style="position: absolute; left: 0px; top: 0px; width: 760px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 128px; width: 760px; height: 128px; box-sizing: border-box; background: #f6f9fb; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 256px; width: 760px; height: 128px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #dadfe7"></div>
+<div style="position: absolute; left: 0px; top: 392px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 456px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<div style="position: absolute; left: 0px; top: 520px; width: 760px; height: 64px; box-sizing: border-box; background: #fafafa; border-bottom: 1px solid #e7ecef"></div>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 296px; top: 60px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 316px; top: 64px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E6.1 ke PR-E6.2" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 320px; top: 188px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-16" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-16)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 504px; top: 188px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="128" sc-camel-view-box="0 0 8 128" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 524px; top: 192px; width: 8px; height: 128px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 128"></path></svg>
+<svg role="img" aria-label="Dari PR-E6.2 ke PR-E6.3" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 528px; top: 316px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-17" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-17)"></path></svg>
+<div style="position: absolute; left: 12px; top: 12px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Kepala farm</div>
+<div style="position: absolute; left: 12px; top: 140px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Staf HR</div>
+<div style="position: absolute; left: 12px; top: 268px; width: 112px; font-size: 12px; font-weight: 600; line-height: 16px; color: #263140">Sistem</div>
+<div style="position: absolute; left: 12px; top: 400px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #627084">Data lahir</div>
+<div style="position: absolute; left: 136px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">kapasitas, hari kosong</div>
+<div style="position: absolute; left: 344px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 552px; top: 400px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<sc-if value="{{showF}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 464px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0d4f9c">FSLI</div>
+<div style="position: absolute; left: 136px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">—</div>
+<div style="position: absolute; left: 344px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Aset biologis (upah dikapitalisasi)</div>
+<div style="position: absolute; left: 552px; top: 464px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">Beban pokok, overhead peternakan</div>
+</sc-if>
+<sc-if value="{{showU}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 12px; top: 528px; width: 112px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #0f572d">Rumus UE</div>
+<div style="position: absolute; left: 136px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">utilisasi = ekor-hari terisi ÷ kapasitas</div>
+<div style="position: absolute; left: 344px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">upah per ekor-hari</div>
+<div style="position: absolute; left: 552px; top: 528px; width: 160px; height: 48px; overflow: hidden; font-size: 12px; line-height: 15px; color: #263140">overhead per ekor-hari</div>
+</sc-if>
+<div class="{{h.E6_1}}" style="position: absolute; left: 136px; top: 16px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E6.1</b><br>Mencatat kapasitas ekor per kandang dan hari kosong.</span></div>
+<div class="{{h.E6_2}}" style="position: absolute; left: 344px; top: 144px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E6.2</b><br>Merekap upah anak kandang per kandang.</span></div>
+<div class="{{h.E6_3}}" style="position: absolute; left: 552px; top: 272px; width: 160px; height: 96px; box-sizing: border-box; padding: 8px 10px; display: flex; align-items: center; font-size: 12px; line-height: 15px"><span><b>PR-E6.3</b><br>Membagi listrik, penyusutan kandang, dan peralatan per ekor-hari.</span></div>
+</div>
+</sc-if>
+</div>
+<sc-if value="{{showP}}" hint-placeholder-val="{{ true }}">
+<div style="margin-top: 16px; padding: 14px 16px; border: 1px solid #eda100; background: #fff8e6; border-radius: 8px; font-size: 13px; line-height: 1.55"><b>Pasangan tersembunyi di tahap ini.</b> {{st.pair}}</div>
+</sc-if>
+<sc-if value="{{showU}}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px"><span style="color: #627084">Driver business plan yang lahir di tahap ini:</span>
+<sc-for list="{{st.feeds}}" as="f" hint-placeholder-count="2"><button class="pill" sc-camel-on-click="{{f.go}}">{{f.label}} → Business plan</button></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{showU}}" hint-placeholder-val="{{ false }}">
+<section style="margin-top: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px"><h2 style="margin: 0; font-size: 18px; font-weight: 700">Pohon driver</h2><span style="font-size: 12px; color: #627084">Kotak kuning lahir di tahap yang sedang dibuka. Klik daun untuk membuka sel-nya di Business plan.</span></div>
+<div style="margin-top: 12px; overflow-x: auto; background: #ffffff; border: 1px solid #dadfe7; border-radius: 8px; padding: 16px">
+<div style="position: relative; width: 1080px; height: 944px">
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 232px; top: 468px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="600" sc-camel-view-box="0 0 8 600" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 252px; top: 52px; width: 8px; height: 600px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 600"></path></svg>
+<svg role="img" aria-label="Margin per kg diturunkan dari Harga rata-rata per kg" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 256px; top: 48px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-41" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-41)"></path></svg>
+<svg role="img" aria-label="Margin per kg diturunkan dari Kg per ekor" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 256px; top: 228px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-42" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-42)"></path></svg>
+<svg role="img" aria-label="Margin per kg diturunkan dari Biaya per kg" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 256px; top: 648px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-43" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-43)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 512px; top: 228px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="120" sc-camel-view-box="0 0 8 120" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 532px; top: 172px; width: 8px; height: 120px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 120"></path></svg>
+<svg role="img" aria-label="Kg per ekor diturunkan dari HDP" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 536px; top: 168px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-44" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-44)"></path></svg>
+<svg role="img" aria-label="Kg per ekor diturunkan dari Deplesi" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 536px; top: 288px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-45" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-45)"></path></svg>
+<svg aria-hidden="true" width="24" height="8" sc-camel-view-box="0 0 24 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 512px; top: 648px; width: 24px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 4 L 24 4"></path></svg>
+<svg aria-hidden="true" width="8" height="480" sc-camel-view-box="0 0 8 480" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 532px; top: 412px; width: 8px; height: 480px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M 4 0 L 4 480"></path></svg>
+<svg role="img" aria-label="Biaya per kg diturunkan dari Pakan per kg" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 536px; top: 408px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-46" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-46)"></path></svg>
+<svg role="img" aria-label="Biaya per kg diturunkan dari DOC atau pullet per kg" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 536px; top: 528px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-47" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-47)"></path></svg>
+<svg role="img" aria-label="Biaya per kg diturunkan dari OVK per kg" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 536px; top: 648px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-48" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-48)"></path></svg>
+<svg role="img" aria-label="Biaya per kg diturunkan dari Upah dan overhead per kg" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 536px; top: 768px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-49" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-49)"></path></svg>
+<svg role="img" aria-label="Biaya per kg diturunkan dari Nilai afkir (layer)" width="23" height="8" sc-camel-view-box="0 0 23 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 536px; top: 888px; width: 23px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-50" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#dc-arrow-head-filled-50)"></path></svg>
+<svg role="img" aria-label="Pakan per kg diturunkan dari FCR" width="47" height="8" sc-camel-view-box="0 0 47 8" sc-camel-preserve-aspect-ratio="none" style="position: absolute; left: 792px; top: 408px; width: 47px; height: 8px; overflow: visible; fill: none; stroke: #627084; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-51" orient="auto" sc-camel-marker-width="5" sc-camel-marker-height="5" sc-camel-ref-x="2" sc-camel-ref-y="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#627084" stroke="none" style="stroke: none; fill: #627084; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 43 4" marker-end="url(#dc-arrow-head-filled-51)"></path></svg>
+<button class="{{tn.root}}" sc-camel-on-click="{{tg.root}}" style="position: absolute; left: 0px; top: 436px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>Margin per kg</b><br>harga − biaya per kg  [Rp/kg]<br><span style="color: #627084">FSLI: laba kotor</span></span></button>
+<button class="{{tn.price}}" sc-camel-on-click="{{tg.price}}" style="position: absolute; left: 280px; top: 16px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>Harga rata-rata per kg</b><br>Σ harga grade × porsi grade  [Rp/kg]<br><span style="color: #627084">Langkah: E4.1, R2C</span></span></button>
+<button class="{{tn.kg}}" sc-camel-on-click="{{tg.kg}}" style="position: absolute; left: 280px; top: 196px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>Kg per ekor</b><br>HDP × berat telur × hari (layer)  [kg/ekor]<br><span style="color: #627084">Langkah: E3.1, E5.1</span></span></button>
+<button class="{{tn.hdp}}" sc-camel-on-click="{{tg.hdp}}" style="position: absolute; left: 560px; top: 136px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>HDP</b><br>butir ÷ populasi hidup  [%]<br><span style="color: #627084">Langkah: E3.1</span></span></button>
+<button class="{{tn.depl}}" sc-camel-on-click="{{tg.depl}}" style="position: absolute; left: 560px; top: 256px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>Deplesi</b><br>(mati + culling) ÷ populasi awal  [%]<br><span style="color: #627084">Langkah: E2.2</span></span></button>
+<button class="{{tn.cost}}" sc-camel-on-click="{{tg.cost}}" style="position: absolute; left: 280px; top: 616px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>Biaya per kg</b><br>biaya flok ÷ kg dihasilkan  [Rp/kg]<br><span style="color: #627084">FSLI: beban pokok penjualan</span></span></button>
+<button class="{{tn.feed}}" sc-camel-on-click="{{tg.feed}}" style="position: absolute; left: 560px; top: 376px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>Pakan per kg</b><br>FCR × harga pakan  [Rp/kg]<br><span style="color: #627084">Langkah: E2.1, E5.2</span></span></button>
+<button class="{{tn.fcr}}" sc-camel-on-click="{{tg.fcr}}" style="position: absolute; left: 840px; top: 376px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>FCR</b><br>kg pakan ÷ kg telur atau kg hidup  [x]<br><span style="color: #627084">Langkah: E3.3, E5.2</span></span></button>
+<button class="{{tn.doc}}" sc-camel-on-click="{{tg.doc}}" style="position: absolute; left: 560px; top: 496px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>DOC atau pullet per kg</b><br>amortisasi pullet per kg telur  [Rp/kg]<br><span style="color: #627084">Langkah: E1.2, E4.2</span></span></button>
+<button class="{{tn.ovk}}" sc-camel-on-click="{{tg.ovk}}" style="position: absolute; left: 560px; top: 616px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>OVK per kg</b><br>OVK ÷ kg  [Rp/kg]<br><span style="color: #627084">Langkah: E2.3</span></span></button>
+<button class="{{tn.upah}}" sc-camel-on-click="{{tg.upah}}" style="position: absolute; left: 560px; top: 736px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>Upah dan overhead per kg</b><br>per ekor-hari × hari ÷ kg  [Rp/kg]<br><span style="color: #627084">Langkah: E6.2, E6.3</span></span></button>
+<button class="{{tn.afk}}" sc-camel-on-click="{{tg.afk}}" style="position: absolute; left: 560px; top: 856px; width: 232px; height: 72px; box-sizing: border-box; padding: 6px 10px; display: flex; align-items: center; text-align: left; font-size: 12px; line-height: 15px"><span><b>Nilai afkir (layer)</b><br>harga afkir per ekor ÷ kg telur seumur flok  [Rp/kg]<br><span style="color: #627084">Langkah: E5.5</span></span></button>
+</div>
+</div>
+<p style="margin: 8px 0 0; font-size: 12px; line-height: 1.5; color: #627084">Untuk layer, tuas terbesar biasanya HDP pada puncak produksi dan FCR telur; untuk broiler, FCR dan deplesi (terangkum di indeks performa).</p>
+</section>
+</sc-if>
+<sc-if value="{{showF}}" hint-placeholder-val="{{ false }}">
+<section style="margin-top: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px"><h2 style="margin: 0; font-size: 18px; font-weight: 700">Peta FSLI</h2><span style="font-size: 12px; color: #627084">Baris kuning dibentuk oleh tahap yang sedang dibuka. Klik langkah untuk membukanya.</span></div>
+<div style="margin-top: 12px; overflow-x: auto; border: 1px solid #dadfe7; border-radius: 8px">
+<div style="min-width: 860px">
+<div class="fr hd"><div>Pos laporan keuangan</div><div>LK</div><div>Langkah sumber</div><div>Driver / rumus</div><div>Variabel modul UE</div></div>
+<sc-for list="{{fs}}" as="r" hint-placeholder-count="7">
+<div class="{{r.cls}}"><div style="font-weight: 600">{{r.f}}</div><div>{{r.lk}}</div><div style="display: flex; flex-wrap: wrap; gap: 4px"><sc-for list="{{r.steps}}" as="x" hint-placeholder-count="2"><button class="{{x.cls}}" sc-camel-on-click="{{x.go}}">{{x.t}}</button></sc-for></div><div>{{r.d}}</div><div style="font-family: ui-monospace, monospace; font-size: 12px">{{r.v}}</div></div>
+</sc-for>
+</div>
+</div>
+<h3 style="margin: 20px 0 8px; font-size: 15px; font-weight: 700">Rekonsiliasi model UE ke laporan keuangan</h3>
+<div style="overflow-x: auto; border: 1px solid #dadfe7; border-radius: 8px">
+<div style="min-width: 760px">
+<div class="cr hd"><div>Cek</div><div>Hitungan dari driver</div><div>Dilaporkan</div><div>Kapan</div></div>
+<div class="cr"><div style="font-weight: 600">Keseimbangan populasi flok</div><div>populasi awal − mati − culling − panen/afkir</div><div>populasi hidup tercatat</div><div>harian</div></div>
+<div class="cr"><div style="font-weight: 600">Keseimbangan pakan</div><div>pakan keluar gudang</div><div>Σ pakan per flok</div><div>mingguan</div></div>
+<div class="cr"><div style="font-weight: 600">Biaya flok terbagi habis</div><div>Σ biaya akumulasi flok</div><div>telur + ayam panen + nilai afkir + saldo aset biologis</div><div>saat flok ditutup</div></div>
+</div>
+</div>
+</section>
+</sc-if>
+</sc-if>
+
+<sc-if value="{{isBudget}}" hint-placeholder-val="{{ false }}">
+<div class="kp" aria-live="polite">
+<div><div class="kl">Pendapatan 2031E</div><div class="kv">{{kpi.rev}}</div><div class="ks">{{kpi.revS}}</div></div>
+<div><div class="kl">Laba bersih 2031E</div><div class="kv">{{kpi.np}}</div><div class="ks">{{kpi.npS}}</div></div>
+<div><div class="kl">Margin EBITDA 2031E</div><div class="kv">{{kpi.emg}}</div><div class="ks">{{kpi.emgS}}</div></div>
+<div><div class="kl">Nilai usaha (DCF)</div><div class="kv">{{kpi.ev}}</div><div class="ks">{{kpi.evS}}</div></div>
+<div><div class="kl">DSCR terendah</div><div class="kv">{{kpi.dscr}}</div><div class="ks">{{kpi.dscrS}}</div></div>
+<div><div class="kl">Total capex 2027–2031</div><div class="kv">{{kpi.capex}}</div><div class="ks">{{kpi.capexS}}</div></div>
+</div>
+<section class="{{modelCls}}" aria-label="Business plan workbook">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: 16px 0 12px">
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 13px; color: #56617a">
+<span style="display: inline-flex; align-items: center; gap: 6px"><span class="chipk">9,841.0</span>rumus</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><span class="chipk asm">88.0</span>asumsi, ketik untuk ubah</span>
+</div>
+<div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap">
+<span style="font-size: 13px; color: #56617a" role="status">{{msg}}</span>
+<button class="btnw" sc-camel-on-click="{{reset}}">Reset asumsi</button>
+<button class="btnw" sc-camel-on-click="{{toggleFs}}" aria-pressed="{{fsPressed}}">{{fsTxt}}</button>
+<a href="#" class="btnw pri">Download .xlsx</a>
+</div>
+</div>
+<div style="display: flex; align-items: flex-end; gap: 4px 12px; flex-wrap: wrap">
+<div role="tablist" aria-label="Sheet" style="display: flex; gap: 4px; align-items: flex-end">
+<sc-for list="{{sheets}}" as="sh" hint-placeholder-count="4"><button role="tab" class="{{sh.cls}}" aria-selected="{{sh.sel}}" sc-camel-on-click="{{sh.pick}}">{{sh.label}}</button></sc-for>
+</div>
+<div style="flex: 1 1 320px; font-size: 12.5px; color: #56617a; padding: 0 2px 8px; min-width: 0">{{sheetNote}}</div>
+</div>
+<div style="border: 1px solid #e1e5ec; border-bottom: 0; border-radius: 0 10px 0 0; background: #fff; font-size: 13px">
+<div style="display: flex; align-items: stretch; min-height: 32px">
+<span style="flex: 0 0 72px; display: flex; align-items: center; padding: 0 10px; font-weight: 600; border-right: 1px solid #e1e5ec">{{fb.addr}}</span>
+<span aria-hidden="true" style="display: flex; align-items: center; padding: 0 10px; color: #7d879b; font-style: italic; border-right: 1px solid #e1e5ec">fx</span>
+<span style="flex: 1; display: flex; align-items: center; padding: 4px 10px; overflow-wrap: anywhere; font-variant-numeric: tabular-nums">{{fb.fval}}</span>
+</div>
+<div style="border-top: 1px solid #e1e5ec; padding: 5px 10px 6px; font-size: 12.5px; color: #56617a; min-height: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px">
+<b style="color: #16213a">{{fb.kind}}</b><span>{{fb.meta}}</span>
+<sc-for list="{{fb.jumps}}" as="j" hint-placeholder-count="0"><button class="jump" sc-camel-on-click="{{j.go}}">{{j.t}}</button></sc-for>
+<sc-if value="{{fb.hasLink}}" hint-placeholder-val="{{ false }}"><button class="lnk" sc-camel-on-click="{{fb.go}}">{{fb.link}}</button></sc-if>
+</div>
+</div>
+<div class="gw" tabindex="0" sc-camel-on-key-down="{{onKey}}" aria-label="Sheet model. Pakai tombol panah untuk pindah, ketik untuk mengubah sel hijau.">
+<div class="gx top"><div class="rn"></div><div class="la" style="text-align: center">A</div><div class="un" style="text-align: center">B</div><div>C</div><div>D</div><div>E</div><div>F</div><div class="fy">G</div><div class="nr">H</div><div>I</div><div>J</div><div>K</div></div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="30">
+<div class="{{r.cls}}">
+<sc-for list="{{r.cells}}" as="c" hint-placeholder-count="12">
+<sc-if value="{{c.plain}}" hint-placeholder-val="{{ true }}"><button class="{{c.cls}}" sc-camel-on-click="{{c.pick}}" sc-camel-on-double-click="{{c.dbl}}">{{c.txt}}</button></sc-if>
+<sc-if value="{{c.editing}}" hint-placeholder-val="{{ false }}"><input class="cellin" type="text" sc-camel-input-mode="decimal" aria-label="Ubah sel" value="{{editTxt}}" sc-camel-on-change="{{onEditChange}}" sc-camel-on-key-down="{{onEditKey}}" sc-camel-on-blur="{{onEditBlur}}" sc-camel-auto-focus="{{ true }}"></sc-if>
+</sc-for>
+</div>
+</sc-for>
+</div>
+<p style="font-size: 13px; color: #56617a; margin: 8px 0 0; max-width: 96ch">Klik sel untuk melihat rumus atau dasarnya. Sel yang dipakai rumus di sheet yang sama diberi garis putus-putus; rujukan ke sheet lain muncul sebagai tombol. Sel hijau ada di sheet Assumptions: ketik angka baru, Enter untuk simpan, Esc untuk batal. Garis navy menandai awal rencana jangka panjang (2028E).</p>
+</section>
+</sc-if>
+
+<sc-if value="{{isKontribusi}}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<div style="display: flex; gap: 6px; flex-wrap: wrap">
+<sc-for list="{{views}}" as="v" hint-placeholder-count="3"><button class="{{v.cls}}" sc-camel-on-click="{{v.pick}}">{{v.label}}</button></sc-for>
+</div>
+<span style="font-size: 12px; color: #627084">Rp juta per bulan, rekaan · butiran unggas mengikuti Flowchart Factory: per kandang</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 16px; align-items: flex-start">
+<div style="flex: 999 1 620px; min-width: 0; overflow-x: auto; border: 1px solid #dadfe7; border-radius: 8px">
+<sc-if value="{{kv.produk}}" hint-placeholder-val="{{ true }}">
+<sc-raw-table class="t"><sc-raw-thead><sc-raw-tr><sc-raw-th>Produk</sc-raw-th><sc-raw-th>Pendapatan</sc-raw-th><sc-raw-th>Biaya dibebankan</sc-raw-th><sc-raw-th>Kontribusi</sc-raw-th><sc-raw-th>% pendapatan</sc-raw-th></sc-raw-tr></sc-raw-thead><sc-raw-tbody>
+<sc-raw-tr><sc-raw-td>Telur grade A</sc-raw-td><sc-raw-td>4,280.0</sc-raw-td><sc-raw-td>3,560.0</sc-raw-td><sc-raw-td>720.0</sc-raw-td><sc-raw-td>16.8%</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>Telur grade B dan retak<br><button class="lnk" style="font-size: 12px; font-weight: 500" sc-camel-on-click="{{go.E4}}">Retak dan susut kandang ke gudang · PRD-06-05 → E4</button></sc-raw-td><sc-raw-td>820.0</sc-raw-td><sc-raw-td>905.0</sc-raw-td><sc-raw-td class="neg">(85.0)</sc-raw-td><sc-raw-td class="neg">(10.4%)</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>Ayam afkir<br><button class="lnk" style="font-size: 12px; font-weight: 500" sc-camel-on-click="{{go.E3}}">Flok dipelihara melewati HDP ekonomis · PRD-06-04 → E3</button></sc-raw-td><sc-raw-td>352.5</sc-raw-td><sc-raw-td>384.6</sc-raw-td><sc-raw-td class="neg">(32.1)</sc-raw-td><sc-raw-td class="neg">(9.1%)</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>Kotoran ayam (by-product)</sc-raw-td><sc-raw-td>35.0</sc-raw-td><sc-raw-td>20.0</sc-raw-td><sc-raw-td>15.0</sc-raw-td><sc-raw-td>42.9%</sc-raw-td></sc-raw-tr>
+<sc-raw-tr class="tot"><sc-raw-td>Jumlah</sc-raw-td><sc-raw-td>5,487.5</sc-raw-td><sc-raw-td>4,869.6</sc-raw-td><sc-raw-td>617.9</sc-raw-td><sc-raw-td>11.3%</sc-raw-td></sc-raw-tr>
+</sc-raw-tbody></sc-raw-table>
+</sc-if>
+<sc-if value="{{kv.kandang}}" hint-placeholder-val="{{ false }}">
+<sc-raw-table class="t"><sc-raw-thead><sc-raw-tr><sc-raw-th>Kandang</sc-raw-th><sc-raw-th>Kg hasil</sc-raw-th><sc-raw-th>FCR</sc-raw-th><sc-raw-th>Pendapatan</sc-raw-th><sc-raw-th>Pakan</sc-raw-th><sc-raw-th>DOC, OVK, upah</sc-raw-th><sc-raw-th>Deplesi lebih</sc-raw-th><sc-raw-th>Susut telur</sc-raw-th><sc-raw-th>Kontribusi</sc-raw-th></sc-raw-tr></sc-raw-thead><sc-raw-tbody>
+<sc-raw-tr><sc-raw-td>A · closed house blok 1</sc-raw-td><sc-raw-td>48,000</sc-raw-td><sc-raw-td>2.10</sc-raw-td><sc-raw-td>1,272.0</sc-raw-td><sc-raw-td>826.6</sc-raw-td><sc-raw-td>225.0</sc-raw-td><sc-raw-td>8.0</sc-raw-td><sc-raw-td>4.0</sc-raw-td><sc-raw-td>208.4</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>B · closed house blok 2</sc-raw-td><sc-raw-td>45,000</sc-raw-td><sc-raw-td>2.15</sc-raw-td><sc-raw-td>1,192.5</sc-raw-td><sc-raw-td>793.4</sc-raw-td><sc-raw-td>215.0</sc-raw-td><sc-raw-td>9.0</sc-raw-td><sc-raw-td>5.0</sc-raw-td><sc-raw-td>170.2</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>C · open house<br><button class="lnk" style="font-size: 12px; font-weight: 500" sc-camel-on-click="{{go.E2}}">FCR 2.65 vs standar 2.15 · PRD-06-02 → E2</button></sc-raw-td><sc-raw-td>29,000</sc-raw-td><sc-raw-td>2.65</sc-raw-td><sc-raw-td>730.8</sc-raw-td><sc-raw-td>630.2</sc-raw-td><sc-raw-td>178.0</sc-raw-td><sc-raw-td>34.0</sc-raw-td><sc-raw-td>18.0</sc-raw-td><sc-raw-td class="neg">(129.4)</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>D · closed house blok 3</sc-raw-td><sc-raw-td>42,000</sc-raw-td><sc-raw-td>2.12</sc-raw-td><sc-raw-td>1,113.0</sc-raw-td><sc-raw-td>729.8</sc-raw-td><sc-raw-td>205.0</sc-raw-td><sc-raw-td>7.0</sc-raw-td><sc-raw-td>4.0</sc-raw-td><sc-raw-td>167.2</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>E · flok muda produktif</sc-raw-td><sc-raw-td>44,000</sc-raw-td><sc-raw-td>2.10</sc-raw-td><sc-raw-td>1,179.2</sc-raw-td><sc-raw-td>757.7</sc-raw-td><sc-raw-td>210.0</sc-raw-td><sc-raw-td>6.0</sc-raw-td><sc-raw-td>4.0</sc-raw-td><sc-raw-td>201.5</sc-raw-td></sc-raw-tr>
+<sc-raw-tr class="tot"><sc-raw-td>Jumlah</sc-raw-td><sc-raw-td>208,000</sc-raw-td><sc-raw-td></sc-raw-td><sc-raw-td>5,487.5</sc-raw-td><sc-raw-td>3,737.6</sc-raw-td><sc-raw-td>1,033.0</sc-raw-td><sc-raw-td>64.0</sc-raw-td><sc-raw-td>35.0</sc-raw-td><sc-raw-td>617.9</sc-raw-td></sc-raw-tr>
+</sc-raw-tbody></sc-raw-table>
+<div style="padding: 16px; border-top: 1px solid #dadfe7; background: #fff">
+<div style="font-size: 13px; font-weight: 700; margin-bottom: 10px">Kandang C: dari pendapatan ke kontribusi</div>
+<div style="display: grid; grid-template-columns: 170px minmax(0,1fr) 70px; gap: 6px 10px; align-items: center; font-size: 12px; font-variant-numeric: tabular-nums">
+<span>Pendapatan panen</span><div style="height: 14px; width: 100%; background: #0070c0; border-radius: 2px"></div><span style="text-align: right">730.8</span>
+<span>Pakan aktual</span><div style="height: 14px; width: 86%; background: #aa5218; border-radius: 2px"></div><span style="text-align: right">(630.2)</span>
+<span>DOC, OVK, upah</span><div style="height: 14px; width: 24%; background: #aa5218; border-radius: 2px"></div><span style="text-align: right">(178.0)</span>
+<span>Deplesi lebih</span><div style="height: 14px; width: 5%; background: #aa5218; border-radius: 2px"></div><span style="text-align: right">(34.0)</span>
+<span>Susut panen ke gudang</span><div style="height: 14px; width: 3%; background: #aa5218; border-radius: 2px"></div><span style="text-align: right">(18.0)</span>
+<span style="font-weight: 700">Kontribusi</span><div style="height: 14px; width: 18%; background: repeating-linear-gradient(45deg,#cf3030 0 4px,#f6caca 4px 8px); border-radius: 2px"></div><span style="text-align: right; font-weight: 700" class="neg">(129.4)</span>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{kv.matriks}}" hint-placeholder-val="{{ false }}">
+<sc-raw-table class="t"><sc-raw-thead><sc-raw-tr><sc-raw-th>Produk × kandang</sc-raw-th><sc-raw-th>A</sc-raw-th><sc-raw-th>B</sc-raw-th><sc-raw-th>C</sc-raw-th><sc-raw-th>D</sc-raw-th><sc-raw-th>E</sc-raw-th><sc-raw-th>Jumlah</sc-raw-th></sc-raw-tr></sc-raw-thead><sc-raw-tbody>
+<sc-raw-tr><sc-raw-td>Telur grade A</sc-raw-td><sc-raw-td>221.4</sc-raw-td><sc-raw-td>187.2</sc-raw-td><sc-raw-td class="neg">(87.3)</sc-raw-td><sc-raw-td>182.2</sc-raw-td><sc-raw-td>216.5</sc-raw-td><sc-raw-td>720.0</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>Telur grade B dan retak</sc-raw-td><sc-raw-td class="neg">(12.0)</sc-raw-td><sc-raw-td class="neg">(15.0)</sc-raw-td><sc-raw-td class="neg">(33.0)</sc-raw-td><sc-raw-td class="neg">(12.0)</sc-raw-td><sc-raw-td class="neg">(13.0)</sc-raw-td><sc-raw-td class="neg">(85.0)</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>Ayam afkir</sc-raw-td><sc-raw-td class="neg">(4.0)</sc-raw-td><sc-raw-td class="neg">(5.0)</sc-raw-td><sc-raw-td class="neg">(12.1)</sc-raw-td><sc-raw-td class="neg">(6.0)</sc-raw-td><sc-raw-td class="neg">(5.0)</sc-raw-td><sc-raw-td class="neg">(32.1)</sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>Kotoran ayam</sc-raw-td><sc-raw-td>3.0</sc-raw-td><sc-raw-td>3.0</sc-raw-td><sc-raw-td>3.0</sc-raw-td><sc-raw-td>3.0</sc-raw-td><sc-raw-td>3.0</sc-raw-td><sc-raw-td>15.0</sc-raw-td></sc-raw-tr>
+<sc-raw-tr class="tot"><sc-raw-td>Jumlah</sc-raw-td><sc-raw-td>208.4</sc-raw-td><sc-raw-td>170.2</sc-raw-td><sc-raw-td class="neg">(129.4)</sc-raw-td><sc-raw-td>167.2</sc-raw-td><sc-raw-td>201.5</sc-raw-td><sc-raw-td>617.9</sc-raw-td></sc-raw-tr>
+</sc-raw-tbody></sc-raw-table>
+<p style="margin: 0; padding: 12px 16px; font-size: 12px; color: #627084; background: #fff; border-top: 1px solid #dadfe7">Bocor terbesar: telur grade A dari kandang C. Masalahnya di kandang, bukan di produk: produk yang sama untung di empat kandang lain.</p>
+</sc-if>
+</div>
+<div style="flex: 1 1 300px; min-width: 260px; display: flex; flex-direction: column; gap: 16px">
+<div style="padding: 16px; background: #fff; border: 1px solid #dadfe7; border-radius: 8px; font-size: 13px; font-variant-numeric: tabular-nums">
+<div style="font-weight: 700; margin-bottom: 10px">Rekonsiliasi ke laba operasi</div>
+<div style="display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px 12px">
+<span>Jumlah kontribusi</span><span style="text-align: right">617.9</span>
+<span>Biaya idle: hari kandang kosong · <button class="lnk" style="font-weight: 500" sc-camel-on-click="{{go.E6}}">PRD-06-03</button></span><span style="text-align: right">(48.0)</span>
+<span>Overhead tak dialokasikan</span><span style="text-align: right">(320.0)</span>
+<span style="font-weight: 700; border-top: 1px solid #212a36; padding-top: 6px">Laba operasi</span><span style="text-align: right; font-weight: 700; border-top: 1px solid #212a36; padding-top: 6px">249.9</span>
+</div>
+<div style="margin-top: 12px; padding: 8px 10px; background: #dff6e8; color: #0f572d; border-radius: 6px; font-size: 12px">✓ Σ per produk = Σ per kandang = Σ matriks = 617.9</div>
+</div>
+<div style="padding: 16px; background: #fff; border: 1px solid #dadfe7; border-radius: 8px; font-size: 13px; line-height: 1.55">
+<div style="font-weight: 700; margin-bottom: 8px">Yang bisa dikerjakan</div>
+<div>• Perbaiki ventilasi, brooding, dan setelan tempat pakan di kandang ber-FCR dan deplesi tinggi (PRD-06-01, -02).</div>
+<div>• Serah terima hitung fisik telur per kandang ke ruang grading setiap hari (PRD-06-05).</div>
+<div>• Afkir dini flok yang HDP-nya jauh di bawah kurva standar (PRD-06-04).</div>
+<div>• Perketat jadwal chick-in setelah sanitasi supaya hari kosong turun (PRD-06-03).</div>
+</div>
+<p style="margin: 0; font-size: 12px; line-height: 1.5; color: #627084">Di versi live, Kontribusi dihitung dari tahun Business plan yang dipilih, sehingga laba operasinya sama dengan tab Business plan. Di mockup ini angkanya diambil apa adanya dari halaman K Flowchart Factory.</p>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:3000}}">
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { tab: 'process', stage: 'E2', hl: null, ovP: true, ovU: true, ovF: true, kview: 'produk', cur: 'sum', sel: { sum: { r: 6, c: 2 }, md: { r: 6, c: 2 }, as: { r: 6, c: 2 }, inv: { r: 6, c: 2 } }, over: {}, edit: null, fs: false, msg: '' };
+    this.wb = this.buildWorkbook();
+  }
+  /* ---------- formula engine (ported from the PTBA prototype) ---------- */
+  colLetter(n) { let s = ''; while (n > 0) { const m = (n - 1) % 26; s = String.fromCharCode(65 + m) + s; n = Math.floor((n - 1) / 26); } return s; }
+  colIndex(l) { let n = 0; for (const ch of l) n = n * 26 + (ch.charCodeAt(0) - 64); return n; }
+  tokenize(s, ctx) {
+    const toks = []; let i = 0;
+    while (i < s.length) {
+      const ch = s[i];
+      if (ch === ' ') { i++; continue; }
+      if (ch === '"') { let j = i + 1; while (j < s.length && s[j] !== '"') j++; toks.push({ t: 'str', v: s.slice(i + 1, j) }); i = j + 1; continue; }
+      const rest = s.slice(i); let m;
+      if ((m = /^\d+(\.\d+)?/.exec(rest))) { toks.push({ t: 'num', v: parseFloat(m[0]) }); i += m[0].length; continue; }
+      if ((m = /^(?:'([^']+)'|([A-Za-z_][A-Za-z0-9_]*))!\$?([A-Z]{1,3})\$?(\d+)/.exec(rest))) { const sh = m[1] || m[2]; toks.push({ t: 'ref', sheet: sh, q: true, col: m[3], row: +m[4], key: sh + '!' + m[3] + m[4] }); i += m[0].length; continue; }
+      if ((m = /^[A-Z]+(?=\()/.exec(rest))) { toks.push({ t: 'fn', v: m[0] }); i += m[0].length; continue; }
+      if ((m = /^\$?([A-Z]{1,3})\$?(\d+)/.exec(rest))) { toks.push({ t: 'ref', sheet: ctx, q: false, col: m[1], row: +m[2], key: ctx + '!' + m[1] + m[2] }); i += m[0].length; continue; }
+      if ((m = /^(<=|>=|<>|[+\-*/^(),:=<>])/.exec(rest))) { toks.push({ t: 'op', v: m[0] }); i += m[0].length; continue; }
+      throw new Error('Bad character ' + ch);
+    }
+    return toks;
+  }
+  parse(src, ctx) {
+    const toks = this.tokenize(src, ctx); let p = 0;
+    const peek = () => toks[p], next = () => toks[p++];
+    const isOp = (v) => peek() && peek().t === 'op' && peek().v === v;
+    const inOps = (a) => peek() && peek().t === 'op' && a.includes(peek().v);
+    const expr = () => cmp();
+    const cmp = () => { let l = add(); while (inOps(['=', '<>', '<', '>', '<=', '>='])) { const op = next().v; l = { t: 'bin', op, l, r: add() }; } return l; };
+    const add = () => { let l = mul(); while (inOps(['+', '-'])) { const op = next().v; l = { t: 'bin', op, l, r: mul() }; } return l; };
+    const mul = () => { let l = pw(); while (inOps(['*', '/'])) { const op = next().v; l = { t: 'bin', op, l, r: pw() }; } return l; };
+    const pw = () => { let l = un(); while (isOp('^')) { next(); l = { t: 'bin', op: '^', l, r: un() }; } return l; };
+    const un = () => { if (isOp('-')) { next(); return { t: 'neg', e: un() }; } if (isOp('+')) { next(); return un(); } return prim(); };
+    const prim = () => {
+      const tk = next(); if (!tk) throw new Error('end');
+      if (tk.t === 'num') return { t: 'num', v: tk.v };
+      if (tk.t === 'str') return { t: 'str', v: tk.v };
+      if (tk.t === 'ref') { if (isOp(':')) { next(); const b = next(); if (!b.q) { b.sheet = tk.sheet; b.key = tk.sheet + '!' + b.col + b.row; } return { t: 'range', a: tk, b }; } return { t: 'ref', key: tk.key }; }
+      if (tk.t === 'fn') { next(); const args = []; if (!isOp(')')) { args.push(expr()); while (isOp(',')) { next(); args.push(expr()); } } next(); return { t: 'fn', name: tk.v, args }; }
+      if (tk.t === 'op' && tk.v === '(') { const e = expr(); next(); return e; }
+      throw new Error('Unexpected');
+    };
+    return expr();
+  }
+  rangeKeys(a, b) { const c1 = this.colIndex(a.col), c2 = this.colIndex(b.col), out = []; for (let c = Math.min(c1, c2); c <= Math.max(c1, c2); c++) for (let r = Math.min(a.row, b.row); r <= Math.max(a.row, b.row); r++) out.push(a.sheet + '!' + this.colLetter(c) + r); return out; }
+  refsOf(ast, out) {
+    out = out || []; if (!ast) return out;
+    if (ast.t === 'ref') out.push(ast.key); else if (ast.t === 'range') out.push.apply(out, this.rangeKeys(ast.a, ast.b));
+    else if (ast.t === 'bin') { this.refsOf(ast.l, out); this.refsOf(ast.r, out); } else if (ast.t === 'neg') this.refsOf(ast.e, out); else if (ast.t === 'fn') ast.args.forEach((a) => this.refsOf(a, out));
+    return out;
+  }
+  evaluate(cells, over) {
+    const memo = new Map(), stack = new Set(), self = this;
+    const isErr = (v) => !!v && typeof v === 'object' && 'err' in v;
+    const num = (v) => { if (v === null || v === undefined) return 0; if (typeof v === 'boolean') return v ? 1 : 0; if (typeof v === 'number') return v; if (isErr(v)) return v; return { err: '#VALUE!' }; };
+    const get = (key) => {
+      if (memo.has(key)) return memo.get(key);
+      const cell = cells.get(key); if (!cell) return null;
+      if (stack.has(key)) return { err: '#CIRC!' };
+      let v = null;
+      if (cell.kind === 'f') { stack.add(key); try { v = ev(cell.ast); } catch (e) { v = { err: '#ERR!' }; } stack.delete(key); if (typeof v === 'number' && !isFinite(v)) v = { err: '#NUM!' }; }
+      else if (cell.kind === 'as') v = key in over ? over[key] : cell.def;
+      else v = cell.v;
+      memo.set(key, v); return v;
+    };
+    const flat = (args) => { const vals = []; for (const a of args) { if (a.t === 'range') { for (const k of self.rangeKeys(a.a, a.b)) vals.push({ v: get(k), r: true }); } else vals.push({ v: ev(a), r: false }); } return vals; };
+    const ev = (n) => {
+      if (n.t === 'num' || n.t === 'str') return n.v;
+      if (n.t === 'ref') return get(n.key);
+      if (n.t === 'range') return { err: '#VALUE!' };
+      if (n.t === 'neg') { const x = num(ev(n.e)); return isErr(x) ? x : -x; }
+      if (n.t === 'bin') {
+        if (['=', '<>', '<', '>', '<=', '>='].includes(n.op)) { let a = ev(n.l), b = ev(n.r); if (isErr(a)) return a; if (isErr(b)) return b; if (a === null) a = 0; if (b === null) b = 0; return { '=': a === b, '<>': a !== b, '<': a < b, '>': a > b, '<=': a <= b, '>=': a >= b }[n.op]; }
+        const a = num(ev(n.l)); if (isErr(a)) return a; const b = num(ev(n.r)); if (isErr(b)) return b;
+        if (n.op === '+') return a + b; if (n.op === '-') return a - b; if (n.op === '*') return a * b; if (n.op === '/') return b === 0 ? { err: '#DIV/0!' } : a / b; if (n.op === '^') return Math.pow(a, b);
+      }
+      if (n.t === 'fn') {
+        if (n.name === 'IF') { const c = ev(n.args[0]); if (isErr(c)) return c; const t = c === true || (typeof c === 'number' && c !== 0); const a = t ? n.args[1] : n.args[2]; return a ? ev(a) : false; }
+        if (['SUM', 'AVERAGE', 'MIN', 'MAX'].includes(n.name)) {
+          const nums = []; for (const it of flat(n.args)) { if (isErr(it.v)) return it.v; if (typeof it.v === 'number') nums.push(it.v); }
+          if (n.name === 'SUM') return nums.reduce((s, x) => s + x, 0); if (!nums.length) return 0;
+          if (n.name === 'AVERAGE') return nums.reduce((s, x) => s + x, 0) / nums.length; return n.name === 'MIN' ? Math.min.apply(null, nums) : Math.max.apply(null, nums);
+        }
+        return { err: '#NAME?' };
+      }
+      return { err: '#ERR!' };
+    };
+    for (const k of cells.keys()) get(k);
+    return memo;
+  }
+  buildWorkbook() {
+    const COLS = [
+      { L: 'C', label: 'Q1 27E', tag: 'Budget', end: '31/03/27', days: 90 }, { L: 'D', label: 'Q2 27E', tag: 'Budget', end: '30/06/27', days: 91 },
+      { L: 'E', label: 'Q3 27E', tag: 'Budget', end: '30/09/27', days: 92 }, { L: 'F', label: 'Q4 27E', tag: 'Budget', end: '31/12/27', days: 92 },
+      { L: 'G', label: '2027E', tag: 'Budget', end: '31/12/27', days: 365, fy: true }, { L: 'H', label: '2028E', tag: 'Plan', end: '31/12/28', days: 366, yr: true, first: true },
+      { L: 'I', label: '2029E', tag: 'Plan', end: '31/12/29', days: 365, yr: true }, { L: 'J', label: '2030E', tag: 'Plan', end: '31/12/30', days: 365, yr: true }, { L: 'K', label: '2031E', tag: 'Plan', end: '31/12/31', days: 365, yr: true }
+    ];
+    COLS.forEach((c, i) => { c.i = i; c.q = i < 4; c.prev = i === 0 ? null : (i === 5 ? COLS[3] : (i === 4 ? null : COLS[i - 1])); });
+    const Q = COLS.slice(0, 4), G = COLS[4];
+    const SH = { sum: 'Summary', md: 'Model details', as: 'Assumptions', inv: 'Investasi' };
+    const ORDER = ['sum', 'md', 'as', 'inv'];
+    const RN = { sum: {}, md: {}, as: {}, inv: {} };
+    let CUR = 'sum';
+    const X = (s, k, c) => (s === CUR ? '' : "'" + SH[s] + "'!") + c.L + RN[s][k];
+    const XA = (s, k) => (s === CUR ? '' : "'" + SH[s] + "'!") + '$C$' + RN[s][k];
+    const at = (k, c) => X(CUR, k, c);
+    const sumQ = (k) => ({ f: 'SUM(C' + RN[CUR][k] + ':F' + RN[CUR][k] + ')' });
+    const avgQ = (k) => ({ f: 'AVERAGE(C' + RN[CUR][k] + ':F' + RN[CUR][k] + ')' });
+    const lastQ = (k) => ({ f: 'F' + RN[CUR][k] });
+    const days = (c) => c.L + '4';
+    const HDR = (title) => [
+      { k: 'hdr1', label: title, cls: 'tag', cell: (c) => ({ h: c.tag }) },
+      { k: 'hdr2', label: 'Tahun buku berakhir 31 Desember', cell: (c) => ({ h: c.label }) },
+      { k: 'hdr3', label: 'Akhir periode', cell: (c) => ({ h: c.end }) },
+      { k: 'hdr4', label: 'Hari dalam periode', fmt: 'int', cell: (c) => ({ h: c.days }) }
+    ];
+    const DQ = { pop: [100000, 100000, 100000, 100000], hdp: [87, 88, 89, 88], w: [61, 61, 61.5, 62], price: [25800, 26200, 26900, 27100], fcr: [2.16, 2.15, 2.14, 2.15], feed: [8200, 8200, 8250, 8300], doc: [1900, 1900, 1900, 1900], ovk: [350, 350, 350, 350], upah: [95, 95, 95, 95], afkir: [6000, 6000, 6000, 6000], hafk: [55000, 55000, 55000, 55000], ovh: [960, 960, 960, 960], capx: [0, 0, 0, 0], mcap: [100, 100, 100, 100] };
+    const DY = { pop: [100000, 120000, 120000, 120000], hdp: [88.5, 88.5, 89, 89], w: [61.5, 61.5, 61.6, 61.6], price: [27000, 27500, 28000, 28500], fcr: [2.13, 2.12, 2.1, 2.1], feed: [8400, 8550, 8700, 8850], doc: [1950, 2000, 2050, 2100], ovk: [360, 370, 380, 390], upah: [98, 101, 104, 107], afkir: [24000, 29000, 29000, 29000], hafk: [56000, 57000, 58000, 59000], ovh: [3950, 4300, 4430, 4560], capx: [6000, 0, 0, 0], mcap: [400, 480, 480, 480] };
+    const drv = (k, fyMode, basis, link) => (c) => c.fy ? (fyMode === 'sum' ? sumQ(k) : avgQ(k)) : { as: c.q ? DQ[k][c.i] : DY[k][c.i - 5], basis, link };
+    const one = (v, basis) => (c) => (c.i === 0 ? { as: v, basis } : null);
+    const ROWS = {};
+    ROWS.as = [
+      ...HDR('Unggas dan telur: asumsi'),
+      { k: 's1', label: '1  Skenario', cls: 'sec' },
+      { k: 'scn', label: 'Skenario aktif: 1 Bear, 2 Base, 3 Bull', fmt: 'int', cell: one(2, 'Ketik 1, 2 atau 3. Semua sheet ikut berubah.') },
+      { k: 'adjP', label: 'Penyesuaian harga telur', unit: '%', fmt: 'pct', cell: (c) => (c.i === 0 ? { f: 'IF(C' + 0 + '=1,0-0.05,IF(C' + 0 + '=3,0.05,0))' } : null) },
+      { k: 'adjH', label: 'Penyesuaian HDP', unit: 'poin', fmt: 'd1', cell: (c) => (c.i === 0 ? { f: '' } : null) },
+      { k: 'adjF', label: 'Penyesuaian FCR', unit: 'x', fmt: 'd2', cell: (c) => (c.i === 0 ? { f: '' } : null) },
+      { k: 'adjFe', label: 'Penyesuaian harga pakan', unit: '%', fmt: 'pct', cell: (c) => (c.i === 0 ? { f: '' } : null) },
+      { k: 'b1', cls: 'blank' },
+      { k: 's2', label: '2  Operasi', cls: 'sec' },
+      { k: 'pop', label: 'Populasi hidup rata-rata', unit: 'ekor', fmt: 'int', cell: drv('pop', 'avg', 'Populasi awal dikurangi deplesi kumulatif.', ['E2', '2']) },
+      { k: 'hdp', label: 'HDP', unit: '%', fmt: 'd1', cell: drv('hdp', 'avg', 'Butir ÷ populasi hidup.', ['E3', '1']) },
+      { k: 'w', label: 'Berat telur rata-rata', unit: 'g', fmt: 'd1', cell: drv('w', 'avg', 'Kg telur ÷ butir.', ['E3', '1']) },
+      { k: 'price', label: 'Harga telur rata-rata per kg', unit: 'Rp', fmt: 'int', cell: drv('price', 'avg', 'Σ harga grade × porsi grade.', ['E4', '1']) },
+      { k: 'fcr', label: 'FCR', unit: 'x', fmt: 'd2', cell: drv('fcr', 'avg', 'Kg pakan ÷ kg telur.', ['E2', '1']) },
+      { k: 'feed', label: 'Harga pakan per kg', unit: 'Rp', fmt: 'int', cell: drv('feed', 'avg', 'Kg pakan dari lembar harian; harga dari pembelian.', ['E2', '1']) },
+      { k: 'doc', label: 'DOC/pullet per kg telur', unit: 'Rp', fmt: 'int', cell: drv('doc', 'avg', 'Biaya pullet per ekor ÷ kg telur seumur flok.', ['E1', '2']) },
+      { k: 'ovk', label: 'OVK per kg telur', unit: 'Rp', fmt: 'int', cell: drv('ovk', 'avg', 'OVK terpakai ÷ kg telur.', ['E2', '3']) },
+      { k: 'upah', label: 'Upah dan overhead kandang per ekor-hari', unit: 'Rp', fmt: 'int', cell: drv('upah', 'avg', 'Upah dan listrik ÷ ekor-hari.', ['E6', '2']) },
+      { k: 'afkir', label: 'Ayam afkir', unit: 'ekor', fmt: 'int', cell: drv('afkir', 'sum', 'Ekor afkir per periode.', ['E5', '1']) },
+      { k: 'hafk', label: 'Harga afkir per ekor', unit: 'Rp', fmt: 'int', cell: drv('hafk', 'avg', 'Nilai afkir per ekor.', ['E5', '5']) },
+      { k: 'ovh', label: 'Overhead tunai tak dialokasikan', unit: 'Rp jt', fmt: 'd1', cell: drv('ovh', 'sum', 'Dokter hewan, biosekuriti, kantor.', ['E6', '3']) },
+      { k: 'b2', cls: 'blank' },
+      { k: 's3', label: '3  Investasi', cls: 'sec' },
+      { k: 'capx', label: 'Capex ekspansi (closed house 20,000 ekor)', unit: 'Rp jt', fmt: 'd1', cell: drv('capx', 'sum', 'Kandang baru dibangun 2028, terisi mulai 2029.', ['E6', '1']) },
+      { k: 'mcap', label: 'Capex pemeliharaan', unit: 'Rp jt', fmt: 'd1', cell: drv('mcap', 'sum', 'Peralatan kandang dan instalasi.', ['E6', '3']) },
+      { k: 'b3', cls: 'blank' },
+      { k: 's4', label: '4  Keuangan', cls: 'sec' },
+      { k: 'loan', label: 'Porsi pinjaman bank untuk ekspansi', unit: '%', fmt: 'int', cell: one(60, 'Sisanya dari ekuitas pemilik.') },
+      { k: 'rate', label: 'Bunga pinjaman per tahun', unit: '%', fmt: 'd1', cell: one(10, 'Bunga dihitung dari saldo awal periode.') },
+      { k: 'tenor', label: 'Tenor pinjaman', unit: 'tahun', fmt: 'int', cell: one(5, 'Cicilan pokok rata, mulai tahun setelah pencairan.') },
+      { k: 'tax', label: 'Tarif pajak', unit: '%', fmt: 'int', cell: one(22, 'Tarif PPh badan.') },
+      { k: 'nwc', label: 'Modal kerja, % pendapatan setahun', unit: '%', fmt: 'd1', cell: one(8, 'Piutang dan persediaan dikurangi utang dagang.') },
+      { k: 'depOld', label: 'Penyusutan aset yang sudah ada per tahun', unit: 'Rp jt', fmt: 'd1', cell: one(1200, 'Dari daftar aset tetap.') },
+      { k: 'lifeN', label: 'Umur kandang baru', unit: 'tahun', fmt: 'int', cell: one(15, 'Garis lurus.') },
+      { k: 'lifeM', label: 'Umur capex pemeliharaan', unit: 'tahun', fmt: 'int', cell: one(5, 'Garis lurus.') },
+      { k: 'wacc', label: 'WACC', unit: '%', fmt: 'd1', cell: one(12, 'Biaya modal rata-rata tertimbang.') },
+      { k: 'g', label: 'Pertumbuhan terminal', unit: '%', fmt: 'd1', cell: one(3, 'Pertumbuhan arus kas setelah 2031.') }
+    ];
+    ROWS.md = [
+      ...HDR('Unggas dan telur: model details'),
+      { k: 's1', label: '1  Volume', cls: 'sec' },
+      { k: 'pop', label: 'Populasi hidup rata-rata', unit: 'ekor', fmt: 'int', cell: (c) => (c.fy ? avgQ('pop') : { f: X('as', 'pop', c) }) },
+      { k: 'hdp', label: 'HDP setelah skenario', unit: '%', fmt: 'd1', cell: (c) => (c.fy ? avgQ('hdp') : { f: X('as', 'hdp', c) + '+' + XA('as', 'adjH') }) },
+      { k: 'w', label: 'Berat telur rata-rata', unit: 'g', fmt: 'd1', cell: (c) => (c.fy ? avgQ('w') : { f: X('as', 'w', c) }) },
+      { k: 'ton', label: 'Produksi telur', unit: 'ton', fmt: 'd1', cls: 'bold', cell: (c) => (c.fy ? sumQ('ton') : { f: at('pop', c) + '*' + at('hdp', c) + '/100*' + at('w', c) + '*' + days(c) + '/1000000' }) },
+      { k: 'b1', cls: 'blank' },
+      { k: 's2', label: '2  Pendapatan', cls: 'sec' },
+      { k: 'price', label: 'Harga telur per kg setelah skenario', unit: 'Rp', fmt: 'int', cell: (c) => (c.fy ? { f: at('revE', c) + '*1000/' + at('ton', c) } : { f: X('as', 'price', c) + '*(1+' + XA('as', 'adjP') + ')' }) },
+      { k: 'revE', label: 'Pendapatan telur', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('revE') : { f: at('ton', c) + '*' + at('price', c) + '/1000' }) },
+      { k: 'revA', label: 'Pendapatan ayam afkir', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('revA') : { f: X('as', 'afkir', c) + '*' + X('as', 'hafk', c) + '/1000000' }) },
+      { k: 'rev', label: 'Total pendapatan', unit: 'Rp jt', fmt: 'd1', cls: 'bold total', cell: (c) => ({ f: at('revE', c) + '+' + at('revA', c) }) },
+      { k: 'b2', cls: 'blank' },
+      { k: 's3', label: '3  Biaya produksi', cls: 'sec' },
+      { k: 'fcr', label: 'FCR setelah skenario', unit: 'x', fmt: 'd2', cell: (c) => (c.fy ? avgQ('fcr') : { f: X('as', 'fcr', c) + '+' + XA('as', 'adjF') }) },
+      { k: 'feedP', label: 'Harga pakan per kg setelah skenario', unit: 'Rp', fmt: 'int', cell: (c) => (c.fy ? avgQ('feedP') : { f: X('as', 'feed', c) + '*(1+' + XA('as', 'adjFe') + ')' }) },
+      { k: 'feedC', label: 'Pakan', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('feedC') : { f: '-' + at('ton', c) + '*' + at('fcr', c) + '*' + at('feedP', c) + '/1000' }) },
+      { k: 'docC', label: 'DOC/pullet', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('docC') : { f: '-' + at('ton', c) + '*' + X('as', 'doc', c) + '/1000' }) },
+      { k: 'ovkC', label: 'OVK', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('ovkC') : { f: '-' + at('ton', c) + '*' + X('as', 'ovk', c) + '/1000' }) },
+      { k: 'upahC', label: 'Upah dan overhead kandang', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('upahC') : { f: '-' + at('pop', c) + '*' + days(c) + '*' + X('as', 'upah', c) + '/1000000' }) },
+      { k: 'gp', label: 'Laba kotor', unit: 'Rp jt', fmt: 'd1', cls: 'bold total', cell: (c) => ({ f: 'SUM(' + at('rev', c) + ',' + at('feedC', c) + ':' + at('upahC', c) + ')' }) },
+      { k: 'gm', label: '% margin', cls: 'ratio', fmt: 'pct', cell: (c) => ({ f: at('gp', c) + '/' + at('rev', c) }) },
+      { k: 'b3', cls: 'blank' },
+      { k: 's4', label: '4  Overhead, penyusutan, bunga dan pajak', cls: 'sec' },
+      { k: 'ovhC', label: 'Overhead tunai', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('ovhC') : { f: '-' + X('as', 'ovh', c) }) },
+      { k: 'ebitda', label: 'EBITDA', unit: 'Rp jt', fmt: 'd1', cls: 'bold', cell: (c) => ({ f: at('gp', c) + '+' + at('ovhC', c) }) },
+      { k: 'emg', label: '% margin', cls: 'ratio', fmt: 'pct', cell: (c) => ({ f: at('ebitda', c) + '/' + at('rev', c) }) },
+      { k: 'depC', label: 'Penyusutan', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: '-' + X('inv', 'dep', c) }) },
+      { k: 'ebit', label: 'Laba operasi (EBIT)', unit: 'Rp jt', fmt: 'd1', cls: 'bold', cell: (c) => ({ f: at('ebitda', c) + '+' + at('depC', c) }) },
+      { k: 'intC', label: 'Bunga', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: '-' + X('inv', 'int', c) }) },
+      { k: 'taxC', label: 'Pajak', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('taxC') : { f: '-MAX(0,' + at('ebit', c) + '+' + at('intC', c) + ')*' + XA('as', 'tax') + '/100' }) },
+      { k: 'np', label: 'Laba bersih', unit: 'Rp jt', fmt: 'd1', cls: 'bold total', cell: (c) => ({ f: at('ebit', c) + '+' + at('intC', c) + '+' + at('taxC', c) }) },
+      { k: 'b4', cls: 'blank' },
+      { k: 's5', label: '5  Arus kas bebas', cls: 'sec' },
+      { k: 'nopat', label: 'EBIT × (1 − pajak)', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: at('ebit', c) + '*(1-' + XA('as', 'tax') + '/100)' }) },
+      { k: 'dep', label: 'Penyusutan', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: '-' + at('depC', c) }) },
+      { k: 'capxC', label: 'Capex', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: '-(' + X('as', 'capx', c) + '+' + X('as', 'mcap', c) + ')' }) },
+      { k: 'nwc', label: 'Modal kerja akhir periode', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? lastQ('nwc') : { f: at('rev', c) + '*365/' + days(c) + '*' + XA('as', 'nwc') + '/100' }) },
+      { k: 'dnwcC', label: 'Perubahan modal kerja', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('dnwcC') : (c.prev ? { f: '-(' + at('nwc', c) + '-' + at('nwc', c.prev) + ')' } : { f: '0' })) },
+      { k: 'fcf', label: 'Arus kas bebas', unit: 'Rp jt', fmt: 'd1', cls: 'bold total', cell: (c) => ({ f: at('nopat', c) + '+' + at('dep', c) + '+' + at('capxC', c) + '+' + at('dnwcC', c) }) }
+    ];
+    ROWS.inv = [
+      ...HDR('Unggas dan telur: investasi dan pendanaan'),
+      { k: 's1', label: '1  Capex dan penyusutan', cls: 'sec' },
+      { k: 'capx', label: 'Capex ekspansi', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: X('as', 'capx', c) }) },
+      { k: 'mcap', label: 'Capex pemeliharaan', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: X('as', 'mcap', c) }) },
+      { k: 'capCum', label: 'Capex ekspansi kumulatif, awal periode', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? { f: 'C' + RN[CUR].capCum } : (c.prev ? { f: at('capCum', c.prev) + '+' + at('capx', c.prev) } : { f: '0' })) },
+      { k: 'mcCum', label: 'Capex pemeliharaan kumulatif, awal periode', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? { f: 'C' + RN[CUR].mcCum } : (c.prev ? { f: at('mcCum', c.prev) + '+' + at('mcap', c.prev) } : { f: '0' })) },
+      { k: 'dep', label: 'Penyusutan', unit: 'Rp jt', fmt: 'd1', cls: 'bold', cell: (c) => (c.fy ? sumQ('dep') : { f: '(' + XA('as', 'depOld') + '+' + at('capCum', c) + '/' + XA('as', 'lifeN') + '+(' + at('mcCum', c) + '+' + at('mcap', c) + ')/' + XA('as', 'lifeM') + ')*' + days(c) + '/365' }) },
+      { k: 'b1', cls: 'blank' },
+      { k: 's2', label: '2  Pinjaman bank', cls: 'sec' },
+      { k: 'open', label: 'Saldo awal', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? { f: 'C' + RN[CUR].open } : (c.prev ? { f: at('close', c.prev) } : { f: '0' })) },
+      { k: 'draw', label: 'Pencairan', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('draw') : { f: at('capx', c) + '*' + XA('as', 'loan') + '/100' }) },
+      { k: 'princ', label: 'Cicilan pokok', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('princ') : { f: 'MIN(' + at('open', c) + ',' + at('capCum', c) + '*' + XA('as', 'loan') + '/100/' + XA('as', 'tenor') + '*' + days(c) + '/365)' }) },
+      { k: 'int', label: 'Bunga', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy ? sumQ('int') : { f: at('open', c) + '*' + XA('as', 'rate') + '/100*' + days(c) + '/365' }) },
+      { k: 'close', label: 'Saldo akhir', unit: 'Rp jt', fmt: 'd1', cls: 'bold total', cell: (c) => (c.fy ? lastQ('close') : { f: at('open', c) + '+' + at('draw', c) + '-' + at('princ', c) }) },
+      { k: 'dscr', label: 'DSCR', unit: 'x', fmt: 'x2', cls: 'ratio', cell: (c) => ({ f: 'IF(' + at('princ', c) + '+' + at('int', c) + '>0,(' + X('md', 'ebitda', c) + '+' + X('md', 'taxC', c) + ')/(' + at('princ', c) + '+' + at('int', c) + '),"n.a.")' }) },
+      { k: 'b2', cls: 'blank' },
+      { k: 's3', label: '3  Pendanaan ekspansi', cls: 'sec' },
+      { k: 'debt', label: 'Dari pinjaman bank', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: at('draw', c) }) },
+      { k: 'equity', label: 'Dari ekuitas pemilik', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: at('capx', c) + '-' + at('draw', c) }) }
+    ];
+    const Y = COLS.slice(4);
+    ROWS.sum = [
+      ...HDR('Unggas dan telur: business plan'),
+      { k: 's1', label: 'Driver operasi', cls: 'sec' },
+      { k: 'ton', label: 'Produksi telur', unit: 'ton', fmt: 'd1', cell: (c) => ({ f: X('md', 'ton', c) }) },
+      { k: 'price', label: 'Harga telur per kg', unit: 'Rp', fmt: 'int', cell: (c) => ({ f: X('md', 'price', c) }) },
+      { k: 'hdp', label: 'HDP', unit: '%', fmt: 'd1', cell: (c) => ({ f: X('md', 'hdp', c) }) },
+      { k: 'fcr', label: 'FCR', unit: 'x', fmt: 'd2', cell: (c) => ({ f: X('md', 'fcr', c) }) },
+      { k: 'b1', cls: 'blank' },
+      { k: 's2', label: 'Laba rugi', cls: 'sec' },
+      { k: 'rev', label: 'Pendapatan', unit: 'Rp jt', fmt: 'd1', cls: 'bold', cell: (c) => ({ f: X('md', 'rev', c) }) },
+      { k: 'revYoy', label: '% yoy', cls: 'ratio', fmt: 'pct', cell: (c) => (c.yr ? { f: at('rev', c) + '/' + at('rev', COLS[c.i - 1]) + '-1' } : { t: 'n.a.' }) },
+      { k: 'gp', label: 'Laba kotor', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: X('md', 'gp', c) }) },
+      { k: 'gm', label: '% margin', cls: 'ratio', fmt: 'pct', cell: (c) => ({ f: at('gp', c) + '/' + at('rev', c) }) },
+      { k: 'ebitda', label: 'EBITDA', unit: 'Rp jt', fmt: 'd1', cls: 'bold', cell: (c) => ({ f: X('md', 'ebitda', c) }) },
+      { k: 'emg', label: '% margin', cls: 'ratio', fmt: 'pct', cell: (c) => ({ f: at('ebitda', c) + '/' + at('rev', c) }) },
+      { k: 'ebit', label: 'Laba operasi (EBIT)', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: X('md', 'ebit', c) }) },
+      { k: 'np', label: 'Laba bersih', unit: 'Rp jt', fmt: 'd1', cls: 'bold total', cell: (c) => ({ f: X('md', 'np', c) }) },
+      { k: 'b2', cls: 'blank' },
+      { k: 's3', label: 'Arus kas dan pendanaan', cls: 'sec' },
+      { k: 'fcf', label: 'Arus kas bebas', unit: 'Rp jt', fmt: 'd1', cls: 'bold', cell: (c) => ({ f: X('md', 'fcf', c) }) },
+      { k: 'capex', label: 'Capex', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: X('md', 'capxC', c) }) },
+      { k: 'debt', label: 'Saldo pinjaman akhir', unit: 'Rp jt', fmt: 'd1', cell: (c) => ({ f: X('inv', 'close', c) }) },
+      { k: 'dscr', label: 'DSCR', unit: 'x', fmt: 'x2', cls: 'ratio', cell: (c) => ({ f: X('inv', 'dscr', c) }) },
+      { k: 'b3', cls: 'blank' },
+      { k: 's4', label: 'Valuasi', cls: 'sec' },
+      { k: 'pv', label: 'Nilai kini arus kas bebas, tahunan', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.fy || c.yr ? { f: at('fcf', c) + '/(1+' + XA('as', 'wacc') + '/100)^' + (c.i - 3) } : null) },
+      { k: 'tv', label: 'Nilai terminal, didiskonto', unit: 'Rp jt', fmt: 'd1', cell: (c) => (c.i === 8 ? { f: at('fcf', c) + '*(1+' + XA('as', 'g') + '/100)/(' + XA('as', 'wacc') + '/100-' + XA('as', 'g') + '/100)/(1+' + XA('as', 'wacc') + '/100)^5' } : null) },
+      { k: 'ev', label: 'Nilai usaha (DCF)', unit: 'Rp jt', fmt: 'd1', cls: 'bold total', cell: (c) => (c.i === 8 ? { f: 'SUM(G' + RN[CUR].pv + ':K' + RN[CUR].pv + ')+' + at('tv', c) } : null) },
+      { k: 'b4', cls: 'blank' },
+      { k: 's5', label: 'Checks', cls: 'sec' },
+      { k: 'chk1', label: 'Pendapatan − (telur + afkir)', unit: 'Rp jt', fmt: 'd1', cls: 'ratio', cell: (c) => ({ f: at('rev', c) + '-(' + X('md', 'revE', c) + '+' + X('md', 'revA', c) + ')' }) },
+      { k: 'chk2', label: 'Saldo pinjaman − (awal + cair − pokok)', unit: 'Rp jt', fmt: 'd1', cls: 'ratio', cell: (c) => (c.fy ? null : { f: X('inv', 'close', c) + '-(' + X('inv', 'open', c) + '+' + X('inv', 'draw', c) + '-' + X('inv', 'princ', c) + ')' }) },
+      { k: 'chk3', label: '2027E − Σ kuartal (laba bersih)', unit: 'Rp jt', fmt: 'd1', cls: 'ratio', cell: (c) => (c.fy ? { f: at('np', c) + '-SUM(C' + RN[CUR].np + ':F' + RN[CUR].np + ')' } : null) }
+    ];
+    for (const s of ORDER) ROWS[s].forEach((r, i) => { RN[s][r.k] = i + 1; });
+    // scenario formulas need row numbers
+    const scnRef = 'C' + RN.as.scn;
+    const SCF = { adjP: 'IF(' + scnRef + '=1,0-0.05,IF(' + scnRef + '=3,0.05,0))', adjH: 'IF(' + scnRef + '=1,0-2,IF(' + scnRef + '=3,1,0))', adjF: 'IF(' + scnRef + '=1,0.05,IF(' + scnRef + '=3,0-0.03,0))', adjFe: 'IF(' + scnRef + '=1,0.05,IF(' + scnRef + '=3,0-0.03,0))' };
+    ROWS.as.forEach((r) => { if (SCF[r.k]) r.cell = (c) => (c.i === 0 ? { f: SCF[r.k] } : null); });
+    const cells = new Map();
+    for (const s of ORDER) {
+      CUR = s;
+      ROWS[s].forEach((row, idx) => {
+        if (!row.cell) return;
+        for (const c of COLS) {
+          const spec = row.cell(c); if (!spec) continue;
+          const key = SH[s] + '!' + c.L + (idx + 1);
+          const cell = { key, s, r: idx + 1, row, col: c, fmt: row.fmt || 'd1' };
+          if ('f' in spec) { cell.kind = 'f'; cell.f = spec.f; cell.ast = this.parse(spec.f, SH[s]); }
+          else if ('as' in spec) { cell.kind = 'as'; cell.def = spec.as; cell.basis = spec.basis; cell.link = spec.link; }
+          else if ('t' in spec) { cell.kind = 't'; cell.v = spec.t; }
+          else if ('h' in spec) { cell.kind = 'h'; cell.v = spec.h; }
+          cells.set(key, cell);
+        }
+      });
+    }
+    return { COLS, SH, ORDER, ROWS, RN, cells };
+  }
+  renderVals() {
+    const S = this.state, WB = this.wb;
+    const fmtN = (x, dp, suf) => { const r = Math.round(Math.abs(x) * Math.pow(10, dp)) / Math.pow(10, dp); const neg = x < 0 && r !== 0; const s = r.toFixed(dp).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (suf || ''); return neg ? '(' + s + ')' : s; };
+    const show = (v, f) => { if (v === null || v === undefined) return ''; if (typeof v === 'object' && v && 'err' in v) return v.err; if (typeof v === 'string') return v; if (typeof v === 'boolean') return v ? 'TRUE' : 'FALSE'; if (f === 'pct') return fmtN(v * 100, 1, '%'); if (f === 'x2') return fmtN(v, 2, '×'); if (f === 'd2') return fmtN(v, 2); if (f === 'int') return fmtN(v, 0); return fmtN(v, 1); };
+    const STG = [
+      { id: 'E1', name: 'Chick-in dan pembentukan flok', goal: 'Menerima DOC atau pullet dan membuka flok baru.', pair: 'PRD-06-01 · standar lawan aktual. A: populasi standar menurut deplesi strain. B: populasi aktual per flok. Rugi bila B lebih kecil dari A.', feeds: ['doc'], steps: [
+        ['1', 'Kepala kandang', 'Menghitung DOC per boks, mencatat DOC mati di perjalanan dan kualitasnya.', 'Berita acara terima DOC', 'ekor diterima, ekor mati tiba, berat DOC', '—', 'populasi awal flok'],
+        ['2', 'Sistem', 'Membuka flok: kandang, tanggal masuk, strain, populasi awal.', '—', 'nomor flok, umur 0', 'Aset biologis, ternak belum menghasilkan', 'biaya DOC per ekor'],
+        ['3', 'Kepala farm', 'Menetapkan standar performa strain per minggu umur.', 'Tabel standar strain', 'kurva standar per umur', '—', '—']] },
+      { id: 'E2', name: 'Pemeliharaan harian', goal: 'Mencatat pakan, minum, mortalitas, berat, dan vaksinasi per flok per hari.', pair: 'PRD-06-02 · standar lawan aktual. A: FCR standar strain. B: FCR aktual per flok. Rugi bila B lebih besar dari A.', feeds: ['fcr', 'feed', 'pop', 'ovk'], steps: [
+        ['1', 'Anak kandang', 'Mencatat sak pakan yang diberikan dan sisanya.', 'Lembar harian kandang', 'kg pakan per flok', 'Persediaan pakan → aset biologis', 'pakan per ekor per hari'],
+        ['2', 'Anak kandang', 'Mencatat ekor mati dan diafkir harian beserta sebabnya.', 'Lembar mortalitas', 'ekor mati, ekor culling', '—', 'deplesi = (mati + culling) ÷ populasi awal'],
+        ['3', 'Kepala kandang', 'Menimbang sampel berat mingguan, mencatat vaksin dan obat.', 'Lembar timbang, lembar vaksinasi', 'berat, keseragaman, OVK terpakai', 'Persediaan OVK → aset biologis', 'ADG = Δberat ÷ hari'],
+        ['5', 'Dokter hewan', 'Memeriksa flok yang menyimpang dari standar, menetapkan tindakan.', 'Catatan tindakan kesehatan', '—', '—', '—'],
+        ['6', 'Sistem', 'Mengakumulasi biaya flok: DOC, pakan, OVK, upah, overhead kandang.', '—', 'biaya akumulasi', 'Aset biologis', 'biaya akumulasi per ekor hidup']] },
+      { id: 'E3', name: 'Produksi telur harian', goal: 'Mengumpulkan, menghitung, dan menimbang telur per flok.', pair: 'PRD-06-04 · standar lawan aktual. A: hen-day production standar. B: HDP aktual. Rugi bila B lebih kecil dari A.', feeds: ['hdp', 'w'], steps: [
+        ['1', 'Anak kandang', 'Menghitung butir dan menimbang kg telur per flok, memisahkan yang retak.', 'Lembar produksi telur', 'butir, kg, butir retak', '—', 'HDP = butir ÷ populasi hidup'],
+        ['2', 'Sistem', 'Membandingkan HDP dan berat telur dengan standar strain.', '—', 'selisih HDP (butir)', '—', '—'],
+        ['3', 'Kepala farm', 'Meninjau flok di bawah standar, memutuskan tindakan atau afkir dini.', 'Rekap produksi mingguan', '—', '—', 'FCR telur = kg pakan ÷ kg telur']] },
+      { id: 'E4', name: 'Grading dan gudang telur', goal: 'Menyortir telur per grade, mengemas, dan menyimpan dengan FIFO.', pair: 'PRD-06-05 · dicatat lawan fisik. A: telur tercatat dipanen. B: telur fisik di gudang. Rugi bila B lebih kecil dari A.', feeds: ['price'], steps: [
+        ['1', 'Petugas grading', 'Menyortir per grade berat dan kondisi; telur retak dijual murah.', 'Lembar grading', 'kg per grade, kg retak', '—', 'bauran grade %'],
+        ['2', 'Sistem', 'Membebankan biaya flok periode ke telur (amortisasi aset biologis).', '—', '—', 'Persediaan telur; aset biologis', 'biaya per kg telur'],
+        ['3', 'Staf gudang telur', 'Menghitung fisik harian dan mencatat susut (pecah, busuk).', 'Posisi stok telur harian', 'kg stok, kg susut', 'Beban pokok, susut persediaan', 'umur stok telur']] },
+      { id: 'E5', name: 'Panen broiler dan afkir layer', goal: 'Memanen ayam pada umur target atau mengafkir layer di akhir produksi.', pair: 'Belum ada pasangan di tahap ini. Tahap tetap ada sebagai jalur dokumen.', feeds: ['afkir', 'hafk'], steps: [
+        ['1', 'Petugas timbang', 'Menimbang ayam per keranjang dan menghitung ekor.', 'Nota timbang panen', 'ekor panen, kg hidup', '—', 'berat panen rata-rata'],
+        ['2', 'Sistem', 'Menghitung FCR, deplesi, umur panen, dan indeks performa.', '—', 'FCR, IP', '—', 'IP = (1 − deplesi) × berat ÷ (FCR × umur) × 10,000'],
+        ['4', 'Admin kemitraan', 'Menghitung bagi hasil peternak plasma menurut kontrak.', 'Rekap hasil kemitraan', '—', 'Beban pokok, biaya kemitraan', 'biaya plasma per kg'],
+        ['5', 'Sistem', 'Menutup flok: biaya akumulasi dipindah ke persediaan atau beban pokok.', '—', '—', 'Aset biologis → beban pokok', 'nilai afkir per ekor']] },
+      { id: 'E6', name: 'Kandang, kapasitas, dan biaya tetap', goal: 'Mengukur utilisasi kandang dan membebankan upah serta overhead ke flok.', pair: 'PRD-06-03 · kapasitas lawan pemakaian. A: hari kandang tersedia. B: hari kandang berisi ternak. Rugi bila B lebih kecil dari A.', feeds: ['upah', 'ovh'], steps: [
+        ['1', 'Kepala farm', 'Mencatat kapasitas ekor per kandang dan hari kosong.', 'Jadwal kandang', 'kapasitas, hari kosong', '—', 'utilisasi = ekor-hari terisi ÷ kapasitas'],
+        ['2', 'Staf HR', 'Merekap upah anak kandang per kandang.', 'Rekap absensi', '—', 'Aset biologis (upah dikapitalisasi)', 'upah per ekor-hari'],
+        ['3', 'Sistem', 'Membagi listrik, penyusutan kandang, dan peralatan per ekor-hari.', '—', '—', 'Beban pokok, overhead peternakan', 'overhead per ekor-hari']] }
+    ];
+    const go = {};
+    STG.forEach((s) => { go[s.id] = () => this.setState({ tab: 'process', stage: s.id, hl: null }); });
+    const toStep = (stage, n) => () => this.setState({ tab: 'process', stage, hl: stage + '.' + n, ovU: true });
+    const toDriver = (key) => () => { const sel = Object.assign({}, S.sel); sel.as = { r: WB.RN.as[key], c: 2 }; this.setState({ tab: 'budget', cur: 'as', sel, edit: null }); };
+    const D = WB.ROWS.as.filter((r) => r.unit).map((r) => [r.k, r.label]);
+    /* ---------- workbook ---------- */
+    const memo = this.evaluate(WB.cells, S.over);
+    const cur = S.cur, SN = WB.SH[cur], sel = S.sel[cur];
+    const colL = (c) => (c === 0 ? 'A' : c === 1 ? 'B' : WB.COLS[c - 2].L);
+    const keyOf = (r, c) => SN + '!' + colL(c) + r;
+    const selCell = WB.cells.get(keyOf(sel.r, sel.c));
+    let prec = new Set();
+    if (selCell && selCell.kind === 'f') prec = new Set(this.refsOf(selCell.ast).filter((k) => k.indexOf(SN + '!') === 0));
+    const setSel = (r, c) => { const ns = Object.assign({}, S.sel); ns[cur] = { r: Math.max(1, Math.min(WB.ROWS[cur].length, r)), c: Math.max(0, Math.min(WB.COLS.length + 1, c)) }; this.setState({ sel: ns, msg: '' }); };
+    const startEdit = (init) => { const cell = WB.cells.get(keyOf(S.sel[cur].r, S.sel[cur].c)); if (!cell || cell.kind !== 'as') { this.setState({ msg: cur === 'as' ? 'Hanya sel hijau yang bisa diubah.' : 'Asumsi ada di sheet Assumptions.' }); return; } const v = cell.key in S.over ? S.over[cell.key] : cell.def; this.setState({ edit: { key: cell.key, txt: init !== undefined ? init : String(cell.fmt === 'pct' ? Math.round(v * 10000) / 100 : v) }, msg: '' }); };
+    const parseUser = (s, f) => { s = String(s).trim().replace(/\s/g, '').replace(/−/g, '-').replace(/[%×]/g, '').replace(/,/g, ''); let neg = false; if (/^\(.*\)$/.test(s)) { neg = true; s = s.slice(1, -1); } if (s[0] === '-') { neg = !neg; s = s.slice(1); } if (!/^(\d+\.?\d*|\.\d+)$/.test(s)) return NaN; let n = parseFloat(s); if (neg) n = -n; if (f === 'pct') n /= 100; return n; };
+    const commit = (dr, dc) => { const e = S.edit; if (!e) return; const cell = WB.cells.get(e.key); const n = parseUser(e.txt, cell.fmt); if (!isFinite(n)) { this.setState({ msg: 'Masukkan angka, misalnya 2.15 atau (5).' }); return; } const over = Object.assign({}, S.over); over[e.key] = n; const ns = Object.assign({}, S.sel); ns[cur] = { r: S.sel[cur].r + (dr || 0), c: S.sel[cur].c + (dc || 0) }; this.setState({ over, edit: null, sel: ns, msg: 'Dihitung ulang.' }); };
+    const rows = WB.ROWS[cur].map((row, idx) => {
+      const r = idx + 1;
+      const cls = 'gx' + (row.cls ? ' ' + row.cls : '') + (r <= 4 ? ' h' + r : '');
+      const cells = [{ txt: String(r), cls: 'rn' + (sel.r === r ? ' hl' : ''), pick: () => setSel(r, 0), plain: true }];
+      cells.push({ txt: row.label || '', cls: 'la' + (sel.r === r && sel.c === 0 ? ' sel' : ''), pick: () => setSel(r, 0), plain: true });
+      cells.push({ txt: row.unit || '', cls: 'un' + (sel.r === r && sel.c === 1 ? ' sel' : ''), pick: () => setSel(r, 1), plain: true });
+      WB.COLS.forEach((c) => {
+        const key = SN + '!' + c.L + r, cell = WB.cells.get(key), gc = c.i + 2;
+        const editing = !!(S.edit && S.edit.key === key);
+        let k = 'p' + (c.fy ? ' fy' : '') + (c.first ? ' nr' : '');
+        if (cell && cell.kind === 'as') k += ' as' + (key in S.over && S.over[key] !== cell.def ? ' ed' : '');
+        if (prec.has(key)) k += ' prec';
+        if (sel.r === r && sel.c === gc) k += ' sel';
+        cells.push({ txt: cell ? show(memo.get(key), cell.fmt) : '', cls: k, pick: () => setSel(r, gc), dbl: () => { if (cell && cell.kind === 'as') { const ns = Object.assign({}, S.sel); ns[cur] = { r, c: gc }; const v = key in S.over ? S.over[key] : cell.def; this.setState({ sel: ns, edit: { key, txt: String(cell.fmt === 'pct' ? Math.round(v * 10000) / 100 : v) }, msg: '' }); } else setSel(r, gc); }, editing, plain: !editing });
+      });
+      return { cls, cells };
+    });
+    const row = WB.ROWS[cur][sel.r - 1];
+    const fb = { addr: colL(sel.c) + sel.r, fval: '', kind: '', meta: '', jumps: [], hasLink: false, link: '' };
+    if (sel.c <= 1) { fb.fval = sel.c === 0 ? (row.label || '') : (row.unit || ''); fb.meta = sel.c === 0 ? 'Label baris.' : 'Satuan.'; }
+    else if (selCell) {
+      const col = WB.COLS[sel.c - 2], where = (row.label ? row.label + ', ' : '') + col.label, v = memo.get(selCell.key);
+      if (selCell.kind === 'f') {
+        fb.fval = '=' + selCell.f; fb.kind = 'Rumus.'; fb.meta = where + ' = ' + show(v, selCell.fmt) + '.' + (prec.size ? ' Sel yang dipakai di sheet ini diberi garis.' : '');
+        const other = Array.from(new Set(this.refsOf(selCell.ast).filter((k) => k.indexOf(SN + '!') !== 0))).slice(0, 6);
+        fb.jumps = other.map((k) => { const i = k.lastIndexOf('!'); const sname = k.slice(0, i), addr = k.slice(i + 1); return { t: sname + ' ' + addr, go: () => { const s = WB.ORDER.find((x) => WB.SH[x] === sname); const m = /^([A-Z]+)(\d+)$/.exec(addr); const L = m[1]; const c = L === 'A' ? 0 : L === 'B' ? 1 : WB.COLS.findIndex((x) => x.L === L) + 2; const ns = Object.assign({}, S.sel); ns[s] = { r: +m[2], c }; this.setState({ cur: s, sel: ns, edit: null }); } }; });
+      } else if (selCell.kind === 'as') {
+        const ch = selCell.key in S.over && S.over[selCell.key] !== selCell.def;
+        fb.fval = show(v, selCell.fmt); fb.kind = ch ? 'Asumsi, sudah diubah.' : 'Asumsi.'; fb.meta = (ch ? 'Default ' + show(selCell.def, selCell.fmt) + '. ' : '') + selCell.basis + ' Ketik angka baru untuk mengubah.';
+        if (selCell.link) { const st = STG.find((s) => s.id === selCell.link[0]); const stp = st.steps.find((x) => x[0] === selCell.link[1]); fb.hasLink = true; fb.link = 'Diukur di PR-' + selCell.link[0] + '.' + selCell.link[1] + ' · ' + stp[2].replace(/\.$/, '') + ' →'; fb.go = toStep(selCell.link[0], selCell.link[1]); }
+      } else if (selCell.kind === 't') { fb.fval = selCell.v; fb.meta = 'Tidak tersedia untuk periode ini.'; }
+      else if (selCell.kind === 'h') { fb.fval = String(selCell.v); fb.meta = 'Header periode.'; }
+    } else if (!(row.cls || '').match(/sec|blank/)) { fb.meta = 'Kosong untuk periode ini.'; }
+    const NOTE = { sum: 'Output saja. Semua angka mengambil dari Model details dan Investasi; checks di bawah harus nol.', md: 'Build: populasi × HDP × berat telur, harga, biaya per kg, lalu laba rugi dan arus kas. Semua driver datang dari Assumptions.', as: 'Semua sel hijau ada di sini. Driver operasi menunjuk langkah proses tempat angka itu diukur. Ubah skenario di baris 6.', inv: 'Capex, penyusutan, jadwal pinjaman dan DSCR. Pencairan mengikuti capex ekspansi.' };
+    const sheets = WB.ORDER.map((s) => ({ label: WB.SH[s], cls: s === cur ? 'sheet on' : 'sheet', sel: String(s === cur), pick: () => this.setState({ cur: s, edit: null, msg: '' }) }));
+    const onKey = (e) => {
+      if (S.edit) return;
+      const k = e.key, s0 = S.sel[cur];
+      if (k === 'ArrowDown') { e.preventDefault(); setSel(s0.r + 1, s0.c); }
+      else if (k === 'ArrowUp') { e.preventDefault(); setSel(s0.r - 1, s0.c); }
+      else if (k === 'ArrowRight' || (k === 'Tab' && !e.shiftKey)) { e.preventDefault(); setSel(s0.r, s0.c + 1); }
+      else if (k === 'ArrowLeft' || (k === 'Tab' && e.shiftKey)) { e.preventDefault(); setSel(s0.r, s0.c - 1); }
+      else if (k === 'Enter' || k === 'F2') { e.preventDefault(); startEdit(); }
+      else if (k === 'Escape' && S.fs) { this.setState({ fs: false }); }
+      else if (/^[0-9.\-(]$/.test(k) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); startEdit(k); }
+    };
+    const onEditChange = (e) => this.setState({ edit: { key: S.edit.key, txt: e.target.value } });
+    const onEditKey = (e) => { e.stopPropagation(); if (e.key === 'Enter') { e.preventDefault(); commit(1, 0); } else if (e.key === 'Tab') { e.preventDefault(); commit(0, e.shiftKey ? -1 : 1); } else if (e.key === 'Escape') { e.preventDefault(); this.setState({ edit: null, msg: '' }); } };
+    const KV = (s, k, L) => memo.get(WB.SH[s] + '!' + L + WB.RN[s][k]);
+    const rp = (v) => (typeof v === 'number' ? 'Rp ' + fmtN(v / 1000, 1) + ' miliar' : '—');
+    const yoy = (a, b) => (typeof a === 'number' && typeof b === 'number' && b ? (a >= b ? '+' : '−') + fmtN(Math.abs(a / b - 1) * 100, 1, '%') + ' dari 2030' : '');
+    const dscrs = ['H', 'I', 'J', 'K'].map((L) => KV('inv', 'dscr', L)).filter((x) => typeof x === 'number');
+    const capexTot = ['G', 'H', 'I', 'J', 'K'].reduce((s, L) => s + (KV('as', 'capx', L) || 0) + (KV('as', 'mcap', L) || 0), 0);
+    const scnV = memo.get('Assumptions!C' + WB.RN.as.scn);
+    const kpi = {
+      rev: rp(KV('sum', 'rev', 'K')), revS: yoy(KV('sum', 'rev', 'K'), KV('sum', 'rev', 'J')),
+      np: rp(KV('sum', 'np', 'K')), npS: yoy(KV('sum', 'np', 'K'), KV('sum', 'np', 'J')),
+      emg: show(KV('sum', 'emg', 'K'), 'pct'), emgS: 'EBITDA ' + rp(KV('sum', 'ebitda', 'K')),
+      ev: rp(KV('sum', 'ev', 'K')), evS: 'WACC ' + show(KV('as', 'wacc', 'C'), 'd1') + '%, terminal ' + show(KV('as', 'g', 'C'), 'd1') + '%',
+      dscr: dscrs.length ? fmtN(Math.min.apply(null, dscrs), 2, '×') : '—', dscrS: 'selama cicilan 2029–2031',
+      capex: rp(capexTot), capexS: 'skenario ' + ({ 1: 'Bear', 2: 'Base', 3: 'Bull' }[scnV] || '?')
+    };
+    const st = STG.find((s) => s.id === S.stage);
+    const labels = {}; D.forEach((d) => { labels[d[0]] = d[1]; });
+    const stView = { id: 'PR-' + st.id, name: st.name, goal: st.goal, pair: st.pair,
+      feeds: st.feeds.map((k) => ({ label: labels[k], go: toDriver(k) })),
+      steps: st.steps.map((x) => ({ ref: st.id + '.' + x[0], role: x[1], act: x[2], doc: x[3], data: x[4], fsli: x[5], ue: x[6], cls: S.hl === st.id + '.' + x[0] ? 'step hl' : 'step' })) };
+    const ids = ['E1', 'E2', 'E3', 'E4', 'E5', 'E6'];
+    const nd = {}, pk = {}, isS = {}, h = {};
+    ids.forEach((k) => { nd[k] = S.stage === k ? 'nd on' : 'nd'; pk[k] = () => this.setState({ stage: k, hl: null }); isS[k] = S.stage === k; });
+    ["E1_1", "E1_2", "E1_3", "E2_1", "E2_2", "E2_3", "E2_5", "E2_6", "E3_1", "E3_2", "E3_3", "E4_1", "E4_2", "E4_3", "E5_1", "E5_2", "E5_4", "E5_5", "E6_1", "E6_2", "E6_3"].forEach((k) => { h[k] = S.hl === k.replace('_', '.') ? 'sb hl' : 'sb'; });
+    const TREE = { root: [], price: ['E4'], kg: ['E3', 'E5'], hdp: ['E3'], depl: ['E2'], cost: [], feed: ['E2', 'E5'], fcr: ['E3', 'E5'], doc: ['E1', 'E4'], ovk: ['E2'], upah: ['E6'], afk: ['E5'] };
+    const TGO = { price: 'price', hdp: 'hdp', depl: 'pop', feed: 'feed', fcr: 'fcr', doc: 'doc', ovk: 'ovk', upah: 'upah', afk: 'hafk', kg: 'w' };
+    const tn = {}, tg = {};
+    Object.keys(TREE).forEach((k) => { tn[k] = k === 'root' ? 'tn root' : (TREE[k].indexOf(S.stage) >= 0 ? 'tn on' : 'tn'); tg[k] = TGO[k] ? toDriver(TGO[k]) : () => {}; });
+    const FS = [
+      ['Pendapatan usaha – telur dan ayam', 'P&L', ['R2C', 'E4.1', 'E5.1'], 'kg × harga per grade', 'average_selling_price'],
+      ['Aset biologis (flok belum menghasilkan dan menghasilkan)', 'BS', ['E1.2', 'E2.6', 'E6.3'], 'biaya akumulasi flok (atau nilai wajar bila dipilih)', '—'],
+      ['Persediaan pakan dan OVK', 'BS', ['E2.1', 'E2.3'], 'kg × harga', 'input_unit_cost'],
+      ['Persediaan telur', 'BS', ['E4.2', 'E4.3'], 'kg × biaya per kg', 'inventory_days'],
+      ['Beban pokok penjualan – telur dan ayam', 'P&L', ['E4.2', 'E5.5'], 'biaya flok dipindah saat dijual', 'cogs_per_unit'],
+      ['Beban pokok – biaya kemitraan', 'P&L', ['E5.4'], 'kg × tarif kemitraan', '—'],
+      ['Beban pokok – susut persediaan telur', 'P&L', ['E4.3'], 'kg susut × biaya', '—']
+    ];
+    const fs = FS.map((r) => ({ f: r[0], lk: r[1], d: r[3], v: r[4], cls: r[2].some((x) => x.split('.')[0] === S.stage) ? 'fr on' : 'fr',
+      steps: r[2].map((x) => { const st2 = x.split('.'); const isStep = st2.length === 2; return { t: isStep ? 'PR-' + x : x, cls: !isStep ? 'sc x' : (st2[0] === S.stage ? 'sc on' : 'sc'), go: isStep ? toStep(st2[0], st2[1]) : () => {} }; }) }));
+    const t = (k) => (S.tab === k ? 'tab on' : 'tab');
+    return {
+      tabs: { process: t('process'), budget: t('budget'), kontribusi: t('kontribusi') },
+      toProcess: () => this.setState({ tab: 'process' }), toBudget: () => this.setState({ tab: 'budget' }), toKontribusi: () => this.setState({ tab: 'kontribusi' }),
+      isProcess: S.tab === 'process', isBudget: S.tab === 'budget', isKontribusi: S.tab === 'kontribusi',
+      st: stView, showP: S.ovP, showU: S.ovU, showF: S.ovF,
+      ov: { p: S.ovP ? 'tg on' : 'tg', u: S.ovU ? 'tg on' : 'tg', f: S.ovF ? 'tg on' : 'tg', pp: String(S.ovP), up: String(S.ovU), fp: String(S.ovF), tp: () => this.setState({ ovP: !S.ovP }), tu: () => this.setState({ ovU: !S.ovU }), tf: () => this.setState({ ovF: !S.ovF }) },
+      kpi, sheets, sheetNote: NOTE[cur], rows, fb, msg: S.msg, onKey, onEditChange, onEditKey, editTxt: S.edit ? S.edit.txt : '', onEditBlur: () => commit(0, 0),
+      modelCls: S.fs ? 'model fs' : 'model', fsTxt: S.fs ? 'Keluar full screen' : 'Full screen', fsPressed: String(S.fs), toggleFs: () => this.setState({ fs: !S.fs }),
+      reset: () => { const n = Object.keys(S.over).length; this.setState({ over: {}, edit: null, msg: n ? 'Reset ' + n + ' asumsi.' : 'Asumsi sudah di nilai default.' }); },
+      views: [['produk', 'Per produk'], ['kandang', 'Per kandang'], ['matriks', 'Matriks produk × kandang']].map((v) => ({ label: v[1], cls: S.kview === v[0] ? 'pill on' : 'pill', pick: () => this.setState({ kview: v[0] }) })),
+      kv: { produk: S.kview === 'produk', kandang: S.kview === 'kandang', matriks: S.kview === 'matriks' },
+      go, nd, pk, isS, h, tn, tg, fs
+    };
+  }
+}
+</script>
+
+
+</body></html>

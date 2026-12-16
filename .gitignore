@@ -57,3 +57,6 @@ dist-fia
 
 # Python bytecode (scripts/fs_check.py and its tests)
 __pycache__/
+
+# Flowchart Factory sources: the owner's IP, never committed (docs/prd/industry-blueprints §0)
+content-src/
