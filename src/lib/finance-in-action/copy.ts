@@ -34,9 +34,6 @@ export const COPY = {
   conditionFilter: 'Capital in Motion condition',
   allConditions: 'All conditions',
   statusLegend: 'Status',
-  syntheticBanner:
-    'Preview build. Companies marked SYNTHETIC are invented, in round numbers, to exercise the viewer; no company and no filing stands behind their figures. The real companies listed are planned, with nothing built yet.',
-  syntheticBadge: 'SYNTHETIC',
   notStartedNoPage: 'Planned; no model yet.',
   notYetModelled: 'not yet modelled',
   notAvailable: 'not yet available',
