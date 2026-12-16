@@ -2,9 +2,13 @@
 # The old ref (rhwzvgklasvitocbbhvi) is a deleted project.
 project_id = "asypkbkiebjvvpimewfp"
 
-# Two edge functions. `book-file` (2026-10-24) signs short-lived R2 URLs for
+# Three edge functions. `book-file` (2026-10-24) signs short-lived R2 URLs for
 # the Books page's files (supabase/functions/book-file/, docs/books/R2-RUNBOOK.md);
 # like link-preview it reads as the caller, with no privileged client.
+# `blueprint-file` (2026-12-16) does the same for the Industry Blueprints'
+# business-plan files (docs/prd/industry-blueprints); it replaces
+# `toolkit-file` (2026-10-24, /finance/toolkits), whose slug the owner deletes
+# once blueprint-file is deployed. Both sign with supabase/functions/_shared/r2.ts.
 #
 # `link-preview` (2026-09-27). It resolves a pasted URL to
 # plain-text card metadata at authoring time, for admins only; see
@@ -31,4 +35,7 @@ project_id = "asypkbkiebjvvpimewfp"
 verify_jwt = true
 
 [functions.book-file]
+verify_jwt = true
+
+[functions.blueprint-file]
 verify_jwt = true

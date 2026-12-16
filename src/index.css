@@ -189,6 +189,28 @@
     --fia-changed: 48 100% 88%;          /* changed by an edit */
     --fia-edited: 145 70% 24%;           /* edited cell outline, 2px */
 
+    /* ── Industry Blueprints (docs/prd/industry-blueprints): the approved
+       mockup's process colours that no token above already carries. The
+       amber family marks what the open stage owns (step, tree node, FSLI
+       row, hidden pair); the rest are the swimlane chrome. Values are the
+       mockup's hex, converted. Text pairs, WCAG 2.x, measured on the mockup hex:
+       --bp-amber-ink on --bp-amber-soft 11,27:1, --bp-amber-badge on
+       --fia-changed 7,24:1, --bp-ink on white 13,16:1. */
+    --bp-amber: 41 100% 46%;             /* #eda100, the amber border */
+    --bp-amber-soft: 43 95% 84%;         /* #fde7b0, decision diamond, open-stage step chip */
+    --bp-amber-wash: 43 100% 95%;        /* #fff8e6, hidden-pair card, open-stage FSLI row */
+    --bp-amber-ink: 41 100% 12%;         /* #3d2a00, text on --bp-amber-soft */
+    --bp-amber-badge: 41 100% 21%;       /* #6b4a00, hidden-pair badge text */
+    --bp-ink: 215 25% 20%;               /* #263140, diagram text */
+    --bp-node-border: 216 22% 82%;       /* #c7cfdb, step and node outline */
+    --bp-lane-alt: 204 38% 97%;          /* #f6f9fb, every other swimlane */
+    --bp-external: 203 20% 92%;          /* #e7ecef, another cycle's box */
+    --bp-revenue: 205 100% 38%;          /* #0070c0, the waterfall's revenue bar */
+    --bp-negative: 0 62% 50%;            /* #cf3030, a loss: figures and the losing bar, 5,10:1 on white */
+    --bp-negative-soft: 0 74% 88%;       /* #f6caca, the losing bar's hatch */
+    --bp-navy: 221 51% 23%;              /* #1d3059, the plan's section rows and its 2028E rule; white on it 12,97:1 */
+    --bp-precedent: 26 90% 37%;          /* #b35309, the dashed outline on a formula's same-sheet inputs, 5,05:1 on white */
+
     /* ── The consolidation working paper (PRD site sweep 2026-10, R4.5).
        The workbook's own red and blue type (D10) and Excel's error cells
        (D8). Its precedent and dependent fills are --fia-precedent and

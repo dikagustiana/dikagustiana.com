@@ -1,0 +1,734 @@
+{
+  "schema": 1,
+  "origin": "mockup",
+  "entries": [
+    {
+      "code": "PRD-01",
+      "nameId": "Pabrik pengolahan",
+      "nameEn": "Processing plants",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per kg produk utama",
+      "drivers": [
+        "Harga jual rata-rata",
+        "Kredit co-product dan by-product",
+        "Biaya per kg"
+      ]
+    },
+    {
+      "code": "PRD-02",
+      "nameId": "Makanan olahan",
+      "nameEn": "Processed foods",
+      "group": "Produksi",
+      "stageCount": 7,
+      "root": "Margin kotor per pak",
+      "drivers": [
+        "Harga bersih per pak",
+        "Biaya per pak",
+        "Bahan per pak"
+      ]
+    },
+    {
+      "code": "PRD-03",
+      "nameId": "Makanan ringan dan roti",
+      "nameEn": "Snacks and bakery",
+      "group": "Produksi",
+      "stageCount": 7,
+      "root": "Margin kotor per pak",
+      "drivers": [
+        "Harga bersih per pak",
+        "Biaya per pak",
+        "Bahan per pak"
+      ]
+    },
+    {
+      "code": "PRD-04",
+      "nameId": "Susu dan minuman",
+      "nameEn": "Dairy and beverages",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin kotor per unit",
+      "drivers": [
+        "Harga bersih per unit",
+        "Biaya per unit",
+        "Bahan per unit"
+      ]
+    },
+    {
+      "code": "PRD-05",
+      "nameId": "Pakan ternak",
+      "nameEn": "Animal feed",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin kotor per ton",
+      "drivers": [
+        "Harga jual per ton",
+        "Biaya per ton",
+        "Bahan per ton pakan"
+      ]
+    },
+    {
+      "code": "PRD-06",
+      "nameId": "Unggas dan telur",
+      "nameEn": "Poultry and eggs",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per kg (telur atau ayam hidup)",
+      "drivers": [
+        "Harga rata-rata per kg",
+        "Kg per ekor",
+        "HDP"
+      ]
+    },
+    {
+      "code": "PRD-07",
+      "nameId": "Peternakan",
+      "nameEn": "Livestock",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per ekor (atau per liter)",
+      "drivers": [
+        "Nilai jual per ekor",
+        "Kg jual",
+        "Harga jual per kg"
+      ]
+    },
+    {
+      "code": "PRD-08",
+      "nameId": "Perikanan dan pengolahan ikan",
+      "nameEn": "Fisheries and seafood",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per kg produk beku",
+      "drivers": [
+        "Harga jual per kg",
+        "Size mix",
+        "Biaya per kg"
+      ]
+    },
+    {
+      "code": "PRD-09",
+      "nameId": "Perkebunan sawit",
+      "nameEn": "Palm oil plantations",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per ton CPO",
+      "drivers": [
+        "ASP CPO",
+        "Kredit inti sawit",
+        "Biaya per ton CPO"
+      ]
+    },
+    {
+      "code": "PRD-10",
+      "nameId": "Karet, tebu, dan kakao",
+      "nameEn": "Rubber, sugarcane, and cocoa",
+      "group": "Produksi",
+      "stageCount": 7,
+      "root": "Margin per kg produk",
+      "drivers": [
+        "ASP",
+        "Biaya per kg produk",
+        "Bahan per kg produk"
+      ]
+    },
+    {
+      "code": "PRD-11",
+      "nameId": "Penggilingan beras dan tepung",
+      "nameEn": "Rice and flour milling",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per kg beras/tepung",
+      "drivers": [
+        "Harga jual per kg",
+        "% beras kepala / jenis protein",
+        "Biaya per kg"
+      ]
+    },
+    {
+      "code": "PRD-12",
+      "nameId": "Pengolahan agri",
+      "nameEn": "Agri processing",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per kg produk utama",
+      "drivers": [
+        "Harga jual per kg",
+        "Biaya per kg",
+        "Bahan per kg produk"
+      ]
+    },
+    {
+      "code": "PRD-13",
+      "nameId": "Benih dan perdagangan hasil tani",
+      "nameEn": "Seeds and agri trading",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per kg terjual",
+      "drivers": [
+        "Harga jual bersih",
+        "Biaya landed per kg",
+        "Harga beli per kg kering"
+      ]
+    },
+    {
+      "code": "PRD-14",
+      "nameId": "Semen dan bahan bangunan",
+      "nameEn": "Cement and building materials",
+      "group": "Produksi",
+      "stageCount": 6,
+      "root": "Margin per ton semen",
+      "drivers": [
+        "ASP bersih",
+        "Biaya per ton semen",
+        "Faktor klinker"
+      ]
+    },
+    {
+      "code": "PRD-15",
+      "nameId": "Keramik dan sanitasi",
+      "nameEn": "Ceramics and sanitaryware",
+      "group": "Produksi",
+      "stageCount": 8,
+      "root": "Margin kotor per m²",
+      "drivers": [
+        "Harga jual rata-rata",
+        "Bauran grade",
+        "Bauran ukuran dan motif"
+      ]
+    },
+    {
+      "code": "PRD-16",
+      "nameId": "Baja dan logam",
+      "nameEn": "Steel and metal",
+      "group": "Produksi",
+      "stageCount": 7,
+      "root": "Margin kotor per ton",
+      "drivers": [
+        "Harga jual rata-rata",
+        "Harga acuan billet/coil",
+        "Bauran ukuran dan potongan pendek"
+      ]
+    },
+    {
+      "code": "PRD-17",
+      "nameId": "Plastik dan kemasan",
+      "nameEn": "Plastics and packaging",
+      "group": "Produksi",
+      "stageCount": 7,
+      "root": "Margin kotor per kg",
+      "drivers": [
+        "Harga jual rata-rata",
+        "Penyesuaian harga ke harga resin",
+        "Harga per pcs ÷ gram per pcs"
+      ]
+    },
+    {
+      "code": "PRD-18",
+      "nameId": "Kimia dan cat",
+      "nameEn": "Chemicals and paints",
+      "group": "Produksi",
+      "stageCount": 8,
+      "root": "Margin kotor per liter",
+      "drivers": [
+        "Harga jual rata-rata",
+        "Bauran SKU dan ukuran kemasan",
+        "Diskon toko dan program"
+      ]
+    },
+    {
+      "code": "PRD-19",
+      "nameId": "Kertas dan pulp",
+      "nameEn": "Paper and pulp",
+      "group": "Produksi",
+      "stageCount": 8,
+      "root": "Margin kotor per ton",
+      "drivers": [
+        "Harga jual rata-rata",
+        "Bauran grade dan gramatur",
+        "Volume jual"
+      ]
+    },
+    {
+      "code": "PRD-20",
+      "nameId": "Kayu dan mebel",
+      "nameEn": "Wood and furniture",
+      "group": "Produksi",
+      "stageCount": 8,
+      "root": "Margin kotor per unit",
+      "drivers": [
+        "Harga jual rata-rata",
+        "Harga per model (FOB / lokal)",
+        "Bauran model"
+      ]
+    },
+    {
+      "code": "PRD-21",
+      "nameId": "Tekstil dan garmen",
+      "nameEn": "Textiles and garments",
+      "group": "Produksi",
+      "stageCount": 8,
+      "root": "Margin kotor per pcs",
+      "drivers": [
+        "Harga jual rata-rata",
+        "Harga FOB atau ongkos CMT per style",
+        "Bauran style"
+      ]
+    },
+    {
+      "code": "PRD-22",
+      "nameId": "Suku cadang dan ban",
+      "nameEn": "Auto parts and tyres",
+      "group": "Produksi",
+      "stageCount": 8,
+      "root": "Margin kotor per pcs",
+      "drivers": [
+        "ASP",
+        "Bauran OEM vs aftermarket",
+        "Pass-through harga bahan"
+      ]
+    },
+    {
+      "code": "PRD-23",
+      "nameId": "Peralatan listrik",
+      "nameEn": "Electrical equipment",
+      "group": "Produksi",
+      "stageCount": 8,
+      "root": "Margin kotor per meter kabel",
+      "drivers": [
+        "Harga jual per meter",
+        "Premi konversi",
+        "Nilai tembaga per meter"
+      ]
+    },
+    {
+      "code": "PRD-24",
+      "nameId": "Alat kesehatan",
+      "nameEn": "Medical supplies",
+      "group": "Produksi",
+      "stageCount": 8,
+      "root": "Margin kotor per box",
+      "drivers": [
+        "Harga neto per box",
+        "Bauran kanal",
+        "Beban pokok per box"
+      ]
+    },
+    {
+      "code": "PRD-25",
+      "nameId": "Perawatan diri dan rumah tangga",
+      "nameEn": "Personal and home care",
+      "group": "Produksi",
+      "stageCount": 7,
+      "root": "Margin kotor per pcs",
+      "drivers": [
+        "Harga neto per pcs",
+        "Harga daftar per pcs",
+        "Potongan dagang"
+      ]
+    },
+    {
+      "code": "PRD-26",
+      "nameId": "Percetakan",
+      "nameEn": "Printing",
+      "group": "Produksi",
+      "stageCount": 7,
+      "root": "Margin per job",
+      "drivers": [
+        "Harga job",
+        "Revisi yang ditagih",
+        "Biaya aktual job"
+      ]
+    },
+    {
+      "code": "OPS-27",
+      "nameId": "Distribusi",
+      "nameEn": "Distribution",
+      "group": "Dagang & distribusi",
+      "stageCount": 7,
+      "root": "Kontribusi per unit setelah biaya layan",
+      "drivers": [
+        "Margin kotor per unit",
+        "Harga jual neto",
+        "Bauran pelanggan dan SKU"
+      ]
+    },
+    {
+      "code": "OPS-28",
+      "nameId": "Distribusi barang konsumsi",
+      "nameEn": "Consumer goods distribution",
+      "group": "Dagang & distribusi",
+      "stageCount": 7,
+      "root": "Kontribusi per karton setelah biaya layan",
+      "drivers": [
+        "Margin distributor per karton",
+        "Harga neto ke outlet",
+        "Bauran kanal"
+      ]
+    },
+    {
+      "code": "OPS-29",
+      "nameId": "Distribusi farmasi",
+      "nameEn": "Pharma distribution",
+      "group": "Dagang & distribusi",
+      "stageCount": 6,
+      "root": "Margin kontribusi per unit",
+      "drivers": [
+        "Gross margin per unit",
+        "ASP bersih",
+        "Bauran saluran"
+      ]
+    },
+    {
+      "code": "OPS-30",
+      "nameId": "Minimarket dan swalayan",
+      "nameEn": "Minimarkets and supermarkets",
+      "group": "Dagang & distribusi",
+      "stageCount": 6,
+      "root": "Kontribusi per toko per bulan",
+      "drivers": [
+        "Penjualan per toko",
+        "Traffic",
+        "Nilai per struk"
+      ]
+    },
+    {
+      "code": "OPS-31",
+      "nameId": "Ritel fesyen",
+      "nameEn": "Fashion retail",
+      "group": "Dagang & distribusi",
+      "stageCount": 6,
+      "root": "Margin realisasi per pcs",
+      "drivers": [
+        "Harga jual bersih",
+        "Sell-through harga penuh",
+        "Markdown rate"
+      ]
+    },
+    {
+      "code": "OPS-32",
+      "nameId": "Ritel elektronik",
+      "nameEn": "Electronics retail",
+      "group": "Dagang & distribusi",
+      "stageCount": 6,
+      "root": "Margin per transaksi",
+      "drivers": [
+        "Margin unit utama",
+        "HPP per SN",
+        "Margin aksesoris dan garansi"
+      ]
+    },
+    {
+      "code": "OPS-33",
+      "nameId": "Restoran dan kafe",
+      "nameEn": "Restaurants and cafes",
+      "group": "Dagang & distribusi",
+      "stageCount": 6,
+      "root": "Kontribusi outlet per bulan",
+      "drivers": [
+        "Transaksi per outlet",
+        "Kapasitas kursi",
+        "Average cheque"
+      ]
+    },
+    {
+      "code": "OPS-34",
+      "nameId": "Diler kendaraan dan alat berat",
+      "nameEn": "Vehicle and equipment dealers",
+      "group": "Dagang & distribusi",
+      "stageCount": 6,
+      "root": "Laba kotor diler per bulan",
+      "drivers": [
+        "Laba per unit baru",
+        "ASP bersih",
+        "Insentif ATPM"
+      ]
+    },
+    {
+      "code": "OPS-35",
+      "nameId": "Perdagangan barang industri",
+      "nameEn": "Industrial trading",
+      "group": "Dagang & distribusi",
+      "stageCount": 5,
+      "root": "Margin per order",
+      "drivers": [
+        "Gross margin",
+        "Harga jual",
+        "Landed cost aktual"
+      ]
+    },
+    {
+      "code": "OPS-36",
+      "nameId": "Distribusi perangkat IT",
+      "nameEn": "IT hardware distribution",
+      "group": "Dagang & distribusi",
+      "stageCount": 7,
+      "root": "Laba kotor per unit",
+      "drivers": [
+        "ASP",
+        "Bauran volume vs proyek",
+        "Volume jual"
+      ]
+    },
+    {
+      "code": "OPS-37",
+      "nameId": "Angkutan truk",
+      "nameEn": "Trucking",
+      "group": "Logistik",
+      "stageCount": 7,
+      "root": "Margin per trip",
+      "drivers": [
+        "Pendapatan per trip",
+        "Muatan per trip",
+        "Biaya per trip"
+      ]
+    },
+    {
+      "code": "OPS-38",
+      "nameId": "Pelayaran dan tongkang",
+      "nameEn": "Shipping and barging",
+      "group": "Logistik",
+      "stageCount": 6,
+      "root": "Margin per hari kapal",
+      "drivers": [
+        "TCE per hari",
+        "Freight per voyage",
+        "Demurrage"
+      ]
+    },
+    {
+      "code": "OPS-39",
+      "nameId": "Kargo dan forwarding",
+      "nameEn": "Freight and forwarding",
+      "group": "Logistik",
+      "stageCount": 6,
+      "root": "GP per shipment",
+      "drivers": [
+        "Pendapatan per shipment",
+        "Chargeable weight",
+        "Biaya pihak ketiga"
+      ]
+    },
+    {
+      "code": "OPS-40",
+      "nameId": "Pergudangan dan cold storage",
+      "nameEn": "Warehousing and cold storage",
+      "group": "Logistik",
+      "stageCount": 7,
+      "root": "Margin per palet-hari",
+      "drivers": [
+        "Pendapatan per palet-hari",
+        "Tarif palet-hari",
+        "Perputaran palet"
+      ]
+    },
+    {
+      "code": "OPS-41",
+      "nameId": "Bus dan rental mobil",
+      "nameEn": "Bus and car rental",
+      "group": "Logistik",
+      "stageCount": 7,
+      "root": "Margin per unit",
+      "drivers": [
+        "Pendapatan per unit",
+        "Hari tersewa",
+        "Biaya per unit"
+      ]
+    },
+    {
+      "code": "OPS-42",
+      "nameId": "Distribusi BBM dan gas",
+      "nameEn": "Fuel and gas distribution",
+      "group": "Logistik",
+      "stageCount": 6,
+      "root": "Margin per unit",
+      "drivers": [
+        "Spread",
+        "Jeda penyesuaian harga",
+        "Volume jual"
+      ]
+    },
+    {
+      "code": "OPS-43",
+      "nameId": "Jasa pelabuhan",
+      "nameEn": "Port services",
+      "group": "Logistik",
+      "stageCount": 7,
+      "root": "Margin per ton ditangani",
+      "drivers": [
+        "Yield per ton",
+        "Tarif kontrak per jasa",
+        "Diskon dan tarif di bawah kontrak"
+      ]
+    },
+    {
+      "code": "OPS-48",
+      "nameId": "Hotel dan resor",
+      "nameEn": "Hotels and resorts",
+      "group": "Jasa & properti",
+      "stageCount": 7,
+      "root": "Laba operasi per kamar tersedia",
+      "drivers": [
+        "RevPAR",
+        "Okupansi",
+        "Permintaan tertolak"
+      ]
+    },
+    {
+      "code": "OPS-49",
+      "nameId": "Rumah sakit dan klinik",
+      "nameEn": "Hospitals and clinics",
+      "group": "Jasa & properti",
+      "stageCount": 7,
+      "root": "Margin layanan",
+      "drivers": [
+        "Pendapatan rawat inap",
+        "BOR",
+        "ALOS"
+      ]
+    },
+    {
+      "code": "OPS-50",
+      "nameId": "Laboratorium",
+      "nameEn": "Laboratories",
+      "group": "Jasa & properti",
+      "stageCount": 6,
+      "root": "Margin per sampel",
+      "drivers": [
+        "Pendapatan per sampel",
+        "Parameter per sampel",
+        "Harga per parameter"
+      ]
+    },
+    {
+      "code": "OPS-51",
+      "nameId": "Sekolah",
+      "nameEn": "Schools",
+      "group": "Jasa & properti",
+      "stageCount": 6,
+      "root": "Margin per kursi tersedia per tahun",
+      "drivers": [
+        "Pendapatan per kursi tersedia",
+        "Okupansi kursi",
+        "Konversi PPDB"
+      ]
+    },
+    {
+      "code": "OPS-52",
+      "nameId": "Alih daya tenaga kerja",
+      "nameEn": "Manpower outsourcing",
+      "group": "Jasa & properti",
+      "stageCount": 6,
+      "root": "Margin per orang-bulan",
+      "drivers": [
+        "Billing rate efektif",
+        "Service fee markup",
+        "Lag eskalasi UMK"
+      ]
+    },
+    {
+      "code": "OPS-53",
+      "nameId": "Manajemen fasilitas",
+      "nameEn": "Facility management",
+      "group": "Jasa & properti",
+      "stageCount": 6,
+      "root": "Margin per lokasi per bulan",
+      "drivers": [
+        "Pendapatan lokasi",
+        "Nilai kontrak bulanan",
+        "Potongan KPI"
+      ]
+    },
+    {
+      "code": "OPS-54",
+      "nameId": "Inspeksi dan pengujian",
+      "nameEn": "Inspection and testing",
+      "group": "Jasa & properti",
+      "stageCount": 6,
+      "root": "Margin per hari-inspektur",
+      "drivers": [
+        "Tarif efektif per hari",
+        "Jam tunggu tertagih",
+        "Biaya inspektur per hari tertagih"
+      ]
+    },
+    {
+      "code": "OPS-55",
+      "nameId": "Wisata dan hiburan",
+      "nameEn": "Leisure and venues",
+      "group": "Jasa & properti",
+      "stageCount": 6,
+      "root": "NOI per hari buka",
+      "drivers": [
+        "Pengunjung per hari",
+        "Okupansi",
+        "Ditolak karena kapasitas"
+      ]
+    },
+    {
+      "code": "OPS-56",
+      "nameId": "Mal dan perkantoran",
+      "nameEn": "Malls and offices",
+      "group": "Jasa & properti",
+      "stageCount": 7,
+      "root": "NOI per m² NLA per bulan",
+      "drivers": [
+        "Okupansi",
+        "Retensi penyewa",
+        "Hari kosong"
+      ]
+    },
+    {
+      "code": "OPS-44",
+      "nameId": "Jasa pertambangan",
+      "nameEn": "Mining services",
+      "group": "Tambang & konstruksi",
+      "stageCount": 7,
+      "root": "Margin per bcm",
+      "drivers": [
+        "Tarif efektif",
+        "Formula eskalasi BBM",
+        "Volume tertagih"
+      ]
+    },
+    {
+      "code": "OPS-46",
+      "nameId": "Kontraktor",
+      "nameEn": "Contractors",
+      "group": "Tambang & konstruksi",
+      "stageCount": 7,
+      "root": "Margin kotor proyek",
+      "drivers": [
+        "Nilai kontrak efektif",
+        "Markup penawaran",
+        "VO disetujui vs klaim"
+      ]
+    },
+    {
+      "code": "PRD-45",
+      "nameId": "Pertambangan",
+      "nameEn": "Mining",
+      "group": "Tambang & konstruksi",
+      "stageCount": 7,
+      "root": "Laba kotor per ton",
+      "drivers": [
+        "ASP",
+        "Kualitas jual",
+        "Ton jual"
+      ]
+    },
+    {
+      "code": "PRD-47",
+      "nameId": "Beton pracetak dan siap pakai",
+      "nameEn": "Precast and ready mix",
+      "group": "Tambang & konstruksi",
+      "stageCount": 7,
+      "root": "Margin per m³",
+      "drivers": [
+        "ASP per m³",
+        "Bauran mutu",
+        "m³ diterima pelanggan"
+      ]
+    }
+  ]
+}

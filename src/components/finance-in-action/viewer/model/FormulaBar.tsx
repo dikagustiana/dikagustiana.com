@@ -10,6 +10,10 @@
  * another; an address that names no value cell says why under the box and
  * leaves the selection and the focus where they were. Escape puts the address
  * back. On a phone the bar is one line, cut short; the inspector holds it all.
+ *
+ * A workbook without the inspector (an Industry Blueprint's business plan)
+ * gives the bar a second line, `detail`: what the cell is in words, buttons to
+ * the cells it reads on other sheets, and where its figure is measured.
  */
 import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import { COPY } from '@/lib/finance-in-action/copy';
@@ -84,6 +88,7 @@ export function FormulaBar({
   onGo,
   text,
   edit,
+  detail,
 }: {
   /** The selection's address, or empty. */
   address: string;
@@ -93,6 +98,8 @@ export function FormulaBar({
   text: string;
   /** Present when the selected cell is an assumption. */
   edit?: FormulaBarEdit | null;
+  /** A second line under the bar. */
+  detail?: ReactNode;
 }) {
   const [editing, setEditing] = useState(false);
   const [spoken, setSpoken] = useState(text);
@@ -116,7 +123,7 @@ export function FormulaBar({
   const body = 'min-w-0 flex-1 px-2 py-1 tabular-nums text-foreground';
   /** One line cut short on a phone (the inspector holds it all); in full from a tablet up. */
   const wrap = 'truncate md:whitespace-normal md:break-words';
-  return (
+  const bar = (
     <div role="group" aria-label={COPY.formulaBar} className="relative flex min-h-11 items-stretch border-y border-border bg-background text-[13px]">
       <NameBox address={address} onGo={onGo} />
       <span aria-hidden="true" className="hidden flex-none items-center border-r border-border px-2.5 italic text-muted-foreground lg:flex">
@@ -148,6 +155,15 @@ export function FormulaBar({
       <span className="sr-only" aria-live="polite">
         {spoken}
       </span>
+    </div>
+  );
+  if (detail === undefined) return bar;
+  return (
+    <div>
+      {bar}
+      <div data-formula-detail className="flex min-h-[1.875rem] flex-wrap items-center gap-x-1.5 gap-y-1 border-b border-border bg-background px-2.5 py-1 text-[12.5px] text-muted-foreground">
+        {detail}
+      </div>
     </div>
   );
 }

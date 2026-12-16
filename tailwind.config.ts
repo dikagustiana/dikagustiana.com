@@ -118,6 +118,23 @@ export default {
           changed: "hsl(var(--fia-changed))",
           edited: "hsl(var(--fia-edited))",
         },
+        // Industry Blueprints process colours (docs/prd/industry-blueprints); values in src/index.css.
+        bp: {
+          amber: "hsl(var(--bp-amber))",
+          "amber-soft": "hsl(var(--bp-amber-soft))",
+          "amber-wash": "hsl(var(--bp-amber-wash))",
+          "amber-ink": "hsl(var(--bp-amber-ink))",
+          "amber-badge": "hsl(var(--bp-amber-badge))",
+          ink: "hsl(var(--bp-ink))",
+          "node-border": "hsl(var(--bp-node-border))",
+          "lane-alt": "hsl(var(--bp-lane-alt))",
+          external: "hsl(var(--bp-external))",
+          revenue: "hsl(var(--bp-revenue))",
+          negative: "hsl(var(--bp-negative))",
+          "negative-soft": "hsl(var(--bp-negative-soft))",
+          navy: "hsl(var(--bp-navy))",
+          precedent: "hsl(var(--bp-precedent))",
+        },
         // The consolidation working paper (PRD site sweep 2026-10, R4.5); values in src/index.css.
         wb: {
           red: "hsl(var(--wb-red))",

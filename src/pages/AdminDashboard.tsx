@@ -19,7 +19,9 @@ import {
   ArrowRight,
   PenLine,
   LineChart,
+  FileSpreadsheet,
 } from 'lucide-react';
+import { ADMIN_BLUEPRINTS_PATH } from '@/lib/blueprints/routes';
 
 export default function AdminDashboard() {
   const { isAdmin, isLoading: authLoading, user } = useAuth();
@@ -154,6 +156,20 @@ export default function AdminDashboard() {
                 <div>
                   <h3 className="font-semibold text-lg">Books</h3>
                   <p className="text-sm text-muted-foreground">Shelves, books, synopses</p>
+                </div>
+              </CardContent>
+            </Link>
+          </Card>
+
+          <Card className="group hover:shadow-md transition-shadow cursor-pointer">
+            <Link to={ADMIN_BLUEPRINTS_PATH}>
+              <CardContent className="p-6 flex items-center gap-4">
+                <div className="p-3 rounded-full bg-muted text-foreground group-hover:bg-muted/80 transition-colors">
+                  <FileSpreadsheet className="h-6 w-6" />
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg">Industry Blueprints</h3>
+                  <p className="text-sm text-muted-foreground">Statuses, versions, plan files, publish</p>
                 </div>
               </CardContent>
             </Link>

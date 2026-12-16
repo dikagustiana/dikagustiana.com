@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8">
+<title>Industry Blueprints</title>
+<script src="f6480695-704e-4492-8672-7022a2580f3b"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("c981d2cc-1baf-4f7e-a073-87bf4434b437") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("1e2f6255-e954-49b2-a09b-fd04be1cd0c3") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fcdbc9ea-bd20-44fe-a70e-c6e14fd83615") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("ee1c95e5-9f82-4388-a204-316a00a6107f") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("c981d2cc-1baf-4f7e-a073-87bf4434b437") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("1e2f6255-e954-49b2-a09b-fd04be1cd0c3") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fcdbc9ea-bd20-44fe-a70e-c6e14fd83615") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("ee1c95e5-9f82-4388-a204-316a00a6107f") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("c981d2cc-1baf-4f7e-a073-87bf4434b437") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("1e2f6255-e954-49b2-a09b-fd04be1cd0c3") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fcdbc9ea-bd20-44fe-a70e-c6e14fd83615") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("ee1c95e5-9f82-4388-a204-316a00a6107f") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("c981d2cc-1baf-4f7e-a073-87bf4434b437") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("1e2f6255-e954-49b2-a09b-fd04be1cd0c3") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fcdbc9ea-bd20-44fe-a70e-c6e14fd83615") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("ee1c95e5-9f82-4388-a204-316a00a6107f") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M0knj-SA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M9knj-SA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M2knj-SA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M3knj-SA.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M5kng.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt23MafadWQ.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt23FafadWQ.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt23OafadWQ.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt23PafadWQ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Spectral';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("5cb01bcf-038c-48ec-8fa8-24b189c83917") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0;background:#fafafa}
+a{color:#214983}a:hover{color:#17345e}
+button{font:inherit;cursor:pointer}
+.chip{min-height:44px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:500;border:1px solid #dadfe7;background:#fff;color:#212a36}
+.chip:hover{background:#ebf1f4}
+.chip.on{background:#1f2937;border-color:#1f2937;color:#fff;font-weight:600}
+.card{display:flex;flex-direction:column;gap:10px;padding:18px;border:1px solid #dadfe7;border-radius:8px;background:#fff;text-decoration:none;color:#212a36;min-height:208px;box-sizing:border-box}
+.card:hover{border-color:#214983}
+.card:hover .ct{color:#214983}
+.st{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid #dadfe7;color:#627084;background:#fafafa}
+.st.ok{border-color:#0f572d;color:#0f572d;background:#dff6e8}
+button:focus-visible,a:focus-visible{outline:2px solid #214983;outline-offset:2px}
+</style>
+</helmet>
+<div style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #212a36; background: #fafafa">
+<header style="background: #1f2937">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 16px; min-height: 64px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<div aria-hidden="true" style="width: 32px; height: 32px; border-radius: 6px; background: #f4f1ea; margin-right: 16px"></div>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); text-decoration: none">Home</a>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); text-decoration: none">Foundations of Knowing</a>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); text-decoration: none">Accounting</a>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: #fff; background: rgba(255,255,255,.1); border-radius: 6px; text-decoration: none">Finance</a>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); text-decoration: none">Green Transition</a>
+<a href="#" style="padding: 8px 12px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); text-decoration: none">The Next Big Thing</a>
+</div>
+</header>
+<div style="border-bottom: 1px solid #dadfe7"><nav aria-label="Breadcrumb" style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; font-size: 13px; color: #627084">Home › Finance › <span style="color: #212a36">Industry Blueprints</span></nav></div>
+<main style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 64px">
+<h1 style="margin: 0 0 8px; font-family: Spectral, Georgia, serif; font-weight: 700; font-size: 40px; line-height: 1.15">Industry Blueprints</h1>
+<p style="margin: 0 0 8px; max-width: 720px; font-size: 16px; line-height: 1.65; color: #627084">Cetak biru per sub-industri. Masing-masing menunjukkan bagaimana nilai tercipta di setiap tahap operasi, business plan yang driver-nya bisa ditelusuri ke langkah tempat angka itu diukur, dan kontribusi per produk dan per pelanggan.</p>
+<p style="margin: 0 0 28px; font-size: 13px; color: #627084">Semua angka ilustratif, bukan data perusahaan mana pun.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 20px; border-bottom: 1px solid #dadfe7">
+<sc-for list="{{groupChips}}" as="g" hint-placeholder-count="6">
+<button class="{{g.cls}}" sc-camel-on-click="{{g.pick}}" aria-pressed="{{g.pressed}}">{{g.label}}</button>
+</sc-for>
+</div>
+<p style="margin: 12px 0 0; font-size: 13px; color: #627084">{{summary}}</p>
+<sc-for list="{{groups}}" as="grp" hint-placeholder-count="2">
+<section style="margin-top: 36px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 10px; margin-bottom: 16px; border-bottom: 1px solid #212a36">
+<h2 style="margin: 0; font-size: 20px; font-weight: 700">{{grp.name}}</h2>
+<span style="font-size: 12px; color: #627084">{{grp.count}}</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
+<sc-for list="{{grp.items}}" as="it" hint-placeholder-count="4">
+<a class="card" href="{{it.href}}">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-size: 11px; color: #627084"><span style="font-family: ui-monospace, monospace">{{it.code}}</span><span>{{it.stages}}</span></div>
+<div>
+<div class="ct" style="font-family: Spectral, Georgia, serif; font-size: 19px; font-weight: 700; line-height: 1.25">{{it.idn}}</div>
+<div style="font-size: 12px; color: #627084; margin-top: 2px">{{it.en}}</div>
+</div>
+<div style="font-size: 12px; color: #627084; line-height: 1.5"><span style="color: #212a36; font-weight: 600">{{it.root}}</span> ← {{it.drv}}</div>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px">
+<span class="st ok">Process ✓</span>
+<span class="{{it.bCls}}">{{it.bTxt}}</span>
+<span class="{{it.kCls}}">{{it.kTxt}}</span>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+</sc-for>
+<section style="margin-top: 48px; padding: 20px; border: 1px dashed #dadfe7; border-radius: 8px">
+<h2 style="margin: 0 0 6px; font-size: 18px; font-weight: 700">Cross-industry <span style="font-size: 12px; font-weight: 500; color: #627084">segera</span></h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #627084">Template umum yang dipakai di semua sub-industri: budget, three-statement, arus kas mingguan dan bulanan, headcount, capex, jadwal utang, sensitivitas, laporan manajemen, DCF dan comparables.</p>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:4300}}">
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { g: 'Semua' }; }
+  renderVals() {
+    const R = [["PRD-01", "Pabrik pengolahan", "Processing plants", "Produksi", 6, "Margin per kg produk utama", ["Harga jual rata-rata", "Kredit co-product dan by-product", "Biaya per kg"]], ["PRD-02", "Makanan olahan", "Processed foods", "Produksi", 7, "Margin kotor per pak", ["Harga bersih per pak", "Biaya per pak", "Bahan per pak"]], ["PRD-03", "Makanan ringan dan roti", "Snacks and bakery", "Produksi", 7, "Margin kotor per pak", ["Harga bersih per pak", "Biaya per pak", "Bahan per pak"]], ["PRD-04", "Susu dan minuman", "Dairy and beverages", "Produksi", 6, "Margin kotor per unit", ["Harga bersih per unit", "Biaya per unit", "Bahan per unit"]], ["PRD-05", "Pakan ternak", "Animal feed", "Produksi", 6, "Margin kotor per ton", ["Harga jual per ton", "Biaya per ton", "Bahan per ton pakan"]], ["PRD-06", "Unggas dan telur", "Poultry and eggs", "Produksi", 6, "Margin per kg (telur atau ayam hidup)", ["Harga rata-rata per kg", "Kg per ekor", "HDP"]], ["PRD-07", "Peternakan", "Livestock", "Produksi", 6, "Margin per ekor (atau per liter)", ["Nilai jual per ekor", "Kg jual", "Harga jual per kg"]], ["PRD-08", "Perikanan dan pengolahan ikan", "Fisheries and seafood", "Produksi", 6, "Margin per kg produk beku", ["Harga jual per kg", "Size mix", "Biaya per kg"]], ["PRD-09", "Perkebunan sawit", "Palm oil plantations", "Produksi", 6, "Margin per ton CPO", ["ASP CPO", "Kredit inti sawit", "Biaya per ton CPO"]], ["PRD-10", "Karet, tebu, dan kakao", "Rubber, sugarcane, and cocoa", "Produksi", 7, "Margin per kg produk", ["ASP", "Biaya per kg produk", "Bahan per kg produk"]], ["PRD-11", "Penggilingan beras dan tepung", "Rice and flour milling", "Produksi", 6, "Margin per kg beras/tepung", ["Harga jual per kg", "% beras kepala / jenis protein", "Biaya per kg"]], ["PRD-12", "Pengolahan agri", "Agri processing", "Produksi", 6, "Margin per kg produk utama", ["Harga jual per kg", "Biaya per kg", "Bahan per kg produk"]], ["PRD-13", "Benih dan perdagangan hasil tani", "Seeds and agri trading", "Produksi", 6, "Margin per kg terjual", ["Harga jual bersih", "Biaya landed per kg", "Harga beli per kg kering"]], ["PRD-14", "Semen dan bahan bangunan", "Cement and building materials", "Produksi", 6, "Margin per ton semen", ["ASP bersih", "Biaya per ton semen", "Faktor klinker"]], ["PRD-15", "Keramik dan sanitasi", "Ceramics and sanitaryware", "Produksi", 8, "Margin kotor per m²", ["Harga jual rata-rata", "Bauran grade", "Bauran ukuran dan motif"]], ["PRD-16", "Baja dan logam", "Steel and metal", "Produksi", 7, "Margin kotor per ton", ["Harga jual rata-rata", "Harga acuan billet/coil", "Bauran ukuran dan potongan pendek"]], ["PRD-17", "Plastik dan kemasan", "Plastics and packaging", "Produksi", 7, "Margin kotor per kg", ["Harga jual rata-rata", "Penyesuaian harga ke harga resin", "Harga per pcs ÷ gram per pcs"]], ["PRD-18", "Kimia dan cat", "Chemicals and paints", "Produksi", 8, "Margin kotor per liter", ["Harga jual rata-rata", "Bauran SKU dan ukuran kemasan", "Diskon toko dan program"]], ["PRD-19", "Kertas dan pulp", "Paper and pulp", "Produksi", 8, "Margin kotor per ton", ["Harga jual rata-rata", "Bauran grade dan gramatur", "Volume jual"]], ["PRD-20", "Kayu dan mebel", "Wood and furniture", "Produksi", 8, "Margin kotor per unit", ["Harga jual rata-rata", "Harga per model (FOB / lokal)", "Bauran model"]], ["PRD-21", "Tekstil dan garmen", "Textiles and garments", "Produksi", 8, "Margin kotor per pcs", ["Harga jual rata-rata", "Harga FOB atau ongkos CMT per style", "Bauran style"]], ["PRD-22", "Suku cadang dan ban", "Auto parts and tyres", "Produksi", 8, "Margin kotor per pcs", ["ASP", "Bauran OEM vs aftermarket", "Pass-through harga bahan"]], ["PRD-23", "Peralatan listrik", "Electrical equipment", "Produksi", 8, "Margin kotor per meter kabel", ["Harga jual per meter", "Premi konversi", "Nilai tembaga per meter"]], ["PRD-24", "Alat kesehatan", "Medical supplies", "Produksi", 8, "Margin kotor per box", ["Harga neto per box", "Bauran kanal", "Beban pokok per box"]], ["PRD-25", "Perawatan diri dan rumah tangga", "Personal and home care", "Produksi", 7, "Margin kotor per pcs", ["Harga neto per pcs", "Harga daftar per pcs", "Potongan dagang"]], ["PRD-26", "Percetakan", "Printing", "Produksi", 7, "Margin per job", ["Harga job", "Revisi yang ditagih", "Biaya aktual job"]], ["OPS-27", "Distribusi", "Distribution", "Dagang & distribusi", 7, "Kontribusi per unit setelah biaya layan", ["Margin kotor per unit", "Harga jual neto", "Bauran pelanggan dan SKU"]], ["OPS-28", "Distribusi barang konsumsi", "Consumer goods distribution", "Dagang & distribusi", 7, "Kontribusi per karton setelah biaya layan", ["Margin distributor per karton", "Harga neto ke outlet", "Bauran kanal"]], ["OPS-29", "Distribusi farmasi", "Pharma distribution", "Dagang & distribusi", 6, "Margin kontribusi per unit", ["Gross margin per unit", "ASP bersih", "Bauran saluran"]], ["OPS-30", "Minimarket dan swalayan", "Minimarkets and supermarkets", "Dagang & distribusi", 6, "Kontribusi per toko per bulan", ["Penjualan per toko", "Traffic", "Nilai per struk"]], ["OPS-31", "Ritel fesyen", "Fashion retail", "Dagang & distribusi", 6, "Margin realisasi per pcs", ["Harga jual bersih", "Sell-through harga penuh", "Markdown rate"]], ["OPS-32", "Ritel elektronik", "Electronics retail", "Dagang & distribusi", 6, "Margin per transaksi", ["Margin unit utama", "HPP per SN", "Margin aksesoris dan garansi"]], ["OPS-33", "Restoran dan kafe", "Restaurants and cafes", "Dagang & distribusi", 6, "Kontribusi outlet per bulan", ["Transaksi per outlet", "Kapasitas kursi", "Average cheque"]], ["OPS-34", "Diler kendaraan dan alat berat", "Vehicle and equipment dealers", "Dagang & distribusi", 6, "Laba kotor diler per bulan", ["Laba per unit baru", "ASP bersih", "Insentif ATPM"]], ["OPS-35", "Perdagangan barang industri", "Industrial trading", "Dagang & distribusi", 5, "Margin per order", ["Gross margin", "Harga jual", "Landed cost aktual"]], ["OPS-36", "Distribusi perangkat IT", "IT hardware distribution", "Dagang & distribusi", 7, "Laba kotor per unit", ["ASP", "Bauran volume vs proyek", "Volume jual"]], ["OPS-37", "Angkutan truk", "Trucking", "Logistik", 7, "Margin per trip", ["Pendapatan per trip", "Muatan per trip", "Biaya per trip"]], ["OPS-38", "Pelayaran dan tongkang", "Shipping and barging", "Logistik", 6, "Margin per hari kapal", ["TCE per hari", "Freight per voyage", "Demurrage"]], ["OPS-39", "Kargo dan forwarding", "Freight and forwarding", "Logistik", 6, "GP per shipment", ["Pendapatan per shipment", "Chargeable weight", "Biaya pihak ketiga"]], ["OPS-40", "Pergudangan dan cold storage", "Warehousing and cold storage", "Logistik", 7, "Margin per palet-hari", ["Pendapatan per palet-hari", "Tarif palet-hari", "Perputaran palet"]], ["OPS-41", "Bus dan rental mobil", "Bus and car rental", "Logistik", 7, "Margin per unit", ["Pendapatan per unit", "Hari tersewa", "Biaya per unit"]], ["OPS-42", "Distribusi BBM dan gas", "Fuel and gas distribution", "Logistik", 6, "Margin per unit", ["Spread", "Jeda penyesuaian harga", "Volume jual"]], ["OPS-43", "Jasa pelabuhan", "Port services", "Logistik", 7, "Margin per ton ditangani", ["Yield per ton", "Tarif kontrak per jasa", "Diskon dan tarif di bawah kontrak"]], ["OPS-48", "Hotel dan resor", "Hotels and resorts", "Jasa & properti", 7, "Laba operasi per kamar tersedia", ["RevPAR", "Okupansi", "Permintaan tertolak"]], ["OPS-49", "Rumah sakit dan klinik", "Hospitals and clinics", "Jasa & properti", 7, "Margin layanan", ["Pendapatan rawat inap", "BOR", "ALOS"]], ["OPS-50", "Laboratorium", "Laboratories", "Jasa & properti", 6, "Margin per sampel", ["Pendapatan per sampel", "Parameter per sampel", "Harga per parameter"]], ["OPS-51", "Sekolah", "Schools", "Jasa & properti", 6, "Margin per kursi tersedia per tahun", ["Pendapatan per kursi tersedia", "Okupansi kursi", "Konversi PPDB"]], ["OPS-52", "Alih daya tenaga kerja", "Manpower outsourcing", "Jasa & properti", 6, "Margin per orang-bulan", ["Billing rate efektif", "Service fee markup", "Lag eskalasi UMK"]], ["OPS-53", "Manajemen fasilitas", "Facility management", "Jasa & properti", 6, "Margin per lokasi per bulan", ["Pendapatan lokasi", "Nilai kontrak bulanan", "Potongan KPI"]], ["OPS-54", "Inspeksi dan pengujian", "Inspection and testing", "Jasa & properti", 6, "Margin per hari-inspektur", ["Tarif efektif per hari", "Jam tunggu tertagih", "Biaya inspektur per hari tertagih"]], ["OPS-55", "Wisata dan hiburan", "Leisure and venues", "Jasa & properti", 6, "NOI per hari buka", ["Pengunjung per hari", "Okupansi", "Ditolak karena kapasitas"]], ["OPS-56", "Mal dan perkantoran", "Malls and offices", "Jasa & properti", 7, "NOI per m² NLA per bulan", ["Okupansi", "Retensi penyewa", "Hari kosong"]], ["OPS-44", "Jasa pertambangan", "Mining services", "Tambang & konstruksi", 7, "Margin per bcm", ["Tarif efektif", "Formula eskalasi BBM", "Volume tertagih"]], ["OPS-46", "Kontraktor", "Contractors", "Tambang & konstruksi", 7, "Margin kotor proyek", ["Nilai kontrak efektif", "Markup penawaran", "VO disetujui vs klaim"]], ["PRD-45", "Pertambangan", "Mining", "Tambang & konstruksi", 7, "Laba kotor per ton", ["ASP", "Kualitas jual", "Ton jual"]], ["PRD-47", "Beton pracetak dan siap pakai", "Precast and ready mix", "Tambang & konstruksi", 7, "Margin per m³", ["ASP per m³", "Bauran mutu", "m³ diterima pelanggan"]]];
+    const budgetOk = ['PRD-06', 'OPS-40', 'OPS-37', 'OPS-27'];
+    const order = ['Semua', 'Produksi', 'Dagang & distribusi', 'Logistik', 'Jasa & properti', 'Tambang & konstruksi'];
+    const groupChips = order.map((label) => ({ label, cls: this.state.g === label ? 'chip on' : 'chip', pressed: String(this.state.g === label), pick: () => this.setState({ g: label }) }));
+    const groups = [];
+    R.forEach((r) => {
+      if (this.state.g !== 'Semua' && r[3] !== this.state.g) return;
+      let g = groups.find((x) => x.name === r[3]);
+      if (!g) { g = { name: r[3], items: [] }; groups.push(g); }
+      const ok = budgetOk.indexOf(r[0]) >= 0;
+      g.items.push({ code: r[0], idn: r[1], en: r[2], stages: r[4] + ' tahap', root: r[5], drv: r[6].join(', '), href: r[0] === 'PRD-06' ? 'Detail.dc.html' : '#', bCls: ok ? 'st ok' : 'st', bTxt: ok ? 'Business plan ✓' : 'Business plan segera', kCls: ok ? 'st ok' : 'st', kTxt: ok ? 'Kontribusi ✓' : 'Kontribusi segera' });
+    });
+    groups.forEach((g) => { g.count = g.items.length + ' sub-industri'; });
+    const n = groups.reduce((s, g) => s + g.items.length, 0);
+    return { groupChips, groups, summary: n + ' sub-industri. Business plan dan Kontribusi menyusul per sub-industri; contoh lengkap: Unggas dan telur (PRD-06).' };
+  }
+}
+</script>
+
+
+</body></html>

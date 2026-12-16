@@ -91,10 +91,19 @@ Converted to `.maybeSingle()` across seven query modules.
 | `/accounting/statutory-reporting` | StatutoryReporting | — | public | OK (3294) | OK (3301) | OK (3334) | ok | OK |
 | `/accounting/consolidation/:topic` | ConsolidationDetail | essays | public | OK (665) | OK (672) | OK (705) | ok | OK |
 | `/finance` | FinanceLanding | finance_* | public | OK (1179) | OK (1186) | OK (1219) | ok | OK |
-| `/finance/finance-in-motion` | FinanceInMotion | — | public | OK (6308) | OK (6315) | OK (6348) | ok | OK |
-| `/finance/capital-in-motion/:conditionSlug` | CapitalConditionDetail | — | public | OK (482) | OK (489) | OK (522) | ok | OK |
+| `/finance/finance-in-motion` | Navigate (replace) → `/finance/finance-in-action/capital-in-motion` | — | public | redirect | redirect | redirect | — | Redirect since 2026-10-24 (finance restructure); the row's sweep figures were FinanceInMotion's and are retired. Verified by `tests/e2e/finance-restructure.spec.ts` and `tests/unit/capitalInMotionRoutes.test.tsx` |
+| `/finance/capital-in-motion/:conditionSlug` | Navigate (replace) → `/finance/finance-in-action/capital-in-motion/:conditionSlug` | — | public | redirect | redirect | redirect | — | Redirect, slug, query and fragment kept (2026-10-24). Verified as above |
 | `/finance/finance-in-action` | FinanceInActionIndex | finance_* | public | OK (642) | OK (649) | OK (682) | ok | OK |
 | `/finance/finance-in-action/:modelSlug` | FinanceModelDetail | finance_* | public | OK (494) | OK (501) | OK (534) | ok | OK |
+| `/finance/finance-in-action/capital-in-motion` | FinanceInMotion | — | public | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
+| `/finance/finance-in-action/capital-in-motion/:conditionSlug` | CapitalConditionDetail | `fia.model_packages` (with `VITE_FIA_LIVE`) | public | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
+| `/finance/capital-allocation` | Navigate (replace) → `/finance/finance-in-action/capital-in-motion` | — | public | redirect | redirect | redirect | — | Redirect since 2026-10-24; see "Finance restructure" |
+| `/finance/capital-allocation/:conditionSlug` | Navigate (replace) → `/finance/finance-in-action/capital-in-motion/:conditionSlug` | — | public | redirect | redirect | redirect | — | Redirect since 2026-10-24; see "Finance restructure" |
+| `/finance/toolkits` | Navigate (replace) → `/finance/blueprints` | — | public | redirect | redirect | redirect | — | Redirect since 2026-12-16 (Toolkits became Industry Blueprints); see "Industry Blueprints" |
+| `/finance/blueprints` | BlueprintsIndex | `blueprints`, `blueprint_versions` (migration 20261216120000, not yet applied) and the committed content index | public | see below | see below | see below | — | New 2026-12-16; `?grup=` filters by group; see "Industry Blueprints" |
+| `/finance/blueprints/:code` | BlueprintDetail | as above, plus the committed PRD-06 content | public | see below | see below | see below | — | New 2026-12-16; `?tab=process\|plan\|kontribusi`, `&stage=E2&step=E2.1` (process), `&sheet=as&cell=C17` (plan); see "Industry Blueprints" |
+| `/finance/kawasan` | KawasanPage (VITE_WORLD_KAWASAN) / NotFound (flag off) | `fia.model_packages` through the world's data boundary | public | see below | see below | see below | — | Address unchanged; entry from Finance in Action's company models and the Finance › Finance in Action › Industrial estate breadcrumb since 2026-12-13 (v2 §2 D); see "Finance restructure v2" |
+| `/finance/kawasan/:ticker` | KawasanPage (VITE_WORLD_KAWASAN) / NotFound (flag off) | as above | public | see below | see below | see below | — | As above |
 | `/finance/:track` | FinanceTrackIndex | finance_* | public | OK (1364) | OK (1371) | OK (1404) | ok | OK |
 | `/finance/:track/:moduleSlug` | FinanceModulePage | essays, finance_* | public | OK (1018) | OK (1025) | OK (1437) | ok | OK |
 | `/finance/:track/:moduleSlug/:essaySlug` | FinanceEssayPage | essays, finance_* | public | OK (454) | OK (23435) | OK (23468) | ok | OK |
@@ -143,8 +152,115 @@ Converted to `.maybeSingle()` across seven query modules.
 | `/admin/writer/:section/list` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (37297) | ok | OK — gated correctly |
 | `/admin/writer/:section/:slug` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (44713) | ok | OK — gated correctly |
 | `/admin/content/:id` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (21745) | ok | OK — gated correctly |
+| `/admin/toolkits` | Navigate (replace) → `/admin/blueprints` | — | admin | redirect | redirect | redirect | — | Redirect since 2026-12-16; see "Industry Blueprints" |
+| `/admin/blueprints` | RequireAdmin → AdminBlueprints | `blueprints`, `blueprint_versions`, `blueprint_modules`, `finance_modules` (not yet applied) | admin | see below | see below | see below | — | New 2026-12-16; see "Industry Blueprints" |
 | `/the-next-big-thing` | TheNextBigThing | — | public | OK (1107) | OK (1114) | OK (1157) | ok | OK |
 | `/the-next-big-thing/:slug` | NextBigThingEssayPage | essays | public | 404 | 404 | 404 | ok | OK — 404 by design |
+
+## Finance restructure (2026-10-24, docs/prd/finance-restructure)
+
+Not a live three-identity sweep: the `toolkits` tables, `fia.slate_progress` and the
+`toolkit-file` function are not in production until their migrations are approved and
+applied. What was run, on branch `feat/finance-restructure`:
+
+| route | how verified | result |
+|---|---|---|
+| `/finance` | dev server (`VITE_FIA_LIVE=true`) reading production as anon; `tests/e2e/finance-restructure.spec.ts`; `tests/unit/financeLandingSection06.test.tsx` | six cards: 01–04 tracks, 05 Finance in Action (sub-entries Capital in Motion, Company models), 06 Toolkits; every card link resolves; no Capital Allocation card |
+| `/finance/finance-in-action` | dev server, live; `tests/unit/conditionIndex.test.tsx`, `fiaCoverage.test.tsx` | subsection A (21 conditions; 03 lists ADRO, INDY, ITMG, PTBA) then B (company models with the coverage line: A121 4 of 4, B121 2 of 2, J411 2 of 2 modelled) |
+| `/finance/finance-in-action/capital-in-motion` | `capitalInMotionRoutes.test.tsx`; e2e redirects | the 21 conditions; cards open the new detail address |
+| `/finance/finance-in-action/capital-in-motion/:conditionSlug` | dev server, live (`commodity-windfall`); `fia-adro-sections.spec.ts` (FIA config); `conditionCompanies.test.tsx` | "Companies exhibiting this condition": ADRO, INDY, ITMG, PTBA, each to `/finance/finance-in-action/<ticker>#fia-conditions`. In a build with neither FIA flag the block is compiled out with the viewer |
+| `/finance/finance-in-action/:modelSlug` | dev server, live (`adro`); `fia-adro-sections.spec.ts`; `fiaModelPage.test.tsx` | "Conditions present: 03 Commodity Windfall · 09 Strategic Downstreaming", at `#fia-conditions` |
+| `/finance/capital-allocation`, `/finance/capital-allocation/:conditionSlug`, `/finance/capital-in-motion/:conditionSlug`, `/finance/finance-in-motion` | `finance-restructure.spec.ts` (Back returns to the page before: a replace, not a push); dev server | land on the new addresses |
+| `/finance/toolkits` | dev server with the toolkit tables mocked; `finance-restructure.spec.ts`; `toolkits.test.tsx` | empty state; after a mocked publish, one card with `xlsx · v1.0 · updated 24 Oct 2026`, its module, `Download driver-tree-v1.0.xlsx`; a v1 download after v2 asks for and receives v1 (stand-in bucket) |
+| `/admin/toolkits` | dev server with auth mocked as admin; `finance-restructure.spec.ts`; `toolkits.test.tsx` | Publish disabled until every field and both attestations; the database's refusal shown when it says no |
+
+Screenshots: `docs/prd/finance-restructure/screenshots/after/`.
+
+Production, 2026-10-24, after `20261024170000_toolkits` and `20261024170200_fia_slate_status`
+were applied and `toolkit-file` (new) and `book-file` (v2, on `_shared/r2.ts`) deployed:
+
+- `supabase/tests/toolkits.sql` 24/24 and `supabase/tests/fia_slate_status.sql` 8/8 on the
+  production database, rolled back.
+- As a temporary admin, a publish with `verified_model: false` through the Data API:
+  `400 {"code":"23514", ... violates check constraint "toolkits_publish_checks"}`.
+- v1.0 then v2.0 uploaded to R2 through `toolkit-file`; a second upload of 1.0 answered 409
+  `exists`. As anon, the v1.0 link answered `200`, `Content-Disposition: attachment;
+  filename="qa-toolkit-test-v1.0.xlsx"`, body v1.0; the latest answered v2.0.
+- R2 CORS preflight for PUT from `https://dikagustiana.com` and `https://www.dikagustiana.com`: 204.
+- `book-file` v2 answered as v1 did (404 unknown slug, 401 upload as anon, a real book's
+  download 200/206 with the same Content-Disposition).
+- The QA files stay in R2 (`toolkits/qa-toolkit-test/1.0/…`, `…/2.0/…`): no function deletes
+  a toolkit file, by design.
+
+## Finance restructure v2 (2026-12-13, docs/prd/finance-restructure/v2.md)
+
+The October branch rebased onto `main` at `5ffd1e8` (main's behaviour kept on every conflict),
+plus card 06 waiting for the first published toolkit and the industrial estate under 05-B.
+Production preconditions, read-only, 2026-12-13: `public.toolkits` and
+`public.toolkit_versions` answer the Data API as anon (200, no published rows);
+`fia.slate_progress` answers (200, no rows); `toolkit-file` is deployed (OPTIONS 204, an empty
+POST 400 `action must be read or upload.`). The production bundle has no Kawasan chunk
+(`KawasanPage` resolves to `NotFound`), so `VITE_WORLD_KAWASAN` is off there.
+
+Walked in Playwright over two `vite build`s with `VITE_FIA_LIVE=true` reading production as anon
+(`main` before, this branch after), and in the suites named:
+
+| route | how verified | result |
+|---|---|---|
+| `/finance` | live build; `finance-restructure.spec.ts`; `financeLandingSection06.test.tsx` | five cards (01–04, 05 Finance in Action) while no toolkit is published, which is production today; six once one is (mocked); no Capital Allocation card |
+| `/finance/finance-in-action` | live build; `fiaCoverage.test.tsx`, `conditionIndex.test.tsx`, `fiaKawasanEntry.test.tsx` | subsection A, 21 conditions: 01 INTP, SMGR · 03 ADRO, INDY, ITMG, PTBA · 04 BREN, PGEO · 06 BREN, PGEO, SMGR · 08 INDY · 09 ADRO · the other 15 "No company tagged yet", matching the eight published packages' `conditionIds`. Subsection B on main's layout, one coverage line per slate sub-industry: 19 lines, 40 companies, 8 modelled (A121 4 of 4, B121 2 of 2, J411 2 of 2). No chain-map link. No Kawasan link (flag off) |
+| `/finance/finance-in-action/capital-in-motion/:conditionSlug` | live build, each of 01, 03, 04, 06, 08, 09 | "Companies exhibiting this condition" lists the same tickers as subsection A |
+| `/finance/finance-in-action/adro` | live build; `fiaModelPage.test.tsx`; FIA suite 17/17 | "Conditions present: 03 Commodity Windfall · 09 Strategic Downstreaming"; no chain-map link; a model with no condition draws nothing |
+| `/finance/capital-allocation`, `/finance/capital-allocation/commodity-windfall`, `/finance/capital-in-motion/commodity-windfall`, `/finance/finance-in-motion` | live build; `finance-restructure.spec.ts` | each lands on `/finance/finance-in-action/capital-in-motion[/…]` in one replace |
+| `/finance/toolkits` | live build; `finance-restructure.spec.ts` | the empty state, reachable by address with no card pointing at it |
+| `/admin/toolkits` | mocked admin; `finance-restructure.spec.ts` | Publish disabled until every field and both attestations |
+| `/finance/kawasan` | `fiaKawasanEntry.test.tsx`; world suite (flag on) | with the flag on: the link in subsection B's header, and the breadcrumb Finance › Finance in Action › Industrial estate; with it off: no link, and the route renders NotFound as before |
+
+Screenshots: `docs/prd/finance-restructure/screenshots/v2/{before,after}/`.
+
+Suites on this branch: `eslint` 0 errors; `tsc -b` clean; `vitest` 1787/1787 (floor 1783);
+`npm run build` green (flag off). Default Playwright suite 103 passed, 4 failed; the same 4
+(`books.spec.ts:71`, `fsli.spec.ts:218`, `glimpse.spec.ts:703` ×2) fail on `main` in the same
+environment. FIA suite 17/17. World suite: 3 failures (`world.spec.ts:35`, `:184`, `:321`) that
+fail on `main` too; `:68` timed out under the full parallel run and passed alone (1.9 min, as on
+`main`). A build with `VITE_WORLD_KAWASAN=true` and without `VITE_FIA_LIVE` used to trip
+`assert-no-synthetic` on the viewer's own SYNTHETIC labels in the world's `Board` chunk (on `main`
+as well); the guard now holds a world build to the live build's fixture-value proof, and
+`npm run build` is green in all four combinations of the two flags.
+
+## Industry Blueprints (2026-12-16, docs/prd/industry-blueprints)
+
+Not a live three-identity sweep: `public.blueprints`, `public.blueprint_versions`,
+`public.blueprint_modules` and the `blueprint-file` function are not in production until the
+owner applies `20261216120000_industry_blueprints` and deploys the function. Production,
+read-only, 2026-12-16: `public.toolkits` and `public.toolkit_versions` hold 0 rows;
+`public.blueprints` does not exist; `toolkit-file` is deployed, `blueprint-file` is not.
+
+The SQL itself was run on a scratch Postgres 16 (`docs/db/verify/00_supabase_harness.sql`, then every
+earlier migration that applies without production data):
+- The migration applied and dropped the empty toolkit tables (its notice says so), and
+  `supabase/tests/industry_blueprints.sql` passed 52/52.
+- The rollback file removed the three blueprint tables.
+- With the toolkit tables recreated and a published toolkit in them, the migration kept both tables
+  (the `KEPT` notice). On that database the one case "the Toolkits tables are retired" fails, as it
+  should.
+
+Walked in Playwright over a `vite build` with the blueprint tables mocked (PRD-06 published at
+an attested v1.0), and in the suites named:
+
+| route | how verified | result |
+|---|---|---|
+| `/finance` | `finance-restructure.spec.ts`; `financeLandingSection06.test.tsx` | five cards while no blueprint is published; six once one is, card 06 "Industry Blueprints" with the owner's line, linking `/finance/blueprints` |
+| `/finance/blueprints` | `blueprints.spec.ts`; `blueprintPages.test.tsx` | 56 cards in five groups; only a published code is a link; the Logistik chip writes `?grup=Logistik` and shows its 7; Semua shows 56 again |
+| `/finance/blueprints/PRD-06` | `blueprints.spec.ts`; `blueprintPages.test.tsx` | the code line `PRD-06 · 6 tahap · v1.0`, three tabs, Process open; an unpublished code says so (the admin still sees it); an unknown code says so |
+| `?tab=process&stage=E4` | `blueprints.spec.ts` | a stage on the cycle map opens its swimlane and writes the address |
+| `?tab=process&stage=E2&step=E2.1` | `blueprints.spec.ts`; `blueprintPages.test.tsx` | the step highlighted (one only) and scrolled into view; the hidden pair PRD-06-02; Data lahir, FSLI and Rumus UE rows, no Dokumen row; each driver button opens its cell in the plan |
+| `?tab=plan&sheet=as&cell=C17` | `blueprints.spec.ts`; `blueprintPages.test.tsx`; `blueprintPlanVerify.test.ts` | the KPI strip as published (Base Rp 70.1 / 6.3 miliar, 14.7%, Rp 69.5 miliar, 7.40×, Rp 8.2 miliar); scenario 1 and 3 move it, 2 puts it back; a typed FCR recalculates, Reset restores; "Diukur di PR-E2.1 · …" opens Process at E2.1; Checks = 0 (18 sel) in every scenario; Download .xlsx gives `PRD-06-business-plan.xlsx` |
+| `?tab=kontribusi` | `blueprints.spec.ts`; `blueprintPages.test.tsx` | per produk, per kandang (with kandang C's waterfall; B 170.1, Jumlah Pakan 3,737.6 and the rounding note) and the matrix; Σ 617.9 → laba operasi 249.9 with its check banner; a loss cause opens its stage |
+| `/finance/toolkits`, `/admin/toolkits` | `blueprints.spec.ts`; `capitalInMotionRoutes.test.tsx` | land on `/finance/blueprints` and (as the admin) `/admin/blueprints`; the public one is a replace, Back returning to the page before; both routes are `<Navigate replace>` |
+| `/admin/blueprints` | `finance-restructure.spec.ts`; `blueprintsAdmin.test.tsx` | Add version disabled until both attestations; the plan file PUT to `blueprints/PRD-06/1.0/PRD-06-v1.0.xlsx` (stand-in bucket); the version row carries the content hash and both checks; Publish v1.0 patches `published` and `current_version`; the card then links |
+
+Screenshots: `docs/prd/industry-blueprints/screenshots/` (`mockup-*` beside `built-*`).
 
 ## Method
 

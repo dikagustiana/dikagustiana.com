@@ -1,0 +1,2752 @@
+{
+  "schema": 1,
+  "code": "PRD-06",
+  "nameId": "Unggas dan telur",
+  "nameEn": "Poultry and eggs",
+  "scope": "ayam petelur, pedaging, dan breeder",
+  "group": "Produksi",
+  "stageCount": 6,
+  "sourceSha256": "d3c2e0e29aeeac4e2429b1073766e1a87ac43cb4f32179eee3da8e3570ac01d0",
+  "origin": "mockup",
+  "cycle": {
+    "diagram": {
+      "width": 1120,
+      "height": 392,
+      "vertices": [
+        {
+          "id": "cycle:P2P",
+          "kind": "external",
+          "label": "P2P\nDOC, pakan, OVK",
+          "geom": {
+            "x": 0,
+            "y": 96,
+            "w": 120,
+            "h": 48
+          }
+        },
+        {
+          "id": "cycle:INV",
+          "kind": "external",
+          "label": "INV\npersediaan telur",
+          "geom": {
+            "x": 1000,
+            "y": 96,
+            "w": 120,
+            "h": 48
+          }
+        },
+        {
+          "id": "cycle:R2C",
+          "kind": "external",
+          "label": "R2C\npenjualan, kas masuk",
+          "geom": {
+            "x": 1000,
+            "y": 208,
+            "w": 120,
+            "h": 48
+          }
+        },
+        {
+          "id": "cycle:FA",
+          "kind": "external",
+          "label": "FA\nkandang, peralatan",
+          "geom": {
+            "x": 1000,
+            "y": 316,
+            "w": 120,
+            "h": 48
+          }
+        },
+        {
+          "id": "cycle:E1",
+          "kind": "stage",
+          "label": "PR-E1\nChick-in dan pembentukan flok",
+          "geom": {
+            "x": 168,
+            "y": 88,
+            "w": 160,
+            "h": 64
+          },
+          "ref": "E1"
+        },
+        {
+          "id": "cycle:E2",
+          "kind": "stage",
+          "label": "PR-E2\nPemeliharaan harian",
+          "geom": {
+            "x": 376,
+            "y": 88,
+            "w": 160,
+            "h": 64
+          },
+          "ref": "E2"
+        },
+        {
+          "id": "cycle:E3",
+          "kind": "stage",
+          "label": "PR-E3\nProduksi telur harian · layer",
+          "geom": {
+            "x": 584,
+            "y": 88,
+            "w": 160,
+            "h": 64
+          },
+          "ref": "E3"
+        },
+        {
+          "id": "cycle:E4",
+          "kind": "stage",
+          "label": "PR-E4\nGrading dan gudang telur · layer",
+          "geom": {
+            "x": 792,
+            "y": 88,
+            "w": 160,
+            "h": 64
+          },
+          "ref": "E4"
+        },
+        {
+          "id": "cycle:E5",
+          "kind": "stage",
+          "label": "PR-E5\nPanen broiler dan afkir layer",
+          "geom": {
+            "x": 584,
+            "y": 200,
+            "w": 160,
+            "h": 64
+          },
+          "ref": "E5"
+        },
+        {
+          "id": "cycle:E6",
+          "kind": "stage",
+          "label": "PR-E6\nKandang, kapasitas, dan biaya tetap · upah, listrik, penyusutan dibagi ke flok di E1–E5",
+          "geom": {
+            "x": 168,
+            "y": 312,
+            "w": 784,
+            "h": 56
+          },
+          "ref": "E6"
+        },
+        {
+          "id": "cycle:t10",
+          "kind": "text",
+          "label": "broiler / afkir",
+          "geom": {
+            "x": 472,
+            "y": 244,
+            "w": 96,
+            "h": 16
+          }
+        },
+        {
+          "id": "cycle:t11",
+          "kind": "text",
+          "label": "biaya tetap dibebankan",
+          "geom": {
+            "x": 256,
+            "y": 272,
+            "w": 152,
+            "h": 16
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "cycle:e1",
+          "points": [
+            {
+              "x": 120,
+              "y": 120
+            },
+            {
+              "x": 163,
+              "y": 120
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e2",
+          "points": [
+            {
+              "x": 328,
+              "y": 120
+            },
+            {
+              "x": 371,
+              "y": 120
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e3",
+          "points": [
+            {
+              "x": 536,
+              "y": 120
+            },
+            {
+              "x": 579,
+              "y": 120
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e4",
+          "points": [
+            {
+              "x": 744,
+              "y": 120
+            },
+            {
+              "x": 787,
+              "y": 120
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e5",
+          "points": [
+            {
+              "x": 952,
+              "y": 120
+            },
+            {
+              "x": 995,
+              "y": 120
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e6",
+          "points": [
+            {
+              "x": 1060,
+              "y": 144
+            },
+            {
+              "x": 1060,
+              "y": 203
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e7",
+          "points": [
+            {
+              "x": 456,
+              "y": 152
+            },
+            {
+              "x": 456,
+              "y": 232
+            }
+          ],
+          "arrow": false,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e8",
+          "points": [
+            {
+              "x": 456,
+              "y": 232
+            },
+            {
+              "x": 579,
+              "y": 232
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e9",
+          "points": [
+            {
+              "x": 744,
+              "y": 232
+            },
+            {
+              "x": 995,
+              "y": 232
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e10",
+          "points": [
+            {
+              "x": 1000,
+              "y": 340
+            },
+            {
+              "x": 957,
+              "y": 340
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "cycle:e11",
+          "points": [
+            {
+              "x": 248,
+              "y": 312
+            },
+            {
+              "x": 248,
+              "y": 157
+            }
+          ],
+          "arrow": true,
+          "dashed": true
+        },
+        {
+          "id": "cycle:e12",
+          "points": [
+            {
+              "x": 664,
+              "y": 312
+            },
+            {
+              "x": 664,
+              "y": 269
+            }
+          ],
+          "arrow": true,
+          "dashed": true
+        }
+      ]
+    },
+    "note": "Panah putus-putus: biaya tetap kandang dibagi ke flok."
+  },
+  "stages": [
+    {
+      "id": "E1",
+      "ref": "PR-E1",
+      "name": "Chick-in dan pembentukan flok",
+      "goal": "Menerima DOC atau pullet dan membuka flok baru.",
+      "diagram": {
+        "width": 760,
+        "height": 384,
+        "vertices": [
+          {
+            "id": "E1:lane1",
+            "kind": "lane",
+            "label": "Kepala kandang",
+            "geom": {
+              "x": 0,
+              "y": 0,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E1:lane2",
+            "kind": "lane",
+            "label": "Sistem",
+            "geom": {
+              "x": 0,
+              "y": 128,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E1:lane3",
+            "kind": "lane",
+            "label": "Kepala farm",
+            "geom": {
+              "x": 0,
+              "y": 256,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E1:E1.1",
+            "kind": "step",
+            "label": "PR-E1.1\nMenghitung DOC per boks, mencatat DOC mati di perjalanan dan kualitasnya.",
+            "geom": {
+              "x": 136,
+              "y": 16,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E1.1"
+          },
+          {
+            "id": "E1:E1.2",
+            "kind": "step",
+            "label": "PR-E1.2\nMembuka flok: kandang, tanggal masuk, strain, populasi awal.",
+            "geom": {
+              "x": 344,
+              "y": 144,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E1.2"
+          },
+          {
+            "id": "E1:E1.3",
+            "kind": "step",
+            "label": "PR-E1.3\nMenetapkan standar performa strain per minggu umur.",
+            "geom": {
+              "x": 552,
+              "y": 272,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E1.3"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1:e1",
+            "points": [
+              {
+                "x": 296,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 64
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E1:e2",
+            "points": [
+              {
+                "x": 320,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E1:e3",
+            "points": [
+              {
+                "x": 320,
+                "y": 192
+              },
+              {
+                "x": 339,
+                "y": 192
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E1:e4",
+            "points": [
+              {
+                "x": 504,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E1:e5",
+            "points": [
+              {
+                "x": 528,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 320
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E1:e6",
+            "points": [
+              {
+                "x": 528,
+                "y": 320
+              },
+              {
+                "x": 547,
+                "y": 320
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          }
+        ]
+      },
+      "lanes": [
+        {
+          "label": "Kepala kandang",
+          "y": 0,
+          "h": 128
+        },
+        {
+          "label": "Sistem",
+          "y": 128,
+          "h": 128
+        },
+        {
+          "label": "Kepala farm",
+          "y": 256,
+          "h": 128
+        }
+      ],
+      "steps": [
+        {
+          "ref": "E1.1",
+          "n": "1",
+          "role": "Kepala kandang",
+          "action": "Menghitung DOC per boks, mencatat DOC mati di perjalanan dan kualitasnya.",
+          "document": "Berita acara terima DOC",
+          "dataBorn": "ekor diterima, ekor mati tiba, berat DOC",
+          "fsli": null,
+          "ueFormula": "populasi awal flok",
+          "vertexId": "E1:E1.1"
+        },
+        {
+          "ref": "E1.2",
+          "n": "2",
+          "role": "Sistem",
+          "action": "Membuka flok: kandang, tanggal masuk, strain, populasi awal.",
+          "document": null,
+          "dataBorn": "nomor flok, umur 0",
+          "fsli": "Aset biologis, ternak belum menghasilkan",
+          "ueFormula": "biaya DOC per ekor",
+          "vertexId": "E1:E1.2"
+        },
+        {
+          "ref": "E1.3",
+          "n": "3",
+          "role": "Kepala farm",
+          "action": "Menetapkan standar performa strain per minggu umur.",
+          "document": "Tabel standar strain",
+          "dataBorn": "kurva standar per umur",
+          "fsli": null,
+          "ueFormula": null,
+          "vertexId": "E1:E1.3"
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "ref": "PR-E2",
+      "name": "Pemeliharaan harian",
+      "goal": "Mencatat pakan, minum, mortalitas, berat, dan vaksinasi per flok per hari.",
+      "diagram": {
+        "width": 1384,
+        "height": 512,
+        "vertices": [
+          {
+            "id": "E2:lane1",
+            "kind": "lane",
+            "label": "Anak kandang",
+            "geom": {
+              "x": 0,
+              "y": 0,
+              "w": 1384,
+              "h": 128
+            }
+          },
+          {
+            "id": "E2:lane2",
+            "kind": "lane",
+            "label": "Kepala kandang",
+            "geom": {
+              "x": 0,
+              "y": 128,
+              "w": 1384,
+              "h": 128
+            }
+          },
+          {
+            "id": "E2:lane3",
+            "kind": "lane",
+            "label": "Dokter hewan",
+            "geom": {
+              "x": 0,
+              "y": 256,
+              "w": 1384,
+              "h": 128
+            }
+          },
+          {
+            "id": "E2:lane4",
+            "kind": "lane",
+            "label": "Sistem",
+            "geom": {
+              "x": 0,
+              "y": 384,
+              "w": 1384,
+              "h": 128
+            }
+          },
+          {
+            "id": "E2:t4",
+            "kind": "text",
+            "label": "Ya",
+            "geom": {
+              "x": 924,
+              "y": 164,
+              "w": 28,
+              "h": 16
+            }
+          },
+          {
+            "id": "E2:t5",
+            "kind": "text",
+            "label": "Tidak",
+            "geom": {
+              "x": 852,
+              "y": 248,
+              "w": 48,
+              "h": 16
+            }
+          },
+          {
+            "id": "E2:E2.1",
+            "kind": "step",
+            "label": "PR-E2.1\nMencatat sak pakan yang diberikan dan sisanya.",
+            "geom": {
+              "x": 136,
+              "y": 16,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E2.1"
+          },
+          {
+            "id": "E2:E2.2",
+            "kind": "step",
+            "label": "PR-E2.2\nMencatat ekor mati dan diafkir harian beserta sebabnya.",
+            "geom": {
+              "x": 344,
+              "y": 16,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E2.2"
+          },
+          {
+            "id": "E2:E2.3",
+            "kind": "step",
+            "label": "PR-E2.3\nMenimbang sampel berat mingguan, mencatat vaksin dan obat.",
+            "geom": {
+              "x": 552,
+              "y": 144,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E2.3"
+          },
+          {
+            "id": "E2:d1",
+            "kind": "decision",
+            "label": "Mortalitas atau berat menyimpang dari standar?",
+            "geom": {
+              "x": 752,
+              "y": 136,
+              "w": 176,
+              "h": 112
+            }
+          },
+          {
+            "id": "E2:E2.5",
+            "kind": "step",
+            "label": "PR-E2.5\nMemeriksa flok yang menyimpang dari standar, menetapkan tindakan.",
+            "geom": {
+              "x": 968,
+              "y": 272,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E2.5"
+          },
+          {
+            "id": "E2:E2.6",
+            "kind": "step",
+            "label": "PR-E2.6\nMengakumulasi biaya flok: DOC, pakan, OVK, upah, overhead kandang.",
+            "geom": {
+              "x": 1176,
+              "y": 400,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E2.6"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E2:e1",
+            "points": [
+              {
+                "x": 296,
+                "y": 64
+              },
+              {
+                "x": 339,
+                "y": 64
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E2:e2",
+            "points": [
+              {
+                "x": 504,
+                "y": 64
+              },
+              {
+                "x": 528,
+                "y": 64
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E2:e3",
+            "points": [
+              {
+                "x": 528,
+                "y": 64
+              },
+              {
+                "x": 528,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E2:e4",
+            "points": [
+              {
+                "x": 528,
+                "y": 192
+              },
+              {
+                "x": 547,
+                "y": 192
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E2:e5",
+            "points": [
+              {
+                "x": 712,
+                "y": 192
+              },
+              {
+                "x": 755,
+                "y": 192
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E2:e6",
+            "points": [
+              {
+                "x": 920,
+                "y": 192
+              },
+              {
+                "x": 944,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E2:e7",
+            "points": [
+              {
+                "x": 944,
+                "y": 192
+              },
+              {
+                "x": 944,
+                "y": 320
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E2:e8",
+            "points": [
+              {
+                "x": 944,
+                "y": 320
+              },
+              {
+                "x": 963,
+                "y": 320
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E2:e9",
+            "points": [
+              {
+                "x": 1128,
+                "y": 320
+              },
+              {
+                "x": 1256,
+                "y": 320
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E2:e10",
+            "points": [
+              {
+                "x": 1256,
+                "y": 320
+              },
+              {
+                "x": 1256,
+                "y": 395
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E2:e11",
+            "points": [
+              {
+                "x": 840,
+                "y": 240
+              },
+              {
+                "x": 840,
+                "y": 448
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E2:e12",
+            "points": [
+              {
+                "x": 840,
+                "y": 448
+              },
+              {
+                "x": 1171,
+                "y": 448
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          }
+        ]
+      },
+      "lanes": [
+        {
+          "label": "Anak kandang",
+          "y": 0,
+          "h": 128
+        },
+        {
+          "label": "Kepala kandang",
+          "y": 128,
+          "h": 128
+        },
+        {
+          "label": "Dokter hewan",
+          "y": 256,
+          "h": 128
+        },
+        {
+          "label": "Sistem",
+          "y": 384,
+          "h": 128
+        }
+      ],
+      "steps": [
+        {
+          "ref": "E2.1",
+          "n": "1",
+          "role": "Anak kandang",
+          "action": "Mencatat sak pakan yang diberikan dan sisanya.",
+          "document": "Lembar harian kandang",
+          "dataBorn": "kg pakan per flok",
+          "fsli": "Persediaan pakan → aset biologis",
+          "ueFormula": "pakan per ekor per hari",
+          "vertexId": "E2:E2.1"
+        },
+        {
+          "ref": "E2.2",
+          "n": "2",
+          "role": "Anak kandang",
+          "action": "Mencatat ekor mati dan diafkir harian beserta sebabnya.",
+          "document": "Lembar mortalitas",
+          "dataBorn": "ekor mati, ekor culling",
+          "fsli": null,
+          "ueFormula": "deplesi = (mati + culling) ÷ populasi awal",
+          "vertexId": "E2:E2.2"
+        },
+        {
+          "ref": "E2.3",
+          "n": "3",
+          "role": "Kepala kandang",
+          "action": "Menimbang sampel berat mingguan, mencatat vaksin dan obat.",
+          "document": "Lembar timbang, lembar vaksinasi",
+          "dataBorn": "berat, keseragaman, OVK terpakai",
+          "fsli": "Persediaan OVK → aset biologis",
+          "ueFormula": "ADG = Δberat ÷ hari",
+          "vertexId": "E2:E2.3"
+        },
+        {
+          "ref": "E2.5",
+          "n": "5",
+          "role": "Dokter hewan",
+          "action": "Memeriksa flok yang menyimpang dari standar, menetapkan tindakan.",
+          "document": "Catatan tindakan kesehatan",
+          "dataBorn": null,
+          "fsli": null,
+          "ueFormula": null,
+          "vertexId": "E2:E2.5"
+        },
+        {
+          "ref": "E2.6",
+          "n": "6",
+          "role": "Sistem",
+          "action": "Mengakumulasi biaya flok: DOC, pakan, OVK, upah, overhead kandang.",
+          "document": null,
+          "dataBorn": "biaya akumulasi",
+          "fsli": "Aset biologis",
+          "ueFormula": "biaya akumulasi per ekor hidup",
+          "vertexId": "E2:E2.6"
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "ref": "PR-E3",
+      "name": "Produksi telur harian",
+      "goal": "Mengumpulkan, menghitung, dan menimbang telur per flok.",
+      "diagram": {
+        "width": 760,
+        "height": 384,
+        "vertices": [
+          {
+            "id": "E3:lane1",
+            "kind": "lane",
+            "label": "Anak kandang",
+            "geom": {
+              "x": 0,
+              "y": 0,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E3:lane2",
+            "kind": "lane",
+            "label": "Sistem",
+            "geom": {
+              "x": 0,
+              "y": 128,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E3:lane3",
+            "kind": "lane",
+            "label": "Kepala farm",
+            "geom": {
+              "x": 0,
+              "y": 256,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E3:E3.1",
+            "kind": "step",
+            "label": "PR-E3.1\nMenghitung butir dan menimbang kg telur per flok, memisahkan yang retak.",
+            "geom": {
+              "x": 136,
+              "y": 16,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E3.1"
+          },
+          {
+            "id": "E3:E3.2",
+            "kind": "step",
+            "label": "PR-E3.2\nMembandingkan HDP dan berat telur dengan standar strain.",
+            "geom": {
+              "x": 344,
+              "y": 144,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E3.2"
+          },
+          {
+            "id": "E3:E3.3",
+            "kind": "step",
+            "label": "PR-E3.3\nMeninjau flok di bawah standar, memutuskan tindakan atau afkir dini.",
+            "geom": {
+              "x": 552,
+              "y": 272,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E3.3"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E3:e1",
+            "points": [
+              {
+                "x": 296,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 64
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E3:e2",
+            "points": [
+              {
+                "x": 320,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E3:e3",
+            "points": [
+              {
+                "x": 320,
+                "y": 192
+              },
+              {
+                "x": 339,
+                "y": 192
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E3:e4",
+            "points": [
+              {
+                "x": 504,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E3:e5",
+            "points": [
+              {
+                "x": 528,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 320
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E3:e6",
+            "points": [
+              {
+                "x": 528,
+                "y": 320
+              },
+              {
+                "x": 547,
+                "y": 320
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          }
+        ]
+      },
+      "lanes": [
+        {
+          "label": "Anak kandang",
+          "y": 0,
+          "h": 128
+        },
+        {
+          "label": "Sistem",
+          "y": 128,
+          "h": 128
+        },
+        {
+          "label": "Kepala farm",
+          "y": 256,
+          "h": 128
+        }
+      ],
+      "steps": [
+        {
+          "ref": "E3.1",
+          "n": "1",
+          "role": "Anak kandang",
+          "action": "Menghitung butir dan menimbang kg telur per flok, memisahkan yang retak.",
+          "document": "Lembar produksi telur",
+          "dataBorn": "butir, kg, butir retak",
+          "fsli": null,
+          "ueFormula": "HDP = butir ÷ populasi hidup",
+          "vertexId": "E3:E3.1"
+        },
+        {
+          "ref": "E3.2",
+          "n": "2",
+          "role": "Sistem",
+          "action": "Membandingkan HDP dan berat telur dengan standar strain.",
+          "document": null,
+          "dataBorn": "selisih HDP (butir)",
+          "fsli": null,
+          "ueFormula": null,
+          "vertexId": "E3:E3.2"
+        },
+        {
+          "ref": "E3.3",
+          "n": "3",
+          "role": "Kepala farm",
+          "action": "Meninjau flok di bawah standar, memutuskan tindakan atau afkir dini.",
+          "document": "Rekap produksi mingguan",
+          "dataBorn": null,
+          "fsli": null,
+          "ueFormula": "FCR telur = kg pakan ÷ kg telur",
+          "vertexId": "E3:E3.3"
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "ref": "PR-E4",
+      "name": "Grading dan gudang telur",
+      "goal": "Menyortir telur per grade, mengemas, dan menyimpan dengan FIFO.",
+      "diagram": {
+        "width": 760,
+        "height": 384,
+        "vertices": [
+          {
+            "id": "E4:lane1",
+            "kind": "lane",
+            "label": "Petugas grading",
+            "geom": {
+              "x": 0,
+              "y": 0,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E4:lane2",
+            "kind": "lane",
+            "label": "Sistem",
+            "geom": {
+              "x": 0,
+              "y": 128,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E4:lane3",
+            "kind": "lane",
+            "label": "Staf gudang telur",
+            "geom": {
+              "x": 0,
+              "y": 256,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E4:E4.1",
+            "kind": "step",
+            "label": "PR-E4.1\nMenyortir per grade berat dan kondisi; telur retak dijual murah.",
+            "geom": {
+              "x": 136,
+              "y": 16,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E4.1"
+          },
+          {
+            "id": "E4:E4.2",
+            "kind": "step",
+            "label": "PR-E4.2\nMembebankan biaya flok periode ke telur (amortisasi aset biologis).",
+            "geom": {
+              "x": 344,
+              "y": 144,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E4.2"
+          },
+          {
+            "id": "E4:E4.3",
+            "kind": "step",
+            "label": "PR-E4.3\nMenghitung fisik harian dan mencatat susut (pecah, busuk).",
+            "geom": {
+              "x": 552,
+              "y": 272,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E4.3"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E4:e1",
+            "points": [
+              {
+                "x": 296,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 64
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E4:e2",
+            "points": [
+              {
+                "x": 320,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E4:e3",
+            "points": [
+              {
+                "x": 320,
+                "y": 192
+              },
+              {
+                "x": 339,
+                "y": 192
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E4:e4",
+            "points": [
+              {
+                "x": 504,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E4:e5",
+            "points": [
+              {
+                "x": 528,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 320
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E4:e6",
+            "points": [
+              {
+                "x": 528,
+                "y": 320
+              },
+              {
+                "x": 547,
+                "y": 320
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          }
+        ]
+      },
+      "lanes": [
+        {
+          "label": "Petugas grading",
+          "y": 0,
+          "h": 128
+        },
+        {
+          "label": "Sistem",
+          "y": 128,
+          "h": 128
+        },
+        {
+          "label": "Staf gudang telur",
+          "y": 256,
+          "h": 128
+        }
+      ],
+      "steps": [
+        {
+          "ref": "E4.1",
+          "n": "1",
+          "role": "Petugas grading",
+          "action": "Menyortir per grade berat dan kondisi; telur retak dijual murah.",
+          "document": "Lembar grading",
+          "dataBorn": "kg per grade, kg retak",
+          "fsli": null,
+          "ueFormula": "bauran grade %",
+          "vertexId": "E4:E4.1"
+        },
+        {
+          "ref": "E4.2",
+          "n": "2",
+          "role": "Sistem",
+          "action": "Membebankan biaya flok periode ke telur (amortisasi aset biologis).",
+          "document": null,
+          "dataBorn": null,
+          "fsli": "Persediaan telur; aset biologis",
+          "ueFormula": "biaya per kg telur",
+          "vertexId": "E4:E4.2"
+        },
+        {
+          "ref": "E4.3",
+          "n": "3",
+          "role": "Staf gudang telur",
+          "action": "Menghitung fisik harian dan mencatat susut (pecah, busuk).",
+          "document": "Posisi stok telur harian",
+          "dataBorn": "kg stok, kg susut",
+          "fsli": "Beban pokok, susut persediaan",
+          "ueFormula": "umur stok telur",
+          "vertexId": "E4:E4.3"
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "ref": "PR-E5",
+      "name": "Panen broiler dan afkir layer",
+      "goal": "Memanen ayam pada umur target atau mengafkir layer di akhir produksi.",
+      "diagram": {
+        "width": 968,
+        "height": 384,
+        "vertices": [
+          {
+            "id": "E5:lane1",
+            "kind": "lane",
+            "label": "Petugas timbang",
+            "geom": {
+              "x": 0,
+              "y": 0,
+              "w": 968,
+              "h": 128
+            }
+          },
+          {
+            "id": "E5:lane2",
+            "kind": "lane",
+            "label": "Sistem",
+            "geom": {
+              "x": 0,
+              "y": 128,
+              "w": 968,
+              "h": 128
+            }
+          },
+          {
+            "id": "E5:lane3",
+            "kind": "lane",
+            "label": "Admin kemitraan",
+            "geom": {
+              "x": 0,
+              "y": 256,
+              "w": 968,
+              "h": 128
+            }
+          },
+          {
+            "id": "E5:E5.1",
+            "kind": "step",
+            "label": "PR-E5.1\nMenimbang ayam per keranjang dan menghitung ekor.",
+            "geom": {
+              "x": 136,
+              "y": 16,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E5.1"
+          },
+          {
+            "id": "E5:E5.2",
+            "kind": "step",
+            "label": "PR-E5.2\nMenghitung FCR, deplesi, umur panen, dan indeks performa.",
+            "geom": {
+              "x": 344,
+              "y": 144,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E5.2"
+          },
+          {
+            "id": "E5:E5.4",
+            "kind": "step",
+            "label": "PR-E5.4\nMenghitung bagi hasil peternak plasma menurut kontrak.",
+            "geom": {
+              "x": 552,
+              "y": 272,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E5.4"
+          },
+          {
+            "id": "E5:E5.5",
+            "kind": "step",
+            "label": "PR-E5.5\nMenutup flok: biaya akumulasi dipindah ke persediaan atau beban pokok.",
+            "geom": {
+              "x": 760,
+              "y": 144,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E5.5"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E5:e1",
+            "points": [
+              {
+                "x": 296,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 64
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E5:e2",
+            "points": [
+              {
+                "x": 320,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E5:e3",
+            "points": [
+              {
+                "x": 320,
+                "y": 192
+              },
+              {
+                "x": 339,
+                "y": 192
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E5:e4",
+            "points": [
+              {
+                "x": 504,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E5:e5",
+            "points": [
+              {
+                "x": 528,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 320
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E5:e6",
+            "points": [
+              {
+                "x": 528,
+                "y": 320
+              },
+              {
+                "x": 547,
+                "y": 320
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E5:e7",
+            "points": [
+              {
+                "x": 712,
+                "y": 320
+              },
+              {
+                "x": 736,
+                "y": 320
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E5:e8",
+            "points": [
+              {
+                "x": 736,
+                "y": 320
+              },
+              {
+                "x": 736,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E5:e9",
+            "points": [
+              {
+                "x": 736,
+                "y": 192
+              },
+              {
+                "x": 755,
+                "y": 192
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          }
+        ]
+      },
+      "lanes": [
+        {
+          "label": "Petugas timbang",
+          "y": 0,
+          "h": 128
+        },
+        {
+          "label": "Sistem",
+          "y": 128,
+          "h": 128
+        },
+        {
+          "label": "Admin kemitraan",
+          "y": 256,
+          "h": 128
+        }
+      ],
+      "steps": [
+        {
+          "ref": "E5.1",
+          "n": "1",
+          "role": "Petugas timbang",
+          "action": "Menimbang ayam per keranjang dan menghitung ekor.",
+          "document": "Nota timbang panen",
+          "dataBorn": "ekor panen, kg hidup",
+          "fsli": null,
+          "ueFormula": "berat panen rata-rata",
+          "vertexId": "E5:E5.1"
+        },
+        {
+          "ref": "E5.2",
+          "n": "2",
+          "role": "Sistem",
+          "action": "Menghitung FCR, deplesi, umur panen, dan indeks performa.",
+          "document": null,
+          "dataBorn": "FCR, IP",
+          "fsli": null,
+          "ueFormula": "IP = (1 − deplesi) × berat ÷ (FCR × umur) × 10,000",
+          "vertexId": "E5:E5.2"
+        },
+        {
+          "ref": "E5.4",
+          "n": "4",
+          "role": "Admin kemitraan",
+          "action": "Menghitung bagi hasil peternak plasma menurut kontrak.",
+          "document": "Rekap hasil kemitraan",
+          "dataBorn": null,
+          "fsli": "Beban pokok, biaya kemitraan",
+          "ueFormula": "biaya plasma per kg",
+          "vertexId": "E5:E5.4"
+        },
+        {
+          "ref": "E5.5",
+          "n": "5",
+          "role": "Sistem",
+          "action": "Menutup flok: biaya akumulasi dipindah ke persediaan atau beban pokok.",
+          "document": null,
+          "dataBorn": null,
+          "fsli": "Aset biologis → beban pokok",
+          "ueFormula": "nilai afkir per ekor",
+          "vertexId": "E5:E5.5"
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "ref": "PR-E6",
+      "name": "Kandang, kapasitas, dan biaya tetap",
+      "goal": "Mengukur utilisasi kandang dan membebankan upah serta overhead ke flok.",
+      "diagram": {
+        "width": 760,
+        "height": 384,
+        "vertices": [
+          {
+            "id": "E6:lane1",
+            "kind": "lane",
+            "label": "Kepala farm",
+            "geom": {
+              "x": 0,
+              "y": 0,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E6:lane2",
+            "kind": "lane",
+            "label": "Staf HR",
+            "geom": {
+              "x": 0,
+              "y": 128,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E6:lane3",
+            "kind": "lane",
+            "label": "Sistem",
+            "geom": {
+              "x": 0,
+              "y": 256,
+              "w": 760,
+              "h": 128
+            }
+          },
+          {
+            "id": "E6:E6.1",
+            "kind": "step",
+            "label": "PR-E6.1\nMencatat kapasitas ekor per kandang dan hari kosong.",
+            "geom": {
+              "x": 136,
+              "y": 16,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E6.1"
+          },
+          {
+            "id": "E6:E6.2",
+            "kind": "step",
+            "label": "PR-E6.2\nMerekap upah anak kandang per kandang.",
+            "geom": {
+              "x": 344,
+              "y": 144,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E6.2"
+          },
+          {
+            "id": "E6:E6.3",
+            "kind": "step",
+            "label": "PR-E6.3\nMembagi listrik, penyusutan kandang, dan peralatan per ekor-hari.",
+            "geom": {
+              "x": 552,
+              "y": 272,
+              "w": 160,
+              "h": 96
+            },
+            "ref": "E6.3"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E6:e1",
+            "points": [
+              {
+                "x": 296,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 64
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E6:e2",
+            "points": [
+              {
+                "x": 320,
+                "y": 64
+              },
+              {
+                "x": 320,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E6:e3",
+            "points": [
+              {
+                "x": 320,
+                "y": 192
+              },
+              {
+                "x": 339,
+                "y": 192
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "id": "E6:e4",
+            "points": [
+              {
+                "x": 504,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 192
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E6:e5",
+            "points": [
+              {
+                "x": 528,
+                "y": 192
+              },
+              {
+                "x": 528,
+                "y": 320
+              }
+            ],
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "id": "E6:e6",
+            "points": [
+              {
+                "x": 528,
+                "y": 320
+              },
+              {
+                "x": 547,
+                "y": 320
+              }
+            ],
+            "arrow": true,
+            "dashed": false
+          }
+        ]
+      },
+      "lanes": [
+        {
+          "label": "Kepala farm",
+          "y": 0,
+          "h": 128
+        },
+        {
+          "label": "Staf HR",
+          "y": 128,
+          "h": 128
+        },
+        {
+          "label": "Sistem",
+          "y": 256,
+          "h": 128
+        }
+      ],
+      "steps": [
+        {
+          "ref": "E6.1",
+          "n": "1",
+          "role": "Kepala farm",
+          "action": "Mencatat kapasitas ekor per kandang dan hari kosong.",
+          "document": "Jadwal kandang",
+          "dataBorn": "kapasitas, hari kosong",
+          "fsli": null,
+          "ueFormula": "utilisasi = ekor-hari terisi ÷ kapasitas",
+          "vertexId": "E6:E6.1"
+        },
+        {
+          "ref": "E6.2",
+          "n": "2",
+          "role": "Staf HR",
+          "action": "Merekap upah anak kandang per kandang.",
+          "document": "Rekap absensi",
+          "dataBorn": null,
+          "fsli": "Aset biologis (upah dikapitalisasi)",
+          "ueFormula": "upah per ekor-hari",
+          "vertexId": "E6:E6.2"
+        },
+        {
+          "ref": "E6.3",
+          "n": "3",
+          "role": "Sistem",
+          "action": "Membagi listrik, penyusutan kandang, dan peralatan per ekor-hari.",
+          "document": null,
+          "dataBorn": null,
+          "fsli": "Beban pokok, overhead peternakan",
+          "ueFormula": "overhead per ekor-hari",
+          "vertexId": "E6:E6.3"
+        }
+      ]
+    }
+  ],
+  "hiddenPairs": [
+    {
+      "id": "PRD-06-01",
+      "stage": "E1",
+      "type": "standar lawan aktual",
+      "a": "populasi standar menurut deplesi strain",
+      "b": "populasi aktual per flok",
+      "lossRule": "Rugi bila B lebih kecil dari A."
+    },
+    {
+      "id": "PRD-06-02",
+      "stage": "E2",
+      "type": "standar lawan aktual",
+      "a": "FCR standar strain",
+      "b": "FCR aktual per flok",
+      "lossRule": "Rugi bila B lebih besar dari A."
+    },
+    {
+      "id": "PRD-06-03",
+      "stage": "E6",
+      "type": "kapasitas lawan pemakaian",
+      "a": "hari kandang tersedia",
+      "b": "hari kandang berisi ternak",
+      "lossRule": "Rugi bila B lebih kecil dari A."
+    },
+    {
+      "id": "PRD-06-04",
+      "stage": "E3",
+      "type": "standar lawan aktual",
+      "a": "hen-day production standar",
+      "b": "HDP aktual",
+      "lossRule": "Rugi bila B lebih kecil dari A."
+    },
+    {
+      "id": "PRD-06-05",
+      "stage": "E4",
+      "type": "dicatat lawan fisik",
+      "a": "telur tercatat dipanen",
+      "b": "telur fisik di gudang",
+      "lossRule": "Rugi bila B lebih kecil dari A."
+    }
+  ],
+  "driverTree": {
+    "diagram": {
+      "width": 1080,
+      "height": 944,
+      "vertices": [
+        {
+          "id": "tree:root",
+          "kind": "node",
+          "label": "Margin per kg\nharga − biaya per kg [Rp/kg]\nFSLI: laba kotor",
+          "geom": {
+            "x": 0,
+            "y": 436,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:price",
+          "kind": "node",
+          "label": "Harga rata-rata per kg\nΣ harga grade × porsi grade [Rp/kg]\nLangkah: E4.1, R2C",
+          "geom": {
+            "x": 280,
+            "y": 16,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:kg",
+          "kind": "node",
+          "label": "Kg per ekor\nHDP × berat telur × hari (layer) [kg/ekor]\nLangkah: E3.1, E5.1",
+          "geom": {
+            "x": 280,
+            "y": 196,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:hdp",
+          "kind": "node",
+          "label": "HDP\nbutir ÷ populasi hidup [%]\nLangkah: E3.1",
+          "geom": {
+            "x": 560,
+            "y": 136,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:depl",
+          "kind": "node",
+          "label": "Deplesi\n(mati + culling) ÷ populasi awal [%]\nLangkah: E2.2",
+          "geom": {
+            "x": 560,
+            "y": 256,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:cost",
+          "kind": "node",
+          "label": "Biaya per kg\nbiaya flok ÷ kg dihasilkan [Rp/kg]\nFSLI: beban pokok penjualan",
+          "geom": {
+            "x": 280,
+            "y": 616,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:feed",
+          "kind": "node",
+          "label": "Pakan per kg\nFCR × harga pakan [Rp/kg]\nLangkah: E2.1, E5.2",
+          "geom": {
+            "x": 560,
+            "y": 376,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:fcr",
+          "kind": "node",
+          "label": "FCR\nkg pakan ÷ kg telur atau kg hidup [x]\nLangkah: E3.3, E5.2",
+          "geom": {
+            "x": 840,
+            "y": 376,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:doc",
+          "kind": "node",
+          "label": "DOC atau pullet per kg\namortisasi pullet per kg telur [Rp/kg]\nLangkah: E1.2, E4.2",
+          "geom": {
+            "x": 560,
+            "y": 496,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:ovk",
+          "kind": "node",
+          "label": "OVK per kg\nOVK ÷ kg [Rp/kg]\nLangkah: E2.3",
+          "geom": {
+            "x": 560,
+            "y": 616,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:upah",
+          "kind": "node",
+          "label": "Upah dan overhead per kg\nper ekor-hari × hari ÷ kg [Rp/kg]\nLangkah: E6.2, E6.3",
+          "geom": {
+            "x": 560,
+            "y": 736,
+            "w": 232,
+            "h": 72
+          }
+        },
+        {
+          "id": "tree:afk",
+          "kind": "node",
+          "label": "Nilai afkir (layer)\nharga afkir per ekor ÷ kg telur seumur flok [Rp/kg]\nLangkah: E5.5",
+          "geom": {
+            "x": 560,
+            "y": 856,
+            "w": 232,
+            "h": 72
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "tree:e1",
+          "points": [
+            {
+              "x": 232,
+              "y": 472
+            },
+            {
+              "x": 256,
+              "y": 472
+            }
+          ],
+          "arrow": false,
+          "dashed": false
+        },
+        {
+          "id": "tree:e2",
+          "points": [
+            {
+              "x": 256,
+              "y": 52
+            },
+            {
+              "x": 256,
+              "y": 652
+            }
+          ],
+          "arrow": false,
+          "dashed": false
+        },
+        {
+          "id": "tree:e3",
+          "points": [
+            {
+              "x": 256,
+              "y": 52
+            },
+            {
+              "x": 275,
+              "y": 52
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e4",
+          "points": [
+            {
+              "x": 256,
+              "y": 232
+            },
+            {
+              "x": 275,
+              "y": 232
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e5",
+          "points": [
+            {
+              "x": 256,
+              "y": 652
+            },
+            {
+              "x": 275,
+              "y": 652
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e6",
+          "points": [
+            {
+              "x": 512,
+              "y": 232
+            },
+            {
+              "x": 536,
+              "y": 232
+            }
+          ],
+          "arrow": false,
+          "dashed": false
+        },
+        {
+          "id": "tree:e7",
+          "points": [
+            {
+              "x": 536,
+              "y": 172
+            },
+            {
+              "x": 536,
+              "y": 292
+            }
+          ],
+          "arrow": false,
+          "dashed": false
+        },
+        {
+          "id": "tree:e8",
+          "points": [
+            {
+              "x": 536,
+              "y": 172
+            },
+            {
+              "x": 555,
+              "y": 172
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e9",
+          "points": [
+            {
+              "x": 536,
+              "y": 292
+            },
+            {
+              "x": 555,
+              "y": 292
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e10",
+          "points": [
+            {
+              "x": 512,
+              "y": 652
+            },
+            {
+              "x": 536,
+              "y": 652
+            }
+          ],
+          "arrow": false,
+          "dashed": false
+        },
+        {
+          "id": "tree:e11",
+          "points": [
+            {
+              "x": 536,
+              "y": 412
+            },
+            {
+              "x": 536,
+              "y": 892
+            }
+          ],
+          "arrow": false,
+          "dashed": false
+        },
+        {
+          "id": "tree:e12",
+          "points": [
+            {
+              "x": 536,
+              "y": 412
+            },
+            {
+              "x": 555,
+              "y": 412
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e13",
+          "points": [
+            {
+              "x": 536,
+              "y": 532
+            },
+            {
+              "x": 555,
+              "y": 532
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e14",
+          "points": [
+            {
+              "x": 536,
+              "y": 652
+            },
+            {
+              "x": 555,
+              "y": 652
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e15",
+          "points": [
+            {
+              "x": 536,
+              "y": 772
+            },
+            {
+              "x": 555,
+              "y": 772
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e16",
+          "points": [
+            {
+              "x": 536,
+              "y": 892
+            },
+            {
+              "x": 555,
+              "y": 892
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        },
+        {
+          "id": "tree:e17",
+          "points": [
+            {
+              "x": 792,
+              "y": 412
+            },
+            {
+              "x": 835,
+              "y": 412
+            }
+          ],
+          "arrow": true,
+          "dashed": false
+        }
+      ]
+    },
+    "nodes": [
+      {
+        "vertexId": "tree:root",
+        "title": "Margin per kg",
+        "formula": "harga − biaya per kg",
+        "unit": "Rp/kg",
+        "steps": [],
+        "fsli": "laba kotor",
+        "root": true
+      },
+      {
+        "vertexId": "tree:price",
+        "title": "Harga rata-rata per kg",
+        "formula": "Σ harga grade × porsi grade",
+        "unit": "Rp/kg",
+        "steps": [
+          "E4.1",
+          "R2C"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:kg",
+        "title": "Kg per ekor",
+        "formula": "HDP × berat telur × hari (layer)",
+        "unit": "kg/ekor",
+        "steps": [
+          "E3.1",
+          "E5.1"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:hdp",
+        "title": "HDP",
+        "formula": "butir ÷ populasi hidup",
+        "unit": "%",
+        "steps": [
+          "E3.1"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:depl",
+        "title": "Deplesi",
+        "formula": "(mati + culling) ÷ populasi awal",
+        "unit": "%",
+        "steps": [
+          "E2.2"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:cost",
+        "title": "Biaya per kg",
+        "formula": "biaya flok ÷ kg dihasilkan",
+        "unit": "Rp/kg",
+        "steps": [],
+        "fsli": "beban pokok penjualan",
+        "root": false
+      },
+      {
+        "vertexId": "tree:feed",
+        "title": "Pakan per kg",
+        "formula": "FCR × harga pakan",
+        "unit": "Rp/kg",
+        "steps": [
+          "E2.1",
+          "E5.2"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:fcr",
+        "title": "FCR",
+        "formula": "kg pakan ÷ kg telur atau kg hidup",
+        "unit": "x",
+        "steps": [
+          "E3.3",
+          "E5.2"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:doc",
+        "title": "DOC atau pullet per kg",
+        "formula": "amortisasi pullet per kg telur",
+        "unit": "Rp/kg",
+        "steps": [
+          "E1.2",
+          "E4.2"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:ovk",
+        "title": "OVK per kg",
+        "formula": "OVK ÷ kg",
+        "unit": "Rp/kg",
+        "steps": [
+          "E2.3"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:upah",
+        "title": "Upah dan overhead per kg",
+        "formula": "per ekor-hari × hari ÷ kg",
+        "unit": "Rp/kg",
+        "steps": [
+          "E6.2",
+          "E6.3"
+        ],
+        "fsli": null,
+        "root": false
+      },
+      {
+        "vertexId": "tree:afk",
+        "title": "Nilai afkir (layer)",
+        "formula": "harga afkir per ekor ÷ kg telur seumur flok",
+        "unit": "Rp/kg",
+        "steps": [
+          "E5.5"
+        ],
+        "fsli": null,
+        "root": false
+      }
+    ],
+    "note": "Untuk layer, tuas terbesar biasanya HDP pada puncak produksi dan FCR telur; untuk broiler, FCR dan deplesi (terangkum di indeks performa)."
+  },
+  "fsli": {
+    "rows": [
+      {
+        "fsli": "Pendapatan usaha – telur dan ayam",
+        "statement": "P&L",
+        "steps": [
+          "R2C",
+          "E4.1",
+          "E5.1"
+        ],
+        "driver": "kg × harga per grade",
+        "ueVariable": "average_selling_price"
+      },
+      {
+        "fsli": "Aset biologis (flok belum menghasilkan dan menghasilkan)",
+        "statement": "BS",
+        "steps": [
+          "E1.2",
+          "E2.6",
+          "E6.3"
+        ],
+        "driver": "biaya akumulasi flok (atau nilai wajar bila dipilih)",
+        "ueVariable": "—"
+      },
+      {
+        "fsli": "Persediaan pakan dan OVK",
+        "statement": "BS",
+        "steps": [
+          "E2.1",
+          "E2.3"
+        ],
+        "driver": "kg × harga",
+        "ueVariable": "input_unit_cost"
+      },
+      {
+        "fsli": "Persediaan telur",
+        "statement": "BS",
+        "steps": [
+          "E4.2",
+          "E4.3"
+        ],
+        "driver": "kg × biaya per kg",
+        "ueVariable": "inventory_days"
+      },
+      {
+        "fsli": "Beban pokok penjualan – telur dan ayam",
+        "statement": "P&L",
+        "steps": [
+          "E4.2",
+          "E5.5"
+        ],
+        "driver": "biaya flok dipindah saat dijual",
+        "ueVariable": "cogs_per_unit"
+      },
+      {
+        "fsli": "Beban pokok – biaya kemitraan",
+        "statement": "P&L",
+        "steps": [
+          "E5.4"
+        ],
+        "driver": "kg × tarif kemitraan",
+        "ueVariable": "—"
+      },
+      {
+        "fsli": "Beban pokok – susut persediaan telur",
+        "statement": "P&L",
+        "steps": [
+          "E4.3"
+        ],
+        "driver": "kg susut × biaya",
+        "ueVariable": "—"
+      }
+    ],
+    "checks": [
+      {
+        "check": "Keseimbangan populasi flok",
+        "fromDrivers": "populasi awal − mati − culling − panen/afkir",
+        "reported": "populasi hidup tercatat",
+        "when": "harian"
+      },
+      {
+        "check": "Keseimbangan pakan",
+        "fromDrivers": "pakan keluar gudang",
+        "reported": "Σ pakan per flok",
+        "when": "mingguan"
+      },
+      {
+        "check": "Biaya flok terbagi habis",
+        "fromDrivers": "Σ biaya akumulasi flok",
+        "reported": "telur + ayam panen + nilai afkir + saldo aset biologis",
+        "when": "saat flok ditutup"
+      }
+    ]
+  },
+  "contribution": {
+    "unitLabel": "kandang",
+    "units": {
+      "header": [
+        "Kandang",
+        "Kg hasil",
+        "FCR",
+        "Pendapatan",
+        "Pakan",
+        "DOC, OVK, upah",
+        "Deplesi lebih",
+        "Susut telur",
+        "Kontribusi"
+      ],
+      "rows": [
+        [
+          "A · closed house blok 1",
+          "48,000",
+          "2.10",
+          "1,272.0",
+          "826.6",
+          "225.0",
+          "8.0",
+          "4.0",
+          "208.4"
+        ],
+        [
+          "B · closed house blok 2",
+          "45,000",
+          "2.15",
+          "1,192.5",
+          "793.4",
+          "215.0",
+          "9.0",
+          "5.0",
+          "170.2"
+        ],
+        [
+          "C · open house",
+          "29,000",
+          "2.65",
+          "730.8",
+          "630.2",
+          "178.0",
+          "34.0",
+          "18.0",
+          "(129.4)"
+        ],
+        [
+          "D · closed house blok 3",
+          "42,000",
+          "2.12",
+          "1,113.0",
+          "729.8",
+          "205.0",
+          "7.0",
+          "4.0",
+          "167.2"
+        ],
+        [
+          "E · flok muda produktif",
+          "44,000",
+          "2.10",
+          "1,179.2",
+          "757.7",
+          "210.0",
+          "6.0",
+          "4.0",
+          "201.5"
+        ],
+        [
+          "Jumlah",
+          "208,000",
+          "",
+          "5,487.5",
+          "3,737.6",
+          "1,033.0",
+          "64.0",
+          "35.0",
+          "617.9"
+        ]
+      ]
+    },
+    "actions": [
+      "Perbaiki ventilasi, brooding, dan setelan tempat pakan di kandang ber-FCR dan deplesi tinggi (PRD-06-01, -02).",
+      "Serah terima hitung fisik telur per kandang ke ruang grading setiap hari (PRD-06-05).",
+      "Afkir dini flok yang HDP-nya jauh di bawah kurva standar (PRD-06-04).",
+      "Perketat jadwal chick-in setelah sanitasi supaya hari kosong turun (PRD-06-03)."
+    ],
+    "reconciliation": [
+      {
+        "label": "Jumlah kontribusi",
+        "value": "617.9"
+      },
+      {
+        "label": "Biaya idle: hari kandang kosong · PRD-06-03",
+        "value": "(48.0)"
+      },
+      {
+        "label": "Overhead tak dialokasikan",
+        "value": "(320.0)"
+      },
+      {
+        "label": "Laba operasi",
+        "value": "249.9"
+      }
+    ],
+    "waterfall": {
+      "title": "Kandang C: dari pendapatan ke kontribusi",
+      "lines": [
+        {
+          "label": "Pendapatan panen",
+          "value": "730.8"
+        },
+        {
+          "label": "Pakan aktual",
+          "value": "(630.2)"
+        },
+        {
+          "label": "DOC, OVK, upah",
+          "value": "(178.0)"
+        },
+        {
+          "label": "Deplesi lebih",
+          "value": "(34.0)"
+        },
+        {
+          "label": "Susut panen ke gudang",
+          "value": "(18.0)"
+        },
+        {
+          "label": "Kontribusi",
+          "value": "(129.4)"
+        }
+      ]
+    }
+  }
+}
