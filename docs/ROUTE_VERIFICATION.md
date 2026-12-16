@@ -99,7 +99,9 @@ Converted to `.maybeSingle()` across seven query modules.
 | `/finance/finance-in-action/capital-in-motion/:conditionSlug` | CapitalConditionDetail | `fia.model_packages` (with `VITE_FIA_LIVE`) | public | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
 | `/finance/capital-allocation` | Navigate (replace) → `/finance/finance-in-action/capital-in-motion` | — | public | redirect | redirect | redirect | — | Redirect since 2026-10-24; see "Finance restructure" |
 | `/finance/capital-allocation/:conditionSlug` | Navigate (replace) → `/finance/finance-in-action/capital-in-motion/:conditionSlug` | — | public | redirect | redirect | redirect | — | Redirect since 2026-10-24; see "Finance restructure" |
-| `/finance/toolkits` | ToolkitsPage | `toolkits`, `toolkit_versions`, `finance_modules` (applied; confirmed 2026-12-13) | public | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
+| `/finance/toolkits` | Navigate (replace) → `/finance/blueprints` | — | public | redirect | redirect | redirect | — | Redirect since 2026-12-16 (Toolkits became Industry Blueprints); see "Industry Blueprints" |
+| `/finance/blueprints` | BlueprintsIndex | `blueprints`, `blueprint_versions` (migration 20261216120000, not yet applied) and the committed content index | public | see below | see below | see below | — | New 2026-12-16; `?grup=` filters by group; see "Industry Blueprints" |
+| `/finance/blueprints/:code` | BlueprintDetail | as above, plus the committed PRD-06 content | public | see below | see below | see below | — | New 2026-12-16; `?tab=process\|plan\|kontribusi`, `&stage=E2&step=E2.1` (process), `&sheet=as&cell=C17` (plan); see "Industry Blueprints" |
 | `/finance/kawasan` | KawasanPage (VITE_WORLD_KAWASAN) / NotFound (flag off) | `fia.model_packages` through the world's data boundary | public | see below | see below | see below | — | Address unchanged; entry from Finance in Action's company models and the Finance › Finance in Action › Industrial estate breadcrumb since 2026-12-13 (v2 §2 D); see "Finance restructure v2" |
 | `/finance/kawasan/:ticker` | KawasanPage (VITE_WORLD_KAWASAN) / NotFound (flag off) | as above | public | see below | see below | see below | — | As above |
 | `/finance/:track` | FinanceTrackIndex | finance_* | public | OK (1364) | OK (1371) | OK (1404) | ok | OK |
@@ -150,7 +152,8 @@ Converted to `.maybeSingle()` across seven query modules.
 | `/admin/writer/:section/list` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (37297) | ok | OK — gated correctly |
 | `/admin/writer/:section/:slug` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (44713) | ok | OK — gated correctly |
 | `/admin/content/:id` | RequireAdmin | — | admin | OK (507) | OK (1941) | OK (21745) | ok | OK — gated correctly |
-| `/admin/toolkits` | RequireAdmin → AdminToolkits | `toolkits`, `toolkit_versions`, `finance_modules` (applied; confirmed 2026-12-13) | admin | see below | see below | see below | — | New 2026-10-24; see "Finance restructure" |
+| `/admin/toolkits` | Navigate (replace) → `/admin/blueprints` | — | admin | redirect | redirect | redirect | — | Redirect since 2026-12-16; see "Industry Blueprints" |
+| `/admin/blueprints` | RequireAdmin → AdminBlueprints | `blueprints`, `blueprint_versions`, `blueprint_modules`, `finance_modules` (not yet applied) | admin | see below | see below | see below | — | New 2026-12-16; see "Industry Blueprints" |
 | `/the-next-big-thing` | TheNextBigThing | — | public | OK (1107) | OK (1114) | OK (1157) | ok | OK |
 | `/the-next-big-thing/:slug` | NextBigThingEssayPage | essays | public | 404 | 404 | 404 | ok | OK — 404 by design |
 
@@ -224,6 +227,31 @@ fail on `main` too; `:68` timed out under the full parallel run and passed alone
 `assert-no-synthetic` on the viewer's own SYNTHETIC labels in the world's `Board` chunk (on `main`
 as well); the guard now holds a world build to the live build's fixture-value proof, and
 `npm run build` is green in all four combinations of the two flags.
+
+## Industry Blueprints (2026-12-16, docs/prd/industry-blueprints)
+
+Not a live three-identity sweep: `public.blueprints`, `public.blueprint_versions`,
+`public.blueprint_modules` and the `blueprint-file` function are not in production until the
+owner applies `20261216120000_industry_blueprints` and deploys the function. Production,
+read-only, 2026-12-16: `public.toolkits` and `public.toolkit_versions` hold 0 rows;
+`public.blueprints` does not exist; `toolkit-file` is deployed, `blueprint-file` is not.
+
+Walked in Playwright over a `vite build` with the blueprint tables mocked (PRD-06 published at
+an attested v1.0), and in the suites named:
+
+| route | how verified | result |
+|---|---|---|
+| `/finance` | `finance-restructure.spec.ts`; `financeLandingSection06.test.tsx` | five cards while no blueprint is published; six once one is, card 06 "Industry Blueprints" with the owner's line, linking `/finance/blueprints` |
+| `/finance/blueprints` | `blueprints.spec.ts`; `blueprintPages.test.tsx` | 56 cards in five groups; only a published code is a link; the Logistik chip writes `?grup=Logistik` and shows its 7; Semua shows 56 again |
+| `/finance/blueprints/PRD-06` | `blueprints.spec.ts`; `blueprintPages.test.tsx` | the code line `PRD-06 · 6 tahap · v1.0`, three tabs, Process open; an unpublished code says so (the admin still sees it); an unknown code says so |
+| `?tab=process&stage=E4` | `blueprints.spec.ts` | a stage on the cycle map opens its swimlane and writes the address |
+| `?tab=process&stage=E2&step=E2.1` | `blueprints.spec.ts`; `blueprintPages.test.tsx` | the step highlighted (one only) and scrolled into view; the hidden pair PRD-06-02; Data lahir, FSLI and Rumus UE rows, no Dokumen row; each driver button opens its cell in the plan |
+| `?tab=plan&sheet=as&cell=C17` | `blueprints.spec.ts`; `blueprintPages.test.tsx`; `blueprintPlanVerify.test.ts` | the KPI strip as published (Base Rp 70.1 / 6.3 miliar, 14.7%, Rp 69.5 miliar, 7.40×, Rp 8.2 miliar); scenario 1 and 3 move it, 2 puts it back; a typed FCR recalculates, Reset restores; "Diukur di PR-E2.1 · …" opens Process at E2.1; Checks = 0 (18 sel) in every scenario; Download .xlsx gives `PRD-06-business-plan.xlsx` |
+| `?tab=kontribusi` | `blueprints.spec.ts`; `blueprintPages.test.tsx` | per produk, per kandang (with kandang C's waterfall) and the matrix; Σ 617.9 → laba operasi 249.9 with its check banner; a loss cause opens its stage |
+| `/finance/toolkits`, `/admin/toolkits` | `blueprints.spec.ts`; `capitalInMotionRoutes.test.tsx` | land on `/finance/blueprints` and (as the admin) `/admin/blueprints`; the public one is a replace, Back returning to the page before; both routes are `<Navigate replace>` |
+| `/admin/blueprints` | `finance-restructure.spec.ts`; `blueprintsAdmin.test.tsx` | Add version disabled until both attestations; the plan file PUT to `blueprints/PRD-06/1.0/PRD-06-v1.0.xlsx` (stand-in bucket); the version row carries the content hash and both checks; Publish v1.0 patches `published` and `current_version`; the card then links |
+
+Screenshots: `docs/prd/industry-blueprints/screenshots/` (`mockup-*` beside `built-*`).
 
 ## Method
 
