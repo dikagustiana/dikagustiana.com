@@ -168,6 +168,9 @@ test.describe('Industry Blueprints', () => {
     await expect(page.getByTestId('bp-check-banner')).toContainText('Σ per produk = Σ per kandang = Σ matriks = 617.9');
     await page.getByRole('button', { name: 'Per kandang' }).click();
     await expect(page.getByTestId('bp-k-unit')).toBeVisible();
+    await expect(page.getByTestId('bp-k-unit').getByRole('row', { name: /^B · closed house blok 2/ })).toContainText('170.1');
+    await expect(page.getByTestId('bp-k-unit').getByRole('row', { name: /^Jumlah/ })).toContainText('3,737.6');
+    await expect(page.getByTestId('bp-rounding-note')).toHaveText('Angka dibulatkan; jumlah dapat berbeda 0.1 dari penjumlahan baris.');
     await expect(page.getByTestId('bp-waterfall')).toBeVisible();
     await page.getByRole('button', { name: /Matriks/ }).click();
     await expect(page.getByTestId('bp-k-matriks')).toContainText('Kotoran ayam');

@@ -3,8 +3,8 @@
  *
  * With per-product figures (src/content/blueprints/contribution/<code>.ts; PRD-06 only, the
  * mockup's), three views: per product, per unit, and the product × unit matrix. Every total is
- * summed here from the lines, and the check banner says whether the three views foot to the same
- * contribution. Without them, the unit view alone, as the Factory K page writes it.
+ * summed here from the lines, except a total the module states with its rounding (then a note says
+ * so), and the check banner says whether the three views foot to the same contribution. Without them, the unit view alone, as the Factory K page writes it.
  *
  * The default view is per product for PRD-*, per unit for OPS-* (README §7). A loss's cause links to
  * the stage its hidden pair sits in.
@@ -164,6 +164,11 @@ function WithProducts({ c, goStage, defaultView }: { c: ProductContribution; goS
     ['unit', c.unitView],
     ['matriks', c.matrixView],
   ];
+  const roundingNote = c.rounding && t.gaps.length > 0 && (
+    <p data-testid="bp-rounding-note" className="border-t border-border bg-card px-4 py-3 text-xs text-muted-foreground">
+      {c.rounding.note}
+    </p>
+  );
   const banner = t.ties
     ? { ok: true, text: `✓ Σ per produk = Σ per ${c.unitLabel} = Σ matriks = ${money(t.products)}` }
     : { ok: false, text: `Σ per produk ${money(t.products)}, Σ per ${c.unitLabel} ${money(t.units)}, Σ matriks ${money(t.matrix)}: tidak sama.` };
@@ -256,12 +261,13 @@ function WithProducts({ c, goStage, defaultView }: { c: ProductContribution; goS
                     ))}
                     <td>{money(sum1(c.units.map((u) => u.revenue)))}</td>
                     {c.costColumns.map((h, i) => (
-                      <td key={h}>{money(sum1(c.units.map((u) => u.costs[i])))}</td>
+                      <td key={h}>{money(t.unitCosts[i])}</td>
                     ))}
                     <td className={neg(t.units)}>{money(t.units)}</td>
                   </tr>
                 </tbody>
               </table>
+              {roundingNote}
               <Waterfall title={c.waterfall.title} lines={c.waterfall.lines} />
             </>
           )}
@@ -303,6 +309,7 @@ function WithProducts({ c, goStage, defaultView }: { c: ProductContribution; goS
                   </tr>
                 </tbody>
               </table>
+              {roundingNote}
               <p className="border-t border-border bg-card px-4 py-3 text-xs text-muted-foreground">{c.matrixNote}</p>
             </>
           )}

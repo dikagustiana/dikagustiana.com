@@ -152,18 +152,33 @@ describe('PRD-06 plan: the KPI strip as published', () => {
 });
 
 describe('PRD-06 Kontribusi: every row cross-foots', () => {
-  it('products exactly; kandang to the rounding of the published figures, B the one 0.1 apart', async () => {
+  it('products and kandang exactly; the stated totals within the rounding they declare', async () => {
     const { productContribution, contributionTotals } = await import('@/lib/blueprints/contribution');
     const c = productContribution('PRD-06')!;
-    for (const p of c.products) expect(Math.abs(Math.round((p.revenue - p.cost - p.contribution) * 10) / 10), p.product).toBe(0);
-    const off = c.units
-      .map((u) => ({ unit: u.unit, gap: Math.round((u.revenue - u.costs.reduce((a, b) => a + b, 0) - u.contribution) * 10) / 10 }))
-      .filter((x) => Math.abs(x.gap) > 0);
-    // The mockup publishes B as 1,192.5 − 793.4 − 215.0 − 9.0 − 5.0 = 170.2 and the Pakan total as 3,737.6: both
-    // the rounding of an unrounded Pakan near 793.35 in the source. The site shows the published figures and foots
-    // its totals from the rows shown (Pakan 3,737.7); the owner decides whether the source changes.
-    expect(off).toEqual([{ unit: 'B · closed house blok 2', gap: -0.1 }]);
+    const r1 = (x: number) => Math.round(x * 10) / 10;
+    for (const p of c.products) expect(Math.abs(r1(p.revenue - p.cost - p.contribution)), p.product).toBe(0);
+    for (const u of c.units) expect(Math.abs(r1(u.revenue - u.costs.reduce((a, b) => a + b, 0) - u.contribution)), u.unit).toBe(0);
+    // The owner's decision (2026-12-16): Kandang B is 170.1, its own row's arithmetic, and the Pakan total is
+    // 3,737.6, as the source states it. Both are roundings of an unrounded Pakan near 793.35, so three totals
+    // sit 0.1 from the rows shown, and the page says so under the table. Σ 617.9 → 249.9 is unchanged.
+    expect(c.units[1].contribution).toBe(170.1);
+    expect(c.unitTotals).toEqual({ costs: [3737.6, null, null, null], contribution: 617.9 });
+    expect(c.rounding?.tolerance).toBe(0.1);
     const t = contributionTotals(c);
+    expect(t.gaps).toEqual([
+      { where: 'Per kandang, Jumlah Pakan', stated: 3737.6, rows: 3737.7 },
+      { where: 'Per kandang, Jumlah Kontribusi', stated: 617.9, rows: 617.8 },
+      { where: 'Matriks, Jumlah B', stated: 170.1, rows: 170.2 },
+    ]);
     expect([t.products, t.units, t.matrix, t.operatingProfit, t.ties]).toEqual([617.9, 617.9, 617.9, 249.9, true]);
+  });
+
+  it('a gap wider than the declared rounding does not tie, and none is allowed without a declaration', async () => {
+    const { productContribution, contributionTotals } = await import('@/lib/blueprints/contribution');
+    const c = productContribution('PRD-06')!;
+    expect(contributionTotals({ ...c, unitTotals: { ...c.unitTotals, contribution: 618.0 } }).ties).toBe(false);
+    expect(contributionTotals({ ...c, unitTotals: { ...c.unitTotals, costs: [3737.4, null, null, null] } }).ties).toBe(false);
+    const { rounding: _r, ...undeclared } = c;
+    expect(contributionTotals(undeclared).ties).toBe(false);
   });
 });

@@ -39,7 +39,7 @@ const contribution: ProductContribution = {
   costColumns: ['Pakan', 'DOC, OVK, upah', 'Deplesi lebih', 'Susut telur'],
   units: [
     { unit: 'A · closed house blok 1', measures: [48000, 2.1], revenue: 1272.0, costs: [826.6, 225.0, 8.0, 4.0], contribution: 208.4 },
-    { unit: 'B · closed house blok 2', measures: [45000, 2.15], revenue: 1192.5, costs: [793.4, 215.0, 9.0, 5.0], contribution: 170.2 },
+    { unit: 'B · closed house blok 2', measures: [45000, 2.15], revenue: 1192.5, costs: [793.4, 215.0, 9.0, 5.0], contribution: 170.1 },
     {
       unit: 'C · open house',
       measures: [29000, 2.65],
@@ -51,6 +51,14 @@ const contribution: ProductContribution = {
     { unit: 'D · closed house blok 3', measures: [42000, 2.12], revenue: 1113.0, costs: [729.8, 205.0, 7.0, 4.0], contribution: 167.2 },
     { unit: 'E · flok muda produktif', measures: [44000, 2.1], revenue: 1179.2, costs: [757.7, 210.0, 6.0, 4.0], contribution: 201.5 },
   ],
+  /*
+   * The owner's decision (16 December 2026): Kandang B is its own row's arithmetic, 1,192.5 − 793.4 −
+   * 215.0 − 9.0 − 5.0 = 170.1, and the Pakan total is the source's 3,737.6. Both are roundings of an
+   * unrounded Pakan near 793.35, so the Pakan and contribution totals, and the matrix's column B
+   * (170.2), each sit 0.1 from the rows shown. Σ 617.9 → 249.9 is kept as published.
+   */
+  unitTotals: { costs: [3737.6, null, null, null], contribution: 617.9 },
+  rounding: { tolerance: 0.1, note: 'Angka dibulatkan; jumlah dapat berbeda 0.1 dari penjumlahan baris.' },
   matrixColumns: ['A', 'B', 'C', 'D', 'E'],
   matrix: [
     [221.4, 187.2, -87.3, 182.2, 216.5],

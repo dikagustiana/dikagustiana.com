@@ -61,10 +61,14 @@ Deliberate differences from the mockup, each kept on purpose:
   and moves right as in the mockup.
 - No Inspector panel (it explains FiA's ledger lines); the formula bar's second line names the inputs and
   links the other-sheet ones.
-- Kontribusi per kandang: the Pakan total reads 3,737.7, the sum of the five rows as published; the
-  mockup's static total reads 3,737.6. Kandang B is published as 1,192.5 − 793.4 − 215.0 − 9.0 − 5.0 =
-  170.2, which its own figures give as 170.1. Both are the rounding of an unrounded Pakan near 793.35 in the
-  source. The figures are shown as published; the owner decides whether the source changes.
+- Kontribusi per kandang, the owner's decision of 16 December 2026: Kandang B reads 170.1, its own row's
+  arithmetic (1,192.5 − 793.4 − 215.0 − 9.0 − 5.0), where the mockup shows 170.2; the Pakan total reads
+  the source's 3,737.6, as in the mockup. Both are roundings of an unrounded Pakan near 793.35, so three
+  totals sit 0.1 from the rows shown: Jumlah Pakan (rows 3,737.7), Jumlah Kontribusi (617.9 stated, rows
+  617.8) and the matrix's column B (170.2 against B's 170.1). They are stated, not summed, only because
+  the module declares the rounding (`unitTotals` and `rounding` in `contribution/PRD-06.ts`). The page then
+  says "Angka dibulatkan; jumlah dapat berbeda 0.1 dari penjumlahan baris." under the kandang and matrix
+  tables, and the check banner still fails on any gap wider than 0.1. Σ 617.9 → 249.9 is unchanged.
 
 verify-financial-model on PRD-06 (`tests/unit/blueprintPlanVerify.test.ts`): every figure outside
 Assumptions is a formula with no hidden constant; 360 cells per scenario recomputed by hand equal the

@@ -358,6 +358,7 @@ describe('Kontribusi (§7)', () => {
   it('opens per produk for a PRD code and reconciles 617.9 to an operating profit of 249.9', async () => {
     renderAt('/finance/blueprints/PRD-06?tab=kontribusi');
     const table = await screen.findByTestId('bp-k-produk');
+    expect(screen.queryByTestId('bp-rounding-note')).toBeNull();
     expect(within(table).getByText('Telur grade A')).toBeInTheDocument();
     const recon = screen.getByTestId('bp-recon');
     expect(recon).toHaveTextContent('Jumlah kontribusi');
@@ -371,10 +372,17 @@ describe('Kontribusi (§7)', () => {
     renderAt('/finance/blueprints/PRD-06?tab=kontribusi');
     await screen.findByTestId('bp-k-produk');
     await user.click(screen.getByRole('button', { name: 'Per kandang' }));
-    expect(screen.getByTestId('bp-k-unit')).toBeInTheDocument();
+    const unit = screen.getByTestId('bp-k-unit');
+    const rowB = within(unit).getByText('B · closed house blok 2').closest('tr')!;
+    expect(within(rowB).getAllByRole('cell').at(-1)).toHaveTextContent('170.1');
+    const total = within(unit).getByText('Jumlah').closest('tr')!;
+    expect(total).toHaveTextContent('3,737.6');
+    expect(within(total).getAllByRole('cell').at(-1)).toHaveTextContent('617.9');
+    expect(screen.getByTestId('bp-rounding-note')).toHaveTextContent('Angka dibulatkan; jumlah dapat berbeda 0.1 dari penjumlahan baris.');
     expect(screen.getByTestId('bp-waterfall')).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: /Matriks/ }));
     expect(screen.getByTestId('bp-k-matriks')).toHaveTextContent('Kotoran ayam');
+    expect(screen.getByTestId('bp-rounding-note')).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Per produk' }));
     await user.click(screen.getByRole('button', { name: /PRD-06-05 → E4/ }));
     expect(where()).toBe('/finance/blueprints/PRD-06?tab=process&stage=E4');
