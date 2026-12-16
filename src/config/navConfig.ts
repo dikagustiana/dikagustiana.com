@@ -37,7 +37,8 @@ export const accountingItems: NavItem[] = [
  *
  * Then the two pages of their own, as /finance shows them since 24 October
  * 2026 (docs/prd/finance-restructure §1 A, §4): Finance in Action, which holds
- * Capital in Motion and the company models, and Toolkits. The "Capital in
+ * Capital in Motion and the company models, and Industry Blueprints, which
+ * replaced Toolkits on 16 December 2026 (docs/prd/industry-blueprints). The "Capital in
  * Motion" entry (/finance/capital-allocation) was removed with the move; the
  * old address redirects.
  */
@@ -47,7 +48,7 @@ export const financeItems: NavItem[] = [
   { label: 'Planning & Forecasting', path: '/finance/planning' },
   { label: 'Financial Analytics', path: '/finance/analytics' },
   { label: 'Finance in Action', path: '/finance/finance-in-action' },
-  { label: 'Toolkits', path: '/finance/toolkits' },
+  { label: 'Industry Blueprints', path: '/finance/blueprints' },
 ];
 
 export const greenTransitionItems: NavItem[] = [

@@ -50,7 +50,7 @@ const FINANCE_TRACK_SLUGS = [
   'analytics',
 ];
 /** Real named finance routes that are not tracks. */
-const FINANCE_NAMED_PAGES = ['finance-in-action', 'toolkits'];
+const FINANCE_NAMED_PAGES = ['finance-in-action', 'blueprints'];
 
 const ALL_ITEMS = [
   ...financeItems,
@@ -116,11 +116,12 @@ describe('navConfig', () => {
     expect(trackPaths).toEqual(['fundamentals', 'strategic-finance', 'planning', 'analytics']);
   });
 
-  it('ends with Finance in Action and Toolkits, and no longer lists Capital in Motion (docs/prd/finance-restructure §4)', () => {
+  it('ends with Finance in Action and Industry Blueprints, and no longer lists Capital in Motion or Toolkits (docs/prd/finance-restructure §4, docs/prd/industry-blueprints §2)', () => {
     expect(financeItems.slice(-2)).toEqual([
       { label: 'Finance in Action', path: '/finance/finance-in-action' },
-      { label: 'Toolkits', path: '/finance/toolkits' },
+      { label: 'Industry Blueprints', path: '/finance/blueprints' },
     ]);
+    expect(financeItems.map(i => i.path)).not.toContain('/finance/toolkits');
     expect(financeItems.map(i => i.path)).not.toContain('/finance/capital-allocation');
     expect(financeItems.map(i => i.label)).not.toContain('Capital in Motion');
   });

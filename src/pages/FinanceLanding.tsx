@@ -7,10 +7,11 @@
  *      row: the four curriculum tracks, 01-04, one per finance_sections row
  *      in sort_order (DB-backed and admin-editable, as before); then
  *      05 Finance in Action, with its two sub-entries, Capital in Motion and
- *      Company models, and 06 Toolkits, drawn only once at least one
- *      toolkit is published (docs/prd/finance-restructure/v2.md §2 E: an
- *      empty public page costs more than no card; until then the grid has
- *      five cards, and /finance/toolkits stays reachable by its address).
+ *      Company models, and 06 Industry Blueprints, which replaced Toolkits
+ *      (docs/prd/industry-blueprints §1), drawn only once at least one
+ *      blueprint is published (the gate v2 §2 E set for Toolkits: a page
+ *      where no card opens costs more than no card; until then the grid has
+ *      five cards, and /finance/blueprints stays reachable by its address).
  *      05 and 06 are pages of their own,
  *      not tracks, so their cards are written here with the PRD's copy. The
  *      capital-allocation row (and a finance-in-action row, should migration
@@ -30,12 +31,14 @@ import { useFeaturedFinanceEssay, useFinanceSections } from '@/hooks/queries/use
 import { essayUrl, essayUrlInputFromRow, universalEssayUrl } from '@/lib/essayUrl';
 import { CAPITAL_IN_MOTION_PATH } from '@/lib/finance-in-action/conditions';
 import { COMPANY_MODELS_ANCHOR, INDEX_PATH } from '@/lib/finance-in-action/routes';
-import { TOOLKITS_PATH, useToolkits } from '@/hooks/queries/useToolkits';
+import { usePublishedBlueprints } from '@/hooks/queries/useBlueprints';
+import { BP_COPY } from '@/lib/blueprints/copy';
+import { BLUEPRINTS_PATH } from '@/lib/blueprints/routes';
 
 /** Rows of finance_sections that are not tracks any more: their pages live under 05. */
 const NOT_A_TRACK = new Set(['capital-allocation', 'finance-in-action']);
 
-/** Cards 05 and 06 (PRD §3 copy). */
+/** Cards 05 and 06 (finance-restructure PRD §3 copy; 06 from industry-blueprints §1). */
 const FINANCE_IN_ACTION_CARD = {
   number: '05',
   title: 'Finance in Action',
@@ -46,11 +49,11 @@ const FINANCE_IN_ACTION_CARD = {
     { label: 'Company models', href: `${INDEX_PATH}#${COMPANY_MODELS_ANCHOR}` },
   ],
 };
-const TOOLKITS_CARD = {
+const BLUEPRINTS_CARD = {
   number: '06',
-  title: 'Toolkits',
-  line: 'The working files behind the essays. Download, open, use.',
-  href: TOOLKITS_PATH,
+  title: BP_COPY.cardTitle,
+  line: BP_COPY.cardLine,
+  href: BLUEPRINTS_PATH,
 };
 
 const CARD = 'flex items-start gap-4 rounded-lg border border-border p-5 hover:border-primary/40 transition-all h-full';
@@ -101,9 +104,9 @@ function FinanceInActionCard() {
 export default function FinanceLanding() {
   const { data: featured, isLoading: featuredLoading } = useFeaturedFinanceEssay();
   const { data: sections, isLoading: sectionsLoading, isError: sectionsError, refetch: refetchSections } = useFinanceSections();
-  // Card 06 waits for the first published toolkit; a failed or pending read draws no card rather than an empty page's door.
-  const { data: toolkits } = useToolkits();
-  const anyToolkit = (toolkits?.length ?? 0) > 0;
+  // Card 06 waits for the first published blueprint; a failed or pending read draws no card rather than a door to a page where nothing opens.
+  const { data: blueprints } = usePublishedBlueprints();
+  const anyBlueprint = (blueprints ?? []).some((b) => b.published);
 
   return (
     <PageLayout
@@ -205,10 +208,10 @@ export default function FinanceLanding() {
                 </Link>
               ))}
             <FinanceInActionCard />
-            {anyToolkit && (
-              <Link to={TOOLKITS_CARD.href} className="group" data-finance-card={TOOLKITS_CARD.number}>
+            {anyBlueprint && (
+              <Link to={BLUEPRINTS_CARD.href} className="group" data-finance-card={BLUEPRINTS_CARD.number}>
                 <div className={CARD}>
-                  <CardBody number={TOOLKITS_CARD.number} title={TOOLKITS_CARD.title} line={TOOLKITS_CARD.line} />
+                  <CardBody number={BLUEPRINTS_CARD.number} title={BLUEPRINTS_CARD.title} line={BLUEPRINTS_CARD.line} />
                 </div>
               </Link>
             )}

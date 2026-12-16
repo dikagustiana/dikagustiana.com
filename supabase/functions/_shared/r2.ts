@@ -1,6 +1,6 @@
 /**
  * Cloudflare R2 for the edge functions that sign URLs into the private bucket
- * (book-file, toolkit-file): AWS Signature Version 4, query-string form (a
+ * (book-file, blueprint-file): AWS Signature Version 4, query-string form (a
  * presigned URL), on WebCrypto alone, so it runs unchanged in Deno (the edge
  * functions) and in Node (the unit tests, tests/unit/bookFile.test.ts, which
  * check it against AWS's own published example). R2 speaks the S3 API at

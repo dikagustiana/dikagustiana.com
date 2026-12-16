@@ -216,9 +216,12 @@ describe('route ranking', () => {
     expect(APP).toMatch(/<Route path="\/finance\/capital-allocation\/:conditionSlug" element={<CapitalConditionLegacyRedirect \/>} \/>/);
   });
 
-  it('the toolkits page is its own route, not a track', () => {
-    expect(winner('/finance/toolkits')).toBe('/finance/toolkits');
-    expect(winner('/admin/toolkits')).toBe('/admin/toolkits');
+  it('the blueprints pages are their own routes, not a track; the old toolkits addresses are redirects', () => {
+    expect(winner('/finance/blueprints')).toBe('/finance/blueprints');
+    expect(winner('/finance/blueprints/PRD-06')).toBe('/finance/blueprints/:code');
+    expect(winner('/admin/blueprints')).toBe('/admin/blueprints');
+    expect(APP).toMatch(/<Route path="\/finance\/toolkits" element={<Navigate to="\/finance\/blueprints" replace \/>} \/>/);
+    expect(APP).toMatch(/<Route path="\/admin\/toolkits" element={<Navigate to="\/admin\/blueprints" replace \/>} \/>/);
   });
 
   it('other tracks still resolve to the track routes', () => {

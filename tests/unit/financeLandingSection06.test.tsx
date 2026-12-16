@@ -1,9 +1,10 @@
 /**
  * The cards on the /finance landing (docs/prd/finance-restructure §1 A,
  * §3, 24 October 2026): the four tracks from finance_sections, then
- * 05 Finance in Action with its two sub-entries and 06 Toolkits, which
- * since v2 (§2 E, 13 December 2026) waits for the first published toolkit:
- * five cards until then, six after. It replaced
+ * 05 Finance in Action with its two sub-entries and 06, which since v2 (§2 E,
+ * 13 December 2026) waits for its first published item: five cards until
+ * then, six after. 06 was Toolkits; since 16 December 2026 it is Industry
+ * Blueprints (docs/prd/industry-blueprints §1), with the same gate. It replaced
  * the October sweep's card per row, which drew Capital Allocation as 05 and,
  * once migration 20261010110000_finance_section_06 is applied, Finance in
  * Action as 06; those two rows are no longer drawn as tracks, whichever side
@@ -40,6 +41,7 @@ vi.mock('@vercel/analytics/react', () => ({ Analytics: () => null }));
 import FinanceTrackIndex from '@/pages/FinanceTrackIndex';
 import { COPY } from '@/lib/finance-in-action/copy';
 import { CURRICULUM_CONTRACT } from '@/data/curriculumContract';
+import { BP_COPY } from '@/lib/blueprints/copy';
 
 const FIA = '/finance/finance-in-action';
 
@@ -102,7 +104,7 @@ function rows(data: Record<string, unknown>[]) {
 
 /**
  * App keeps one QueryClient for the module's life, so each render takes a
- * fresh copy of the module: a test's toolkits answer is never another's cache.
+ * fresh copy of the module: a test's blueprints answer is never another's cache.
  */
 async function renderAt(path: string) {
   vi.resetModules();
@@ -111,36 +113,39 @@ async function renderAt(path: string) {
   return render(<App />);
 }
 
-/** A published toolkit with one file, as RLS hands it to a reader. No figure. */
-const PUBLISHED_TOOLKIT = {
-  id: 't1',
-  slug: 'driver-tree',
-  title: 'Driver tree',
-  purpose: 'A driver tree to start from.',
-  module_id: 'm1',
-  format: 'xlsx',
-  status: 'published',
-  checks: { no_client_data: true, verified_model: true },
-  created_at: '2026-12-13T00:00:00Z',
-  updated_at: '2026-12-13T00:00:00Z',
-  toolkit_versions: [
-    { id: 'v1', toolkit_id: 't1', version: '1.0', changelog: null, file_key: 'toolkits/driver-tree/1.0/driver-tree-v1.0.xlsx', size_bytes: 1, sha256: 'x', published_at: '2026-12-13T00:00:00Z' },
+/** A published blueprint with an attested version, as RLS hands it to a reader. No figure. */
+const PUBLISHED_BLUEPRINT = {
+  code: 'PRD-06',
+  name_id: 'Unggas dan telur',
+  name_en: 'Poultry and eggs',
+  group: 'Produksi',
+  stage_count: 6,
+  idx_ic_codes: [],
+  process_status: 'ready',
+  plan_status: 'ready',
+  contribution_status: 'ready',
+  published: true,
+  current_version: '1.0',
+  created_at: '2026-12-16T00:00:00Z',
+  updated_at: '2026-12-16T00:00:00Z',
+  blueprint_versions: [
+    { id: 'v1', code: 'PRD-06', version: '1.0', content_sha256: 'x', xlsx_r2_path: null, changelog: null, checks: { no_client_data: true, verify_financial_model: true }, published_at: '2026-12-16T00:00:00Z' },
   ],
-  finance_modules: null,
 };
-let TOOLKITS: Record<string, unknown>[] = [PUBLISHED_TOOLKIT];
+let BLUEPRINTS: Record<string, unknown>[] = [PUBLISHED_BLUEPRINT];
+const CARD = BP_COPY.cardTitle;
 
 /** The landing's cards, scoped to the page body: the site header links Finance in Action too. */
-async function cards({ waitFor = 'Toolkits' }: { waitFor?: string } = {}) {
+async function cards({ waitFor = CARD }: { waitFor?: string } = {}) {
   await screen.findByRole('heading', { level: 1, name: 'Finance' });
   const main = screen.getByRole('main');
   await within(main).findByRole('heading', { level: 3, name: waitFor });
   return [...main.querySelectorAll<HTMLElement>('[data-finance-card]')];
 }
-/** For the five-card cases: let the toolkits read settle first, so a late card 06 would be seen. */
+/** For the five-card cases: let the blueprints read settle first, so a late card 06 would be seen. */
 async function settledCards() {
   await cards({ waitFor: 'Finance in Action' });
-  await waitFor(() => expect(fromMock).toHaveBeenCalledWith('toolkits'));
+  await waitFor(() => expect(fromMock).toHaveBeenCalledWith('blueprints'));
   await act(() => new Promise((r) => setTimeout(r, 50)));
   return [...screen.getByRole('main').querySelectorAll<HTMLElement>('[data-finance-card]')];
 }
@@ -148,43 +153,46 @@ const card = async (title: string) => (await cards()).find((c) => c.querySelecto
 
 beforeEach(() => {
   fromMock.mockReset();
-  TOOLKITS = [PUBLISHED_TOOLKIT];
-  fromMock.mockImplementation((table: string) => rows(table === 'finance_sections' ? SECTIONS : table === 'toolkits' ? TOOLKITS : []));
+  BLUEPRINTS = [PUBLISHED_BLUEPRINT];
+  fromMock.mockImplementation((table: string) => rows(table === 'finance_sections' ? SECTIONS : table === 'blueprints' ? BLUEPRINTS : []));
 });
 
-describe('card 06 waits for the first published toolkit (v2 §2 E)', () => {
-  it('draws five cards and no Toolkits card while no toolkit is published', async () => {
-    TOOLKITS = [];
+describe('card 06, Industry Blueprints, waits for the first published blueprint (v2 §2 E)', () => {
+  it('draws five cards and no Industry Blueprints card while no blueprint is published', async () => {
+    BLUEPRINTS = [];
     await renderAt('/finance');
     const found = await settledCards();
     expect(found.map((c) => c.querySelector('h3')?.textContent)).toEqual([
       'Fundamentals', 'Strategic Finance', 'Planning & Forecasting', 'Financial Analytics', 'Finance in Action',
     ]);
-    expect(within(screen.getByRole('main')).queryByRole('link', { name: /Toolkits/ })).toBeNull();
+    expect(within(screen.getByRole('main')).queryByRole('link', { name: /Industry Blueprints/ })).toBeNull();
   });
 
-  it('a draft, or a published toolkit with no file yet, does not count', async () => {
-    TOOLKITS = [{ ...PUBLISHED_TOOLKIT, status: 'draft' }, { ...PUBLISHED_TOOLKIT, id: 't2', toolkit_versions: [] }];
+  it('an unpublished blueprint does not count', async () => {
+    BLUEPRINTS = [{ ...PUBLISHED_BLUEPRINT, published: false }];
     await renderAt('/finance');
     const found = await settledCards();
     expect(found).toHaveLength(5);
   });
 
-  it('a failed toolkits read draws no card 06, and the tracks still draw', async () => {
+  it('a failed blueprints read draws no card 06, and the tracks still draw', async () => {
     fromMock.mockImplementation((table: string) =>
-      table === 'toolkits' ? makeQueryResult(null, { message: 'down' }) : rows(table === 'finance_sections' ? SECTIONS : []),
+      table === 'blueprints' ? makeQueryResult(null, { message: 'down' }) : rows(table === 'finance_sections' ? SECTIONS : []),
     );
     await renderAt('/finance');
     const found = await settledCards();
     expect(found).toHaveLength(5);
   });
 
-  it('/finance/toolkits stays reachable with no card pointing at it', async () => {
-    TOOLKITS = [];
+  it('/finance/blueprints stays reachable with no card pointing at it, and /finance/toolkits redirects to it', async () => {
+    BLUEPRINTS = [];
     const APP = readFileSync(join(__dirname, '../../src/App.tsx'), 'utf8');
     const routes = [...APP.matchAll(/<Route path="([^"]+)"/g)].map((m) => ({ path: m[1] }));
-    const m = matchRoutes(routes, '/finance/toolkits');
-    expect(m?.[m.length - 1].route.path).toBe('/finance/toolkits');
+    const m = matchRoutes(routes, '/finance/blueprints');
+    expect(m?.[m.length - 1].route.path).toBe('/finance/blueprints');
+    await renderAt('/finance/toolkits');
+    expect(await screen.findByRole('heading', { level: 1, name: BP_COPY.title })).toBeInTheDocument();
+    expect(window.location.pathname).toBe('/finance/blueprints');
   });
 });
 
@@ -200,12 +208,12 @@ describe('the row the migration inserts', () => {
   });
 });
 
-describe('the six cards on /finance, once a toolkit is published', () => {
-  it('draws the four tracks, then 05 Finance in Action and 06 Toolkits; Capital Allocation is not a card', async () => {
+describe('the six cards on /finance, once a blueprint is published', () => {
+  it('draws the four tracks, then 05 Finance in Action and 06 Industry Blueprints; Capital Allocation is not a card', async () => {
     await renderAt('/finance');
     const found = await cards();
     expect(found.map((c) => c.querySelector('h3')?.textContent)).toEqual([
-      'Fundamentals', 'Strategic Finance', 'Planning & Forecasting', 'Financial Analytics', 'Finance in Action', 'Toolkits',
+      'Fundamentals', 'Strategic Finance', 'Planning & Forecasting', 'Financial Analytics', 'Finance in Action', CARD,
     ]);
     expect(found.map((c) => c.querySelector('span')?.textContent)).toEqual(['01', '02', '03', '04', '05', '06']);
     expect(within(screen.getByRole('main')).queryByText('Capital Allocation')).not.toBeInTheDocument();
@@ -214,21 +222,21 @@ describe('the six cards on /finance, once a toolkit is published', () => {
   it('gives 05 and 06 the PRD copy, and no "Start here" chip', async () => {
     await renderAt('/finance');
     const fia = await card('Finance in Action');
-    const toolkits = await card('Toolkits');
+    const blueprints = await card(CARD);
     expect(fia).toHaveTextContent('The theory at company scale: twenty-one conditions, and the IDX companies where they are happening now.');
-    expect(toolkits).toHaveTextContent('The working files behind the essays. Download, open, use.');
+    expect(blueprints).toHaveTextContent('Cetak biru per sub-industri: bagaimana nilai tercipta, rencana bisnisnya, dan kontribusi per produk.');
     expect(fia).not.toHaveTextContent(/start here/i);
-    expect(toolkits).not.toHaveTextContent(/start here/i);
+    expect(blueprints).not.toHaveTextContent(/start here/i);
     expect(await card('Fundamentals')).toHaveTextContent(/start here/i);
   });
 
-  it('05 links the index, Capital in Motion and the company models; 06 links the toolkits', async () => {
+  it('05 links the index, Capital in Motion and the company models; 06 links the blueprints', async () => {
     await renderAt('/finance');
     const fia = await card('Finance in Action');
     expect(within(fia).getByRole('link', { name: 'Finance in Action' })).toHaveAttribute('href', FIA);
     expect(within(fia).getByRole('link', { name: 'Capital in Motion' })).toHaveAttribute('href', `${FIA}/capital-in-motion`);
     expect(within(fia).getByRole('link', { name: 'Company models' })).toHaveAttribute('href', `${FIA}#company-models`);
-    expect(await card('Toolkits')).toHaveAttribute('href', '/finance/toolkits');
+    expect(await card(CARD)).toHaveAttribute('href', '/finance/blueprints');
   });
 
   it('opens the Finance in Action page, not a track index', async () => {

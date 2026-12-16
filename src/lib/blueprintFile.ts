@@ -1,8 +1,8 @@
 /**
- * The site's side of the `toolkit-file` edge function (supabase/functions/toolkit-file): a toolkit's file
- * is in the private R2 bucket, under toolkits/<slug>/<version>/, reached only through a URL the function
- * signs. Readers ask for a download URL for one version (or the latest); the admin's form asks for an
- * upload URL and PUTs the file straight to R2.
+ * The site's side of the `blueprint-file` edge function (supabase/functions/blueprint-file): a blueprint
+ * version's business-plan .xlsx is in the private R2 bucket, under blueprints/<code>/<version>/, reached only
+ * through a URL the function signs. Readers ask for a download URL for one version (or the current one); the
+ * admin page asks for an upload URL and PUTs the file straight to R2.
  *
  * Reads never throw: they come back as `{ ok: false, message }` with a sentence for the reader. The upload
  * throws, so the form shows the error.
@@ -21,13 +21,13 @@ async function errorBody(error: unknown): Promise<{ reason?: string; message?: s
   return null;
 }
 
-/** A signed attachment URL for one version of a published toolkit (the latest when none is named). */
-export async function signedToolkitUrl(slug: string, version?: string): Promise<DownloadResult> {
+/** A signed attachment URL for one version's plan file (the blueprint's current version when none is named). */
+export async function signedBlueprintUrl(code: string, version?: string): Promise<DownloadResult> {
   try {
-    const { data, error } = await supabase.functions.invoke('toolkit-file', { body: { action: 'read', slug, version } });
+    const { data, error } = await supabase.functions.invoke('blueprint-file', { body: { action: 'read', code, version } });
     if (error) {
       const body = await errorBody(error);
-      return { ok: false, message: body?.reason === 'not_found' ? 'This version is not available.' : DOWNLOAD_FALLBACK_MESSAGE };
+      return { ok: false, message: body?.reason === 'not_found' ? 'This version has no file to download.' : DOWNLOAD_FALLBACK_MESSAGE };
     }
     if (data?.ok === true && typeof data.url === 'string') return { ok: true, url: data.url, filename: String(data.filename ?? '') };
     return { ok: false, message: DOWNLOAD_FALLBACK_MESSAGE };
@@ -36,17 +36,17 @@ export async function signedToolkitUrl(slug: string, version?: string): Promise<
   }
 }
 
-/** Uploads one version's .xlsx to R2 (admin) and returns its key, the version row's file_key. */
-export async function uploadToolkitFile(slug: string, version: string, file: File): Promise<string> {
-  const { data, error } = await supabase.functions.invoke('toolkit-file', {
-    body: { action: 'upload', slug, version, filename: file.name, contentType: XLSX_TYPE, size: file.size },
+/** Uploads one version's plan .xlsx to R2 (admin) and returns its key, the version row's xlsx_r2_path. */
+export async function uploadBlueprintFile(code: string, version: string, file: File): Promise<string> {
+  const { data, error } = await supabase.functions.invoke('blueprint-file', {
+    body: { action: 'upload', code, version, filename: file.name, contentType: XLSX_TYPE, size: file.size },
   });
   if (error) {
     const b = await errorBody(error);
-    throw new Error(typeof b?.message === 'string' ? b.message : 'The toolkit file service did not answer.');
+    throw new Error(typeof b?.message === 'string' ? b.message : 'The blueprint file service did not answer.');
   }
   if (data?.ok !== true || typeof data.url !== 'string') {
-    throw new Error(typeof data?.message === 'string' ? data.message : 'The toolkit file service refused.');
+    throw new Error(typeof data?.message === 'string' ? data.message : 'The blueprint file service refused.');
   }
   const res = await fetch(data.url, { method: 'PUT', body: file, headers: { 'Content-Type': XLSX_TYPE } });
   if (!res.ok) throw new Error(`The file did not upload (storage answered ${res.status}).`);

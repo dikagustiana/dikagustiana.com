@@ -1,17 +1,21 @@
 /**
- * toolkit-file — short-lived signed URLs for the Toolkits page's files in
- * Cloudflare R2 (docs/prd/finance-restructure §1 E, §4 Toolkits). The bucket
- * is private (dg-books-public, prefix toolkits/); this function hands out
- * URLs, never bytes.
+ * blueprint-file — short-lived signed URLs for the Industry Blueprints'
+ * business-plan files in Cloudflare R2 (docs/prd/industry-blueprints §2 step 2,
+ * §8). It replaces toolkit-file with the same plumbing. The bucket is private
+ * (dg-books-public, prefix blueprints/); this function hands out URLs, never
+ * bytes.
  *
- *   read   { slug, version? }  anyone the rows' RLS lets see the toolkit
- *          (published, or anything for the admin): a GET URL for one hour
- *          with Content-Disposition attachment, for the asked version or the
- *          latest. 404 when RLS hides the toolkit or the version.
- *   upload { slug, version, filename, contentType, size }  admin: a PUT URL
- *          for ten minutes and the key to store on the version row. The key
- *          is new for every version; a key that already holds an object is
- *          refused (409), so no upload overwrites a published file.
+ *   read   { code, version? }  anyone the rows' RLS lets see the version
+ *          (an attested version of a published blueprint, or anything for the
+ *          admin): a GET URL for one hour with Content-Disposition attachment,
+ *          for the asked version, else the blueprint's current_version, else
+ *          the latest. 404 when RLS hides the blueprint or the version, or the
+ *          version has no plan file.
+ *   upload { code, version, filename, contentType, size }  admin: a PUT URL
+ *          for ten minutes and the key to store as the version row's
+ *          xlsx_r2_path. The key is new for every version; a key that already
+ *          holds an object is refused (409), so no upload overwrites a
+ *          published file.
  *
  * Authorisation as book-file (config.toml): verify_jwt = true, and every check
  * again here from the caller's own token. Rows are read through PostgREST WITH
@@ -93,10 +97,15 @@ async function callerRole(token: string | undefined): Promise<Caller> {
   return Array.isArray(rows) && rows.length > 0 ? 'admin' : 'not_admin';
 }
 
-/** The versions of the toolkit RLS lets this caller see, or null when it sees no such toolkit. */
-async function findVersions(token: string | undefined, slug: string): Promise<VersionRow[] | null | 'error'> {
+interface Found {
+  current: string | null;
+  versions: VersionRow[];
+}
+
+/** The blueprint's current_version and the versions RLS lets this caller see, or null when it sees no such blueprint. */
+async function findVersions(token: string | undefined, code: string): Promise<Found | null | 'error'> {
   const res = await fetch(
-    `${SUPABASE_URL}/rest/v1/toolkits?select=slug,toolkit_versions(version,file_key,published_at)&slug=eq.${encodeURIComponent(slug)}&limit=1`,
+    `${SUPABASE_URL}/rest/v1/blueprints?select=code,current_version,blueprint_versions(version,xlsx_r2_path,published_at)&code=eq.${encodeURIComponent(code)}&limit=1`,
     { headers: { ...asCaller(token), Accept: 'application/json' } },
   );
   if (!res.ok) {
@@ -104,16 +113,18 @@ async function findVersions(token: string | undefined, slug: string): Promise<Ve
     return 'error';
   }
   const rows = await res.json().catch(() => null);
-  const row = Array.isArray(rows) ? (rows[0] as { toolkit_versions?: VersionRow[] } | undefined) : undefined;
-  return row ? row.toolkit_versions ?? [] : null;
+  const row = Array.isArray(rows)
+    ? (rows[0] as { current_version?: string | null; blueprint_versions?: VersionRow[] } | undefined)
+    : undefined;
+  return row ? { current: row.current_version ?? null, versions: row.blueprint_versions ?? [] } : null;
 }
 
-const log = (fields: Record<string, unknown>) => console.log(JSON.stringify({ event: 'toolkit-file', ...fields }));
+const log = (fields: Record<string, unknown>) => console.log(JSON.stringify({ event: 'blueprint-file', ...fields }));
 
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
   if (req.method !== 'POST') return json(405, { ok: false, reason: 'method_not_allowed', message: 'Use POST.' });
-  if (!r2Configured(R2)) return json(503, { ok: false, reason: 'not_configured', message: 'Toolkit files are not set up yet.' });
+  if (!r2Configured(R2)) return json(503, { ok: false, reason: 'not_configured', message: 'Blueprint files are not set up yet.' });
 
   if (Number(req.headers.get('content-length') ?? '0') > 4096) {
     return json(413, { ok: false, reason: 'bad_request', message: 'Request too large.' });
@@ -125,27 +136,27 @@ Deno.serve(async (req) => {
 
   try {
     if (r.action === 'read') {
-      const versions = await findVersions(token, r.slug);
-      if (versions === 'error') return json(503, { ok: false, reason: 'lookup_failed', message: 'Could not look the toolkit up. Try again.' });
-      const v = versions ? pickVersion(versions, r.version) : null;
-      if (!v) return json(404, { ok: false, reason: 'not_found' });
-      const url = await signR2(R2, 'GET', v.file_key, READ_TTL_SECONDS, {
+      const found = await findVersions(token, r.code);
+      if (found === 'error') return json(503, { ok: false, reason: 'lookup_failed', message: 'Could not look the blueprint up. Try again.' });
+      const v = found ? pickVersion(found.versions, r.version, found.current) : null;
+      if (!v || !v.xlsx_r2_path) return json(404, { ok: false, reason: 'not_found' });
+      const url = await signR2(R2, 'GET', v.xlsx_r2_path, READ_TTL_SECONDS, {
         'response-content-type': XLSX_TYPE,
-        'response-content-disposition': attachment(v.file_key),
+        'response-content-disposition': attachment(v.xlsx_r2_path),
       });
       log({ action: 'read', latest: r.version === null });
-      return json(200, { ok: true, url, version: v.version, filename: v.file_key.split('/').pop(), expiresIn: READ_TTL_SECONDS });
+      return json(200, { ok: true, url, version: v.version, filename: v.xlsx_r2_path.split('/').pop(), expiresIn: READ_TTL_SECONDS });
     }
 
     const caller = await callerRole(token);
     if (caller === 'no_user') return json(401, { ok: false, reason: 'unauthorized', message: 'Sign in first.' });
-    if (caller === 'not_admin') return json(403, { ok: false, reason: 'forbidden', message: 'Only the site owner can upload toolkits.' });
+    if (caller === 'not_admin') return json(403, { ok: false, reason: 'forbidden', message: 'Only the site owner can upload blueprint files.' });
     if (caller === 'error') return json(503, { ok: false, reason: 'auth_check_failed', message: 'Could not confirm who is asking. Try again.' });
 
-    const key = objectKey(r.slug, r.version);
+    const key = objectKey(r.code, r.version);
     const head = await fetch(await signR2(R2, 'HEAD', key, 60), { method: 'HEAD' });
     await head.body?.cancel();
-    if (head.ok) return json(409, { ok: false, reason: 'exists', message: `Version ${r.version} already has a file; publish a new version.` });
+    if (head.ok) return json(409, { ok: false, reason: 'exists', message: `Version ${r.version} already has a file; add a new version.` });
     if (head.status !== 404) return json(502, { ok: false, reason: 'storage_failed', message: 'Could not check the bucket. Try again.' });
     const url = await signR2(R2, 'PUT', key, WRITE_TTL_SECONDS);
     log({ action: 'upload', size: r.size });

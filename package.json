@@ -24,6 +24,7 @@
     "build:workbook": "node --experimental-strip-types scripts/consolidation/build-workbook.ts",
     "sanitize:workbook": "node --experimental-strip-types scripts/consolidation/sanitize-workbook.ts",
     "build:poster": "node --experimental-strip-types scripts/world/render-poster.mjs",
+    "build:blueprints": "node --experimental-strip-types scripts/blueprints/build.ts content-src/flowchart-factory/v3/56-sub-industri",
     "test:e2e:world": "playwright test -c playwright.world.config.ts",
     "test:e2e:fia": "playwright test -c playwright.fia.config.ts"
   },
