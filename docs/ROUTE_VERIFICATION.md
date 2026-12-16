@@ -236,6 +236,15 @@ owner applies `20261216120000_industry_blueprints` and deploys the function. Pro
 read-only, 2026-12-16: `public.toolkits` and `public.toolkit_versions` hold 0 rows;
 `public.blueprints` does not exist; `toolkit-file` is deployed, `blueprint-file` is not.
 
+The SQL itself was run on a scratch Postgres 16 (`docs/db/verify/00_supabase_harness.sql`, then every
+earlier migration that applies without production data):
+- The migration applied and dropped the empty toolkit tables (its notice says so), and
+  `supabase/tests/industry_blueprints.sql` passed 52/52.
+- The rollback file removed the three blueprint tables.
+- With the toolkit tables recreated and a published toolkit in them, the migration kept both tables
+  (the `KEPT` notice). On that database the one case "the Toolkits tables are retired" fails, as it
+  should.
+
 Walked in Playwright over a `vite build` with the blueprint tables mocked (PRD-06 published at
 an attested v1.0), and in the suites named:
 
