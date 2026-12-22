@@ -60,6 +60,10 @@ export function independent(scenario: 1 | 2 | 3): Independent {
 
   // Periods in order; the FY column is filled from its quarters afterwards.
   let capCum = 0, mcCum = 0, debt = 0, prevNwc: number | null = null;
+  // 2027 is taxed on its full year (the owner's decision, 22 December 2026): each quarter books the
+  // tax on the year's profit to date, less what the earlier quarters booked, so a quarter's loss
+  // shelters the later quarters' profit and the year's tax is MAX(0, the year's profit) × rate.
+  let ytdEbt = 0, ytdBooked = 0;
   for (const i of PERIODS) {
     const d = DAYS[i];
     const pop = A('pop')(i), hdp = A('hdp')(i) + adjH, w = A('w')(i);
@@ -86,7 +90,13 @@ export function independent(scenario: 1 | 2 | 3): Independent {
     const princ = Math.min(open, capCum * one('loan') / 100 / one('tenor') * d / 365);
     const int = open * one('rate') / 100 * d / 365;
     const close = open + draw - princ;
-    const taxC = -Math.max(0, ebit - int) * tax;
+    let taxC: number;
+    if (Q.includes(i)) {
+      ytdEbt += ebit - int;
+      const owed = -Math.max(0, ytdEbt) * tax;
+      taxC = owed - ytdBooked;
+      ytdBooked = owed;
+    } else taxC = -Math.max(0, ebit - int) * tax;
     const np = ebit - int + taxC;
     const nwc = rev * 365 / d * one('nwc') / 100;
     const dnwcC = prevNwc === null ? 0 : -(nwc - prevNwc);

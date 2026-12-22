@@ -10,6 +10,8 @@
  * - tie-outs: the loan rolls forward and links period to period, FY 2027 is the sum of its quarters (or
  *   its Q4 balance), expansion funding is loan + equity, net profit bridges to free cash flow, and the
  *   sheet's own checks are zero (18 cells) in every scenario;
+ * - 2027 taxed on its full year: the year's tax is MAX(0, its profit before tax) × rate, booked to
+ *   date quarter by quarter (the owner's decision, 22 December 2026);
  * - the KPI strip as the mockup publishes it, for Bear, Base and Bull.
  */
 import { describe, expect, it } from 'vitest';
@@ -140,6 +142,31 @@ describe('PRD-06 plan: tie-outs', () => {
       for (const c of checks) expect(c.ok, `${c.key} = ${String(c.value)}`).toBe(true);
     });
   }
+});
+
+describe('PRD-06 plan: 2027 is taxed on its full year', () => {
+  const NAME = { 1: 'Bear', 2: 'Base', 3: 'Bull' } as const;
+  for (const scenario of SCENARIOS) {
+    it(`${NAME[scenario]}: the year's tax is MAX(0, the year's profit before tax) × rate, and to date in each quarter`, () => {
+      const v = values(scenario);
+      const md = (k: string, L: string) => num(valueAt(WB, v, 'md', k, L));
+      const rate = num(valueAt(WB, v, 'as', 'tax', 'C')) / 100;
+      expect(md('taxC', 'G')).toBeCloseTo(-Math.max(0, md('ebit', 'G') + md('intC', 'G')) * rate, 9);
+      let ebt = 0;
+      let booked = 0;
+      for (const L of Q) {
+        ebt += md('ebit', L) + md('intC', L);
+        booked += md('taxC', L);
+        expect(booked, L).toBeCloseTo(-Math.max(0, ebt) * rate, 9);
+      }
+    });
+  }
+
+  it('Bear 2027E: tax 63.7 on the year, net profit 225.8 (133.2 and 156.3 with each quarter taxed alone)', () => {
+    const v = values(1);
+    const r1 = (k: string) => Math.round(num(valueAt(WB, v, 'md', k, 'G')) * 10) / 10;
+    expect([r1('taxC'), r1('np')]).toEqual([-63.7, 225.8]);
+  });
 });
 
 describe('PRD-06 plan: the KPI strip as published', () => {

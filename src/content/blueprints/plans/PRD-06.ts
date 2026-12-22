@@ -147,8 +147,19 @@ const md: RowDef[] = [
   { k: 'ebit', label: 'Laba operasi (EBIT)', unit: 'Rp jt', fmt: 'd1', cls: 'bold', cell: (c, h) => ({ f: `${h.at('ebitda', c)}+${h.at('depC', c)}` }) },
   { k: 'intC', label: 'Bunga', unit: 'Rp jt', fmt: 'd1', cell: (c, h) => ({ f: `-${h.X('inv', 'int', c)}` }) },
   {
+    // 2027 is taxed on its full year (the owner's decision, 22 December 2026): each budget quarter books
+    // the tax on the year's profit to date less what the earlier quarters booked, so a loss in Q1 or Q2
+    // shelters the later quarters' profit and 2027E's tax is MAX(0, the year's profit) × rate. The plan
+    // years are whole years and are taxed on their own profit.
     k: 'taxC', label: 'Pajak', unit: 'Rp jt', fmt: 'd1',
-    cell: (c, h) => (c.fy ? h.sumQ('taxC') : { f: `-MAX(0,${h.at('ebit', c)}+${h.at('intC', c)})*${h.XA('as', 'tax')}/100` }),
+    cell: (c, h) => {
+      if (c.fy) return h.sumQ('taxC');
+      const rate = `*${h.XA('as', 'tax')}/100`;
+      if (!c.q || !c.prev?.q) return { f: `-MAX(0,${h.at('ebit', c)}+${h.at('intC', c)})${rate}` };
+      const q1 = h.cols.find((x) => x.q)!.L;
+      const toDate = (k: string) => `SUM(${q1}${h.rn(k)}:${c.L}${h.rn(k)})`;
+      return { f: `-MAX(0,${toDate('ebit')}+${toDate('intC')})${rate}-SUM(${q1}${h.rn('taxC')}:${c.prev.L}${h.rn('taxC')})` };
+    },
   },
   { k: 'np', label: 'Laba bersih', unit: 'Rp jt', fmt: 'd1', cls: 'bold total', cell: (c, h) => ({ f: `${h.at('ebit', c)}+${h.at('intC', c)}+${h.at('taxC', c)}` }) },
   { k: 'b4', cls: 'blank' },

@@ -74,10 +74,18 @@ verify-financial-model on PRD-06 (`tests/unit/blueprintPlanVerify.test.ts`): eve
 Assumptions is a formula with no hidden constant; 360 cells per scenario recomputed by hand equal the
 engine's to 1e-12 in Bear, Base and Bull; the loan rolls forward, FY 2027 is the sum of its quarters,
 expansion is funded by loan plus equity, net profit bridges to free cash flow, and the 18 check cells are
-zero in every scenario. One observation for the owner, not changed because it is the published model:
-tax is floored at zero quarter by quarter, so in Bear 2027E the Q1–Q2 losses do not shelter the later
-quarters' profit (tax 133.2 against 63.7 on the year's EBIT; net profit 69.5 lower). The KPIs and the DCF
-(which taxes the year's EBIT) are unaffected.
+zero in every scenario.
+
+2027 is taxed on its full year (the owner's decision, 22 December 2026). The mockup floors each
+quarter's tax at zero alone, so in Bear the Q1–Q2 losses did not shelter the later quarters' profit:
+2027E tax 133.2 where the year's profit before tax gives 63.7. Each budget quarter now books the tax on
+the year's profit to date, less what the earlier quarters booked (Model details D34:F34). In Bear,
+2027E's tax is 63.7, all of it in Q4 (Q3's profit only brings the year to date back to a loss of 4.1),
+and its net profit is 225.8 instead of 156.3. Base and Bull have no loss-making quarter, so nothing in
+them changes, and the plan years 2028E–2031E are whole years taxed as before. The KPIs, the DCF (which
+taxes each year's EBIT), the DSCR and free cash flow are unchanged in every scenario.
+`blueprintPlanPRD06.test.ts` names this as the port's one departure from the mockup. The other values
+still equal the mockup's, and Bear's nine changed cells are listed there.
 
 # 2026-12-13 — Finance restructure v2: rebased, not rewritten
 
