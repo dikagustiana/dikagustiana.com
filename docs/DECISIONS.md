@@ -5,6 +5,120 @@ alternatives. Newest first.
 
 ---
 
+# 2026-12-16 — Industry Blueprints replace Toolkits
+
+PRD: `docs/prd/industry-blueprints/README.md` (the owner's prompt, copied unchanged) and the approved
+mockups in `docs/prd/industry-blueprints/mockup/`. Verification: `docs/ROUTE_VERIFICATION.md`,
+"Industry Blueprints"; mockup and built pages side by side in `docs/prd/industry-blueprints/screenshots/`.
+
+- **Toolkits is renamed Industry Blueprints and stays card 06.** "Cetak biru per sub-industri: bagaimana
+  nilai tercipta, rencana bisnisnya, dan kontribusi per produk." v2's gate is kept: the card appears once
+  one blueprint is published. `/finance/toolkits` and `/admin/toolkits` redirect (replace) to
+  `/finance/blueprints` and `/admin/blueprints`. The plumbing is Toolkits' renamed: rows in Postgres,
+  attested versions, plan files in R2 under a key that names the version, signed by `blueprint-file`
+  (was `toolkit-file`). The migration drops the toolkit tables only if no toolkit was ever published.
+- **Three tabs per blueprint:** Value creation process, Business plan, Kontribusi. Each is an address
+  (`?tab=process&stage=E2&step=E2.1`, `?tab=plan&sheet=as&cell=C17`, `?tab=kontribusi`), so a driver in the
+  plan links to the step where it is measured and a step links back to its cell.
+- **Flowcharts are drawn from the drawio geometry, not shown in a viewer.** The build script
+  (`scripts/blueprints/build.ts`) turns each Factory file into JSON: vertices with their positions, edges
+  with their waypoints, lanes, steps and their rows. The site draws that JSON as HTML boxes and SVG edges,
+  so the steps are real elements that can be highlighted, linked and read by a screen reader, and no
+  drawio viewer (or its network calls) ships.
+- **The Business plan reuses the Finance in Action viewer; it is not a fork.** ModelGrid, FormulaBar,
+  CellEditor, ModelCard, SheetTabs, DownloadButton and the formula engine were generalised: the grid takes
+  a `GridModel` (FiA's own `ModelView` goes through an adapter), the editor a generic `CellInput`, the
+  card optional tabs and labels. FiA renders as before; its 457 unit tests and 17 browser tests pass
+  unchanged. The blueprint adds four frozen header rows, navy section rows, the 2028E rule, the scenario
+  cell, type-to-edit and the precedent outline.
+- **The blueprint page carries none of Finance in Action's preview words.** A build without the FiA flags
+  still refuses the bare `SYNTHETIC` marker (`assert-no-synthetic`), and that build now draws the grid on
+  every blueprint page. Two things had carried the marker into it: the shared `COPY` object held the
+  preview banner's text, and `DownloadButton`'s lazy FiA export pulled the provenance labels in. The
+  banner's text now lives in `SyntheticBanner` (its only reader), and the button is `WorkbookDownload`
+  (the caller's export and words), which FiA's `DownloadButton` wraps. The guard is unchanged.
+- **Factory sources stay out of the repository.** `content-src/` is ignored; only the generated JSON is
+  committed. A file whose name contains `BMG` or `kasus` is skipped unread (client-derived); the test uses
+  junk placeholders under those names and a synthetic drawio of its own.
+- **Removed by the owner:** the Dokumen row under each stage, and the plan's "Catatan dan risiko".
+- **Until the Factory files are supplied, the content is the mockup's**, transcribed and marked
+  `"origin": "mockup"` (`src/content/blueprints/_build-report.md`). PRD-06 is the only blueprint with a
+  plan and contribution; OPS-27, OPS-37 and OPS-40 show "Business plan segera" until theirs are written.
+- **Readers see published blueprints at attested versions only** (RLS). Publishing is refused by the
+  database, not only by the form, unless the version's two checks (no client data; passed
+  verify-financial-model) are true.
+
+Deliberate differences from the mockup, each kept on purpose:
+
+- Site chrome: the site's nav, footer and breadcrumb (with Home), and the site's card colour (a light
+  blue-grey) where the mockup's panels are white.
+- The plan sits in Finance in Action's model card: the toolbar inside the card, the sheet tabs as the
+  site's underline tabs above the formula bar, and the viewer's row height (28 px with a mouse and 44 px on
+  touch, against the mockup's 22 px). The toolbar also says "Checks = 0 (18 sel)", which the mockup does not.
+- A refused entry ("Masukkan angka, misalnya 2.15 atau (5).") shows under the cell as an alert rather than
+  in the toolbar, so a screen reader announces it where the typing is.
+- Tab on a selected cell leaves the grid, so the grid is not a keyboard trap; in the editor, Tab commits
+  and moves right as in the mockup.
+- No Inspector panel (it explains FiA's ledger lines); the formula bar's second line names the inputs and
+  links the other-sheet ones.
+- Kontribusi per kandang, the owner's decision of 16 December 2026: Kandang B reads 170.1, its own row's
+  arithmetic (1,192.5 − 793.4 − 215.0 − 9.0 − 5.0), where the mockup shows 170.2; the Pakan total reads
+  the source's 3,737.6, as in the mockup. Both are roundings of an unrounded Pakan near 793.35, so three
+  totals sit 0.1 from the rows shown: Jumlah Pakan (rows 3,737.7), Jumlah Kontribusi (617.9 stated, rows
+  617.8) and the matrix's column B (170.2 against B's 170.1). They are stated, not summed, only because
+  the module declares the rounding (`unitTotals` and `rounding` in `contribution/PRD-06.ts`). The page then
+  says "Angka dibulatkan; jumlah dapat berbeda 0.1 dari penjumlahan baris." under the kandang and matrix
+  tables, and the check banner still fails on any gap wider than 0.1. Σ 617.9 → 249.9 is unchanged.
+
+verify-financial-model on PRD-06 (`tests/unit/blueprintPlanVerify.test.ts`): every figure outside
+Assumptions is a formula with no hidden constant; 360 cells per scenario recomputed by hand equal the
+engine's to 1e-12 in Bear, Base and Bull; the loan rolls forward, FY 2027 is the sum of its quarters,
+expansion is funded by loan plus equity, net profit bridges to free cash flow, and the 18 check cells are
+zero in every scenario.
+
+2027 is taxed on its full year (the owner's decision, 22 December 2026). The mockup floors each
+quarter's tax at zero alone, so in Bear the Q1–Q2 losses did not shelter the later quarters' profit:
+2027E tax 133.2 where the year's profit before tax gives 63.7. Each budget quarter now books the tax on
+the year's profit to date, less what the earlier quarters booked (Model details D34:F34). In Bear,
+2027E's tax is 63.7, all of it in Q4 (Q3's profit only brings the year to date back to a loss of 4.1),
+and its net profit is 225.8 instead of 156.3. Base and Bull have no loss-making quarter, so nothing in
+them changes, and the plan years 2028E–2031E are whole years taxed as before. The KPIs, the DCF (which
+taxes each year's EBIT), the DSCR and free cash flow are unchanged in every scenario.
+`blueprintPlanPRD06.test.ts` names this as the port's one departure from the mockup. The other values
+still equal the mockup's, and Bear's nine changed cells are listed there.
+
+# 2026-12-13 — Finance restructure v2: rebased, not rewritten
+
+PRD: `docs/prd/finance-restructure/v2.md` (owner, 13 December 2026); the October design reference
+is `docs/prd/finance-restructure/README.md`. Verification: `docs/ROUTE_VERIFICATION.md`, "Finance
+restructure v2".
+
+- **Rebase over rewrite.** `feat/finance-restructure` (built and production-verified 24 October 2026,
+  never merged) was rebased onto `main` at `5ffd1e8`. About 80% of the work was done and verified;
+  the two Toolkits commits applied cleanly. Rewriting would have redone that work to resolve three
+  conflicts.
+- **Main wins on conflicts; the branch's additions go on top.** `FiaIndex.tsx` keeps #90's layout
+  (groups, nested positions, distribution and retail) with Capital in Motion (subsection A) above
+  and the coverage line under each sub-industry. The tracker reads `registry.companies`, which
+  merges the current slate: 19 sub-industries and 40 companies today, more than #90's 16 and 32.
+  `ConditionPanel.tsx` keeps the 2026-10-29 rule: no chain-map link, and nothing drawn for a model
+  that informs no condition. "Conditions present: 03 Commodity Windfall · 09 Strategic
+  Downstreaming" goes on top of that. `fiaModelPage.test.tsx` asserts both.
+- **Card 06 is hidden until the first toolkit is published.** An empty public page costs more
+  credibility than no page. `FinanceLanding` reads the same reader-side list the Toolkits page
+  draws (published, with a file); a pending or failed read draws no card. The grid shows five
+  cards until then, and card 06 appears on its own once one is published. `/finance/toolkits` stays
+  reachable by its address so the admin can test. The `capital-allocation` and `finance-in-action`
+  rows of `finance_sections` stay in the database, not drawn, so the change is reversible without a
+  migration.
+- **Kawasan sits under 05-B, behind its flag.** Subsection B's header carries "Walk the industrial
+  estate →" to `/finance/kawasan` only when `VITE_WORLD_KAWASAN` is on (`src/lib/world/flag.ts`).
+  The breadcrumb reads Finance › Finance in Action › Industrial estate. The address does not
+  change. With the flag off (production as of today) nothing renders and the route behaves as
+  before.
+
+---
+
 # 2026-10-30 — Glimpse: three pinned columns beside the running row
 
 Owner request, 30 October 2026.

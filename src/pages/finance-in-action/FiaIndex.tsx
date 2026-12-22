@@ -1,5 +1,10 @@
 /**
- * Finance in Action, section 06: the index (brief §5.1, §5.2).
+ * Finance in Action, section 06: the index (brief §5.1, §5.2), in two
+ * stacked subsections since docs/prd/finance-restructure §1 B: A, Capital in
+ * Motion (the 21 conditions with their modules and tagged companies,
+ * ConditionList), then B, Company models (the chain, as before). With
+ * VITE_WORLD_KAWASAN on, B's header also opens the industrial estate,
+ * /finance/kawasan (v2 §2 D); with it off nothing is drawn there.
  *
  * The page body. It takes its registry hook as a prop so that this module
  * imports no data: FiaIndexPage (preview, __FIA_PREVIEW__) hands it the
@@ -31,6 +36,14 @@ import { conditionsUsed } from '@/lib/finance-in-action/conditions';
 import { groupAlongChain, type CompanyEntry, type PositionGroup } from '@/lib/finance-in-action/registry';
 import type { RegistryHook } from '@/lib/finance-in-action/registryState';
 import { PublishedNote } from '@/components/finance-in-action/viewer/PublishedNote';
+import { ConditionList } from '@/components/finance-in-action/viewer/ConditionList';
+import { companiesByCondition } from '@/lib/finance-in-action/conditionIndex';
+import { COMPANY_MODELS_ANCHOR } from '@/lib/finance-in-action/routes';
+import { CoverageLine } from '@/components/finance-in-action/viewer/CoverageLine';
+import { coverageOf, type Coverage } from '@/lib/finance-in-action/coverage';
+import { useSlateProgress } from '@/lib/finance-in-action/slateProgress';
+import { WORLD_KAWASAN } from '@/lib/world/flag';
+import { WORLD_PATH } from '@/lib/world/constants';
 
 export const PARAM = { query: 'q', condition: 'condition', lens: 'connections', link: 'link' } as const;
 
@@ -66,6 +79,13 @@ export function FiaIndex({ useRegistry }: { useRegistry: RegistryHook }) {
     [reg, query, condition],
   );
   const conditions = useMemo(() => conditionsUsed(reg.companies.map((c) => c.conditionIds)), [reg]);
+  const byCondition = useMemo(() => companiesByCondition(reg), [reg]);
+  // The coverage tracker counts every company of a sub-industry, whatever the filters show.
+  const progress = useSlateProgress();
+  const coverage = useMemo(
+    () => new Map(reg.subIndustries.map((s) => [s.code, coverageOf(reg.companies.filter((c) => c.subIndustry === s.code), progress)])),
+    [reg, progress],
+  );
   // The stages and the distribution and retail nodes share the strip's columns; the layers run under them.
   const stages = all.filter((g) => g.position.kind !== 'layer');
   const drawn = useMemo(() => placeLinks(reg, stages.map((g) => g.position.id)), [reg, stages]);
@@ -105,55 +125,75 @@ export function FiaIndex({ useRegistry }: { useRegistry: RegistryHook }) {
           <h1 className="font-display text-3xl font-bold leading-tight text-foreground md:text-4xl">{COPY.title}</h1>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground md:text-lg">{COPY.subhead}</p>
         </header>
-        <div className="-mt-4 mb-8">
-          <StagePills groups={all} />
-        </div>
+        {/* Subsection A, then B, on one scroll (docs/prd/finance-restructure §1 B, §3). */}
+        <ConditionList index={byCondition} />
 
-        <section aria-labelledby="fia-along-chain" className="mb-10 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <h2 id="fia-along-chain" className="text-xl font-semibold text-foreground">
-              {COPY.alongTheChain}
+        <section id={COMPANY_MODELS_ANCHOR} aria-labelledby={`${COMPANY_MODELS_ANCHOR}-heading`} className="scroll-mt-24">
+          <div className="mb-6 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-border pb-2">
+            <h2 id={`${COMPANY_MODELS_ANCHOR}-heading`} className="text-xl font-semibold text-foreground">
+              {COPY.companyModels}
             </h2>
-            <div className="flex flex-wrap items-center gap-4">
-              {/* "Open the chain map" went with the homepage map (2026-10-29). */}
-              <ConnectionsToggle on={lens} onChange={(on) => update({ [PARAM.lens]: on ? 'on' : null, [PARAM.link]: null })} />
-            </div>
+            {WORLD_KAWASAN && (
+              <Link
+                to={WORLD_PATH}
+                className="inline-flex min-h-11 items-center text-sm text-accent underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                data-fia-kawasan
+              >
+                {COPY.walkTheEstate}
+              </Link>
+            )}
           </div>
-          <StageStrip
-            stages={stages}
-            layers={layers}
-            linkLayer={lens ? <LinkLayer reg={reg} drawn={drawn} columns={stages.length} selected={linkId} onSelect={openLink} /> : undefined}
-          />
-          {lens && <LinkLegend />}
-          {link && <LinkCard key={link.id} reg={reg} link={link} onClose={() => update({ [PARAM.link]: null })} />}
-        </section>
+          <p className="mb-4 text-sm text-muted-foreground">{COPY.companyModelsIntro}</p>
+          <div className="mb-8">
+            <StagePills groups={all} />
+          </div>
 
-        <section aria-label="Filters" className="mb-8">
-          <IndexFilters
-            query={query}
-            onQuery={(q) => update({ [PARAM.query]: q || null })}
-            condition={condition}
-            onCondition={(c) => update({ [PARAM.condition]: c === ALL ? null : c })}
-            conditions={conditions}
-          />
-        </section>
+          <section aria-labelledby="fia-along-chain" className="mb-10 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <h2 id="fia-along-chain" className="text-xl font-semibold text-foreground">
+                {COPY.alongTheChain}
+              </h2>
+              <div className="flex flex-wrap items-center gap-4">
+                {/* "Open the chain map" went with the homepage map (2026-10-29). */}
+                <ConnectionsToggle on={lens} onChange={(on) => update({ [PARAM.lens]: on ? 'on' : null, [PARAM.link]: null })} />
+              </div>
+            </div>
+            <StageStrip
+              stages={stages}
+              layers={layers}
+              linkLayer={lens ? <LinkLayer reg={reg} drawn={drawn} columns={stages.length} selected={linkId} onSelect={openLink} /> : undefined}
+            />
+            {lens && <LinkLegend />}
+            {link && <LinkCard key={link.id} reg={reg} link={link} onClose={() => update({ [PARAM.link]: null })} />}
+          </section>
 
-        <div className="space-y-10">
-          {sections.map((s) =>
-            s.group ? (
-              <section key={s.group.id} id={s.group.id} aria-labelledby={`${s.group.id}-heading`} className="scroll-mt-24 space-y-6">
-                <h2 id={`${s.group.id}-heading`} className="border-b border-border pb-2 text-lg font-semibold text-foreground">
-                  {s.group.label}
-                </h2>
-                {s.members.map((g) => (
-                  <PositionSection key={g.position.id} group={g} filtering={filtering} lens={lens} reg={reg} onLink={openLink} nested />
-                ))}
-              </section>
-            ) : (
-              <PositionSection key={s.members[0].position.id} group={s.members[0]} filtering={filtering} lens={lens} reg={reg} onLink={openLink} />
-            ),
-          )}
-        </div>
+          <section aria-label="Filters" className="mb-8">
+            <IndexFilters
+              query={query}
+              onQuery={(q) => update({ [PARAM.query]: q || null })}
+              condition={condition}
+              onCondition={(c) => update({ [PARAM.condition]: c === ALL ? null : c })}
+              conditions={conditions}
+            />
+          </section>
+
+          <div className="space-y-10">
+            {sections.map((s) =>
+              s.group ? (
+                <section key={s.group.id} id={s.group.id} aria-labelledby={`${s.group.id}-heading`} className="scroll-mt-24 space-y-6">
+                  <h2 id={`${s.group.id}-heading`} className="border-b border-border pb-2 text-lg font-semibold text-foreground">
+                    {s.group.label}
+                  </h2>
+                  {s.members.map((g) => (
+                    <PositionSection key={g.position.id} group={g} filtering={filtering} lens={lens} reg={reg} onLink={openLink} coverage={coverage} nested />
+                  ))}
+                </section>
+              ) : (
+                <PositionSection key={s.members[0].position.id} group={s.members[0]} filtering={filtering} lens={lens} reg={reg} onLink={openLink} coverage={coverage} />
+              ),
+            )}
+          </div>
+        </section>
       </div>
     </PageLayout>
   );
@@ -200,6 +240,7 @@ function PositionSection({
   lens,
   reg,
   onLink,
+  coverage,
   nested = false,
 }: {
   group: PositionGroup;
@@ -207,6 +248,7 @@ function PositionSection({
   lens: boolean;
   reg: Registry;
   onLink: (id: string) => void;
+  coverage: Map<string, Coverage>;
   /** Inside a group's section: one heading level down. */
   nested?: boolean;
 }) {
@@ -239,6 +281,7 @@ function PositionSection({
               ) : (
                 <p className="text-sm italic text-muted-foreground">{filtering ? COPY.noMatches : COPY.noModels}</p>
               )}
+              {coverage.get(subIndustry.code) && <CoverageLine coverage={coverage.get(subIndustry.code)!} />}
             </div>
           ))}
         </div>

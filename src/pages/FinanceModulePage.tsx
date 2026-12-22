@@ -24,6 +24,28 @@ import {
 import { useAuth } from '@/contexts/AuthContext';
 import { sanitizeHtml } from '@/lib/sanitizeHtml';
 import { EssayEditLink, essayEditorUrl } from '@/components/EssayEditLink';
+import { useModuleBlueprints } from '@/hooks/queries/useBlueprints';
+import { blueprintPath } from '@/lib/blueprints/routes';
+
+// ── Blueprint line (docs/prd/industry-blueprints §8; was the Toolkit line) ──
+
+/** "Blueprint: <name> (<code>)" under the module header, for each published blueprint linked to this module. */
+function ModuleBlueprints({ moduleId }: { moduleId: string }) {
+  const { data } = useModuleBlueprints(moduleId);
+  if (!data?.length) return null;
+  return (
+    <div className="-mt-4 mb-8 space-y-1 text-sm text-muted-foreground" data-module-blueprints>
+      {data.map((b) => (
+        <p key={b.code}>
+          Blueprint:{' '}
+          <Link to={blueprintPath(b.code)} className="underline-offset-4 hover:text-foreground hover:underline">
+            {b.name_id} ({b.code})
+          </Link>
+        </p>
+      ))}
+    </div>
+  );
+}
 
 // ── Essay listing sub-component ──────────────────────────────────────────────
 
@@ -236,6 +258,8 @@ export default function FinanceModulePage() {
           thesis={module.thesis}
           sortOrder={module.sort_order}
         />
+
+        <ModuleBlueprints moduleId={module.id} />
 
         {module.framing_content ? (
           <div
