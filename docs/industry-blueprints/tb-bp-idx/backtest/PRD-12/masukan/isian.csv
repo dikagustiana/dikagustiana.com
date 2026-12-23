@@ -1,0 +1,367 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,21000
+L1.9.HC_DASAR,k=LANGSUNG,*,22
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3900000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3800000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,5
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,6
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,6000000
+L1.9.IMBALAN_KERJA,,2027-02,6000000
+L1.9.IMBALAN_KERJA,,2027-03,6000000
+L1.9.BAYAR_PESANGON,,2027-02,8000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,8000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,15000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2000000
+L1.8.PROMOSI_DASAR,,*,12000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini ekstraksi dan pengepresan,*,PABRIK
+L1.11.UMUR,a=lini ekstraksi dan pengepresan,*,120
+L1.11.TGL,a=lini ekstraksi dan pengepresan,*,2021-07
+L1.11.HARGA_AWAL,a=lini ekstraksi dan pengepresan,*,3000000000
+L1.11.AKUM_AWAL,a=lini ekstraksi dan pengepresan,*,1100000000
+L1.11.TUJUAN,a=pengering bahan bakar baru,*,PABRIK
+L1.11.UMUR,a=pengering bahan bakar baru,*,96
+L1.11.NILAI_SISA,a=pengering bahan bakar baru,*,50000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,80000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,480000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,200000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,60000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,30000000
+L1.11.BULAN_SIAP,a=pengering bahan bakar baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,260000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi,*,2027-02
+L1.12.MASA_SEWA,l=gudang barang jadi,*,24
+L1.12.DISKONTO,l=gudang barang jadi,*,0.12
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-02,20000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-03,20000000
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,30000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,30000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,30000000
+L1.12.PLAFON,f=rekening koran,*,1000000000
+L1.12.KAS_MIN,,*,350000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,25000000
+L1.15.PDPT_BUNGA,,2027-01,500000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,25000000
+L1.15.PDPT_BUNGA,,2027-02,500000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,25000000
+L1.15.PDPT_BUNGA,,2027-03,500000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,150000000
+L1.11.CAPEX,a=pengering bahan bakar baru,2027-01,300000000
+L1.11.CAPEX,a=pengering bahan bakar baru,2027-02,200000000
+L1.8.KIRIM_UNIT,c=pabrik pengguna,*,350
+L1.14.CKPN_PCT,c=pabrik pengguna,*,0.01
+L1.14.DSO,c=pabrik pengguna,*,45
+L1.13.PORSI_KENA_PPN,c=pabrik pengguna,*,1
+L1.8.KIRIM_UNIT,c=distributor,*,450
+L1.8.KOMISI_PCT,c=distributor,*,0.015
+L1.8.LISTING,c=distributor,2027-01,6000000
+L1.8.LISTING,c=distributor,2027-02,6000000
+L1.8.LISTING,c=distributor,2027-03,6000000
+L1.14.CKPN_PCT,c=distributor,*,0.02
+L1.14.DSO,c=distributor,*,30
+L1.13.PORSI_KENA_PPN,c=distributor,*,1
+L1.8.KIRIM_UNIT,c=ekspor,*,600
+L1.8.KOMISI_PCT,c=ekspor,*,0.02
+L1.14.CKPN_PCT,c=ekspor,*,0.005
+L1.14.DSO,c=ekspor,*,60
+L1.13.PORSI_KENA_PPN,c=ekspor,*,0
+L2.E3.VOL_JUAL,p=produk pati|c=pabrik pengguna,2027-01,38000
+L2.E3.VOL_JUAL,p=produk pati|c=pabrik pengguna,2027-02,27000
+L2.E3.VOL_JUAL,p=produk pati|c=pabrik pengguna,2027-03,42000
+L2.E3.VOL_JUAL,p=produk pati|c=distributor,2027-01,14000
+L2.E3.VOL_JUAL,p=produk pati|c=distributor,2027-02,10000
+L2.E3.VOL_JUAL,p=produk pati|c=distributor,2027-03,16000
+L2.E3.VOL_JUAL,p=produk minyak kasar|c=pabrik pengguna,2027-01,24000
+L2.E3.VOL_JUAL,p=produk minyak kasar|c=pabrik pengguna,2027-02,17000
+L2.E3.VOL_JUAL,p=produk minyak kasar|c=pabrik pengguna,2027-03,27000
+L2.E3.VOL_JUAL,p=produk minyak kasar|c=ekspor,2027-01,20000
+L2.E3.VOL_JUAL,p=produk minyak kasar|c=ekspor,2027-02,9000
+L2.E3.VOL_JUAL,p=produk minyak kasar|c=ekspor,2027-03,24000
+L2.E3.VOL_JUAL,p=produk jagung olahan|c=pabrik pengguna,2027-01,45000
+L2.E3.VOL_JUAL,p=produk jagung olahan|c=pabrik pengguna,2027-02,33000
+L2.E3.VOL_JUAL,p=produk jagung olahan|c=pabrik pengguna,2027-03,50000
+L2.E3.VOL_JUAL,p=produk jagung olahan|c=distributor,2027-01,30000
+L2.E3.VOL_JUAL,p=produk jagung olahan|c=distributor,2027-02,22000
+L2.E3.VOL_JUAL,p=produk jagung olahan|c=distributor,2027-03,34000
+L2.E3.VOL_JUAL,p=produk kacang olahan|c=distributor,2027-01,16000
+L2.E3.VOL_JUAL,p=produk kacang olahan|c=distributor,2027-02,12000
+L2.E3.VOL_JUAL,p=produk kacang olahan|c=distributor,2027-03,18000
+L2.E3.VOL_JUAL,p=produk kacang olahan|c=ekspor,2027-01,12000
+L2.E3.VOL_JUAL,p=produk kacang olahan|c=ekspor,2027-02,8000
+L2.E3.VOL_JUAL,p=produk kacang olahan|c=ekspor,2027-03,15000
+L2.E3.HARGA,p=produk pati|c=pabrik pengguna,*,18500
+L2.E3.DISKON_PCT,p=produk pati|c=pabrik pengguna,*,0.02
+L2.E3.KLAIM_PCT,p=produk pati|c=pabrik pengguna,*,0.005
+L2.E3.HARGA,p=produk pati|c=distributor,*,19000
+L2.E3.DISKON_PCT,p=produk pati|c=distributor,*,0.05
+L2.E3.RETUR_PCT,p=produk pati|c=distributor,*,0.01
+L2.E3.HARGA,p=produk minyak kasar|c=pabrik pengguna,*,12500
+L2.E3.DISKON_PCT,p=produk minyak kasar|c=pabrik pengguna,*,0.02
+L2.E3.KLAIM_PCT,p=produk minyak kasar|c=pabrik pengguna,*,0.005
+L2.E3.HARGA,p=produk minyak kasar|c=ekspor,*,13200
+L2.E3.DISKON_PCT,p=produk minyak kasar|c=ekspor,*,0.01
+L2.E3.KLAIM_PCT,p=produk minyak kasar|c=ekspor,*,0.01
+L2.E3.HARGA,p=produk jagung olahan|c=pabrik pengguna,*,9200
+L2.E3.DISKON_PCT,p=produk jagung olahan|c=pabrik pengguna,*,0.02
+L2.E3.KLAIM_PCT,p=produk jagung olahan|c=pabrik pengguna,*,0.005
+L2.E3.HARGA,p=produk jagung olahan|c=distributor,*,9500
+L2.E3.DISKON_PCT,p=produk jagung olahan|c=distributor,*,0.05
+L2.E3.RETUR_PCT,p=produk jagung olahan|c=distributor,*,0.01
+L2.E3.HARGA,p=produk kacang olahan|c=distributor,*,13000
+L2.E3.DISKON_PCT,p=produk kacang olahan|c=distributor,*,0.05
+L2.E3.RETUR_PCT,p=produk kacang olahan|c=distributor,*,0.01
+L2.E3.HARGA,p=produk kacang olahan|c=ekspor,*,14000
+L2.E3.DISKON_PCT,p=produk kacang olahan|c=ekspor,*,0.01
+L2.E3.KLAIM_PCT,p=produk kacang olahan|c=ekspor,*,0.01
+L3.PRD12.HARGA_IKUTAN_L3,b=ampas dan onggok,2027-01,700
+L3.PRD12.HARGA_IKUTAN_L3,b=ampas dan onggok,2027-02,700
+L3.PRD12.HARGA_IKUTAN_L3,b=ampas dan onggok,2027-03,750
+L3.PRD12.BIAYA_OLAH_IKUTAN,b=ampas dan onggok,*,0.15
+L2.E3.DIO_IKUTAN,b=ampas dan onggok,*,3
+L3.PRD12.HARGA_IKUTAN_L3,b=bungkil,2027-01,3600
+L3.PRD12.HARGA_IKUTAN_L3,b=bungkil,2027-02,3600
+L3.PRD12.HARGA_IKUTAN_L3,b=bungkil,2027-03,3400
+L3.PRD12.BIAYA_OLAH_IKUTAN,b=bungkil,*,0.08
+L2.E3.DIO_IKUTAN,b=bungkil,*,10
+L3.PRD12.HARGA_IKUTAN_L3,b=kulit dan kotoran,*,150
+L3.PRD12.BIAYA_OLAH_IKUTAN,b=kulit dan kotoran,*,0.3
+L2.E3.DIO_IKUTAN,b=kulit dan kotoran,*,2
+L3.PRD12.HARGA_IKUTAN_L3,b=grade bawah,*,6500
+L3.PRD12.BIAYA_OLAH_IKUTAN,b=grade bawah,*,0.05
+L2.E3.DIO_IKUTAN,b=grade bawah,*,15
+L2.E3.LINI,s=persiapan bahan,*,1
+L2.E3.SHIFT,s=persiapan bahan,*,2
+L2.E3.JAM_SHIFT,s=persiapan bahan,*,8
+L2.E3.BASIS_UPAH,s=persiapan bahan,*,JAM
+L3.PRD12.HENTI_TAHAP,s=persiapan bahan,*,0.04
+L2.E3.KAP_JAM,s=persiapan bahan,*,2050
+L2.E3.ORANG_PER_LINI,s=persiapan bahan,*,3
+L2.E3.LINI,s=ekstraksi atau pengepresan,*,2
+L2.E3.SHIFT,s=ekstraksi atau pengepresan,*,2
+L2.E3.JAM_SHIFT,s=ekstraksi atau pengepresan,*,8
+L2.E3.BASIS_UPAH,s=ekstraksi atau pengepresan,*,BULANAN
+L3.PRD12.HENTI_TAHAP,s=ekstraksi atau pengepresan,*,0.08
+L2.E3.KAP_JAM,s=ekstraksi atau pengepresan,*,610
+L2.E3.ORANG_PER_LINI,s=ekstraksi atau pengepresan,*,3
+L2.E3.LINI,s=pengeringan,*,1
+L2.E3.SHIFT,s=pengeringan,*,2
+L2.E3.JAM_SHIFT,s=pengeringan,*,8
+L2.E3.BASIS_UPAH,s=pengeringan,*,JAM
+L3.PRD12.HENTI_TAHAP,s=pengeringan,*,0.06
+L2.E3.KAP_JAM,s=pengeringan,*,740
+L2.E3.ORANG_PER_LINI,s=pengeringan,*,2
+L2.E3.LINI,s=sortasi dan kemas,*,1
+L2.E3.SHIFT,s=sortasi dan kemas,*,2
+L2.E3.JAM_SHIFT,s=sortasi dan kemas,*,8
+L2.E3.BASIS_UPAH,s=sortasi dan kemas,*,BORONG
+L3.PRD12.HENTI_TAHAP,s=sortasi dan kemas,*,0.03
+L2.E3.KAP_JAM,s=sortasi dan kemas,*,1210
+L2.E3.ORANG_PER_LINI,s=sortasi dan kemas,*,5
+L2.E3.HC_HARIAN,,*,12
+L2.E3.SHIFT_CADANGAN,s=ekstraksi atau pengepresan,*,1
+L2.E3.SHIFT_CADANGAN,s=pengeringan,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=ekstraksi atau pengepresan,*,24000000
+L2.E3.BIAYA_SHIFT_DASAR,s=pengeringan,*,15000000
+L3.PRD12.JAM_PERSIAPAN,p=produk pati,*,0.0004
+L3.PRD12.JAM_EKSTRAKSI,p=produk pati,*,0.00155
+L3.PRD12.JAM_KERING,p=produk pati,*,0.0015
+L3.PRD12.JAM_KEMAS,p=produk pati,*,0.0008
+L3.PRD12.JAM_ORANG_TAHAP,p=produk pati|s=persiapan bahan,*,0.0012
+L3.PRD12.JAM_ORANG_TAHAP,p=produk pati|s=ekstraksi atau pengepresan,*,0.001
+L3.PRD12.JAM_ORANG_TAHAP,p=produk pati|s=pengeringan,*,0.0008
+L3.PRD12.JAM_ORANG_TAHAP,p=produk pati|s=sortasi dan kemas,*,0.003
+L3.PRD12.JAM_PERSIAPAN,p=produk minyak kasar,*,0.0006
+L3.PRD12.JAM_EKSTRAKSI,p=produk minyak kasar,*,0.0028
+L3.PRD12.JAM_KEMAS,p=produk minyak kasar,*,0.0007
+L3.PRD12.JAM_ORANG_TAHAP,p=produk minyak kasar|s=persiapan bahan,*,0.0015
+L3.PRD12.JAM_ORANG_TAHAP,p=produk minyak kasar|s=ekstraksi atau pengepresan,*,0.0016
+L3.PRD12.JAM_ORANG_TAHAP,p=produk minyak kasar|s=sortasi dan kemas,*,0.0025
+L2.E3.TIDAK_LEWAT,p=produk minyak kasar|s=pengeringan,*,YA
+L3.PRD12.JAM_PERSIAPAN,p=produk jagung olahan,*,0.00045
+L3.PRD12.JAM_EKSTRAKSI,p=produk jagung olahan,*,0.00112
+L3.PRD12.JAM_KERING,p=produk jagung olahan,*,0.0012
+L3.PRD12.JAM_KEMAS,p=produk jagung olahan,*,0.00075
+L3.PRD12.JAM_ORANG_TAHAP,p=produk jagung olahan|s=persiapan bahan,*,0.001
+L3.PRD12.JAM_ORANG_TAHAP,p=produk jagung olahan|s=ekstraksi atau pengepresan,*,0.0008
+L3.PRD12.JAM_ORANG_TAHAP,p=produk jagung olahan|s=pengeringan,*,0.0007
+L3.PRD12.JAM_ORANG_TAHAP,p=produk jagung olahan|s=sortasi dan kemas,*,0.0028
+L3.PRD12.JAM_PERSIAPAN,p=produk kacang olahan,*,0.0008
+L3.PRD12.JAM_EKSTRAKSI,p=produk kacang olahan,*,0.00084
+L3.PRD12.JAM_KERING,p=produk kacang olahan,*,0.0014
+L3.PRD12.JAM_KEMAS,p=produk kacang olahan,*,0.0012
+L3.PRD12.JAM_ORANG_TAHAP,p=produk kacang olahan|s=persiapan bahan,*,0.003
+L3.PRD12.JAM_ORANG_TAHAP,p=produk kacang olahan|s=ekstraksi atau pengepresan,*,0.0008
+L3.PRD12.JAM_ORANG_TAHAP,p=produk kacang olahan|s=pengeringan,*,0.0009
+L3.PRD12.JAM_ORANG_TAHAP,p=produk kacang olahan|s=sortasi dan kemas,*,0.0045
+L3.PRD12.KAP_NORMAL_L3,,*,0.85
+L2.E3.TARIF_BORONG,s=sortasi dan kemas,*,90
+L3.PRD12.REND_PERSIAPAN,p=produk pati,*,0.85
+L3.PRD12.KOEF_KULIT,p=produk pati,*,0.13
+L3.PRD12.KADAR_UTAMA,p=produk pati,*,0.42
+L3.PRD12.SISA_AMPAS,p=produk pati,*,0.1
+L3.PRD12.KOEF_AMPAS,p=produk pati,*,0.3
+L3.PRD12.SUSUT_AIR,p=produk pati,*,0.32
+L3.PRD12.PORSI_GRADE_UTAMA,p=produk pati,*,0.97
+L3.PRD12.KOEF_GRADE_BAWAH,p=produk pati,*,0.025
+L3.PRD12.RESEP_BAHAN,p=produk pati,*,1
+L3.PRD12.ISI_SAK,p=produk pati,*,25
+L3.PRD12.SAK_RUSAK,p=produk pati,*,0.01
+L3.PRD12.AIR_PROSES_KG,p=produk pati,*,0.006
+L3.PRD12.LISTRIK_PROSES,p=produk pati,*,0.06
+L3.PRD12.BBM_KERING,p=produk pati,*,0.22
+L2.E3.ENERGI_UNIT,p=produk pati|s=pengeringan|j=listrik,*,0.015
+L2.E3.ENERGI_UNIT,p=produk pati|s=sortasi dan kemas|j=listrik,*,0.01
+L2.E3.HARI_WIP,p=produk pati,*,1
+L3.PRD12.HARI_STOK_JADI,p=produk pati,*,10
+L3.PRD12.SUSUT_OPNAME,p=produk pati,*,0.004
+L2.E3.LUAS_PRODUK,p=produk pati,*,700
+L3.PRD12.REND_PERSIAPAN,p=produk minyak kasar,*,0.92
+L3.PRD12.KOEF_KULIT,p=produk minyak kasar,*,0.07
+L3.PRD12.KADAR_UTAMA,p=produk minyak kasar,*,0.52
+L3.PRD12.SISA_AMPAS,p=produk minyak kasar,*,0.3
+L3.PRD12.KOEF_AMPAS,p=produk minyak kasar,*,0.03
+L3.PRD12.KOEF_BUNGKIL,p=produk minyak kasar,*,0.42
+L3.PRD12.PORSI_GRADE_UTAMA,p=produk minyak kasar,*,0.99
+L3.PRD12.KOEF_GRADE_BAWAH,p=produk minyak kasar,*,0.005
+L3.PRD12.RESEP_BAHAN,p=produk minyak kasar,*,1
+L3.PRD12.ISI_SAK,p=produk minyak kasar,*,20
+L3.PRD12.SAK_RUSAK,p=produk minyak kasar,*,0.005
+L3.PRD12.AIR_PROSES_KG,p=produk minyak kasar,*,0.001
+L3.PRD12.LISTRIK_PROSES,p=produk minyak kasar,*,0.09
+L2.E3.ENERGI_UNIT,p=produk minyak kasar|s=sortasi dan kemas|j=listrik,*,0.008
+L2.E3.HARI_WIP,p=produk minyak kasar,*,2
+L3.PRD12.HARI_STOK_JADI,p=produk minyak kasar,*,12
+L3.PRD12.SUSUT_OPNAME,p=produk minyak kasar,*,0.002
+L2.E3.LUAS_PRODUK,p=produk minyak kasar,*,450
+L3.PRD12.REND_PERSIAPAN,p=produk jagung olahan,*,0.8
+L3.PRD12.KOEF_KULIT,p=produk jagung olahan,*,0.18
+L3.PRD12.KADAR_UTAMA,p=produk jagung olahan,*,0.8
+L3.PRD12.SISA_AMPAS,p=produk jagung olahan,*,0.05
+L3.PRD12.KOEF_AMPAS,p=produk jagung olahan,*,0.15
+L3.PRD12.SUSUT_AIR,p=produk jagung olahan,*,0.12
+L3.PRD12.PORSI_GRADE_UTAMA,p=produk jagung olahan,*,0.95
+L3.PRD12.KOEF_GRADE_BAWAH,p=produk jagung olahan,*,0.04
+L3.PRD12.RESEP_BAHAN,p=produk jagung olahan,*,1.02
+L3.PRD12.ISI_SAK,p=produk jagung olahan,*,25
+L3.PRD12.SAK_RUSAK,p=produk jagung olahan,*,0.015
+L3.PRD12.AIR_PROSES_KG,p=produk jagung olahan,*,0.002
+L3.PRD12.LISTRIK_PROSES,p=produk jagung olahan,*,0.04
+L3.PRD12.BBM_KERING,p=produk jagung olahan,*,0.12
+L2.E3.ENERGI_UNIT,p=produk jagung olahan|s=pengeringan|j=listrik,*,0.012
+L2.E3.ENERGI_UNIT,p=produk jagung olahan|s=sortasi dan kemas|j=listrik,*,0.01
+L2.E3.HARI_WIP,p=produk jagung olahan,*,1
+L3.PRD12.HARI_STOK_JADI,p=produk jagung olahan,*,8
+L3.PRD12.SUSUT_OPNAME,p=produk jagung olahan,*,0.006
+L2.E3.LUAS_PRODUK,p=produk jagung olahan,*,600
+L3.PRD12.REND_PERSIAPAN,p=produk kacang olahan,*,0.7
+L3.PRD12.KOEF_KULIT,p=produk kacang olahan,*,0.28
+L3.PRD12.KADAR_UTAMA,p=produk kacang olahan,*,0.95
+L3.PRD12.SISA_AMPAS,p=produk kacang olahan,*,0.02
+L3.PRD12.KOEF_AMPAS,p=produk kacang olahan,*,0.04
+L3.PRD12.SUSUT_AIR,p=produk kacang olahan,*,0.06
+L3.PRD12.PORSI_GRADE_UTAMA,p=produk kacang olahan,*,0.92
+L3.PRD12.KOEF_GRADE_BAWAH,p=produk kacang olahan,*,0.07
+L3.PRD12.RESEP_BAHAN,p=produk kacang olahan,*,1.01
+L3.PRD12.ISI_SAK,p=produk kacang olahan,*,25
+L3.PRD12.SAK_RUSAK,p=produk kacang olahan,*,0.01
+L3.PRD12.AIR_PROSES_KG,p=produk kacang olahan,*,0.003
+L3.PRD12.LISTRIK_PROSES,p=produk kacang olahan,*,0.03
+L3.PRD12.BBM_KERING,p=produk kacang olahan,*,0.1
+L2.E3.ENERGI_UNIT,p=produk kacang olahan|s=pengeringan|j=listrik,*,0.015
+L2.E3.ENERGI_UNIT,p=produk kacang olahan|s=sortasi dan kemas|j=listrik,*,0.012
+L2.E3.HARI_WIP,p=produk kacang olahan,*,1
+L3.PRD12.HARI_STOK_JADI,p=produk kacang olahan,*,14
+L3.PRD12.SUSUT_OPNAME,p=produk kacang olahan,*,0.008
+L2.E3.LUAS_PRODUK,p=produk kacang olahan,*,350
+L2.E3.SELISIH_PAKAI,m=bahan segar,*,0.01
+L2.E3.SELISIH_PAKAI,m=kemasan,*,0.01
+L3.PRD12.RAFAKSI,,*,0.04
+L3.PRD12.HARGA_BAHAN_L3,,2027-01,2600
+L3.PRD12.HARGA_BAHAN_L3,,2027-02,2600
+L3.PRD12.HARGA_BAHAN_L3,,2027-03,2450
+L3.PRD12.HARGA_KEMASAN,,*,6500
+L2.E3.DIO_BAHAN,m=bahan segar,*,3
+L2.E3.DIO_BAHAN,m=kemasan,*,20
+L3.PRD12.HARGA_ENERGI_L3,j=bahan bakar pengering,*,1100
+L3.PRD12.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD12.HARGA_ENERGI_L3,j=air proses,*,7000
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,16000000
+L2.E3.POOL_AIR_DASAR,,*,7000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,10000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,4000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,3000000
+L2.E3.POOL_MUTU_DASAR,,*,7000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,2500000
+L2.E3.POOL_LISTRIK_TARIF,,*,16000
+L2.E3.POOL_AIR_TARIF,,*,3500
+L2.E3.POOL_PEML_MESIN_TARIF,,*,9000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

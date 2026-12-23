@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.PRD60.DENDA_ESTIMASI,r,Rp,Estimasi denda keterlambatan sebagai pengurang harga
+L2.E7.NILAI_KONTRAK_AWAL,r,Rp,Nilai kontrak awal
+L2.E7.RAP_TOTAL,r,Rp,Anggaran biaya proyek (RAP)
+L2.E7.VOL_TERPASANG,"r,i",satuan item,Volume terpasang bulan ini
+L2.E7.EV_BULAN,r,Rp,Nilai terpasang bulan ini menurut RAP
+L2.E7.PROGRES_KUM,r,%,Progres fisik kumulatif
+L2.E7.BIAYA_KUM,r,Rp,Biaya kontrak kumulatif
+L2.E7.EAC,r,Rp,Estimasi biaya sampai selesai (EAC)
+L2.E7.POC_KUM,r,%,Persentase penyelesaian kumulatif
+L2.E7.PDPT_POC,r,Rp,Pendapatan bulan ini menurut progres
+L2.E7.TERMIN_BRUTO,r,Rp,Termin bruto ditagih
+L2.E7.UM_DITERIMA,r,Rp,Uang muka diterima
+L2.E7.POTONG_UM,r,Rp,Pelunasan uang muka dari termin
+L2.E7.RETENSI_CAIR,r,Rp,Retensi ditagih setelah serah terima akhir
+L2.E7.TAGIH_PIUTANG,r,Rp,Dasar piutang usaha: termin neto dan retensi yang ditagih
+L2.E7.ASET_KONTRAK,r,Rp,Aset kontrak (tagihan bruto)
+L2.E7.LIAB_KONTRAK,r,Rp,Liabilitas kontrak (termin lebih tagih)
+L2.E7.PROVISI_PEML,r,Rp,Saldo provisi biaya pemeliharaan
+L2.E7.HARGA_BAHAN,m,Rp/satuan,Harga material setelah kurs dan skenario
+L2.E7.BELI_UNIT,m,satuan,Material diterima
+L2.E7.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E7.SALDO_MATERIAL,m,Rp,Saldo persediaan material proyek
+L2.E7.BEBAN_USANG,-,Rp,Beban penurunan nilai persediaan usang
+L2.E7.BIAYA_BAHAN_R,r,Rp,Biaya material terpasang per proyek
+L2.E7.UTILISASI,s,%,Utilisasi sumber daya
+L2.E7.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E7.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E7.BIAYA_SUBKON_SEWA,r,Rp,Biaya subkon dan sewa alat per proyek
+L2.E7.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E7.UPAH_PROYEK,r,Rp,Upah langsung per proyek
+L2.E7.POOL_UTIL_LAP_GERAK,-,Rp,"Listrik, air, dan bahan bakar kerja lapangan, bagian mengikuti kegiatan"
+L2.E7.POOL_UJI_MUTU_GERAK,-,Rp,"Pengujian mutu dan survei lapangan, bagian mengikuti kegiatan"
+L2.E7.OVH_PROYEK,r,Rp,Overhead lapangan per proyek
+L2.E7.BIAYA_KONTRAK,r,Rp,Biaya kontrak per proyek
+L2.E7.KAPITAL_PENGEMBANGAN,-,Rp,Biaya pengembangan dikapitalisasi dari pool SDM
+L2.E7.AMORT_PENGEMBANGAN,-,Rp,Amortisasi aset pengembangan
+L2.E7.BEBAN_JUAL_LAIN,c,Rp,Beban tender dan jaminan
+L3.PRD60.KURS_BEDA_MEMO,-,Rp,Efek kurs atas bahan impor terhadap kurs catat
+L3.PRD60.FSLI_19,-,Rp,Pengurang pendapatan – denda keterlambatan (peta)
+L3.PRD60.TARIF_JAM_MEMO,-,Rp/unit,Tarif jam terisi kontrak

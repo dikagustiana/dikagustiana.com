@@ -1,0 +1,595 @@
+id,indeks,periode,nilai
+L2.E1.VOL_JUAL_BP,p=barang kering|c=minimarket,2027-01,62379.132480
+L2.E1.PDPT_KOTOR,p=barang kering|c=minimarket,2027-01,998066119.680000
+L2.E1.PROMO,p=barang kering|c=minimarket,2027-01,29642563.754496
+L2.E1.RETUR,p=barang kering|c=minimarket,2027-01,1916885.789457
+L2.E1.PDPT_NETO,p=barang kering|c=minimarket,2027-01,956526008.939247
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=minimarket,2027-01,66960.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=minimarket,2027-01,0.931588
+L2.E1.VOL_JUAL_BP,p=barang kering|c=swalayan,2027-01,52560.194960
+L2.E1.PDPT_KOTOR,p=barang kering|c=swalayan,2027-01,814683021.880000
+L2.E1.PROMO,p=barang kering|c=swalayan,2027-01,31935574.457696
+L2.E1.RETUR,p=barang kering|c=swalayan,2027-01,0.000000
+L2.E1.PDPT_NETO,p=barang kering|c=swalayan,2027-01,766453786.984704
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=swalayan,2027-01,56420.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=swalayan,2027-01,0.931588
+L2.E1.VOL_JUAL_BP,p=barang kering|c=gerai segar,2027-01,4157.733888
+L2.E1.PDPT_KOTOR,p=barang kering|c=gerai segar,2027-01,68602609.152000
+L2.E1.PROMO,p=barang kering|c=gerai segar,2027-01,0.000000
+L2.E1.RETUR,p=barang kering|c=gerai segar,2027-01,0.000000
+L2.E1.PDPT_NETO,p=barang kering|c=gerai segar,2027-01,67916583.060480
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=gerai segar,2027-01,4464.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=gerai segar,2027-01,0.931392
+L2.E1.VOL_JUAL_BP,p=barang segar|c=minimarket,2027-01,9070.435080
+L2.E1.PDPT_KOTOR,p=barang segar|c=minimarket,2027-01,272113052.400000
+L2.E1.PROMO,p=barang segar|c=minimarket,2027-01,0.000000
+L2.E1.RETUR,p=barang segar|c=minimarket,2027-01,0.000000
+L2.E1.PDPT_NETO,p=barang segar|c=minimarket,2027-01,269391921.876000
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=minimarket,2027-01,10044.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=minimarket,2027-01,0.903070
+L2.E1.VOL_JUAL_BP,p=barang segar|c=swalayan,2027-01,21836.232600
+L2.E1.PDPT_KOTOR,p=barang segar|c=swalayan,2027-01,633250745.400000
+L2.E1.PROMO,p=barang segar|c=swalayan,2027-01,0.000000
+L2.E1.RETUR,p=barang segar|c=swalayan,2027-01,2482342.921968
+L2.E1.PDPT_NETO,p=barang segar|c=swalayan,2027-01,618103387.570032
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=swalayan,2027-01,24180.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=swalayan,2027-01,0.903070
+L2.E1.VOL_JUAL_BP,p=barang segar|c=gerai segar,2027-01,25190.352000
+L2.E1.PDPT_KOTOR,p=barang segar|c=gerai segar,2027-01,717925032.000000
+L2.E1.PROMO,p=barang segar|c=gerai segar,2027-01,14214915.633600
+L2.E1.RETUR,p=barang segar|c=gerai segar,2027-01,3482654.330232
+L2.E1.PDPT_NETO,p=barang segar|c=gerai segar,2027-01,693048211.716168
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=gerai segar,2027-01,27900.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=gerai segar,2027-01,0.902880
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=minimarket,2027-01,18522.783216
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=minimarket,2027-01,685342978.992000
+L2.E1.PROMO,p=barang berpendingin|c=minimarket,2027-01,0.000000
+L2.E1.RETUR,p=barang berpendingin|c=minimarket,2027-01,0.000000
+L2.E1.PDPT_NETO,p=barang berpendingin|c=minimarket,2027-01,678489549.202080
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=minimarket,2027-01,20088.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=minimarket,2027-01,0.922082
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=swalayan,2027-01,17836.754208
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=swalayan,2027-01,642123151.488000
+L2.E1.PROMO,p=barang berpendingin|c=swalayan,2027-01,18878420.653747
+L2.E1.RETUR,p=barang berpendingin|c=swalayan,2027-01,1831206.803413
+L2.E1.PDPT_NETO,p=barang berpendingin|c=swalayan,2027-01,608571061.001079
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=swalayan,2027-01,19344.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=swalayan,2027-01,0.922082
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=gerai segar,2027-01,8230.616064
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=gerai segar,2027-01,308648102.400000
+L2.E1.PROMO,p=barang berpendingin|c=gerai segar,2027-01,0.000000
+L2.E1.RETUR,p=barang berpendingin|c=gerai segar,2027-01,0.000000
+L2.E1.PDPT_NETO,p=barang berpendingin|c=gerai segar,2027-01,305561621.376000
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=gerai segar,2027-01,8928.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=gerai segar,2027-01,0.921888
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=minimarket,2027-01,15276.522240
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=minimarket,2027-01,381913056.000000
+L2.E1.PROMO,p=barang dagang lain|c=minimarket,2027-01,7561878.508800
+L2.E1.RETUR,p=barang dagang lain|c=minimarket,2027-01,741064.093862
+L2.E1.PDPT_NETO,p=barang dagang lain|c=minimarket,2027-01,369790982.837338
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=minimarket,2027-01,16740.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=minimarket,2027-01,0.912576
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=swalayan,2027-01,14710.725120
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=swalayan,2027-01,353057402.880000
+L2.E1.PROMO,p=barang dagang lain|c=swalayan,2027-01,0.000000
+L2.E1.RETUR,p=barang dagang lain|c=swalayan,2027-01,1037988.764467
+L2.E1.PDPT_NETO,p=barang dagang lain|c=swalayan,2027-01,344958266.057933
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=swalayan,2027-01,16120.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=swalayan,2027-01,0.912576
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=gerai segar,2027-01,1018.220544
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=gerai segar,2027-01,25964623.872000
+L2.E1.PROMO,p=barang dagang lain|c=gerai segar,2027-01,0.000000
+L2.E1.RETUR,p=barang dagang lain|c=gerai segar,2027-01,0.000000
+L2.E1.PDPT_NETO,p=barang dagang lain|c=gerai segar,2027-01,25704977.633280
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=gerai segar,2027-01,1116.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=gerai segar,2027-01,0.912384
+L2.E1.BIAYA_SALURAN,c=minimarket,2027-01,13645190.777128
+L2.E1.TRIP,c=minimarket,2027-01,35.082958
+L2.E1.BIAYA_KIRIM,c=minimarket,2027-01,3413150.785994
+L2.E1.BIAYA_SALURAN,c=swalayan,2027-01,16366605.511296
+L2.E1.TRIP,c=swalayan,2027-01,42.777563
+L2.E1.BIAYA_KIRIM,c=swalayan,2027-01,3111212.139186
+L2.E1.BIAYA_SALURAN,c=gerai segar,2027-01,5461156.968930
+L2.E1.TRIP,c=gerai segar,2027-01,9.649231
+L2.E1.BIAYA_KIRIM,c=gerai segar,2027-01,7716856.400777
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=terima,2027-01,114218.263260
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=simpan,2027-01,114280.642392
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=ambil dan kemas,2027-01,119097.061328
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=muat dan kirim,2027-01,119097.061328
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=retur,2027-01,124.758265
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=terima,2027-01,61105.583397
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=simpan,2027-01,61212.231742
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=ambil dan kemas,2027-01,56097.019680
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=muat dan kirim,2027-01,56097.019680
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=retur,2027-01,213.296690
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=terima,2027-01,44679.532807
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=simpan,2027-01,44706.287938
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=ambil dan kemas,2027-01,44590.153488
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=muat dan kirim,2027-01,44590.153488
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=retur,2027-01,53.510263
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=terima,2027-01,30883.038554
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=simpan,2027-01,30920.381164
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=ambil dan kemas,2027-01,31005.467904
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=muat dan kirim,2027-01,31005.467904
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=retur,2027-01,74.685220
+L2.E1.JAM_ORANG,s=terima,2027-01,836.104604
+L2.E1.UTILISASI,s=terima,2027-01,0.838612
+L2.E1.JAM_ORANG,s=simpan,2027-01,451.991719
+L2.E1.UTILISASI,s=simpan,2027-01,0.862361
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-01,2463.085512
+L2.E1.UTILISASI,s=ambil dan kemas,2027-01,0.850596
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-01,429.854150
+L2.E1.UTILISASI,s=muat dan kirim,2027-01,0.906556
+L2.E1.JAM_ORANG,s=retur,2027-01,30.246525
+L2.E1.UTILISASI,s=retur,2027-01,0.145416
+L2.E1.UTIL_RUANG,,2027-01,0.201480
+L2.E1.STOK_TARGET,p=barang kering,2027-01,72452.135491
+L2.E1.FAKTOR_TERIMA,p=barang kering,2027-01,0.996000
+L2.E1.BELI_UNIT,p=barang kering,2027-01,114218.263260
+L2.E1.STOK_UNIT,p=barang kering,2027-01,72452.135491
+L2.E1.HARGA_BELI,p=barang kering,2027-01,11300.000000
+L2.E1.RABAT_BELI_RP,p=barang kering,2027-01,23386874.712004
+L2.E1.KLAIM_TERIMA_RP,p=barang kering,2027-01,5162665.499339
+L2.E1.HPP_UNIT,p=barang kering,2027-01,11178.041796
+L2.E1.HPP_BARANG,p=barang kering,2027-01,1329877376.226224
+L2.E1.SALDO_DAGANG,p=barang kering,2027-01,809872998.736643
+L2.E1.PENYISIHAN_SALDO,p=barang kering,2027-01,2429618.996210
+L2.E1.INSENTIF_RP,p=barang kering,2027-01,17864559.199200
+L3.OPS30.HARGA_BELI_KG,p=barang kering,2027-01,11000.000000
+L2.E1.STOK_TARGET,p=barang segar,2027-01,5100.849001
+L2.E1.FAKTOR_TERIMA,p=barang segar,2027-01,0.906200
+L2.E1.BELI_UNIT,p=barang segar,2027-01,61105.583397
+L2.E1.STOK_UNIT,p=barang segar,2027-01,5100.849001
+L2.E1.HARGA_BELI,p=barang segar,2027-01,19250.000000
+L2.E1.RABAT_BELI_RP,p=barang segar,2027-01,10586542.323469
+L2.E1.KLAIM_TERIMA_RP,p=barang segar,2027-01,17644237.205782
+L2.E1.HPP_UNIT,p=barang segar,2027-01,20719.754195
+L2.E1.HPP_BARANG,p=barang segar,2027-01,1157897003.861058
+L2.E1.SALDO_DAGANG,p=barang segar,2027-01,105688337.491249
+L2.E1.PENYISIHAN_SALDO,p=barang segar,2027-01,0.000000
+L2.E1.INSENTIF_RP,p=barang segar,2027-01,0.000000
+L3.OPS30.HARGA_BELI_KG,p=barang segar,2027-01,19000.000000
+L2.E1.STOK_TARGET,p=barang berpendingin,2027-01,11241.042199
+L2.E1.FAKTOR_TERIMA,p=barang berpendingin,2027-01,0.973140
+L2.E1.BELI_UNIT,p=barang berpendingin,2027-01,44679.532807
+L2.E1.STOK_UNIT,p=barang berpendingin,2027-01,11241.042199
+L2.E1.HARGA_BELI,p=barang berpendingin,2027-01,24350.000000
+L2.E1.RABAT_BELI_RP,p=barang berpendingin,2027-01,22194111.126553
+L2.E1.KLAIM_TERIMA_RP,p=barang berpendingin,2027-01,7615626.366954
+L2.E1.HPP_UNIT,p=barang berpendingin,2027-01,24372.999673
+L2.E1.HPP_BARANG,p=barang berpendingin,2027-01,1085491590.765118
+L2.E1.SALDO_DAGANG,p=barang berpendingin,2027-01,273977917.842513
+L2.E1.PENYISIHAN_SALDO,p=barang berpendingin,2027-01,0.000000
+L2.E1.INSENTIF_RP,p=barang berpendingin,2027-01,13377046.046400
+L3.OPS30.HARGA_BELI_KG,p=barang berpendingin,2027-01,24000.000000
+L2.E1.STOK_TARGET,p=barang dagang lain,2027-01,23710.903633
+L2.E1.FAKTOR_TERIMA,p=barang dagang lain,2027-01,0.995000
+L2.E1.BELI_UNIT,p=barang dagang lain,2027-01,30883.038554
+L2.E1.STOK_UNIT,p=barang dagang lain,2027-01,23710.903633
+L2.E1.HARGA_BELI,p=barang dagang lain,2027-01,15100.000000
+L2.E1.RABAT_BELI_RP,p=barang dagang lain,2027-01,6855108.067793
+L2.E1.KLAIM_TERIMA_RP,p=barang dagang lain,2027-01,2331669.410814
+L2.E1.HPP_UNIT,p=barang dagang lain,2027-01,15128.228226
+L2.E1.HPP_BARANG,p=barang dagang lain,2027-01,467927939.645344
+L2.E1.SALDO_DAGANG,p=barang dagang lain,2027-01,358703961.596409
+L2.E1.PENYISIHAN_SALDO,p=barang dagang lain,2027-01,4304447.539157
+L2.E1.INSENTIF_RP,p=barang dagang lain,2027-01,0.000000
+L3.OPS30.HARGA_BELI_KG,p=barang dagang lain,2027-01,15000.000000
+L2.E1.KLAIM_TERHITUNG,r=pemasok utama,2027-01,89010265.892688
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok utama,2027-01,83554797.983136
+L3.OPS30.RABAT_PCT,r=pemasok utama,2027-01,0.020400
+L2.E1.KLAIM_TERHITUNG,r=pemasok pendukung,2027-01,38463092.857019
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok pendukung,2027-01,51366840.138083
+L3.OPS30.RABAT_PCT,r=pemasok pendukung,2027-01,0.009000
+L2.E1.SALDO_PEMBIAYAAN,,2027-01,242961899.620993
+L2.E1.UPAH_VARIABEL,,2027-01,71054063.280009
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L2.E1.OVH_PRODUK,p=barang kering,2027-01,124033550.588096
+L2.E1.BIAYA_LAYAN,p=barang kering,2027-01,178095550.591937
+L2.E1.OVH_PRODUK,p=barang segar,2027-01,81569593.382519
+L2.E1.BIAYA_LAYAN,p=barang segar,2027-01,122357909.879853
+L2.E1.OVH_PRODUK,p=barang berpendingin,2027-01,60755141.786120
+L2.E1.BIAYA_LAYAN,p=barang berpendingin,2027-01,86337990.397689
+L2.E1.OVH_PRODUK,p=barang dagang lain,2027-01,35968425.285558
+L2.E1.BIAYA_LAYAN,p=barang dagang lain,2027-01,51277723.452824
+L3.OPS30.HC_TOKO_TOTAL,,2027-01,76.000000
+L3.OPS30.LISTRIK_TOKO_TOTAL,,2027-01,189000000.000000
+L3.OPS30.RUANG_JUAL_TOTAL,,2027-01,2340.000000
+L3.OPS30.JAM_AWAK_UNIT,,2027-01,0.001714
+L2.E1.VOL_JUAL_BP,p=barang kering|c=minimarket,2027-02,66463.214272
+L2.E1.PDPT_KOTOR,p=barang kering|c=minimarket,2027-02,1063411428.352000
+L2.E1.PROMO,p=barang kering|c=minimarket,2027-02,31583319.422054
+L2.E1.RETUR,p=barang kering|c=minimarket,2027-02,2042387.989293
+L2.E1.PDPT_NETO,p=barang kering|c=minimarket,2027-02,1019151606.657133
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=minimarket,2027-02,71344.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=minimarket,2027-02,0.931588
+L2.E1.VOL_JUAL_BP,p=barang kering|c=swalayan,2027-02,47930.202600
+L2.E1.PDPT_KOTOR,p=barang kering|c=swalayan,2027-02,742918140.300000
+L2.E1.PROMO,p=barang kering|c=swalayan,2027-02,29122391.099760
+L2.E1.RETUR,p=barang kering|c=swalayan,2027-02,0.000000
+L2.E1.PDPT_NETO,p=barang kering|c=swalayan,2027-02,698937386.394240
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=swalayan,2027-02,51450.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=swalayan,2027-02,0.931588
+L2.E1.VOL_JUAL_BP,p=barang kering|c=gerai segar,2027-02,3817.962086
+L2.E1.PDPT_KOTOR,p=barang kering|c=gerai segar,2027-02,62996374.425600
+L2.E1.PROMO,p=barang kering|c=gerai segar,2027-02,0.000000
+L2.E1.RETUR,p=barang kering|c=gerai segar,2027-02,0.000000
+L2.E1.PDPT_NETO,p=barang kering|c=gerai segar,2027-02,62366410.681344
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=gerai segar,2027-02,4099.200000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=gerai segar,2027-02,0.931392
+L2.E1.VOL_JUAL_BP,p=barang segar|c=minimarket,2027-02,9664.293912
+L2.E1.PDPT_KOTOR,p=barang segar|c=minimarket,2027-02,289928817.360000
+L2.E1.PROMO,p=barang segar|c=minimarket,2027-02,0.000000
+L2.E1.RETUR,p=barang segar|c=minimarket,2027-02,0.000000
+L2.E1.PDPT_NETO,p=barang segar|c=minimarket,2027-02,287029529.186400
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=minimarket,2027-02,10701.600000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=minimarket,2027-02,0.903070
+L2.E1.VOL_JUAL_BP,p=barang segar|c=swalayan,2027-02,19912.693500
+L2.E1.PDPT_KOTOR,p=barang segar|c=swalayan,2027-02,577468111.500000
+L2.E1.PROMO,p=barang segar|c=swalayan,2027-02,0.000000
+L2.E1.RETUR,p=barang segar|c=swalayan,2027-02,2263674.997080
+L2.E1.PDPT_NETO,p=barang segar|c=swalayan,2027-02,563655074.272920
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=swalayan,2027-02,22050.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=swalayan,2027-02,0.903070
+L2.E1.VOL_JUAL_BP,p=barang segar|c=gerai segar,2027-02,23131.785600
+L2.E1.PDPT_KOTOR,p=barang segar|c=gerai segar,2027-02,659255889.600000
+L2.E1.PROMO,p=barang segar|c=gerai segar,2027-02,13053266.614080
+L2.E1.RETUR,p=barang segar|c=gerai segar,2027-02,3198050.320450
+L2.E1.PDPT_NETO,p=barang segar|c=gerai segar,2027-02,636412013.769470
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=gerai segar,2027-02,25620.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=gerai segar,2027-02,0.902880
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=minimarket,2027-02,19735.505462
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=minimarket,2027-02,730213702.108800
+L2.E1.PROMO,p=barang berpendingin|c=minimarket,2027-02,0.000000
+L2.E1.RETUR,p=barang berpendingin|c=minimarket,2027-02,0.000000
+L2.E1.PDPT_NETO,p=barang berpendingin|c=minimarket,2027-02,722911565.087712
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=minimarket,2027-02,21403.200000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=minimarket,2027-02,0.922082
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=swalayan,2027-02,16265.526480
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=swalayan,2027-02,585558953.280000
+L2.E1.PROMO,p=barang berpendingin|c=swalayan,2027-02,17215433.226432
+L2.E1.RETUR,p=barang berpendingin|c=swalayan,2027-02,1669897.022964
+L2.E1.PDPT_NETO,p=barang berpendingin|c=swalayan,2027-02,554962443.965004
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=swalayan,2027-02,17640.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=swalayan,2027-02,0.922082
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=gerai segar,2027-02,7558.006579
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=gerai segar,2027-02,283425246.720000
+L2.E1.PROMO,p=barang berpendingin|c=gerai segar,2027-02,0.000000
+L2.E1.RETUR,p=barang berpendingin|c=gerai segar,2027-02,0.000000
+L2.E1.PDPT_NETO,p=barang berpendingin|c=gerai segar,2027-02,280590994.252800
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=gerai segar,2027-02,8198.400000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=gerai segar,2027-02,0.921888
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=minimarket,2027-02,16276.705536
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=minimarket,2027-02,406917638.400000
+L2.E1.PROMO,p=barang dagang lain|c=minimarket,2027-02,8056969.240320
+L2.E1.RETUR,p=barang dagang lain|c=minimarket,2027-02,789582.985551
+L2.E1.PDPT_NETO,p=barang dagang lain|c=minimarket,2027-02,394001909.790129
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=minimarket,2027-02,17836.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=minimarket,2027-02,0.912576
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=swalayan,2027-02,13414.867200
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=swalayan,2027-02,321956812.800000
+L2.E1.PROMO,p=barang dagang lain|c=swalayan,2027-02,0.000000
+L2.E1.RETUR,p=barang dagang lain|c=swalayan,2027-02,946553.029632
+L2.E1.PDPT_NETO,p=barang dagang lain|c=swalayan,2027-02,314571123.514368
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=swalayan,2027-02,14700.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=swalayan,2027-02,0.912576
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=gerai segar,2027-02,935.011123
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=gerai segar,2027-02,23842783.641600
+L2.E1.PROMO,p=barang dagang lain|c=gerai segar,2027-02,0.000000
+L2.E1.RETUR,p=barang dagang lain|c=gerai segar,2027-02,0.000000
+L2.E1.PDPT_NETO,p=barang dagang lain|c=gerai segar,2027-02,23604355.805184
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=gerai segar,2027-02,1024.800000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=gerai segar,2027-02,0.912384
+L2.E1.BIAYA_SALURAN,c=minimarket,2027-02,14538567.664328
+L2.E1.TRIP,c=minimarket,2027-02,37.379906
+L2.E1.BIAYA_KIRIM,c=minimarket,2027-02,3652829.045313
+L2.E1.BIAYA_SALURAN,c=swalayan,2027-02,14924882.197026
+L2.E1.TRIP,c=swalayan,2027-02,39.009316
+L2.E1.BIAYA_KIRIM,c=swalayan,2027-02,2850659.593125
+L2.E1.BIAYA_SALURAN,c=gerai segar,2027-02,5014868.872544
+L2.E1.TRIP,c=gerai segar,2027-02,8.860691
+L2.E1.BIAYA_KIRIM,c=gerai segar,2027-02,7089407.496505
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=terima,2027-02,130989.407567
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=simpan,2027-02,131055.870781
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=ambil dan kemas,2027-02,118211.378958
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=muat dan kirim,2027-02,118211.378958
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=retur,2027-02,132.926429
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=terima,2027-02,58355.778892
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=simpan,2027-02,58453.433743
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=ambil dan kemas,2027-02,52708.773012
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=muat dan kirim,2027-02,52708.773012
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=retur,2027-02,195.309702
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=terima,2027-02,44978.152031
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=simpan,2027-02,45002.550320
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=ambil dan kemas,2027-02,43559.038522
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=muat dan kirim,2027-02,43559.038522
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=retur,2027-02,48.796579
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=terima,2027-02,30967.982669
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=simpan,2027-02,31004.381675
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=ambil dan kemas,2027-02,30626.583859
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=muat dan kirim,2027-02,30626.583859
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=retur,2027-02,72.798013
+L2.E1.JAM_ORANG,s=terima,2027-02,876.718818
+L2.E1.UTILISASI,s=terima,2027-02,0.953807
+L2.E1.JAM_ORANG,s=simpan,2027-02,472.503622
+L2.E1.UTILISASI,s=simpan,2027-02,0.987784
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-02,2394.843494
+L2.E1.UTILISASI,s=ambil dan kemas,2027-02,0.900594
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-02,424.620159
+L2.E1.UTILISASI,s=muat dan kirim,2027-02,0.959844
+L2.E1.JAM_ORANG,s=retur,2027-02,28.838793
+L2.E1.UTILISASI,s=retur,2027-02,0.150202
+L2.E1.UTIL_RUANG,,2027-02,0.209236
+L2.E1.STOK_TARGET,p=barang kering,2027-02,84522.739070
+L2.E1.FAKTOR_TERIMA,p=barang kering,2027-02,0.996000
+L2.E1.BELI_UNIT,p=barang kering,2027-02,130989.407567
+L2.E1.STOK_UNIT,p=barang kering,2027-02,84522.739070
+L2.E1.HARGA_BELI,p=barang kering,2027-02,11300.000000
+L2.E1.RABAT_BELI_RP,p=barang kering,2027-02,26820867.135822
+L2.E1.KLAIM_TERIMA_RP,p=barang kering,2027-02,5920721.222036
+L2.E1.HPP_UNIT,p=barang kering,2027-02,11124.278416
+L2.E1.HPP_BARANG,p=barang kering,2027-02,1313537580.924613
+L2.E1.SALDO_DAGANG,p=barang kering,2027-02,940254481.934863
+L2.E1.PENYISIHAN_SALDO,p=barang kering,2027-02,2820763.445805
+L2.E1.INSENTIF_RP,p=barang kering,2027-02,17731706.843760
+L3.OPS30.HARGA_BELI_KG,p=barang kering,2027-02,11000.000000
+L2.E1.STOK_TARGET,p=barang segar,2027-02,5128.641771
+L2.E1.FAKTOR_TERIMA,p=barang segar,2027-02,0.906200
+L2.E1.BELI_UNIT,p=barang segar,2027-02,58355.778892
+L2.E1.STOK_UNIT,p=barang segar,2027-02,5128.641771
+L2.E1.HARGA_BELI,p=barang segar,2027-02,19750.000000
+L2.E1.RABAT_BELI_RP,p=barang segar,2027-02,10372739.698011
+L2.E1.KLAIM_TERIMA_RP,p=barang segar,2027-02,17287899.496684
+L2.E1.HPP_UNIT,p=barang segar,2027-02,21222.727196
+L2.E1.HPP_BARANG,p=barang segar,2027-02,1114478905.965870
+L2.E1.SALDO_DAGANG,p=barang segar,2027-02,108843765.203049
+L2.E1.PENYISIHAN_SALDO,p=barang segar,2027-02,0.000000
+L2.E1.INSENTIF_RP,p=barang segar,2027-02,0.000000
+L3.OPS30.HARGA_BELI_KG,p=barang segar,2027-02,19500.000000
+L2.E1.STOK_TARGET,p=barang berpendingin,2027-02,11319.066243
+L2.E1.FAKTOR_TERIMA,p=barang berpendingin,2027-02,0.973140
+L2.E1.BELI_UNIT,p=barang berpendingin,2027-02,44978.152031
+L2.E1.STOK_UNIT,p=barang berpendingin,2027-02,11319.066243
+L2.E1.HARGA_BELI,p=barang berpendingin,2027-02,24350.000000
+L2.E1.RABAT_BELI_RP,p=barang berpendingin,2027-02,22342447.239637
+L2.E1.KLAIM_TERIMA_RP,p=barang berpendingin,2027-02,7666526.013601
+L2.E1.HPP_UNIT,p=barang berpendingin,2027-02,24282.646477
+L2.E1.HPP_BARANG,p=barang berpendingin,2027-02,1056543823.231511
+L2.E1.SALDO_DAGANG,p=barang berpendingin,2027-02,274856884.044462
+L2.E1.PENYISIHAN_SALDO,p=barang berpendingin,2027-02,0.000000
+L2.E1.INSENTIF_RP,p=barang berpendingin,2027-02,13067711.556480
+L3.OPS30.HARGA_BELI_KG,p=barang berpendingin,2027-02,24000.000000
+L2.E1.STOK_TARGET,p=barang dagang lain,2027-02,23884.568229
+L2.E1.FAKTOR_TERIMA,p=barang dagang lain,2027-02,0.995000
+L2.E1.BELI_UNIT,p=barang dagang lain,2027-02,30967.982669
+L2.E1.STOK_UNIT,p=barang dagang lain,2027-02,23884.568229
+L2.E1.HARGA_BELI,p=barang dagang lain,2027-02,15100.000000
+L2.E1.RABAT_BELI_RP,p=barang dagang lain,2027-02,6873963.113026
+L2.E1.KLAIM_TERIMA_RP,p=barang dagang lain,2027-02,2338082.691506
+L2.E1.HPP_UNIT,p=barang dagang lain,2027-02,14986.203487
+L2.E1.HPP_BARANG,p=barang dagang lain,2027-02,457885251.982980
+L2.E1.SALDO_DAGANG,p=barang dagang lain,2027-02,357938999.663666
+L2.E1.PENYISIHAN_SALDO,p=barang dagang lain,2027-02,4295267.995964
+L2.E1.INSENTIF_RP,p=barang dagang lain,2027-02,0.000000
+L3.OPS30.HARGA_BELI_KG,p=barang dagang lain,2027-02,15000.000000
+L2.E1.KLAIM_TERHITUNG,r=pemasok utama,2027-02,95855237.491813
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok utama,2027-02,99620978.964705
+L3.OPS30.RABAT_PCT,r=pemasok utama,2027-02,0.020400
+L2.E1.KLAIM_TERHITUNG,r=pemasok pendukung,2027-02,38368328.969705
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok pendukung,2027-02,56730314.976635
+L3.OPS30.RABAT_PCT,r=pemasok pendukung,2027-02,0.009000
+L2.E1.SALDO_PEMBIAYAAN,,2027-02,282076344.580459
+L2.E1.UPAH_VARIABEL,,2027-02,70546269.453306
+L2.E1.FAKTOR_SERAP,,2027-02,1.000000
+L2.E1.IDLE,,2027-02,0.000000
+L2.E1.OVH_PRODUK,p=barang kering,2027-02,134871905.734836
+L2.E1.BIAYA_LAYAN,p=barang kering,2027-02,191145891.580087
+L2.E1.OVH_PRODUK,p=barang segar,2027-02,80839209.749613
+L2.E1.BIAYA_LAYAN,p=barang segar,2027-02,119345503.949028
+L2.E1.OVH_PRODUK,p=barang berpendingin,2027-02,62782915.208416
+L2.E1.BIAYA_LAYAN,p=barang berpendingin,2027-02,88038692.107703
+L2.E1.OVH_PRODUK,p=barang dagang lain,2027-02,37366369.598010
+L2.E1.BIAYA_LAYAN,p=barang dagang lain,2027-02,52564982.107362
+L3.OPS30.HC_TOKO_TOTAL,,2027-02,82.000000
+L3.OPS30.LISTRIK_TOKO_TOTAL,,2027-02,201000000.000000
+L3.OPS30.RUANG_JUAL_TOTAL,,2027-02,2490.000000
+L3.OPS30.JAM_AWAK_UNIT,,2027-02,0.001732
+L2.E1.VOL_JUAL_BP,p=barang kering|c=minimarket,2027-03,60646.378800
+L2.E1.PDPT_KOTOR,p=barang kering|c=minimarket,2027-03,970342060.800000
+L2.E1.PROMO,p=barang kering|c=minimarket,2027-03,28819159.205760
+L2.E1.RETUR,p=barang kering|c=minimarket,2027-03,1863638.961972
+L2.E1.PDPT_NETO,p=barang kering|c=minimarket,2027-03,929955842.024268
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=minimarket,2027-03,65100.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=minimarket,2027-03,0.931588
+L2.E1.VOL_JUAL_BP,p=barang kering|c=swalayan,2027-03,43463.238140
+L2.E1.PDPT_KOTOR,p=barang kering|c=swalayan,2027-03,673680191.170000
+L2.E1.PROMO,p=barang kering|c=swalayan,2027-03,26408263.493864
+L2.E1.RETUR,p=barang kering|c=swalayan,2027-03,0.000000
+L2.E1.PDPT_NETO,p=barang kering|c=swalayan,2027-03,633798323.852736
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=swalayan,2027-03,46655.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=swalayan,2027-03,0.931588
+L2.E1.VOL_JUAL_BP,p=barang kering|c=gerai segar,2027-03,3464.778240
+L2.E1.PDPT_KOTOR,p=barang kering|c=gerai segar,2027-03,57168840.960000
+L2.E1.PROMO,p=barang kering|c=gerai segar,2027-03,0.000000
+L2.E1.RETUR,p=barang kering|c=gerai segar,2027-03,0.000000
+L2.E1.PDPT_NETO,p=barang kering|c=gerai segar,2027-03,56597152.550400
+L3.OPS30.PESANAN_DARI_STRUK,p=barang kering|c=gerai segar,2027-03,3720.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang kering|c=gerai segar,2027-03,0.931392
+L2.E1.VOL_JUAL_BP,p=barang segar|c=minimarket,2027-03,8818.478550
+L2.E1.PDPT_KOTOR,p=barang segar|c=minimarket,2027-03,264554356.500000
+L2.E1.PROMO,p=barang segar|c=minimarket,2027-03,0.000000
+L2.E1.RETUR,p=barang segar|c=minimarket,2027-03,0.000000
+L2.E1.PDPT_NETO,p=barang segar|c=minimarket,2027-03,261908812.935000
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=minimarket,2027-03,9765.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=minimarket,2027-03,0.903070
+L2.E1.VOL_JUAL_BP,p=barang segar|c=swalayan,2027-03,18056.884650
+L2.E1.PDPT_KOTOR,p=barang segar|c=swalayan,2027-03,523649654.850000
+L2.E1.PROMO,p=barang segar|c=swalayan,2027-03,0.000000
+L2.E1.RETUR,p=barang segar|c=swalayan,2027-03,2052706.647012
+L2.E1.PDPT_NETO,p=barang segar|c=swalayan,2027-03,511123955.105988
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=swalayan,2027-03,19995.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=swalayan,2027-03,0.903070
+L2.E1.VOL_JUAL_BP,p=barang segar|c=gerai segar,2027-03,20991.960000
+L2.E1.PDPT_KOTOR,p=barang segar|c=gerai segar,2027-03,619262820.000000
+L2.E1.PROMO,p=barang segar|c=gerai segar,2027-03,12261403.836000
+L2.E1.RETUR,p=barang segar|c=gerai segar,2027-03,3004043.939820
+L2.E1.PDPT_NETO,p=barang segar|c=gerai segar,2027-03,597804744.024180
+L3.OPS30.PESANAN_DARI_STRUK,p=barang segar|c=gerai segar,2027-03,23250.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang segar|c=gerai segar,2027-03,0.902880
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=minimarket,2027-03,18008.261460
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=minimarket,2027-03,666305674.020000
+L2.E1.PROMO,p=barang berpendingin|c=minimarket,2027-03,0.000000
+L2.E1.RETUR,p=barang berpendingin|c=minimarket,2027-03,0.000000
+L2.E1.PDPT_NETO,p=barang berpendingin|c=minimarket,2027-03,659642617.279800
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=minimarket,2027-03,19530.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=minimarket,2027-03,0.922082
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=swalayan,2027-03,14749.623672
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=swalayan,2027-03,530986452.192000
+L2.E1.PROMO,p=barang berpendingin|c=swalayan,2027-03,15611001.694445
+L2.E1.RETUR,p=barang berpendingin|c=swalayan,2027-03,1514267.164361
+L2.E1.PDPT_NETO,p=barang berpendingin|c=swalayan,2027-03,503241454.289354
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=swalayan,2027-03,15996.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=swalayan,2027-03,0.922082
+L2.E1.VOL_JUAL_BP,p=barang berpendingin|c=gerai segar,2027-03,6858.846720
+L2.E1.PDPT_KOTOR,p=barang berpendingin|c=gerai segar,2027-03,257206752.000000
+L2.E1.PROMO,p=barang berpendingin|c=gerai segar,2027-03,0.000000
+L2.E1.RETUR,p=barang berpendingin|c=gerai segar,2027-03,0.000000
+L2.E1.PDPT_NETO,p=barang berpendingin|c=gerai segar,2027-03,254634684.480000
+L3.OPS30.PESANAN_DARI_STRUK,p=barang berpendingin|c=gerai segar,2027-03,7440.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang berpendingin|c=gerai segar,2027-03,0.921888
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=minimarket,2027-03,14852.174400
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=minimarket,2027-03,371304360.000000
+L2.E1.PROMO,p=barang dagang lain|c=minimarket,2027-03,7351826.328000
+L2.E1.RETUR,p=barang dagang lain|c=minimarket,2027-03,720478.980144
+L2.E1.PDPT_NETO,p=barang dagang lain|c=minimarket,2027-03,359519011.091856
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=minimarket,2027-03,16275.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=minimarket,2027-03,0.912576
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=swalayan,2027-03,12164.638080
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=swalayan,2027-03,291951313.920000
+L2.E1.PROMO,p=barang dagang lain|c=swalayan,2027-03,0.000000
+L2.E1.RETUR,p=barang dagang lain|c=swalayan,2027-03,858336.862925
+L2.E1.PDPT_NETO,p=barang dagang lain|c=swalayan,2027-03,285253950.778675
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=swalayan,2027-03,13330.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=swalayan,2027-03,0.912576
+L2.E1.VOL_JUAL_BP,p=barang dagang lain|c=gerai segar,2027-03,848.517120
+L2.E1.PDPT_KOTOR,p=barang dagang lain|c=gerai segar,2027-03,21637186.560000
+L2.E1.PROMO,p=barang dagang lain|c=gerai segar,2027-03,0.000000
+L2.E1.RETUR,p=barang dagang lain|c=gerai segar,2027-03,0.000000
+L2.E1.PDPT_NETO,p=barang dagang lain|c=gerai segar,2027-03,21420814.694400
+L3.OPS30.PESANAN_DARI_STRUK,p=barang dagang lain|c=gerai segar,2027-03,930.000000
+L3.OPS30.PEMENUHAN_TOKO,p=barang dagang lain|c=gerai segar,2027-03,0.912384
+L2.E1.BIAYA_SALURAN,c=minimarket,2027-03,13266157.699986
+L2.E1.TRIP,c=minimarket,2027-03,34.108431
+L2.E1.BIAYA_KIRIM,c=minimarket,2027-03,3345536.943763
+L2.E1.BIAYA_SALURAN,c=swalayan,2027-03,13533923.788187
+L2.E1.TRIP,c=swalayan,2027-03,35.373754
+L2.E1.BIAYA_KIRIM,c=swalayan,2027-03,2595257.773786
+L2.E1.BIAYA_SALURAN,c=gerai segar,2027-03,4652286.978745
+L2.E1.TRIP,c=gerai segar,2027-03,8.041026
+L2.E1.BIAYA_KIRIM,c=gerai segar,2027-03,6436011.980565
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=terima,2027-03,89583.741647
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=simpan,2027-03,89644.388026
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=ambil dan kemas,2027-03,107574.395180
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=muat dan kirim,2027-03,107574.395180
+L2.E1.UNIT_AKTIVITAS,p=barang kering|s=retur,2027-03,121.292758
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=terima,2027-03,52442.057490
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=simpan,2027-03,52530.651160
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=ambil dan kemas,2027-03,47867.323200
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=muat dan kirim,2027-03,47867.323200
+L2.E1.UNIT_AKTIVITAS,p=barang segar|s=retur,2027-03,177.187339
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=terima,2027-03,39724.685900
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=simpan,2027-03,39746.810335
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=ambil dan kemas,2027-03,39616.731852
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=muat dan kirim,2027-03,39616.731852
+L2.E1.UNIT_AKTIVITAS,p=barang berpendingin|s=retur,2027-03,44.248871
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=terima,2027-03,25701.120468
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=simpan,2027-03,25734.219600
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=ambil dan kemas,2027-03,27865.329600
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=muat dan kirim,2027-03,27865.329600
+L2.E1.UNIT_AKTIVITAS,p=barang dagang lain|s=retur,2027-03,66.198263
+L2.E1.JAM_ORANG,s=terima,2027-03,694.659217
+L2.E1.UTILISASI,s=terima,2027-03,0.696330
+L2.E1.JAM_ORANG,s=simpan,2027-03,377.496240
+L2.E1.UTILISASI,s=simpan,2027-03,0.713105
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-03,2177.692971
+L2.E1.UTILISASI,s=ambil dan kemas,2027-03,0.756084
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-03,386.350729
+L2.E1.UTILISASI,s=muat dan kirim,2027-03,0.805826
+L2.E1.JAM_ORANG,s=retur,2027-03,26.204470
+L2.E1.UTILISASI,s=retur,2027-03,0.125983
+L2.E1.UTIL_RUANG,,2027-03,0.172263
+L2.E1.STOK_TARGET,p=barang kering,2027-03,65932.693820
+L2.E1.FAKTOR_TERIMA,p=barang kering,2027-03,0.996000
+L2.E1.BELI_UNIT,p=barang kering,2027-03,89583.741647
+L2.E1.STOK_UNIT,p=barang kering,2027-03,65932.693820
+L2.E1.HARGA_BELI,p=barang kering,2027-03,11500.000000
+L2.E1.RABAT_BELI_RP,p=barang kering,2027-03,18667460.084358
+L2.E1.KLAIM_TERIMA_RP,p=barang kering,2027-03,4120852.115752
+L2.E1.HPP_UNIT,p=barang kering,2027-03,11209.784083
+L2.E1.HPP_BARANG,p=barang kering,2027-03,1204526077.198300
+L2.E1.SALDO_DAGANG,p=barang kering,2027-03,739091261.729504
+L2.E1.PENYISIHAN_SALDO,p=barang kering,2027-03,2217273.785189
+L2.E1.INSENTIF_RP,p=barang kering,2027-03,16136159.277000
+L3.OPS30.HARGA_BELI_KG,p=barang kering,2027-03,11200.000000
+L2.E1.STOK_TARGET,p=barang segar,2027-03,4632.321600
+L2.E1.FAKTOR_TERIMA,p=barang segar,2027-03,0.906200
+L2.E1.BELI_UNIT,p=barang segar,2027-03,52442.057490
+L2.E1.STOK_UNIT,p=barang segar,2027-03,4632.321600
+L2.E1.HARGA_BELI,p=barang segar,2027-03,19750.000000
+L2.E1.RABAT_BELI_RP,p=barang segar,2027-03,9321575.718928
+L2.E1.KLAIM_TERIMA_RP,p=barang segar,2027-03,15535959.531547
+L2.E1.HPP_UNIT,p=barang segar,2027-03,21266.516812
+L2.E1.HPP_BARANG,p=barang segar,2027-03,1014203076.083103
+L2.E1.SALDO_DAGANG,p=barang segar,2027-03,98513345.186941
+L2.E1.PENYISIHAN_SALDO,p=barang segar,2027-03,0.000000
+L2.E1.INSENTIF_RP,p=barang segar,2027-03,0.000000
+L3.OPS30.HARGA_BELI_KG,p=barang segar,2027-03,19500.000000
+L2.E1.STOK_TARGET,p=barang berpendingin,2027-03,10223.672736
+L2.E1.FAKTOR_TERIMA,p=barang berpendingin,2027-03,0.973140
+L2.E1.BELI_UNIT,p=barang berpendingin,2027-03,39724.685900
+L2.E1.STOK_UNIT,p=barang berpendingin,2027-03,10223.672736
+L2.E1.HARGA_BELI,p=barang berpendingin,2027-03,24350.000000
+L2.E1.RABAT_BELI_RP,p=barang berpendingin,2027-03,19732840.473836
+L2.E1.KLAIM_TERIMA_RP,p=barang berpendingin,2027-03,6771072.711610
+L2.E1.HPP_UNIT,p=barang berpendingin,2027-03,24324.293667
+L2.E1.HPP_BARANG,p=barang berpendingin,2027-03,962572697.181430
+L2.E1.SALDO_DAGANG,p=barang berpendingin,2027-03,248683617.990833
+L2.E1.PENYISIHAN_SALDO,p=barang berpendingin,2027-03,0.000000
+L2.E1.INSENTIF_RP,p=barang berpendingin,2027-03,11885019.555600
+L3.OPS30.HARGA_BELI_KG,p=barang berpendingin,2027-03,24000.000000
+L2.E1.STOK_TARGET,p=barang dagang lain,2027-03,21573.158400
+L2.E1.FAKTOR_TERIMA,p=barang dagang lain,2027-03,0.995000
+L2.E1.BELI_UNIT,p=barang dagang lain,2027-03,25701.120468
+L2.E1.STOK_UNIT,p=barang dagang lain,2027-03,21573.158400
+L2.E1.HARGA_BELI,p=barang dagang lain,2027-03,15100.000000
+L2.E1.RABAT_BELI_RP,p=barang dagang lain,2027-03,5704877.710287
+L2.E1.KLAIM_TERIMA_RP,p=barang dagang lain,2027-03,1940434.595336
+L2.E1.HPP_UNIT,p=barang dagang lain,2027-03,14929.693934
+L2.E1.HPP_BARANG,p=barang dagang lain,2027-03,415032522.486358
+L2.E1.SALDO_DAGANG,p=barang dagang lain,2027-03,322080652.097415
+L2.E1.PENYISIHAN_SALDO,p=barang dagang lain,2027-03,3864967.825169
+L2.E1.INSENTIF_RP,p=barang dagang lain,2027-03,0.000000
+L3.OPS30.HARGA_BELI_KG,p=barang dagang lain,2027-03,15000.000000
+L2.E1.KLAIM_TERHITUNG,r=pemasok utama,2027-03,76690433.338984
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok utama,2027-03,71990051.940788
+L3.OPS30.RABAT_PCT,r=pemasok utama,2027-03,0.020400
+L2.E1.KLAIM_TERHITUNG,r=pemasok pendukung,2027-03,33516011.798189
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok pendukung,2027-03,44760093.175645
+L3.OPS30.RABAT_PCT,r=pemasok pendukung,2027-03,0.009000
+L2.E1.SALDO_PEMBIAYAAN,,2027-03,221727378.518851
+L2.E1.UPAH_VARIABEL,,2027-03,62025141.575467
+L2.E1.FAKTOR_SERAP,,2027-03,0.948031
+L2.E1.IDLE,,2027-03,12552684.598968
+L2.E1.OVH_PRODUK,p=barang kering,2027-03,124107530.279324
+L2.E1.BIAYA_LAYAN,p=barang kering,2027-03,174493811.224118
+L2.E1.OVH_PRODUK,p=barang segar,2027-03,80834169.034060
+L2.E1.BIAYA_LAYAN,p=barang segar,2027-03,118273382.918303
+L2.E1.OVH_PRODUK,p=barang berpendingin,2027-03,62323130.886514
+L2.E1.BIAYA_LAYAN,p=barang berpendingin,2027-03,86745692.384463
+L2.E1.OVH_PRODUK,p=barang dagang lain,2027-03,36465187.562268
+L2.E1.BIAYA_LAYAN,p=barang dagang lain,2027-03,50930672.810750
+L3.OPS30.HC_TOKO_TOTAL,,2027-03,82.000000
+L3.OPS30.LISTRIK_TOKO_TOTAL,,2027-03,201000000.000000
+L3.OPS30.RUANG_JUAL_TOTAL,,2027-03,2490.000000
+L3.OPS30.JAM_AWAK_UNIT,,2027-03,0.001733

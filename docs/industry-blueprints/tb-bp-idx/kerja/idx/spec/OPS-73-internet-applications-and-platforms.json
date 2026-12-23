@@ -1,0 +1,1061 @@
+{
+ "slug": "ops73",
+ "file_code": "OPS-73-internet-applications-and-platforms",
+ "title": "Aplikasi dan platform internet (Internet applications and platforms)",
+ "summary": {
+  "ringkasan": "Aplikasi dan platform internet: pengembangan produk, akuisisi pengguna, onboarding pengguna dan mitra, operasi platform dan infrastruktur, monetisasi (komisi, langganan, iklan), pembayaran dan penyelesaian ke mitra, dukungan dan keamanan, serta kepatuhan data dan izin.",
+  "batas": "Mulai dari roadmap produk dan akuisisi pengguna; berhenti saat pendapatan diakui dan dana tersalur. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), penyusutan perangkat (FA), ritel online barang fisik (OPS-70), perangkat lunak berlisensi (OPS-74). Kompensasi berbasis saham (PSAK 102) tidak dimodelkan; beban dan lawannya di ekuitas ditangani di luar templat.",
+  "varian": "Platform transaksi dua sisi (komisi) · aplikasi langganan konsumen · media dan iklan · layanan berbasis pengguna dengan dompet. Banyak perusahaan menggabungkan beberapa jalur.",
+  "sumber": "Proses disusun generik dari praktik layanan internet, PSAK 115 (prinsipal atau agen, langganan), PSAK 238 (biaya pengembangan), PSAK 102 (kompensasi berbasis saham, di luar model), ketentuan BI tentang uang elektronik, UU Pelindungan Data Pribadi, dan peraturan Komdigi. Kode IDX-IC: I111 Aplikasi & Jasa Internet Online. Tidak ada nama perusahaan atau data klien.",
+  "cara_baca": "Engine final (KEPUTUSAN-P6): E12 dan E10. E12 (perantara transaksi: nilai transaksi, take rate, dana titipan) memiliki pendapatan komisi transaksi dan mengelola dana titipan pengguna serta utang kepada mitra. E10 (pengguna × tarif) memiliki pendapatan langganan berbayar dan, sebagai usulan yang perlu dikonfirmasi mandor, pendapatan iklan (tayang × tarif). Satu kanal satu engine pemilik pendapatan; engine lain mengekspor nol untuk kanal itu. Aturan antarmuka E12: IF_BELI = NOL, dasar PPN masukan lewat DASAR_PPN_MASUKAN, utang kepada mitra di IF_LIAB_OPS_LAIN, IF_DASAR_PIUTANG hanya tagihan belum dibayar; dana titipan lewat KAS_DIBATASI dan mutasinya di arus operasi. Biaya pengembangan memakai porsi pool SDM yang dikapitalisasi keluar dari beban ke aset engine, bukan lewat register capex lapis 1. Kompensasi berbasis saham tidak dimodelkan. Yang perlu ada di lapis 1: aset takberwujud biaya pengembangan sebagai aset engine, beban hosting dan infrastruktur, utang kepada mitra, dan provisi sengketa sebagai akun generik. Batas HPP untuk akar laba kotor: HPP = hosting dan infrastruktur + verifikasi, moderasi, dan dukungan + biaya pembayaran + kerugian penipuan + amortisasi perangkat lunak yang dikembangkan; pendapatan sudah neto insentif pengguna. Di luar HPP = pemasaran dan akuisisi pengguna, penelitian dan pengembangan yang dibebankan, umum dan administrasi, bunga, dan pajak."
+ },
+ "connections": [
+  "P2P tagihan cloud, iklan, dan kontrak vendor -> OP-E2, OP-E4",
+  "PAY gaji teknologi -> OP-E1 (jam dan biaya jam)",
+  "TRS rekening dana titipan dan pencairan mitra -> OP-E6",
+  "OP-E5 pendapatan -> R2C (piutang pengiklan dan mitra pembayaran)",
+  "FA penyusutan perangkat dan hak guna pusat data -> UE (biaya infrastruktur)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Pengembangan produk dan rilis fitur",
+   "varian": "semua varian",
+   "tujuan": "Merencanakan roadmap, mengembangkan fitur, dan merilis versi baru ke pengguna",
+   "pemicu": "Siklus kuartalan roadmap; sprint dua mingguan",
+   "frek": "Sprint, kuartalan",
+   "ue_ringkas": "Jam tim teknologi per fitur menentukan biaya pengembangan; fitur yang dikapitalisasi menunda beban lewat amortisasi.",
+   "start": "Prioritas roadmap",
+   "end": "Rilis ke produksi dan biaya dialokasikan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer produk",
+     "text": "Menetapkan prioritas fitur dari data penggunaan, umpan balik, dan target pendapatan; setiap inisiatif diberi estimasi jam.",
+     "doc": "Roadmap, spesifikasi",
+     "data": "estimasi jam teknisi",
+     "ue": "biaya per fitur",
+     "sistem": "Sistem manajemen produk",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim teknologi",
+     "text": "Mengembangkan dan menguji fitur; setiap teknisi mencatat jam per inisiatif di timesheet.",
+     "doc": "Timesheet per inisiatif",
+     "data": "jam teknisi per inisiatif",
+     "ue": "biaya jam = gaji beban penuh ÷ jam kerja",
+     "sistem": "Pelacak tugas, timesheet",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Memisahkan porsi pool SDM fase riset (beban) dari fase pengembangan yang memenuhi kriteria kapitalisasi (kelayakan teknis, niat, kemampuan, manfaat ekonomi); porsi yang dikapitalisasi keluar dari beban ke aset takberwujud.",
+     "doc": "Memo kapitalisasi",
+     "data": "jam kapitalisasi, biaya kapitalisasi (Rp)",
+     "sistem": "ERP",
+     "fsli": "Aset takberwujud – biaya pengembangan; Beban penelitian dan pengembangan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Tim rilis",
+     "text": "Merilis ke produksi lewat uji dan persetujuan; versi dipantau 48 jam pertama.",
+     "doc": "Catatan rilis",
+     "data": "jumlah rilis, insiden pasca-rilis",
+     "sistem": "CI/CD",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Memindahkan biaya dari dalam pengembangan ke siap pakai pada tanggal rilis dan memulai amortisasi sepanjang umur manfaat; amortisasi dibebankan ke HPP.",
+     "doc": "Jurnal reklasifikasi",
+     "data": "biaya siap pakai (Rp)",
+     "sistem": "ERP",
+     "fsli": "Aset takberwujud – perangkat lunak siap pakai; Beban amortisasi perangkat lunak",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Akuisisi pengguna dan pemasaran",
+   "varian": "semua varian",
+   "tujuan": "Memperoleh pengguna baru lewat iklan berbayar, organik, dan rujukan, dengan insentif",
+   "pemicu": "Kalender kampanye; target pengguna baru",
+   "frek": "Harian",
+   "ue_ringkas": "Biaya akuisisi per pengguna (CAC) dibanding nilai seumur hidup (LTV) menentukan apakah pertumbuhan menguntungkan.",
+   "start": "Anggaran pemasaran disetujui",
+   "end": "Pengguna baru terdaftar dan biaya tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim pertumbuhan",
+     "text": "Menetapkan anggaran per kanal dan target CAC; insentif pengguna baru (kredit, voucher) dibatasi per pengguna.",
+     "doc": "Anggaran pemasaran",
+     "data": "anggaran (Rp), target CAC (Rp)",
+     "ue": "CAC = biaya pemasaran ÷ pengguna baru",
+     "sistem": "Sistem atribusi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim pertumbuhan",
+     "text": "Menjalankan kampanye iklan berbayar dan program rujukan; hasil dipantau harian per kanal.",
+     "doc": "Laporan kampanye",
+     "data": "tayang, klik, pendaftaran",
+     "ue": "konversi = pendaftar ÷ klik",
+     "sistem": "Platform iklan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui biaya iklan saat tayang; insentif yang diberikan kepada pengguna dicatat sebagai pengurang pendapatan, bukan beban pemasaran.",
+     "doc": "Jurnal pemasaran dan insentif",
+     "data": "biaya iklan (Rp), insentif (Rp)",
+     "sistem": "ERP",
+     "fsli": "Beban pemasaran; Pengurang pendapatan – insentif pengguna dan mitra",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Analis data",
+     "text": "Menghubungkan pengguna baru ke kohort bulan akuisisi untuk retensi dan LTV.",
+     "doc": "Laporan kohort",
+     "data": "pengguna per kohort, retensi bulan ke-3 (%)",
+     "ue": "LTV = ARPU × umur pengguna × margin",
+     "sistem": "Gudang data",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Mengevaluasi payback CAC: bulan margin kontribusi per pengguna menutup biaya akuisisi.",
+     "doc": "Laporan payback",
+     "data": "bulan payback",
+     "ue": "payback = CAC ÷ margin kontribusi bulanan",
+     "sistem": "BI",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Onboarding pengguna dan mitra",
+   "varian": "platform dua sisi · aplikasi konsumen · aplikasi bisnis",
+   "tujuan": "Mendaftarkan dan memverifikasi pengguna atau mitra penyedia, dan mengaktifkan akun",
+   "pemicu": "Pendaftaran akun",
+   "frek": "Harian",
+   "ue_ringkas": "Biaya verifikasi per akun dan tingkat aktivasi menentukan pengguna aktif dan biaya per pengguna aktif.",
+   "start": "Pendaftaran akun",
+   "end": "Akun aktif",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Pengguna atau mitra",
+     "text": "Mendaftar dengan nomor ponsel atau email; mitra menambahkan identitas, rekening, dan dokumen sesuai kategori.",
+     "doc": "Formulir pendaftaran",
+     "data": "pendaftar",
+     "sistem": "Aplikasi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim verifikasi",
+     "text": "Memverifikasi identitas (eKYC) dan rekening lewat penyedia pihak ketiga; biaya per verifikasi dibayar ke penyedia.",
+     "doc": "Hasil verifikasi",
+     "data": "verifikasi, biaya per verifikasi (Rp)",
+     "ue": "biaya verifikasi per akun aktif",
+     "sistem": "Penyedia eKYC",
+     "fsli": "Beban pendapatan – verifikasi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Tim operasi",
+     "text": "Menyetujui atau menolak; akun berisiko ditandai untuk batas transaksi.",
+     "doc": "Keputusan onboarding",
+     "data": "akun disetujui, ditolak",
+     "ue": "aktivasi = akun aktif ÷ pendaftar",
+     "sistem": "Sistem manajemen akun",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "",
+     "text": "Sistem mengaktifkan akun dan memberi insentif selamat datang bila ada; kejadian aktivasi dikirim ke gudang data.",
+     "auto": true,
+     "data": "akun aktif baru",
+     "sistem": "Backend aplikasi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Analis data",
+     "text": "Melaporkan pengguna aktif harian dan bulanan (DAU, MAU) dengan definisi aktif yang tetap.",
+     "doc": "Laporan pengguna aktif",
+     "data": "DAU, MAU",
+     "ue": "stickiness = DAU ÷ MAU",
+     "sistem": "Gudang data",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Operasi platform dan infrastruktur",
+   "varian": "semua varian",
+   "tujuan": "Menjalankan platform: hosting, kapasitas, keamanan, moderasi konten, dan ketersediaan",
+   "pemicu": "Lonjakan trafik; tagihan infrastruktur bulanan",
+   "frek": "Harian",
+   "ue_ringkas": "Biaya infrastruktur per pengguna aktif menentukan margin kotor; skala menurunkan biaya per pengguna sampai batas kapasitas.",
+   "start": "Rencana kapasitas",
+   "end": "Platform tersedia dan biaya infrastruktur dialokasikan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim infrastruktur",
+     "text": "Merencanakan kapasitas komputasi, penyimpanan, dan jaringan dari proyeksi pengguna dan beban puncak; komitmen pemakaian dengan penyedia cloud ditandatangani.",
+     "doc": "Rencana kapasitas, komitmen cloud",
+     "data": "vCPU-jam, TB, komitmen (Rp)",
+     "ue": "biaya per pengguna aktif",
+     "sistem": "Konsol cloud",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim SRE",
+     "text": "Memantau ketersediaan 24 jam dan menangani insiden; waktu henti dihitung terhadap target layanan.",
+     "doc": "Laporan insiden",
+     "data": "menit henti",
+     "ue": "ketersediaan = (menit − henti) ÷ menit",
+     "sistem": "Sistem pemantauan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui tagihan cloud dan pusat data per bulan; biaya diteruskan ke pendapatan atau pengembangan sesuai tag penggunaan.",
+     "doc": "Tagihan penyedia cloud",
+     "data": "biaya cloud (Rp)",
+     "ue": "biaya cloud per MAU",
+     "sistem": "ERP",
+     "fsli": "Beban hosting dan infrastruktur",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Tim moderasi",
+     "text": "Memoderasi konten dan akun yang dilaporkan dengan mesin dan peninjau; tindakan dicatat.",
+     "doc": "Log moderasi",
+     "data": "konten ditinjau, dihapus",
+     "ue": "biaya moderasi per 1000 konten",
+     "sistem": "Sistem moderasi",
+     "fsli": "Beban pendapatan – moderasi dan keamanan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Menghitung margin kotor: pendapatan − biaya hosting, verifikasi, moderasi, pembayaran, dan dukungan.",
+     "doc": "Laporan margin kotor",
+     "data": "margin kotor (%)",
+     "sistem": "BI dan ERP",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Monetisasi: komisi, langganan, dan iklan",
+   "varian": "platform transaksi · langganan konsumen · iklan",
+   "tujuan": "Menghasilkan pendapatan dari komisi transaksi, langganan berbayar, atau iklan",
+   "pemicu": "Transaksi di platform; tanggal tagihan langganan; tayang iklan",
+   "frek": "Per transaksi, bulanan",
+   "ue_ringkas": "Pendapatan = volume transaksi × take rate, atau pelanggan berbayar × ARPU, atau tayang × tarif per tayang.",
+   "start": "Pengguna bertransaksi atau berlangganan",
+   "end": "Pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajemen produk",
+     "text": "Menetapkan model harga: komisi persentase, biaya tetap, langganan bertingkat, dan tarif iklan; perubahan diuji A/B pada sebagian pengguna.",
+     "doc": "Dokumen harga",
+     "data": "komisi (%), harga paket (Rp)",
+     "ue": "take rate, ARPU",
+     "sistem": "Sistem eksperimen",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Penilai akuntansi",
+     "text": "Menilai peran sebagai prinsipal atau agen per layanan: pengendalian atas layanan sebelum diberikan ke pelanggan dan risiko harga.",
+     "doc": "Memo prinsipal atau agen",
+     "data": "porsi pendapatan bruto vs neto",
+     "sistem": "Dokumen kebijakan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "",
+     "text": "Sistem menghitung komisi atau biaya per transaksi selesai dan menyisihkan bagian mitra.",
+     "auto": true,
+     "data": "komisi (Rp), bagian mitra (Rp)",
+     "ue": "take rate = komisi ÷ nilai transaksi",
+     "sistem": "Backend pembayaran",
+     "fsli": "Pendapatan komisi transaksi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan langganan merata sepanjang periode; langganan tahunan prabayar menjadi pendapatan diterima di muka.",
+     "doc": "Jurnal pendapatan langganan",
+     "data": "langganan aktif, pendapatan (Rp)",
+     "ue": "ARPU = pendapatan ÷ pelanggan aktif",
+     "sistem": "ERP",
+     "fsli": "Pendapatan langganan; Pendapatan diterima di muka – langganan tahunan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan iklan saat iklan tayang atau diklik sesuai kontrak; tagihan ke pengiklan dikurangi diskon dan komisi agensi.",
+     "doc": "Laporan tayang, faktur iklan",
+     "data": "tayang, klik, pendapatan iklan (Rp)",
+     "ue": "eCPM",
+     "sistem": "ERP, ad server",
+     "fsli": "Pendapatan iklan",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Melaporkan pendapatan per jalur monetisasi dan marjin kontribusi per segmen.",
+     "doc": "Laporan pendapatan",
+     "data": "pendapatan per jalur (Rp)",
+     "sistem": "BI",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Pembayaran, dompet, dan penyelesaian ke mitra",
+   "varian": "platform dengan mitra atau dompet",
+   "tujuan": "Menerima pembayaran pengguna, menahan dana, dan menyalurkan ke mitra setelah potongan",
+   "pemicu": "Transaksi selesai; siklus pencairan",
+   "frek": "Harian",
+   "ue_ringkas": "Dana titipan pengguna dan utang ke mitra adalah kewajiban, bukan pendapatan; biaya pembayaran mengurangi margin.",
+   "start": "Transaksi terbayar",
+   "end": "Dana tersalur ke mitra",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Pengguna",
+     "text": "Membayar lewat virtual account, dompet, atau kartu; pengguna dompet mengisi saldo lebih dulu; biaya per metode dipotong saat penyelesaian dan menjadi beban pendapatan.",
+     "doc": "Konfirmasi pembayaran",
+     "data": "pembayaran masuk (Rp)",
+     "sistem": "Gateway pembayaran",
+     "_t": "S",
+     "fsli": "Beban pendapatan – biaya pembayaran"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui dana pengguna yang belum dipakai sebagai kewajiban kepada pengguna dan menyimpannya di rekening terpisah sesuai ketentuan BI.",
+     "doc": "Jurnal pengisian saldo",
+     "data": "saldo pengguna (Rp)",
+     "sistem": "ERP",
+     "fsli": "Dana titipan pengguna",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Sistem",
+     "text": "Menghitung penghasilan mitra per periode: nilai layanan − komisi − biaya − denda.",
+     "doc": "Laporan penghasilan mitra",
+     "data": "penghasilan mitra (Rp)",
+     "sistem": "Sistem penyelesaian",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Keuangan",
+     "text": "Menyalurkan ke rekening mitra dan memotong pajak yang diwajibkan; selisih pembulatan dan koreksi dicatat per periode.",
+     "doc": "Bukti transfer, bukti potong",
+     "data": "dana dicairkan (Rp), pajak (Rp)",
+     "sistem": "Internet banking",
+     "fsli": "Utang kepada mitra; Utang pajak",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Keuangan",
+     "text": "Menyesuaikan saldo bank dan saldo sub-ledger dompet setiap hari.",
+     "doc": "Rekonsiliasi bank harian",
+     "data": "selisih rekonsiliasi (Rp)",
+     "sistem": "Mutasi bank, ERP",
+     "fsli": "Kas dan setara kas yang dibatasi penggunaannya",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Dukungan, keamanan, dan sengketa",
+   "varian": "semua varian",
+   "tujuan": "Melayani pertanyaan dan keluhan, menangani penipuan, dan memutuskan sengketa antara pengguna dan mitra",
+   "pemicu": "Tiket pengguna; peringatan penipuan",
+   "frek": "Harian",
+   "ue_ringkas": "Biaya dukungan per tiket dan kerugian penipuan mengurangi margin kontribusi per pengguna.",
+   "start": "Tiket atau peringatan masuk",
+   "end": "Tiket tertutup dan kerugian tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Pengguna",
+     "text": "Mengajukan tiket lewat aplikasi atau chat; sistem mengklasifikasi dan mengarahkan ke tingkat layanan.",
+     "doc": "Tiket dukungan",
+     "data": "tiket masuk",
+     "ue": "tiket per 1000 pengguna aktif",
+     "sistem": "Sistem tiket",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim dukungan",
+     "text": "Menyelesaikan tiket dalam target waktu; biaya outsourcing dibayar per tiket.",
+     "doc": "Riwayat tiket",
+     "data": "tiket selesai, waktu penyelesaian",
+     "ue": "biaya per tiket",
+     "sistem": "Sistem tiket",
+     "fsli": "Beban pendapatan – dukungan pelanggan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Tim risiko",
+     "text": "Memeriksa transaksi mencurigakan dan memblokir akun; dana penipuan diganti sesuai kebijakan perlindungan pembeli.",
+     "doc": "Laporan penipuan",
+     "data": "kerugian penipuan (Rp)",
+     "ue": "tingkat penipuan = kerugian ÷ nilai transaksi",
+     "sistem": "Mesin risiko",
+     "fsli": "Beban kerugian penipuan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mencatat provisi atas sengketa yang kemungkinan dibayar menurut pengalaman historis.",
+     "doc": "Perhitungan provisi sengketa",
+     "data": "provisi (Rp)",
+     "sistem": "ERP",
+     "fsli": "Provisi sengketa dan klaim",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Melaporkan biaya dukungan, kerugian penipuan, dan provisi per bulan sebagai persentase dari nilai transaksi.",
+     "doc": "Laporan risiko",
+     "data": "biaya risiko (% transaksi)",
+     "sistem": "BI",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E8",
+   "name": "Pelindungan data, izin, dan kepatuhan",
+   "varian": "semua varian",
+   "tujuan": "Memenuhi kewajiban pendaftaran penyelenggara sistem elektronik, pelindungan data pribadi, dan pajak transaksi elektronik",
+   "pemicu": "Jatuh tempo pendaftaran; insiden data; kewajiban pajak bulanan",
+   "frek": "Bulanan, per kejadian",
+   "ue_ringkas": "Biaya kepatuhan dan risiko denda adalah biaya tetap dan kontinjensi; kebocoran data dapat memicu provisi.",
+   "start": "Kalender kepatuhan",
+   "end": "Kewajiban terpenuhi dan dilaporkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Legal",
+     "text": "Memelihara pendaftaran penyelenggara sistem elektronik di Komdigi dan izin sektoral (misalnya uang elektronik di BI atau layanan keuangan di OJK).",
+     "doc": "Daftar izin",
+     "data": "jumlah izin",
+     "sistem": "Manajemen kepatuhan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Petugas pelindungan data",
+     "text": "Menjaga persetujuan pengguna, retensi, dan hak subjek data sesuai UU PDP; insiden dilaporkan dalam 3 x 24 jam.",
+     "doc": "Register pemrosesan data",
+     "data": "permintaan subjek data, insiden",
+     "sistem": "Sistem privasi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Perpajakan",
+     "text": "Memungut dan menyetor PPN atas penyerahan jasa digital dan pajak lain sesuai peraturan DJP.",
+     "doc": "SPT masa, bukti setor",
+     "data": "PPN keluaran, PPN masukan (Rp)",
+     "sistem": "ERP, e-faktur",
+     "fsli": "Utang pajak",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Legal",
+     "text": "Menilai klaim atau denda yang mungkin timbul; provisi diakui bila kewajiban kini mungkin terjadi dan dapat diestimasi.",
+     "doc": "Memo provisi",
+     "data": "estimasi denda (Rp)",
+     "sistem": "ERP",
+     "fsli": "Provisi denda dan sengketa",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mengungkapkan kewajiban kontinjensi dan transaksi dengan pihak berelasi dalam catatan laporan keuangan.",
+     "doc": "Draf catatan atas laporan keuangan",
+     "data": "jumlah kontinjensi (Rp)",
+     "sistem": "ERP",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan neto (komisi + langganan + iklan − insentif) − HPP (hosting + verifikasi, moderasi, dukungan + biaya pembayaran + kerugian penipuan + amortisasi perangkat lunak)",
+  "contoh": "",
+  "nodes": [
+   {
+    "id": "g",
+    "parent": null,
+    "label": "Laba kotor per pengguna aktif",
+    "formula": "(pendapatan neto − HPP) ÷ pengguna aktif",
+    "unit": "Rp/MAU",
+    "lever": "hasil",
+    "steps": null,
+    "i": "g",
+    "_t": "N",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "rev",
+    "parent": "g",
+    "label": "Pendapatan per pengguna (ARPU)",
+    "formula": "(komisi + langganan + iklan − insentif) ÷ MAU",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": null,
+    "i": "rev",
+    "_t": "N"
+   },
+   {
+    "id": "mau",
+    "parent": "rev",
+    "label": "Pengguna aktif bulanan",
+    "formula": "pengguna baru + pengguna bertahan",
+    "unit": "pengguna",
+    "lever": "volume",
+    "steps": "OP-E3.5",
+    "i": "mau",
+    "_t": "N"
+   },
+   {
+    "id": "ret",
+    "parent": "mau",
+    "label": "Retensi bulanan",
+    "formula": "pengguna bertahan ÷ pengguna awal",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E2.4",
+    "i": "ret",
+    "_t": "N"
+   },
+   {
+    "id": "take",
+    "parent": "rev",
+    "label": "Take rate transaksi (kanal E12)",
+    "formula": "komisi ÷ nilai transaksi",
+    "unit": "%",
+    "lever": "harga",
+    "steps": "OP-E5.3",
+    "i": "take",
+    "_t": "N",
+    "fsli": "Pendapatan komisi transaksi"
+   },
+   {
+    "id": "sub",
+    "parent": "rev",
+    "label": "Pelanggan berbayar (kanal E10)",
+    "formula": "MAU × tingkat konversi ke berbayar × harga paket",
+    "unit": "pelanggan",
+    "lever": "volume",
+    "steps": "OP-E5.4",
+    "i": "sub",
+    "_t": "N",
+    "fsli": "Pendapatan langganan"
+   },
+   {
+    "id": "ecpm",
+    "parent": "rev",
+    "label": "Pendapatan iklan per 1000 tayang (eCPM)",
+    "formula": "pendapatan iklan ÷ tayang × 1000",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E5.5",
+    "i": "ecpm",
+    "_t": "N",
+    "fsli": "Pendapatan iklan"
+   },
+   {
+    "id": "inc",
+    "parent": "rev",
+    "label": "Insentif pengguna",
+    "formula": "insentif ÷ MAU",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E2.3",
+    "i": "inc",
+    "_t": "N",
+    "fsli": "Pengurang pendapatan – insentif pengguna dan mitra"
+   },
+   {
+    "id": "hpp",
+    "parent": "g",
+    "label": "Harga pokok pendapatan",
+    "formula": "hosting + verifikasi, moderasi, dukungan + pembayaran + penipuan + amortisasi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": null,
+    "i": "hpp",
+    "_t": "N"
+   },
+   {
+    "id": "host",
+    "parent": "hpp",
+    "label": "Biaya infrastruktur per MAU",
+    "formula": "biaya cloud ÷ MAU",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E4.3",
+    "i": "host",
+    "_t": "N",
+    "fsli": "Beban hosting dan infrastruktur"
+   },
+   {
+    "id": "ver",
+    "parent": "hpp",
+    "label": "Biaya verifikasi per akun",
+    "formula": "verifikasi × biaya per verifikasi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.2",
+    "i": "ver",
+    "_t": "N",
+    "fsli": "Beban pendapatan – verifikasi"
+   },
+   {
+    "id": "mod",
+    "parent": "hpp",
+    "label": "Biaya moderasi dan keamanan",
+    "formula": "konten ditinjau × biaya per 1000 konten",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E4.4",
+    "i": "mod",
+    "_t": "N",
+    "fsli": "Beban pendapatan – moderasi dan keamanan"
+   },
+   {
+    "id": "sup",
+    "parent": "hpp",
+    "label": "Biaya dukungan per tiket",
+    "formula": "tiket selesai × biaya per tiket",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E7.2",
+    "i": "sup",
+    "_t": "N",
+    "fsli": "Beban pendapatan – dukungan pelanggan"
+   },
+   {
+    "id": "pay",
+    "parent": "hpp",
+    "label": "Biaya pembayaran",
+    "formula": "nilai transaksi × biaya gateway %",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E6.1",
+    "i": "pay",
+    "_t": "N",
+    "fsli": "Beban pendapatan – biaya pembayaran"
+   },
+   {
+    "id": "fraud",
+    "parent": "hpp",
+    "label": "Kerugian penipuan",
+    "formula": "tingkat penipuan × nilai transaksi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E7.3",
+    "i": "fraud",
+    "_t": "N",
+    "fsli": "Beban kerugian penipuan"
+   },
+   {
+    "id": "amo",
+    "parent": "hpp",
+    "label": "Amortisasi perangkat lunak",
+    "formula": "saldo siap pakai ÷ umur manfaat",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E1.5",
+    "i": "amo",
+    "_t": "N",
+    "fsli": "Beban amortisasi perangkat lunak"
+   },
+   {
+    "id": "memo",
+    "parent": "g",
+    "label": "Memo di luar laba kotor",
+    "formula": "tidak mengurangi laba kotor",
+    "unit": "Rp",
+    "lever": "memo",
+    "steps": null,
+    "i": "memo",
+    "_t": "N"
+   },
+   {
+    "id": "cac",
+    "parent": "memo",
+    "label": "Biaya akuisisi per pengguna",
+    "formula": "biaya pemasaran ÷ pengguna baru",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E2.1; OP-E2.3",
+    "i": "cac",
+    "_t": "N",
+    "fsli": "Beban pemasaran"
+   },
+   {
+    "id": "rd",
+    "parent": "memo",
+    "label": "Beban penelitian dan pengembangan",
+    "formula": "jam non-kapitalisasi × biaya jam",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E1.2; OP-E1.3",
+    "i": "rd",
+    "_t": "N",
+    "fsli": "Beban penelitian dan pengembangan"
+   },
+   {
+    "id": "dev",
+    "parent": "memo",
+    "label": "Aset biaya pengembangan",
+    "formula": "jam kapitalisasi × biaya jam − amortisasi",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E1.3",
+    "i": "dev",
+    "_t": "N",
+    "fsli": "Aset takberwujud – biaya pengembangan"
+   },
+   {
+    "id": "cash",
+    "parent": "memo",
+    "label": "Dana titipan pengguna",
+    "formula": "saldo dompet + dana mitra belum dicairkan",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E6.2; OP-E6.4",
+    "i": "cash",
+    "_t": "N",
+    "fsli": "Dana titipan pengguna"
+   }
+  ],
+  "catatan": "Akar pohon adalah laba kotor. Batas HPP: hosting dan infrastruktur, verifikasi, moderasi, dukungan, biaya pembayaran, kerugian penipuan, dan amortisasi perangkat lunak. Akuisisi pengguna, penelitian dan pengembangan yang dibebankan, dan dana titipan adalah memo di luar laba kotor. Pendapatan neto atau bruto tergantung peran prinsipal atau agen. Insentif ke pengguna mengurangi pendapatan, bukan beban pemasaran."
+ },
+ "fsli_map": {
+  "contoh": "",
+  "rows": [
+   {
+    "fsli": "Pendapatan komisi transaksi",
+    "lk": "P&L",
+    "steps": "OP-E5.3",
+    "driver": "nilai transaksi selesai × take rate",
+    "var": "take_rate",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan langganan",
+    "lk": "P&L",
+    "steps": "OP-E5.4",
+    "driver": "pelanggan aktif × harga paket",
+    "var": "ARPU",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan iklan",
+    "lk": "P&L",
+    "steps": "OP-E5.5",
+    "driver": "tayang atau klik × tarif",
+    "var": "eCPM",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pengurang pendapatan – insentif pengguna dan mitra",
+    "lk": "P&L",
+    "steps": "OP-E2.3",
+    "driver": "insentif diberikan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka – langganan tahunan",
+    "lk": "BS",
+    "steps": "OP-E5.4",
+    "driver": "tagihan prabayar − porsi diakui",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Dana titipan pengguna",
+    "lk": "BS",
+    "steps": "OP-E6.2",
+    "driver": "saldo dompet belum dipakai",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang kepada mitra",
+    "lk": "BS",
+    "steps": "OP-E6.4",
+    "driver": "penghasilan mitra − dicairkan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Kas dan setara kas yang dibatasi penggunaannya",
+    "lk": "BS",
+    "steps": "OP-E6.5",
+    "driver": "dana di rekening terpisah",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban hosting dan infrastruktur",
+    "lk": "P&L",
+    "steps": "OP-E4.3",
+    "driver": "konsumsi × tarif penyedia cloud",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pendapatan – verifikasi",
+    "lk": "P&L",
+    "steps": "OP-E3.2",
+    "driver": "verifikasi × biaya per verifikasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pendapatan – moderasi dan keamanan",
+    "lk": "P&L",
+    "steps": "OP-E4.4",
+    "driver": "konten ditinjau × biaya per 1000 konten",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pendapatan – dukungan pelanggan",
+    "lk": "P&L",
+    "steps": "OP-E7.2",
+    "driver": "tiket selesai × biaya per tiket",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pendapatan – biaya pembayaran",
+    "lk": "P&L",
+    "steps": "OP-E6.1",
+    "driver": "nilai transaksi × biaya gateway %",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban kerugian penipuan",
+    "lk": "P&L",
+    "steps": "OP-E7.3",
+    "driver": "kerugian × tingkat penipuan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi sengketa dan klaim",
+    "lk": "BS",
+    "steps": "OP-E7.4",
+    "driver": "estimasi historis",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pemasaran",
+    "lk": "P&L",
+    "steps": "OP-E2.3",
+    "driver": "biaya kampanye",
+    "var": "CAC",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset takberwujud – biaya pengembangan",
+    "lk": "BS",
+    "steps": "OP-E1.3",
+    "driver": "jam kapitalisasi × biaya jam",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset takberwujud – perangkat lunak siap pakai",
+    "lk": "BS",
+    "steps": "OP-E1.5",
+    "driver": "biaya siap pakai pada tanggal rilis",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban amortisasi perangkat lunak",
+    "lk": "P&L",
+    "steps": "OP-E1.5",
+    "driver": "saldo siap pakai ÷ umur manfaat",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penelitian dan pengembangan",
+    "lk": "P&L",
+    "steps": "OP-E1.3",
+    "driver": "jam non-kapitalisasi × biaya jam",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang pajak",
+    "lk": "BS",
+    "steps": "OP-E6.4, OP-E8.3",
+    "driver": "PPN dan pajak lain terutang; pajak dipotong dari mitra",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi denda dan sengketa",
+    "lk": "BS",
+    "steps": "OP-E8.4",
+    "driver": "estimasi kewajiban",
+    "var": "—",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Biaya cloud model (konsumsi × tarif) sama dengan tagihan penyedia cloud",
+    "model": "vCPU-jam, TB, dan transfer × tarif",
+    "lapor": "Tagihan bulanan penyedia cloud",
+    "selisih": "Selisih adalah komitmen tak terpakai, diskon volume, dan mis-tagging",
+    "status": "usulan"
+   },
+   {
+    "cek": "Dana titipan pengguna di buku besar sama dengan saldo rekening terpisah di bank",
+    "model": "Saldo dompet sub-ledger",
+    "lapor": "Mutasi dan saldo rekening bank",
+    "selisih": "Selisih adalah dana dalam perjalanan dan koreksi pembayaran",
+    "status": "usulan"
+   },
+   {
+    "cek": "Dana dicairkan ke mitra menurut model sama dengan mutasi keluar rekening bank",
+    "model": "Σ penghasilan mitra per periode − saldo belum dicairkan",
+    "lapor": "Mutasi rekening bank dan bukti transfer",
+    "selisih": "Selisih adalah batch belum dikirim, koreksi, dan penahanan akun",
+    "status": "usulan"
+   },
+   {
+    "cek": "Aset dikembangkan model sama dengan proyek yang disetujui dan saldo buku besar",
+    "model": "Timesheet fase pengembangan × biaya jam − amortisasi",
+    "lapor": "Memo kapitalisasi proyek disetujui dan saldo aset takberwujud di buku besar",
+    "selisih": "Selisih adalah jam tidak disetujui atau biaya jam tidak diperbarui",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan langganan model sama dengan laporan penyelesaian kanal pembayaran dan toko aplikasi",
+    "model": "Pelanggan aktif harian rata-rata × harga paket",
+    "lapor": "Laporan penyelesaian toko aplikasi dan gateway, rekening koran, dan buku besar",
+    "selisih": "Selisih adalah pembatalan di tengah periode, promo, dan potongan toko aplikasi",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan komisi model sama dengan laporan penyelesaian gateway",
+    "model": "Transaksi selesai × tarif komisi per kategori",
+    "lapor": "Laporan penyelesaian gateway dan buku besar",
+    "selisih": "Selisih adalah transaksi dibatalkan dan perubahan tarif belum diterapkan",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Bila platform memegang dompet berizin, dana titipan dipisah dari kas operasional. Bila bukan prinsipal, GMV tidak dilaporkan sebagai pendapatan. Kompensasi berbasis saham tidak dimodelkan."
+ }
+}

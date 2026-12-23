@@ -1,0 +1,691 @@
+id,indeks,periode,nilai
+L2.E5.TERJUAL,t=kamar kelas standar|c=pasien BPJS,2027-01,1596.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=asuransi swasta,2027-01,0.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=perusahaan,2027-01,96.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=pasien umum,2027-01,228.000000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=pasien BPJS,2027-01,345.600000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=asuransi swasta,2027-01,298.800000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=perusahaan,2027-01,187.200000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=pasien umum,2027-01,140.400000
+L2.E5.TERJUAL,t=kamar kelas utama|c=pasien BPJS,2027-01,0.000000
+L2.E5.TERJUAL,t=kamar kelas utama|c=asuransi swasta,2027-01,262.400000
+L2.E5.TERJUAL,t=kamar kelas utama|c=perusahaan,2027-01,150.400000
+L2.E5.TERJUAL,t=kamar kelas utama|c=pasien umum,2027-01,83.200000
+L2.E5.TERJUAL,t=ruang intensif|c=pasien BPJS,2027-01,125.000000
+L2.E5.TERJUAL,t=ruang intensif|c=asuransi swasta,2027-01,75.000000
+L2.E5.TERJUAL,t=ruang intensif|c=perusahaan,2027-01,40.000000
+L2.E5.TERJUAL,t=ruang intensif|c=pasien umum,2027-01,30.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=pasien BPJS,2027-01,478800000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=asuransi swasta,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=perusahaan,2027-01,34560000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=pasien umum,2027-01,86640000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=pasien BPJS,2027-01,179712000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=asuransi swasta,2027-01,194220000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=perusahaan,2027-01,116064000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=pasien umum,2027-01,84240000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=pasien BPJS,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=asuransi swasta,2027-01,328000000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=perusahaan,2027-01,180480000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=pasien umum,2027-01,95680000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=pasien BPJS,2027-01,225000000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=asuransi swasta,2027-01,195000000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=perusahaan,2027-01,100000000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=pasien umum,2027-01,72000000.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=pasien BPJS,2027-01,69426000.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=asuransi swasta,2027-01,0.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=perusahaan,2027-01,0.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=pasien umum,2027-01,0.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=pasien BPJS,2027-01,24906240.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=asuransi swasta,2027-01,1845090.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=perusahaan,2027-01,0.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=pasien umum,2027-01,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=pasien BPJS,2027-01,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=asuransi swasta,2027-01,3116000.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=perusahaan,2027-01,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=pasien umum,2027-01,0.000000
+L2.E5.KLAIM,t=ruang intensif|c=pasien BPJS,2027-01,40500000.000000
+L2.E5.KLAIM,t=ruang intensif|c=asuransi swasta,2027-01,2837250.000000
+L2.E5.KLAIM,t=ruang intensif|c=perusahaan,2027-01,0.000000
+L2.E5.KLAIM,t=ruang intensif|c=pasien umum,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=pasien BPJS,2027-01,241076000.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=asuransi swasta,2027-01,128016000.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=perusahaan,2027-01,87312000.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=pasien umum,2027-01,81856000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=pasien BPJS,2027-01,238868000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=asuransi swasta,2027-01,137016000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=perusahaan,2027-01,89144000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=pasien umum,2027-01,79740000.000000
+L2.E5.PDPT_NETO_KANAL,c=pasien BPJS,2027-01,1228623760.000000
+L2.E5.PDPT_NETO_KANAL,c=asuransi swasta,2027-01,942492660.000000
+L2.E5.PDPT_NETO_KANAL,c=perusahaan,2027-01,580073920.000000
+L2.E5.PDPT_NETO_KANAL,c=pasien umum,2027-01,500156000.000000
+L2.E5.SALDO_MUKA,c=pasien BPJS,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=asuransi swasta,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=perusahaan,2027-01,140000000.000000
+L2.E5.SALDO_MUKA,c=pasien umum,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=pasien BPJS,2027-01,144905760.000000
+L2.E5.ASET_KONTRAK,c=asuransi swasta,2027-01,65560709.032258
+L2.E5.ASET_KONTRAK,c=perusahaan,2027-01,39059798.709677
+L2.E5.ASET_KONTRAK,c=pasien umum,2027-01,0.000000
+L2.E5.BELI_UNIT,m=BMHP bangsal,2027-01,20429.483871
+L2.E5.BELI_UNIT,m=makanan pasien,2027-01,10026.516129
+L2.E5.HARGA_RATA,m=BMHP bangsal,2027-01,14000.000000
+L2.E5.HARGA_RATA,m=makanan pasien,2027-01,32000.000000
+L2.E5.ENERGI_T,t=kamar kelas standar,2027-01,40674048.000000
+L2.E5.ENERGI_T,t=kamar kelas menengah,2027-01,29081462.400000
+L2.E5.ENERGI_T,t=kamar kelas utama,2027-01,21712102.400000
+L2.E5.ENERGI_T,t=ruang intensif,2027-01,51437430.000000
+L2.E5.UPAH_VARIABEL,,2027-01,409356000.000000
+L2.E5.UPAH_T,t=kamar kelas standar,2027-01,328474532.374101
+L2.E5.UPAH_T,t=kamar kelas menengah,2027-01,207862790.017986
+L2.E5.UPAH_T,t=kamar kelas utama,2027-01,127283881.294964
+L2.E5.UPAH_T,t=ruang intensif,2027-01,192465546.312950
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.786667
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.OVH_T,t=kamar kelas standar,2027-01,368825864.918060
+L2.E5.OVH_T,t=kamar kelas menengah,2027-01,241305078.700484
+L2.E5.OVH_T,t=kamar kelas utama,2027-01,154012822.331013
+L2.E5.OVH_T,t=ruang intensif,2027-01,181963068.850443
+L2.E5.HPP_T,t=kamar kelas standar,2027-01,989494445.292161
+L2.E5.HPP_T,t=kamar kelas menengah,2027-01,612385331.118469
+L2.E5.HPP_T,t=kamar kelas utama,2027-01,374928806.025977
+L2.E5.HPP_T,t=ruang intensif,2027-01,472306045.163393
+L2.E5.HPP_Q,q=visite dokter rawat inap,2027-01,0.000000
+L2.E5.HPP_Q,q=tindakan keperawatan harian,2027-01,91650383.760000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=pasien BPJS,2027-01,0.125000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=asuransi swasta,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=perusahaan,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=pasien umum,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=pasien BPJS,2027-01,0.118590
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=asuransi swasta,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=perusahaan,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=pasien umum,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=pasien BPJS,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=asuransi swasta,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=perusahaan,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=pasien umum,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=pasien BPJS,2027-01,0.150000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=asuransi swasta,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=perusahaan,2027-01,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=pasien umum,2027-01,0.000000
+L3.OPS49.JASA_VISITE,q=visite dokter rawat inap,2027-01,82218.940937
+L3.OPS49.JASA_VISITE,q=tindakan keperawatan harian,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-01,0.125263
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=asuransi swasta,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=perusahaan,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=pasien umum,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=pasien BPJS,2027-01,0.052632
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=asuransi swasta,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=perusahaan,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=pasien umum,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=pasien BPJS,2027-01,0.066667
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=asuransi swasta,2027-01,0.010000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=perusahaan,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=pasien umum,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-01,0.150000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=asuransi swasta,2027-01,0.015000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=perusahaan,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=pasien umum,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=pasien BPJS,2027-01,0.055714
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=asuransi swasta,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=perusahaan,2027-01,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=pasien umum,2027-01,0.000000
+L3.OPS49.JASA_MEDIS_UNIT,p=kunjungan rawat jalan,2027-01,84591.549296
+L3.OPS49.JASA_MEDIS_UNIT,p=pemeriksaan laboratorium,2027-01,5939.320388
+L3.OPS49.JASA_MEDIS_UNIT,p=pemeriksaan radiologi,2027-01,44213.333333
+L3.OPS49.JASA_MEDIS_UNIT,p=tindakan operasi,2027-01,3034220.532319
+L3.OPS49.JASA_MEDIS_UNIT,p=resep farmasi,2027-01,0.000000
+L3.OPS49.PENGURANG_KLAIM,,2027-01,473963580.000000
+L2.E8.VOL_KERJA_P,p=kunjungan rawat jalan,2027-01,7160.000000
+L2.E8.VOL_KERJA_P,p=pemeriksaan laboratorium,2027-01,10300.000000
+L2.E8.VOL_KERJA_P,p=pemeriksaan radiologi,2027-01,1800.000000
+L2.E8.VOL_KERJA_P,p=tindakan operasi,2027-01,263.000000
+L2.E8.VOL_KERJA_P,p=resep farmasi,2027-01,9300.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=pasien BPJS,2027-01,631560000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=asuransi swasta,2027-01,395200000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=perusahaan,2027-01,248400000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=pasien umum,2027-01,308000000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=pasien BPJS,2027-01,468000000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=asuransi swasta,2027-01,313500000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=perusahaan,2027-01,206080000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=pasien umum,2027-01,175500000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=pasien BPJS,2027-01,252000000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=asuransi swasta,2027-01,177754500.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=perusahaan,2027-01,102856000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=pasien umum,2027-01,92400000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=pasien BPJS,2027-01,828750000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=asuransi swasta,2027-01,851532500.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=perusahaan,2027-01,437000000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=pasien umum,2027-01,300000000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=pasien BPJS,2027-01,608120000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=asuransi swasta,2027-01,415150000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=perusahaan,2027-01,263120000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=pasien umum,2027-01,300000000.000000
+L2.E8.ASET_BELUM_TAGIH,c=pasien BPJS,2027-01,1798987096.774194
+L2.E8.ASET_BELUM_TAGIH,c=asuransi swasta,2027-01,555648258.064516
+L2.E8.ASET_BELUM_TAGIH,c=perusahaan,2027-01,202815483.870968
+L2.E8.ASET_BELUM_TAGIH,c=pasien umum,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=pasien BPJS,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=asuransi swasta,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=perusahaan,2027-01,400000000.000000
+L2.E8.DIAKUI_DARI_MUKA,c=pasien umum,2027-01,0.000000
+L2.E8.TAGIHAN,c=pasien BPJS,2027-01,2589442903.225806
+L2.E8.TAGIHAN,c=asuransi swasta,2027-01,2047488741.935484
+L2.E8.TAGIHAN,c=perusahaan,2027-01,904640516.129032
+L2.E8.TAGIHAN,c=pasien umum,2027-01,1175900000.000000
+L2.E8.IF_DASAR_PPN,c=pasien BPJS,2027-01,2589442903.225806
+L2.E8.IF_DASAR_PPN,c=asuransi swasta,2027-01,2047488741.935484
+L2.E8.IF_DASAR_PPN,c=perusahaan,2027-01,1204640516.129032
+L2.E8.IF_DASAR_PPN,c=pasien umum,2027-01,1175900000.000000
+L2.E8.JAM_DIBUTUHKAN,r=dokter spesialis,2027-01,1654.856000
+L2.E8.JAM_DIBUTUHKAN,r=perawat poli dan penunjang,2027-01,4351.050000
+L2.E8.JAM_DIBUTUHKAN,r=analis dan radiografer,2027-01,2064.120000
+L2.E8.UTIL_PENENTU,,2027-01,0.766137
+L2.E8.TERSERAP_PCT,,2027-01,0.642787
+L2.E8.JAM_ALAT_P,p=kunjungan rawat jalan,2027-01,0.000000
+L2.E8.JAM_ALAT_P,p=pemeriksaan laboratorium,2027-01,630.360000
+L2.E8.JAM_ALAT_P,p=pemeriksaan radiologi,2027-01,407.880000
+L2.E8.JAM_ALAT_P,p=tindakan operasi,2027-01,526.000000
+L2.E8.JAM_ALAT_P,p=resep farmasi,2027-01,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=reagen laboratorium,2027-01,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=obat farmasi,2027-01,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=BMHP kamar operasi,2027-01,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=implan,2027-01,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=reagen laboratorium,2027-01,10821.180000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=obat farmasi,2027-01,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=BMHP kamar operasi,2027-01,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=implan,2027-01,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=reagen laboratorium,2027-01,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=obat farmasi,2027-01,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=BMHP kamar operasi,2027-01,37.450800
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=implan,2027-01,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=reagen laboratorium,2027-01,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=obat farmasi,2027-01,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=BMHP kamar operasi,2027-01,265.630000
+L2.E8.PAKAI,p=tindakan operasi|m=implan,2027-01,39.450000
+L2.E8.PAKAI,p=resep farmasi|m=reagen laboratorium,2027-01,0.000000
+L2.E8.PAKAI,p=resep farmasi|m=obat farmasi,2027-01,9439.500000
+L2.E8.PAKAI,p=resep farmasi|m=BMHP kamar operasi,2027-01,0.000000
+L2.E8.PAKAI,p=resep farmasi|m=implan,2027-01,0.000000
+L2.E8.SALDO_BAHAN,m=reagen laboratorium,2027-01,268411354.838710
+L2.E8.SALDO_BAHAN,m=obat farmasi,2027-01,475658467.741935
+L2.E8.SALDO_BAHAN,m=BMHP kamar operasi,2027-01,168201099.354839
+L2.E8.SALDO_BAHAN,m=implan,2027-01,624919354.838710
+L2.E8.BIAYA_SUBKON,p=kunjungan rawat jalan,2027-01,608098194.929577
+L2.E8.BIAYA_SUBKON,p=pemeriksaan laboratorium,2027-01,61419700.000000
+L2.E8.BIAYA_SUBKON,p=pemeriksaan radiologi,2027-01,79902336.000000
+L2.E8.BIAYA_SUBKON,p=tindakan operasi,2027-01,801192000.000000
+L2.E8.BIAYA_SUBKON,p=resep farmasi,2027-01,0.000000
+L2.E8.UPAH_VARIABEL,,2027-01,31808000.000000
+L2.E8.IDLE,,2027-01,36179618.710996
+L2.E8.BENCH,,2027-01,373762393.887015
+L2.E8.OVH_PRODUK,p=kunjungan rawat jalan,2027-01,172019783.613029
+L2.E8.OVH_PRODUK,p=pemeriksaan laboratorium,2027-01,288712266.283540
+L2.E8.OVH_PRODUK,p=pemeriksaan radiologi,2027-01,186107546.633348
+L2.E8.OVH_PRODUK,p=tindakan operasi,2027-01,280713813.622189
+L2.E8.OVH_PRODUK,p=resep farmasi,2027-01,71265511.795120
+L2.E8.HPP,p=kunjungan rawat jalan,2027-01,1018568558.911948
+L2.E8.HPP,p=pemeriksaan laboratorium,2027-01,806630163.742669
+L2.E8.HPP,p=pemeriksaan radiologi,2027-01,381372785.970332
+L2.E8.HPP,p=tindakan operasi,2027-01,2083117820.986932
+L2.E8.HPP,p=resep farmasi,2027-01,900555319.377907
+L2.E5.TERJUAL,t=kamar kelas standar|c=pasien BPJS,2027-02,1188.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=asuransi swasta,2027-02,0.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=perusahaan,2027-02,64.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=pasien umum,2027-02,160.000000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=pasien BPJS,2027-02,180.000000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=asuransi swasta,2027-02,180.000000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=perusahaan,2027-02,115.200000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=pasien umum,2027-02,82.800000
+L2.E5.TERJUAL,t=kamar kelas utama|c=pasien BPJS,2027-02,0.000000
+L2.E5.TERJUAL,t=kamar kelas utama|c=asuransi swasta,2027-02,185.600000
+L2.E5.TERJUAL,t=kamar kelas utama|c=perusahaan,2027-02,108.800000
+L2.E5.TERJUAL,t=kamar kelas utama|c=pasien umum,2027-02,57.600000
+L2.E5.TERJUAL,t=ruang intensif|c=pasien BPJS,2027-02,90.000000
+L2.E5.TERJUAL,t=ruang intensif|c=asuransi swasta,2027-02,55.000000
+L2.E5.TERJUAL,t=ruang intensif|c=perusahaan,2027-02,25.000000
+L2.E5.TERJUAL,t=ruang intensif|c=pasien umum,2027-02,20.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=pasien BPJS,2027-02,356400000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=asuransi swasta,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=perusahaan,2027-02,23040000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=pasien umum,2027-02,60800000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=pasien BPJS,2027-02,93600000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=asuransi swasta,2027-02,117000000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=perusahaan,2027-02,71424000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=pasien umum,2027-02,49680000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=pasien BPJS,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=asuransi swasta,2027-02,232000000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=perusahaan,2027-02,130560000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=pasien umum,2027-02,66240000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=pasien BPJS,2027-02,162000000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=asuransi swasta,2027-02,143000000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=perusahaan,2027-02,62500000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=pasien umum,2027-02,48000000.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=pasien BPJS,2027-02,51678000.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=asuransi swasta,2027-02,0.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=perusahaan,2027-02,0.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=pasien umum,2027-02,0.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=pasien BPJS,2027-02,12972000.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=asuransi swasta,2027-02,1111500.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=perusahaan,2027-02,0.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=pasien umum,2027-02,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=pasien BPJS,2027-02,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=asuransi swasta,2027-02,2204000.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=perusahaan,2027-02,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=pasien umum,2027-02,0.000000
+L2.E5.KLAIM,t=ruang intensif|c=pasien BPJS,2027-02,29160000.000000
+L2.E5.KLAIM,t=ruang intensif|c=asuransi swasta,2027-02,2080650.000000
+L2.E5.KLAIM,t=ruang intensif|c=perusahaan,2027-02,0.000000
+L2.E5.KLAIM,t=ruang intensif|c=pasien umum,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=pasien BPJS,2027-02,170280000.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=asuransi swasta,2027-02,85608000.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=perusahaan,2027-02,57460000.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=pasien umum,2027-02,54464000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=pasien BPJS,2027-02,168840000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=asuransi swasta,2027-02,92208000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=perusahaan,2027-02,58520000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=pasien umum,2027-02,53060000.000000
+L2.E5.PDPT_NETO_KANAL,c=pasien BPJS,2027-02,857310000.000000
+L2.E5.PDPT_NETO_KANAL,c=asuransi swasta,2027-02,642679850.000000
+L2.E5.PDPT_NETO_KANAL,c=perusahaan,2027-02,385088120.000000
+L2.E5.PDPT_NETO_KANAL,c=pasien umum,2027-02,332244000.000000
+L2.E5.SALDO_MUKA,c=pasien BPJS,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=asuransi swasta,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=perusahaan,2027-02,120000000.000000
+L2.E5.SALDO_MUKA,c=pasien umum,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=pasien BPJS,2027-02,111040714.285714
+L2.E5.ASET_KONTRAK,c=asuransi swasta,2027-02,49806841.071429
+L2.E5.ASET_KONTRAK,c=perusahaan,2027-02,28833012.857143
+L2.E5.ASET_KONTRAK,c=pasien umum,2027-02,0.000000
+L2.E5.BELI_UNIT,m=BMHP bangsal,2027-02,19643.087558
+L2.E5.BELI_UNIT,m=makanan pasien,2027-02,7761.198157
+L2.E5.HARGA_RATA,m=BMHP bangsal,2027-02,14000.000000
+L2.E5.HARGA_RATA,m=makanan pasien,2027-02,32000.000000
+L2.E5.ENERGI_T,t=kamar kelas standar,2027-02,30002109.918400
+L2.E5.ENERGI_T,t=kamar kelas menengah,2027-02,16744998.340800
+L2.E5.ENERGI_T,t=kamar kelas utama,2027-02,15454814.566400
+L2.E5.ENERGI_T,t=ruang intensif,2027-02,36305300.130000
+L2.E5.UPAH_VARIABEL,,2027-02,292746688.000000
+L2.E5.UPAH_T,t=kamar kelas standar,2027-02,341445127.083704
+L2.E5.UPAH_T,t=kamar kelas menengah,2027-02,168667121.912807
+L2.E5.UPAH_T,t=kamar kelas utama,2027-02,127679197.663028
+L2.E5.UPAH_T,t=ruang intensif,2027-02,191438190.940462
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.631791
+L2.E5.IDLE,,2027-02,97265797.215475
+L2.E5.OVH_T,t=kamar kelas standar,2027-02,356695419.285925
+L2.E5.OVH_T,t=kamar kelas menengah,2027-02,182863010.697351
+L2.E5.OVH_T,t=kamar kelas utama,2027-02,144652564.906008
+L2.E5.OVH_T,t=ruang intensif,2027-02,170021244.344423
+L2.E5.HPP_T,t=kamar kelas standar,2027-02,913114656.288028
+L2.E5.HPP_T,t=kamar kelas menengah,2027-02,445279130.950958
+L2.E5.HPP_T,t=kamar kelas utama,2027-02,338826577.135436
+L2.E5.HPP_T,t=ruang intensif,2027-02,430444735.414885
+L2.E5.HPP_Q,q=visite dokter rawat inap,2027-02,0.000000
+L2.E5.HPP_Q,q=tindakan keperawatan harian,2027-02,63119294.166920
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=pasien BPJS,2027-02,0.125000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=asuransi swasta,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=perusahaan,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=pasien umum,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=pasien BPJS,2027-02,0.118590
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=asuransi swasta,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=perusahaan,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=pasien umum,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=pasien BPJS,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=asuransi swasta,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=perusahaan,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=pasien umum,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=pasien BPJS,2027-02,0.150000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=asuransi swasta,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=perusahaan,2027-02,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=pasien umum,2027-02,0.000000
+L3.OPS49.JASA_VISITE,q=visite dokter rawat inap,2027-02,81675.499630
+L3.OPS49.JASA_VISITE,q=tindakan keperawatan harian,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-02,0.125263
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=asuransi swasta,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=perusahaan,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=pasien umum,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=pasien BPJS,2027-02,0.052632
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=asuransi swasta,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=perusahaan,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=pasien umum,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=pasien BPJS,2027-02,0.066667
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=asuransi swasta,2027-02,0.010000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=perusahaan,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=pasien umum,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-02,0.150000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=asuransi swasta,2027-02,0.015000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=perusahaan,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=pasien umum,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=pasien BPJS,2027-02,0.055714
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=asuransi swasta,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=perusahaan,2027-02,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=pasien umum,2027-02,0.000000
+L3.OPS49.JASA_MEDIS_UNIT,p=kunjungan rawat jalan,2027-02,84450.434783
+L3.OPS49.JASA_MEDIS_UNIT,p=pemeriksaan laboratorium,2027-02,5928.787879
+L3.OPS49.JASA_MEDIS_UNIT,p=pemeriksaan radiologi,2027-02,44200.000000
+L3.OPS49.JASA_MEDIS_UNIT,p=tindakan operasi,2027-02,3043902.439024
+L3.OPS49.JASA_MEDIS_UNIT,p=resep farmasi,2027-02,0.000000
+L3.OPS49.PENGURANG_KLAIM,,2027-02,361345650.000000
+L2.E8.VOL_KERJA_P,p=kunjungan rawat jalan,2027-02,5800.000000
+L2.E8.VOL_KERJA_P,p=pemeriksaan laboratorium,2027-02,8250.000000
+L2.E8.VOL_KERJA_P,p=pemeriksaan radiologi,2027-02,1440.000000
+L2.E8.VOL_KERJA_P,p=tindakan operasi,2027-02,205.000000
+L2.E8.VOL_KERJA_P,p=resep farmasi,2027-02,7450.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=pasien BPJS,2027-02,515220000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=asuransi swasta,2027-02,319200000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=perusahaan,2027-02,198720000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=pasien umum,2027-02,246400000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=pasien BPJS,2027-02,378000000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=asuransi swasta,2027-02,249375000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=perusahaan,2027-02,161000000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=pasien umum,2027-02,141750000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=pasien BPJS,2027-02,201600000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=asuransi swasta,2027-02,139664250.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=perusahaan,2027-02,83076000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=pasien umum,2027-02,75600000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=pasien BPJS,2027-02,637500000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=asuransi swasta,2027-02,669061250.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=perusahaan,2027-02,345000000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=pasien umum,2027-02,240000000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=pasien BPJS,2027-02,489140000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=asuransi swasta,2027-02,327750000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=perusahaan,2027-02,212520000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=pasien umum,2027-02,240000000.000000
+L2.E8.ASET_BELUM_TAGIH,c=pasien BPJS,2027-02,1586757142.857143
+L2.E8.ASET_BELUM_TAGIH,c=asuransi swasta,2027-02,487157285.714286
+L2.E8.ASET_BELUM_TAGIH,c=perusahaan,2027-02,178627857.142857
+L2.E8.ASET_BELUM_TAGIH,c=pasien umum,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=pasien BPJS,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=asuransi swasta,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=perusahaan,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=pasien umum,2027-02,0.000000
+L2.E8.TAGIHAN,c=pasien BPJS,2027-02,2433689953.917051
+L2.E8.TAGIHAN,c=asuransi swasta,2027-02,1773541472.350230
+L2.E8.TAGIHAN,c=perusahaan,2027-02,1024503626.728111
+L2.E8.TAGIHAN,c=pasien umum,2027-02,943750000.000000
+L2.E8.IF_DASAR_PPN,c=pasien BPJS,2027-02,2433689953.917051
+L2.E8.IF_DASAR_PPN,c=asuransi swasta,2027-02,1773541472.350230
+L2.E8.IF_DASAR_PPN,c=perusahaan,2027-02,1024503626.728111
+L2.E8.IF_DASAR_PPN,c=pasien umum,2027-02,943750000.000000
+L2.E8.JAM_DIBUTUHKAN,r=dokter spesialis,2027-02,1321.336000
+L2.E8.JAM_DIBUTUHKAN,r=perawat poli dan penunjang,2027-02,3474.750000
+L2.E8.JAM_DIBUTUHKAN,r=analis dan radiografer,2027-02,1652.580000
+L2.E8.UTIL_PENENTU,,2027-02,0.667341
+L2.E8.TERSERAP_PCT,,2027-02,0.559064
+L2.E8.JAM_ALAT_P,p=kunjungan rawat jalan,2027-02,0.000000
+L2.E8.JAM_ALAT_P,p=pemeriksaan laboratorium,2027-02,504.900000
+L2.E8.JAM_ALAT_P,p=pemeriksaan radiologi,2027-02,326.304000
+L2.E8.JAM_ALAT_P,p=tindakan operasi,2027-02,410.000000
+L2.E8.JAM_ALAT_P,p=resep farmasi,2027-02,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=reagen laboratorium,2027-02,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=obat farmasi,2027-02,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=BMHP kamar operasi,2027-02,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=implan,2027-02,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=reagen laboratorium,2027-02,8667.450000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=obat farmasi,2027-02,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=BMHP kamar operasi,2027-02,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=implan,2027-02,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=reagen laboratorium,2027-02,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=obat farmasi,2027-02,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=BMHP kamar operasi,2027-02,29.960640
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=implan,2027-02,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=reagen laboratorium,2027-02,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=obat farmasi,2027-02,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=BMHP kamar operasi,2027-02,207.050000
+L2.E8.PAKAI,p=tindakan operasi|m=implan,2027-02,30.750000
+L2.E8.PAKAI,p=resep farmasi|m=reagen laboratorium,2027-02,0.000000
+L2.E8.PAKAI,p=resep farmasi|m=obat farmasi,2027-02,7561.750000
+L2.E8.PAKAI,p=resep farmasi|m=BMHP kamar operasi,2027-02,0.000000
+L2.E8.PAKAI,p=resep farmasi|m=implan,2027-02,0.000000
+L2.E8.SALDO_BAHAN,m=reagen laboratorium,2027-02,414236571.428571
+L2.E8.SALDO_BAHAN,m=obat farmasi,2027-02,728081250.000000
+L2.E8.SALDO_BAHAN,m=BMHP kamar operasi,2027-02,272074377.142857
+L2.E8.SALDO_BAHAN,m=implan,2027-02,1012500000.000000
+L2.E8.BIAYA_SUBKON,p=kunjungan rawat jalan,2027-02,493247087.141565
+L2.E8.BIAYA_SUBKON,p=pemeriksaan laboratorium,2027-02,49255474.450000
+L2.E8.BIAYA_SUBKON,p=pemeriksaan radiologi,2027-02,64094299.776000
+L2.E8.BIAYA_SUBKON,p=tindakan operasi,2027-02,628375488.000000
+L2.E8.BIAYA_SUBKON,p=resep farmasi,2027-02,0.000000
+L2.E8.UPAH_VARIABEL,,2027-02,30284800.000000
+L2.E8.IDLE,,2027-02,146154572.101887
+L2.E8.BENCH,,2027-02,446889688.533969
+L2.E8.OVH_PRODUK,p=kunjungan rawat jalan,2027-02,159213193.179106
+L2.E8.OVH_PRODUK,p=pemeriksaan laboratorium,2027-02,261094510.852251
+L2.E8.OVH_PRODUK,p=pemeriksaan radiologi,2027-02,168218502.089478
+L2.E8.OVH_PRODUK,p=tindakan operasi,2027-02,247859263.750860
+L2.E8.OVH_PRODUK,p=resep farmasi,2027-02,65065532.305404
+L2.E8.HPP,p=kunjungan rawat jalan,2027-02,856103651.787090
+L2.E8.HPP,p=pemeriksaan laboratorium,2027-02,680783970.971704
+L2.E8.HPP,p=pemeriksaan radiologi,2027-02,327823890.986943
+L2.E8.HPP,p=tindakan operasi,2027-02,1678278140.021416
+L2.E8.HPP,p=resep farmasi,2027-02,733433503.643544
+L2.E5.TERJUAL,t=kamar kelas standar|c=pasien BPJS,2027-03,1824.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=asuransi swasta,2027-03,0.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=perusahaan,2027-03,108.000000
+L2.E5.TERJUAL,t=kamar kelas standar|c=pasien umum,2027-03,256.000000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=pasien BPJS,2027-03,403.200000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=asuransi swasta,2027-03,349.200000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=perusahaan,2027-03,226.800000
+L2.E5.TERJUAL,t=kamar kelas menengah|c=pasien umum,2027-03,162.000000
+L2.E5.TERJUAL,t=kamar kelas utama|c=pasien BPJS,2027-03,0.000000
+L2.E5.TERJUAL,t=kamar kelas utama|c=asuransi swasta,2027-03,316.800000
+L2.E5.TERJUAL,t=kamar kelas utama|c=perusahaan,2027-03,185.600000
+L2.E5.TERJUAL,t=kamar kelas utama|c=pasien umum,2027-03,102.400000
+L2.E5.TERJUAL,t=ruang intensif|c=pasien BPJS,2027-03,148.800000
+L2.E5.TERJUAL,t=ruang intensif|c=asuransi swasta,2027-03,86.800000
+L2.E5.TERJUAL,t=ruang intensif|c=perusahaan,2027-03,41.333333
+L2.E5.TERJUAL,t=ruang intensif|c=pasien umum,2027-03,33.066667
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=pasien BPJS,2027-03,547200000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=asuransi swasta,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=perusahaan,2027-03,38880000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas standar|c=pasien umum,2027-03,97280000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=pasien BPJS,2027-03,209664000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=asuransi swasta,2027-03,226980000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=perusahaan,2027-03,140616000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas menengah|c=pasien umum,2027-03,97200000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=pasien BPJS,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=asuransi swasta,2027-03,396000000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=perusahaan,2027-03,222720000.000000
+L2.E5.PDPT_KOTOR,t=kamar kelas utama|c=pasien umum,2027-03,117760000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=pasien BPJS,2027-03,267840000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=asuransi swasta,2027-03,225680000.000000
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=perusahaan,2027-03,103333333.333333
+L2.E5.PDPT_KOTOR,t=ruang intensif|c=pasien umum,2027-03,79360000.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=pasien BPJS,2027-03,79344000.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=asuransi swasta,2027-03,0.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=perusahaan,2027-03,0.000000
+L2.E5.KLAIM,t=kamar kelas standar|c=pasien umum,2027-03,0.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=pasien BPJS,2027-03,29057280.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=asuransi swasta,2027-03,2156310.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=perusahaan,2027-03,0.000000
+L2.E5.KLAIM,t=kamar kelas menengah|c=pasien umum,2027-03,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=pasien BPJS,2027-03,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=asuransi swasta,2027-03,3762000.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=perusahaan,2027-03,0.000000
+L2.E5.KLAIM,t=kamar kelas utama|c=pasien umum,2027-03,0.000000
+L2.E5.KLAIM,t=ruang intensif|c=pasien BPJS,2027-03,48211200.000000
+L2.E5.KLAIM,t=ruang intensif|c=asuransi swasta,2027-03,3283644.000000
+L2.E5.KLAIM,t=ruang intensif|c=perusahaan,2027-03,0.000000
+L2.E5.KLAIM,t=ruang intensif|c=pasien umum,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=pasien BPJS,2027-03,277728000.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=asuransi swasta,2027-03,151128000.000000
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=perusahaan,2027-03,102521333.333333
+L2.E5.PDPT_LAYANAN,q=visite dokter rawat inap|c=pasien umum,2027-03,93845333.333333
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=pasien BPJS,2027-03,275520000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=asuransi swasta,2027-03,161544000.000000
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=perusahaan,2027-03,104052666.666667
+L2.E5.PDPT_LAYANAN,q=tindakan keperawatan harian|c=pasien umum,2027-03,91286666.666667
+L2.E5.PDPT_NETO_KANAL,c=pasien BPJS,2027-03,1421339520.000000
+L2.E5.PDPT_NETO_KANAL,c=asuransi swasta,2027-03,1114210646.000000
+L2.E5.PDPT_NETO_KANAL,c=perusahaan,2027-03,679579146.666667
+L2.E5.PDPT_NETO_KANAL,c=pasien umum,2027-03,576732000.000000
+L2.E5.SALDO_MUKA,c=pasien BPJS,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=asuransi swasta,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=perusahaan,2027-03,100000000.000000
+L2.E5.SALDO_MUKA,c=pasien umum,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=pasien BPJS,2027-03,168017713.548387
+L2.E5.ASET_KONTRAK,c=asuransi swasta,2027-03,77568256.064516
+L2.E5.ASET_KONTRAK,c=perusahaan,2027-03,45774691.612903
+L2.E5.ASET_KONTRAK,c=pasien umum,2027-03,0.000000
+L2.E5.BELI_UNIT,m=BMHP bangsal,2027-03,19782.409217
+L2.E5.BELI_UNIT,m=makanan pasien,2027-03,11986.414747
+L2.E5.HARGA_RATA,m=BMHP bangsal,2027-03,14000.000000
+L2.E5.HARGA_RATA,m=makanan pasien,2027-03,33353.466387
+L2.E5.ENERGI_T,t=kamar kelas standar,2027-03,46722974.209608
+L2.E5.ENERGI_T,t=kamar kelas menengah,2027-03,34417453.525186
+L2.E5.ENERGI_T,t=kamar kelas utama,2027-03,26686952.298317
+L2.E5.ENERGI_T,t=ruang intensif,2027-03,59531138.186850
+L2.E5.UPAH_VARIABEL,,2027-03,493306944.000000
+L2.E5.UPAH_T,t=kamar kelas standar,2027-03,346779223.504636
+L2.E5.UPAH_T,t=kamar kelas menengah,2027-03,226088008.377223
+L2.E5.UPAH_T,t=kamar kelas utama,2027-03,143783414.791319
+L2.E5.UPAH_T,t=ruang intensif,2027-03,204718082.126823
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.912688
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.OVH_T,t=kamar kelas standar,2027-03,389908557.818528
+L2.E5.OVH_T,t=kamar kelas menengah,2027-03,261994079.047701
+L2.E5.OVH_T,t=kamar kelas utama,2027-03,172462184.496067
+L2.E5.OVH_T,t=ruang intensif,2027-03,194540780.273851
+L2.E5.HPP_T,t=kamar kelas standar,2027-03,1078922908.894117
+L2.E5.HPP_T,t=kamar kelas menengah,2027-03,684618868.471118
+L2.E5.HPP_T,t=kamar kelas utama,2027-03,433084280.997467
+L2.E5.HPP_T,t=ruang intensif,2027-03,512529575.167355
+L2.E5.HPP_Q,q=visite dokter rawat inap,2027-03,0.000000
+L2.E5.HPP_Q,q=tindakan keperawatan harian,2027-03,106261514.408250
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=pasien BPJS,2027-03,0.125000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=asuransi swasta,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=perusahaan,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas standar|c=pasien umum,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=pasien BPJS,2027-03,0.118590
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=asuransi swasta,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=perusahaan,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas menengah|c=pasien umum,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=pasien BPJS,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=asuransi swasta,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=perusahaan,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=kamar kelas utama|c=pasien umum,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=pasien BPJS,2027-03,0.150000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=asuransi swasta,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=perusahaan,2027-03,0.000000
+L3.OPS49.GAP_TARIF,t=ruang intensif|c=pasien umum,2027-03,0.000000
+L3.OPS49.JASA_VISITE,q=visite dokter rawat inap,2027-03,82374.527888
+L3.OPS49.JASA_VISITE,q=tindakan keperawatan harian,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-03,0.125263
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=asuransi swasta,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=perusahaan,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=kunjungan rawat jalan|c=pasien umum,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=pasien BPJS,2027-03,0.052632
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=asuransi swasta,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=perusahaan,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan laboratorium|c=pasien umum,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=pasien BPJS,2027-03,0.066667
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=asuransi swasta,2027-03,0.010000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=perusahaan,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=pemeriksaan radiologi|c=pasien umum,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-03,0.150000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=asuransi swasta,2027-03,0.015000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=perusahaan,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=tindakan operasi|c=pasien umum,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=pasien BPJS,2027-03,0.055714
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=asuransi swasta,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=perusahaan,2027-03,0.000000
+L3.OPS49.SELISIH_KLAIM_LAYANAN,p=resep farmasi|c=pasien umum,2027-03,0.000000
+L3.OPS49.JASA_MEDIS_UNIT,p=kunjungan rawat jalan,2027-03,84977.272727
+L3.OPS49.JASA_MEDIS_UNIT,p=pemeriksaan laboratorium,2027-03,5940.217391
+L3.OPS49.JASA_MEDIS_UNIT,p=pemeriksaan radiologi,2027-03,44134.615385
+L3.OPS49.JASA_MEDIS_UNIT,p=tindakan operasi,2027-03,3061000.000000
+L3.OPS49.JASA_MEDIS_UNIT,p=resep farmasi,2027-03,0.000000
+L3.OPS49.PENGURANG_KLAIM,,2027-03,530101934.000000
+L2.E8.VOL_KERJA_P,p=kunjungan rawat jalan,2027-03,7770.000000
+L2.E8.VOL_KERJA_P,p=pemeriksaan laboratorium,2027-03,11500.000000
+L2.E8.VOL_KERJA_P,p=pemeriksaan radiologi,2027-03,2080.000000
+L2.E8.VOL_KERJA_P,p=tindakan operasi,2027-03,300.000000
+L2.E8.VOL_KERJA_P,p=resep farmasi,2027-03,10300.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=pasien BPJS,2027-03,673110000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=asuransi swasta,2027-03,440800000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=perusahaan,2027-03,276000000.000000
+L2.E8.PDPT_NETO,p=kunjungan rawat jalan|c=pasien umum,2027-03,336000000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=pasien BPJS,2027-03,522000000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=asuransi swasta,2027-03,349125000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=perusahaan,2027-03,231840000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan laboratorium|c=pasien umum,2027-03,195750000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=pasien BPJS,2027-03,294000000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=asuransi swasta,2027-03,203148000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=perusahaan,2027-03,118680000.000000
+L2.E8.PDPT_NETO,p=pemeriksaan radiologi|c=pasien umum,2027-03,105000000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=pasien BPJS,2027-03,911625000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=asuransi swasta,2027-03,997509500.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=perusahaan,2027-03,517500000.000000
+L2.E8.PDPT_NETO,p=tindakan operasi|c=pasien umum,2027-03,360000000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=pasien BPJS,2027-03,674220000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=asuransi swasta,2027-03,458850000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=perusahaan,2027-03,293480000.000000
+L2.E8.PDPT_NETO,p=resep farmasi|c=pasien umum,2027-03,330000000.000000
+L2.E8.ASET_BELUM_TAGIH,c=pasien BPJS,2027-03,1983841935.483871
+L2.E8.ASET_BELUM_TAGIH,c=asuransi swasta,2027-03,632111612.903226
+L2.E8.ASET_BELUM_TAGIH,c=perusahaan,2027-03,231854838.709677
+L2.E8.ASET_BELUM_TAGIH,c=pasien umum,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=pasien BPJS,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=asuransi swasta,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=perusahaan,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=pasien umum,2027-03,0.000000
+L2.E8.TAGIHAN,c=pasien BPJS,2027-03,2677870207.373272
+L2.E8.TAGIHAN,c=asuransi swasta,2027-03,2304478172.811060
+L2.E8.TAGIHAN,c=perusahaan,2027-03,1384273018.433180
+L2.E8.TAGIHAN,c=pasien umum,2027-03,1326750000.000000
+L2.E8.IF_DASAR_PPN,c=pasien BPJS,2027-03,2677870207.373272
+L2.E8.IF_DASAR_PPN,c=asuransi swasta,2027-03,2304478172.811060
+L2.E8.IF_DASAR_PPN,c=perusahaan,2027-03,1384273018.433180
+L2.E8.IF_DASAR_PPN,c=pasien umum,2027-03,1326750000.000000
+L2.E8.JAM_DIBUTUHKAN,r=dokter spesialis,2027-03,1838.384000
+L2.E8.JAM_DIBUTUHKAN,r=perawat poli dan penunjang,2027-03,4818.900000
+L2.E8.JAM_DIBUTUHKAN,r=analis dan radiografer,2027-03,2333.560000
+L2.E8.UTIL_PENENTU,,2027-03,0.817060
+L2.E8.TERSERAP_PCT,,2027-03,0.688176
+L2.E8.JAM_ALAT_P,p=kunjungan rawat jalan,2027-03,0.000000
+L2.E8.JAM_ALAT_P,p=pemeriksaan laboratorium,2027-03,703.800000
+L2.E8.JAM_ALAT_P,p=pemeriksaan radiologi,2027-03,471.328000
+L2.E8.JAM_ALAT_P,p=tindakan operasi,2027-03,600.000000
+L2.E8.JAM_ALAT_P,p=resep farmasi,2027-03,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=reagen laboratorium,2027-03,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=obat farmasi,2027-03,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=BMHP kamar operasi,2027-03,0.000000
+L2.E8.PAKAI,p=kunjungan rawat jalan|m=implan,2027-03,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=reagen laboratorium,2027-03,12081.900000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=obat farmasi,2027-03,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=BMHP kamar operasi,2027-03,0.000000
+L2.E8.PAKAI,p=pemeriksaan laboratorium|m=implan,2027-03,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=reagen laboratorium,2027-03,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=obat farmasi,2027-03,0.000000
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=BMHP kamar operasi,2027-03,43.276480
+L2.E8.PAKAI,p=pemeriksaan radiologi|m=implan,2027-03,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=reagen laboratorium,2027-03,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=obat farmasi,2027-03,0.000000
+L2.E8.PAKAI,p=tindakan operasi|m=BMHP kamar operasi,2027-03,303.000000
+L2.E8.PAKAI,p=tindakan operasi|m=implan,2027-03,45.000000
+L2.E8.PAKAI,p=resep farmasi|m=reagen laboratorium,2027-03,0.000000
+L2.E8.PAKAI,p=resep farmasi|m=obat farmasi,2027-03,10454.500000
+L2.E8.PAKAI,p=resep farmasi|m=BMHP kamar operasi,2027-03,0.000000
+L2.E8.PAKAI,p=resep farmasi|m=implan,2027-03,0.000000
+L2.E8.SALDO_BAHAN,m=reagen laboratorium,2027-03,374149161.290323
+L2.E8.SALDO_BAHAN,m=obat farmasi,2027-03,670413524.265553
+L2.E8.SALDO_BAHAN,m=BMHP kamar operasi,2027-03,245744598.709677
+L2.E8.SALDO_BAHAN,m=implan,2027-03,914516129.032258
+L2.E8.BIAYA_SUBKON,p=kunjungan rawat jalan,2027-03,668227762.466632
+L2.E8.BIAYA_SUBKON,p=pemeriksaan laboratorium,2027-03,69135464.786250
+L2.E8.BIAYA_SUBKON,p=pemeriksaan radiologi,2027-03,92905920.108000
+L2.E8.BIAYA_SUBKON,p=tindakan operasi,2027-03,929362815.198000
+L2.E8.BIAYA_SUBKON,p=resep farmasi,2027-03,0.000000
+L2.E8.UPAH_VARIABEL,,2027-03,34478080.000000
+L2.E8.IDLE,,2027-03,0.000000
+L2.E8.BENCH,,2027-03,351150704.649939
+L2.E8.OVH_PRODUK,p=kunjungan rawat jalan,2027-03,180316538.190212
+L2.E8.OVH_PRODUK,p=pemeriksaan laboratorium,2027-03,326748905.166548
+L2.E8.OVH_PRODUK,p=pemeriksaan radiologi,2027-03,217998161.312219
+L2.E8.OVH_PRODUK,p=tindakan operasi,2027-03,322407229.772827
+L2.E8.OVH_PRODUK,p=resep farmasi,2027-03,76118099.546983
+L2.E8.HPP,p=kunjungan rawat jalan,2027-03,1116170753.908823
+L2.E8.HPP,p=pemeriksaan laboratorium,2027-03,909780843.590358
+L2.E8.HPP,p=pemeriksaan radiologi,2027-03,447147105.219036
+L2.E8.HPP,p=tindakan operasi,2027-03,2399958518.458954
+L2.E8.HPP,p=resep farmasi,2027-03,1013968004.009846

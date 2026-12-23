@@ -1,0 +1,41 @@
+kunci,nama,lapis,jenis
+K14_PDPT_LANGGANAN,Pendapatan langganan – paket tetap berulang,2,pendapatan
+K14_PDPT_PEMAKAIAN,Pendapatan langganan – pemakaian tarif berjenjang,2,pendapatan
+K14_PDPT_KOMPENSASI,Pendapatan langganan – kompensasi tarif dari pemerintah,2,pendapatan
+K14_PDPT_LISENSI,Pendapatan lisensi perpetual – alokasi harga,2,pendapatan
+K14_PDPT_PEMELIHARAAN,Pendapatan pemeliharaan dan dukungan berulang,2,pendapatan
+K14_PDPT_PERANGKAT,Pendapatan perangkat bundel – alokasi harga transaksi,2,pendapatan
+K14_PDPT_AKTIVASI,Pendapatan aktivasi – diakui bertahap,2,pendapatan
+K14_PDPT_KEDALUWARSA,Pendapatan saldo prabayar kedaluwarsa,2,pendapatan
+K14_POT_DISKON,Potongan langganan – diskon dan promo,2,pendapatan
+K14_POT_SLA,Potongan langganan – kredit SLA,2,pendapatan
+K14_POT_BUNDEL,Potongan langganan – realisasi aset kontrak bundel,2,pendapatan
+K14_HPP_PEMAKAIAN,Beban pokok langganan – biaya per pemakaian,2,beban
+K14_HPP_DUKUNGAN,Beban pokok langganan – dukungan pelanggan,2,beban
+K14_HPP_PASOKAN,Beban pokok langganan – pasokan dari engine lain,2,beban
+K14_HPP_PERANGKAT,Beban pokok langganan – perangkat bundel terjual,2,beban
+K14_PENY_PERANGKAT,Beban pokok langganan – penyusutan perangkat di lokasi pelanggan,2,beban
+K14_AMORT_PL,Beban amortisasi perangkat lunak,2,beban
+K14_BEBAN_GARANSI,Beban pokok langganan – garansi,2,beban
+K14_HPP_PUNGUTAN,Beban pokok langganan – pungutan regulator atas pendapatan kotor,2,beban
+K14_HPP_RUGI,Beban pokok langganan – kerugian kontrak,2,beban
+K14_HPP_KARTU,Beban pokok langganan – kontrol kartu biaya,2,beban
+K14_BEBAN_RD,Beban penelitian dan pengembangan,2,beban
+K14_KOMISI_AMORT,Beban penjualan – amortisasi biaya memperoleh kontrak,2,beban
+K14_KOMISI_PERP,Beban penjualan – komisi perpanjangan,2,beban
+K14_OVH_PUSAT_DATA,Overhead layanan – pusat data dan kolokasi,2,beban
+K14_OVH_KEAMANAN,Overhead layanan – keamanan siber dan kepatuhan,2,beban
+K14_OVH_PEML_PLATFORM,Overhead layanan – pemeliharaan platform dan jaringan,2,beban
+K14_OVH_ASURANSI,Overhead layanan – asuransi layanan dan tanggung gugat,2,beban
+K14_PERS_PERANGKAT,Persediaan perangkat bundel,2,aset
+K14_ASET_PERANGKAT,"Aset tetap – perangkat di lokasi pelanggan, nilai buku (kelolaan engine)",2,aset
+K14_ASET_PL_DEV,Aset takberwujud – perangkat lunak dalam pengembangan,2,aset
+K14_ASET_PL_SIAP,"Aset takberwujud – perangkat lunak siap pakai, nilai buku",2,aset
+K14_ASET_KOMISI,Aset biaya memperoleh kontrak,2,aset
+K14_ASET_BELUM_TAGIH,Aset kontrak – pendapatan langganan belum ditagih,2,aset
+K14_ASET_BUNDEL,Aset kontrak – alokasi harga bundel perangkat,2,aset
+K14_LIAB_MUKA,Liabilitas kontrak – pendapatan langganan diterima di muka,2,liabilitas
+K14_LIAB_AKTIVASI,Liabilitas kontrak – pendapatan aktivasi ditangguhkan,2,liabilitas
+K14_UTANG_PUNGUTAN,Utang pungutan regulator,2,liabilitas
+K14_PROVISI_GARANSI,Provisi garansi langganan dan perangkat,2,liabilitas
+K14_PROVISI_RUGI,Provisi kontrak merugi,2,liabilitas

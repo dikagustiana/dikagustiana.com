@@ -1,0 +1,136 @@
+id,indeks,nilai
+L1.15.KAS,,5000000000
+L1.14.PIUTANG,c=media televisi,8800000000
+L1.14.CKPN_SALDO,c=media televisi,44000000
+L1.14.UM_PELANGGAN,c=media televisi,0
+L1.14.PIUTANG,c=media digital dan performa,1700000000
+L1.14.CKPN_SALDO,c=media digital dan performa,13600000
+L1.14.UM_PELANGGAN,c=media digital dan performa,0
+L1.14.PIUTANG,c=media luar ruang,2400000000
+L1.14.CKPN_SALDO,c=media luar ruang,24000000
+L1.14.UM_PELANGGAN,c=media luar ruang,0
+L1.14.PIUTANG,c=media cetak dan radio,2700000000
+L1.14.CKPN_SALDO,c=media cetak dan radio,27000000
+L1.14.UM_PELANGGAN,c=media cetak dan radio,0
+L1.14.PIUTANG,c=retainer kreatif,1150000000
+L1.14.CKPN_SALDO,c=retainer kreatif,5750000
+L1.14.UM_PELANGGAN,c=retainer kreatif,0
+L1.14.PIUTANG,c=fee proyek kampanye,2500000000
+L1.14.CKPN_SALDO,c=fee proyek kampanye,25000000
+L1.14.UM_PELANGGAN,c=fee proyek kampanye,0
+L2.E12.STOK_UNIT,c=media televisi,1
+L2.E12.SALDO_BLOK,c=media televisi,0
+L2.E12.DEPOSIT,c=media televisi,0
+L2.E12.UM_PEMANDU,c=media televisi,0
+L2.E12.PIUT_REFUND,c=media televisi,13000000
+L2.E12.KAS_DIBATASI_E,c=media televisi,0
+L2.E12.DANA_TITIPAN,c=media televisi,140000000
+L2.E12.UTANG_PEMASOK,c=media televisi,4750000000
+L2.E12.UTANG_BIAYA,c=media televisi,0
+L2.E12.UM_PELANGGAN,c=media televisi,0
+L2.E12.DANA_JAMAAH,c=media televisi,0
+L2.E12.UTANG_PUNGUTAN,c=media televisi,0
+L2.E12.LIAB_POIN,c=media televisi,0
+L2.E12.LIAB_DOMPET,c=media televisi,0
+L2.E12.STOK_UNIT,c=media digital dan performa,1
+L2.E12.SALDO_BLOK,c=media digital dan performa,0
+L2.E12.DEPOSIT,c=media digital dan performa,0
+L2.E12.UM_PEMANDU,c=media digital dan performa,0
+L2.E12.PIUT_REFUND,c=media digital dan performa,5000000
+L2.E12.KAS_DIBATASI_E,c=media digital dan performa,0
+L2.E12.DANA_TITIPAN,c=media digital dan performa,70000000
+L2.E12.UTANG_PEMASOK,c=media digital dan performa,700000000
+L2.E12.UTANG_BIAYA,c=media digital dan performa,0
+L2.E12.UM_PELANGGAN,c=media digital dan performa,0
+L2.E12.DANA_JAMAAH,c=media digital dan performa,0
+L2.E12.UTANG_PUNGUTAN,c=media digital dan performa,0
+L2.E12.LIAB_POIN,c=media digital dan performa,0
+L2.E12.LIAB_DOMPET,c=media digital dan performa,0
+L2.E12.STOK_UNIT,c=media luar ruang,28
+L2.E12.SALDO_BLOK,c=media luar ruang,1064000000
+L2.E12.DEPOSIT,c=media luar ruang,200000000
+L2.E12.UM_PEMANDU,c=media luar ruang,0
+L2.E12.PIUT_REFUND,c=media luar ruang,0
+L2.E12.KAS_DIBATASI_E,c=media luar ruang,0
+L2.E12.DANA_TITIPAN,c=media luar ruang,0
+L2.E12.UTANG_PEMASOK,c=media luar ruang,0
+L2.E12.UTANG_BIAYA,c=media luar ruang,3650000000
+L2.E12.UM_PELANGGAN,c=media luar ruang,1900000000
+L2.E12.DANA_JAMAAH,c=media luar ruang,0
+L2.E12.UTANG_PUNGUTAN,c=media luar ruang,0
+L2.E12.LIAB_POIN,c=media luar ruang,0
+L2.E12.LIAB_DOMPET,c=media luar ruang,0
+L2.E12.STOK_UNIT,c=media cetak dan radio,1
+L2.E12.SALDO_BLOK,c=media cetak dan radio,0
+L2.E12.DEPOSIT,c=media cetak dan radio,0
+L2.E12.UM_PEMANDU,c=media cetak dan radio,0
+L2.E12.PIUT_REFUND,c=media cetak dan radio,3000000
+L2.E12.KAS_DIBATASI_E,c=media cetak dan radio,0
+L2.E12.DANA_TITIPAN,c=media cetak dan radio,150000000
+L2.E12.UTANG_PEMASOK,c=media cetak dan radio,1150000000
+L2.E12.UTANG_BIAYA,c=media cetak dan radio,0
+L2.E12.UM_PELANGGAN,c=media cetak dan radio,0
+L2.E12.DANA_JAMAAH,c=media cetak dan radio,0
+L2.E12.UTANG_PUNGUTAN,c=media cetak dan radio,0
+L2.E12.LIAB_POIN,c=media cetak dan radio,0
+L2.E12.LIAB_DOMPET,c=media cetak dan radio,0
+L2.E8.ASET_BELUM_TAGIH,c=retainer kreatif,170000000
+L2.E8.PDPT_MUKA,c=retainer kreatif,0
+L2.E8.ASET_BELUM_TAGIH,c=fee proyek kampanye,1500000000
+L2.E8.PDPT_MUKA,c=fee proyek kampanye,400000000
+L2.E8.STOK_UNIT,m=bahan cetak contoh dan properti produksi,250
+L2.E8.SALDO_BAHAN,m=bahan cetak contoh dan properti produksi,87500000
+L2.E8.UM_DINAS,,15000000
+L2.E8.SALDO_PENGEMBANGAN,,0
+L1.11.HARGA,a=komputer dan peralatan studio kreatif,3600000000
+L1.11.AKUM,a=komputer dan peralatan studio kreatif,2250000000
+L1.11.ADP,a=komputer dan peralatan studio kreatif,0
+L1.11.HARGA,a=kendaraan produksi,720000000
+L1.11.AKUM,a=kendaraan produksi,290000000
+L1.11.ADP,a=kendaraan produksi,0
+L1.11.HARGA,a=sistem manajemen aset digital,0
+L1.11.AKUM,a=sistem manajemen aset digital,0
+L1.11.ADP,a=sistem manajemen aset digital,0
+L1.11.HARGA,a=kendaraan pemasaran,360000000
+L1.11.AKUM,a=kendaraan pemasaran,156000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=peralatan kantor,480000000
+L1.11.AKUM,a=peralatan kantor,240000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,2400000000
+L1.12.PINJAMAN,f=rekening koran,3000000000
+L1.12.ROU,l=studio produksi,0
+L1.12.LIAB_SEWA,l=studio produksi,0
+L1.12.PREPAID_SALDO,,18000000
+L1.12.AKRUAL,,200000000
+L1.12.PROVISI,,30000000
+L1.14.UTANG_BAHAN,,120000000
+L1.14.UTANG_LAIN,,1450000000
+L1.14.UM_PEMASOK,,20000000
+L1.9.UTANG_GAJI,k=LANGSUNG,193548387
+L1.9.UTANG_BPJS,k=LANGSUNG,42580645
+L1.9.UTANG_THR,k=LANGSUNG,900000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,10967742
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,2412903
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,51000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,36129032
+L1.9.UTANG_BPJS,k=STAF_PABRIK,7948387
+L1.9.UTANG_THR,k=STAF_PABRIK,168000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,16774194
+L1.9.UTANG_BPJS,k=JUAL,3690323
+L1.9.UTANG_THR,k=JUAL,78000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,46774194
+L1.9.UTANG_BPJS,k=UMUM,10290323
+L1.9.UTANG_THR,k=UMUM,217500000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,650000000
+L1.13.SALDO_PPN,,300000000
+L1.13.UTANG_PPH,,60000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,10000000
+L1.13.MODAL,,5000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,1534533870

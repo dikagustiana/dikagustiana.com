@@ -1,0 +1,95 @@
+# Membangkitkan KUNCI.md OPS-38 dari hitungan pecahan yang sama dengan kunci.csv (hitung.py).
+exec(open('/home/claude/skenario_ops38/kunci/hitung.py', encoding='utf-8').read().split("if __name__ == '__main__':")[0])
+L = []
+def w(s=''): L.append(s)
+def n0(x): return fmt(x, 0)
+def n2(x): return fmt(x, 2)
+def q(x, d=6):
+    x = F(x)
+    if x.denominator == 1: return fmt(x, 0)
+    s = fmt(x, d).rstrip('0').rstrip(',')
+    return s
+def pc(x): return q(F(x) * 100) + '%'
+NB = {'2027-01': 'Januari', '2027-02': 'Februari', '2027-03': 'Maret'}
+def tb(head, rows):
+    w('| ' + ' | '.join(head) + ' |'); w('|' + '---|' * len(head))
+    for r in rows: w('| ' + ' | '.join(str(c) for c in r) + ' |')
+    w()
+def tri(vs, f=n0): return ' / '.join(f(v) for v in vs)
+def plus(terms, f=n0): return ' + '.join(f(t_) for t_ in terms) or '0'
+def jml(pasang, f=n0):      # 'a × b + c × d' dari pasangan tak nol
+    return ' + '.join(' × '.join(q(z) for z in p) for p in pasang if all(p)) or '0'
+AKTIF = [vc for vc in VC if any(REV[t][vc]['vol'] for t in T)]
+
+w('# KUNCI OPS-38: skenario rekaan pelayaran barang (REKAAN)')
+w()
+w('Semua angka di berkas ini REKAAN. Dihitung tangan (skrip aritmetika penyusun kunci, pecahan penuh) dari `KEBIJAKAN.md` OPS-38 dan `masukan/`, tanpa melihat rumus registry atau hasil mesin. Pembulatan hanya pada angka yang ditulis.')
+w()
+w('## 1. Cerita bisnis')
+w()
+w('Sebuah pelayaran barang rekaan mengoperasikan tiga kelas kapal: **tug dan tongkang** (10 set), **kapal kontainer** (2), dan **kapal kargo umum** (4). Voyage dijual lewat kontrak angkut per ton, sewa berjangka per hari, dan voyage spot. Seperempat voyage spot kapal kargo umum dilayani kapal carteran masuk.')
+w()
+w('Januari ramai; rekening koran 5 miliar dilunasi. Februari sepi (utilisasi di bawah kapasitas normal, sebagian overhead tetap menganggur), satu set tug dan tongkang dibeli 34 miliar, ada docking dan perbaikan darurat, dan kredit investasi cair 25 miliar. Maret ramai lagi; satu set kelolaan dilepas dengan rugi, kapal kargo umum docking, THR dan dividen dibayar.')
+w()
+w('## 2. Angka masukan dalam bahasa biasa')
+w()
+tb(['Bulan', 'Hari kalender', 'Hari libur', 'Hari kerja', 'Inflasi', 'Indeks inflasi', 'Kenaikan upah', 'Indeks upah'],
+   [[NB[t], DAYS[t], LIBUR[t], DAYS[t] - LIBUR[t], pc(INFL[i]), q(IINF[t], 9), pc(NAIK_UPAH[i]), q(IUPAH[t])] for i, t in enumerate(T)])
+w('### Kelas kapal')
+tb(['Kelas', 'Armada awal', 'Awak per kapal', 'Kapasitas (t)', 'Mil per hari layar', 'Ballast', 'Bunker (t per hari layar)', 'Pelumas per hari layar', 'Servis per hari layar', 'Perawatan per kapal per bulan', 'Premi per kapal per tahun', 'Porsi klaim pulih'],
+   [[v, UNIT0[v], q(AWAK[v]), q(KAP[v]), q(Lv('L3.OPS38.MIL_PER_HARI', v)), pc(BALLAST[v]), q(STD[(v, BBM)]), q(STD[(v, OLI)]), n0(SERVIS_KM[v]), n0(SERVIS_UNIT[v]), n0(PREMI_UNIT[v]), pc(KLAIM_PULIH[v])] for v in V])
+w('### Pasangan kelas × jenis kontrak yang berisi')
+tb(['Kelas', 'Kontrak', 'Voyage Jan / Feb / Mar', 'Carteran masuk', 'Tonase muat', 'Tarif per ton', 'Tarif sewa per hari Jan / Feb / Mar', 'Laytime diizinkan (jam)', 'Demurrage per hari', 'Potongan', 'Susut × rasio klaim', 'Uang jalan', 'Pelabuhan dan agen', 'Penanganan per ton', 'Tarif carteran', 'Jam awak harian', 'Premi awak'],
+   [[v, c, tri([REV[t][(v, c)]['vol'] for t in T], q), pc(REV[T[0]][(v, c)]['subp']), q(REV[T[0]][(v, c)]['ton']), n0(Lc('L3.OPS38.TARIF_TON', v, c)),
+     tri([REV[t][(v, c)]['tarif'] for t in T]) if REV[T[0]][(v, c)]['sewa_isi'] else 'kosong', q(REV[T[0]][(v, c)]['izin']), n0(REV[T[0]][(v, c)]['tdem']), pc(REV[T[0]][(v, c)]['dis']),
+     f"{pc(Lc('L3.OPS38.SUSUT_PCT', v, c))} × {q(Lc('L3.OPS38.PORSI_TANGGUNG', v, c))}", n0(Lc('L2.E6.UJ_LAYANAN', v, c)), n0(Lc('L3.OPS38.PELABUHAN_VOYAGE', v, c)), n0(Lc('L2.E6.TARIF_TANGANI', v, c)),
+     n0(Lc('L2.E6.TARIF_VENDOR', v, c)), q(Lc('L2.E6.JAM_ORANG_LAYANAN', v, c)), n0(Lc('L2.E6.PREMI_LAYANAN', v, c))] for v, c in AKTIF])
+w('### Input operasi, pool, SDM')
+tb(['Input', 'Kelompok', 'Selisih pemakaian', 'Harga Jan / Feb / Mar', 'Hari stok', 'Stok awal', 'Saldo awal Rp'],
+   [[m, KELOMPOK[m], pc(SELISIH[m]), tri([INV[t][m]['harga'] for t in T]), DIO[m], q(O['stok'][m]), n0(O['pers'][m])] for m in M])
+tb(['Pool', 'Dasar per bulan', 'Tarif per unit-hari siap Jan / Feb / Mar', 'Porsi variabel', 'Basis'],
+   [[g_, n0(POOL_DASAR[g_]) if g_ in POOL_DASAR else 'dihitung', tri(POOL_TARIF[g_]) if g_ in POOL_TARIF else '-', pc(POOL_VAR.get(g_, 0)), 'orang-hari siap' if POOL_BASIS[g_] == 'orang' else 'unit-hari siap'] for g_ in G])
+tb(['Kelompok', 'Orang', 'Gaji pokok', 'Tunjangan', 'Lembur', 'Faktor THR', 'Faktor bonus'], [[k, q(HC[k]), n0(GP[k]), n0(TJ[k]), pc(LEMBUR[k]), q(FTHR[k]), q(FBON[k])] for k in K])
+w(f"Kapasitas normal {pc(KAPN)}; THR dibayar bulan {BULAN_THR}, bonus bulan {BULAN_BONUS}. Masukan lain (aset register, sewa, pinjaman, pajak, hari modal kerja) muncul di samping hitungannya di bawah.")
+w()
+w(f"Neraca pembuka: aset {n0(OPEN['aset'])} = liabilitas {n0(OPEN['liab'])} + modal {n0(O['modal'])} + saldo laba {n0(O['saldo_laba'])}. Aset modal kerja {n0(OPEN['mka'])}; liabilitas modal kerja {n0(OPEN['mkl'])}.")
+w()
+
+for i, t in enumerate(T):
+    s = i + 3; x = R[t]; D = DAYS[t]; I = IINF[t]; c_ = CO[t]['_']; hk = D - LIBUR[t]
+    w(f'## {s}. Hitungan tangan {NB[t]} 2027 ({t}, {D} hari, hari kerja {hk}, indeks inflasi {q(I, 9)}, indeks upah {q(IUPAH[t])})')
+    w()
+    w(f'### {s}.1 Armada, hari siap, awak (K-10, K-11)')
+    tb(['Kelas', 'Tersedia', 'Dibeli', 'Dilepas', 'Armada akhir', 'Hari tidak siap = off-hire ÷ 24 + docking', 'Hari siap = kerja + libur berlayar − tidak siap', 'Unit-hari siap', 'Kebutuhan awak', 'Orang-hari siap'],
+       [[v, q(f['sedia']), q(f['beli']), q(f['keluar']), q(f['akhir']), f"{q(f['joff'])} ÷ {q(JPH)} + {q(f['hdock'])} = {q(f['tdk'])}", f"{hk} + {q(f['hlib'])} − {q(f['tdk'])} = {q(f['hs'])}",
+         f"{q(f['sedia'])} × {q(f['hs'])} = {q(f['uhs'])}", f"{q(f['sedia'])} × {q(AWAK[v])} = {q(f['awak'])}", q(f['ohs'])] for v in V for f in [FL[t][v]]])
+    w(f'### {s}.2 Hari voyage dan pendapatan (K-11b..K-16)')
+    tb(['Kelas', 'Kontrak', 'Hari layar = mil ÷ mil per hari', 'Laytime terpakai (jam)', 'Hari voyage = layar + laytime ÷ 24 + tunda ÷ 24', 'Voyage: sendiri + carteran', 'Muatan efektif', 'Freight atau sewa per voyage'],
+       [[v, c, f"{q(r['mil'])} ÷ {q(r['mph'])} = {q(r['hlayar'])}", f"{' + '.join(q(j) for j in r['jam'])} = {q(r['lay'])}", f"{q(r['hlayar'])} + {q(r['lay'])} ÷ 24 + {q(r['tunda'])} ÷ 24 = {q(r['hvoy'])}",
+         f"{q(r['sendiri'])} + {q(r['sub'])} = {q(r['vol'])}", f"min({q(r['ton'])}; {q(KAP[v])}) = {q(r['mef'])}",
+         f"{n0(r['tarif'])} × {q(r['hvoy'] if r['sewa_isi'] else r['mef'])} = {n2(r['frt'])}"] for v, c in AKTIF for r in [REV[t][(v, c)]]])
+    tb(['Kelas', 'Kontrak', 'Tarif dasar', 'Jam lewat', 'Demurrage = voyage × jam lewat × tarif ÷ 24', 'Potongan', 'Klaim susut', 'Pendapatan neto'],
+       [[v, c, f"{q(r['vol'])} × {n2(r['frt'])} = {n2(r['kot'])}", f"maks(0; {q(r['lay'])} − {q(r['izin'])}) = {q(r['jl'])}", f"{q(r['vol'])} × {q(r['jl'])} × {n0(r['tdem'])} ÷ 24 = {n2(r['lewat'])}",
+         f"{pc(r['dis'])} → {n2(r['pot'])}", f"{pc(r['kp'])} → {n2(r['klaim'])}", n2(r['neto'])] for v, c in AKTIF for r in [REV[t][(v, c)]]])
+    w('Pendapatan neto per jenis kontrak: ' + '; '.join(f"{c} {n2(x['neto_c'][c])}" for c in C) + f". **Pendapatan bersih = {n2(x['pend'])}**.")
+    w()
+    w(f'### {s}.3 Hari layar total dan pemakaian input (K-20, K-21)')
+    tb(['Kelas', 'Hari layar bermuatan = Σ voyage sendiri × hari layar', 'Hari layar total = bermuatan ÷ (1 − ballast)', 'Bunker (t)', 'Pelumas'],
+       [[v, jml([(REV[t][(v, c)]['sendiri'], REV[t][(v, c)]['hlayar']) for c in C]) + f" = {q(o['muat'])}", f"{q(o['muat'])} ÷ {q(1 - BALLAST[v])} = {q(o['total'])}",
+         *[f"{q(o['total'])} × {q(STD[(v, m)])} × {q(1 + SELISIH[m])} = {q(o['pakai'][m])}" for m in M]] for v in V for o in [OPS[t][v]]])
+    w(f'### {s}.4 Pembelian dan persediaan input (K-22, K-23)')
+    tb(['Input', 'Pemakaian', 'Target = pemakaian bulan berikut × hari stok ÷ hari kalender', 'Dibeli = maks(0; pemakaian + target − stok awal)', 'Stok akhir', 'Nilai pembelian', 'Harga rata-rata', 'Nilai dipakai', 'Saldo akhir'],
+       [[m, q(n['pakai']), f"{q(n['pakai_n'])} × {DIO[m]} ÷ {D} = {q(n['target'])}", f"maks(0; {q(n['pakai'])} + {q(n['target'])} − {q(n['su'])} = {q(n['mau'])}) = {q(n['beli'])}",
+         q(n['akhir']), f"{q(n['beli'])} × {n0(n['harga'])} = {n2(n['beli_rp'])}", f"({n2(n['sv'])} + {n2(n['beli_rp'])}) ÷ ({q(n['su'])} + {q(n['beli'])}) = {q(n['avg'])}",
+         n2(n['nilai_pakai']), n2(n['ev'])] for m in M for n in [INV[t][m]]])
+    w(f"Pembelian input operasi = {n2(x['beli_b'])}. Persediaan akhir = {n2(x['pers'])}.")
+    w()
+    w(f'### {s}.5 Biaya kapal per kelas (K-23..K-27)')
+    tb(['Kelas', 'Bunker', 'Pelumas', 'Uang jalan (× indeks)', 'Pelabuhan dan agen (× indeks)', 'Penanganan (× indeks)', 'Carteran masuk', 'Servis = (hari layar total × per hari + kapal × per bulan) × indeks', 'Perbaikan darurat', 'Klaim pulih'],
+       [[v, f"{q(OPS[t][v]['pakai'][BBM])} × {q(INV[t][BBM]['avg'])} = {n2(b['bbm'])}", f"{q(OPS[t][v]['pakai'][OLI])} × {q(INV[t][OLI]['avg'])} = {n2(b['awat'])}",
+         f"({jml([(z(c)['sendiri'], Lc('L2.E6.UJ_LAYANAN', v, c)) for c in C])}) → {n2(b['uj'])}", f"({jml([(z(c)['sendiri'], Lc('L3.OPS38.PELABUHAN_VOYAGE', v, c)) for c in C])}) → {n2(b['rute'])}",
+         f"({jml([(z(c)['sendiri'], z(c)['mef'], Lc('L2.E6.TARIF_TANGANI', v, c)) for c in C])}) → {n2(b['tangani'])}", f"{jml([(z(c)['sub'], Lc('L2.E6.TARIF_VENDOR', v, c)) for c in C])} = {n2(b['vendor'])}",
+         f"({q(OPS[t][v]['total'])} × {n0(SERVIS_KM[v])} + {q(FL[t][v]['sedia'])} × {n0(SERVIS_UNIT[v])}) → {n2(b['servis'])}", n0(b['rusak']), f"× {pc(KLAIM_PULIH[v])} = {n0(b['pulih'])}"]
+        for v in V for b, z in [(BO[t][v], lambda c, v=v: REV[t][(v, c)])]])
+    w(f"Kasbon = {n2(x['uj'])} × {HARI_KASBON} ÷ {D} = {n2(x['kasbon'])}. Piutang klaim = {n2(x['pulih'])} × {HARI_KLAIM} ÷ {D} = {n2(x['pklaim'])}.")
+    w()

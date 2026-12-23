@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.PRD08.TEBAR,h,ekor,Benur atau bibit ditebar
+L2.E4.EKOR_HARI,h,ekor-hari,Ekor-hari terisi
+L2.E4.PANEN_KG,h,kg,Bobot hidup dipanen atau diafkir
+L2.E4.UTIL_RATA,-,%,Utilisasi kandang rata-rata
+L2.E4.JAM_KURANG,s,jam,Jam orang kurang dibayar harian
+L2.E4.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E4.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E4.OVH_H,h,Rp,Overhead per kohort
+L2.E4.UPAH_H,h,Rp,Upah langsung per kohort
+L2.E4.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E4.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E4.BELI_MASUK,h,Rp,Pembelian ternak masuk
+L2.E4.KEMATIAN_RP,h,Rp,Beban kematian dan culling
+L2.E4.BIO_BIAYA,h,Rp,Aset biologis menurut biaya akumulasi
+L2.E4.PROD_KG_P,p,kg,Produk jadi per produk
+L2.E4.JUAL_P,p,kg,Volume penjualan per produk
+L2.E4.HPP_KG,p,Rp/kg,Biaya rata-rata per kg produk
+L2.E4.SALDO_HASIL,p,Rp,Saldo persediaan produk
+L2.E4.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E4.PDPT_AFKIR,h,Rp,Hasil penjualan ekor culling
+L3.PRD08.HARGA_TRANSFER_UDANG,-,Rp/kg,Harga transfer udang panen ke pabrik
+L3.PRD08.HARGA_TRANSFER_IKAN,-,Rp/kg,Harga transfer ikan panen ke pabrik
+L2.E4.IF_PDPT_INTERNAL,-,Rp,Ekspor: penjualan ke engine lain dalam paket
+L2.E4.IF_HPP,-,Rp,Ekspor: beban pokok penjualan total
+L2.E3.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E3.INPUT_UNIT,p,unit,Input produksi pada tahap pertama
+L2.E3.UTIL_PENENTU,-,%,Utilisasi tahap penentu
+L2.E3.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E3.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E3.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E3.BIAYA_SHIFT,s,Rp,Biaya shift tambahan
+L2.E3.BELI_UNIT,m,satuan,Pembelian bahan
+L2.E3.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E3.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E3.KREDIT_IKUTAN,p,Rp,Kredit produk ikutan ke biaya produk utama
+L2.E3.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E3.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E3.BIAYA_PROD,p,Rp,Biaya produksi setelah kredit produk ikutan
+L2.E3.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E3.IF_HPP,-,Rp,Ekspor: beban pokok penjualan total

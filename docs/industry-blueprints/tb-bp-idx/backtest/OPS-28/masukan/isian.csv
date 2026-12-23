@@ -1,0 +1,458 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,18000
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.GAJI_POKOK,k=JUAL,*,4500000
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,6000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,12000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,2000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1500000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,10000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,4000000
+L1.8.PROMOSI_DASAR,,*,25000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,12000000
+L1.14.UM_PEMASOK,,2027-02,12000000
+L1.14.UM_PEMASOK,,2027-03,8000000
+L1.11.TUJUAN,a=rak dan alat angkut gudang,*,PABRIK
+L1.11.UMUR,a=rak dan alat angkut gudang,*,120
+L1.11.TGL,a=rak dan alat angkut gudang,*,2022-01
+L1.11.HARGA_AWAL,a=rak dan alat angkut gudang,*,720000000
+L1.11.AKUM_AWAL,a=rak dan alat angkut gudang,*,360000000
+L1.11.TUJUAN,a=rak tambahan gudang,*,PABRIK
+L1.11.UMUR,a=rak tambahan gudang,*,60
+L1.11.NILAI_SISA,a=rak tambahan gudang,*,30000000
+L1.11.TUJUAN,a=kendaraan operasional lama,*,JUAL
+L1.11.UMUR,a=kendaraan operasional lama,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional lama,*,48000000
+L1.11.TGL,a=kendaraan operasional lama,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional lama,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan operasional lama,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=rak tambahan gudang,2027-01,100000000
+L1.11.CAPEX,a=rak tambahan gudang,2027-02,250000000
+L1.11.BULAN_SIAP,a=rak tambahan gudang,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional lama,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional lama,2027-03,150000000
+L1.12.MULAI_SEWA,l=gudang transit,*,2027-02
+L1.12.MASA_SEWA,l=gudang transit,*,24
+L1.12.DISKONTO,l=gudang transit,*,0.12
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,2000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,10000000
+L1.12.PLAFON,f=rekening koran,*,500000000
+L1.12.KAS_MIN,,*,300000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,10000000
+L1.13.KOREKSI,,2027-02,2000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,2000000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,9000000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.9.HC_DASAR,k=LANGSUNG,*,8
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,3
+L1.9.HC_DASAR,k=STAF_PABRIK,*,4
+L1.9.HC_DASAR,k=JUAL,*,2
+L1.9.HC_DASAR,k=UMUM,*,6
+L1.12.TUJUAN_SEWA,l=gudang transit,*,PABRIK
+L1.12.BAYAR_SEWA,l=gudang transit,2027-02,15000000
+L1.12.BAYAR_SEWA,l=gudang transit,2027-03,15000000
+L1.13.PPH25,,2027-01,15000000
+L1.13.PPH25,,2027-02,15000000
+L1.13.PPH25,,2027-03,15000000
+L1.13.DIVIDEN,,2027-03,100000000
+L1.8.LISTING,c=modern trade,2027-01,6000000
+L1.8.LISTING,c=modern trade,2027-02,6000000
+L1.8.LISTING,c=modern trade,2027-03,6000000
+L1.14.DSO,c=toko tradisional,*,7
+L1.14.DSO,c=modern trade,*,45
+L1.14.DSO,c=grosir dan sub-distributor,*,21
+L1.14.CKPN_PCT,c=modern trade,*,0.005
+L1.14.CKPN_PCT,c=grosir dan sub-distributor,*,0.01
+L1.14.UM_PELANGGAN,c=grosir dan sub-distributor,2027-01,25000000
+L1.14.UM_PELANGGAN,c=grosir dan sub-distributor,2027-02,25000000
+L1.14.UM_PELANGGAN,c=grosir dan sub-distributor,2027-03,20000000
+L1.13.PORSI_KENA_PPN,c=toko tradisional,*,1
+L1.13.PORSI_KENA_PPN,c=modern trade,*,1
+L1.13.PORSI_KENA_PPN,c=grosir dan sub-distributor,*,1
+L2.E1.KOMISI_SALURAN_PCT,c=grosir dan sub-distributor,*,0.01
+L2.E1.PERAWATAN_KM,c=toko tradisional,*,600
+L2.E1.PERAWATAN_KM,c=modern trade,*,1000
+L2.E1.PERAWATAN_KM,c=grosir dan sub-distributor,*,900
+L2.E1.HARGA_BBM,,*,10000
+L2.E1.TARIF_ANGKUT,c=modern trade,*,2000
+L2.E1.TARIF_ANGKUT,c=grosir dan sub-distributor,*,2500
+L2.E1.UKURAN_DROP,c=toko tradisional,*,4.5
+L2.E1.UKURAN_DROP,c=modern trade,*,120
+L2.E1.UKURAN_DROP,c=grosir dan sub-distributor,*,45
+L2.E1.SHIFT,s=terima,*,1
+L2.E1.JAM_SHIFT,s=terima,*,8
+L2.E1.LINI,s=terima,*,2
+L2.E1.KAP_JAM,s=terima,*,140
+L2.E1.ORANG_PER_LINI,s=terima,*,2
+L2.E1.BASIS_UPAH,s=terima,*,BORONG
+L2.E1.HENTI_PCT,s=terima,*,0.05
+L2.E1.SHIFT,s=simpan,*,1
+L2.E1.JAM_SHIFT,s=simpan,*,8
+L2.E1.LINI,s=simpan,*,1
+L2.E1.KAP_JAM,s=simpan,*,300
+L2.E1.ORANG_PER_LINI,s=simpan,*,2
+L2.E1.BASIS_UPAH,s=simpan,*,BULANAN
+L2.E1.SHIFT,s=ambil dan kemas,*,1
+L2.E1.JAM_SHIFT,s=ambil dan kemas,*,8
+L2.E1.LINI,s=ambil dan kemas,*,3
+L2.E1.KAP_JAM,s=ambil dan kemas,*,90
+L2.E1.ORANG_PER_LINI,s=ambil dan kemas,*,3
+L2.E1.BASIS_UPAH,s=ambil dan kemas,*,JAM
+L2.E1.HENTI_PCT,s=ambil dan kemas,*,0.1
+L2.E1.SHIFT,s=muat dan kirim,*,1
+L2.E1.JAM_SHIFT,s=muat dan kirim,*,8
+L2.E1.LINI,s=muat dan kirim,*,2
+L2.E1.KAP_JAM,s=muat dan kirim,*,120
+L2.E1.ORANG_PER_LINI,s=muat dan kirim,*,4
+L2.E1.BASIS_UPAH,s=muat dan kirim,*,JAM
+L2.E1.HENTI_PCT,s=muat dan kirim,*,0.05
+L2.E1.SHIFT,s=retur,*,1
+L2.E1.JAM_SHIFT,s=retur,*,8
+L2.E1.LINI,s=retur,*,1
+L2.E1.KAP_JAM,s=retur,*,12
+L2.E1.ORANG_PER_LINI,s=retur,*,1
+L2.E1.BASIS_UPAH,s=retur,*,JAM
+L2.E1.BOBOT_MASUK,s=terima,*,1
+L2.E1.BOBOT_MASUK,s=simpan,*,1
+L2.E1.BOBOT_KELUAR,s=ambil dan kemas,*,1
+L2.E1.BOBOT_KELUAR,s=muat dan kirim,*,0.9
+L2.E1.BOBOT_RETUR,s=retur,*,1
+L2.E1.BOBOT_RETUR,s=simpan,*,0.5
+L2.E1.TARIF_BORONG,s=terima,*,250
+L2.E1.JAM_MESIN_UNIT,p=barang cepat laku|s=terima,*,0.006
+L2.E1.JAM_MESIN_UNIT,p=barang menengah|s=terima,*,0.008
+L2.E1.JAM_MESIN_UNIT,p=barang lambat|s=terima,*,0.009
+L2.E1.JAM_MESIN_UNIT,p=barang promo|s=terima,*,0.01
+L2.E1.JAM_MESIN_UNIT,p=barang cepat laku|s=simpan,*,0.003
+L2.E1.JAM_MESIN_UNIT,p=barang menengah|s=simpan,*,0.004
+L2.E1.JAM_MESIN_UNIT,p=barang lambat|s=simpan,*,0.005
+L2.E1.JAM_MESIN_UNIT,p=barang promo|s=simpan,*,0.006
+L2.E1.JAM_MESIN_UNIT,p=barang cepat laku|s=ambil dan kemas,*,0.009
+L2.E1.JAM_MESIN_UNIT,p=barang menengah|s=ambil dan kemas,*,0.012
+L2.E1.JAM_MESIN_UNIT,p=barang lambat|s=ambil dan kemas,*,0.016
+L2.E1.JAM_MESIN_UNIT,p=barang promo|s=ambil dan kemas,*,0.02
+L2.E1.JAM_MESIN_UNIT,p=barang cepat laku|s=muat dan kirim,*,0.006
+L2.E1.JAM_MESIN_UNIT,p=barang menengah|s=muat dan kirim,*,0.008
+L2.E1.JAM_MESIN_UNIT,p=barang lambat|s=muat dan kirim,*,0.011
+L2.E1.JAM_MESIN_UNIT,p=barang promo|s=muat dan kirim,*,0.012
+L2.E1.JAM_ORANG_UNIT,p=barang cepat laku|s=terima,*,0.01
+L2.E1.JAM_ORANG_UNIT,p=barang menengah|s=terima,*,0.014
+L2.E1.JAM_ORANG_UNIT,p=barang lambat|s=terima,*,0.02
+L2.E1.JAM_ORANG_UNIT,p=barang promo|s=terima,*,0.02
+L2.E1.JAM_ORANG_UNIT,p=barang cepat laku|s=simpan,*,0.004
+L2.E1.JAM_ORANG_UNIT,p=barang menengah|s=simpan,*,0.006
+L2.E1.JAM_ORANG_UNIT,p=barang lambat|s=simpan,*,0.008
+L2.E1.JAM_ORANG_UNIT,p=barang promo|s=simpan,*,0.008
+L2.E1.JAM_ORANG_UNIT,p=barang cepat laku|s=ambil dan kemas,*,0.025
+L2.E1.JAM_ORANG_UNIT,p=barang menengah|s=ambil dan kemas,*,0.035
+L2.E1.JAM_ORANG_UNIT,p=barang lambat|s=ambil dan kemas,*,0.045
+L2.E1.JAM_ORANG_UNIT,p=barang promo|s=ambil dan kemas,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=barang cepat laku|s=retur,*,0.12
+L2.E1.JAM_ORANG_UNIT,p=barang menengah|s=retur,*,0.18
+L2.E1.JAM_ORANG_UNIT,p=barang lambat|s=retur,*,0.25
+L2.E1.JAM_ORANG_UNIT,p=barang promo|s=retur,*,0.25
+L2.E1.HC_HARIAN,,*,18
+L2.E1.RUANG_UNIT,p=barang cepat laku,*,0.01
+L2.E1.RUANG_UNIT,p=barang menengah,*,0.02
+L2.E1.RUANG_UNIT,p=barang lambat,*,0.03
+L2.E1.RUANG_UNIT,p=barang promo,*,0.03
+L2.E1.KAP_RUANG,,*,1000
+L2.E1.KAP_NORMAL,,*,0.85
+L2.E1.ONGKOS_MASUK,p=barang cepat laku,*,300
+L2.E1.ONGKOS_MASUK,p=barang menengah,*,600
+L2.E1.ONGKOS_MASUK,p=barang lambat,*,1000
+L2.E1.ONGKOS_MASUK,p=barang promo,*,500
+L2.E1.PORSI_PRINSIPAL,p=barang cepat laku|r=prinsipal utama,*,1
+L2.E1.PORSI_PRINSIPAL,p=barang menengah|r=prinsipal utama,*,0.7
+L2.E1.PORSI_PRINSIPAL,p=barang menengah|r=prinsipal pendukung,*,0.3
+L2.E1.PORSI_PRINSIPAL,p=barang lambat|r=prinsipal pendukung,*,1
+L2.E1.PORSI_PRINSIPAL,p=barang promo|r=prinsipal utama,*,0.6
+L2.E1.PORSI_PRINSIPAL,p=barang promo|r=prinsipal pendukung,*,0.4
+L2.E1.PP_UNIT,p=barang menengah,2027-02,1000
+L2.E1.PORSI_DIBIAYAI,p=barang menengah,*,0.2
+L2.E1.PORSI_DIBIAYAI,p=barang lambat,*,0.3
+L2.E1.BUNGA_STOK_PCT,,*,0.11
+L2.E1.LUAS_PRODUK,p=barang cepat laku,*,400
+L2.E1.LUAS_PRODUK,p=barang menengah,*,300
+L2.E1.LUAS_PRODUK,p=barang lambat,*,200
+L2.E1.LUAS_PRODUK,p=barang promo,*,100
+L2.E1.UM_PRINSIPAL,r=prinsipal utama,2027-01,40000000
+L2.E1.UM_PRINSIPAL,r=prinsipal utama,2027-02,50000000
+L2.E1.UM_PRINSIPAL,r=prinsipal utama,2027-03,30000000
+L2.E1.PORSI_BERSAMA,,*,1
+L2.E1.POOL_LISTRIK_DASAR,,*,12000000
+L2.E1.POOL_AIR_DASAR,,*,3000000
+L2.E1.POOL_PEML_ALAT_DASAR,,*,5000000
+L2.E1.POOL_PEML_BANG_DASAR,,*,5000000
+L2.E1.POOL_KEAMANAN_DASAR,,*,7000000
+L2.E1.POOL_MUTU_DASAR,,*,3000000
+L2.E1.POOL_ASURANSI_STOK_DASAR,,*,3500000
+L2.E1.POOL_LISTRIK_TARIF,,*,8000
+L2.E1.POOL_AIR_TARIF,,*,1500
+L2.E1.POOL_PEML_ALAT_TARIF,,*,5000
+L2.E1.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E1.POOL_VAR_PCT,g=listrik,*,0.6
+L2.E1.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E1.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L3.OPS28.OUTLET_DIKUNJUNGI,c=toko tradisional,2027-01,6000
+L3.OPS28.OUTLET_DIKUNJUNGI,c=toko tradisional,2027-02,5800
+L3.OPS28.OUTLET_DIKUNJUNGI,c=toko tradisional,2027-03,4600
+L3.OPS28.OUTLET_BELANJA,c=toko tradisional,2027-01,3600
+L3.OPS28.OUTLET_BELANJA,c=toko tradisional,2027-02,3400
+L3.OPS28.OUTLET_BELANJA,c=toko tradisional,2027-03,2600
+L3.OPS28.OUTLET_DIKUNJUNGI,c=modern trade,2027-01,120
+L3.OPS28.OUTLET_DIKUNJUNGI,c=modern trade,2027-02,120
+L3.OPS28.OUTLET_DIKUNJUNGI,c=modern trade,2027-03,100
+L3.OPS28.OUTLET_BELANJA,c=modern trade,2027-01,110
+L3.OPS28.OUTLET_BELANJA,c=modern trade,2027-02,110
+L3.OPS28.OUTLET_BELANJA,c=modern trade,2027-03,90
+L3.OPS28.OUTLET_DIKUNJUNGI,c=grosir dan sub-distributor,2027-01,300
+L3.OPS28.OUTLET_DIKUNJUNGI,c=grosir dan sub-distributor,2027-02,290
+L3.OPS28.OUTLET_DIKUNJUNGI,c=grosir dan sub-distributor,2027-03,230
+L3.OPS28.OUTLET_BELANJA,c=grosir dan sub-distributor,2027-01,240
+L3.OPS28.OUTLET_BELANJA,c=grosir dan sub-distributor,2027-02,230
+L3.OPS28.OUTLET_BELANJA,c=grosir dan sub-distributor,2027-03,175
+L3.OPS28.KARTON_PER_CALL,p=barang cepat laku|c=toko tradisional,*,3
+L3.OPS28.KARTON_PER_CALL,p=barang menengah|c=toko tradisional,*,1.2
+L3.OPS28.KARTON_PER_CALL,p=barang lambat|c=toko tradisional,*,0.3
+L3.OPS28.KARTON_PER_CALL,p=barang promo|c=toko tradisional,*,0.1
+L3.OPS28.KARTON_PER_CALL,p=barang cepat laku|c=modern trade,*,70
+L3.OPS28.KARTON_PER_CALL,p=barang menengah|c=modern trade,*,40
+L3.OPS28.KARTON_PER_CALL,p=barang lambat|c=modern trade,*,10
+L3.OPS28.KARTON_PER_CALL,p=barang promo|c=modern trade,*,8
+L3.OPS28.KARTON_PER_CALL,p=barang cepat laku|c=grosir dan sub-distributor,*,30
+L3.OPS28.KARTON_PER_CALL,p=barang menengah|c=grosir dan sub-distributor,*,12
+L3.OPS28.KARTON_PER_CALL,p=barang lambat|c=grosir dan sub-distributor,*,2.5
+L3.OPS28.KARTON_PER_CALL,p=barang promo|c=grosir dan sub-distributor,*,1.5
+L3.OPS28.JUMLAH_SALESMAN,c=toko tradisional,*,6
+L3.OPS28.JUMLAH_SALESMAN,c=modern trade,*,2
+L3.OPS28.JUMLAH_SALESMAN,c=grosir dan sub-distributor,*,2
+L3.OPS28.PROMO_OUTLET,p=barang cepat laku|c=toko tradisional,*,0.01
+L3.OPS28.PROMO_OUTLET,p=barang menengah|c=grosir dan sub-distributor,*,0.015
+L3.OPS28.PROMO_OUTLET,p=barang promo|c=toko tradisional,*,0.05
+L3.OPS28.PROMO_OUTLET,p=barang promo|c=modern trade,*,0.05
+L3.OPS28.PROMO_OUTLET,p=barang promo|c=grosir dan sub-distributor,*,0.05
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang cepat laku|c=toko tradisional,*,0.02
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang cepat laku|c=modern trade,*,0.01
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang cepat laku|c=grosir dan sub-distributor,*,0.005
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang menengah|c=toko tradisional,*,0.02
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang menengah|c=modern trade,*,0.01
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang menengah|c=grosir dan sub-distributor,*,0.005
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang lambat|c=toko tradisional,*,0.02
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang lambat|c=modern trade,*,0.01
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang lambat|c=grosir dan sub-distributor,*,0.005
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang promo|c=toko tradisional,*,0.04
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang promo|c=modern trade,*,0.01
+L3.OPS28.TIDAK_TERKIRIM_PCT,p=barang promo|c=grosir dan sub-distributor,*,0.005
+L3.OPS28.HARGA_BELI_PRINSIPAL,p=barang cepat laku,2027-01,18500
+L3.OPS28.HARGA_BELI_PRINSIPAL,p=barang cepat laku,2027-02,18500
+L3.OPS28.HARGA_BELI_PRINSIPAL,p=barang cepat laku,2027-03,18900
+L3.OPS28.HARGA_BELI_PRINSIPAL,p=barang menengah,*,44500
+L3.OPS28.HARGA_BELI_PRINSIPAL,p=barang lambat,*,82000
+L3.OPS28.HARGA_BELI_PRINSIPAL,p=barang promo,2027-01,30000
+L3.OPS28.HARGA_BELI_PRINSIPAL,p=barang promo,2027-02,30500
+L3.OPS28.HARGA_BELI_PRINSIPAL,p=barang promo,2027-03,30500
+L3.OPS28.HAPUS_KADALUWARSA,p=barang lambat,*,0.005
+L3.OPS28.HAPUS_KADALUWARSA,p=barang promo,*,0.01
+L3.OPS28.LEAD_TIME_PRINSIPAL,p=barang cepat laku,*,7
+L3.OPS28.SIKLUS_PESAN_SKU,p=barang cepat laku,*,7
+L3.OPS28.HARI_PENGAMAN_DASAR,p=barang cepat laku,*,5
+L3.OPS28.HARI_STOK_TAMBAH,p=barang cepat laku,2027-01,0
+L3.OPS28.HARI_STOK_TAMBAH,p=barang cepat laku,2027-02,5
+L3.OPS28.HARI_STOK_TAMBAH,p=barang cepat laku,2027-03,0
+L3.OPS28.LEAD_TIME_PRINSIPAL,p=barang menengah,*,10
+L3.OPS28.SIKLUS_PESAN_SKU,p=barang menengah,*,7
+L3.OPS28.HARI_PENGAMAN_DASAR,p=barang menengah,*,5
+L3.OPS28.LEAD_TIME_PRINSIPAL,p=barang lambat,*,14
+L3.OPS28.SIKLUS_PESAN_SKU,p=barang lambat,*,14
+L3.OPS28.HARI_PENGAMAN_DASAR,p=barang lambat,*,7
+L3.OPS28.LEAD_TIME_PRINSIPAL,p=barang promo,*,10
+L3.OPS28.SIKLUS_PESAN_SKU,p=barang promo,*,14
+L3.OPS28.HARI_PENGAMAN_DASAR,p=barang promo,*,5
+L3.OPS28.HARI_STOK_TAMBAH,p=barang promo,2027-01,3
+L3.OPS28.HARI_STOK_TAMBAH,p=barang promo,2027-02,3
+L3.OPS28.HARI_STOK_TAMBAH,p=barang promo,2027-03,0
+L3.OPS28.RUSAK_TERIMA_PCT,p=barang cepat laku,*,0.005
+L3.OPS28.KURANG_TERIMA_PCT,p=barang cepat laku,*,0.003
+L3.OPS28.RUSAK_TERIMA_PCT,p=barang menengah,*,0.004
+L3.OPS28.KURANG_TERIMA_PCT,p=barang menengah,*,0.002
+L3.OPS28.RUSAK_TERIMA_PCT,p=barang lambat,*,0.006
+L3.OPS28.KURANG_TERIMA_PCT,p=barang lambat,*,0.002
+L3.OPS28.RUSAK_TERIMA_PCT,p=barang promo,*,0.004
+L3.OPS28.KURANG_TERIMA_PCT,p=barang promo,*,0.002
+L3.OPS28.PORSI_UMUR_LAMA,p=barang cepat laku,*,0.02
+L3.OPS28.SELISIH_OPNAME_PCT,p=barang cepat laku,*,0.002
+L3.OPS28.NRV_POTONGAN,p=barang cepat laku,*,0.3
+L3.OPS28.PORSI_UMUR_LAMA,p=barang menengah,*,0.05
+L3.OPS28.SELISIH_OPNAME_PCT,p=barang menengah,*,0.002
+L3.OPS28.NRV_POTONGAN,p=barang menengah,*,0.3
+L3.OPS28.PORSI_UMUR_LAMA,p=barang lambat,*,0.2
+L3.OPS28.SELISIH_OPNAME_PCT,p=barang lambat,*,0.003
+L3.OPS28.NRV_POTONGAN,p=barang lambat,*,0.4
+L3.OPS28.PORSI_UMUR_LAMA,p=barang promo,*,0.15
+L3.OPS28.SELISIH_OPNAME_PCT,p=barang promo,*,0.002
+L3.OPS28.NRV_POTONGAN,p=barang promo,*,0.5
+L3.OPS28.HARGA_DAFTAR,p=barang cepat laku|c=toko tradisional,2027-01,31000
+L3.OPS28.HARGA_DAFTAR,p=barang cepat laku|c=toko tradisional,2027-02,31000
+L3.OPS28.HARGA_DAFTAR,p=barang cepat laku|c=toko tradisional,2027-03,32000
+L3.OPS28.HARGA_DAFTAR,p=barang cepat laku|c=modern trade,*,30000
+L3.OPS28.HARGA_DAFTAR,p=barang cepat laku|c=grosir dan sub-distributor,*,29000
+L3.OPS28.HARGA_DAFTAR,p=barang menengah|c=toko tradisional,*,71500
+L3.OPS28.HARGA_DAFTAR,p=barang menengah|c=modern trade,*,69500
+L3.OPS28.HARGA_DAFTAR,p=barang menengah|c=grosir dan sub-distributor,*,67500
+L3.OPS28.HARGA_DAFTAR,p=barang lambat|c=toko tradisional,*,145000
+L3.OPS28.HARGA_DAFTAR,p=barang lambat|c=modern trade,*,139000
+L3.OPS28.HARGA_DAFTAR,p=barang lambat|c=grosir dan sub-distributor,*,134500
+L3.OPS28.HARGA_DAFTAR,p=barang promo|c=toko tradisional,*,48500
+L3.OPS28.HARGA_DAFTAR,p=barang promo|c=modern trade,*,47000
+L3.OPS28.HARGA_DAFTAR,p=barang promo|c=grosir dan sub-distributor,*,45500
+L3.OPS28.DISKON_PELANGGAN,p=barang cepat laku|c=toko tradisional,*,0.02
+L3.OPS28.DISKON_PELANGGAN,p=barang cepat laku|c=modern trade,*,0.06
+L3.OPS28.DISKON_PELANGGAN,p=barang cepat laku|c=grosir dan sub-distributor,*,0.07
+L3.OPS28.DISKON_PELANGGAN,p=barang menengah|c=toko tradisional,*,0.02
+L3.OPS28.DISKON_PELANGGAN,p=barang menengah|c=modern trade,*,0.06
+L3.OPS28.DISKON_PELANGGAN,p=barang menengah|c=grosir dan sub-distributor,*,0.07
+L3.OPS28.DISKON_PELANGGAN,p=barang lambat|c=toko tradisional,*,0.02
+L3.OPS28.DISKON_PELANGGAN,p=barang lambat|c=modern trade,*,0.06
+L3.OPS28.DISKON_PELANGGAN,p=barang lambat|c=grosir dan sub-distributor,*,0.07
+L3.OPS28.DISKON_PELANGGAN,p=barang promo|c=toko tradisional,*,0.02
+L3.OPS28.DISKON_PELANGGAN,p=barang promo|c=modern trade,*,0.06
+L3.OPS28.DISKON_PELANGGAN,p=barang promo|c=grosir dan sub-distributor,*,0.07
+L3.OPS28.BERAT_UNIT,p=barang cepat laku,*,5
+L3.OPS28.BERAT_UNIT,p=barang menengah,*,10
+L3.OPS28.BERAT_UNIT,p=barang lambat,*,15
+L3.OPS28.BERAT_UNIT,p=barang promo,*,8
+L3.OPS28.KAP_KG_ARMADA,c=toko tradisional,*,1500
+L3.OPS28.DROP_RUTE,c=toko tradisional,*,25
+L3.OPS28.PORSI_ARMADA_SENDIRI,c=toko tradisional,*,1
+L3.OPS28.KM_RUTE,c=toko tradisional,*,50
+L3.OPS28.BBM_KM,c=toko tradisional,*,0.1
+L3.OPS28.JAM_TRIP,c=toko tradisional,*,8
+L3.OPS28.TOL_PER_TRIP,c=toko tradisional,*,20000
+L3.OPS28.KAP_KG_ARMADA,c=modern trade,*,4000
+L3.OPS28.DROP_RUTE,c=modern trade,*,4
+L3.OPS28.PORSI_ARMADA_SENDIRI,c=modern trade,*,0.7
+L3.OPS28.KM_RUTE,c=modern trade,*,80
+L3.OPS28.BBM_KM,c=modern trade,*,0.2
+L3.OPS28.JAM_TRIP,c=modern trade,*,7
+L3.OPS28.TOL_PER_TRIP,c=modern trade,*,80000
+L3.OPS28.KAP_KG_ARMADA,c=grosir dan sub-distributor,*,5000
+L3.OPS28.DROP_RUTE,c=grosir dan sub-distributor,*,4
+L3.OPS28.PORSI_ARMADA_SENDIRI,c=grosir dan sub-distributor,*,0.5
+L3.OPS28.KM_RUTE,c=grosir dan sub-distributor,*,60
+L3.OPS28.BBM_KM,c=grosir dan sub-distributor,*,0.2
+L3.OPS28.JAM_TRIP,c=grosir dan sub-distributor,*,6
+L3.OPS28.TOL_PER_TRIP,c=grosir dan sub-distributor,*,50000
+L3.OPS28.RETUR_ALASAN_1,p=barang cepat laku|c=toko tradisional,*,0.005
+L3.OPS28.RETUR_ALASAN_1,p=barang cepat laku|c=grosir dan sub-distributor,*,0.003
+L3.OPS28.RETUR_ALASAN_1,p=barang menengah|c=toko tradisional,*,0.005
+L3.OPS28.RETUR_ALASAN_1,p=barang menengah|c=grosir dan sub-distributor,*,0.003
+L3.OPS28.RETUR_ALASAN_1,p=barang lambat|c=toko tradisional,*,0.005
+L3.OPS28.RETUR_ALASAN_1,p=barang lambat|c=grosir dan sub-distributor,*,0.003
+L3.OPS28.RETUR_ALASAN_1,p=barang promo|c=toko tradisional,*,0.005
+L3.OPS28.RETUR_ALASAN_1,p=barang promo|c=grosir dan sub-distributor,*,0.003
+L3.OPS28.RETUR_ALASAN_2,p=barang cepat laku|c=toko tradisional,*,0.01
+L3.OPS28.RETUR_ALASAN_2,p=barang cepat laku|c=modern trade,*,0.01
+L3.OPS28.RETUR_ALASAN_2,p=barang cepat laku|c=grosir dan sub-distributor,*,0.01
+L3.OPS28.RETUR_ALASAN_2,p=barang menengah|c=toko tradisional,*,0.008
+L3.OPS28.RETUR_ALASAN_2,p=barang menengah|c=modern trade,*,0.008
+L3.OPS28.RETUR_ALASAN_2,p=barang menengah|c=grosir dan sub-distributor,*,0.008
+L3.OPS28.RETUR_ALASAN_2,p=barang lambat|c=toko tradisional,*,0.006
+L3.OPS28.RETUR_ALASAN_2,p=barang lambat|c=modern trade,*,0.006
+L3.OPS28.RETUR_ALASAN_2,p=barang lambat|c=grosir dan sub-distributor,*,0.006
+L3.OPS28.RETUR_ALASAN_2,p=barang promo|c=toko tradisional,*,0.012
+L3.OPS28.RETUR_ALASAN_2,p=barang promo|c=modern trade,*,0.012
+L3.OPS28.RETUR_ALASAN_2,p=barang promo|c=grosir dan sub-distributor,*,0.012
+L3.OPS28.RETUR_ALASAN_3,p=barang cepat laku|c=modern trade,*,0.01
+L3.OPS28.RETUR_ALASAN_3,p=barang menengah|c=modern trade,*,0.008
+L3.OPS28.RETUR_ALASAN_3,p=barang lambat|c=modern trade,*,0.015
+L3.OPS28.RETUR_ALASAN_3,p=barang promo|c=modern trade,*,0.03
+L3.OPS28.LAYAK_JUAL_PCT,p=barang cepat laku,*,0.7
+L3.OPS28.KLAIM_RUSAK_DITERIMA,p=barang cepat laku,*,0.5
+L3.OPS28.LAYAK_JUAL_PCT,p=barang menengah,*,0.6
+L3.OPS28.KLAIM_RUSAK_DITERIMA,p=barang menengah,*,0.5
+L3.OPS28.LAYAK_JUAL_PCT,p=barang lambat,*,0.5
+L3.OPS28.KLAIM_RUSAK_DITERIMA,p=barang lambat,*,0.3
+L3.OPS28.LAYAK_JUAL_PCT,p=barang promo,*,0.4
+L3.OPS28.KLAIM_RUSAK_DITERIMA,p=barang promo,*,0.6
+L3.OPS28.CAPAI_TARGET,r=prinsipal utama,*,1.05
+L3.OPS28.TARIF_RABAT_TARGET,r=prinsipal utama,*,0.02
+L3.OPS28.KLAIM_DITOLAK_PCT,r=prinsipal utama,*,0.05
+L3.OPS28.HARI_TAGIH,r=prinsipal utama,*,45
+L3.OPS28.CAPAI_TARGET,r=prinsipal pendukung,*,0.9
+L3.OPS28.TARIF_RABAT_TARGET,r=prinsipal pendukung,*,0.015
+L3.OPS28.KLAIM_DITOLAK_PCT,r=prinsipal pendukung,*,0.1
+L3.OPS28.HARI_TAGIH,r=prinsipal pendukung,*,30
+L3.OPS28.INSENTIF_TARGET_UNIT,p=barang cepat laku,*,200
+L3.OPS28.INSENTIF_TARGET_UNIT,p=barang menengah,*,500
+L3.OPS28.INSENTIF_TARGET_UNIT,p=barang promo,*,1500

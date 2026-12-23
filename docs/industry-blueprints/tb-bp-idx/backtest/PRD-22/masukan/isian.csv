@@ -1,0 +1,397 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.004
+L1.1.INFLASI,,2027-03,0.004
+L1.1.NAIK_UPAH,,2027-01,0.06
+L2.E2.VOL_JUAL,p=komponen logam|c=OEM,2027-01,42000
+L2.E2.VOL_JUAL,p=komponen logam|c=OEM,2027-02,35000
+L2.E2.VOL_JUAL,p=komponen logam|c=OEM,2027-03,44800
+L2.E2.VOL_JUAL,p=komponen logam|c=aftermarket dan distributor,2027-01,12000
+L2.E2.VOL_JUAL,p=komponen logam|c=aftermarket dan distributor,2027-02,10000
+L2.E2.VOL_JUAL,p=komponen logam|c=aftermarket dan distributor,2027-03,12800
+L2.E2.VOL_JUAL,p=komponen logam|c=ekspor,2027-01,6000
+L2.E2.VOL_JUAL,p=komponen logam|c=ekspor,2027-02,5000
+L2.E2.VOL_JUAL,p=komponen logam|c=ekspor,2027-03,6400
+L2.E2.VOL_JUAL,p=ban baru|c=OEM,2027-01,1800
+L2.E2.VOL_JUAL,p=ban baru|c=OEM,2027-02,1560
+L2.E2.VOL_JUAL,p=ban baru|c=OEM,2027-03,2240
+L2.E2.VOL_JUAL,p=ban baru|c=aftermarket dan distributor,2027-01,1575
+L2.E2.VOL_JUAL,p=ban baru|c=aftermarket dan distributor,2027-02,1365
+L2.E2.VOL_JUAL,p=ban baru|c=aftermarket dan distributor,2027-03,1960
+L2.E2.VOL_JUAL,p=ban baru|c=ekspor,2027-01,675
+L2.E2.VOL_JUAL,p=ban baru|c=ekspor,2027-02,585
+L2.E2.VOL_JUAL,p=ban baru|c=ekspor,2027-03,840
+L2.E2.VOL_JUAL,p=ban baru|c=daring,2027-01,450
+L2.E2.VOL_JUAL,p=ban baru|c=daring,2027-02,390
+L2.E2.VOL_JUAL,p=ban baru|c=daring,2027-03,560
+L2.E2.VOL_JUAL,p=ban vulkanisir|c=aftermarket dan distributor,2027-01,1040
+L2.E2.VOL_JUAL,p=ban vulkanisir|c=aftermarket dan distributor,2027-02,920
+L2.E2.VOL_JUAL,p=ban vulkanisir|c=aftermarket dan distributor,2027-03,1520
+L2.E2.VOL_JUAL,p=ban vulkanisir|c=daring,2027-01,260
+L2.E2.VOL_JUAL,p=ban vulkanisir|c=daring,2027-02,230
+L2.E2.VOL_JUAL,p=ban vulkanisir|c=daring,2027-03,380
+L2.E2.KLAIM_PCT,p=komponen logam|c=OEM,*,0.005
+L2.E2.KLAIM_PCT,p=ban baru|c=OEM,*,0.005
+L3.PRD22.HARGA_KONVERSI,p=komponen logam,*,21000
+L3.PRD22.HARGA_KONVERSI,p=ban baru,*,260000
+L3.PRD22.HARGA_KONVERSI,p=ban vulkanisir,*,560000
+L3.PRD22.PASS_THROUGH,p=komponen logam,*,1
+L3.PRD22.PASS_THROUGH,p=ban baru,*,0.9
+L3.PRD22.PASS_THROUGH,p=ban vulkanisir,*,1
+L3.PRD22.DISKON_KANAL,c=OEM,*,0.02
+L3.PRD22.DISKON_KANAL,c=aftermarket dan distributor,*,0.07
+L3.PRD22.DISKON_KANAL,c=ekspor,*,0.01
+L3.PRD22.DISKON_KANAL,c=daring,*,0.1
+L3.PRD22.RETUR_KANAL,p=komponen logam|c=OEM,*,0.005
+L3.PRD22.RETUR_KANAL,p=komponen logam|c=aftermarket dan distributor,*,0.015
+L3.PRD22.RETUR_KANAL,p=komponen logam|c=ekspor,*,0.005
+L3.PRD22.RETUR_KANAL,p=komponen logam|c=daring,*,0.03
+L3.PRD22.RETUR_KANAL,p=ban baru|c=OEM,*,0.005
+L3.PRD22.RETUR_KANAL,p=ban baru|c=aftermarket dan distributor,*,0.015
+L3.PRD22.RETUR_KANAL,p=ban baru|c=ekspor,*,0.005
+L3.PRD22.RETUR_KANAL,p=ban baru|c=daring,*,0.03
+L3.PRD22.RETUR_KANAL,p=ban vulkanisir|c=OEM,*,0.005
+L3.PRD22.RETUR_KANAL,p=ban vulkanisir|c=aftermarket dan distributor,*,0.015
+L3.PRD22.RETUR_KANAL,p=ban vulkanisir|c=ekspor,*,0.005
+L3.PRD22.RETUR_KANAL,p=ban vulkanisir|c=daring,*,0.03
+L3.PRD22.AFAL_JUAL_PCT,p=komponen logam,*,0.8
+L3.PRD22.AFAL_JUAL_PCT,p=ban baru,*,0.3
+L3.PRD22.AFAL_JUAL_PCT,p=ban vulkanisir,*,0.2
+L3.PRD22.NRV_AFAL,p=komponen logam,*,3000
+L3.PRD22.NRV_AFAL,p=ban baru,*,25000
+L3.PRD22.NRV_AFAL,p=ban vulkanisir,*,40000
+L3.PRD22.BASIS_UPAH_L3,s=mixing compound,*,BULANAN
+L3.PRD22.LINI_L3,s=mixing compound,*,1
+L3.PRD22.SHIFT_L3,s=mixing compound,*,2
+L3.PRD22.JAM_SHIFT_L3,s=mixing compound,*,8
+L3.PRD22.KAP_JAM_L3,s=mixing compound,*,40
+L3.PRD22.HENTI_LAIN_PCT,s=mixing compound,*,0.05
+L3.PRD22.ORANG_LINI,s=mixing compound,*,3
+L3.PRD22.SETUP_JAM,s=mixing compound,*,0.5
+L3.PRD22.SETUP_KALI,s=mixing compound,*,20
+L3.PRD22.BASIS_UPAH_L3,s=komponen dan building,*,BULANAN
+L3.PRD22.LINI_L3,s=komponen dan building,*,4
+L3.PRD22.SHIFT_L3,s=komponen dan building,*,2
+L3.PRD22.JAM_SHIFT_L3,s=komponen dan building,*,8
+L3.PRD22.KAP_JAM_L3,s=komponen dan building,*,10
+L3.PRD22.HENTI_LAIN_PCT,s=komponen dan building,*,0.05
+L3.PRD22.ORANG_LINI,s=komponen dan building,*,2
+L3.PRD22.SETUP_JAM,s=komponen dan building,*,1
+L3.PRD22.SETUP_KALI,s=komponen dan building,*,16
+L3.PRD22.BASIS_UPAH_L3,s=curing,*,BULANAN
+L3.PRD22.LINI_L3,s=curing,*,13
+L3.PRD22.SHIFT_L3,s=curing,*,2
+L3.PRD22.JAM_SHIFT_L3,s=curing,*,8
+L3.PRD22.KAP_JAM_L3,s=curing,*,3
+L3.PRD22.HENTI_LAIN_PCT,s=curing,*,0.06
+L3.PRD22.ORANG_LINI,s=curing,*,1
+L3.PRD22.SETUP_JAM,s=curing,*,2
+L3.PRD22.SETUP_KALI,s=curing,*,40
+L3.PRD22.BASIS_UPAH_L3,s=stamping dan machining,*,JAM
+L3.PRD22.LINI_L3,s=stamping dan machining,*,6
+L3.PRD22.SHIFT_L3,s=stamping dan machining,*,2
+L3.PRD22.JAM_SHIFT_L3,s=stamping dan machining,*,8
+L3.PRD22.KAP_JAM_L3,s=stamping dan machining,*,50
+L3.PRD22.HENTI_LAIN_PCT,s=stamping dan machining,*,0.05
+L3.PRD22.ORANG_LINI,s=stamping dan machining,*,1
+L3.PRD22.SETUP_JAM,s=stamping dan machining,*,1.5
+L3.PRD22.SETUP_KALI,s=stamping dan machining,*,30
+L3.PRD22.BASIS_UPAH_L3,s=pelapisan,*,BULANAN
+L3.PRD22.LINI_L3,s=pelapisan,*,2
+L3.PRD22.SHIFT_L3,s=pelapisan,*,2
+L3.PRD22.JAM_SHIFT_L3,s=pelapisan,*,8
+L3.PRD22.KAP_JAM_L3,s=pelapisan,*,220
+L3.PRD22.HENTI_LAIN_PCT,s=pelapisan,*,0.05
+L3.PRD22.ORANG_LINI,s=pelapisan,*,3
+L3.PRD22.SETUP_JAM,s=pelapisan,*,2
+L3.PRD22.SETUP_KALI,s=pelapisan,*,6
+L3.PRD22.BASIS_UPAH_L3,s=inspeksi dan kemas,*,BORONG
+L3.PRD22.LINI_L3,s=inspeksi dan kemas,*,3
+L3.PRD22.SHIFT_L3,s=inspeksi dan kemas,*,2
+L3.PRD22.JAM_SHIFT_L3,s=inspeksi dan kemas,*,8
+L3.PRD22.KAP_JAM_L3,s=inspeksi dan kemas,*,120
+L3.PRD22.HENTI_LAIN_PCT,s=inspeksi dan kemas,*,0.03
+L3.PRD22.ORANG_LINI,s=inspeksi dan kemas,*,4
+L2.E2.SHIFT_CADANGAN,s=curing,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=curing,*,60000000
+L2.E2.HC_HARIAN,,*,20
+L3.PRD22.UTIL_NORMAL,,*,0.85
+L2.E2.TIDAK_LEWAT,p=komponen logam|s=mixing compound,*,YA
+L2.E2.TIDAK_LEWAT,p=komponen logam|s=komponen dan building,*,YA
+L2.E2.TIDAK_LEWAT,p=komponen logam|s=curing,*,YA
+L2.E2.TIDAK_LEWAT,p=ban baru|s=stamping dan machining,*,YA
+L2.E2.TIDAK_LEWAT,p=ban baru|s=pelapisan,*,YA
+L2.E2.TIDAK_LEWAT,p=ban vulkanisir|s=stamping dan machining,*,YA
+L2.E2.TIDAK_LEWAT,p=ban vulkanisir|s=pelapisan,*,YA
+L3.PRD22.JAM_MESIN_STD,p=komponen logam|s=stamping dan machining,*,0.025
+L3.PRD22.JAM_MESIN_STD,p=komponen logam|s=pelapisan,*,0.005
+L3.PRD22.JAM_MESIN_STD,p=komponen logam|s=inspeksi dan kemas,*,0.002
+L3.PRD22.JAM_MESIN_STD,p=ban baru|s=mixing compound,*,0.03
+L3.PRD22.JAM_MESIN_STD,p=ban baru|s=komponen dan building,*,0.12
+L3.PRD22.JAM_MESIN_STD,p=ban baru|s=curing,*,0.4
+L3.PRD22.JAM_MESIN_STD,p=ban baru|s=inspeksi dan kemas,*,0.02
+L3.PRD22.JAM_MESIN_STD,p=ban vulkanisir|s=mixing compound,*,0.04
+L3.PRD22.JAM_MESIN_STD,p=ban vulkanisir|s=komponen dan building,*,0.25
+L3.PRD22.JAM_MESIN_STD,p=ban vulkanisir|s=curing,*,1.5
+L3.PRD22.JAM_MESIN_STD,p=ban vulkanisir|s=inspeksi dan kemas,*,0.03
+L3.PRD22.JAM_ORANG_STD,p=komponen logam|s=stamping dan machining,*,0.03
+L3.PRD22.JAM_ORANG_STD,p=komponen logam|s=pelapisan,*,0.01
+L3.PRD22.JAM_ORANG_STD,p=komponen logam|s=inspeksi dan kemas,*,0.004
+L3.PRD22.JAM_ORANG_STD,p=ban baru|s=mixing compound,*,0.06
+L3.PRD22.JAM_ORANG_STD,p=ban baru|s=komponen dan building,*,0.2
+L3.PRD22.JAM_ORANG_STD,p=ban baru|s=curing,*,0.1
+L3.PRD22.JAM_ORANG_STD,p=ban baru|s=inspeksi dan kemas,*,0.03
+L3.PRD22.JAM_ORANG_STD,p=ban vulkanisir|s=mixing compound,*,0.08
+L3.PRD22.JAM_ORANG_STD,p=ban vulkanisir|s=komponen dan building,*,0.5
+L3.PRD22.JAM_ORANG_STD,p=ban vulkanisir|s=curing,*,0.3
+L3.PRD22.JAM_ORANG_STD,p=ban vulkanisir|s=inspeksi dan kemas,*,0.05
+L3.PRD22.REJECT_STASIUN,p=komponen logam|s=stamping dan machining,*,0.02
+L3.PRD22.REJECT_STASIUN,p=komponen logam|s=pelapisan,*,0.01
+L3.PRD22.REJECT_STASIUN,p=komponen logam|s=inspeksi dan kemas,*,0.005
+L3.PRD22.REJECT_STASIUN,p=ban baru|s=mixing compound,*,0.005
+L3.PRD22.REJECT_STASIUN,p=ban baru|s=komponen dan building,*,0.01
+L3.PRD22.REJECT_STASIUN,p=ban baru|s=curing,*,0.015
+L3.PRD22.REJECT_STASIUN,p=ban baru|s=inspeksi dan kemas,*,0.01
+L3.PRD22.REJECT_STASIUN,p=ban vulkanisir|s=komponen dan building,*,0.02
+L3.PRD22.REJECT_STASIUN,p=ban vulkanisir|s=curing,*,0.02
+L3.PRD22.REJECT_STASIUN,p=ban vulkanisir|s=inspeksi dan kemas,*,0.015
+L3.PRD22.REWORK_L3,p=komponen logam,*,0.05
+L3.PRD22.REWORK_L3,p=ban baru,*,0.1
+L3.PRD22.REWORK_L3,p=ban vulkanisir,*,0.05
+L3.PRD22.TARIF_BORONG_L3,s=inspeksi dan kemas,*,450
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L3.PRD22.KOEFISIEN_BOM,p=komponen logam|m=baja coil,*,0.9
+L3.PRD22.KOEFISIEN_BOM,p=ban baru|m=karet dan polimer,*,5.5
+L3.PRD22.KOEFISIEN_BOM,p=ban baru|m=bahan kimia karet,*,1.2
+L3.PRD22.KOEFISIEN_BOM,p=ban baru|m=kain ban dan bead,*,1.6
+L3.PRD22.KOEFISIEN_BOM,p=ban vulkanisir|m=karet dan polimer,*,9
+L3.PRD22.KOEFISIEN_BOM,p=ban vulkanisir|m=bahan kimia karet,*,1.5
+L3.PRD22.PELAPIS_PCS,p=komponen logam,*,0.015
+L3.PRD22.SUBKON_PCS,p=komponen logam,*,1
+L3.PRD22.KEMASAN_PCS,p=komponen logam,*,0.04
+L3.PRD22.KEMASAN_PCS,p=ban baru,*,1
+L3.PRD22.KEMASAN_PCS,p=ban vulkanisir,*,1
+L3.PRD22.SELISIH_PAKAI_STD,m=baja coil,*,0.02
+L3.PRD22.SELISIH_PAKAI_STD,m=karet dan polimer,*,0.015
+L3.PRD22.SELISIH_PAKAI_STD,m=bahan kimia karet,*,0.02
+L3.PRD22.SELISIH_PAKAI_STD,m=kain ban dan bead,*,0.01
+L3.PRD22.SELISIH_PAKAI_STD,m=cat dan pelapis,*,0.03
+L3.PRD22.SELISIH_PAKAI_STD,m=kemasan,*,0.01
+L3.PRD22.KELOMPOK_BAHAN,m=baja coil,*,BOM
+L2.E2.BASIS_PAKAI,m=baja coil,*,MASUK
+L3.PRD22.KELOMPOK_BAHAN,m=karet dan polimer,*,BOM
+L2.E2.BASIS_PAKAI,m=karet dan polimer,*,MASUK
+L3.PRD22.KELOMPOK_BAHAN,m=bahan kimia karet,*,BOM
+L2.E2.BASIS_PAKAI,m=bahan kimia karet,*,MASUK
+L3.PRD22.KELOMPOK_BAHAN,m=kain ban dan bead,*,BOM
+L2.E2.BASIS_PAKAI,m=kain ban dan bead,*,MASUK
+L3.PRD22.KELOMPOK_BAHAN,m=cat dan pelapis,*,LAIN
+L2.E2.BASIS_PAKAI,m=cat dan pelapis,*,PROSES
+L3.PRD22.KELOMPOK_BAHAN,m=jasa subkon,*,LAIN
+L2.E2.BASIS_PAKAI,m=jasa subkon,*,BAGUS
+L3.PRD22.KELOMPOK_BAHAN,m=kemasan,*,LAIN
+L2.E2.BASIS_PAKAI,m=kemasan,*,BAGUS
+L2.E2.STASIUN_PROSES,s=pelapisan,*,YA
+L3.PRD22.HARGA_PO,m=baja coil,2027-01,14000
+L3.PRD22.HARGA_PO,m=baja coil,2027-02,14000
+L3.PRD22.HARGA_PO,m=baja coil,2027-03,14500
+L3.PRD22.ONGKOS_ANGKUT,m=baja coil,*,150
+L3.PRD22.POTONGAN_LOT,m=baja coil,*,0.005
+L3.PRD22.SUSUT_TERIMA,m=baja coil,*,0.003
+L3.PRD22.HARI_STOK,m=baja coil,*,20
+L3.PRD22.HARGA_PO,m=karet dan polimer,2027-01,32000
+L3.PRD22.HARGA_PO,m=karet dan polimer,2027-02,34000
+L3.PRD22.HARGA_PO,m=karet dan polimer,2027-03,33000
+L3.PRD22.ONGKOS_ANGKUT,m=karet dan polimer,*,400
+L3.PRD22.POTONGAN_LOT,m=karet dan polimer,*,0.01
+L3.PRD22.SUSUT_TERIMA,m=karet dan polimer,*,0.002
+L3.PRD22.HARI_STOK,m=karet dan polimer,*,25
+L3.PRD22.HARGA_PO,m=bahan kimia karet,*,40000
+L3.PRD22.ONGKOS_ANGKUT,m=bahan kimia karet,*,500
+L3.PRD22.SUSUT_TERIMA,m=bahan kimia karet,*,0.005
+L3.PRD22.HARI_STOK,m=bahan kimia karet,*,30
+L3.PRD22.HARGA_PO,m=kain ban dan bead,*,55000
+L3.PRD22.ONGKOS_ANGKUT,m=kain ban dan bead,*,600
+L3.PRD22.POTONGAN_LOT,m=kain ban dan bead,*,0.005
+L3.PRD22.HARI_STOK,m=kain ban dan bead,*,30
+L3.PRD22.HARGA_PO,m=cat dan pelapis,*,85000
+L3.PRD22.ONGKOS_ANGKUT,m=cat dan pelapis,*,1000
+L3.PRD22.SUSUT_TERIMA,m=cat dan pelapis,*,0.01
+L3.PRD22.HARI_STOK,m=cat dan pelapis,*,30
+L3.PRD22.HARGA_PO,m=jasa subkon,*,2500
+L3.PRD22.ONGKOS_ANGKUT,m=jasa subkon,*,100
+L3.PRD22.POTONGAN_LOT,m=jasa subkon,*,0.01
+L3.PRD22.HARGA_PO,m=kemasan,*,5000
+L3.PRD22.ONGKOS_ANGKUT,m=kemasan,*,50
+L3.PRD22.SUSUT_TERIMA,m=kemasan,*,0.005
+L3.PRD22.HARI_STOK,m=kemasan,*,20
+L3.PRD22.ENERGI_STD,p=ban baru|s=mixing compound|j=listrik,*,6
+L3.PRD22.ENERGI_STD,p=ban vulkanisir|s=mixing compound|j=listrik,*,8
+L3.PRD22.ENERGI_STD,p=ban baru|s=komponen dan building|j=listrik,*,1.5
+L3.PRD22.ENERGI_STD,p=ban vulkanisir|s=komponen dan building|j=listrik,*,3
+L3.PRD22.ENERGI_STD,p=ban baru|s=curing|j=uap,*,0.05
+L3.PRD22.ENERGI_STD,p=ban vulkanisir|s=curing|j=uap,*,0.15
+L3.PRD22.ENERGI_STD,p=ban baru|s=curing|j=listrik,*,2
+L3.PRD22.ENERGI_STD,p=ban vulkanisir|s=curing|j=listrik,*,6
+L3.PRD22.ENERGI_STD,p=komponen logam|s=stamping dan machining|j=listrik,*,0.6
+L3.PRD22.ENERGI_STD,p=komponen logam|s=pelapisan|j=gas,*,0.05
+L3.PRD22.ENERGI_STD,p=komponen logam|s=pelapisan|j=listrik,*,0.3
+L3.PRD22.ENERGI_STD,p=komponen logam|s=inspeksi dan kemas|j=listrik,*,0.02
+L3.PRD22.ENERGI_STD,p=ban baru|s=inspeksi dan kemas|j=listrik,*,0.2
+L3.PRD22.ENERGI_STD,p=ban vulkanisir|s=inspeksi dan kemas|j=listrik,*,0.3
+L3.PRD22.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD22.HARGA_ENERGI_L3,j=uap,*,350000
+L3.PRD22.HARGA_ENERGI_L3,j=gas,*,7000
+L3.PRD22.HARI_FG,p=komponen logam,*,10
+L3.PRD22.HARI_FG,p=ban baru,*,10
+L3.PRD22.HARI_FG,p=ban vulkanisir,*,7
+L3.PRD22.HARI_BDP,p=komponen logam,*,2
+L3.PRD22.HARI_BDP,p=ban baru,*,1
+L3.PRD22.HARI_BDP,p=ban vulkanisir,*,3
+L2.E2.LUAS_PRODUK,p=komponen logam,*,300
+L2.E2.LUAS_PRODUK,p=ban baru,*,900
+L2.E2.LUAS_PRODUK,p=ban vulkanisir,*,400
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,60000000
+L2.E2.POOL_AIR_DASAR,,*,15000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,40000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,12000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,10000000
+L2.E2.POOL_MUTU_DASAR,,*,20000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,10000000
+L2.E2.POOL_LISTRIK_TARIF,,*,20000
+L2.E2.POOL_AIR_TARIF,,*,4000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,12000
+L3.PRD22.POOL_VAR_L3,g=listrik pabrik,*,0.5
+L3.PRD22.POOL_VAR_L3,g=air dan utilitas,*,0.4
+L3.PRD22.POOL_VAR_L3,g=pemeliharaan mesin,*,0.3
+L1.9.HC_DASAR,k=LANGSUNG,*,95
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4400000
+L1.9.TUNJANGAN,k=LANGSUNG,*,450000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,30
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,350000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,12
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1200000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,14
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.9.TUNJANGAN,k=UMUM,*,2200000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,12000000
+L1.9.BAYAR_PESANGON,,2027-02,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,15000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,25000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,3000000
+L1.8.KIRIM_UNIT,c=OEM,*,150
+L1.8.KIRIM_UNIT,c=aftermarket dan distributor,*,1200
+L1.8.KIRIM_UNIT,c=ekspor,*,2500
+L1.8.KIRIM_UNIT,c=daring,*,9000
+L1.8.KOMISI_PCT,c=aftermarket dan distributor,*,0.015
+L1.8.KOMISI_PCT,c=daring,*,0.05
+L1.8.PROMOSI_DASAR,,*,35000000
+L1.8.LISTING,c=daring,*,5000000
+L1.14.DSO,c=OEM,*,60
+L1.13.PORSI_KENA_PPN,c=OEM,*,1
+L1.14.CKPN_PCT,c=OEM,*,0.005
+L1.14.DSO,c=aftermarket dan distributor,*,45
+L1.13.PORSI_KENA_PPN,c=aftermarket dan distributor,*,1
+L1.14.CKPN_PCT,c=aftermarket dan distributor,*,0.02
+L1.14.DSO,c=ekspor,*,45
+L1.13.PORSI_KENA_PPN,c=ekspor,*,0
+L1.14.CKPN_PCT,c=ekspor,*,0.01
+L1.14.DSO,c=daring,*,7
+L1.13.PORSI_KENA_PPN,c=daring,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,25000000
+L1.15.PDPT_BUNGA,,2027-01,800000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,25000000
+L1.15.PDPT_BUNGA,,2027-02,800000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,25000000
+L1.15.PDPT_BUNGA,,2027-03,800000
+L1.15.LAIN_LAIN,,2027-02,2500000
+L1.13.DIVIDEN,,2027-03,600000000
+L1.11.TUJUAN,a=mesin mixing building dan press,*,PABRIK
+L1.11.UMUR,a=mesin mixing building dan press,*,120
+L1.11.TGL,a=mesin mixing building dan press,*,2021-01
+L1.11.HARGA_AWAL,a=mesin mixing building dan press,*,6000000000
+L1.11.AKUM_AWAL,a=mesin mixing building dan press,*,3600000000
+L1.11.TUJUAN,a=mesin stamping dan cetakan ban,*,PABRIK
+L1.11.UMUR,a=mesin stamping dan cetakan ban,*,60
+L1.11.TGL,a=mesin stamping dan cetakan ban,*,2024-01
+L1.11.HARGA_AWAL,a=mesin stamping dan cetakan ban,*,2400000000
+L1.11.AKUM_AWAL,a=mesin stamping dan cetakan ban,*,1440000000
+L1.11.TUJUAN,a=press curing baru,*,PABRIK
+L1.11.UMUR,a=press curing baru,*,96
+L1.11.NILAI_SISA,a=press curing baru,*,80000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,96000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,480000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,192000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,72000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,36000000
+L1.11.CAPEX,a=press curing baru,2027-01,700000000
+L1.11.CAPEX,a=press curing baru,2027-02,300000000
+L1.11.BULAN_SIAP,a=press curing baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,300000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi,*,2027-02
+L1.12.MASA_SEWA,l=gudang barang jadi,*,24
+L1.12.DISKONTO,l=gudang barang jadi,*,0.12
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-02,20000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-03,20000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.14
+L1.12.CAIR,f=kredit investasi,2027-01,600000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,50000000
+L1.12.PLAFON,f=rekening koran,*,3000000000
+L1.12.KAS_MIN,,*,800000000

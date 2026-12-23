@@ -1,0 +1,157 @@
+id,indeks,nilai
+L1.15.KAS,,4000000000
+L1.14.PIUTANG,c=pemilik swasta,0
+L1.14.CKPN_SALDO,c=pemilik swasta,0
+L1.14.UM_PELANGGAN,c=pemilik swasta,0
+L1.14.PIUTANG,c=pemilik pemerintah,2000000000
+L1.14.CKPN_SALDO,c=pemilik pemerintah,0
+L1.14.UM_PELANGGAN,c=pemilik pemerintah,0
+L1.14.PIUTANG,c=pengembang properti,2400000000
+L1.14.CKPN_SALDO,c=pengembang properti,48000000
+L1.14.UM_PELANGGAN,c=pengembang properti,0
+L1.14.PIUTANG,c=kontraktor utama pemberi subkon,0
+L1.14.CKPN_SALDO,c=kontraktor utama pemberi subkon,0
+L1.14.UM_PELANGGAN,c=kontraktor utama pemberi subkon,0
+L2.E7.VO_SAH_KUM,r=gedung dan perumahan,300000000
+L2.E7.BUKU_PESANAN,r=gedung dan perumahan,19237352273
+L2.E7.EV_KUM,r=gedung dan perumahan,16500000000
+L2.E7.BIAYA_KUM,r=gedung dan perumahan,19000000000
+L2.E7.PDPT_KUM,r=gedung dan perumahan,18530000000
+L2.E7.TERMIN_KUM,r=gedung dan perumahan,17760000000
+L2.E7.UM_SALDO,r=gedung dan perumahan,150000000
+L2.E7.RETENSI_SALDO,r=gedung dan perumahan,888000000
+L2.E7.NETO_KONTRAK,r=gedung dan perumahan,770000000
+L2.E7.ASET_KONTRAK,r=gedung dan perumahan,770000000
+L2.E7.LIAB_KONTRAK,r=gedung dan perumahan,0
+L2.E7.PROVISI_PEML,r=gedung dan perumahan,180000000
+L2.E7.RUGI_KONTRAK_SALDO,r=gedung dan perumahan,488000000
+L2.E7.VO_SAH_KUM,r=sipil jalan dan jembatan,0
+L2.E7.BUKU_PESANAN,r=sipil jalan dan jembatan,1578000000
+L2.E7.EV_KUM,r=sipil jalan dan jembatan,29300000000
+L2.E7.BIAYA_KUM,r=sipil jalan dan jembatan,28100000000
+L2.E7.PDPT_KUM,r=sipil jalan dan jembatan,32922000000
+L2.E7.TERMIN_KUM,r=sipil jalan dan jembatan,31050000000
+L2.E7.UM_SALDO,r=sipil jalan dan jembatan,0
+L2.E7.RETENSI_SALDO,r=sipil jalan dan jembatan,1552500000
+L2.E7.NETO_KONTRAK,r=sipil jalan dan jembatan,1872000000
+L2.E7.ASET_KONTRAK,r=sipil jalan dan jembatan,1872000000
+L2.E7.LIAB_KONTRAK,r=sipil jalan dan jembatan,0
+L2.E7.PROVISI_PEML,r=sipil jalan dan jembatan,450000000
+L2.E7.RUGI_KONTRAK_SALDO,r=sipil jalan dan jembatan,0
+L2.E7.VO_SAH_KUM,r=MEP dan interior,0
+L2.E7.BUKU_PESANAN,r=MEP dan interior,0
+L2.E7.EV_KUM,r=MEP dan interior,0
+L2.E7.BIAYA_KUM,r=MEP dan interior,0
+L2.E7.PDPT_KUM,r=MEP dan interior,0
+L2.E7.TERMIN_KUM,r=MEP dan interior,0
+L2.E7.UM_SALDO,r=MEP dan interior,0
+L2.E7.RETENSI_SALDO,r=MEP dan interior,0
+L2.E7.NETO_KONTRAK,r=MEP dan interior,0
+L2.E7.ASET_KONTRAK,r=MEP dan interior,0
+L2.E7.LIAB_KONTRAK,r=MEP dan interior,0
+L2.E7.PROVISI_PEML,r=MEP dan interior,0
+L2.E7.RUGI_KONTRAK_SALDO,r=MEP dan interior,0
+L2.E7.VO_SAH_KUM,r=design and build,0
+L2.E7.BUKU_PESANAN,r=design and build,0
+L2.E7.EV_KUM,r=design and build,0
+L2.E7.BIAYA_KUM,r=design and build,0
+L2.E7.PDPT_KUM,r=design and build,0
+L2.E7.TERMIN_KUM,r=design and build,0
+L2.E7.UM_SALDO,r=design and build,0
+L2.E7.RETENSI_SALDO,r=design and build,0
+L2.E7.NETO_KONTRAK,r=design and build,0
+L2.E7.ASET_KONTRAK,r=design and build,0
+L2.E7.LIAB_KONTRAK,r=design and build,0
+L2.E7.PROVISI_PEML,r=design and build,0
+L2.E7.RUGI_KONTRAK_SALDO,r=design and build,0
+L2.E7.KURVA_S_KUM,r=gedung dan perumahan|i=persiapan dan tanah,0.9
+L2.E7.KURVA_S_KUM,r=gedung dan perumahan|i=pondasi dan struktur,0.6
+L2.E7.KURVA_S_KUM,r=gedung dan perumahan|i=arsitektur dan finishing,0.45
+L2.E7.KURVA_S_KUM,r=gedung dan perumahan|i=mekanikal dan elektrikal,0.4
+L2.E7.KURVA_S_KUM,r=gedung dan perumahan|i=pekerjaan luar dan sipil,0.2
+L2.E7.KURVA_S_KUM,r=sipil jalan dan jembatan|i=persiapan dan tanah,0.975
+L2.E7.KURVA_S_KUM,r=sipil jalan dan jembatan|i=pondasi dan struktur,0.96
+L2.E7.KURVA_S_KUM,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,0.9
+L2.E7.KURVA_S_KUM,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,0.95
+L2.E7.VOL_VO_KUM,r=gedung dan perumahan|i=pondasi dan struktur,60
+L2.E7.STOK_UNIT,m=semen dan beton siap pakai,120
+L2.E7.SALDO_MATERIAL,m=semen dan beton siap pakai,129600000
+L2.E7.CAD_USANG_BAHAN,m=semen dan beton siap pakai,0
+L2.E7.STOK_UNIT,m=baja tulangan,20000
+L2.E7.SALDO_MATERIAL,m=baja tulangan,276000000
+L2.E7.CAD_USANG_BAHAN,m=baja tulangan,0
+L2.E7.STOK_UNIT,m=kayu dan bekisting,800
+L2.E7.SALDO_MATERIAL,m=kayu dan bekisting,136000000
+L2.E7.CAD_USANG_BAHAN,m=kayu dan bekisting,4000000
+L2.E7.STOK_UNIT,m=bata dan blok,1500
+L2.E7.SALDO_MATERIAL,m=bata dan blok,138000000
+L2.E7.CAD_USANG_BAHAN,m=bata dan blok,0
+L2.E7.STOK_UNIT,m=keramik dan lapisan akhir,600
+L2.E7.SALDO_MATERIAL,m=keramik dan lapisan akhir,90000000
+L2.E7.CAD_USANG_BAHAN,m=keramik dan lapisan akhir,0
+L2.E7.STOK_UNIT,m=kabel dan pipa,3000
+L2.E7.SALDO_MATERIAL,m=kabel dan pipa,132000000
+L2.E7.CAD_USANG_BAHAN,m=kabel dan pipa,0
+L2.E7.STOK_UNIT,m=aspal dan agregat,400
+L2.E7.SALDO_MATERIAL,m=aspal dan agregat,352000000
+L2.E7.CAD_USANG_BAHAN,m=aspal dan agregat,0
+L2.E7.STOK_UNIT,m=cat dan pelapis,500
+L2.E7.SALDO_MATERIAL,m=cat dan pelapis,29000000
+L2.E7.CAD_USANG_BAHAN,m=cat dan pelapis,300000
+L2.E7.SALDO_PENGEMBANGAN,,0
+L3.OPS46.BUKU_PESANAN_TOTAL,,20815352273
+L1.11.HARGA,a=alat berat lama,9600000000
+L1.11.AKUM,a=alat berat lama,4200000000
+L1.11.ADP,a=alat berat lama,0
+L1.11.HARGA,a=perancah baja,1800000000
+L1.11.AKUM,a=perancah baja,900000000
+L1.11.ADP,a=perancah baja,0
+L1.11.HARGA,a=alat angkat baru,0
+L1.11.AKUM,a=alat angkat baru,0
+L1.11.ADP,a=alat angkat baru,0
+L1.11.HARGA,a=kendaraan operasional lapangan,330000000
+L1.11.AKUM,a=kendaraan operasional lapangan,300000000
+L1.11.ADP,a=kendaraan operasional lapangan,0
+L1.11.HARGA,a=kendaraan pemasaran,240000000
+L1.11.AKUM,a=kendaraan pemasaran,96000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=peralatan kantor,36000000
+L1.11.AKUM,a=peralatan kantor,18000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,6000000000
+L1.12.PINJAMAN,f=rekening koran,1000000000
+L1.12.ROU,l=gudang dan base camp,0
+L1.12.LIAB_SEWA,l=gudang dan base camp,0
+L1.12.PREPAID_SALDO,,9000000
+L1.12.AKRUAL,,120000000
+L1.12.PROVISI,,30000000
+L1.14.UTANG_BAHAN,,1200000000
+L1.14.UTANG_LAIN,,300000000
+L1.14.UM_PEMASOK,,90000000
+L1.9.UTANG_GAJI,k=LANGSUNG,40000000
+L1.9.UTANG_BPJS,k=LANGSUNG,11000000
+L1.9.UTANG_THR,k=LANGSUNG,189000000
+L1.9.UTANG_BONUS,k=LANGSUNG,105000000
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,21000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,5000000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,104400000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,58000000
+L1.9.UTANG_GAJI,k=STAF_PABRIK,48000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,11000000
+L1.9.UTANG_THR,k=STAF_PABRIK,121500000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,135000000
+L1.9.UTANG_GAJI,k=JUAL,8000000
+L1.9.UTANG_BPJS,k=JUAL,2000000
+L1.9.UTANG_THR,k=JUAL,36000000
+L1.9.UTANG_BONUS,k=JUAL,40000000
+L1.9.UTANG_GAJI,k=UMUM,33000000
+L1.9.UTANG_BPJS,k=UMUM,8000000
+L1.9.UTANG_THR,k=UMUM,90000000
+L1.9.UTANG_BONUS,k=UMUM,100000000
+L1.9.LIAB_IMBALAN,,600000000
+L1.13.SALDO_PPN,,150000000
+L1.13.UTANG_PPH,,60000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,15000000
+L1.13.MODAL,,6000000000
+L1.13.SALDO_LABA,,3424900000
+L1.13.AKUM_OCI,,0

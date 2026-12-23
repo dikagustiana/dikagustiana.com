@@ -1,0 +1,667 @@
+id,indeks,periode,nilai
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=distributor dan toko cat,2027-01,901692000.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=kontraktor dan proyek,2027-01,329033700.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=pabrik pengguna,2027-01,0.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=ritel modern,2027-01,251475840.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=daring,2027-01,183818880.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=distributor dan toko cat,2027-01,468879840.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=kontraktor dan proyek,2027-01,196612000.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=pabrik pengguna,2027-01,0.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=ritel modern,2027-01,78478400.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=daring,2027-01,42672240.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=distributor dan toko cat,2027-01,0.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=kontraktor dan proyek,2027-01,195099600.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=pabrik pengguna,2027-01,452278288.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=ritel modern,2027-01,0.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=daring,2027-01,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=distributor dan toko cat,2027-01,188717760.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=kontraktor dan proyek,2027-01,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=pabrik pengguna,2027-01,286079640.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=ritel modern,2027-01,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=daring,2027-01,0.000000
+L2.E2.PDPT_GRADE2,p=cat dekoratif air,2027-01,2371140.572799
+L2.E2.VOL_PROD,p=cat dekoratif air,2027-01,31926.451613
+L2.E2.STOK_JADI_UNIT,p=cat dekoratif air,2027-01,25806.451613
+L2.E2.PDPT_GRADE2,p=cat dekoratif solvent,2027-01,1200514.543168
+L2.E2.VOL_PROD,p=cat dekoratif solvent,2027-01,11852.822581
+L2.E2.STOK_JADI_UNIT,p=cat dekoratif solvent,2027-01,11290.322581
+L2.E2.PDPT_GRADE2,p=cat industri dan coating,2027-01,1077898.948185
+L2.E2.VOL_PROD,p=cat industri dan coating,2027-01,8110.274194
+L2.E2.STOK_JADI_UNIT,p=cat industri dan coating,2027-01,4596.774194
+L2.E2.PDPT_GRADE2,p=kimia formulasi,2027-01,62069.654179
+L2.E2.VOL_PROD,p=kimia formulasi,2027-01,7306.967742
+L2.E2.STOK_JADI_UNIT,p=kimia formulasi,2027-01,3870.967742
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=penimbangan dan premix,2027-01,32804.651825
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=dispersi dan penggilingan,2027-01,32804.651825
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=let-down dan tinting,2027-01,32476.605307
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=blending kimia,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=uji dan pengisian,2027-01,32086.886043
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=penimbangan dan premix,2027-01,12252.994095
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=dispersi dan penggilingan,2027-01,12252.994095
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=let-down dan tinting,2027-01,12105.958166
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=blending kimia,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=uji dan pengisian,2027-01,11924.368793
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=penimbangan dan premix,2027-01,8469.573843
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=dispersi dan penggilingan,2027-01,8469.573843
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=let-down dan tinting,2027-01,8342.530235
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=blending kimia,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=uji dan pengisian,2027-01,8175.679631
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=penimbangan dan premix,2027-01,7410.417166
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=dispersi dan penggilingan,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=let-down dan tinting,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=blending kimia,2027-01,7410.417166
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=uji dan pengisian,2027-01,7336.312994
+L2.E2.INPUT_UNIT,p=cat dekoratif air,2027-01,32804.651825
+L2.E2.INPUT_UNIT,p=cat dekoratif solvent,2027-01,12252.994095
+L2.E2.INPUT_UNIT,p=cat industri dan coating,2027-01,8469.573843
+L2.E2.INPUT_UNIT,p=kimia formulasi,2027-01,7410.417166
+L3.PRD18.HENTI_TOTAL,s=penimbangan dan premix,2027-01,0.082857
+L2.E2.JAM_TERSEDIA,s=penimbangan dan premix,2027-01,321.000000
+L2.E2.JAM_MESIN,s=penimbangan dan premix,2027-01,38.846670
+L3.PRD18.HENTI_TOTAL,s=dispersi dan penggilingan,2027-01,0.178571
+L2.E2.JAM_TERSEDIA,s=dispersi dan penggilingan,2027-01,287.500000
+L2.E2.JAM_MESIN,s=dispersi dan penggilingan,2027-01,213.132171
+L3.PRD18.HENTI_TOTAL,s=let-down dan tinting,2027-01,0.154286
+L2.E2.JAM_TERSEDIA,s=let-down dan tinting,2027-01,296.000000
+L2.E2.JAM_MESIN,s=let-down dan tinting,2027-01,63.688816
+L3.PRD18.HENTI_TOTAL,s=blending kimia,2027-01,0.087143
+L2.E2.JAM_TERSEDIA,s=blending kimia,2027-01,159.750000
+L2.E2.JAM_MESIN,s=blending kimia,2027-01,22.231251
+L3.PRD18.HENTI_TOTAL,s=uji dan pengisian,2027-01,0.097143
+L2.E2.JAM_TERSEDIA,s=uji dan pengisian,2027-01,316.000000
+L2.E2.JAM_MESIN,s=uji dan pengisian,2027-01,48.520103
+L2.E2.JAM_ORANG_P,p=cat dekoratif air,2027-01,211.497495
+L2.E2.JAM_ORANG_P,p=cat dekoratif solvent,2027-01,99.614024
+L2.E2.JAM_ORANG_P,p=cat industri dan coating,2027-01,104.773710
+L2.E2.JAM_ORANG_P,p=kimia formulasi,2027-01,44.373578
+L2.E2.UTIL_PENENTU,,2027-01,0.741329
+L2.E2.SHIFT_AKTIF,s=penimbangan dan premix,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=penimbangan dan premix,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=dispersi dan penggilingan,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=dispersi dan penggilingan,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=let-down dan tinting,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=let-down dan tinting,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=blending kimia,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=blending kimia,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan pengisian,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan pengisian,2027-01,0.000000
+L3.PRD18.HARGA_LANDED,m=titanium dioksida,2027-01,44312.938816
+L2.E2.PAKAI_M,m=titanium dioksida,2027-01,11932.371544
+L2.E2.BELI_RP,m=titanium dioksida,2027-01,434753638.382395
+L2.E2.HARGA_RATA,m=titanium dioksida,2027-01,44781.222587
+L2.E2.SALDO_BAHAN,m=titanium dioksida,2027-01,845407452.297173
+L3.PRD18.HARGA_LANDED,m=pigmen dan ekstender,2027-01,6040.322581
+L2.E2.PAKAI_M,m=pigmen dan ekstender,2027-01,17376.911034
+L2.E2.BELI_RP,m=pigmen dan ekstender,2027-01,64173014.789373
+L2.E2.HARGA_RATA,m=pigmen dan ekstender,2027-01,5941.848117
+L2.E2.SALDO_BAHAN,m=pigmen dan ekstender,2027-01,108422048.675515
+L3.PRD18.HARGA_LANDED,m=resin dan binder,2027-01,27324.297189
+L2.E2.PAKAI_M,m=resin dan binder,2027-01,19006.768462
+L2.E2.BELI_RP,m=resin dan binder,2027-01,393682413.509763
+L2.E2.HARGA_RATA,m=resin dan binder,2027-01,27309.114521
+L2.E2.SALDO_BAHAN,m=resin dan binder,2027-01,529824396.899411
+L3.PRD18.HARGA_LANDED,m=pelarut dan air,2027-01,9898.989899
+L2.E2.PAKAI_M,m=pelarut dan air,2027-01,24368.989038
+L2.E2.BELI_RP,m=pelarut dan air,2027-01,199511137.221573
+L2.E2.HARGA_RATA,m=pelarut dan air,2027-01,9795.139601
+L2.E2.SALDO_BAHAN,m=pelarut dan air,2027-01,174213487.651379
+L3.PRD18.HARGA_LANDED,m=aditif,2027-01,62625.250501
+L2.E2.PAKAI_M,m=aditif,2027-01,2465.419579
+L2.E2.BELI_RP,m=aditif,2027-01,224113157.672443
+L2.E2.HARGA_RATA,m=aditif,2027-01,62454.542549
+L2.E2.SALDO_BAHAN,m=aditif,2027-01,219416505.652205
+L3.PRD18.HARGA_LANDED,m=bahan aktif kimia,2027-01,117855.711423
+L2.E2.PAKAI_M,m=bahan aktif kimia,2027-01,1899.104659
+L2.E2.BELI_RP,m=bahan aktif kimia,2027-01,215332598.231523
+L2.E2.HARGA_RATA,m=bahan aktif kimia,2027-01,118184.157850
+L2.E2.SALDO_BAHAN,m=bahan aktif kimia,2027-01,216038513.426530
+L3.PRD18.HARGA_LANDED,m=tinter,2027-01,88777.555110
+L2.E2.PAKAI_M,m=tinter,2027-01,314.792955
+L2.E2.BELI_RP,m=tinter,2027-01,57834763.657341
+L2.E2.HARGA_RATA,m=tinter,2027-01,88688.176313
+L2.E2.SALDO_BAHAN,m=tinter,2027-01,43161350.532775
+L3.PRD18.HARGA_LANDED,m=kaleng dan kemasan,2027-01,6319.597990
+L2.E2.PAKAI_M,m=kaleng dan kemasan,2027-01,16540.024701
+L2.E2.BELI_RP,m=kaleng dan kemasan,2027-01,107804505.453223
+L2.E2.HARGA_RATA,m=kaleng dan kemasan,2027-01,6284.859032
+L2.E2.SALDO_BAHAN,m=kaleng dan kemasan,2027-01,110102781.817554
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=titanium dioksida,2027-01,367221378.002724
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=pigmen dan ekstender,2027-01,68552967.678754
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=resin dan binder,2027-01,268732922.075178
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=pelarut dan air,2027-01,113566299.145244
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=aditif,2027-01,62066332.756252
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=bahan aktif kimia,2027-01,0.000000
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=tinter,2027-01,17586595.373603
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=kaleng dan kemasan,2027-01,64851129.682972
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=titanium dioksida,2027-01,109951513.541798
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=pigmen dan ekstender,2027-01,21991899.375686
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=resin dan binder,2027-01,134104354.533052
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=pelarut dan air,2027-01,36432246.594706
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=aditif,2027-01,23229472.857951
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=bahan aktif kimia,2027-01,0.000000
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=tinter,2027-01,4357108.150527
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=kaleng dan kemasan,2027-01,33857213.508932
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=titanium dioksida,2027-01,57173294.540700
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=pigmen dan ekstender,2027-01,12706099.059418
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=resin dan binder,2027-01,116220740.002122
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=pelarut dan air,2027-01,29468870.186892
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=aditif,2027-01,21473796.560383
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=bahan aktif kimia,2027-01,0.000000
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=tinter,2027-01,5974709.600436
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=kaleng dan kemasan,2027-01,2831490.712496
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=titanium dioksida,2027-01,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=pigmen dan ekstender,2027-01,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=resin dan binder,2027-01,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=pelarut dan air,2027-01,59230233.643352
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=aditif,2027-01,47207049.845652
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=bahan aktif kimia,2027-01,224444084.804993
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=tinter,2027-01,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=kaleng dan kemasan,2027-01,2411889.731269
+L2.E2.ENERGI,p=cat dekoratif air,2027-01,9913204.487012
+L2.E2.ENERGI,p=cat dekoratif solvent,2027-01,4574867.229465
+L2.E2.ENERGI,p=cat industri dan coating,2027-01,6293216.152970
+L2.E2.ENERGI,p=kimia formulasi,2027-01,1286780.971720
+L2.E2.UPAH_VARIABEL,,2027-01,14565979.771524
+L2.E2.UPAH_VAR_PRODUK,p=cat dekoratif air,2027-01,7743976.645752
+L2.E2.SHIFT_PRODUK,p=cat dekoratif air,2027-01,0.000000
+L2.E2.UPAH_PRODUK,p=cat dekoratif air,2027-01,110397867.572640
+L2.E2.UPAH_VAR_PRODUK,p=cat dekoratif solvent,2027-01,3031457.487738
+L2.E2.SHIFT_PRODUK,p=cat dekoratif solvent,2027-01,0.000000
+L2.E2.UPAH_PRODUK,p=cat dekoratif solvent,2027-01,51380810.878163
+L2.E2.UPAH_VAR_PRODUK,p=cat industri dan coating,2027-01,2396376.192873
+L2.E2.SHIFT_PRODUK,p=cat industri dan coating,2027-01,0.000000
+L2.E2.UPAH_PRODUK,p=cat industri dan coating,2027-01,53250070.744555
+L2.E2.UPAH_VAR_PRODUK,p=kimia formulasi,2027-01,1394169.445161
+L2.E2.SHIFT_PRODUK,p=kimia formulasi,2027-01,0.000000
+L2.E2.UPAH_PRODUK,p=kimia formulasi,2027-01,22931636.976166
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-01,73993427.200000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-01,97084128.000000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-01,52912434.504689
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-01,30120000.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-01,10040000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-01,25100000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-01,9036000.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-01,7028000.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-01,18072000.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-01,6024000.000000
+L2.E2.POOL_LISTRIK_GERAK,,2027-01,11638940.620236
+L2.E2.POOL_AIR_GERAK,,2027-01,1939823.436706
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-01,7759293.746824
+L2.E2.OVH_GERAK,p=cat dekoratif air,2027-01,9007541.618976
+L2.E2.OVH_GERAK,p=cat dekoratif solvent,2027-01,4671415.177326
+L2.E2.OVH_GERAK,p=cat industri dan coating,2027-01,5984232.162996
+L2.E2.OVH_GERAK,p=kimia formulasi,2027-01,1674868.844467
+L2.E2.FAKTOR_SERAP,,2027-01,0.872152
+L2.E2.IDLE,,2027-01,38764195.550446
+L2.E2.OVH_PRODUK,p=cat dekoratif air,2027-01,139458348.160102
+L2.E2.BIAYA_PROD,p=cat dekoratif air,2027-01,1222347044.934482
+L2.E2.SALDO_WIP,p=cat dekoratif air,2027-01,78861099.673192
+L2.E2.HPP_UNIT,p=cat dekoratif air,2027-01,37358.606621
+L2.E2.HPP,p=cat dekoratif air,2027-01,1344909838.367887
+L2.E2.AFKIR,p=cat dekoratif air,2027-01,4483032.794560
+L2.E2.SALDO_JADI,p=cat dekoratif air,2027-01,964093074.098843
+L2.E2.OVH_PRODUK,p=cat dekoratif solvent,2027-01,67855023.604829
+L2.E2.BIAYA_PROD,p=cat dekoratif solvent,2027-01,487734510.275109
+L2.E2.SALDO_WIP,p=cat dekoratif solvent,2027-01,31466742.598394
+L2.E2.HPP_UNIT,p=cat dekoratif solvent,2027-01,41423.032765
+L2.E2.HPP,p=cat dekoratif solvent,2027-01,538499425.944156
+L2.E2.AFKIR,p=cat dekoratif solvent,2027-01,2588939.547808
+L2.E2.SALDO_JADI,p=cat dekoratif solvent,2027-01,467679402.184751
+L2.E2.OVH_PRODUK,p=cat industri dan coating,2027-01,76162529.688128
+L2.E2.BIAYA_PROD,p=cat industri dan coating,2027-01,381554817.248101
+L2.E2.SALDO_WIP,p=cat industri dan coating,2027-01,36924659.733687
+L2.E2.HPP_UNIT,p=cat industri dan coating,2027-01,48462.876234
+L2.E2.HPP,p=cat industri dan coating,2027-01,387703009.869256
+L2.E2.AFKIR,p=cat industri dan coating,2027-01,654248.829154
+L2.E2.SALDO_JADI,p=cat industri dan coating,2027-01,222772898.816004
+L2.E2.OVH_PRODUK,p=kimia formulasi,2027-01,28507950.504950
+L2.E2.BIAYA_PROD,p=kimia formulasi,2027-01,386019626.478102
+L2.E2.SALDO_WIP,p=kimia formulasi,2027-01,12452246.015423
+L2.E2.HPP_UNIT,p=kimia formulasi,2027-01,52257.180359
+L2.E2.HPP,p=kimia formulasi,2027-01,365800262.514644
+L2.E2.AFKIR,p=kimia formulasi,2027-01,1881258.492932
+L2.E2.SALDO_JADI,p=kimia formulasi,2027-01,202285859.455103
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=distributor dan toko cat,2027-02,1001880000.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=kontraktor dan proyek,2027-02,365593000.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=pabrik pengguna,2027-02,0.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=ritel modern,2027-02,279417600.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=daring,2027-02,204243200.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=distributor dan toko cat,2027-02,504947520.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=kontraktor dan proyek,2027-02,211736000.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=pabrik pengguna,2027-02,0.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=ritel modern,2027-02,84515200.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=daring,2027-02,45954720.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=distributor dan toko cat,2027-02,0.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=kontraktor dan proyek,2027-02,231680775.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=pabrik pengguna,2027-02,537080467.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=ritel modern,2027-02,0.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=daring,2027-02,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=distributor dan toko cat,2027-02,215677440.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=kontraktor dan proyek,2027-02,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=pabrik pengguna,2027-02,326948160.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=ritel modern,2027-02,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=daring,2027-02,0.000000
+L2.E2.PDPT_GRADE2,p=cat dekoratif air,2027-02,4032558.513655
+L2.E2.VOL_PROD,p=cat dekoratif air,2027-02,54296.774194
+L2.E2.STOK_JADI_UNIT,p=cat dekoratif air,2027-02,40000.000000
+L2.E2.PDPT_GRADE2,p=cat dekoratif solvent,2027-02,1907964.259746
+L2.E2.VOL_PROD,p=cat dekoratif solvent,2027-02,18837.557604
+L2.E2.STOK_JADI_UNIT,p=cat dekoratif solvent,2027-02,16071.428571
+L2.E2.PDPT_GRADE2,p=cat industri dan coating,2027-02,1401090.496579
+L2.E2.VOL_PROD,p=cat industri dan coating,2027-02,10542.016129
+L2.E2.STOK_JADI_UNIT,p=cat industri dan coating,2027-02,5625.000000
+L2.E2.PDPT_GRADE2,p=kimia formulasi,2027-02,74083.932434
+L2.E2.VOL_PROD,p=kimia formulasi,2027-02,8721.313364
+L2.E2.STOK_JADI_UNIT,p=kimia formulasi,2027-02,4553.571429
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=penimbangan dan premix,2027-02,55790.314384
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=dispersi dan penggilingan,2027-02,55790.314384
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=let-down dan tinting,2027-02,55232.411240
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=blending kimia,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=uji dan pengisian,2027-02,54569.622305
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=penimbangan dan premix,2027-02,19473.545690
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=dispersi dan penggilingan,2027-02,19473.545690
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=let-down dan tinting,2027-02,19239.863142
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=blending kimia,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=uji dan pengisian,2027-02,18951.265195
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=penimbangan dan premix,2027-02,11009.046295
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=dispersi dan penggilingan,2027-02,11009.046295
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=let-down dan tinting,2027-02,10843.910600
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=blending kimia,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=uji dan pengisian,2027-02,10627.032388
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=penimbangan dan premix,2027-02,8844.786585
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=dispersi dan penggilingan,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=let-down dan tinting,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=blending kimia,2027-02,8844.786585
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=uji dan pengisian,2027-02,8756.338719
+L2.E2.INPUT_UNIT,p=cat dekoratif air,2027-02,55790.314384
+L2.E2.INPUT_UNIT,p=cat dekoratif solvent,2027-02,19473.545690
+L2.E2.INPUT_UNIT,p=cat industri dan coating,2027-02,11009.046295
+L2.E2.INPUT_UNIT,p=kimia formulasi,2027-02,8844.786585
+L3.PRD18.HENTI_TOTAL,s=penimbangan dan premix,2027-02,0.086584
+L2.E2.JAM_TERSEDIA,s=penimbangan dan premix,2027-02,294.120000
+L2.E2.JAM_MESIN,s=penimbangan dan premix,2027-02,60.551727
+L3.PRD18.HENTI_TOTAL,s=dispersi dan penggilingan,2027-02,0.189752
+L2.E2.JAM_TERSEDIA,s=dispersi dan penggilingan,2027-02,260.900000
+L2.E2.JAM_MESIN,s=dispersi dan penggilingan,2027-02,326.263706
+L3.PRD18.HENTI_TOTAL,s=let-down dan tinting,2027-02,0.164224
+L2.E2.JAM_TERSEDIA,s=let-down dan tinting,2027-02,269.120000
+L2.E2.JAM_MESIN,s=let-down dan tinting,2027-02,100.008068
+L3.PRD18.HENTI_TOTAL,s=blending kimia,2027-02,0.092112
+L2.E2.JAM_TERSEDIA,s=blending kimia,2027-02,146.170000
+L2.E2.JAM_MESIN,s=blending kimia,2027-02,26.534360
+L3.PRD18.HENTI_TOTAL,s=uji dan pengisian,2027-02,0.102112
+L2.E2.JAM_TERSEDIA,s=uji dan pengisian,2027-02,289.120000
+L2.E2.JAM_MESIN,s=uji dan pengisian,2027-02,75.573179
+L2.E2.JAM_ORANG_P,p=cat dekoratif air,2027-02,359.690199
+L2.E2.JAM_ORANG_P,p=cat dekoratif solvent,2027-02,158.315448
+L2.E2.JAM_ORANG_P,p=cat industri dan coating,2027-02,136.188508
+L2.E2.JAM_ORANG_P,p=kimia formulasi,2027-02,52.962582
+L2.E2.UTIL_PENENTU,,2027-02,1.250532
+L2.E2.SHIFT_AKTIF,s=penimbangan dan premix,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=penimbangan dan premix,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=dispersi dan penggilingan,2027-02,1.000000
+L2.E2.BIAYA_SHIFT,s=dispersi dan penggilingan,2027-02,40280000.000000
+L2.E2.SHIFT_AKTIF,s=let-down dan tinting,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=let-down dan tinting,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=blending kimia,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=blending kimia,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan pengisian,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan pengisian,2027-02,0.000000
+L3.PRD18.HARGA_LANDED,m=titanium dioksida,2027-02,46807.923771
+L2.E2.PAKAI_M,m=titanium dioksida,2027-02,19507.901979
+L2.E2.BELI_RP,m=titanium dioksida,2027-02,953420376.207849
+L2.E2.HARGA_RATA,m=titanium dioksida,2027-02,45833.048633
+L2.E2.SALDO_BAHAN,m=titanium dioksida,2027-02,904721208.391247
+L3.PRD18.HARGA_LANDED,m=pigmen dan ekstender,2027-02,6040.322581
+L2.E2.PAKAI_M,m=pigmen dan ekstender,2027-02,28283.148968
+L2.E2.BELI_RP,m=pigmen dan ekstender,2027-02,175754761.741133
+L2.E2.HARGA_RATA,m=pigmen dan ekstender,2027-02,6002.368914
+L2.E2.SALDO_BAHAN,m=pigmen dan ekstender,2027-02,114410916.249560
+L3.PRD18.HARGA_LANDED,m=resin dan binder,2027-02,27324.297189
+L2.E2.PAKAI_M,m=resin dan binder,2027-02,30071.565102
+L2.E2.BELI_RP,m=resin dan binder,2027-02,841873570.758335
+L2.E2.HARGA_RATA,m=resin dan binder,2027-02,27318.430816
+L2.E2.SALDO_BAHAN,m=resin dan binder,2027-02,550189996.903514
+L3.PRD18.HARGA_LANDED,m=pelarut dan air,2027-02,9898.989899
+L2.E2.PAKAI_M,m=pelarut dan air,2027-02,36757.128787
+L2.E2.BELI_RP,m=pelarut dan air,2027-02,371181751.380014
+L2.E2.HARGA_RATA,m=pelarut dan air,2027-02,9865.578849
+L2.E2.SALDO_BAHAN,m=pelarut dan air,2027-02,182764886.711197
+L3.PRD18.HARGA_LANDED,m=aditif,2027-02,62625.250501
+L2.E2.PAKAI_M,m=aditif,2027-02,3630.326633
+L2.E2.BELI_RP,m=aditif,2027-02,235962127.699311
+L2.E2.HARGA_RATA,m=aditif,2027-02,62542.881414
+L2.E2.SALDO_BAHAN,m=aditif,2027-02,228327545.242581
+L3.PRD18.HARGA_LANDED,m=bahan aktif kimia,2027-02,117855.711423
+L2.E2.PAKAI_M,m=bahan aktif kimia,2027-02,2266.697682
+L2.E2.BELI_RP,m=bahan aktif kimia,2027-02,273366634.533796
+L2.E2.HARGA_RATA,m=bahan aktif kimia,2027-02,118000.472455
+L2.E2.SALDO_BAHAN,m=bahan aktif kimia,2027-02,221933750.570846
+L3.PRD18.HARGA_LANDED,m=tinter,2027-02,88777.555110
+L2.E2.PAKAI_M,m=tinter,2027-02,502.886225
+L2.E2.BELI_RP,m=tinter,2027-02,46726276.849658
+L2.E2.HARGA_RATA,m=tinter,2027-02,88734.615612
+L2.E2.SALDO_BAHAN,m=tinter,2027-02,45264211.481333
+L3.PRD18.HARGA_LANDED,m=kaleng dan kemasan,2027-02,6319.597990
+L2.E2.PAKAI_M,m=kaleng dan kemasan,2027-02,27154.039724
+L2.E2.BELI_RP,m=kaleng dan kemasan,2027-02,175502103.005779
+L2.E2.HARGA_RATA,m=kaleng dan kemasan,2027-02,6306.160476
+L2.E2.SALDO_BAHAN,m=kaleng dan kemasan,2027-02,114367152.748179
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=titanium dioksida,2027-02,639196122.091695
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=pigmen dan ekstender,2027-02,117774365.771046
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=resin dan binder,2027-02,457185429.989691
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=pelarut dan air,2027-02,194529195.800938
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=aditif,2027-02,105704460.879898
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=bahan aktif kimia,2027-02,0.000000
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=tinter,2027-02,29924885.358804
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=kaleng dan kemasan,2027-02,110665028.196650
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=titanium dioksida,2027-02,178849125.609848
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=pigmen dan ekstender,2027-02,35307477.195749
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=resin dan binder,2027-02,213203250.064693
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=pelarut dan air,2027-02,58317742.572276
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=aditif,2027-02,36970559.089840
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=bahan aktif kimia,2027-02,0.000000
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=tinter,2027-02,6928328.917627
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=kaleng dan kemasan,2027-02,53991264.527729
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=titanium dioksida,2027-02,76061372.412232
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=pigmen dan ekstender,2027-02,16684051.200294
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=resin dan binder,2027-02,151119290.699847
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=pelarut dan air,2027-02,38580119.349620
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=aditif,2027-02,27951867.411593
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=bahan aktif kimia,2027-02,0.000000
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=tinter,2027-02,7770201.624668
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=kaleng dan kemasan,2027-02,3692944.304836
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=titanium dioksida,2027-02,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=pigmen dan ekstender,2027-02,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=resin dan binder,2027-02,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=pelarut dan air,2027-02,71203294.597362
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=aditif,2027-02,56424200.727604
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=bahan aktif kimia,2027-02,267471397.389480
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=tinter,2027-02,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=kaleng dan kemasan,2027-02,2888495.045940
+L2.E2.ENERGI,p=cat dekoratif air,2027-02,16926655.433566
+L2.E2.ENERGI,p=cat dekoratif solvent,2027-02,7299868.168567
+L2.E2.ENERGI,p=cat industri dan coating,2027-02,8212861.531345
+L2.E2.ENERGI,p=kimia formulasi,2027-02,1541995.279513
+L2.E2.UPAH_VARIABEL,,2027-02,63046830.496583
+L2.E2.UPAH_VAR_PRODUK,p=cat dekoratif air,2027-02,13170049.600018
+L2.E2.SHIFT_PRODUK,p=cat dekoratif air,2027-02,17908237.841660
+L2.E2.UPAH_PRODUK,p=cat dekoratif air,2027-02,144706249.012659
+L2.E2.UPAH_VAR_PRODUK,p=cat dekoratif solvent,2027-02,4817861.286614
+L2.E2.SHIFT_PRODUK,p=cat dekoratif solvent,2027-02,10193693.880524
+L2.E2.UPAH_PRODUK,p=cat dekoratif solvent,2027-02,65024209.488716
+L2.E2.UPAH_VAR_PRODUK,p=cat industri dan coating,2027-02,3114893.020090
+L2.E2.SHIFT_PRODUK,p=cat industri dan coating,2027-02,12178068.277815
+L2.E2.UPAH_PRODUK,p=cat industri dan coating,2027-02,58315603.012983
+L2.E2.UPAH_VAR_PRODUK,p=kimia formulasi,2027-02,1664026.589862
+L2.E2.SHIFT_PRODUK,p=kimia formulasi,2027-02,0.000000
+L2.E2.UPAH_PRODUK,p=kimia formulasi,2027-02,18395175.382224
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-02,73993427.200000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-02,97084128.000000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-02,52912434.504689
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-02,30240480.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-02,10080160.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-02,25200400.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-02,9072144.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-02,7056112.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-02,18144288.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-02,6048096.000000
+L2.E2.POOL_LISTRIK_GERAK,,2027-02,17809557.345348
+L2.E2.POOL_AIR_GERAK,,2027-02,2968259.557558
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-02,11873038.230232
+L2.E2.OVH_GERAK,p=cat dekoratif air,2027-02,15380248.988879
+L2.E2.OVH_GERAK,p=cat dekoratif solvent,2027-02,7453924.506375
+L2.E2.OVH_GERAK,p=cat industri dan coating,2027-02,7809626.895289
+L2.E2.OVH_GERAK,p=kimia formulasi,2027-02,2007054.742595
+L2.E2.FAKTOR_SERAP,,2027-02,1.000000
+L2.E2.IDLE,,2027-02,0.000000
+L2.E2.OVH_PRODUK,p=cat dekoratif air,2027-02,179174359.797181
+L2.E2.BIAYA_PROD,p=cat dekoratif air,2027-02,1995786752.332128
+L2.E2.SALDO_WIP,p=cat dekoratif air,2027-02,142556196.595152
+L2.E2.HPP_UNIT,p=cat dekoratif air,2027-02,36155.656659
+L2.E2.HPP,p=cat dekoratif air,2027-02,1446226266.346317
+L2.E2.AFKIR,p=cat dekoratif air,2027-02,3732196.816378
+L2.E2.SALDO_JADI,p=cat dekoratif air,2027-02,1446226266.346317
+L2.E2.OVH_PRODUK,p=cat dekoratif solvent,2027-02,81719113.058020
+L2.E2.BIAYA_PROD,p=cat dekoratif solvent,2027-02,737610938.693066
+L2.E2.SALDO_WIP,p=cat dekoratif solvent,2027-02,52686495.620933
+L2.E2.HPP_UNIT,p=cat dekoratif solvent,2027-02,39301.490201
+L2.E2.HPP,p=cat dekoratif solvent,2027-02,550220862.820440
+L2.E2.AFKIR,p=cat dekoratif solvent,2027-02,2218632.511373
+L2.E2.SALDO_JADI,p=cat dekoratif solvent,2027-02,631631092.523465
+L2.E2.OVH_PRODUK,p=cat industri dan coating,2027-02,75580109.013908
+L2.E2.BIAYA_PROD,p=cat industri dan coating,2027-02,463968420.561326
+L2.E2.SALDO_WIP,p=cat industri dan coating,2027-02,49710902.202999
+L2.E2.HPP_UNIT,p=cat industri dan coating,2027-02,44518.423371
+L2.E2.HPP,p=cat industri dan coating,2027-02,422925022.026116
+L2.E2.AFKIR,p=cat industri dan coating,2027-02,613923.419070
+L2.E2.SALDO_JADI,p=cat industri dan coating,2027-02,250416131.462832
+L2.E2.OVH_PRODUK,p=kimia formulasi,2027-02,26008942.968718
+L2.E2.BIAYA_PROD,p=kimia formulasi,2027-02,443933501.390840
+L2.E2.SALDO_WIP,p=kimia formulasi,2027-02,15854767.906816
+L2.E2.HPP_UNIT,p=kimia formulasi,2027-02,51048.482284
+L2.E2.HPP,p=kimia formulasi,2027-02,408387858.272147
+L2.E2.AFKIR,p=kimia formulasi,2027-02,1976070.281962
+L2.E2.SALDO_JADI,p=kimia formulasi,2027-02,232452910.400441
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=distributor dan toko cat,2027-03,1402632000.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=kontraktor dan proyek,2027-03,511830200.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=pabrik pengguna,2027-03,0.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=ritel modern,2027-03,391184640.000000
+L2.E2.PDPT_NETO,p=cat dekoratif air|c=daring,2027-03,285940480.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=distributor dan toko cat,2027-03,649218240.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=kontraktor dan proyek,2027-03,272232000.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=pabrik pengguna,2027-03,0.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=ritel modern,2027-03,108662400.000000
+L2.E2.PDPT_NETO,p=cat dekoratif solvent|c=daring,2027-03,59084640.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=distributor dan toko cat,2027-03,0.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=kontraktor dan proyek,2027-03,256068225.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=pabrik pengguna,2027-03,593615253.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=ritel modern,2027-03,0.000000
+L2.E2.PDPT_NETO,p=cat industri dan coating|c=daring,2027-03,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=distributor dan toko cat,2027-03,229157280.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=kontraktor dan proyek,2027-03,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=pabrik pengguna,2027-03,347382420.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=ritel modern,2027-03,0.000000
+L2.E2.PDPT_NETO,p=kimia formulasi|c=daring,2027-03,0.000000
+L2.E2.PDPT_GRADE2,p=cat dekoratif air,2027-03,3883445.846183
+L2.E2.VOL_PROD,p=cat dekoratif air,2027-03,52289.032258
+L2.E2.STOK_JADI_UNIT,p=cat dekoratif air,2027-03,36129.032258
+L2.E2.PDPT_GRADE2,p=cat dekoratif solvent,2027-03,1673742.422527
+L2.E2.VOL_PROD,p=cat dekoratif solvent,2027-03,16525.057604
+L2.E2.STOK_JADI_UNIT,p=cat dekoratif solvent,2027-03,14516.129032
+L2.E2.PDPT_GRADE2,p=cat industri dan coating,2027-03,1325401.427384
+L2.E2.VOL_PROD,p=cat industri dan coating,2027-03,9972.520161
+L2.E2.STOK_JADI_UNIT,p=cat industri dan coating,2027-03,5080.645161
+L2.E2.PDPT_GRADE2,p=kimia formulasi,2027-03,68847.481113
+L2.E2.VOL_PROD,p=kimia formulasi,2027-03,8104.867512
+L2.E2.STOK_JADI_UNIT,p=kimia formulasi,2027-03,4112.903226
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=penimbangan dan premix,2027-03,53727.345534
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=dispersi dan penggilingan,2027-03,53727.345534
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=let-down dan tinting,2027-03,53190.072079
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=blending kimia,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=cat dekoratif air|s=uji dan pengisian,2027-03,52551.791214
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=penimbangan dan premix,2027-03,17082.971745
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=dispersi dan penggilingan,2027-03,17082.971745
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=let-down dan tinting,2027-03,16877.976084
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=blending kimia,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=cat dekoratif solvent|s=uji dan pengisian,2027-03,16624.806442
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=penimbangan dan premix,2027-03,10414.320637
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=dispersi dan penggilingan,2027-03,10414.320637
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=let-down dan tinting,2027-03,10258.105828
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=blending kimia,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=cat industri dan coating|s=uji dan pengisian,2027-03,10052.943711
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=penimbangan dan premix,2027-03,8219.613313
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=dispersi dan penggilingan,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=let-down dan tinting,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=blending kimia,2027-03,8219.613313
+L2.E2.INPUT_STASIUN,p=kimia formulasi|s=uji dan pengisian,2027-03,8137.417180
+L2.E2.INPUT_UNIT,p=cat dekoratif air,2027-03,53727.345534
+L2.E2.INPUT_UNIT,p=cat dekoratif solvent,2027-03,17082.971745
+L2.E2.INPUT_UNIT,p=cat industri dan coating,2027-03,10414.320637
+L2.E2.INPUT_UNIT,p=kimia formulasi,2027-03,8219.613313
+L3.PRD18.HENTI_TOTAL,s=penimbangan dan premix,2027-03,0.081209
+L2.E2.JAM_TERSEDIA,s=penimbangan dan premix,2027-03,334.440000
+L2.E2.JAM_MESIN,s=penimbangan dan premix,2027-03,56.855221
+L3.PRD18.HENTI_TOTAL,s=dispersi dan penggilingan,2027-03,0.173626
+L2.E2.JAM_TERSEDIA,s=dispersi dan penggilingan,2027-03,300.800000
+L2.E2.JAM_MESIN,s=dispersi dan penggilingan,2027-03,305.435211
+L3.PRD18.HENTI_TOTAL,s=let-down dan tinting,2027-03,0.149890
+L2.E2.JAM_TERSEDIA,s=let-down dan tinting,2027-03,309.440000
+L2.E2.JAM_MESIN,s=let-down dan tinting,2027-03,93.959855
+L3.PRD18.HENTI_TOTAL,s=blending kimia,2027-03,0.084945
+L2.E2.JAM_TERSEDIA,s=blending kimia,2027-03,166.540000
+L2.E2.JAM_MESIN,s=blending kimia,2027-03,24.658840
+L3.PRD18.HENTI_TOTAL,s=uji dan pengisian,2027-03,0.094945
+L2.E2.JAM_TERSEDIA,s=uji dan pengisian,2027-03,329.440000
+L2.E2.JAM_MESIN,s=uji dan pengisian,2027-03,71.090414
+L2.E2.JAM_ORANG_P,p=cat dekoratif air,2027-03,346.389868
+L2.E2.JAM_ORANG_P,p=cat dekoratif solvent,2027-03,138.880631
+L2.E2.JAM_ORANG_P,p=cat industri dan coating,2027-03,128.831395
+L2.E2.JAM_ORANG_P,p=kimia formulasi,2027-03,49.219045
+L2.E2.UTIL_PENENTU,,2027-03,1.015410
+L2.E2.SHIFT_AKTIF,s=penimbangan dan premix,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=penimbangan dan premix,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=dispersi dan penggilingan,2027-03,1.000000
+L2.E2.BIAYA_SHIFT,s=dispersi dan penggilingan,2027-03,40280000.000000
+L2.E2.SHIFT_AKTIF,s=let-down dan tinting,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=let-down dan tinting,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=blending kimia,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=blending kimia,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan pengisian,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan pengisian,2027-03,0.000000
+L3.PRD18.HARGA_LANDED,m=titanium dioksida,2027-03,46807.923771
+L2.E2.PAKAI_M,m=titanium dioksida,2027-03,18423.528139
+L2.E2.BELI_RP,m=titanium dioksida,2027-03,772951157.090743
+L2.E2.HARGA_RATA,m=titanium dioksida,2027-03,46277.107683
+L2.E2.SALDO_BAHAN,m=titanium dioksida,2027-03,825084769.909175
+L3.PRD18.HARGA_LANDED,m=pigmen dan ekstender,2027-03,6040.322581
+L2.E2.PAKAI_M,m=pigmen dan ekstender,2027-03,26685.344575
+L2.E2.BELI_RP,m=pigmen dan ekstender,2027-03,150046055.581310
+L2.E2.HARGA_RATA,m=pigmen dan ekstender,2027-03,6023.844098
+L2.E2.SALDO_BAHAN,m=pigmen dan ekstender,2027-03,103708616.404263
+L3.PRD18.HARGA_LANDED,m=resin dan binder,2027-03,28123.493976
+L2.E2.PAKAI_M,m=resin dan binder,2027-03,28195.836022
+L2.E2.BELI_RP,m=resin dan binder,2027-03,738152146.323385
+L2.E2.HARGA_RATA,m=resin dan binder,2027-03,27773.956750
+L2.E2.SALDO_BAHAN,m=resin dan binder,2027-03,505232213.030157
+L3.PRD18.HARGA_LANDED,m=pelarut dan air,2027-03,9898.989899
+L2.E2.PAKAI_M,m=pelarut dan air,2027-03,34580.953340
+L2.E2.BELI_RP,m=pelarut dan air,2027-03,324569684.248938
+L2.E2.HARGA_RATA,m=pelarut dan air,2027-03,9886.927680
+L2.E2.SALDO_BAHAN,m=pelarut dan air,2027-03,165435186.182653
+L3.PRD18.HARGA_LANDED,m=aditif,2027-03,62625.250501
+L2.E2.PAKAI_M,m=aditif,2027-03,3407.353548
+L2.E2.BELI_RP,m=aditif,2027-03,191261054.683968
+L2.E2.HARGA_RATA,m=aditif,2027-03,62580.400823
+L2.E2.SALDO_BAHAN,m=aditif,2027-03,206355049.144204
+L3.PRD18.HARGA_LANDED,m=bahan aktif kimia,2027-03,117855.711423
+L2.E2.PAKAI_M,m=bahan aktif kimia,2027-03,2106.481402
+L2.E2.BELI_RP,m=bahan aktif kimia,2027-03,226809752.678595
+L2.E2.HARGA_RATA,m=bahan aktif kimia,2027-03,117927.261040
+L2.E2.SALDO_BAHAN,m=bahan aktif kimia,2027-03,200331921.093501
+L3.PRD18.HARGA_LANDED,m=tinter,2027-03,88777.555110
+L2.E2.PAKAI_M,m=tinter,2027-03,476.100528
+L2.E2.BELI_RP,m=tinter,2027-03,37884513.617912
+L2.E2.HARGA_RATA,m=tinter,2027-03,88754.174704
+L2.E2.SALDO_BAHAN,m=tinter,2027-03,40892815.622579
+L3.PRD18.HARGA_LANDED,m=kaleng dan kemasan,2027-03,6319.597990
+L2.E2.PAKAI_M,m=kaleng dan kemasan,2027-03,25390.095043
+L2.E2.BELI_RP,m=kaleng dan kemasan,2027-03,149363820.771035
+L2.E2.HARGA_RATA,m=kaleng dan kemasan,2027-03,6313.763775
+L2.E2.SALDO_BAHAN,m=kaleng dan kemasan,2027-03,103423911.184006
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=titanium dioksida,2027-03,621524380.050210
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=pigmen dan ekstender,2027-03,113825191.304044
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=resin dan binder,2027-03,447621524.712667
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=pelarut dan air,2027-03,187741443.349995
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=aditif,2027-03,101856874.533062
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=bahan aktif kimia,2027-03,0.000000
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=tinter,2027-03,28824699.505240
+L2.E2.BIAYA_BAHAN,p=cat dekoratif air|m=kaleng dan kemasan,2027-03,106701441.181362
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=titanium dioksida,2027-03,158413675.994123
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=pigmen dan ekstender,2027-03,31083943.803536
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=resin dan binder,2027-03,190149073.953997
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=pelarut dan air,2027-03,51269357.932357
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=aditif,2027-03,32451506.405008
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=bahan aktif kimia,2027-03,0.000000
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=tinter,2027-03,6079146.418697
+L2.E2.BIAYA_BAHAN,p=cat dekoratif solvent|m=kaleng dan kemasan,2027-03,47420398.432413
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=titanium dioksida,2027-03,72649539.528481
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=pigmen dan ekstender,2027-03,15839220.319027
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=resin dan binder,2027-03,145339331.530079
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=pelarut dan air,2027-03,36574938.027606
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=aditif,2027-03,26457726.876975
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=bahan aktif kimia,2027-03,0.000000
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=tinter,2027-03,7352063.552729
+L2.E2.BIAYA_BAHAN,p=cat industri dan coating|m=kaleng dan kemasan,2027-03,3497657.784933
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=titanium dioksida,2027-03,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=pigmen dan ekstender,2027-03,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=resin dan binder,2027-03,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=pelarut dan air,2027-03,66313645.467524
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=aditif,2027-03,52467442.967300
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=bahan aktif kimia,2027-03,248411582.155941
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=tinter,2027-03,0.000000
+L2.E2.BIAYA_BAHAN,p=kimia formulasi|m=kaleng dan kemasan,2027-03,2687564.936500
+L2.E2.ENERGI,p=cat dekoratif air,2027-03,16365958.363331
+L2.E2.ENERGI,p=cat dekoratif solvent,2027-03,6429350.741793
+L2.E2.ENERGI,p=cat industri dan coating,2027-03,7800266.847019
+L2.E2.ENERGI,p=kimia formulasi,2027-03,1438734.923266
+L2.E2.UPAH_VARIABEL,,2027-03,61682508.908904
+L2.E2.UPAH_VAR_PRODUK,p=cat dekoratif air,2027-03,12683058.222223
+L2.E2.SHIFT_PRODUK,p=cat dekoratif air,2027-03,18422098.145122
+L2.E2.UPAH_PRODUK,p=cat dekoratif air,2027-03,147762952.613624
+L2.E2.UPAH_VAR_PRODUK,p=cat dekoratif solvent,2027-03,4226420.269700
+L2.E2.SHIFT_PRODUK,p=cat dekoratif solvent,2027-03,9552117.117246
+L2.E2.UPAH_PRODUK,p=cat dekoratif solvent,2027-03,60551003.597038
+L2.E2.UPAH_VAR_PRODUK,p=cat industri dan coating,2027-03,2946621.695784
+L2.E2.SHIFT_PRODUK,p=cat industri dan coating,2027-03,12305784.737632
+L2.E2.UPAH_PRODUK,p=cat industri dan coating,2027-03,58640472.943896
+L2.E2.UPAH_VAR_PRODUK,p=kimia formulasi,2027-03,1546408.721198
+L2.E2.SHIFT_PRODUK,p=kimia formulasi,2027-03,0.000000
+L2.E2.UPAH_PRODUK,p=kimia formulasi,2027-03,18122486.154347
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-03,73993427.200000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-03,97084128.000000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-03,57495767.838022
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-03,30361441.920000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-03,10120480.640000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-03,25301201.600000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-03,9108432.576000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-03,7084336.448000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-03,18216865.152000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-03,6072288.384000
+L2.E2.POOL_LISTRIK_GERAK,,2027-03,16759502.027379
+L2.E2.POOL_AIR_GERAK,,2027-03,2793250.337897
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-03,11173001.351586
+L2.E2.OVH_GERAK,p=cat dekoratif air,2027-03,14870776.779121
+L2.E2.OVH_GERAK,p=cat dekoratif solvent,2027-03,6565035.689369
+L2.E2.OVH_GERAK,p=cat industri dan coating,2027-03,7417289.762700
+L2.E2.OVH_GERAK,p=kimia formulasi,2027-03,1872651.485672
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.OVH_PRODUK,p=cat dekoratif air,2027-03,185377869.944472
+L2.E2.BIAYA_PROD,p=cat dekoratif air,2027-03,1957602335.558007
+L2.E2.SALDO_WIP,p=cat dekoratif air,2027-03,126296924.874710
+L2.E2.HPP_UNIT,p=cat dekoratif air,2027-03,37058.443349
+L2.E2.HPP,p=cat dekoratif air,2027-03,2075272827.516845
+L2.E2.AFKIR,p=cat dekoratif air,2027-03,5929350.935762
+L2.E2.SALDO_JADI,p=cat dekoratif air,2027-03,1338885695.172158
+L2.E2.OVH_PRODUK,p=cat dekoratif solvent,2027-03,77246586.387714
+L2.E2.BIAYA_PROD,p=cat dekoratif solvent,2027-03,661094043.666677
+L2.E2.SALDO_WIP,p=cat dekoratif solvent,2027-03,42651228.623657
+L2.E2.HPP_UNIT,p=cat dekoratif solvent,2027-03,39966.283365
+L2.E2.HPP,p=cat dekoratif solvent,2027-03,719393100.575223
+L2.E2.AFKIR,p=cat dekoratif solvent,2027-03,3211576.341854
+L2.E2.SALDO_JADI,p=cat dekoratif solvent,2027-03,580155726.270342
+L2.E2.OVH_PRODUK,p=cat industri dan coating,2027-03,76963233.304699
+L2.E2.BIAYA_PROD,p=cat industri dan coating,2027-03,451114450.715443
+L2.E2.SALDO_WIP,p=cat industri dan coating,2027-03,43656237.166011
+L2.E2.HPP_UNIT,p=cat industri dan coating,2027-03,45365.240109
+L2.E2.HPP,p=cat industri dan coating,2027-03,476335021.140030
+L2.E2.AFKIR,p=cat industri dan coating,2027-03,765538.426832
+L2.E2.SALDO_JADI,p=cat industri dan coating,2027-03,230484687.648402
+L2.E2.OVH_PRODUK,p=kimia formulasi,2027-03,25976433.837999
+L2.E2.BIAYA_PROD,p=kimia formulasi,2027-03,415417890.442876
+L2.E2.SALDO_WIP,p=kimia formulasi,2027-03,13400577.111061
+L2.E2.HPP_UNIT,p=kimia formulasi,2027-03,51374.817599
+L2.E2.HPP,p=kimia formulasi,2027-03,436685949.594023
+L2.E2.AFKIR,p=kimia formulasi,2027-03,2339389.015682
+L2.E2.SALDO_JADI,p=kimia formulasi,2027-03,211299653.029366

@@ -1,0 +1,4 @@
+jenis,id,indeks,periode,pesan
+peringatan,L2.E2.STOK_JADI_TARGET,,,BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+peringatan,L2.E2.STOK_TARGET,,,BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+peringatan,L2.E2.PITA_TARGET_UNIT,,,BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri

@@ -1,0 +1,37 @@
+kunci,nama,lapis,jenis
+K16_PDPT_KOMISI,Pendapatan komisi dan take rate – peran agen,2,pendapatan
+K16_PDPT_INSENTIF,Pendapatan insentif volume dari pemasok – peran agen,2,pendapatan
+K16_PDPT_LAYANAN,Pendapatan biaya layanan dan perubahan – peran agen,2,pendapatan
+K16_PDPT_PAKET,Pendapatan penjualan paket – peran prinsipal,2,pendapatan
+K16_PDPT_POIN,Pendapatan poin loyalitas kedaluwarsa,2,pendapatan
+K16_POT_PROMO,Pengurang pendapatan – promo dan insentif kepada pelanggan,2,pendapatan
+K16_POT_KOMISI_BATAL,Pengurang pendapatan – komisi batal,2,pendapatan
+K16_POT_REFUND_PRINS,Pengurang pendapatan – refund paket peran prinsipal,2,pendapatan
+K16_HPP_BLOK,Beban pokok – blok kuota terjual,2,beban
+K16_HPP_HANGUS,Beban pokok – blok kuota tidak terjual (hangus),2,beban
+K16_HPP_TUR,Beban pokok – biaya tur dan akomodasi,2,beban
+K16_HPP_PIHAK3,"Beban pokok – biaya pihak ketiga (visa, asuransi)",2,beban
+K16_HPP_PAYMENT,Beban pokok – biaya pembayaran,2,beban
+K16_HPP_KOMP,Beban pokok – kompensasi pelanggan,2,beban
+K16_HPP_SELISIH,Beban pokok – selisih tarif pemasok,2,beban
+K16_HPP_FRAUD,Beban pokok – kerugian penipuan dan chargeback,2,beban
+K16_BEBAN_PROMO,Beban pemasaran – promo dan insentif di luar pengurang pendapatan,2,beban
+K16_PERS_BLOK,"Persediaan blok kuota (kursi, kamar, paket)",2,aset
+K16_KAS_TITIPAN,Kas dibatasi – rekening penampung dana titipan,2,aset
+K16_DEPOSIT_PEMASOK,Uang muka dan deposit ke pemasok,2,aset
+K16_PIUT_REFUND,Piutang refund dari pemasok,2,aset
+K16_UM_PEMANDU,Uang muka operasional – pemandu,2,aset
+K16_DANA_TITIPAN,Dana titipan pelanggan,2,liabilitas
+K16_UTANG_PEMASOK,Utang pemasok dan merchant,2,liabilitas
+K16_UTANG_BIAYA,Utang pemasok biaya langsung dan blok (termasuk PPN),2,liabilitas
+K16_UM_PELANGGAN,Uang muka pelanggan – paket dan perjalanan,2,liabilitas
+K16_DANA_JAMAAH,Dana jamaah ibadah – titipan jangka panjang,2,liabilitas
+K16_UTANG_PUNGUTAN,Utang pungutan dan pajak tiket,2,liabilitas
+K16_LIAB_POIN,Liabilitas poin loyalitas,2,liabilitas
+K16_LIAB_DOMPET,Saldo dompet pelanggan,2,liabilitas
+K16_OVH_SISTEM,Overhead agen perjalanan – sistem reservasi dan distribusi,2,beban
+K16_OVH_PUSAT_LAYANAN,Overhead agen perjalanan – pusat layanan pelanggan,2,beban
+K16_OVH_GATEWAY,Overhead agen perjalanan – biaya tetap gerbang pembayaran dan bank,2,beban
+K16_OVH_PLATFORM,Overhead agen perjalanan – pemeliharaan platform dan konten,2,beban
+K16_OVH_JAMINAN,Overhead agen perjalanan – asuransi dan jaminan usaha perjalanan,2,beban
+K16_OVH_RUANG,Overhead agen perjalanan – utilitas dan perawatan ruang layanan,2,beban

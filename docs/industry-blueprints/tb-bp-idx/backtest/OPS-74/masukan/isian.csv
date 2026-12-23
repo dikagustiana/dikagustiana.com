@@ -1,0 +1,411 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.12.HARI_AKRUAL,,*,6
+L1.12.DISKONTO,l=kantor operasi sewa,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.1.KURS,,*,16200
+L1.9.HC_DASAR,k=LANGSUNG,*,110
+L1.9.GAJI_POKOK,k=LANGSUNG,*,17000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,3000000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,20
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,10000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1500000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,12
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,26000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,5000000
+L1.9.HC_DASAR,k=JUAL,*,34
+L1.9.GAJI_POKOK,k=JUAL,*,13000000
+L1.9.TUNJANGAN,k=JUAL,*,3000000
+L1.9.HC_DASAR,k=UMUM,*,28
+L1.9.GAJI_POKOK,k=UMUM,*,15000000
+L1.9.TUNJANGAN,k=UMUM,*,4000000
+L1.9.TARIF_JAM_HARIAN,,*,140000
+L1.9.IMBALAN_KERJA,,2027-01,30000000
+L1.9.IMBALAN_KERJA,,2027-02,30000000
+L1.9.IMBALAN_KERJA,,2027-03,30000000
+L1.9.BAYAR_PESANGON,,2027-02,45000000
+L1.9.UKUR_ULANG,,2027-03,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,40000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,15000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,90000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,6000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,45000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,20000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,25000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,20000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,10000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,5000000
+L1.18.BIAYA_BERSAMA,,2027-01,200000000
+L1.18.BIAYA_BERSAMA,,2027-02,200000000
+L1.18.BIAYA_BERSAMA,,2027-03,200000000
+L1.12.PROVISI_BEBAN,,2027-02,80000000
+L1.12.PROVISI_PAKAI,,2027-03,30000000
+L1.15.LAIN_LAIN,,2027-03,15000000
+L1.15.PDPT_BUNGA,,2027-01,12000000
+L1.15.PDPT_BUNGA,,2027-02,12000000
+L1.15.PDPT_BUNGA,,2027-03,12000000
+L1.8.PROMOSI_DASAR,,2027-01,650000000
+L1.8.PROMOSI_DASAR,,2027-02,500000000
+L1.8.PROMOSI_DASAR,,2027-03,750000000
+L1.14.CKPN_PCT,c=langganan perusahaan,*,0.01
+L1.14.DSO,c=langganan perusahaan,*,30
+L1.13.PORSI_KENA_PPN,c=langganan perusahaan,*,1
+L1.14.CKPN_PCT,c=langganan usaha kecil dan menengah,*,0.03
+L1.14.DSO,c=langganan usaha kecil dan menengah,*,10
+L1.13.PORSI_KENA_PPN,c=langganan usaha kecil dan menengah,*,1
+L1.14.CKPN_PCT,c=lisensi perpetual,*,0.01
+L1.14.DSO,c=lisensi perpetual,*,45
+L1.13.PORSI_KENA_PPN,c=lisensi perpetual,*,1
+L1.14.CKPN_PCT,c=pemeliharaan dan dukungan berulang,*,0.01
+L1.14.DSO,c=pemeliharaan dan dukungan berulang,*,30
+L1.13.PORSI_KENA_PPN,c=pemeliharaan dan dukungan berulang,*,1
+L1.14.CKPN_PCT,c=implementasi dan kustomisasi,*,0.02
+L1.14.DSO,c=implementasi dan kustomisasi,*,45
+L1.13.PORSI_KENA_PPN,c=implementasi dan kustomisasi,*,1
+L1.14.CKPN_PCT,c=dukungan berbayar berbasis jam,*,0.01
+L1.14.DSO,c=dukungan berbayar berbasis jam,*,30
+L1.13.PORSI_KENA_PPN,c=dukungan berbayar berbasis jam,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=server dan perangkat jaringan,*,PABRIK
+L1.11.UMUR,a=server dan perangkat jaringan,*,60
+L1.11.NILAI_SISA,a=server dan perangkat jaringan,*,600000000
+L1.11.TGL,a=server dan perangkat jaringan,*,2023-07
+L1.11.HARGA_AWAL,a=server dan perangkat jaringan,*,14000000000
+L1.11.AKUM_AWAL,a=server dan perangkat jaringan,*,5000000000
+L1.11.TUJUAN,a=perangkat kerja konsultan,*,PABRIK
+L1.11.UMUR,a=perangkat kerja konsultan,*,48
+L1.11.TGL,a=perangkat kerja konsultan,*,2024-01
+L1.11.HARGA_AWAL,a=perangkat kerja konsultan,*,4000000000
+L1.11.AKUM_AWAL,a=perangkat kerja konsultan,*,2500000000
+L1.11.TUJUAN,a=kluster server baru,*,PABRIK
+L1.11.UMUR,a=kluster server baru,*,60
+L1.11.NILAI_SISA,a=kluster server baru,*,300000000
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,150000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,1100000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,550000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,800000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,400000000
+L1.11.CAPEX,a=kluster server baru,2027-01,2400000000
+L1.11.CAPEX,a=kluster server baru,2027-02,1200000000
+L1.11.BULAN_SIAP,a=kluster server baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,600000000
+L1.12.PREPAID_BAYAR,,2027-01,360000000
+L1.12.TUJUAN_SEWA,l=kantor operasi sewa,*,PABRIK
+L1.12.MULAI_SEWA,l=kantor operasi sewa,*,2027-02
+L1.12.MASA_SEWA,l=kantor operasi sewa,*,36
+L1.12.BAYAR_SEWA,l=kantor operasi sewa,2027-02,110000000
+L1.12.BAYAR_SEWA,l=kantor operasi sewa,2027-03,110000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.ANGSURAN,f=kredit investasi,2027-01,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,400000000
+L1.12.PLAFON,f=rekening koran,*,10000000000
+L1.12.KAS_MIN,,*,3000000000
+L1.13.PPH25,,2027-01,700000000
+L1.13.KOREKSI,,2027-01,30000000
+L1.13.PPH25,,2027-02,700000000
+L1.13.KOREKSI,,2027-02,30000000
+L1.13.PPH25,,2027-03,700000000
+L1.13.KOREKSI,,2027-03,30000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,310000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,325000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,335000000
+L1.13.BAYAR_PPH29,,2027-03,800000000
+L1.13.DIVIDEN,,2027-03,6000000000
+L3.OPS74.MUATAN_PEL_E10,o=paket langganan perusahaan,*,20
+L3.OPS74.MUATAN_PEL_E10,o=paket langganan usaha kecil dan menengah,*,1
+L3.OPS74.MUATAN_PEL_E10,o=paket lisensi perpetual dengan pemeliharaan,*,2
+L3.OPS74.PORSI_SEGMEN_E10,o=paket langganan perusahaan|w=kluster server utama,*,0.7
+L3.OPS74.PORSI_SEGMEN_E10,o=paket langganan perusahaan|w=kluster penyewa bersama,*,0.3
+L3.OPS74.PORSI_SEGMEN_E10,o=paket langganan usaha kecil dan menengah|w=kluster penyewa bersama,*,1
+L3.OPS74.PORSI_SEGMEN_E10,o=paket lisensi perpetual dengan pemeliharaan|w=kluster server utama,*,1
+L3.OPS74.KAP_JARINGAN_E10,w=kluster server utama,2027-01,7400
+L3.OPS74.KAP_JARINGAN_E10,w=kluster server utama,2027-02,7400
+L3.OPS74.KAP_JARINGAN_E10,w=kluster server utama,2027-03,10000
+L3.OPS74.KAP_JARINGAN_E10,w=kluster penyewa bersama,2027-01,10500
+L3.OPS74.KAP_JARINGAN_E10,w=kluster penyewa bersama,2027-02,10500
+L3.OPS74.KAP_JARINGAN_E10,w=kluster penyewa bersama,2027-03,14000
+L3.OPS74.PEL_BARU_E10,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,12
+L3.OPS74.PEL_BARU_E10,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,8
+L3.OPS74.PEL_BARU_E10,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,15
+L3.OPS74.PEL_BARU_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,320
+L3.OPS74.PEL_BARU_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,240
+L3.OPS74.PEL_BARU_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,380
+L3.OPS74.CHURN_PCT_E10,o=paket langganan perusahaan,*,0.008
+L3.OPS74.CHURN_PCT_E10,o=paket langganan usaha kecil dan menengah,2027-01,0.028
+L3.OPS74.CHURN_PCT_E10,o=paket langganan usaha kecil dan menengah,2027-02,0.032
+L3.OPS74.CHURN_PCT_E10,o=paket langganan usaha kecil dan menengah,2027-03,0.026
+L3.OPS74.CHURN_PCT_E10,o=paket lisensi perpetual dengan pemeliharaan,*,0.005
+L3.OPS74.PORSI_AKTIF_BARU_E10,o=paket langganan perusahaan,*,0.5
+L3.OPS74.PORSI_AKTIF_BARU_E10,o=paket langganan usaha kecil dan menengah,*,0.5
+L3.OPS74.ARPU_E10,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,16000000
+L3.OPS74.ARPU_E10,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,16000000
+L3.OPS74.ARPU_E10,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,16500000
+L3.OPS74.ARPU_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,*,450000
+L3.OPS74.DISKON_PCT_E10,o=paket langganan perusahaan|c=langganan perusahaan,*,0.05
+L3.OPS74.DISKON_PCT_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,0.1
+L3.OPS74.DISKON_PCT_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,0.08
+L3.OPS74.DISKON_PCT_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,0.12
+L3.OPS74.VOL_PEL_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,*,1400
+L3.OPS74.BATAS_BAWAH_E10,o=paket langganan usaha kecil dan menengah|t=jenjang dasar,*,0
+L3.OPS74.BATAS_ATAS_E10,o=paket langganan usaha kecil dan menengah|t=jenjang dasar,*,1000
+L3.OPS74.BATAS_BAWAH_E10,o=paket langganan usaha kecil dan menengah|t=jenjang tambahan,*,1000
+L3.OPS74.TARIF_JENJANG_E10,o=paket langganan usaha kecil dan menengah|t=jenjang dasar,*,25
+L3.OPS74.TARIF_JENJANG_E10,o=paket langganan usaha kecil dan menengah|t=jenjang tambahan,*,15
+L3.OPS74.KOMPENSASI_UNIT_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,*,10
+L3.OPS74.LIS_BARU_E10,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,4
+L3.OPS74.LIS_BARU_E10,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,2
+L3.OPS74.LIS_BARU_E10,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,5
+L3.OPS74.HARGA_LISENSI_E10,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,*,450000000
+L3.OPS74.HARGA_LISENSI_E10,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,*,450000000
+L3.OPS74.PORSI_PEMELIHARAAN_E10,o=paket lisensi perpetual dengan pemeliharaan,*,0.2
+L3.OPS74.MENIT_HENTI_E10,o=paket langganan perusahaan,2027-01,20
+L3.OPS74.MENIT_HENTI_E10,o=paket langganan perusahaan,2027-02,130
+L3.OPS74.MENIT_HENTI_E10,o=paket langganan perusahaan,2027-03,30
+L3.OPS74.MENIT_TARGET_E10,o=paket langganan perusahaan,*,45
+L3.OPS74.TARIF_KREDIT_E10,o=paket langganan perusahaan,*,6000
+L3.OPS74.PERANGKAT_BARU_E10,o=paket langganan perusahaan|v=perangkat gerbang pelanggan,*,1
+L3.OPS74.PERANGKAT_BARU_E10,o=paket langganan usaha kecil dan menengah|v=perangkat akses pelanggan,*,1
+L3.OPS74.PORSI_DIJUAL_E10,v=perangkat gerbang pelanggan,*,0.3
+L3.OPS74.PORSI_DIJUAL_E10,v=perangkat akses pelanggan,*,0.8
+L3.OPS74.BAYAR_PERANGKAT_E10,o=paket langganan perusahaan|v=perangkat gerbang pelanggan,*,5000000
+L3.OPS74.BAYAR_PERANGKAT_E10,o=paket langganan usaha kecil dan menengah|v=perangkat akses pelanggan,*,300000
+L3.OPS74.SSP_PERANGKAT_E10,v=perangkat gerbang pelanggan,*,15000000
+L3.OPS74.SSP_PERANGKAT_E10,v=perangkat akses pelanggan,*,600000
+L3.OPS74.SSP_BERULANG_E10,o=paket langganan perusahaan,*,384000000
+L3.OPS74.SSP_BERULANG_E10,o=paket langganan usaha kecil dan menengah,*,5400000
+L3.OPS74.KOMITMEN_KONTRAK_E10,o=paket langganan perusahaan,*,360000000
+L3.OPS74.KOMITMEN_KONTRAK_E10,o=paket langganan usaha kecil dan menengah,*,5000000
+L3.OPS74.UMUR_PELANGGAN_E10,o=paket langganan perusahaan,*,60
+L3.OPS74.UMUR_PELANGGAN_E10,o=paket langganan usaha kecil dan menengah,*,30
+L3.OPS74.UMUR_PELANGGAN_E10,o=paket lisensi perpetual dengan pemeliharaan,*,120
+L3.OPS74.BIAYA_AKTIVASI_E10,o=paket langganan perusahaan|c=langganan perusahaan,*,15000000
+L3.OPS74.BIAYA_AKTIVASI_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,*,250000
+L3.OPS74.PORSI_PRABAYAR_E10,o=paket langganan perusahaan,*,0.4
+L3.OPS74.PORSI_PRABAYAR_E10,o=paket langganan usaha kecil dan menengah,*,0.5
+L3.OPS74.HARI_MUKA_E10,o=paket langganan perusahaan,*,90
+L3.OPS74.HARI_MUKA_E10,o=paket langganan usaha kecil dan menengah,*,30
+L3.OPS74.PORSI_KEDALUWARSA_E10,o=paket langganan usaha kecil dan menengah,*,0.02
+L3.OPS74.HARI_BELUM_TAGIH_E10,o=paket langganan perusahaan,*,15
+L3.OPS74.HARI_BELUM_TAGIH_E10,o=paket langganan usaha kecil dan menengah,*,5
+L3.OPS74.PUNGUTAN_PCT_E10,c=langganan perusahaan,*,0.005
+L3.OPS74.PUNGUTAN_PCT_E10,c=langganan usaha kecil dan menengah,*,0.005
+L3.OPS74.HARI_BAYAR_PUNGUTAN_E10,,*,30
+L3.OPS74.HARGA_USD_E10,v=perangkat gerbang pelanggan,2027-01,420
+L3.OPS74.HARGA_USD_E10,v=perangkat gerbang pelanggan,2027-02,420
+L3.OPS74.HARGA_USD_E10,v=perangkat gerbang pelanggan,2027-03,410
+L3.OPS74.HARGA_LOKAL_E10,v=perangkat akses pelanggan,*,250000
+L3.OPS74.DIO_PERANGKAT_E10,v=perangkat gerbang pelanggan,*,30
+L3.OPS74.DIO_PERANGKAT_E10,v=perangkat akses pelanggan,*,20
+L3.OPS74.HARGA_PASANG_E10,v=perangkat gerbang pelanggan,*,6500000
+L3.OPS74.HARGA_PASANG_E10,v=perangkat akses pelanggan,*,260000
+L3.OPS74.UMUR_PERANGKAT_E10,v=perangkat gerbang pelanggan,*,48
+L3.OPS74.UMUR_PERANGKAT_E10,v=perangkat akses pelanggan,*,36
+L3.OPS74.JAM_FASE_E10,h=riset,2027-01,600
+L3.OPS74.JAM_FASE_E10,h=riset,2027-02,550
+L3.OPS74.JAM_FASE_E10,h=riset,2027-03,600
+L3.OPS74.JAM_FASE_E10,h=pengembangan,2027-01,2400
+L3.OPS74.JAM_FASE_E10,h=pengembangan,2027-02,2600
+L3.OPS74.JAM_FASE_E10,h=pengembangan,2027-03,2200
+L3.OPS74.JAM_FASE_E10,h=pemeliharaan,2027-01,1500
+L3.OPS74.JAM_FASE_E10,h=pemeliharaan,2027-02,1400
+L3.OPS74.JAM_FASE_E10,h=pemeliharaan,2027-03,1600
+L3.OPS74.JAM_OPERASI_E10,,2027-01,3200
+L3.OPS74.JAM_OPERASI_E10,,2027-02,3000
+L3.OPS74.JAM_OPERASI_E10,,2027-03,3300
+L3.OPS74.JAM_PRODUKTIF_E10,,*,150
+L3.OPS74.PORSI_KAPITAL_E10,h=pengembangan,*,1
+L3.OPS74.PORSI_RILIS_E10,,2027-03,0.6
+L3.OPS74.UMUR_MANFAAT_E10,,*,36
+L3.OPS74.KOMISI_UNIT_E10,o=paket langganan perusahaan|c=langganan perusahaan,*,25000000
+L3.OPS74.KOMISI_UNIT_E10,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,*,300000
+L3.OPS74.PORSI_PERPANJANG_E10,o=paket langganan perusahaan,*,0.03
+L3.OPS74.KOMISI_PERP_UNIT_E10,o=paket langganan perusahaan,*,4000000
+L3.OPS74.PAKAI_BIAYA_E10,o=paket langganan perusahaan|y=hosting cloud per penyewa,*,20
+L3.OPS74.PAKAI_BIAYA_E10,o=paket langganan usaha kecil dan menengah|y=hosting cloud per penyewa,*,1
+L3.OPS74.PAKAI_BIAYA_E10,o=paket lisensi perpetual dengan pemeliharaan|y=hosting cloud per penyewa,*,2
+L3.OPS74.PAKAI_BIAYA_E10,o=paket langganan perusahaan|y=lisensi pihak ketiga per pengguna,*,50
+L3.OPS74.PAKAI_BIAYA_E10,o=paket langganan usaha kecil dan menengah|y=lisensi pihak ketiga per pengguna,*,3
+L3.OPS74.PAKAI_BIAYA_E10,o=paket langganan usaha kecil dan menengah|y=bagi hasil mitra,*,0.3
+L3.OPS74.PAKAI_BIAYA_E10,o=paket langganan perusahaan|y=konektivitas dan interkoneksi,*,1
+L3.OPS74.HARGA_BIAYA_E10,y=hosting cloud per penyewa,2027-01,110000
+L3.OPS74.HARGA_BIAYA_E10,y=hosting cloud per penyewa,2027-02,110000
+L3.OPS74.HARGA_BIAYA_E10,y=hosting cloud per penyewa,2027-03,105000
+L3.OPS74.HARGA_BIAYA_E10,y=lisensi pihak ketiga per pengguna,*,32000
+L3.OPS74.HARGA_BIAYA_E10,y=bagi hasil mitra,*,90000
+L3.OPS74.HARGA_BIAYA_E10,y=konektivitas dan interkoneksi,*,400000
+L3.OPS74.TIKET_PER_PEL_E10,o=paket langganan perusahaan,*,2
+L3.OPS74.BIAYA_TIKET_E10,o=paket langganan perusahaan,*,250000
+L3.OPS74.TIKET_PER_PEL_E10,o=paket langganan usaha kecil dan menengah,*,0.15
+L3.OPS74.BIAYA_TIKET_E10,o=paket langganan usaha kecil dan menengah,*,60000
+L3.OPS74.TIKET_PER_PEL_E10,o=paket lisensi perpetual dengan pemeliharaan,*,1.5
+L3.OPS74.BIAYA_TIKET_E10,o=paket lisensi perpetual dengan pemeliharaan,*,300000
+L3.OPS74.VOL_DISTRIBUSI_E10,,2027-01,9
+L3.OPS74.VOL_DISTRIBUSI_E10,,2027-02,7
+L3.OPS74.VOL_DISTRIBUSI_E10,,2027-03,10
+L3.OPS74.BIAYA_PASOKAN_UNIT_E10,,*,56430000
+L3.OPS74.POOL_PUSAT_DATA_DASAR_E10,,*,320000000
+L3.OPS74.POOL_KEAMANAN_DASAR_E10,,*,160000000
+L3.OPS74.POOL_PEML_PLATFORM_DASAR_E10,,*,110000000
+L3.OPS74.POOL_ASURANSI_DASAR_E10,,*,35000000
+L3.OPS74.POOL_VAR_PCT_E10,g=biaya SDM operasi layanan,*,0.2
+L3.OPS74.POOL_VAR_PCT_E10,g=upah tidak langsung,*,0.1
+L3.OPS74.POOL_VAR_PCT_E10,g=pusat data dan kolokasi,*,0.4
+L3.OPS74.POOL_VAR_PCT_E10,g=pemeliharaan platform dan jaringan,*,0.3
+L3.OPS74.KAP_NORMAL_E10,,*,0.75
+L3.OPS74.JAM_ORANG_PLAN_E10,o=paket langganan perusahaan,*,1800
+L3.OPS74.LUAS_PLAN_E10,o=paket langganan perusahaan,*,300
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket langganan perusahaan,2027-01,60000
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket langganan perusahaan,2027-02,57000
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket langganan perusahaan,2027-03,63000
+L3.OPS74.JAM_ORANG_PLAN_E10,o=paket langganan usaha kecil dan menengah,*,1200
+L3.OPS74.LUAS_PLAN_E10,o=paket langganan usaha kecil dan menengah,*,200
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket langganan usaha kecil dan menengah,2027-01,40000
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket langganan usaha kecil dan menengah,2027-02,38000
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket langganan usaha kecil dan menengah,2027-03,42000
+L3.OPS74.JAM_ORANG_PLAN_E10,o=paket lisensi perpetual dengan pemeliharaan,*,200
+L3.OPS74.LUAS_PLAN_E10,o=paket lisensi perpetual dengan pemeliharaan,*,50
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket lisensi perpetual dengan pemeliharaan,2027-01,6000
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket lisensi perpetual dengan pemeliharaan,2027-02,5700
+L3.OPS74.JAM_MESIN_PLAN_E10,o=paket lisensi perpetual dengan pemeliharaan,2027-03,6300
+L3.OPS74.GARANSI_PCT_E10,o=paket langganan perusahaan,*,0.02
+L3.OPS74.GARANSI_PCT_E10,o=paket langganan usaha kecil dan menengah,*,0.02
+L3.OPS74.GARANSI_PCT_E10,o=paket lisensi perpetual dengan pemeliharaan,*,0.01
+L3.OPS74.PORSI_SELESAI_GARANSI_E10,,*,0.2
+L3.OPS74.BEBAN_RUGI_KONTRAK_E10,,2027-02,150000000
+L3.OPS74.PAKAI_RUGI_KONTRAK_E10,,2027-03,50000000
+L3.OPS74.PORSI_BERSAMA_E10,,*,0.55
+L2.E10.POOL_PUSAT_DATA_TARIF,,*,2500
+L2.E10.POOL_PEML_PLATFORM_TARIF,,*,5000
+L3.OPS74.PORSI_PERAN_E8,r=konsultan implementasi,*,0.28
+L3.OPS74.JAM_SHIFT_E8,r=konsultan implementasi,*,8
+L3.OPS74.HARI_ABSEN_E8,r=konsultan implementasi,*,1.5
+L3.OPS74.JAM_LEMBUR_E8,r=konsultan implementasi,*,300
+L3.OPS74.HC_HARIAN_R_E8,r=konsultan implementasi,*,3
+L3.OPS74.PORSI_PERAN_E8,r=analis bisnis,*,0.11
+L3.OPS74.JAM_SHIFT_E8,r=analis bisnis,*,8
+L3.OPS74.HARI_ABSEN_E8,r=analis bisnis,*,1
+L3.OPS74.JAM_LEMBUR_E8,r=analis bisnis,*,60
+L3.OPS74.PORSI_PERAN_E8,r=manajer proyek,*,0.06
+L3.OPS74.JAM_SHIFT_E8,r=manajer proyek,*,8
+L3.OPS74.HARI_ABSEN_E8,r=manajer proyek,*,1
+L3.OPS74.JAM_LEMBUR_E8,r=manajer proyek,*,40
+L3.OPS74.UNIT_ALAT_E8,s=lingkungan uji dan staging,*,6
+L3.OPS74.JAM_OPERASI_ALAT_E8,s=lingkungan uji dan staging,*,20
+L3.OPS74.HENTI_ALAT_PCT_E8,s=lingkungan uji dan staging,*,0.05
+L3.OPS74.JAM_ALAT_UNIT_E8,p=implementasi dan kustomisasi|s=lingkungan uji dan staging,*,40
+L3.OPS74.JAM_ALAT_UNIT_E8,p=dukungan berbayar berbasis jam|s=lingkungan uji dan staging,*,0.2
+L3.OPS74.JAM_UNIT_E8,p=implementasi dan kustomisasi|r=konsultan implementasi,*,80
+L3.OPS74.JAM_UNIT_E8,p=implementasi dan kustomisasi|r=analis bisnis,*,34
+L3.OPS74.JAM_UNIT_E8,p=implementasi dan kustomisasi|r=manajer proyek,*,14
+L3.OPS74.JAM_UNIT_E8,p=dukungan berbayar berbasis jam|r=konsultan implementasi,*,1
+L3.OPS74.JAM_UNIT_E8,p=dukungan berbayar berbasis jam|r=manajer proyek,*,0.05
+L3.OPS74.ULANG_PCT_E8,p=implementasi dan kustomisasi,*,0.05
+L3.OPS74.QC_PCT_E8,p=implementasi dan kustomisasi,*,0.08
+L3.OPS74.QC_PCT_E8,p=dukungan berbayar berbasis jam,*,0.03
+L3.OPS74.TUNGGU_PCT_E8,p=implementasi dan kustomisasi,*,0.06
+L3.OPS74.PERMINTAAN_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-01,45
+L3.OPS74.PERMINTAAN_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-02,35
+L3.OPS74.PERMINTAAN_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-03,55
+L3.OPS74.TOLAK_UNIT_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-01,0
+L3.OPS74.TOLAK_UNIT_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-02,0
+L3.OPS74.TOLAK_UNIT_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-03,5
+L3.OPS74.PERMINTAAN_E8,p=dukungan berbayar berbasis jam|c=dukungan berbayar berbasis jam,2027-01,1100
+L3.OPS74.PERMINTAAN_E8,p=dukungan berbayar berbasis jam|c=dukungan berbayar berbasis jam,2027-02,800
+L3.OPS74.PERMINTAAN_E8,p=dukungan berbayar berbasis jam|c=dukungan berbayar berbasis jam,2027-03,1250
+L3.OPS74.VOL_TAK_TAGIH_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-01,2
+L3.OPS74.VOL_TAK_TAGIH_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-02,1
+L3.OPS74.VOL_TAK_TAGIH_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-03,2
+L3.OPS74.HARGA_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,*,60000000
+L3.OPS74.HARGA_E8,p=dukungan berbayar berbasis jam|c=dukungan berbayar berbasis jam,*,450000
+L3.OPS74.DISKON_PCT_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,*,0.05
+L3.OPS74.POTONGAN_SLA_PCT_E8,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,*,0.01
+L3.OPS74.POTONGAN_SLA_PCT_E8,p=dukungan berbayar berbasis jam|c=dukungan berbayar berbasis jam,*,0.02
+L3.OPS74.TAGIH_DINAS_PCT_E8,p=implementasi dan kustomisasi,*,0.6
+L3.OPS74.HARI_BELUM_TAGIH_E8,c=implementasi dan kustomisasi,*,12
+L3.OPS74.HARI_BELUM_TAGIH_E8,c=dukungan berbayar berbasis jam,*,20
+L3.OPS74.UM_KONTRAK_TERIMA_E8,c=implementasi dan kustomisasi,2027-01,600000000
+L3.OPS74.UM_KONTRAK_TERIMA_E8,c=implementasi dan kustomisasi,2027-03,450000000
+L3.OPS74.BEBAN_JUAL_LAIN_E8,c=implementasi dan kustomisasi,2027-01,35000000
+L3.OPS74.BEBAN_JUAL_LAIN_E8,c=implementasi dan kustomisasi,2027-02,30000000
+L3.OPS74.BEBAN_JUAL_LAIN_E8,c=implementasi dan kustomisasi,2027-03,40000000
+L3.OPS74.RESEP_E8,p=implementasi dan kustomisasi|m=lisensi alat bantu proyek,*,1
+L3.OPS74.SELISIH_PAKAI_E8,m=lisensi alat bantu proyek,*,0.02
+L3.OPS74.HARGA_USD_E8,m=lisensi alat bantu proyek,2027-01,150
+L3.OPS74.HARGA_USD_E8,m=lisensi alat bantu proyek,2027-02,150
+L3.OPS74.HARGA_USD_E8,m=lisensi alat bantu proyek,2027-03,155
+L3.OPS74.DIO_BAHAN_E8,m=lisensi alat bantu proyek,*,15
+L3.OPS74.DINAS_UNIT_E8,p=implementasi dan kustomisasi,*,3
+L3.OPS74.TARIF_DINAS_E8,p=implementasi dan kustomisasi,*,2500000
+L3.OPS74.HARI_UM_DINAS_E8,,*,10
+L3.OPS74.SUBKON_UNIT_E8,p=implementasi dan kustomisasi,*,4000000
+L3.OPS74.BIAYA_LAIN_E8,p=implementasi dan kustomisasi,2027-02,40000000
+L3.OPS74.POOL_PEML_ALAT_DASAR_E8,,*,25000000
+L3.OPS74.POOL_KENDARAAN_DASAR_E8,,*,20000000
+L3.OPS74.POOL_LISENSI_DASAR_E8,,*,45000000
+L3.OPS74.POOL_UTIL_OPS_DASAR_E8,,*,15000000
+L3.OPS74.POOL_ASURANSI_OPS_DASAR_E8,,*,12000000
+L3.OPS74.POOL_PELATIHAN_DASAR_E8,,*,40000000
+L3.OPS74.POOL_PEML_FASILITAS_DASAR_E8,,*,10000000
+L3.OPS74.POOL_VAR_PCT_E8,g=upah tidak langsung,*,0.2
+L3.OPS74.POOL_VAR_PCT_E8,g=pemeliharaan dan kalibrasi peralatan,*,0.3
+L3.OPS74.POOL_VAR_PCT_E8,g=kendaraan operasional,*,0.5
+L3.OPS74.POOL_VAR_PCT_E8,g=utilitas operasi,*,0.5
+L3.OPS74.KAP_NORMAL_E8,,*,0.85
+L3.OPS74.LUAS_JASA_E8,p=implementasi dan kustomisasi,*,400
+L3.OPS74.LUAS_JASA_E8,p=dukungan berbayar berbasis jam,*,150
+L3.OPS74.PORSI_BERSAMA_E8,,*,0.45
+L3.OPS74.PORSI_INTERNAL_E8,c=implementasi dan kustomisasi,*,0.2
+L3.OPS74.PORSI_KAPITAL_E8,,2027-02,0.1
+L3.OPS74.PORSI_KAPITAL_E8,,2027-03,0.1
+L3.OPS74.MASA_AMORT_PENGEMBANGAN_E8,,*,36
+L2.E8.POOL_PEML_ALAT_TARIF,,*,3000
+L2.E8.POOL_KENDARAAN_TARIF,,*,2000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-01,1500
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-02,1500
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-03,1600

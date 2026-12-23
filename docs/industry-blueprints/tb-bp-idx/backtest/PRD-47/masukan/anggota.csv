@@ -1,0 +1,74 @@
+dimensi,lingkup,anggota,atribut
+c,L1,penjualan ready mix,
+c,L1,penjualan precast putus,
+c,L1,pasokan ke kontrak precast,
+c,L1,pemilik swasta,
+c,L1,pemilik pemerintah,
+p,E2,beton siap pakai mutu rendah,
+p,E2,beton siap pakai mutu tinggi,
+p,E2,precast struktur,
+p,E2,precast pelat dan dinding,
+c,E2,penjualan ready mix,
+c,E2,penjualan precast putus,
+c,E2,pasokan ke kontrak precast,
+s,E2,batching,L2.E2.BASIS_UPAH=BORONG
+s,E2,pencetakan precast,L2.E2.BASIS_UPAH=JAM
+s,E2,curing dan finishing,L2.E2.BASIS_UPAH=BORONG
+m,E2,semen,
+m,E2,agregat,
+m,E2,admixture dan air,
+m,E2,besi tulangan,
+j,E2,listrik plant,
+j,E2,solar plant,
+g,E2,SDM tidak langsung plant,
+g,E2,staf plant,
+g,E2,penyusutan plant,
+g,E2,listrik plant umum,
+g,E2,air dan utilitas plant,
+g,E2,pemeliharaan mesin plant,
+g,E2,pemeliharaan bangunan plant,
+g,E2,rumah tangga plant,
+g,E2,mutu dan laboratorium,
+g,E2,asuransi plant,
+r,E7,kontrak precast gedung,
+r,E7,kontrak precast infrastruktur,
+i,E7,ereksi struktur,L2.E7.BASIS_UPAH=JAM
+i,E7,ereksi pelat dan dinding,L2.E7.BASIS_UPAH=BORONG
+i,E7,sambungan dan grouting,L2.E7.BASIS_UPAH=JAM
+c,E7,pemilik swasta,
+c,E7,pemilik pemerintah,
+m,E7,elemen struktur,
+m,E7,elemen pelat dan dinding,
+m,E7,grout dan bahan sambung,
+s,E7,crane ereksi,
+s,E7,trailer angkut,
+s,E7,regu ereksi,
+g,E7,sdm tidak langsung lapangan,
+g,E7,staf proyek,
+g,E7,penyusutan alat,
+g,E7,kantor lapangan,
+g,E7,utilitas lapangan,
+g,E7,pemeliharaan alat,
+g,E7,keselamatan kerja,
+g,E7,asuransi konstruksi,
+g,E7,pengamanan lokasi,
+g,E7,uji mutu lapangan,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+a,L1,batching plant dan cetakan,L1.11.TUJUAN=PABRIK
+a,L1,truk mixer dan pompa,L1.11.TUJUAN=PABRIK
+a,L1,crane ereksi baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional lapangan,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,lahan yard sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

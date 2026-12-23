@@ -1,0 +1,40 @@
+id,dimensi,satuan,label_id
+L3.OPS33.VOL_DINE_IN,p,unit,Porsi dine-in dari cover yang terlayani
+L3.OPS33.KIRIM_KE_DAPUR,p,unit,Bahan keluar dari gudang sama dengan pembelian bahan dapur engine BOM
+L3.OPS33.HARGA_JUAL_TRANSFER,p,Rp/unit,Harga jual transfer gudang ke dapur
+L3.OPS33.KOMISI_PLATFORM,-,Rp,Komisi platform atas penjualan delivery
+L2.E1.STOK_TARGET,p,unit,Stok target akhir bulan
+L2.E1.BELI_UNIT,p,unit,Unit dibeli
+L2.E1.UTILISASI,s,%,"Utilisasi aktivitas (tertinggi dari jam alat, kapasitas unit, dan jam orang)"
+L2.E1.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit persediaan
+L2.E1.STOK_UNIT,p,unit,Stok akhir dalam unit
+L2.E1.SUSUT_RP,p,Rp,Beban susut dan selisih persediaan
+L2.E1.AFKIR,p,Rp,Penghapusan persediaan rusak atau kedaluwarsa
+L2.E1.SALDO_DAGANG,p,Rp,Saldo persediaan barang dagang
+L2.E1.IF_PDPT_INTERNAL,-,Rp,Ekspor: penjualan ke engine lain dalam paket
+L2.E1.IDLE,-,Rp,Beban kapasitas gudang menganggur
+L2.E1.OVH_PRODUK,p,Rp,Biaya gudang per produk
+L2.E1.UPAH_PRODUK,p,Rp,Upah layan langsung per produk
+L2.E2.INPUT_STASIUN,"p,s",unit,Unit masuk stasiun
+L2.E2.UTIL_PENENTU,-,%,Utilisasi stasiun penentu
+L2.E2.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E2.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E2.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E2.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E2.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E2.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E2.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E2.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E2.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E2.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E5.KAP_BULAN,t,unit-waktu,Kapasitas per bulan dalam unit-waktu
+L2.E5.TERJUAL,"t,c",unit-waktu,Unit-waktu terjual
+L2.E5.OKUPANSI_TOTAL,-,%,Okupansi seluruh tipe
+L2.E5.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E5.PDPT_NETO,"t,c",Rp,Pendapatan bersih kapasitas
+L2.E5.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E5.ENERGI_T,t,Rp,Biaya energi langsung menurut tipe
+L2.E5.UPAH_T,t,Rp,Upah langsung per tipe
+L2.E5.OVH_T,t,Rp,Overhead menurut tipe
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe

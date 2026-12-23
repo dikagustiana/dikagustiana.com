@@ -1,0 +1,27 @@
+nama,id,lama,baru
+permintaan tidak dikalikan jumlah toko,L3.OPS32.UNIT_PESAN_MODEL, * L3.OPS32.JUMLAH_TOKO,
+promo dari pendapatan kotor bukan setelah diskon,L2.E1.PROMO,"(L2.E1.PDPT_KOTOR[p,c] - L2.E1.DISKON[p,c]) * ","L2.E1.PDPT_KOTOR[p,c] * "
+retur dihitung dari pendapatan kotor bukan setelah diskon dan promo,L2.E1.RETUR,"(L2.E1.PDPT_KOTOR[p,c] - L2.E1.DISKON[p,c] - L2.E1.PROMO[p,c]) * ","L2.E1.PDPT_KOTOR[p,c] * "
+MDR dari pendapatan kotor bukan neto,L2.E1.BIAYA_SALURAN,"L2.E1.PDPT_NETO[p,c]","L2.E1.PDPT_KOTOR[p,c]"
+subsidi cicilan dari unit dipesan bukan unit terjual,L3.OPS32.SUBSIDI_CICILAN,L2.E1.UNIT_KANAL[c],"JUMLAH_p(L2.E1.VOL_PESAN[p,c])"
+beban garansi dari pendapatan kotor bukan neto,L2.E1.BEBAN_GARANSI,"L2.E1.PDPT_NETO[p,c]","L2.E1.PDPT_KOTOR[p,c]"
+volume jasa dari unit dipesan bukan unit terjual,L3.OPS32.VOL_PAKET,JUMLAH_p(L2.E1.VOL_JUAL_P[p]),"JUMLAH_p(JUMLAH_c(L2.E1.VOL_PESAN[p,c]))"
+suku cadang jasa lupa indeks inflasi,L2.E1.HPP_JASA, * L1.1.IDX_INFL,
+jumlah teknisi tanpa volume jasa,L3.OPS32.HC_TEKNISI,JUMLAH_v(L2.E1.VOL_JASA[v] * L3.OPS32.JAM_TEKNISI[v]),JUMLAH_v(L3.OPS32.JAM_TEKNISI[v])
+PPN keluaran tanpa pendapatan jasa,L1.13.PPN_KELUARAN, + L2.IF.PDPT_SAMPINGAN,
+trip memakai hitungan yang lebih kecil,L2.E1.TRIP,MAKS(JIKA(L2.E1.DROP_TRIP,MIN(JIKA(L2.E1.DROP_TRIP
+BBM armada lupa indeks inflasi,L2.E1.BIAYA_BBM, * L1.1.IDX_INFL,
+jasa angkut pihak ketiga untuk seluruh unit kanal,L2.E1.BIAYA_ANGKUT, * (L1.0.SATU - L2.E1.PORSI_SENDIRI[c]),
+target stok memakai penjualan bulan itu bukan bulan berikut,L2.E1.STOK_TARGET,BERIKUT(L2.E1.VOL_JUAL_P[p]),L2.E1.VOL_JUAL_P[p]
+hari pengaman lupa hari stok tambahan,L3.OPS32.PENGAMAN_TOTAL, + L3.OPS32.HARI_STOK_TAMBAH[p],
+selisih terima lupa unit kurang terima,L3.OPS32.SELISIH_TERIMA, + L3.OPS32.KURANG_TERIMA_PCT[p],
+harga perolehan lupa ongkos masuk,L2.E1.HARGA_BELI, + L2.E1.ONGKOS_MASUK[p],
+persen rabat tanpa pencapaian target,L3.OPS32.RABAT_PCT,L3.OPS32.CAPAI_TARGET[r] * ,
+potongan NRV tanpa dikurangi price protection,L3.OPS32.NRV_MODEL_LAMA,"MAKS(L1.0.NOL, L3.OPS32.PENURUNAN_HARGA_UNIT[p] - L3.OPS32.PP_KUM_UNIT[p])",L3.OPS32.PENURUNAN_HARGA_UNIT[p]
+price protection dikurangkan hanya pada bulan diterima,L3.OPS32.PP_KUM_UNIT,AWAL(L3.OPS32.PP_KUM_UNIT[p]) + ,
+potongan NRV dibagi harga perolehan bukan biaya rata-rata,L3.OPS32.NRV_MODEL_LAMA,/ L2.E1.HPP_UNIT[p],/ L2.E1.HARGA_BELI[p]
+penyisihan untuk seluruh saldo tanpa porsi umur lama,L2.E1.PENYISIHAN_SALDO, * L2.E1.USANG_PCT[p],
+beban pokok barang tidak dikurangi unit retur,L2.E1.HPP_BARANG,(L2.E1.VOL_JUAL_P[p] - L2.E1.UNIT_RETUR[p]),L2.E1.VOL_JUAL_P[p]
+piutang prinsipal tidak dikurangi klaim ditolak,L2.E1.PIUTANG_PRINSIPAL,(L2.E1.KLAIM_TERHITUNG[r] - L2.E1.KLAIM_DITOLAK[r]),L2.E1.KLAIM_TERHITUNG[r]
+upah harian dan borongan lupa indeks upah,L2.E1.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+tarif listrik lupa indeks inflasi,L2.E1.POOL_LISTRIK_GERAK,JUMLAH_p(L2.E1.JAM_MESIN_P[p]) * L1.1.IDX_INFL,JUMLAH_p(L2.E1.JAM_MESIN_P[p])

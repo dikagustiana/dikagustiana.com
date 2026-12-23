@@ -1,0 +1,56 @@
+id,lapis,bagian,label_id,label_en,satuan,tipe,arus_saldo,rumus,dimensi,sifat,basis_alokasi,masuk_ke,ue_node,fsli_ref,tie_ref,langkah,fsli,akun_penampung,sumber_aktual,catatan,pemilik,jenis_link
+L3.PRD03.PRODUK,3,3,Anggota produk,Product members,daftar,DIMENSI,TEKS,,p,,,L2.E2.PRODUK,,,,PR-E1.2,,,,Roti tawar; roti manis; kue dan cake; biskuit dan kukis; makanan ringan goreng. Satuan unit = pak,PPIC,
+L3.PRD03.STASIUN,3,2,Anggota stasiun,Station members,daftar,DIMENSI,TEKS,,s,,,L2.E2.STASIUN,,,,PR-E2.1; PR-E3.1; PR-E4.1; PR-E5.1,,,,timbang dan campur; fermentasi dan bentuk; oven; kemas,Staf gudang bahan,
+L3.PRD03.BAHAN,3,5,Anggota bahan,Material members,daftar,DIMENSI,TEKS,,m,,,L2.E2.BAHAN,,,,PR-E1.1,,,,Tepung terigu; gula; lemak dan margarin; minyak goreng; telur; ragi; bahan susu; bahan tambahan pangan; perisa; kemasan primer; karton; label,R&D / kepala produksi,
+L3.PRD03.KANAL,3,3,Anggota kanal,Channel members,daftar,DIMENSI,TEKS,,c,,,L2.E2.KANAL,,,,PR-E7.2,,,,Ritel modern; pasar tradisional atau distributor; institusi dan horeka; daring,Staf gudang,
+L3.PRD03.JENIS_ENERGI,3,6,Anggota energi,Energy members,daftar,DIMENSI,TEKS,,j,,,L2.E2.JENIS_ENERGI,,,,PR-E4.1,,,,Gas; listrik,Operator oven/fryer,
+L3.PRD03.BERAT_PAK,3,5,Berat standar per pak,Standard pack weight,gram/pak,ASUMSI,TARIF,,p,,,,,,,PR-E1.1,,,,,R&D / kepala produksi,
+L3.PRD03.OVERWEIGHT,3,5,Kelebihan berat,Overweight,%,ASUMSI,TARIF,,p,,,,rm,,,PR-E3.1,,,Sampel timbang,,Operator divider/sheeter,
+L3.PRD03.SUSUT_MASAK,3,5,Susut pemanggangan atau penggorengan,Bake or fry loss,%,ASUMSI,TARIF,,p,,,,,,,PR-E4.3,,,,,Operator,
+L3.PRD03.BERAT_ADONAN_BATCH,3,5,Berat adonan per batch,Dough weight per batch,kg,ASUMSI,KUANTITAS,,p,,,,,,,PR-E2.5,,,,,Operator mixer,
+L3.PRD03.TAKARAN_BATCH,3,5,Takaran bahan adonan per batch,Dough ingredient per batch,satuan,ASUMSI,KUANTITAS,,"p,m",,,,,,,PR-E1.1,,,Resep,,R&D / kepala produksi,
+L3.PRD03.PAK_PER_BATCH,3,5,Pak per batch sebelum reject,Packs per batch before reject,pak,RUMUS,KUANTITAS,"JIKA(L3.PRD03.BERAT_PAK[p] * (L1.0.SATU + L3.PRD03.OVERWEIGHT[p]), L3.PRD03.BERAT_ADONAN_BATCH[p] * (L1.0.SATU - L3.PRD03.SUSUT_MASAK[p]) * L1.0.GRAM_PER_KG / (L3.PRD03.BERAT_PAK[p] * (L1.0.SATU + L3.PRD03.OVERWEIGHT[p])), L1.0.NOL)",p,,,,rm,,,PR-E3.4,,,,,Operator,DEFINISI
+L3.PRD03.KELOMPOK_BAHAN,3,5,Kelompok bahan,Material group,teks,ASUMSI,TEKS,,m,,,,,,,PR-E1.1,,,,ADONAN; MINYAK; KEMASAN,R&D / kepala produksi,
+L3.PRD03.BASIS_PAKAI_KEMASAN,3,5,Basis pemakaian bahan kelompok kemasan,Usage basis of packaging materials,teks,RUMUS,TEKS,BAGUS,m,,,L2.E2.BASIS_PAKAI[m: L3.PRD03.KELOMPOK_BAHAN=KEMASAN],,,,PR-E5.2,,,,Kemasan dipakai per pak bagus,Operator kemas,DEFINISI
+L3.PRD03.BASIS_PAKAI_MINYAK,3,5,Basis pemakaian bahan kelompok minyak,Usage basis of frying oil,teks,RUMUS,TEKS,PROSES,m,,,L2.E2.BASIS_PAKAI[m: L3.PRD03.KELOMPOK_BAHAN=MINYAK],,,,PR-E4.2,,,,Minyak dipakai per unit keluar oven atau penggorengan,Operator fryer,DEFINISI
+L3.PRD03.STASIUN_GORENG,3,6,Stasiun oven atau penggorengan sebagai titik pakai minyak,Frying station flag,teks,RUMUS,TEKS,YA,s,,,L2.E2.STASIUN_PROSES[s=oven],,,,PR-E4.2,,,,,Operator fryer,DEFINISI
+L3.PRD03.RESEP_ADONAN,3,5,Resep adonan per pak,Dough recipe per pack,satuan/pak,RUMUS,TARIF,"JIKA(L3.PRD03.PAK_PER_BATCH[p], L3.PRD03.TAKARAN_BATCH[p,m: L3.PRD03.KELOMPOK_BAHAN=ADONAN] / L3.PRD03.PAK_PER_BATCH[p], L1.0.NOL)","p,m",,,"L2.E2.RESEP[p,m: L3.PRD03.KELOMPOK_BAHAN=ADONAN]",rm,,,PR-E1.1; PR-E2.6,,,,Mengisi baris bahan adonan,R&D / kepala produksi,DEFINISI
+L3.PRD03.OIL_UPTAKE,3,5,Minyak per kg hasil termasuk minyak buang,Oil per kg incl. discard,kg/kg,ASUMSI,TARIF,,p,,,,en,,,PR-E4.2,,,Liter tambah dan buang,Hanya produk goreng,Operator fryer,
+L3.PRD03.MINYAK_PAK,3,5,Minyak per pak,Oil per pack,kg/pak,RUMUS,TARIF,L3.PRD03.OIL_UPTAKE[p] * L3.PRD03.BERAT_PAK[p] / L1.0.GRAM_PER_KG,p,,,"L2.E2.RESEP[p,m=minyak goreng]",en,,,PR-E4.2,,,,,Operator fryer,DEFINISI
+L3.PRD03.KEMASAN_PAK,3,5,Kemasan per pak termasuk rusak,Packaging per pack incl. waste,lembar/pak,ASUMSI,TARIF,,p,,,"L2.E2.RESEP[p,m=kemasan primer]",pk,,,PR-E5.2,,,,,Operator kemas,
+L3.PRD03.GAS_UNIT,3,6,Gas oven per kg hasil,Oven gas per kg,m³/kg,ASUMSI,TARIF,,p,,,,en,,,PR-E4.1,,,,,Operator oven/fryer,
+L3.PRD03.GAS_PAK,3,6,Gas per pak,Gas per pack,m³/pak,RUMUS,TARIF,L3.PRD03.GAS_UNIT[p] * L3.PRD03.BERAT_PAK[p] / L1.0.GRAM_PER_KG,p,,,"L2.E2.ENERGI_UNIT[p,s=oven,j=gas]",en,,,PR-E4.1,,,,,Operator oven/fryer,DEFINISI
+L3.PRD03.LISTRIK_UNIT,3,6,Listrik lini per kg hasil,Line electricity per kg,kWh/kg,ASUMSI,TARIF,,p,,,,en,,,PR-E4.1,,,,,Operator oven/fryer,
+L3.PRD03.LISTRIK_PAK,3,6,Listrik per pak,Electricity per pack,kWh/pak,RUMUS,TARIF,L3.PRD03.LISTRIK_UNIT[p] * L3.PRD03.BERAT_PAK[p] / L1.0.GRAM_PER_KG,p,,,"L2.E2.ENERGI_UNIT[p,s=oven,j=listrik]",en,,,PR-E4.1,,,,,Operator oven/fryer,DEFINISI
+L3.PRD03.REJECT_OVEN,3,6,Reject oven atau penggorengan,Oven or fryer reject,%,ASUMSI,TARIF,,p,,,"L2.E2.REJECT_PCT[p,s=oven]",rj,,,PR-E4.3,,,,,Operator,
+L3.PRD03.REJECT_KEMAS,3,6,"Reject kemas (berat, seal)",Packing reject,%,ASUMSI,TARIF,,p,,,"L2.E2.REJECT_PCT[p,s=kemas]",rj,,,PR-E5.1,,,,,Operator kemas,
+L3.PRD03.TRIM_PCT,3,6,Trim adonan dipakai ulang,Dough trim reused,%,ASUMSI,TARIF,,p,,,,rj,,,PR-E3.3,,,,,Operator,
+L3.PRD03.REWORK_KEMAS,3,6,Rework dari kemas dipakai ulang,Packing rework reused,%,ASUMSI,TARIF,,p,,,,rj,,,PR-E2.5; PR-E5.4,,,,,Operator mixer,
+L3.PRD03.REWORK,3,6,Porsi rework dipakai ulang,Rework reuse share,%,RUMUS,TARIF,L3.PRD03.TRIM_PCT[p] + L3.PRD03.REWORK_KEMAS[p],p,,,L2.E2.REWORK_PCT,rj,,,PR-E3.3; PR-E5.4,,,,Nilai rework = bahan baru yang dihemat,Operator,DEFINISI
+L3.PRD03.KEBUTUHAN_BAHAN,3,5,Kebutuhan bahan per bahan,Material requirement,satuan,RUMUS,KUANTITAS,L2.E2.PAKAI_M[m],m,,,,,,,PR-E1.3,,,,Dipakai untuk rencana beli dan tanda kekurangan bahan sebelum shift,PPIC,DEFINISI
+L3.PRD03.TRADE_SPEND,3,3,Rasio program dagang,Trade spend ratio,%,ASUMSI,TARIF,,c,,,L2.E2.DISKON_PCT,p,,,PR-E7.2,,,,Sama untuk semua produk di kanal itu,Staf gudang,
+L3.PRD03.RETUR_PASAR,3,3,Retur pasar karena umur simpan,Stale market returns,%,ASUMSI,TARIF,,"p,c",,,L2.E2.RETUR_PCT,p,,,PR-E7.2,,,Pak retur per SKU per rute,,Staf gudang,
+L3.PRD03.KEDALUWARSA,3,6,Barang jadi kedaluwarsa di gudang,Expired stock rate,%,ASUMSI,TARIF,,p,,,L2.E2.PENGHAPUSAN_PCT,,F8,,PR-E5.5; PR-E7.3,,,,,Kepala shift,
+L3.PRD03.UMUR_SIMPAN,3,6,Umur simpan,Shelf life,hari,ASUMSI,KUANTITAS,,p,,,,,,,PR-E7.1,,,,,Staf gudang,
+L3.PRD03.CEK_UMUR,3,6,Cek hari stok tidak melebihi umur simpan,Stock days vs shelf life,hari,CEK,MEMO,"MIN(L1.0.NOL, L3.PRD03.UMUR_SIMPAN[p] - L2.E2.DIO_JADI[p])",p,,,,,,,,,,,,,
+L3.PRD03.BIAYA_RETUR_PAK,3,8,Biaya tarik dan musnah per pak retur,Return handling cost per pack,Rp/pak,ASUMSI,TARIF,,c,VAR,,,,,,PR-E7.3,,,,,Staf gudang,
+L3.PRD03.BIAYA_RETUR,3,8,Beban penanganan retur,Return handling expense,Rp,RUMUS,SUBTOTAL,"JUMLAH_p(L2.E2.VOL_JUAL_BP[p,c] * L2.E2.RETUR_PCT[p,c]) * L3.PRD03.BIAYA_RETUR_PAK[c]",c,VAR,,L2.E2.BEBAN_JUAL_LAIN,,,,PR-E7.3,Beban penjualan – retur,,,,Staf gudang,DEFINISI
+L3.PRD03.HARGA_NETO_PAK,3,3,Harga bersih per pak,Net price per pack,Rp/pak,RUMUS,TARIF,L2.E2.HARGA_NETO[p],p,,,,p,F1,,PR-E7.2,,,,,Staf gudang,DEFINISI
+L3.PRD03.BIAYA_PAK,3,6,Biaya per pak,Cost per pack,Rp/pak,RUMUS,TARIF,L2.E2.HPP_UNIT[p],p,,,,c,F4,,PR-E5.6,,,,,Kepala shift,DEFINISI
+L3.PRD03.BAHAN_PAK,3,6,Bahan per pak,Materials per pack,Rp/pak,RUMUS,TARIF,"JIKA(L2.E2.VOL_PROD[p], JUMLAH_m(L2.E2.BIAYA_BAHAN[p,m]) / L2.E2.VOL_PROD[p], L1.0.NOL)",p,,,,rm,F2;F5,,PR-E2.6,,,,,Operator mixer,DEFINISI
+L3.PRD03.FAKTOR_REJECT,3,6,Faktor reject,Reject factor,x,RUMUS,TARIF,"JIKA(L2.E2.VOL_PROD[p], L2.E2.INPUT_UNIT[p] / L2.E2.VOL_PROD[p], L1.0.NOL)",p,,,,rj,,,PR-E5.1,,,,,Operator kemas,DEFINISI
+L3.PRD03.ENERGI_PAK,3,6,Energi dan minyak per pak,Energy and oil per pack,Rp/pak,RUMUS,TARIF,"JIKA(L2.E2.VOL_PROD[p], (L2.E2.ENERGI[p] + L2.E2.BIAYA_BAHAN[p,m=minyak goreng]) / L2.E2.VOL_PROD[p], L1.0.NOL)",p,,,,en,F7,,PR-E4.4,,,,,Operator,DEFINISI
+L3.PRD03.KEMAS_PAK_RP,3,5,Biaya kemasan per pak,Packaging cost per pack,Rp/pak,RUMUS,TARIF,"JIKA(L2.E2.VOL_PROD[p], JUMLAH_m(L2.E2.BIAYA_BAHAN[p,m: L3.PRD03.KELOMPOK_BAHAN=KEMASAN]) / L2.E2.VOL_PROD[p], L1.0.NOL)",p,,,,pk,,,PR-E5.2,,,,,Operator kemas,DEFINISI
+L3.PRD03.UPAH_PAK,3,6,Upah per pak,Labour per pack,Rp/pak,RUMUS,TARIF,"JIKA(L2.E2.VOL_PROD[p], L2.E2.UPAH_PRODUK[p] / L2.E2.VOL_PROD[p], L1.0.NOL)",p,,,,lab,F6,,PR-E6.2,,,,,Staf HR,DEFINISI
+L3.PRD03.OVH_PAK,3,6,Overhead per pak,Overhead per pack,Rp/pak,RUMUS,TARIF,"JIKA(L2.E2.VOL_PROD[p], L2.E2.OVH_PRODUK[p] / L2.E2.VOL_PROD[p], L1.0.NOL)",p,,,,oh,F7,,PR-E6.3,,,,,Staf HR,DEFINISI
+L3.PRD03.WIP_PAK,3,6,Barang dalam proses per pak,WIP per pack,Rp/pak,RUMUS,TARIF,"JIKA(L2.E2.VOL_PROD[p], L2.E2.SALDO_WIP[p] / L2.E2.VOL_PROD[p], L1.0.NOL)",p,,,,,F3,,PR-E5.6,,,,,Kepala shift,DEFINISI
+L3.PRD03.OEE,3,2,Utilisasi oven (OEE sederhana),Oven utilisation,%,RUMUS,TARIF,L2.E2.UTILISASI[s=oven] * (L1.0.SATU - L3.PRD03.REJECT_OVEN[p]),p,,,,oee,,,PR-E6.1,,,,,Kepala shift,DEFINISI
+L3.PRD03.MARGIN_PAK,3,6,Margin kotor per pak,Gross margin per pack,Rp/pak,RUMUS,TARIF,L3.PRD03.HARGA_NETO_PAK[p] - L3.PRD03.BIAYA_PAK[p],p,,,,m,,,PR-E5.6,,,,,Kepala shift,DEFINISI
+L3.PRD03.TIMBANG_AKTUAL,3,5,Bahan ditimbang aktual,Actual weighed material,satuan,AKTUAL,KUANTITAS,,m,,,,,,,PR-E2.2,,,Catatan timbang per batch,,Operator timbang,
+L3.PRD03.CEK_RESEP,3,5,Cek pemakaian vs resep,Usage vs recipe check,satuan,CEK,MEMO,"JUMLAH_p(L2.E2.PAKAI[p,m]) - L3.PRD03.TIMBANG_AKTUAL[m]",m,,,,,,T1,PR-E2.6,,,,Hanya bulan AKTUAL; selisih dijelaskan per batch,Operator mixer,
+L3.PRD03.POTONG_AKTUAL,3,6,Potong terbentuk aktual,Pieces formed,unit,AKTUAL,KUANTITAS,,p,,,,,,,PR-E3.4,,,Catatan produksi,,Operator,
+L3.PRD03.REJECT_AKTUAL,3,6,Reject oven dan kemas aktual,Oven and packing rejects,unit,AKTUAL,KUANTITAS,,p,,,,,,,PR-E4.3; PR-E5.1,,,Catatan reject,,Operator,
+L3.PRD03.PAK_BAGUS_AKTUAL,3,6,Pak bagus aktual,Good packs,unit,AKTUAL,KUANTITAS,,p,,,,,,,PR-E5.1,,,Catatan produksi,,Operator kemas,
+L3.PRD03.CEK_POTONG,3,6,Cek keseimbangan potong,Piece balance check,unit,CEK,MEMO,L3.PRD03.POTONG_AKTUAL[p] - L3.PRD03.REJECT_AKTUAL[p] - L3.PRD03.PAK_BAGUS_AKTUAL[p],p,,,,,,T2,PR-E5.1,,,,,Operator kemas,
+L3.PRD03.RETUR_R2C,3,3,Retur per kanal menurut laporan penjualan,Returns per sales report,%,AKTUAL,TARIF,,"p,c",,,,,,,PR-E7.2,,,Laporan R2C,,Staf gudang,
+L3.PRD03.CEK_RETUR,3,3,Cek retur model vs laporan,Return rate check,%,CEK,MEMO,"L2.E2.RETUR_PCT[p,c] - L3.PRD03.RETUR_R2C[p,c]","p,c",,,,,,T3,PR-E7.2,,,,,Staf gudang,

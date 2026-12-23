@@ -1,0 +1,22 @@
+nama,id,lama,baru
+bagian mengikuti kegiatan tidak masuk overhead per tipe,L2.E5.OVH_T, + L2.E5.OVH_GERAK[t],
+tarif air memakai jam alat bukan palet-hari terjual,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+bagian mengikuti kegiatan listrik ikut nilai pool,L2.E5.POOL_NILAI,L2.E5.POOL_LISTRIK_POKOK,L2.E5.POOL_LISTRIK
+tarif listrik tanpa indeks inflasi,L2.E5.POOL_LISTRIK_GERAK, * L1.1.IDX_INFL,
+bagian listrik mengikuti kegiatan dibagi menurut palet-hari,L2.E5.OVH_GERAK,L2.E5.POOL_LISTRIK_GERAK * L2.E5.JAM_MESIN_T[t] / JUMLAH_t(L2.E5.JAM_MESIN_T[t]),L2.E5.POOL_LISTRIK_GERAK * L2.E5.VOL_OUTPUT_T[t] / JUMLAH_t(L2.E5.VOL_OUTPUT_T[t])
+pendapatan kotor dari terjual bukan ditagih,L2.E5.PDPT_KOTOR,"L2.E5.TAGIH[t,c]","L2.E5.TERJUAL[t,c]"
+klaim dihitung dari pendapatan kotor sebelum potongan,L2.E5.KLAIM,"(L2.E5.PDPT_KOTOR[t,c] - L2.E5.DISKON[t,c])","L2.E5.PDPT_KOTOR[t,c]"
+kapasitas memakai hari kalender tanpa hari tutup,L2.E5.KAP_BULAN,L2.E5.HARI_JUAL[t],L1.1.HARI_KAL
+terjual tidak dibatasi kapasitas,L2.E5.TERJUAL," * MIN(L1.0.SATU, JIKA(JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L2.E5.KAP_BULAN[t] / JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L1.0.NOL))",
+target stok bahan memakai bulan berjalan,L2.E5.STOK_TARGET,BERIKUT(L2.E5.PAKAI_M[m]),L2.E5.PAKAI_M[m]
+upah harian dan borongan tanpa indeks upah,L2.E5.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+upah langsung dibagi menurut jam alat,L2.E5.UPAH_T,L2.E5.JAM_ORANG_T[t] / JUMLAH_t(L2.E5.JAM_ORANG_T[t]),L2.E5.JAM_MESIN_T[t] / JUMLAH_t(L2.E5.JAM_MESIN_T[t])
+upah borongan layanan terlupa,L2.E5.UPAH_VARIABEL, + JUMLAH_q(L2.E5.VOL_LAYANAN_Q[q] * L2.E5.TARIF_BORONG_Q[q]),
+faktor serap tanpa okupansi normal,L2.E5.FAKTOR_SERAP,L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL,L2.E5.OKUPANSI_TOTAL
+beban kapasitas menganggur tidak masuk beban pokok,L2.E5.IF_HPP, + L2.E5.IDLE,
+dasar tagihan tidak dikurangi pembayaran di muka yang diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+pembayaran di muka diterima tanpa PPN keluaran,L2.E5.IF_DASAR_PPN, + L2.E5.TERIMA_MUKA[c],
+energi langsung tipe tanpa indeks inflasi,L2.E5.ENERGI_T, * L1.1.IDX_INFL,
+kilogram blasting tanpa porsi blast,L3.OPS40.KG_BLAST_POSISI_HARI, * L3.OPS40.PORSI_BLAST[t],
+minimum sewa tetap tanpa hari jual,L3.OPS40.MIN_EFEKTIF,"L3.OPS40.POSISI_SEWA_TETAP[t,c] * L2.E5.HARI_JUAL[t]","L3.OPS40.POSISI_SEWA_TETAP[t,c]"
+bahan layanan dinilai dengan harga beli,L2.E5.BIAYA_BAHAN_Q,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]

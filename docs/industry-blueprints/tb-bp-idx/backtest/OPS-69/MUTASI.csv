@@ -1,0 +1,26 @@
+nama,id,lama,baru
+minimum kontrak lisensi diabaikan,L2.E5.TAGIH,"MAKS(L2.E5.TERJUAL[t,c], L2.E5.MIN_TAGIH[t,c])","L2.E5.TERJUAL[t,c]"
+klaim dihitung dari pendapatan kotor sebelum potongan,L2.E5.KLAIM,"(L2.E5.PDPT_KOTOR[t,c] - L2.E5.DISKON[t,c])","L2.E5.PDPT_KOTOR[t,c]"
+dasar piutang E5 tidak dikurangi uang muka diperhitungkan,L2.E5.IF_DASAR_PIUTANG," - L2.E5.DIAKUI_MUKA[c]",
+dasar PPN E5 tanpa uang muka diterima,L2.E5.IF_DASAR_PPN," + L2.E5.TERIMA_MUKA[c]",
+penjualan internal lisensi tetap dikenai PPN keluaran,L2.E5.IF_DASAR_PPN," * (L1.0.SATU - L2.E5.PORSI_INTERNAL[c])",
+aset kontrak E5 memakai hari kerja,L2.E5.ASET_KONTRAK,L1.1.HARI_KAL,L1.1.HARI_KERJA
+faktor serap E5 tanpa batas atas 1,L2.E5.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL)",L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL
+tarif air dikali jam alat bukan unit terjual,L2.E5.POOL_AIR_GERAK,JUMLAH_t(L2.E5.VOL_OUTPUT_T[t]),JUMLAH_t(L2.E5.JAM_MESIN_T[t])
+energi langsung E5 tidak diindeks inflasi,L2.E5.ENERGI_T, * L1.1.IDX_INFL,
+upah langsung E5 tanpa porsi biaya bersama,L2.E5.UPAH_T, * L2.E5.PORSI_BERSAMA,
+amortisasi hak tanpa penambahan bulan itu,L2.E5.AMORT_HAK,"(AWAL(L2.E5.SALDO_HAK[o]) + L2.E5.TAMBAH_HAK[o])","AWAL(L2.E5.SALDO_HAK[o])"
+akresi liabilitas konsesi tidak dibagi 12,L2.E5.AKRESI_LIAB, / L1.0.BULAN_PER_TAHUN,
+bagi hasil disetor di bulan yang sama,L2.E5.SETOR_BAGI,"AWAL(L2.E5.SALDO_UTANG_BAGI[o])","L2.E5.BAGI_HASIL[o]"
+amortisasi konten tanpa kapitalisasi bulan itu,L2.E5.AMORT_KONTEN,"(AWAL(L2.E5.SALDO_KONTEN[w]) + L2.E5.KAP_KONTEN[w])","AWAL(L2.E5.SALDO_KONTEN[w])"
+penurunan nilai konten tanpa dikurangi amortisasi bulan itu,L2.E5.PENURUNAN_KONTEN," - L2.E5.AMORT_KONTEN[w]",
+kapitalisasi konten tanpa PPN masukan,L2.E5.BLOK_PPN_MASUKAN," + JUMLAH_w(L2.E5.KAP_KONTEN[w])",
+realisasi aset bundel tidak mengurangi pendapatan,L2.E10.PDPT_NETO," - L2.E10.REALISASI_BUNDEL[o,c]",
+alokasi harga perangkat tanpa imbalan masa komitmen,L2.E10.ALOK_PERANGKAT," + L2.E10.KOMITMEN_KONTRAK[o]",
+pendapatan aktivasi dari aktivasi ditagih bulan itu,L2.E10.PDPT_AKTIVASI,"AWAL(L2.E10.SALDO_AKTIVASI[o,c])","L2.E10.TAGIH_AKTIVASI[o,c]"
+pungutan regulator dari pendapatan neto,L2.E10.PUNGUTAN,"L2.E10.PDPT_KOTOR[o,c]","L2.E10.PDPT_NETO[o,c]"
+garansi dari perangkat ditagih,L2.E10.BEBAN_GARANSI_PLAN,"L2.E10.PDPT_PERANGKAT[o,c]","L2.E10.TAGIH_PERANGKAT[o,c]"
+penyusutan perangkat dipasang termasuk pengadaan bulan itu,L2.E10.PENY_PERANGKAT,"AWAL(L2.E10.ASET_PERANGKAT[v])","(AWAL(L2.E10.ASET_PERANGKAT[v]) + L2.E10.CAPEX_PERANGKAT[v])"
+harga perangkat USD tanpa kurs,L2.E10.HARGA_PERANGKAT, * L1.1.KURS,
+tagihan terbit tanpa perubahan aset bundel,L2.E10.TAGIH," - (L2.E10.ASET_BUNDEL[o,c] - AWAL(L2.E10.ASET_BUNDEL[o,c]))",
+sewa transponder tanpa porsi paket,L3.OPS69.PAKAI_TRANSPONDER, * L3.OPS69.PORSI_TRANSPONDER[o],

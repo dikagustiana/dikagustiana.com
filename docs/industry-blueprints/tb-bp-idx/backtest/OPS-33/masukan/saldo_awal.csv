@@ -1,0 +1,91 @@
+id,indeks,nilai
+L1.15.KAS,,650000000
+L1.14.PIUTANG,c=dine-in,18000000
+L1.14.PIUTANG,c=take-away,4000000
+L1.14.PIUTANG,c=delivery online,95000000
+L1.14.CKPN_SALDO,c=delivery online,475000
+L2.E1.STOK_UNIT,p=daging dan ayam beku,380
+L2.E1.SALDO_DAGANG,p=daging dan ayam beku,31920000
+L2.E1.PENYISIHAN_SALDO,p=daging dan ayam beku,0
+L2.E1.STOK_UNIT,p=sayur dan buah segar,120
+L2.E1.SALDO_DAGANG,p=sayur dan buah segar,2100000
+L2.E1.PENYISIHAN_SALDO,p=sayur dan buah segar,0
+L2.E1.STOK_UNIT,p=bahan kering dan bumbu,900
+L2.E1.SALDO_DAGANG,p=bahan kering dan bumbu,27900000
+L2.E1.PENYISIHAN_SALDO,p=bahan kering dan bumbu,0
+L2.E1.SALDO_PEMBIAYAAN,,0
+L2.E2.STOK_UNIT,m=protein,90
+L2.E2.SALDO_BAHAN,m=protein,7560000
+L2.E2.STOK_UNIT,m=sayur dan buah,30
+L2.E2.SALDO_BAHAN,m=sayur dan buah,525000
+L2.E2.STOK_UNIT,m=bahan kering dan bumbu,60
+L2.E2.SALDO_BAHAN,m=bahan kering dan bumbu,1860000
+L2.E2.STOK_UNIT,m=susu dan minuman dasar,110
+L2.E2.SALDO_BAHAN,m=susu dan minuman dasar,2420000
+L2.E2.STOK_UNIT,m=kemasan,9000
+L2.E2.SALDO_BAHAN,m=kemasan,13500000
+L2.E2.SALDO_WIP,p=menu makanan utama,0
+L2.E2.STOK_JADI_UNIT,p=menu makanan utama,0
+L2.E2.SALDO_JADI,p=menu makanan utama,0
+L2.E2.SALDO_WIP,p=menu minuman,0
+L2.E2.STOK_JADI_UNIT,p=menu minuman,0
+L2.E2.SALDO_JADI,p=menu minuman,0
+L2.E2.SALDO_WIP,p=camilan dan dessert,0
+L2.E2.STOK_JADI_UNIT,p=camilan dan dessert,0
+L2.E2.SALDO_JADI,p=camilan dan dessert,0
+L2.E5.STOK_UNIT,m=perlengkapan meja dan kebersihan,2200
+L2.E5.SALDO_BAHAN,m=perlengkapan meja dan kebersihan,2640000
+L1.11.HARGA,a=peralatan dapur sentral,720000000
+L1.11.AKUM,a=peralatan dapur sentral,360000000
+L1.11.ADP,a=peralatan dapur sentral,0
+L1.11.HARGA,a=renovasi dan interior outlet,900000000
+L1.11.AKUM,a=renovasi dan interior outlet,450000000
+L1.11.ADP,a=renovasi dan interior outlet,0
+L1.11.HARGA,a=ruang dingin dan rak gudang,360000000
+L1.11.AKUM,a=ruang dingin dan rak gudang,146250000
+L1.11.ADP,a=ruang dingin dan rak gudang,0
+L1.11.HARGA,a=oven kombinasi baru,0
+L1.11.AKUM,a=oven kombinasi baru,0
+L1.11.ADP,a=oven kombinasi baru,0
+L1.11.HARGA,a=kendaraan belanja dan antar,240000000
+L1.11.AKUM,a=kendaraan belanja dan antar,78750000
+L1.11.ADP,a=kendaraan belanja dan antar,0
+L1.11.HARGA,a=peralatan kantor dan kasir,96000000
+L1.11.AKUM,a=peralatan kantor dan kasir,48000000
+L1.11.ADP,a=peralatan kantor dan kasir,0
+L1.12.PINJAMAN,f=kredit investasi,600000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=sewa ruko outlet kedua,0
+L1.12.LIAB_SEWA,l=sewa ruko outlet kedua,0
+L1.12.PREPAID_SALDO,,3000000
+L1.12.AKRUAL,,28000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,98000000
+L1.14.UTANG_LAIN,,46000000
+L1.9.UTANG_GAJI,k=LANGSUNG,32180645
+L1.9.UTANG_BPJS,k=LANGSUNG,10619613
+L1.9.UTANG_THR,k=LANGSUNG,187050000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,3561290
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,1175226
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,20700000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,4129032
+L1.9.UTANG_BPJS,k=STAF_PABRIK,1362581
+L1.9.UTANG_THR,k=STAF_PABRIK,24000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,2709677
+L1.9.UTANG_BPJS,k=JUAL,894194
+L1.9.UTANG_THR,k=JUAL,15750000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,6451613
+L1.9.UTANG_BPJS,k=UMUM,2129032
+L1.9.UTANG_THR,k=UMUM,37500000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,160000000
+L1.13.SALDO_PPN,,21000000
+L1.13.UTANG_PPH,,9000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,5000000
+L1.13.MODAL,,700000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,85737097

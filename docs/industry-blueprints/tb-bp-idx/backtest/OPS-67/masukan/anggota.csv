@@ -1,0 +1,40 @@
+dimensi,lingkup,anggota,atribut
+c,E12,tiket pesawat,
+c,E12,hotel dan akomodasi darat,
+c,E12,paket tur grup,
+c,E12,visa dan dokumen perjalanan,
+c,E12,perjalanan ibadah,
+c,E12,korporat berkredit,
+w,E12,AGEN,
+w,E12,PRINSIPAL,
+m,E12,akomodasi dan hotel,
+m,E12,transportasi darat,
+m,E12,makan dan tiket masuk,
+m,E12,pemandu dan tip,
+m,E12,transfer dan perlengkapan,
+g,E12,upah tidak langsung,
+g,E12,gaji staf layanan,
+g,E12,penyusutan ruang dan peralatan layanan,
+g,E12,sistem reservasi dan distribusi,
+g,E12,pusat layanan pelanggan,
+g,E12,biaya tetap gerbang pembayaran dan bank,
+g,E12,pemeliharaan platform dan konten,
+g,E12,asuransi dan jaminan usaha perjalanan,
+g,E12,utilitas dan perawatan ruang layanan,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+a,L1,renovasi ruang layanan,L1.11.TUJUAN=PABRIK
+a,L1,perangkat layanan baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,kantor layanan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

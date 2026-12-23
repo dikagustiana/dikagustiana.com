@@ -1,0 +1,41 @@
+dimensi,lingkup,anggota,atribut
+p,E1,laptop dan desktop,
+p,E1,server dan penyimpanan,
+p,E1,komponen,
+p,E1,perangkat jaringan,
+c,E1,reseller,
+c,E1,proyek special bid,
+c,E1,system integrator,
+r,E1,prinsipal perangkat,
+r,E1,prinsipal jaringan,
+s,E1,terima,L2.E1.BASIS_UPAH=BORONG
+s,E1,simpan,L2.E1.BASIS_UPAH=BULANAN
+s,E1,ambil dan kemas,L2.E1.BASIS_UPAH=JAM
+s,E1,muat dan kirim,L2.E1.BASIS_UPAH=BULANAN
+s,E1,retur,L2.E1.BASIS_UPAH=JAM
+g,E1,SDM tidak langsung,
+g,E1,staf gudang dan toko,
+g,E1,penyusutan,
+g,E1,listrik,
+g,E1,air dan utilitas,
+g,E1,pemeliharaan alat,
+g,E1,pemeliharaan bangunan,
+g,E1,keamanan dan kebersihan,
+g,E1,mutu dan opname,
+g,E1,asuransi persediaan,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,rak dan alat angkut gudang,L1.11.TUJUAN=PABRIK
+a,L1,rak gudang tambahan,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional lama,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,kantor cabang penjualan,L1.12.TUJUAN_SEWA=JUAL
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

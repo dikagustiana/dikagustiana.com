@@ -1,0 +1,47 @@
+dimensi,lingkup,anggota,atribut
+h,E4,kelompok penggemukan sapi,
+h,E4,kelompok induk perah,
+h,E4,kelompok kambing dan domba,
+s,E4,pen penggemukan,
+s,E4,kandang induk perah,
+s,E4,kandang kambing dan domba,
+p,E4,ternak hidup jual,
+p,E4,karkas dan daging,
+p,E4,susu segar mutu baik,
+p,E4,susu segar mutu standar,
+c,E4,pedagang ternak dan jagal,
+c,E4,rumah potong dan pengolah daging,
+c,E4,pengolah susu dan koperasi,
+c,E4,ritel dan horeka,
+m,E4,hijauan,
+m,E4,konsentrat,
+m,E4,silase,
+m,E4,mineral dan premiks,
+m,E4,obat dan vitamin,
+m,E4,vaksin,
+m,E4,alas kandang,
+g,E4,SDM tidak langsung,
+g,E4,staf farm,
+g,E4,penyusutan kandang,
+g,E4,listrik dan air kandang,
+g,E4,pemeliharaan kandang,
+g,E4,sanitasi dan biosekuriti,
+g,E4,rumah tangga farm,
+g,E4,laboratorium kesehatan,
+g,E4,asuransi ternak,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,kandang dan instalasi farm,L1.11.TUJUAN=PABRIK
+a,L1,mesin perah baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan angkut lama,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,lahan hijauan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

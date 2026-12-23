@@ -1,0 +1,22 @@
+Kamu PENYUSUN PAKET untuk OPS-27 (engine E1). Bahasa Indonesia. Kamu boleh membaca semua berkas di /home/claude, TERMASUK registry. Tujuan: workbook Excel tiga laporan keuangan (laba rugi, neraca, arus kas) untuk paket OPS-27 dengan data REKAAN tiga bulan, terbukti sama dengan mesin hitung.
+
+## Latar
+- Engine E1 sudah punya paket percontohan OPS-31 yang lulus back test kunci hitung tangan dan sudah punya workbook: `backtest/OPS-31/` (masukan/, KEBIJAKAN.md, KUNCI.md), `model/susunan_e1.py` (bagian engine), `model/susunan_ops31.py` (bagian paket percontohan), `model/uji_ops31.sh`, `model/uji_ubah_ops31.py`. Paket OPS-27 memakai engine yang sama; yang berbeda lapis khususnya (`registry-L3-OPS-27.csv`) dan blok engine mana yang hidup.
+- Pembangkit: `model/bangun_excel.py`, `model/susunan_umum.py`, `model/susunan_umum_tambah.py` (`lengkapi`), `model/banding.py`, `model/ubah_umum.py`. Mesin: `python3 -I /home/claude/mesin/hitung.py <paket> <masukan> <keluaran>`; format masukan di `backtest/KONTRAK.md`; cara mesin membaca rumus di `mesin/MESIN.md`.
+- Folder kerja sudah disiapkan skrip: `backtest/OPS-27/` (paket/, DAFTAR-INPUT.csv, POS-LAPORAN.csv, POS-SALDO.csv, AKUN-TB.csv, KEBIJAKAN.md kerangka — kerangka itu TIDAK perlu kamu lengkapi).
+
+## Tugas
+1. Pelajari lapis khusus OPS-27 dari registry (bisnis apa, input apa yang `masuk_ke` sel engine, blok engine mana yang hidup, dimensi dan atribut anggota).
+2. Buat data rekaan di `backtest/OPS-27/masukan/` (anggota.csv, isian.csv, saldo_awal.csv, tb_awal.csv, periode.csv; tiga bulan BP Januari–Maret 2027) dengan skrip `skenario_ops27/tulis_masukan.py`. Berangkat dari masukan OPS-31 untuk lapis umum (boleh disalin dan disesuaikan besarannya), dan tulis baru isian engine dan lapis khusus sesuai bisnis OPS-27. Isi input pada lapis paling khusus. Skenario harus wajar (margin positif, kas tidak absurd), menghidupkan SEMUA input lapis khusus yang bermakna, membuat kapasitas sempat menganggur di satu bulan, dan mengisi tarif pool mengikuti kegiatan bila engine punya. tb_awal berjumlah nol dan selaras saldo_awal. Generik: tanpa nama perusahaan, orang, merek, kota.
+3. Jalankan mesin ke `backtest/OPS-27/keluaran/`. Wajib: cek neraca 0 tiap bulan; tidak ada galat pada baris yang masuk laporan (galat di pos memo boleh, catat); semua baris CEK lapis khusus dan engine yang seharusnya nol memang nol, atau jelaskan.
+4. Tulis `model/susunan_ops27.py` (bagian paket; pakai `susunan_e1.py` apa adanya; bila paket ini menghidupkan blok engine yang belum disusun di sana, tambahkan ke `susunan_e1.py` secara kompatibel), `model/uji_ops27.sh` (keluaran `o27x.xlsx`/`o27x.json`, mesin ke `/tmp/o27`; tanpa pembanding kunci karena paket ini tidak punya kunci tangan), dan `model/uji_ubah_ops27.py` (minimal 5 kasus ubah asumsi, sebagian besar menyentuh input LAPIS KHUSUS).
+5. Bukti wajib (jangan menyatakan selesai karena rumus terlihat benar): hitung ulang LibreOffice (`/mnt/skills/public/xlsx/scripts/recalc.py`) 0 galat; `banding.py` Excel lawan mesin semua sel cocok; cek neraca 0 dan jumlah cek 0 tiap bulan di workbook; semua kasus ubah cocok penuh; regresi `bash uji_ops31.sh` tetap cocok penuh di akhir.
+6. Tulis `backtest/OPS-27/CATATAN-PAKET.md` (pendek): cerita bisnis rekaan, input lapis khusus yang dihidupkan dan yang tidak, galat memo, celah registry yang kamu temui, yang belum selesai. Nyatakan jelas: paket ini TIDAK punya kunci hitung tangan; buktinya Excel lawan mesin dan uji ubah asumsi.
+
+## Batas
+- JANGAN mengubah registry, paket, mesin, `alat/`, atau berkas paket lain (masukan, kunci, susunan paket lain). Kalau kamu yakin mesin/registry yang salah, catat dengan bukti di CATATAN-PAKET.md dan lanjutkan sejauh bisa; jangan mengakali dengan angka masukan yang menyembunyikannya tanpa mencatat.
+- Berkas bersama (`bangun_excel.py`, `susunan_umum.py`, `susunan_umum_tambah.py`, `susunan_e1.py`, `banding.py`, `ubah_umum.py`): ADA AGEN LAIN bekerja bersamaan untuk paket lain. Ubah hanya bila perlu, dengan alat Edit (potongan kecil), kompatibel, baca ulang sesaat sebelum mengedit. Berkas sementara berawalan `o27`.
+- Jangan membuka `spec56.json`, `spec-induk.json`, `scan.json`, `larangan.txt`. Tidak menetapkan toleransi baru.
+
+## Laporan akhir (PENDEK, paling banyak 15 baris)
+Bisnis paket dalam satu kalimat; angka bukti (sel Excel lawan mesin, jumlah kasus ubah, regresi percontohan); berkas bersama yang diubah (apa dan mengapa); galat memo dan celah registry; yang belum selesai.

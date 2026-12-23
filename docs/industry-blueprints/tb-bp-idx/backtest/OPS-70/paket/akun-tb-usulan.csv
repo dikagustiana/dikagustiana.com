@@ -1,0 +1,151 @@
+kunci,nama,lapis,jenis
+KAS,Kas dan bank,1,aset
+PIUTANG_TALANGAN,Piutang dana talangan pelanggan,1,aset
+PIUTANG,Piutang usaha,1,aset
+CKPN,Cadangan kerugian piutang,1,aset
+UM_BELI,Uang muka pembelian,1,aset
+PREPAID,Biaya dibayar di muka,1,aset
+PPH25,Pajak dibayar di muka – PPh 25,1,aset
+PPN_MASUK,PPN masukan,1,aset
+ASET_TETAP,Aset tetap – harga perolehan per kelas,1,aset
+AKUM,Akumulasi penyusutan per kelas,1,aset
+ADP,Aset dalam penyelesaian,1,aset
+ROU,Aset hak guna,1,aset
+UTANG_USAHA,Utang usaha,1,liabilitas
+UTANG_LAIN,Utang lain-lain dan utang capex,1,liabilitas
+UM_JUAL,Uang muka pelanggan,1,liabilitas
+AKRUAL,Beban akrual,1,liabilitas
+UTANG_THR,Utang THR,1,liabilitas
+UTANG_GAJI,Utang gaji dan upah,1,liabilitas
+UTANG_BPJS,Utang iuran BPJS,1,liabilitas
+ASET_PAJAK_TANGGUHAN,Aset (liabilitas) pajak tangguhan neto,1,aset
+UTANG_BONUS,Utang bonus,1,liabilitas
+LIAB_IMBALAN,Liabilitas imbalan kerja,1,liabilitas
+UTANG_PPH,Utang PPh badan,1,liabilitas
+UTANG_PPN,Utang PPN (PPN keluaran),1,liabilitas
+UTANG_BANK,Utang bank,1,liabilitas
+LIAB_SEWA,Liabilitas sewa,1,liabilitas
+PROVISI,Provisi,1,liabilitas
+MODAL,Modal disetor,1,ekuitas
+AKUM_OCI,Penghasilan komprehensif lain – akumulasi,1,ekuitas
+UTANG_PPH_FINAL,Utang (dibayar di muka) PPh final,1,liabilitas
+PPH_FINAL,Beban pajak final,1,beban
+SELISIH_KURS,Laba (rugi) selisih kurs,1,pendapatan
+DERIVATIF,Aset (liabilitas) derivatif neto,1,aset
+DERIVATIF_LR,Laba (rugi) perubahan nilai wajar derivatif,1,pendapatan
+KAS_DIBATASI_LAIN,Kas dibatasi lain,1,aset
+SALDO_LABA,Saldo laba,1,ekuitas
+GAJI_POKOK,"Beban gaji per kelompok – gaji, tunjangan, lembur",1,beban
+UPAH_HARIAN,Beban gaji – upah harian dan borongan,1,beban
+THR,Beban gaji per kelompok – THR,1,beban
+BONUS,Beban gaji per kelompok – bonus,1,beban
+BPJS_KES,Beban gaji per kelompok – BPJS Kesehatan,1,beban
+BPJS_JHT,Beban gaji per kelompok – BPJS TK JHT,1,beban
+BPJS_JKK,Beban gaji per kelompok – BPJS TK JKK,1,beban
+BPJS_JKM,Beban gaji per kelompok – BPJS TK JKM,1,beban
+BPJS_JP,Beban gaji per kelompok – BPJS TK JP,1,beban
+IMBALAN,Beban imbalan kerja,1,beban
+KIRIM,Beban penjualan – pengiriman,1,beban
+KOMISI,Beban penjualan – komisi,1,beban
+PROMOSI,Beban penjualan – iklan dan promosi,1,beban
+LISTING,Beban penjualan – program dagang,1,beban
+CKPN_BEBAN,Beban kerugian piutang,1,beban
+PENY,Beban penyusutan,1,beban
+PENY_ROU,Beban penyusutan aset hak guna,1,beban
+BUNGA_SEWA,Beban bunga sewa,1,beban
+BUNGA_BANK,Beban bunga pinjaman bank,1,beban
+PDPT_BUNGA,Pendapatan bunga,1,pendapatan
+LABA_JUAL_ASET,Laba rugi pelepasan aset tetap,1,pendapatan
+LAIN_LAIN,Pendapatan (beban) lain-lain,1,pendapatan
+PROVISI_BEBAN,Beban provisi,1,beban
+PAJAK_KINI,Beban pajak kini,1,beban
+PAJAK_TANGGUHAN,Beban (manfaat) pajak tangguhan,1,beban
+JASA_MANAJEMEN,Beban jasa manajemen antarperusahaan,1,beban
+ELIMINASI,Eliminasi antarperusahaan,1,memo
+MAP,Akun menurut pemetaan GL,1,memo
+AMORT_PREPAID,Beban amortisasi biaya dibayar di muka,1,beban
+POTONGAN,Potongan penjualan,2,pendapatan
+RETUR,Retur penjualan,2,pendapatan
+HPP,Beban pokok penjualan – per produk,2,beban
+IDLE,Beban kapasitas menganggur,2,beban
+AFKIR,Beban pokok – afkir dan kedaluwarsa,2,beban
+JUAL_KHUSUS,Beban penjualan khusus engine,2,beban
+GA_SEWA_KANTOR,Beban umum – sewa kantor jangka pendek,1,beban
+GA_UTIL_KANTOR,Beban umum – listrik dan air kantor,1,beban
+GA_KOMUNIKASI,Beban umum – telepon dan internet,1,beban
+GA_ATK,Beban umum – alat tulis dan cetakan,1,beban
+GA_PERJALANAN,Beban umum – perjalanan dinas,1,beban
+GA_PROFESIONAL,Beban umum – jasa profesional,1,beban
+GA_IZIN,Beban umum – perizinan dan retribusi,1,beban
+GA_ASURANSI,Beban umum – asuransi non-pabrik,1,beban
+GA_TI,Beban umum – langganan perangkat lunak dan ti,1,beban
+GA_PEML_KANTOR,Beban umum – pemeliharaan kantor dan kendaraan,1,beban
+GA_REPRESENTASI,Beban umum – jamuan dan representasi,1,beban
+GA_SUMBANGAN,Beban umum – sumbangan dan csr,1,beban
+GA_BANK,Beban umum – biaya administrasi bank,1,beban
+GA_LAIN_UMUM,Beban umum – beban umum lainnya,1,beban
+PERS_DAGANG,Persediaan barang dagang,2,aset
+PENYISIHAN_PERS,Penyisihan penurunan nilai persediaan,2,aset
+PIUTANG_PRINSIPAL,Piutang lain-lain – klaim dan rabat prinsipal,2,aset
+UM_PRINSIPAL,Uang muka kepada prinsipal dan penangkar,2,aset
+UTANG_PEMBIAYAAN,Utang pembiayaan persediaan,2,liabilitas
+PENJ_DAGANG,Penjualan barang dagang – per kategori,2,pendapatan
+PROMO_RAFAKSI,Promo dan rafaksi penjualan,2,pendapatan
+PDPT_JASA,Pendapatan jasa pendukung,2,pendapatan
+RUSAK_RETUR,Beban pokok – barang rusak dari retur,2,beban
+SUSUT_SELISIH,Beban pokok – susut dan selisih persediaan,2,beban
+BEBAN_NRV,Beban pokok – penurunan nilai persediaan,2,beban
+BEBAN_KLAIM_TOLAK,Beban pokok – klaim dan rabat prinsipal ditolak,2,beban
+PENGURANG_PRINSIPAL,Pengurang beban pokok – insentif dan klaim prinsipal,2,beban
+HPP_JASA,Beban pokok – jasa pendukung,2,beban
+GDG_LISTRIK,Biaya gudang dan toko – listrik,2,beban
+GDG_AIR,Biaya gudang dan toko – air dan utilitas,2,beban
+GDG_PEML_ALAT,Biaya gudang dan toko – pemeliharaan alat angkut dan rak,2,beban
+GDG_PEML_BANG,Biaya gudang dan toko – pemeliharaan bangunan,2,beban
+GDG_KEAMANAN,Biaya gudang dan toko – keamanan dan kebersihan,2,beban
+GDG_MUTU,"Biaya gudang dan toko – pengendalian mutu, tanggal kedaluwarsa, dan opname",2,beban
+GDG_ASURANSI,Biaya gudang dan toko – asuransi persediaan,2,beban
+KIRIM_BBM,Beban penjualan – BBM armada pengiriman,2,beban
+KIRIM_PERAWATAN,Beban penjualan – perawatan armada pengiriman,2,beban
+KIRIM_TOL,"Beban penjualan – tol, parkir, dan retribusi",2,beban
+KIRIM_JASA,Beban penjualan – jasa angkut pihak ketiga,2,beban
+BIAYA_SALURAN,Beban penjualan – biaya saluran dan metode bayar,2,beban
+BEBAN_GARANSI,Beban penjualan – garansi dan servis,2,beban
+VARIANS_GUDANG,Beban pokok – varians biaya gudang dan layan,2,beban
+BEBAN_BUNGA_STOK,Beban keuangan – bunga pembiayaan persediaan,2,beban
+K16_PDPT_KOMISI,Pendapatan komisi dan take rate – peran agen,2,pendapatan
+K16_PDPT_INSENTIF,Pendapatan insentif volume dari pemasok – peran agen,2,pendapatan
+K16_PDPT_LAYANAN,Pendapatan biaya layanan dan perubahan – peran agen,2,pendapatan
+K16_PDPT_PAKET,Pendapatan penjualan paket – peran prinsipal,2,pendapatan
+K16_PDPT_POIN,Pendapatan poin loyalitas kedaluwarsa,2,pendapatan
+K16_POT_PROMO,Pengurang pendapatan – promo dan insentif kepada pelanggan,2,pendapatan
+K16_POT_KOMISI_BATAL,Pengurang pendapatan – komisi batal,2,pendapatan
+K16_POT_REFUND_PRINS,Pengurang pendapatan – refund paket peran prinsipal,2,pendapatan
+K16_HPP_BLOK,Beban pokok – blok kuota terjual,2,beban
+K16_HPP_HANGUS,Beban pokok – blok kuota tidak terjual (hangus),2,beban
+K16_HPP_TUR,Beban pokok – biaya tur dan akomodasi,2,beban
+K16_HPP_PIHAK3,"Beban pokok – biaya pihak ketiga (visa, asuransi)",2,beban
+K16_HPP_PAYMENT,Beban pokok – biaya pembayaran,2,beban
+K16_HPP_KOMP,Beban pokok – kompensasi pelanggan,2,beban
+K16_HPP_SELISIH,Beban pokok – selisih tarif pemasok,2,beban
+K16_HPP_FRAUD,Beban pokok – kerugian penipuan dan chargeback,2,beban
+K16_BEBAN_PROMO,Beban pemasaran – promo dan insentif di luar pengurang pendapatan,2,beban
+K16_PERS_BLOK,"Persediaan blok kuota (kursi, kamar, paket)",2,aset
+K16_KAS_TITIPAN,Kas dibatasi – rekening penampung dana titipan,2,aset
+K16_DEPOSIT_PEMASOK,Uang muka dan deposit ke pemasok,2,aset
+K16_PIUT_REFUND,Piutang refund dari pemasok,2,aset
+K16_UM_PEMANDU,Uang muka operasional – pemandu,2,aset
+K16_DANA_TITIPAN,Dana titipan pelanggan,2,liabilitas
+K16_UTANG_PEMASOK,Utang pemasok dan merchant,2,liabilitas
+K16_UTANG_BIAYA,Utang pemasok biaya langsung dan blok (termasuk PPN),2,liabilitas
+K16_UM_PELANGGAN,Uang muka pelanggan – paket dan perjalanan,2,liabilitas
+K16_DANA_JAMAAH,Dana jamaah ibadah – titipan jangka panjang,2,liabilitas
+K16_UTANG_PUNGUTAN,Utang pungutan dan pajak tiket,2,liabilitas
+K16_LIAB_POIN,Liabilitas poin loyalitas,2,liabilitas
+K16_LIAB_DOMPET,Saldo dompet pelanggan,2,liabilitas
+K16_OVH_SISTEM,Overhead agen perjalanan – sistem reservasi dan distribusi,2,beban
+K16_OVH_PUSAT_LAYANAN,Overhead agen perjalanan – pusat layanan pelanggan,2,beban
+K16_OVH_GATEWAY,Overhead agen perjalanan – biaya tetap gerbang pembayaran dan bank,2,beban
+K16_OVH_PLATFORM,Overhead agen perjalanan – pemeliharaan platform dan konten,2,beban
+K16_OVH_JAMINAN,Overhead agen perjalanan – asuransi dan jaminan usaha perjalanan,2,beban
+K16_OVH_RUANG,Overhead agen perjalanan – utilitas dan perawatan ruang layanan,2,beban

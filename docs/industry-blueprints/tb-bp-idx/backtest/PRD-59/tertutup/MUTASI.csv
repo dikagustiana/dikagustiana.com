@@ -1,0 +1,26 @@
+nama,id,lama,baru
+bibit mati saat tanam tidak dihitung mati,L2.E4.MATI,L2.E4.MASUK[h] * L2.E4.MATI_TIBA_PCT[h] + ,
+penjarangan tidak dibebankan,L2.E4.KEMATIAN_RP,(L2.E4.MATI[h] + L2.E4.CULL[h]),L2.E4.MATI[h]
+biaya per pohon dibagi pohon masuk bersih,L2.E4.BIAYA_EKOR,L2.E4.BIAYA_SUMBER[h] / (AWAL(L2.E4.POP[h]) + L2.E4.MASUK[h]),L2.E4.BIAYA_SUMBER[h] / (AWAL(L2.E4.POP[h]) + L2.E4.MASUK_BERSIH[h])
+penyesuaian dilepas saat tebang tanpa dikurangi biaya tebang,L2.E4.ADJ_LEPAS, - L2.E4.PANEN_RP[h],
+penyesuaian target tanpa dikurangi biaya akumulasi,L2.E4.ADJ_TARGET,L2.E4.NW_UKUR[h] - L2.E4.BIO_BIAYA[h],L2.E4.NW_UKUR[h]
+nilai wajar tanpa biaya untuk menjual,L2.E4.NW_UKUR, * (L1.0.SATU - L2.E4.BIAYA_JUAL_NW[h]),
+biaya tebang ke persediaan tanpa penyesuaian nilai wajar,L2.E4.BIAYA_PANEN_T,L2.E4.PANEN_RP[h] + L2.E4.ADJ_LEPAS[h],L2.E4.PANEN_RP[h]
+m3 masuk persediaan tanpa susut tebang,L2.E4.PROD_KG, * (L1.0.SATU - L2.E4.SUSUT_PROSES[p]),
+penjualan kayu jarangan per pohon bukan per m3,L2.E4.PDPT_AFKIR,L2.E4.CULL[h] * L2.E4.BOBOT[h],L2.E4.CULL[h]
+pohon ditanam tanpa sulam,L3.PRD59.TANAM_POHON, * (L1.0.SATU + L3.PRD59.SULAM_PCT[h]),
+pemakaian bahan kebun tanpa dosis saat tanam,L2.E4.PAKAI_STD," + L2.E4.MASUK[h] * L2.E4.DOSIS_MASUK[h,m]",
+tarif perlindungan hutan per jam orang,L2.E4.POOL_SANITASI_GERAK,L2.E4.POOL_SANITASI_TARIF * JUMLAH_h(L2.E4.EKOR_HARI[h]),L2.E4.POOL_SANITASI_TARIF * JUMLAH_h(L2.E4.JAM_ORANG_H[h])
+volume bibit ke kebun dari pohon masuk bersih,L3.PRD59.VOL_BIBIT,JUMLAH_h(L2.E4.MASUK[h]),JUMLAH_h(L2.E4.MASUK_BERSIH[h])
+pungutan dari m3 sesudah susut tebang,L3.PRD59.PUNGUTAN_BULAN,JUMLAH_h(L2.E4.PANEN_KG[h]),JUMLAH_p(L2.E4.PROD_KG_P[p])
+pungutan tidak dibebankan ke beban pokok,L2.E3.IF_HPP, + L2.E3.BEBAN_ROYALTI,
+utang pungutan tanpa hari bayar,L2.E3.SALDO_UTANG_ROYALTI, * L2.E3.HARI_BAYAR_ROYALTI / L1.1.HARI_KAL,
+deplesi jalan tanpa belanja bulan berjalan,L3.PRD59.PENY_JALAN,(AWAL(L2.E3.SALDO_ASET_LAIN) + L2.E3.CAPEX_ASET_LAIN),AWAL(L2.E3.SALDO_ASET_LAIN)
+shift tambahan tanpa pembulatan ke atas,L2.E3.SHIFT_AKTIF,BULAT_ATAS(L2.E3.KURANG_JAM[s] / L2.E3.JAM_PER_SHIFT[s]),L2.E3.KURANG_JAM[s] / L2.E3.JAM_PER_SHIFT[s]
+biaya shift tidak masuk upah harian lapis umum,L2.E3.IF_UPAH_VARIABEL, + JUMLAH_s(L2.E3.BIAYA_SHIFT[s]),
+harga kayu pabrik tanpa penetral refaksi,L3.PRD59.HARGA_KAYU_E3, * (L1.0.SATU - L2.E3.REFAKSI_PCT[m=kayu bulat kebun sendiri]),
+pool rumah tangga pabrik tanpa keamanan,L3.PRD59.POOL_RT_TOTAL, + L3.PRD59.KEAMANAN_PABRIK,
+stok target barang jadi pabrik dari jual bulan ini,L2.E3.STOK_JADI_TARGET,BERIKUT(L2.E3.VOL_JUAL_P[p]),L2.E3.VOL_JUAL_P[p]
+sisa umur jalan tidak termasuk bulan berjalan,L3.PRD59.PENY_JALAN,/ L3.PRD59.SISA_UMUR_JALAN,/ (L3.PRD59.SISA_UMUR_JALAN - L1.0.SATU)
+biaya konversi pabrik tanpa energi proses,L2.E3.BIAYA_KONVERSI, + L2.E3.ENERGI[p],
+biaya konversi kebun tanpa overhead,L2.E4.BIAYA_KONVERSI, + L2.E4.OVH_H[h],

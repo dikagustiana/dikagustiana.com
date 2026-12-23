@@ -1,0 +1,47 @@
+dimensi,lingkup,anggota,atribut
+p,E3,beras sosoh kemasan,
+p,E3,tepung terigu kemasan,
+c,E3,distributor dan grosir,
+c,E3,industri pengguna,
+c,E3,ritel modern,
+s,E3,pembersihan dan pengeringan,L2.E3.BASIS_UPAH=JAM
+s,E3,pecah kulit atau tempering,L2.E3.BASIS_UPAH=BULANAN
+s,E3,penyosohan atau penggilingan roller,L2.E3.BASIS_UPAH=BULANAN
+s,E3,sortasi dan grading,L2.E3.BASIS_UPAH=JAM
+s,E3,pengemasan,L2.E3.BASIS_UPAH=BORONG
+m,E3,gabah,
+m,E3,gandum,
+m,E3,kemasan,
+b,E3,menir,
+b,E3,dedak,
+b,E3,sekam,
+b,E3,beras patah,
+b,E3,bran dan pollard,
+j,E3,listrik,
+j,E3,bahan bakar pengering,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,lini penggilingan,L1.11.TUJUAN=PABRIK
+a,L1,pengering gabah baru,L1.11.TUJUAN=PABRIK
+a,L1,truk distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang gabah sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

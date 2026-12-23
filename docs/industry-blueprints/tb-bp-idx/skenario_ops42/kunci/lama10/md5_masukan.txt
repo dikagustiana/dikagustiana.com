@@ -1,0 +1,5 @@
+73a16a8033182ebc4d4132be567ff938  backtest/OPS-42/masukan/anggota.csv
+0db2c558ae7a4a401d1be8c6e7b696ce  backtest/OPS-42/masukan/isian.csv
+8bebc78d0ab49635eadbc0e1015b3705  backtest/OPS-42/masukan/periode.csv
+7cefcf8aa2c2afe1e69c4a5f39915efb  backtest/OPS-42/masukan/saldo_awal.csv
+8d512252024799cec828698661c5955c  backtest/OPS-42/masukan/tb_awal.csv

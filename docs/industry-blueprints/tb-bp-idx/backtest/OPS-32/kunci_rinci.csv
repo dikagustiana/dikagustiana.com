@@ -1,0 +1,607 @@
+id,indeks,periode,nilai
+L2.E1.VOL_JUAL_BP,p=ponsel|c=tunai dan kartu,2027-01,744.800000
+L2.E1.PDPT_KOTOR,p=ponsel|c=tunai dan kartu,2027-01,2234400000.000000
+L2.E1.DISKON,p=ponsel|c=tunai dan kartu,2027-01,67032000.000000
+L2.E1.PROMO,p=ponsel|c=tunai dan kartu,2027-01,43347360.000000
+L2.E1.RETUR,p=ponsel|c=tunai dan kartu,2027-01,21240206.400000
+L2.E1.PDPT_NETO,p=ponsel|c=tunai dan kartu,2027-01,2102780433.600000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=tunai dan kartu,2027-01,760.000000
+L2.E1.VOL_JUAL_BP,p=ponsel|c=cicilan lewat pembiayaan,2027-01,325.920000
+L2.E1.PDPT_KOTOR,p=ponsel|c=cicilan lewat pembiayaan,2027-01,1026648000.000000
+L2.E1.DISKON,p=ponsel|c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.PROMO,p=ponsel|c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.RETUR,p=ponsel|c=cicilan lewat pembiayaan,2027-01,5133240.000000
+L2.E1.PDPT_NETO,p=ponsel|c=cicilan lewat pembiayaan,2027-01,1021514760.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=cicilan lewat pembiayaan,2027-01,336.000000
+L2.E1.VOL_JUAL_BP,p=ponsel|c=cicilan kartu bank,2027-01,232.800000
+L2.E1.PDPT_KOTOR,p=ponsel|c=cicilan kartu bank,2027-01,721680000.000000
+L2.E1.DISKON,p=ponsel|c=cicilan kartu bank,2027-01,7216800.000000
+L2.E1.PROMO,p=ponsel|c=cicilan kartu bank,2027-01,0.000000
+L2.E1.RETUR,p=ponsel|c=cicilan kartu bank,2027-01,5715705.600000
+L2.E1.PDPT_NETO,p=ponsel|c=cicilan kartu bank,2027-01,708747494.400000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=cicilan kartu bank,2027-01,240.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=tunai dan kartu,2027-01,184.320000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=tunai dan kartu,2027-01,995328000.000000
+L2.E1.DISKON,p=televisi dan audio|c=tunai dan kartu,2027-01,29859840.000000
+L2.E1.PROMO,p=televisi dan audio|c=tunai dan kartu,2027-01,9654681.600000
+L2.E1.RETUR,p=televisi dan audio|c=tunai dan kartu,2027-01,5734880.870400
+L2.E1.PDPT_NETO,p=televisi dan audio|c=tunai dan kartu,2027-01,950078597.529600
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=tunai dan kartu,2027-01,192.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,152.000000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,858800000.000000
+L2.E1.DISKON,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.PROMO,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.RETUR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,3435200.000000
+L2.E1.PDPT_NETO,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,855364800.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,160.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=cicilan kartu bank,2027-01,91.200000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=cicilan kartu bank,2027-01,510720000.000000
+L2.E1.DISKON,p=televisi dan audio|c=cicilan kartu bank,2027-01,5107200.000000
+L2.E1.PROMO,p=televisi dan audio|c=cicilan kartu bank,2027-01,0.000000
+L2.E1.RETUR,p=televisi dan audio|c=cicilan kartu bank,2027-01,2528064.000000
+L2.E1.PDPT_NETO,p=televisi dan audio|c=cicilan kartu bank,2027-01,503084736.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=cicilan kartu bank,2027-01,96.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=tunai dan kartu,2027-01,263.840000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=tunai dan kartu,2027-01,831096000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=tunai dan kartu,2027-01,24932880.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=tunai dan kartu,2027-01,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=tunai dan kartu,2027-01,6449304.960000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=tunai dan kartu,2027-01,799713815.040000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=tunai dan kartu,2027-01,272.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-01,199.680000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-01,658944000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-01,3953664.000000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-01,654990336.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-01,208.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=cicilan kartu bank,2027-01,76.800000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=cicilan kartu bank,2027-01,249600000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=cicilan kartu bank,2027-01,2496000.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=cicilan kartu bank,2027-01,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=cicilan kartu bank,2027-01,1482624.000000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=cicilan kartu bank,2027-01,245621376.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=cicilan kartu bank,2027-01,80.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=tunai dan kartu,2027-01,91.200000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=tunai dan kartu,2027-01,633840000.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=tunai dan kartu,2027-01,19015200.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=tunai dan kartu,2027-01,0.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=tunai dan kartu,2027-01,7377897.600000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=tunai dan kartu,2027-01,607446902.400000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=tunai dan kartu,2027-01,96.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-01,52.640000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-01,381640000.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-01,3053120.000000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-01,378586880.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-01,56.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=cicilan kartu bank,2027-01,83.600000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=cicilan kartu bank,2027-01,601920000.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=cicilan kartu bank,2027-01,6019200.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=cicilan kartu bank,2027-01,8938512.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=cicilan kartu bank,2027-01,5869622.880000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=cicilan kartu bank,2027-01,581092665.120000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=cicilan kartu bank,2027-01,88.000000
+L2.E1.PDPT_JASA,v=servis berbayar,2027-01,24988000.000000
+L2.E1.HPP_JASA,v=servis berbayar,2027-01,9031662.720000
+L3.OPS32.VOL_PAKET,v=servis berbayar,2027-01,99.952000
+L2.E1.PDPT_JASA,v=garansi tambahan,2027-01,131187000.000000
+L2.E1.HPP_JASA,v=garansi tambahan,2027-01,22579156.800000
+L3.OPS32.VOL_PAKET,v=garansi tambahan,2027-01,374.820000
+L2.E1.PDPT_JASA,v=pemasangan dan aksesoris,2027-01,74964000.000000
+L2.E1.HPP_JASA,v=pemasangan dan aksesoris,2027-01,35123132.800000
+L3.OPS32.VOL_PAKET,v=pemasangan dan aksesoris,2027-01,499.760000
+L3.OPS32.HC_TEKNISI,,2027-01,4.694277
+L2.E1.BEBAN_GARANSI,p=ponsel,2027-01,1875000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=ponsel,2027-01,0.000489
+L2.E1.BEBAN_GARANSI,p=televisi dan audio,2027-01,2500000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=televisi dan audio,2027-01,0.001083
+L2.E1.BEBAN_GARANSI,p=peralatan rumah tangga,2027-01,2400000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=peralatan rumah tangga,2027-01,0.001411
+L2.E1.BEBAN_GARANSI,p=komputer dan aksesoris,2027-01,800000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=komputer dan aksesoris,2027-01,0.000510
+L2.E1.BIAYA_SALURAN,c=tunai dan kartu,2027-01,31220138.239987
+L2.E1.TRIP,c=tunai dan kartu,2027-01,35.956480
+L2.E1.BIAYA_KIRIM,c=tunai dan kartu,2027-01,15558728.460800
+L3.OPS32.SUBSIDI_CICILAN,c=tunai dan kartu,2027-01,0.000000
+L2.E1.BIAYA_SALURAN,c=cicilan lewat pembiayaan,2027-01,0.000000
+L2.E1.TRIP,c=cicilan lewat pembiayaan,2027-01,25.558400
+L2.E1.BIAYA_KIRIM,c=cicilan lewat pembiayaan,2027-01,9411931.916800
+L3.OPS32.SUBSIDI_CICILAN,c=cicilan lewat pembiayaan,2027-01,109536000.000000
+L2.E1.BIAYA_SALURAN,c=cicilan kartu bank,2027-01,50963656.788000
+L2.E1.TRIP,c=cicilan kartu bank,2027-01,11.625600
+L2.E1.BIAYA_KIRIM,c=cicilan kartu bank,2027-01,7452513.376000
+L3.OPS32.SUBSIDI_CICILAN,c=cicilan kartu bank,2027-01,48440000.000000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=terima,2027-01,749.497719
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=simpan,2027-01,754.967719
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=ambil dan kemas,2027-01,1303.520000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=muat dan kirim,2027-01,1303.520000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=retur,2027-01,10.940000
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=terima,2027-01,355.311598
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=simpan,2027-01,356.396558
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=ambil dan kemas,2027-01,427.520000
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=muat dan kirim,2027-01,427.520000
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=retur,2027-01,2.169920
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=terima,2027-01,486.564189
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=simpan,2027-01,488.448989
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=ambil dan kemas,2027-01,540.320000
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=muat dan kirim,2027-01,540.320000
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=retur,2027-01,3.769600
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=terima,2027-01,197.465364
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=simpan,2027-01,198.641124
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=ambil dan kemas,2027-01,227.440000
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=muat dan kirim,2027-01,227.440000
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=retur,2027-01,2.351520
+L2.E1.UTILISASI,s=terima,2027-01,0.565802
+L2.E1.UTILISASI,s=simpan,2027-01,0.432321
+L2.E1.UTILISASI,s=ambil dan kemas,2027-01,0.866772
+L2.E1.UTILISASI,s=muat dan kirim,2027-01,0.790359
+L2.E1.UTILISASI,s=retur,2027-01,0.046228
+L2.E1.UTIL_RUANG,,2027-01,0.445839
+L2.E1.STOK_TARGET,p=ponsel,2027-01,746.393226
+L2.E1.BELI_UNIT,p=ponsel,2027-01,749.497719
+L2.E1.STOK_UNIT,p=ponsel,2027-01,746.393226
+L2.E1.HARGA_BELI,p=ponsel,2027-01,2555000.000000
+L2.E1.RABAT_BELI_RP,p=ponsel,2027-01,35618380.098295
+L2.E1.PP_RP,p=ponsel,2027-01,0.000000
+L2.E1.HPP_UNIT,p=ponsel,2027-01,2528076.858741
+L2.E1.HPP_BARANG,p=ponsel,2027-01,3267741586.071739
+L2.E1.SALDO_DAGANG,p=ponsel,2027-01,1886939441.682508
+L2.E1.PENYISIHAN_SALDO,p=ponsel,2027-01,0.000000
+L2.E1.INSENTIF_RP,p=ponsel,2027-01,39105600.000000
+L3.OPS32.NRV_MODEL_LAMA,p=ponsel,2027-01,0.000000
+L2.E1.BIAYA_LAYAN,p=ponsel,2027-01,41475889.942986
+L2.E1.STOK_TARGET,p=televisi dan audio,2027-01,446.580000
+L2.E1.BELI_UNIT,p=televisi dan audio,2027-01,355.311598
+L2.E1.STOK_UNIT,p=televisi dan audio,2027-01,446.580000
+L2.E1.HARGA_BELI,p=televisi dan audio,2027-01,4640000.000000
+L2.E1.RABAT_BELI_RP,p=televisi dan audio,2027-01,34621562.108141
+L2.E1.PP_RP,p=televisi dan audio,2027-01,0.000000
+L2.E1.HPP_UNIT,p=televisi dan audio,2027-01,4582507.673066
+L2.E1.HPP_BARANG,p=televisi dan audio,2027-01,1949170005.339161
+L2.E1.SALDO_DAGANG,p=televisi dan audio,2027-01,2046456276.637735
+L2.E1.PENYISIHAN_SALDO,p=televisi dan audio,2027-01,0.000000
+L2.E1.INSENTIF_RP,p=televisi dan audio,2027-01,25651200.000000
+L3.OPS32.NRV_MODEL_LAMA,p=televisi dan audio,2027-01,0.000000
+L2.E1.BIAYA_LAYAN,p=televisi dan audio,2027-01,61264528.387966
+L2.E1.STOK_TARGET,p=peralatan rumah tangga,2027-01,564.480000
+L2.E1.BELI_UNIT,p=peralatan rumah tangga,2027-01,486.564189
+L2.E1.STOK_UNIT,p=peralatan rumah tangga,2027-01,564.480000
+L2.E1.HARGA_BELI,p=peralatan rumah tangga,2027-01,2685000.000000
+L2.E1.RABAT_BELI_RP,p=peralatan rumah tangga,2027-01,21164082.543082
+L2.E1.PP_RP,p=peralatan rumah tangga,2027-01,0.000000
+L2.E1.HPP_UNIT,p=peralatan rumah tangga,2027-01,2657384.666643
+L2.E1.HPP_BARANG,p=peralatan rumah tangga,2027-01,1425820805.841188
+L2.E1.SALDO_DAGANG,p=peralatan rumah tangga,2027-01,1500040496.626661
+L2.E1.PENYISIHAN_SALDO,p=peralatan rumah tangga,2027-01,0.000000
+L2.E1.INSENTIF_RP,p=peralatan rumah tangga,2027-01,13508000.000000
+L3.OPS32.NRV_MODEL_LAMA,p=peralatan rumah tangga,2027-01,0.000000
+L2.E1.BIAYA_LAYAN,p=peralatan rumah tangga,2027-01,89238723.036388
+L2.E1.STOK_TARGET,p=komputer dan aksesoris,2027-01,269.579032
+L2.E1.BELI_UNIT,p=komputer dan aksesoris,2027-01,197.465364
+L2.E1.STOK_UNIT,p=komputer dan aksesoris,2027-01,269.579032
+L2.E1.HARGA_BELI,p=komputer dan aksesoris,2027-01,6115000.000000
+L2.E1.RABAT_BELI_RP,p=komputer dan aksesoris,2027-01,10867506.327064
+L2.E1.PP_RP,p=komputer dan aksesoris,2027-01,0.000000
+L2.E1.HPP_UNIT,p=komputer dan aksesoris,2027-01,6071996.037836
+L2.E1.HPP_BARANG,p=komputer dan aksesoris,2027-01,1366736358.722628
+L2.E1.SALDO_DAGANG,p=komputer dan aksesoris,2027-01,1636882815.754750
+L2.E1.PENYISIHAN_SALDO,p=komputer dan aksesoris,2027-01,12939793.548387
+L2.E1.INSENTIF_RP,p=komputer dan aksesoris,2027-01,11372000.000000
+L3.OPS32.NRV_MODEL_LAMA,p=komputer dan aksesoris,2027-01,0.065876
+L2.E1.BIAYA_LAYAN,p=komputer dan aksesoris,2027-01,16462127.267172
+L2.E1.KLAIM_TERHITUNG,r=distributor utama,2027-01,179858358.257411
+L2.E1.PIUTANG_PRINSIPAL,r=distributor utama,2027-01,255863019.327478
+L3.OPS32.RABAT_PCT,r=distributor utama,2027-01,0.021000
+L2.E1.KLAIM_TERHITUNG,r=distributor pendukung,2027-01,57505476.444481
+L2.E1.PIUTANG_PRINSIPAL,r=distributor pendukung,2027-01,52311433.410786
+L3.OPS32.RABAT_PCT,r=distributor pendukung,2027-01,0.009000
+L2.E1.UPAH_VARIABEL,,2027-01,9468767.003403
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L2.E1.SALDO_PEMBIAYAAN,,2027-01,1063949031.979319
+L2.E1.VOL_JUAL_BP,p=ponsel|c=tunai dan kartu,2027-02,776.160000
+L2.E1.PDPT_KOTOR,p=ponsel|c=tunai dan kartu,2027-02,2173248000.000000
+L2.E1.DISKON,p=ponsel|c=tunai dan kartu,2027-02,65197440.000000
+L2.E1.PROMO,p=ponsel|c=tunai dan kartu,2027-02,42161011.200000
+L2.E1.RETUR,p=ponsel|c=tunai dan kartu,2027-02,20658895.488000
+L2.E1.PDPT_NETO,p=ponsel|c=tunai dan kartu,2027-02,2045230653.312000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=tunai dan kartu,2027-02,792.000000
+L2.E1.VOL_JUAL_BP,p=ponsel|c=cicilan lewat pembiayaan,2027-02,340.470000
+L2.E1.PDPT_KOTOR,p=ponsel|c=cicilan lewat pembiayaan,2027-02,1004386500.000000
+L2.E1.DISKON,p=ponsel|c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.PROMO,p=ponsel|c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.RETUR,p=ponsel|c=cicilan lewat pembiayaan,2027-02,5021932.500000
+L2.E1.PDPT_NETO,p=ponsel|c=cicilan lewat pembiayaan,2027-02,999364567.500000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=cicilan lewat pembiayaan,2027-02,351.000000
+L2.E1.VOL_JUAL_BP,p=ponsel|c=cicilan kartu bank,2027-02,244.440000
+L2.E1.PDPT_KOTOR,p=ponsel|c=cicilan kartu bank,2027-02,708876000.000000
+L2.E1.DISKON,p=ponsel|c=cicilan kartu bank,2027-02,7088760.000000
+L2.E1.PROMO,p=ponsel|c=cicilan kartu bank,2027-02,0.000000
+L2.E1.RETUR,p=ponsel|c=cicilan kartu bank,2027-02,5614297.920000
+L2.E1.PDPT_NETO,p=ponsel|c=cicilan kartu bank,2027-02,696172942.080000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=cicilan kartu bank,2027-02,252.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=tunai dan kartu,2027-02,190.080000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=tunai dan kartu,2027-02,1026432000.000000
+L2.E1.DISKON,p=televisi dan audio|c=tunai dan kartu,2027-02,30792960.000000
+L2.E1.PROMO,p=televisi dan audio|c=tunai dan kartu,2027-02,9956390.400000
+L2.E1.RETUR,p=televisi dan audio|c=tunai dan kartu,2027-02,5914095.897600
+L2.E1.PDPT_NETO,p=televisi dan audio|c=tunai dan kartu,2027-02,979768553.702400
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=tunai dan kartu,2027-02,198.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,162.450000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,917842500.000000
+L2.E1.DISKON,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.PROMO,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.RETUR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,3671370.000000
+L2.E1.PDPT_NETO,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,914171130.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,171.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=cicilan kartu bank,2027-02,94.050000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=cicilan kartu bank,2027-02,526680000.000000
+L2.E1.DISKON,p=televisi dan audio|c=cicilan kartu bank,2027-02,5266800.000000
+L2.E1.PROMO,p=televisi dan audio|c=cicilan kartu bank,2027-02,0.000000
+L2.E1.RETUR,p=televisi dan audio|c=cicilan kartu bank,2027-02,2607066.000000
+L2.E1.PDPT_NETO,p=televisi dan audio|c=cicilan kartu bank,2027-02,518806134.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=cicilan kartu bank,2027-02,99.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=tunai dan kartu,2027-02,279.360000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=tunai dan kartu,2027-02,879984000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=tunai dan kartu,2027-02,26399520.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=tunai dan kartu,2027-02,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=tunai dan kartu,2027-02,6828675.840000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=tunai dan kartu,2027-02,846755804.160000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=tunai dan kartu,2027-02,288.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-02,207.360000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-02,684288000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-02,4105728.000000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-02,680182272.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-02,216.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=cicilan kartu bank,2027-02,77.760000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=cicilan kartu bank,2027-02,252720000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=cicilan kartu bank,2027-02,2527200.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=cicilan kartu bank,2027-02,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=cicilan kartu bank,2027-02,1501156.800000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=cicilan kartu bank,2027-02,248691643.200000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=cicilan kartu bank,2027-02,81.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=tunai dan kartu,2027-02,94.050000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=tunai dan kartu,2027-02,653647500.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=tunai dan kartu,2027-02,19609425.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=tunai dan kartu,2027-02,0.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=tunai dan kartu,2027-02,7608456.900000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=tunai dan kartu,2027-02,626429618.100000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=tunai dan kartu,2027-02,99.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-02,59.220000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-02,429345000.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-02,3434760.000000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-02,425910240.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-02,63.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=cicilan kartu bank,2027-02,85.500000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=cicilan kartu bank,2027-02,615600000.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=cicilan kartu bank,2027-02,6156000.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=cicilan kartu bank,2027-02,9141660.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=cicilan kartu bank,2027-02,6003023.400000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=cicilan kartu bank,2027-02,594299316.600000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=cicilan kartu bank,2027-02,90.000000
+L2.E1.PDPT_JASA,v=servis berbayar,2027-02,26109000.000000
+L2.E1.HPP_JASA,v=servis berbayar,2027-02,9493457.981760
+L3.OPS32.VOL_PAKET,v=servis berbayar,2027-02,104.436000
+L2.E1.PDPT_JASA,v=garansi tambahan,2027-02,137072250.000000
+L2.E1.HPP_JASA,v=garansi tambahan,2027-02,23733644.954400
+L3.OPS32.VOL_PAKET,v=garansi tambahan,2027-02,391.635000
+L2.E1.PDPT_JASA,v=pemasangan dan aksesoris,2027-02,78327000.000000
+L2.E1.HPP_JASA,v=pemasangan dan aksesoris,2027-02,36919003.262400
+L3.OPS32.VOL_PAKET,v=pemasangan dan aksesoris,2027-02,522.180000
+L3.OPS32.HC_TEKNISI,,2027-02,4.904870
+L2.E1.BEBAN_GARANSI,p=ponsel,2027-02,2100000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=ponsel,2027-02,0.000561
+L2.E1.BEBAN_GARANSI,p=televisi dan audio,2027-02,2750000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=televisi dan audio,2027-02,0.001140
+L2.E1.BEBAN_GARANSI,p=peralatan rumah tangga,2027-02,2600000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=peralatan rumah tangga,2027-02,0.001464
+L2.E1.BEBAN_GARANSI,p=komputer dan aksesoris,2027-02,800000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=komputer dan aksesoris,2027-02,0.000486
+L2.E1.BIAYA_SALURAN,c=tunai dan kartu,2027-02,31487292.404921
+L2.E1.TRIP,c=tunai dan kartu,2027-02,37.510200
+L2.E1.BIAYA_KIRIM,c=tunai dan kartu,2027-02,16242901.617852
+L3.OPS32.SUBSIDI_CICILAN,c=tunai dan kartu,2027-02,0.000000
+L2.E1.BIAYA_SALURAN,c=cicilan lewat pembiayaan,2027-02,0.000000
+L2.E1.TRIP,c=cicilan lewat pembiayaan,2027-02,26.932500
+L2.E1.BIAYA_KIRIM,c=cicilan lewat pembiayaan,2027-02,9928168.196940
+L3.OPS32.SUBSIDI_CICILAN,c=cicilan lewat pembiayaan,2027-02,115425000.000000
+L2.E1.BIAYA_SALURAN,c=cicilan kartu bank,2027-02,51449250.897000
+L2.E1.TRIP,c=cicilan kartu bank,2027-02,12.042000
+L2.E1.BIAYA_KIRIM,c=cicilan kartu bank,2027-02,7723252.222920
+L3.OPS32.SUBSIDI_CICILAN,c=cicilan kartu bank,2027-02,50175000.000000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=terima,2027-02,1473.792793
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=simpan,2027-02,1479.502528
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=ambil dan kemas,2027-02,1361.070000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=muat dan kirim,2027-02,1361.070000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=retur,2027-02,11.419470
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=terima,2027-02,438.943174
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=simpan,2027-02,440.073439
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=ambil dan kemas,2027-02,446.580000
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=muat dan kirim,2027-02,446.580000
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=retur,2027-02,2.260530
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=terima,2027-02,585.689806
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=simpan,2027-02,587.662606
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=ambil dan kemas,2027-02,564.480000
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=muat dan kirim,2027-02,564.480000
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=retur,2027-02,3.945600
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=terima,2027-02,236.039329
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=simpan,2027-02,237.268009
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=ambil dan kemas,2027-02,238.770000
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=muat dan kirim,2027-02,238.770000
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=retur,2027-02,2.457360
+L2.E1.UTILISASI,s=terima,2027-02,0.936974
+L2.E1.UTILISASI,s=simpan,2027-02,0.714715
+L2.E1.UTILISASI,s=ambil dan kemas,2027-02,0.981128
+L2.E1.UTILISASI,s=muat dan kirim,2027-02,0.894634
+L2.E1.UTILISASI,s=retur,2027-02,0.052299
+L2.E1.UTIL_RUANG,,2027-02,0.450985
+L2.E1.STOK_TARGET,p=ponsel,2027-02,859.307143
+L2.E1.BELI_UNIT,p=ponsel,2027-02,1473.792793
+L2.E1.STOK_UNIT,p=ponsel,2027-02,859.307143
+L2.E1.HARGA_BELI,p=ponsel,2027-02,2405000.000000
+L2.E1.RABAT_BELI_RP,p=ponsel,2027-02,65927173.014075
+L2.E1.PP_RP,p=ponsel,2027-02,111958983.870968
+L2.E1.HPP_UNIT,p=ponsel,2027-02,2366177.093590
+L2.E1.HPP_BARANG,p=ponsel,2027-02,3193512168.437000
+L2.E1.SALDO_DAGANG,p=ponsel,2027-02,2033272877.786457
+L2.E1.PENYISIHAN_SALDO,p=ponsel,2027-02,3437228.571429
+L2.E1.INSENTIF_RP,p=ponsel,2027-02,40832100.000000
+L3.OPS32.NRV_MODEL_LAMA,p=ponsel,2027-02,0.021131
+L2.E1.BIAYA_LAYAN,p=ponsel,2027-02,45888693.590306
+L2.E1.STOK_TARGET,p=televisi dan audio,2027-02,437.432143
+L2.E1.BELI_UNIT,p=televisi dan audio,2027-02,438.943174
+L2.E1.STOK_UNIT,p=televisi dan audio,2027-02,437.432143
+L2.E1.HARGA_BELI,p=televisi dan audio,2027-02,4640000.000000
+L2.E1.RABAT_BELI_RP,p=televisi dan audio,2027-02,42770622.847839
+L2.E1.PP_RP,p=televisi dan audio,2027-02,0.000000
+L2.E1.HPP_UNIT,p=televisi dan audio,2027-02,4562514.048312
+L2.E1.HPP_BARANG,p=televisi dan audio,2027-02,2027213823.813567
+L2.E1.SALDO_DAGANG,p=televisi dan audio,2027-02,1995790296.968961
+L2.E1.PENYISIHAN_SALDO,p=televisi dan audio,2027-02,0.000000
+L2.E1.INSENTIF_RP,p=televisi dan audio,2027-02,26794800.000000
+L3.OPS32.NRV_MODEL_LAMA,p=televisi dan audio,2027-02,0.000000
+L2.E1.BIAYA_LAYAN,p=televisi dan audio,2027-02,61213215.980077
+L2.E1.STOK_TARGET,p=peralatan rumah tangga,2027-02,583.392857
+L2.E1.BELI_UNIT,p=peralatan rumah tangga,2027-02,585.689806
+L2.E1.STOK_UNIT,p=peralatan rumah tangga,2027-02,583.392857
+L2.E1.HARGA_BELI,p=peralatan rumah tangga,2027-02,2685000.000000
+L2.E1.RABAT_BELI_RP,p=peralatan rumah tangga,2027-02,25475749.482158
+L2.E1.PP_RP,p=peralatan rumah tangga,2027-02,0.000000
+L2.E1.HPP_UNIT,p=peralatan rumah tangga,2027-02,2649169.681019
+L2.E1.HPP_BARANG,p=peralatan rumah tangga,2027-02,1484950737.648215
+L2.E1.SALDO_DAGANG,p=peralatan rumah tangga,2027-02,1545506669.265946
+L2.E1.PENYISIHAN_SALDO,p=peralatan rumah tangga,2027-02,0.000000
+L2.E1.INSENTIF_RP,p=peralatan rumah tangga,2027-02,14112000.000000
+L3.OPS32.NRV_MODEL_LAMA,p=peralatan rumah tangga,2027-02,0.000000
+L2.E1.BIAYA_LAYAN,p=peralatan rumah tangga,2027-02,88629953.754965
+L2.E1.STOK_TARGET,p=komputer dan aksesoris,2027-02,266.512500
+L2.E1.BELI_UNIT,p=komputer dan aksesoris,2027-02,236.039329
+L2.E1.STOK_UNIT,p=komputer dan aksesoris,2027-02,266.512500
+L2.E1.HARGA_BELI,p=komputer dan aksesoris,2027-02,6115000.000000
+L2.E1.RABAT_BELI_RP,p=komputer dan aksesoris,2027-02,12990424.465455
+L2.E1.PP_RP,p=komputer dan aksesoris,2027-02,0.000000
+L2.E1.HPP_UNIT,p=komputer dan aksesoris,2027-02,6066311.364145
+L2.E1.HPP_BARANG,p=komputer dan aksesoris,2027-02,1433546053.523092
+L2.E1.SALDO_DAGANG,p=komputer dan aksesoris,2027-02,1616747807.436679
+L2.E1.PENYISIHAN_SALDO,p=komputer dan aksesoris,2027-02,12792600.000000
+L2.E1.INSENTIF_RP,p=komputer dan aksesoris,2027-02,11938500.000000
+L3.OPS32.NRV_MODEL_LAMA,p=komputer dan aksesoris,2027-02,0.065938
+L2.E1.BIAYA_LAYAN,p=komputer dan aksesoris,2027-02,16310469.384245
+L2.E1.KLAIM_TERHITUNG,r=distributor utama,2027-02,318236564.043428
+L2.E1.PIUTANG_PRINSIPAL,r=distributor utama,2027-02,501222588.368399
+L3.OPS32.RABAT_PCT,r=distributor utama,2027-02,0.021000
+L2.E1.KLAIM_TERHITUNG,r=distributor pendukung,2027-02,89616586.722914
+L2.E1.PIUTANG_PRINSIPAL,r=distributor pendukung,2027-02,90256705.199506
+L3.OPS32.RABAT_PCT,r=distributor pendukung,2027-02,0.009000
+L2.E1.UPAH_VARIABEL,,2027-02,12165321.092154
+L2.E1.FAKTOR_SERAP,,2027-02,1.000000
+L2.E1.IDLE,,2027-02,0.000000
+L2.E1.SALDO_PEMBIAYAAN,,2027-02,1062389089.870472
+L2.E1.VOL_JUAL_BP,p=ponsel|c=tunai dan kartu,2027-03,687.960000
+L2.E1.PDPT_KOTOR,p=ponsel|c=tunai dan kartu,2027-03,1926288000.000000
+L2.E1.DISKON,p=ponsel|c=tunai dan kartu,2027-03,57788640.000000
+L2.E1.PROMO,p=ponsel|c=tunai dan kartu,2027-03,37369987.200000
+L2.E1.RETUR,p=ponsel|c=tunai dan kartu,2027-03,18311293.728000
+L2.E1.PDPT_NETO,p=ponsel|c=tunai dan kartu,2027-03,1812818079.072000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=tunai dan kartu,2027-03,702.000000
+L2.E1.VOL_JUAL_BP,p=ponsel|c=cicilan lewat pembiayaan,2027-03,296.820000
+L2.E1.PDPT_KOTOR,p=ponsel|c=cicilan lewat pembiayaan,2027-03,875619000.000000
+L2.E1.DISKON,p=ponsel|c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.PROMO,p=ponsel|c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.RETUR,p=ponsel|c=cicilan lewat pembiayaan,2027-03,4378095.000000
+L2.E1.PDPT_NETO,p=ponsel|c=cicilan lewat pembiayaan,2027-03,871240905.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=cicilan lewat pembiayaan,2027-03,306.000000
+L2.E1.VOL_JUAL_BP,p=ponsel|c=cicilan kartu bank,2027-03,218.250000
+L2.E1.PDPT_KOTOR,p=ponsel|c=cicilan kartu bank,2027-03,632925000.000000
+L2.E1.DISKON,p=ponsel|c=cicilan kartu bank,2027-03,6329250.000000
+L2.E1.PROMO,p=ponsel|c=cicilan kartu bank,2027-03,0.000000
+L2.E1.RETUR,p=ponsel|c=cicilan kartu bank,2027-03,5012766.000000
+L2.E1.PDPT_NETO,p=ponsel|c=cicilan kartu bank,2027-03,621582984.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=ponsel|c=cicilan kartu bank,2027-03,225.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=tunai dan kartu,2027-03,172.800000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=tunai dan kartu,2027-03,881280000.000000
+L2.E1.DISKON,p=televisi dan audio|c=tunai dan kartu,2027-03,26438400.000000
+L2.E1.PROMO,p=televisi dan audio|c=tunai dan kartu,2027-03,8548416.000000
+L2.E1.RETUR,p=televisi dan audio|c=tunai dan kartu,2027-03,5077759.104000
+L2.E1.PDPT_NETO,p=televisi dan audio|c=tunai dan kartu,2027-03,841215424.896000
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=tunai dan kartu,2027-03,180.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,136.800000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,731880000.000000
+L2.E1.DISKON,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.PROMO,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.RETUR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,2927520.000000
+L2.E1.PDPT_NETO,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,728952480.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,144.000000
+L2.E1.VOL_JUAL_BP,p=televisi dan audio|c=cicilan kartu bank,2027-03,85.500000
+L2.E1.PDPT_KOTOR,p=televisi dan audio|c=cicilan kartu bank,2027-03,453150000.000000
+L2.E1.DISKON,p=televisi dan audio|c=cicilan kartu bank,2027-03,4531500.000000
+L2.E1.PROMO,p=televisi dan audio|c=cicilan kartu bank,2027-03,0.000000
+L2.E1.RETUR,p=televisi dan audio|c=cicilan kartu bank,2027-03,2243092.500000
+L2.E1.PDPT_NETO,p=televisi dan audio|c=cicilan kartu bank,2027-03,446375407.500000
+L3.OPS32.UNIT_PESAN_MODEL,p=televisi dan audio|c=cicilan kartu bank,2027-03,90.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=tunai dan kartu,2027-03,244.440000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=tunai dan kartu,2027-03,769986000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=tunai dan kartu,2027-03,23099580.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=tunai dan kartu,2027-03,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=tunai dan kartu,2027-03,5975091.360000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=tunai dan kartu,2027-03,740911328.640000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=tunai dan kartu,2027-03,252.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-03,181.440000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-03,598752000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-03,3592512.000000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-03,595159488.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-03,189.000000
+L2.E1.VOL_JUAL_BP,p=peralatan rumah tangga|c=cicilan kartu bank,2027-03,69.120000
+L2.E1.PDPT_KOTOR,p=peralatan rumah tangga|c=cicilan kartu bank,2027-03,224640000.000000
+L2.E1.DISKON,p=peralatan rumah tangga|c=cicilan kartu bank,2027-03,2246400.000000
+L2.E1.PROMO,p=peralatan rumah tangga|c=cicilan kartu bank,2027-03,0.000000
+L2.E1.RETUR,p=peralatan rumah tangga|c=cicilan kartu bank,2027-03,1334361.600000
+L2.E1.PDPT_NETO,p=peralatan rumah tangga|c=cicilan kartu bank,2027-03,221059238.400000
+L3.OPS32.UNIT_PESAN_MODEL,p=peralatan rumah tangga|c=cicilan kartu bank,2027-03,72.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=tunai dan kartu,2027-03,85.500000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=tunai dan kartu,2027-03,594225000.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=tunai dan kartu,2027-03,17826750.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=tunai dan kartu,2027-03,0.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=tunai dan kartu,2027-03,6916779.000000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=tunai dan kartu,2027-03,569481471.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=tunai dan kartu,2027-03,90.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-03,50.760000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-03,368010000.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-03,2944080.000000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-03,365065920.000000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-03,54.000000
+L2.E1.VOL_JUAL_BP,p=komputer dan aksesoris|c=cicilan kartu bank,2027-03,76.950000
+L2.E1.PDPT_KOTOR,p=komputer dan aksesoris|c=cicilan kartu bank,2027-03,554040000.000000
+L2.E1.DISKON,p=komputer dan aksesoris|c=cicilan kartu bank,2027-03,5540400.000000
+L2.E1.PROMO,p=komputer dan aksesoris|c=cicilan kartu bank,2027-03,8227494.000000
+L2.E1.RETUR,p=komputer dan aksesoris|c=cicilan kartu bank,2027-03,5402721.060000
+L2.E1.PDPT_NETO,p=komputer dan aksesoris|c=cicilan kartu bank,2027-03,534869384.940000
+L3.OPS32.UNIT_PESAN_MODEL,p=komputer dan aksesoris|c=cicilan kartu bank,2027-03,81.000000
+L2.E1.PDPT_JASA,v=servis berbayar,2027-03,23063400.000000
+L2.E1.HPP_JASA,v=servis berbayar,2027-03,8427981.765315
+L3.OPS32.VOL_PAKET,v=servis berbayar,2027-03,92.253600
+L2.E1.PDPT_JASA,v=garansi tambahan,2027-03,121082850.000000
+L2.E1.HPP_JASA,v=garansi tambahan,2027-03,21069954.413287
+L3.OPS32.VOL_PAKET,v=garansi tambahan,2027-03,345.951000
+L2.E1.PDPT_JASA,v=pemasangan dan aksesoris,2027-03,69190200.000000
+L2.E1.HPP_JASA,v=pemasangan dan aksesoris,2027-03,32775484.642891
+L3.OPS32.VOL_PAKET,v=pemasangan dan aksesoris,2027-03,461.268000
+L3.OPS32.HC_TEKNISI,,2027-03,4.332720
+L2.E1.BEBAN_GARANSI,p=ponsel,2027-03,1650000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=ponsel,2027-03,0.000499
+L2.E1.BEBAN_GARANSI,p=televisi dan audio,2027-03,2250000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=televisi dan audio,2027-03,0.001116
+L2.E1.BEBAN_GARANSI,p=peralatan rumah tangga,2027-03,2000000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=peralatan rumah tangga,2027-03,0.001284
+L2.E1.BEBAN_GARANSI,p=komputer dan aksesoris,2027-03,700000.000000
+L3.OPS32.GARANSI_DARI_SERVIS,p=komputer dan aksesoris,2027-03,0.000476
+L2.E1.BIAYA_SALURAN,c=tunai dan kartu,2027-03,27750984.125256
+L2.E1.TRIP,c=tunai dan kartu,2027-03,33.339600
+L2.E1.BIAYA_KIRIM,c=tunai dan kartu,2027-03,14445761.669385
+L3.OPS32.SUBSIDI_CICILAN,c=tunai dan kartu,2027-03,0.000000
+L2.E1.BIAYA_SALURAN,c=cicilan lewat pembiayaan,2027-03,0.000000
+L2.E1.TRIP,c=cicilan lewat pembiayaan,2027-03,23.303700
+L2.E1.BIAYA_KIRIM,c=cicilan lewat pembiayaan,2027-03,8597892.414525
+L3.OPS32.SUBSIDI_CICILAN,c=cicilan lewat pembiayaan,2027-03,99873000.000000
+L2.E1.BIAYA_SALURAN,c=cicilan kartu bank,2027-03,45597175.371000
+L2.E1.TRIP,c=cicilan kartu bank,2027-03,10.795680
+L2.E1.BIAYA_KIRIM,c=cicilan kartu bank,2027-03,6926775.207230
+L3.OPS32.SUBSIDI_CICILAN,c=cicilan kartu bank,2027-03,44982000.000000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=terima,2027-03,1002.969998
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=simpan,2027-03,1008.024848
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=ambil dan kemas,2027-03,1203.030000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=muat dan kirim,2027-03,1203.030000
+L2.E1.UNIT_AKTIVITAS,p=ponsel|s=retur,2027-03,10.109700
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=terima,2027-03,353.969386
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=simpan,2027-03,354.975136
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=ambil dan kemas,2027-03,395.100000
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=muat dan kirim,2027-03,395.100000
+L2.E1.UNIT_AKTIVITAS,p=televisi dan audio|s=retur,2027-03,2.011500
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=terima,2027-03,407.971005
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=simpan,2027-03,409.700445
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=ambil dan kemas,2027-03,495.000000
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=muat dan kirim,2027-03,495.000000
+L2.E1.UNIT_AKTIVITAS,p=peralatan rumah tangga|s=retur,2027-03,3.458880
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=terima,2027-03,187.773244
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=simpan,2027-03,188.874034
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=ambil dan kemas,2027-03,213.210000
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=muat dan kirim,2027-03,213.210000
+L2.E1.UNIT_AKTIVITAS,p=komputer dan aksesoris|s=retur,2027-03,2.201580
+L2.E1.UTILISASI,s=terima,2027-03,0.617625
+L2.E1.UTILISASI,s=simpan,2027-03,0.471532
+L2.E1.UTILISASI,s=ambil dan kemas,2027-03,0.800012
+L2.E1.UTILISASI,s=muat dan kirim,2027-03,0.729485
+L2.E1.UTILISASI,s=retur,2027-03,0.042744
+L2.E1.UTIL_RUANG,,2027-03,0.392630
+L2.E1.STOK_TARGET,p=ponsel,2027-03,659.726129
+L2.E1.BELI_UNIT,p=ponsel,2027-03,1002.969998
+L2.E1.STOK_UNIT,p=ponsel,2027-03,659.726129
+L2.E1.HARGA_BELI,p=ponsel,2027-03,2405000.000000
+L2.E1.RABAT_BELI_RP,p=ponsel,2027-03,44865856.902483
+L2.E1.PP_RP,p=ponsel,2027-03,0.000000
+L2.E1.HPP_UNIT,p=ponsel,2027-03,2362926.104257
+L2.E1.HPP_BARANG,p=ponsel,2027-03,2818782517.167595
+L2.E1.SALDO_DAGANG,p=ponsel,2027-03,1558884091.950470
+L2.E1.PENYISIHAN_SALDO,p=ponsel,2027-03,2638904.516129
+L2.E1.INSENTIF_RP,p=ponsel,2027-03,36090900.000000
+L3.OPS32.NRV_MODEL_LAMA,p=ponsel,2027-03,0.021160
+L2.E1.BIAYA_LAYAN,p=ponsel,2027-03,43254342.555467
+L2.E1.STOK_TARGET,p=televisi dan audio,2027-03,395.100000
+L2.E1.BELI_UNIT,p=televisi dan audio,2027-03,353.969386
+L2.E1.STOK_UNIT,p=televisi dan audio,2027-03,395.100000
+L2.E1.HARGA_BELI,p=televisi dan audio,2027-03,4690000.000000
+L2.E1.RABAT_BELI_RP,p=televisi dan audio,2027-03,34862444.848492
+L2.E1.PP_RP,p=televisi dan audio,2027-03,131229642.857143
+L2.E1.HPP_UNIT,p=televisi dan audio,2027-03,4409035.411377
+L2.E1.HPP_BARANG,p=televisi dan audio,2027-03,1733141116.305207
+L2.E1.SALDO_DAGANG,p=televisi dan audio,2027-03,1742009891.035193
+L2.E1.PENYISIHAN_SALDO,p=televisi dan audio,2027-03,0.000000
+L2.E1.INSENTIF_RP,p=televisi dan audio,2027-03,23706000.000000
+L3.OPS32.NRV_MODEL_LAMA,p=televisi dan audio,2027-03,0.000000
+L2.E1.BIAYA_LAYAN,p=televisi dan audio,2027-03,60015907.117578
+L2.E1.STOK_TARGET,p=peralatan rumah tangga,2027-03,495.000000
+L2.E1.BELI_UNIT,p=peralatan rumah tangga,2027-03,407.971005
+L2.E1.STOK_UNIT,p=peralatan rumah tangga,2027-03,495.000000
+L2.E1.HARGA_BELI,p=peralatan rumah tangga,2027-03,2685000.000000
+L2.E1.RABAT_BELI_RP,p=peralatan rumah tangga,2027-03,17745514.793503
+L2.E1.PP_RP,p=peralatan rumah tangga,2027-03,0.000000
+L2.E1.HPP_UNIT,p=peralatan rumah tangga,2027-03,2645902.021612
+L2.E1.HPP_BARANG,p=peralatan rumah tangga,2027-03,1300569643.113437
+L2.E1.SALDO_DAGANG,p=peralatan rumah tangga,2027-03,1309721500.697950
+L2.E1.PENYISIHAN_SALDO,p=peralatan rumah tangga,2027-03,0.000000
+L2.E1.INSENTIF_RP,p=peralatan rumah tangga,2027-03,12375000.000000
+L3.OPS32.NRV_MODEL_LAMA,p=peralatan rumah tangga,2027-03,0.000000
+L2.E1.BIAYA_LAYAN,p=peralatan rumah tangga,2027-03,82846927.322987
+L2.E1.STOK_TARGET,p=komputer dan aksesoris,2027-03,240.720968
+L2.E1.BELI_UNIT,p=komputer dan aksesoris,2027-03,187.773244
+L2.E1.STOK_UNIT,p=komputer dan aksesoris,2027-03,240.720968
+L2.E1.HARGA_BELI,p=komputer dan aksesoris,2027-03,6115000.000000
+L2.E1.RABAT_BELI_RP,p=komputer dan aksesoris,2027-03,10334100.482101
+L2.E1.PP_RP,p=komputer dan aksesoris,2027-03,0.000000
+L2.E1.HPP_UNIT,p=komputer dan aksesoris,2027-03,6063624.468838
+L2.E1.HPP_BARANG,p=komputer dan aksesoris,2027-03,1279475818.642900
+L2.E1.SALDO_DAGANG,p=komputer dan aksesoris,2027-03,1459641550.162425
+L2.E1.PENYISIHAN_SALDO,p=komputer dan aksesoris,2027-03,11554606.451613
+L2.E1.INSENTIF_RP,p=komputer dan aksesoris,2027-03,10660500.000000
+L3.OPS32.NRV_MODEL_LAMA,p=komputer dan aksesoris,2027-03,0.065967
+L2.E1.BIAYA_LAYAN,p=komputer dan aksesoris,2027-03,16008595.859855
+L2.E1.KLAIM_TERHITUNG,r=distributor utama,2027-03,310756198.559545
+L2.E1.PIUTANG_PRINSIPAL,r=distributor utama,2027-03,442075753.434707
+L3.OPS32.RABAT_PCT,r=distributor utama,2027-03,0.021000
+L2.E1.KLAIM_TERHITUNG,r=distributor pendukung,2027-03,54363987.386751
+L2.E1.PIUTANG_PRINSIPAL,r=distributor pendukung,2027-03,49453691.751819
+L3.OPS32.RABAT_PCT,r=distributor pendukung,2027-03,0.009000
+L2.E1.UPAH_VARIABEL,,2027-03,9525129.958403
+L2.E1.FAKTOR_SERAP,,2027-03,0.941191
+L2.E1.IDLE,,2027-03,6862240.577091
+L2.E1.SALDO_PEMBIAYAAN,,2027-03,915519417.519943

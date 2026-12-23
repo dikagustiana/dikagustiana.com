@@ -1,0 +1,1051 @@
+{
+ "slug": "ops74",
+ "file_code": "OPS-74-software",
+ "title": "Perangkat lunak (Software)",
+ "summary": {
+  "ringkasan": "Perangkat lunak: perencanaan produk dan kapitalisasi pengembangan, pengembangan dan rilis, penjualan dan kontrak, implementasi dan kustomisasi, penyediaan SaaS dan hosting, penagihan dan pengakuan pendapatan, dukungan dan pemeliharaan, serta churn dan biaya memperoleh kontrak.",
+  "batas": "Mulai dari roadmap produk dan pipeline; berhenti saat pendapatan diakui dan komisi diamortisasi. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), sewa kantor (LSE), platform konsumen (OPS-73). Penjualan ulang lisensi pihak ketiga (prinsipal atau agen) dan kompensasi berbasis saham tidak dimodelkan. Implementasi harga tetap berukuran besar memakai pendekatan jam dan tarif efektif; engine progres kontrak (E7) tidak dipakai. Penjualan ulang lisensi pihak ketiga (prinsipal atau agen) dan kompensasi berbasis saham tidak dimodelkan. Implementasi harga tetap berukuran besar memakai pendekatan jam dan tarif efektif; engine progres kontrak (E7) tidak dipakai.",
+  "varian": "Perangkat lunak lisensi perpetual · langganan SaaS · jasa implementasi dan kustomisasi · pemeliharaan tahunan. Kontrak sering memuat beberapa kewajiban pelaksanaan sekaligus.",
+  "sumber": "Proses disusun generik dari praktik industri perangkat lunak, PSAK 115 (kewajiban pelaksanaan, biaya memperoleh kontrak, aset dan liabilitas kontrak), PSAK 238 (aset takberwujud), dan PSAK 109 (kerugian kredit ekspektasian). Kode IDX-IC: I131 Perangkat Lunak. Tidak ada nama perusahaan atau data klien.",
+  "cara_baca": "Engine final (KEPUTUSAN-P6): E10 dan E8. E10 (pelanggan × ARR × harga paket) memiliki pendapatan langganan, lisensi, dan pemeliharaan. E8 (jam orang × utilisasi × tarif) memiliki pendapatan jasa implementasi dan dukungan berbayar. Satu kanal satu engine pemilik pendapatan; engine lain mengekspor nol untuk kanal itu. Aturan engine: komisi penjualan inkremental dikapitalisasi sebagai aset biaya memperoleh kontrak; kanal E10 memakai KOMISI_PCT nol di lapis 1 dan amortisasinya keluar lewat IF_BEBAN_JUAL_ENGINE. Biaya pengembangan memakai porsi pool SDM yang dikapitalisasi keluar dari beban ke aset engine (bukan register capex lapis 1); beban garansi masuk IF_HPP dan saldonya IF_LIAB_OPS_LAIN. Untuk langganan pascabayar, IF_DASAR_PIUTANG hanya tagihan terbit; tagihan tahunan prabayar masuk liabilitas kontrak dan dasar PPN atas kas diterima. Yang perlu ada di lapis 1: aset takberwujud perangkat lunak (dalam pengembangan dan siap pakai) sebagai aset engine, aset kontrak dan liabilitas kontrak, aset biaya memperoleh kontrak, cadangan kerugian kredit ekspektasian, dan provisi kontrak merugi. Batas HPP untuk akar laba kotor: HPP = hosting + dukungan pelanggan + biaya tenaga implementasi + amortisasi perangkat lunak + beban garansi; pendapatan sudah neto kredit SLA. Di luar HPP = penelitian dan pengembangan yang dibebankan, beban komisi penjualan (amortisasi biaya memperoleh kontrak), pemasaran, umum dan administrasi, bunga, dan pajak."
+ },
+ "connections": [
+  "PAY gaji teknisi dan jam produktif -> OP-E1, OP-E4 (biaya jam)",
+  "P2P tagihan cloud dan lisensi pihak ketiga -> OP-E5",
+  "OP-E6 faktur -> R2C (piutang pelanggan)",
+  "FA penyusutan perangkat -> UE (biaya hosting dan kantor)",
+  "OP-E1 kapitalisasi -> FA (aset takberwujud dan amortisasi)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Perencanaan produk dan kapitalisasi pengembangan",
+   "varian": "produk lisensi · SaaS · proyek kustom",
+   "tujuan": "Menetapkan roadmap dan memisahkan biaya riset dari biaya pengembangan yang dikapitalisasi",
+   "pemicu": "Siklus roadmap kuartalan",
+   "frek": "Kuartalan",
+   "ue_ringkas": "Porsi jam yang memenuhi syarat kapitalisasi menentukan beban R&D dan amortisasi per periode.",
+   "start": "Prioritas produk",
+   "end": "Keputusan kapitalisasi per proyek",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer produk",
+     "text": "Menyusun roadmap dan estimasi jam per rilis dari permintaan pelanggan dan analisis pasar.",
+     "doc": "Roadmap produk",
+     "data": "estimasi jam, biaya rilis (Rp)",
+     "ue": "biaya per rilis",
+     "sistem": "Sistem manajemen produk",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Akuntansi",
+     "text": "Menetapkan tonggak kapitalisasi: kelayakan teknis, niat menyelesaikan, kemampuan memakai atau menjual, manfaat ekonomi, sumber daya, dan pengukuran biaya andal.",
+     "doc": "Memo kriteria kapitalisasi",
+     "data": "tanggal mulai kapitalisasi",
+     "sistem": "Dokumen kebijakan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Teknisi",
+     "text": "Mencatat jam kerja per proyek dan fase di timesheet mingguan; jam pemeliharaan dan perbaikan bug dipisah.",
+     "doc": "Timesheet",
+     "data": "jam riset, jam pengembangan, jam pemeliharaan",
+     "ue": "biaya jam = gaji beban penuh ÷ jam produktif",
+     "sistem": "Timesheet, pelacak tugas",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Menghitung biaya kapitalisasi bulanan: jam pengembangan × biaya jam; sisanya menjadi beban penelitian dan pengembangan.",
+     "doc": "Jurnal kapitalisasi",
+     "data": "biaya kapitalisasi (Rp), beban R&D (Rp)",
+     "ue": "rasio kapitalisasi = biaya kapitalisasi ÷ total biaya teknologi",
+     "sistem": "ERP",
+     "fsli": "Aset takberwujud – perangkat lunak dalam pengembangan; Beban penelitian dan pengembangan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mengalihkan ke perangkat lunak siap pakai saat rilis umum, menetapkan umur manfaat (3 sampai 5 tahun), dan memulai amortisasi yang dibebankan ke HPP.",
+     "doc": "Jurnal reklasifikasi",
+     "data": "biaya siap pakai (Rp), umur manfaat (tahun)",
+     "ue": "amortisasi per periode",
+     "sistem": "ERP",
+     "fsli": "Aset takberwujud – perangkat lunak siap pakai; Beban amortisasi perangkat lunak",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Pengembangan dan rilis",
+   "varian": "semua varian",
+   "tujuan": "Membangun, menguji, dan merilis versi perangkat lunak dengan kualitas yang dapat dipertahankan",
+   "pemicu": "Sprint dan jadwal rilis",
+   "frek": "Sprint dua mingguan",
+   "ue_ringkas": "Kecepatan tim dan kualitas rilis menentukan biaya per fitur dan biaya perbaikan setelah rilis.",
+   "start": "Backlog siap",
+   "end": "Versi dirilis",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim teknologi",
+     "text": "Memilih item backlog untuk sprint berdasarkan kapasitas jam tim (jam sprint = orang × hari × jam produktif).",
+     "doc": "Rencana sprint",
+     "data": "kapasitas jam, poin cerita",
+     "sistem": "Pelacak tugas",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Teknisi",
+     "text": "Menulis kode, review sejawat, dan uji otomatis; defek ditutup sebelum rilis.",
+     "doc": "Catatan kode, hasil uji",
+     "data": "defek ditemukan, ditutup",
+     "ue": "defek per 1000 baris",
+     "sistem": "Repositori, CI",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Tim QA",
+     "text": "Uji penerimaan pengguna dan uji beban; versi disetujui atau ditolak.",
+     "doc": "Laporan uji penerimaan",
+     "data": "kasus uji lulus (%)",
+     "sistem": "Sistem uji",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Tim rilis",
+     "text": "Merilis ke produksi atau mengirim paket instalasi ke pelanggan on-premise dengan kunci lisensi.",
+     "doc": "Catatan rilis",
+     "data": "jumlah rilis",
+     "sistem": "CI/CD",
+     "fsli": "Aset takberwujud – perangkat lunak siap pakai",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer teknik",
+     "text": "Melaporkan realisasi jam terhadap estimasi per rilis; deviasi besar ditinjau.",
+     "doc": "Laporan realisasi sprint",
+     "data": "jam aktual vs estimasi",
+     "ue": "varians estimasi",
+     "sistem": "Pelacak tugas",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Penjualan dan kontrak pelanggan",
+   "varian": "lisensi perpetual · langganan · proyek · kombinasi",
+   "tujuan": "Mengelola pipeline, menyusun penawaran, dan mengikat kontrak yang memuat satu atau beberapa kewajiban pelaksanaan",
+   "pemicu": "Prospek masuk; permintaan penawaran",
+   "frek": "Per kontrak",
+   "ue_ringkas": "Nilai kontrak dan bauran lisensi, langganan, dan jasa menentukan pola pengakuan pendapatan dan kas.",
+   "start": "Prospek",
+   "end": "Kontrak ditandatangani dan kewajiban pelaksanaan teridentifikasi",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim penjualan",
+     "text": "Mengelola pipeline per tahap dan menyusun penawaran: harga lisensi atau langganan, jasa implementasi, dan pemeliharaan.",
+     "doc": "Penawaran",
+     "data": "nilai pipeline (Rp), tingkat menang (%)",
+     "ue": "nilai kontrak rata-rata",
+     "sistem": "CRM",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Legal",
+     "text": "Menegosiasikan kontrak: hak penggunaan, SLA, penalti, kepemilikan kode, dan jadwal pembayaran.",
+     "doc": "Kontrak",
+     "data": "nilai kontrak (Rp), jangka (bulan)",
+     "sistem": "Manajemen kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntansi",
+     "text": "Mengidentifikasi kewajiban pelaksanaan terpisah (lisensi, implementasi, pemeliharaan, hosting) dan mengalokasikan harga berdasar harga jual berdiri sendiri.",
+     "doc": "Memo alokasi harga transaksi",
+     "data": "harga jual berdiri sendiri (Rp), porsi alokasi (%)",
+     "sistem": "Lembar kerja PSAK 115",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Penjualan",
+     "text": "Menghitung komisi penjualan yang timbul hanya karena kontrak diperoleh.",
+     "doc": "Perhitungan komisi",
+     "data": "komisi (Rp)",
+     "sistem": "CRM, ERP",
+     "fsli": "Aset biaya memperoleh kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Mencatat kontrak baru ke daftar ARR dan backlog (kewajiban pelaksanaan tersisa).",
+     "doc": "Daftar kontrak dan backlog",
+     "data": "ARR baru (Rp), backlog (Rp)",
+     "ue": "ARR = langganan bulanan × 12",
+     "sistem": "ERP",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Implementasi dan kustomisasi",
+   "varian": "proyek harga tetap · waktu dan bahan · integrasi",
+   "tujuan": "Menyelesaikan implementasi, konfigurasi, migrasi data, dan kustomisasi untuk pelanggan",
+   "pemicu": "Kontrak ditandatangani; tonggak proyek",
+   "frek": "Per proyek, mingguan",
+   "ue_ringkas": "Jam konsultan dan utilisasi menentukan margin jasa; pada harga tetap, estimasi biaya total (EAC) menentukan progres.",
+   "start": "Kontrak implementasi",
+   "end": "Pelanggan live dan serah terima",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer proyek",
+     "text": "Menyusun rencana proyek: lingkup, tonggak, tim, dan estimasi jam per peran.",
+     "doc": "Rencana proyek, anggaran jam",
+     "data": "estimasi jam, tarif peran (Rp/jam)",
+     "sistem": "Sistem manajemen proyek",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Konsultan",
+     "text": "Melaksanakan konfigurasi dan migrasi; jam dicatat per proyek per hari dan biaya tenaga konsultan menjadi beban pendapatan jasa.",
+     "doc": "Timesheet proyek",
+     "data": "jam konsultan",
+     "ue": "utilisasi = jam tertagih ÷ jam tersedia",
+     "sistem": "Timesheet",
+     "_t": "S",
+     "fsli": "Beban pendapatan – jasa implementasi"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Untuk harga tetap, mengakui pendapatan sepanjang waktu berdasar biaya terjadi ÷ estimasi biaya total; untuk waktu dan bahan, sebesar jam × tarif.",
+     "doc": "Perhitungan progres proyek",
+     "data": "progres kumulatif (%), pendapatan (Rp)",
+     "ue": "POC = biaya kumulatif ÷ EAC",
+     "sistem": "ERP",
+     "fsli": "Pendapatan jasa implementasi; Aset kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Meninjau EAC tiap bulan; bila EAC melebihi nilai kontrak, kerugian diakui seketika.",
+     "doc": "Laporan EAC",
+     "data": "EAC (Rp), marjin proyek (%)",
+     "sistem": "Sistem manajemen proyek",
+     "fsli": "Provisi kontrak merugi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Penagihan",
+     "text": "Menagih sesuai tonggak atau jam; tagihan lebih dari pendapatan diakui menjadi liabilitas kontrak.",
+     "doc": "Faktur tonggak",
+     "data": "tagihan (Rp)",
+     "sistem": "ERP, e-faktur",
+     "fsli": "Piutang usaha; Liabilitas kontrak – pendapatan diterima di muka",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Penyediaan layanan SaaS dan hosting",
+   "varian": "SaaS multi-penyewa · hosting terkelola · on-premise dengan langganan",
+   "tujuan": "Menyediakan akses, kapasitas, dan keamanan layanan berlangganan sesuai SLA",
+   "pemicu": "Kontrak langganan aktif",
+   "frek": "Harian",
+   "ue_ringkas": "Biaya hosting per pelanggan dan kredit SLA menentukan margin kotor langganan.",
+   "start": "Penyewa baru",
+   "end": "Layanan tersedia dan biaya hosting dialokasikan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim operasi",
+     "text": "Menyiapkan lingkungan penyewa dan akses pengguna sesuai paket (jumlah pengguna, penyimpanan).",
+     "doc": "Catatan penyediaan",
+     "data": "penyewa aktif, kursi terpakai",
+     "sistem": "Konsol cloud",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim SRE",
+     "text": "Memantau ketersediaan dan kinerja; target dalam SLA, misalnya 99,5% per bulan.",
+     "doc": "Laporan ketersediaan",
+     "data": "menit henti",
+     "ue": "ketersediaan = (menit − henti) ÷ menit",
+     "sistem": "Sistem pemantauan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui tagihan cloud dan pusat data; biaya dialokasikan ke beban pendapatan sesuai penggunaan penyewa.",
+     "doc": "Tagihan penyedia cloud",
+     "data": "biaya hosting (Rp)",
+     "ue": "biaya hosting per penyewa",
+     "sistem": "ERP",
+     "fsli": "Beban pendapatan – hosting",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Manajer layanan",
+     "text": "Menghitung kredit SLA bila target tidak terpenuhi dan memotongnya dari tagihan berikutnya.",
+     "doc": "Perhitungan kredit SLA",
+     "data": "kredit SLA (Rp)",
+     "sistem": "Sistem tiket, ERP",
+     "fsli": "Pengurang pendapatan – kredit SLA",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Melaporkan margin kotor langganan: pendapatan langganan − hosting − dukungan − amortisasi.",
+     "doc": "Laporan margin kotor langganan",
+     "data": "margin kotor (%)",
+     "sistem": "BI",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Penagihan langganan dan pengakuan pendapatan",
+   "varian": "langganan bulanan · tahunan prabayar · lisensi dan pemeliharaan",
+   "tujuan": "Menagih sesuai kontrak dan mengakui pendapatan sepanjang waktu atau pada satu titik sesuai jenis kewajiban",
+   "pemicu": "Tanggal tagihan; kejadian penyerahan lisensi",
+   "frek": "Bulanan",
+   "ue_ringkas": "Pendapatan langganan merata sepanjang periode; lisensi perpetual diakui pada saat kontrol beralih; selisih dengan penagihan menjadi aset atau liabilitas kontrak.",
+   "start": "Jadwal penagihan kontrak",
+   "end": "Pendapatan diakui dan piutang diterbitkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Sistem",
+     "text": "Menerbitkan tagihan langganan sesuai jadwal kontrak per pelanggan, termasuk penyesuaian pengguna tambahan.",
+     "data": "tagihan (Rp)",
+     "sistem": "Sistem billing",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Penagihan",
+     "text": "Mengirim faktur dan faktur pajak; tagihan tahunan prabayar dicatat sebagai liabilitas kontrak.",
+     "doc": "Faktur",
+     "data": "tagihan tahunan (Rp)",
+     "sistem": "ERP, e-faktur",
+     "fsli": "Liabilitas kontrak – pendapatan diterima di muka",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan langganan merata per bulan; pendapatan lisensi perpetual diakui saat kunci diserahkan dan hak pakai berlaku.",
+     "doc": "Jurnal pengakuan pendapatan",
+     "data": "pendapatan langganan, pendapatan lisensi (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan langganan; Pendapatan lisensi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan pemeliharaan sepanjang periode dukungan dan membedakan hak atas pembaruan dari dukungan teknis.",
+     "doc": "Jurnal pendapatan pemeliharaan",
+     "data": "pendapatan pemeliharaan (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan pemeliharaan dan dukungan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Piutang",
+     "text": "Menagih dan mencocokkan pembayaran; akun besar diperiksa kemungkinan gagal bayar dan kerugian kredit ekspektasian dihitung.",
+     "doc": "Laporan umur piutang",
+     "data": "hari piutang (DSO), cadangan (Rp)",
+     "ue": "DSO = piutang ÷ pendapatan harian",
+     "sistem": "ERP",
+     "fsli": "Piutang usaha; Cadangan kerugian kredit ekspektasian",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Dukungan dan pemeliharaan",
+   "varian": "semua varian",
+   "tujuan": "Melayani tiket pelanggan, memperbaiki defek, dan menerbitkan pembaruan keamanan",
+   "pemicu": "Tiket pelanggan; kerentanan ditemukan",
+   "frek": "Harian",
+   "ue_ringkas": "Biaya dukungan per pelanggan dan waktu respons menentukan margin pemeliharaan dan risiko churn.",
+   "start": "Tiket masuk",
+   "end": "Tiket selesai dan pembaruan diterbitkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Pelanggan",
+     "text": "Membuka tiket dengan tingkat keparahan; tingkat 1 ditangani dalam 4 jam sesuai SLA.",
+     "doc": "Tiket dukungan",
+     "data": "tiket per tingkat",
+     "ue": "tiket per 100 pelanggan",
+     "sistem": "Sistem tiket",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim dukungan",
+     "text": "Menganalisis dan menyelesaikan tiket; bug dieskalasi ke tim teknisi.",
+     "doc": "Riwayat tiket",
+     "data": "tiket selesai, waktu penyelesaian",
+     "ue": "biaya per tiket",
+     "sistem": "Sistem tiket",
+     "fsli": "Beban pendapatan – dukungan pelanggan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Tim teknisi",
+     "text": "Memperbaiki defek dan merilis tambalan; jam dicatat sebagai pemeliharaan (beban, bukan kapitalisasi).",
+     "doc": "Catatan tambalan",
+     "data": "jam pemeliharaan",
+     "sistem": "Pelacak tugas",
+     "fsli": "Beban penelitian dan pengembangan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui provisi garansi atas perangkat lunak yang dijual dengan jaminan fungsi bila dapat diestimasi; beban garansi masuk HPP.",
+     "doc": "Perhitungan provisi garansi",
+     "data": "provisi garansi (Rp)",
+     "sistem": "ERP",
+     "fsli": "Provisi garansi; Beban garansi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Melaporkan margin pemeliharaan = pendapatan pemeliharaan − biaya dukungan.",
+     "doc": "Laporan margin pemeliharaan",
+     "data": "margin pemeliharaan (%)",
+     "sistem": "BI",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E8",
+   "name": "Churn, perpanjangan, dan biaya memperoleh kontrak",
+   "varian": "langganan · pemeliharaan tahunan",
+   "tujuan": "Mengelola perpanjangan, mengukur churn, dan mengamortisasi biaya memperoleh kontrak",
+   "pemicu": "Jendela perpanjangan 90 hari sebelum kontrak berakhir",
+   "frek": "Bulanan",
+   "ue_ringkas": "Net revenue retention dan churn menentukan pertumbuhan ARR tanpa akuisisi baru dan umur amortisasi komisi.",
+   "start": "Kontrak mendekati akhir",
+   "end": "Perpanjangan atau berhenti dicatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer sukses pelanggan",
+     "text": "Memantau kesehatan pelanggan dari penggunaan, tiket, dan sentimen; pelanggan berisiko dijadwalkan pertemuan.",
+     "doc": "Skor kesehatan pelanggan",
+     "data": "pelanggan berisiko",
+     "sistem": "Platform sukses pelanggan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim penjualan",
+     "text": "Menegosiasikan perpanjangan dan perluasan; kenaikan harga dalam batas kontrak.",
+     "doc": "Penawaran perpanjangan",
+     "data": "nilai perpanjangan (Rp)",
+     "ue": "NRR = (ARR awal + ekspansi − kontraksi − churn) ÷ ARR awal",
+     "sistem": "CRM",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mencatat pembatalan kontrak dan menghentikan pengakuan pendapatan; sisa liabilitas kontrak dikembalikan atau diakui sesuai ketentuan.",
+     "doc": "Jurnal pembatalan",
+     "data": "ARR hilang (Rp)",
+     "ue": "churn ARR = ARR hilang ÷ ARR awal",
+     "sistem": "ERP",
+     "fsli": "Liabilitas kontrak – pendapatan diterima di muka",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengamortisasi aset biaya memperoleh kontrak sepanjang masa manfaat termasuk perpanjangan yang diperkirakan; komisi perpanjangan setara dibebankan.",
+     "doc": "Jadwal amortisasi komisi",
+     "data": "amortisasi komisi (Rp)",
+     "sistem": "ERP",
+     "fsli": "Aset biaya memperoleh kontrak; Beban komisi penjualan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Melaporkan ARR, NRR, dan backlog per kuartal.",
+     "doc": "Laporan metrik berulang",
+     "data": "ARR, NRR (%)",
+     "sistem": "BI",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan neto (langganan + lisensi + pemeliharaan + jasa implementasi − kredit SLA) − HPP (hosting + dukungan + tenaga implementasi + amortisasi perangkat lunak + garansi)",
+  "contoh": "",
+  "nodes": [
+   {
+    "id": "g",
+    "parent": null,
+    "label": "Laba kotor per pelanggan",
+    "formula": "(pendapatan neto − HPP) ÷ pelanggan",
+    "unit": "Rp/pelanggan",
+    "lever": "hasil",
+    "steps": null,
+    "i": "g",
+    "_t": "N",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "rev",
+    "parent": "g",
+    "label": "Pendapatan neto",
+    "formula": "langganan + lisensi + pemeliharaan + jasa − kredit SLA",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": null,
+    "i": "rev",
+    "_t": "N"
+   },
+   {
+    "id": "arr",
+    "parent": "rev",
+    "label": "Pendapatan berulang tahunan (ARR, kanal E10)",
+    "formula": "langganan bulanan × 12",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E3.5; OP-E8.5",
+    "i": "arr",
+    "_t": "N"
+   },
+   {
+    "id": "sub",
+    "parent": "arr",
+    "label": "Pendapatan langganan",
+    "formula": "pelanggan aktif × harga paket",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E6.3",
+    "i": "sub",
+    "_t": "N",
+    "fsli": "Pendapatan langganan"
+   },
+   {
+    "id": "nrr",
+    "parent": "arr",
+    "label": "Net revenue retention",
+    "formula": "(ARR awal + ekspansi − kontraksi − churn) ÷ ARR awal",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E8.2; OP-E8.3",
+    "i": "nrr",
+    "_t": "N"
+   },
+   {
+    "id": "lic",
+    "parent": "rev",
+    "label": "Pendapatan lisensi",
+    "formula": "unit lisensi diserahkan × harga",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E6.3",
+    "i": "lic",
+    "_t": "N",
+    "fsli": "Pendapatan lisensi"
+   },
+   {
+    "id": "mnt",
+    "parent": "rev",
+    "label": "Pendapatan pemeliharaan",
+    "formula": "% × nilai lisensi per tahun",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E6.4",
+    "i": "mnt",
+    "_t": "N",
+    "fsli": "Pendapatan pemeliharaan dan dukungan"
+   },
+   {
+    "id": "svc",
+    "parent": "rev",
+    "label": "Pendapatan jasa implementasi (kanal E8)",
+    "formula": "jam tertagih × tarif",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E4.3",
+    "i": "svc",
+    "_t": "N",
+    "fsli": "Pendapatan jasa implementasi"
+   },
+   {
+    "id": "util",
+    "parent": "svc",
+    "label": "Utilisasi konsultan",
+    "formula": "jam tertagih ÷ jam tersedia",
+    "unit": "%",
+    "lever": "kapasitas",
+    "steps": "OP-E4.2",
+    "i": "util",
+    "_t": "N"
+   },
+   {
+    "id": "poc",
+    "parent": "svc",
+    "label": "Aset kontrak proyek",
+    "formula": "pendapatan diakui − tagihan",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E4.3; OP-E4.4",
+    "i": "poc",
+    "_t": "N",
+    "fsli": "Aset kontrak"
+   },
+   {
+    "id": "sla",
+    "parent": "rev",
+    "label": "Kredit SLA",
+    "formula": "menit henti di atas target × tarif kredit",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E5.4",
+    "i": "sla",
+    "_t": "N",
+    "fsli": "Pengurang pendapatan – kredit SLA"
+   },
+   {
+    "id": "hpp",
+    "parent": "g",
+    "label": "Harga pokok pendapatan",
+    "formula": "hosting + dukungan + tenaga implementasi + amortisasi + garansi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": null,
+    "i": "hpp",
+    "_t": "N"
+   },
+   {
+    "id": "host",
+    "parent": "hpp",
+    "label": "Biaya hosting per penyewa",
+    "formula": "biaya cloud ÷ penyewa",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E5.3",
+    "i": "host",
+    "_t": "N",
+    "fsli": "Beban pendapatan – hosting"
+   },
+   {
+    "id": "sup",
+    "parent": "hpp",
+    "label": "Biaya dukungan per pelanggan",
+    "formula": "biaya dukungan ÷ pelanggan",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E7.2",
+    "i": "sup",
+    "_t": "N",
+    "fsli": "Beban pendapatan – dukungan pelanggan"
+   },
+   {
+    "id": "isv",
+    "parent": "hpp",
+    "label": "Biaya tenaga implementasi",
+    "formula": "jam konsultan × biaya jam",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E4.2",
+    "i": "isv",
+    "_t": "N",
+    "fsli": "Beban pendapatan – jasa implementasi"
+   },
+   {
+    "id": "amo",
+    "parent": "hpp",
+    "label": "Amortisasi perangkat lunak",
+    "formula": "saldo siap pakai ÷ umur manfaat",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E1.5",
+    "i": "amo",
+    "_t": "N",
+    "fsli": "Beban amortisasi perangkat lunak"
+   },
+   {
+    "id": "gar",
+    "parent": "hpp",
+    "label": "Beban garansi",
+    "formula": "tingkat klaim × penjualan bergaransi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E7.4",
+    "i": "gar",
+    "_t": "N",
+    "fsli": "Beban garansi"
+   },
+   {
+    "id": "memo",
+    "parent": "g",
+    "label": "Memo di luar laba kotor",
+    "formula": "tidak mengurangi laba kotor",
+    "unit": "Rp",
+    "lever": "memo",
+    "steps": null,
+    "i": "memo",
+    "_t": "N"
+   },
+   {
+    "id": "rd",
+    "parent": "memo",
+    "label": "Beban penelitian dan pengembangan",
+    "formula": "jam non-kapitalisasi × biaya jam",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E1.4; OP-E7.3",
+    "i": "rd",
+    "_t": "N",
+    "fsli": "Beban penelitian dan pengembangan"
+   },
+   {
+    "id": "cap",
+    "parent": "rd",
+    "label": "Rasio kapitalisasi",
+    "formula": "biaya kapitalisasi ÷ total biaya teknologi",
+    "unit": "%",
+    "lever": "modal",
+    "steps": "OP-E1.4",
+    "i": "cap",
+    "_t": "N",
+    "fsli": "Aset takberwujud – perangkat lunak dalam pengembangan"
+   },
+   {
+    "id": "cac",
+    "parent": "memo",
+    "label": "Biaya memperoleh kontrak",
+    "formula": "komisi dikapitalisasi, amortisasi sepanjang masa manfaat",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.4; OP-E8.4",
+    "i": "cac",
+    "_t": "N",
+    "fsli": "Beban komisi penjualan"
+   },
+   {
+    "id": "dso",
+    "parent": "memo",
+    "label": "Hari piutang",
+    "formula": "piutang ÷ pendapatan harian",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "OP-E6.5",
+    "i": "dso",
+    "_t": "N",
+    "fsli": "Piutang usaha"
+   }
+  ],
+  "catatan": "Akar pohon adalah laba kotor. Batas HPP: hosting, dukungan pelanggan, biaya tenaga implementasi, amortisasi perangkat lunak, dan beban garansi. Penelitian dan pengembangan yang dibebankan, amortisasi biaya memperoleh kontrak, dan hari piutang adalah memo di luar laba kotor. Pendapatan diakui menurut kewajiban pelaksanaan: langganan dan pemeliharaan sepanjang waktu, lisensi perpetual pada satu titik, implementasi menurut progres."
+ },
+ "fsli_map": {
+  "contoh": "",
+  "rows": [
+   {
+    "fsli": "Pendapatan lisensi",
+    "lk": "P&L",
+    "steps": "OP-E6.3",
+    "driver": "unit lisensi × harga alokasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan langganan",
+    "lk": "P&L",
+    "steps": "OP-E6.3",
+    "driver": "pelanggan aktif × harga paket",
+    "var": "ARR, NRR",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan pemeliharaan dan dukungan",
+    "lk": "P&L",
+    "steps": "OP-E6.4",
+    "driver": "periode dukungan terlewat × tarif",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan jasa implementasi",
+    "lk": "P&L",
+    "steps": "OP-E4.3",
+    "driver": "jam tertagih × tarif, atau progres × nilai kontrak",
+    "var": "utilisasi, POC",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pengurang pendapatan – kredit SLA",
+    "lk": "P&L",
+    "steps": "OP-E5.4",
+    "driver": "menit henti di atas target × tarif kredit",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset kontrak",
+    "lk": "BS",
+    "steps": "OP-E4.3",
+    "driver": "pendapatan diakui − tagihan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas kontrak – pendapatan diterima di muka",
+    "lk": "BS",
+    "steps": "OP-E6.2, OP-E4.5, OP-E8.3",
+    "driver": "tagihan − pendapatan diakui",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "OP-E6.5, OP-E4.5",
+    "driver": "tagihan − pembayaran",
+    "var": "DSO",
+    "_t": "R"
+   },
+   {
+    "fsli": "Cadangan kerugian kredit ekspektasian",
+    "lk": "BS",
+    "steps": "OP-E6.5",
+    "driver": "tingkat kerugian historis × piutang menurut umur",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset takberwujud – perangkat lunak dalam pengembangan",
+    "lk": "BS",
+    "steps": "OP-E1.4",
+    "driver": "jam kapitalisasi × biaya jam",
+    "var": "rasio_kapitalisasi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset takberwujud – perangkat lunak siap pakai",
+    "lk": "BS",
+    "steps": "OP-E1.5, OP-E2.4",
+    "driver": "biaya dialihkan saat rilis umum",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban amortisasi perangkat lunak",
+    "lk": "P&L",
+    "steps": "OP-E1.5",
+    "driver": "saldo ÷ umur manfaat",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penelitian dan pengembangan",
+    "lk": "P&L",
+    "steps": "OP-E1.4, OP-E7.3",
+    "driver": "jam non-kapitalisasi × biaya jam",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pendapatan – hosting",
+    "lk": "P&L",
+    "steps": "OP-E5.3",
+    "driver": "konsumsi cloud × tarif",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pendapatan – dukungan pelanggan",
+    "lk": "P&L",
+    "steps": "OP-E7.2",
+    "driver": "tiket × biaya per tiket",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pendapatan – jasa implementasi",
+    "lk": "P&L",
+    "steps": "OP-E4.2",
+    "driver": "jam konsultan × biaya jam",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset biaya memperoleh kontrak",
+    "lk": "BS",
+    "steps": "OP-E3.4, OP-E8.4",
+    "driver": "komisi inkremental − amortisasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban komisi penjualan",
+    "lk": "P&L",
+    "steps": "OP-E8.4",
+    "driver": "amortisasi komisi sepanjang masa manfaat",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi kontrak merugi",
+    "lk": "BS",
+    "steps": "OP-E4.4",
+    "driver": "EAC − nilai kontrak",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi garansi",
+    "lk": "BS",
+    "steps": "OP-E7.4",
+    "driver": "estimasi klaim",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban garansi",
+    "lk": "P&L",
+    "steps": "OP-E7.4",
+    "driver": "tingkat klaim × penjualan bergaransi",
+    "var": "—",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Liabilitas kontrak model sama dengan daftar penagihan dan faktur terbit",
+    "model": "Σ tagihan × sisa periode ÷ periode kontrak",
+    "lapor": "Faktur terbit pada sistem billing dan saldo liabilitas kontrak di buku besar",
+    "selisih": "Selisih adalah kontrak belum dipetakan atau pembatalan belum diproses",
+    "status": "usulan"
+   },
+   {
+    "cek": "Aset kontrak proyek model sama dengan faktur tonggak dan konfirmasi progres dari pelanggan",
+    "model": "Biaya kumulatif timesheet ÷ EAC × nilai kontrak − tagihan",
+    "lapor": "Faktur tonggak, berita acara tonggak yang ditandatangani pelanggan, dan saldo aset kontrak",
+    "selisih": "Selisih adalah EAC usang atau jam belum dicatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Biaya hosting model (konsumsi × tarif) sama dengan tagihan penyedia cloud",
+    "model": "Penyewa × biaya per penyewa",
+    "lapor": "Tagihan penyedia cloud",
+    "selisih": "Selisih adalah komitmen tak terpakai dan biaya bersama",
+    "status": "usulan"
+   },
+   {
+    "cek": "Aset dikembangkan model sama dengan proyek yang disetujui dan saldo buku besar",
+    "model": "Timesheet fase pengembangan × biaya jam − amortisasi",
+    "lapor": "Memo kapitalisasi proyek disetujui dan saldo aset takberwujud di buku besar",
+    "selisih": "Selisih adalah jam tidak disetujui atau biaya jam usang",
+    "status": "usulan"
+   },
+   {
+    "cek": "Piutang usaha sub-ledger sama dengan konfirmasi saldo pelanggan dan penerimaan bank setelah tanggal neraca",
+    "model": "Σ faktur belum dibayar menurut sub-ledger",
+    "lapor": "Konfirmasi saldo pelanggan dan mutasi bank periode berikutnya",
+    "selisih": "Selisih adalah pembayaran belum dialokasikan dan faktur yang disengketakan",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan jasa implementasi model (jam tertagih × tarif) sama dengan timesheet yang disetujui pelanggan",
+    "model": "Jam konsultan per proyek × tarif peran",
+    "lapor": "Timesheet disetujui pelanggan dan faktur jam terbit",
+    "selisih": "Selisih adalah jam tidak disetujui dan jam di atas batas kontrak",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Bila produk hanya SaaS, baris lisensi tidak dipakai. Bila perusahaan hanya jasa kustom, baris kapitalisasi tidak dipakai."
+ }
+}

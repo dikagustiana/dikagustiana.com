@@ -1,0 +1,9 @@
+# Tambahan revisi 11 untuk PENYUSUN KUNCI paket berjenis `tb`
+
+Angka laporan paketmu TIDAK berubah di revisi 11. Yang berubah hanya baris akun TB (akun baru yang bernilai, akun yang berganti isi, akun yang keluar) dan, di beberapa paket, satu atau dua pos rinci. Arahan utama tetap `/home/claude/tugas/arahan11-kunci.md` (termasuk larangan baca), dengan penyesuaian:
+1. Mulai dari `backtest/<KODE>/REVISI-11-KEBIJAKAN.md`, lalu baca definisi akun itu di bagian O `KEBIJAKAN.md`.
+2. Simpan dulu salinan kunci lama. Tambahkan atau ubah baris akun itu di hitunganmu dari komponen yang sudah dihitung skrip pendahulumu; bila komponennya belum ada di skrip, hitung dari kebijakan dan masukan. Jangan menebak dan jangan mengambil angka dari mana pun selain hitunganmu.
+3. Kontrol wajib sesudah itu: jumlah akun neraca nol tiap bulan; jumlah akun laba rugi sama dengan minus laba bersih kumulatif selain akun reklasifikasi yang disebut kebijakan (bila kunci lamamu tidak menulis semua akun laba rugi, lakukan kontrol ini di dalam skrip atas hitungan lengkapnya, dan catat akun mana yang tidak ditulis).
+4. SEMUA pos laporan dan pos rinci yang tidak disebut berubah harus tetap sama dengan kunci lama, baris demi baris. Bandingkan dengan salinan lama. Bila ada yang ikut berubah, itu tanda salah: cari sebabnya sampai ketemu, jangan dibiarkan dan jangan ditambal.
+5. Untuk akun yang menurut kebijakan tidak muncul di TB atau bernilai nol, perlakukan seperti di kunci lama (jangan menambah baris nol baru; jangan menghapus baris nol lama kecuali akunnya keluar dari `AKUN-TB.csv`).
+6. Tulis ulang `kunci.csv` (dan `kunci_rinci.csv` hanya bila pos rinci kena), perbarui bagian akun di `KUNCI.md`, dan tambahkan bagian "Revisi 11" di `CATATAN-PENYUSUN.md`: akun yang ditambah atau diubah dengan nilainya per bulan, hasil kontrol butir 3, dan bukti butir 4.

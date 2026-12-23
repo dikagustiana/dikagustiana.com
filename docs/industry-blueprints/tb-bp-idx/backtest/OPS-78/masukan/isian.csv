@@ -1,0 +1,492 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.12.HARI_AKRUAL,,*,6
+L1.12.TUJUAN_SEWA,l=tangki terminal sewaan,*,PABRIK
+L1.12.DISKONTO,l=tangki terminal sewaan,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.1.KURS,,*,16200
+L1.9.HC_DASAR,k=LANGSUNG,*,240
+L1.9.GAJI_POKOK,k=LANGSUNG,*,6500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1200000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,60
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,6000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1000000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,40
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,12000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,2500000
+L1.9.HC_DASAR,k=JUAL,*,45
+L1.9.GAJI_POKOK,k=JUAL,*,9000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.HC_DASAR,k=UMUM,*,70
+L1.9.GAJI_POKOK,k=UMUM,*,13000000
+L1.9.TUNJANGAN,k=UMUM,*,3000000
+L1.9.TARIF_JAM_HARIAN,,*,28000
+L1.9.IMBALAN_KERJA,,2027-01,55000000
+L1.9.IMBALAN_KERJA,,2027-02,55000000
+L1.9.IMBALAN_KERJA,,2027-03,55000000
+L1.9.BAYAR_PESANGON,,2027-02,80000000
+L1.9.UKUR_ULANG,,2027-03,30000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,60000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,150000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,10000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,90000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,30000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,40000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,75000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,20000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,8000000
+L1.18.BIAYA_BERSAMA,,2027-01,350000000
+L1.18.BIAYA_BERSAMA,,2027-02,350000000
+L1.18.BIAYA_BERSAMA,,2027-03,350000000
+L1.12.PROVISI_BEBAN,,2027-02,200000000
+L1.12.PROVISI_PAKAI,,2027-03,60000000
+L1.15.LAIN_LAIN,,2027-03,30000000
+L1.15.PDPT_BUNGA,,2027-01,40000000
+L1.15.PDPT_BUNGA,,2027-02,40000000
+L1.15.PDPT_BUNGA,,2027-03,40000000
+L1.8.PROMOSI_DASAR,,2027-01,300000000
+L1.8.PROMOSI_DASAR,,2027-02,250000000
+L1.8.PROMOSI_DASAR,,2027-03,350000000
+L1.14.CKPN_PCT,c=ritel gas,*,0.015
+L1.14.DSO,c=ritel gas,*,25
+L1.13.PORSI_KENA_PPN,c=ritel gas,*,0
+L1.14.CKPN_PCT,c=ritel air,*,0.03
+L1.14.DSO,c=ritel air,*,30
+L1.13.PORSI_KENA_PPN,c=ritel air,*,0
+L1.14.CKPN_PCT,c=pengguna transmisi pihak ketiga,*,0.005
+L1.14.DSO,c=pengguna transmisi pihak ketiga,*,30
+L1.13.PORSI_KENA_PPN,c=pengguna transmisi pihak ketiga,*,1
+L1.14.CKPN_PCT,c=penyewa terminal pihak ketiga,*,0.005
+L1.14.DSO,c=penyewa terminal pihak ketiga,*,30
+L1.13.PORSI_KENA_PPN,c=penyewa terminal pihak ketiga,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.2
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=instalasi pengolahan gas dan air,*,PABRIK
+L1.11.UMUR,a=instalasi pengolahan gas dan air,*,240
+L1.11.NILAI_SISA,a=instalasi pengolahan gas dan air,*,12000000000
+L1.11.TGL,a=instalasi pengolahan gas dan air,*,2018-01
+L1.11.HARGA_AWAL,a=instalasi pengolahan gas dan air,*,260000000000
+L1.11.AKUM_AWAL,a=instalasi pengolahan gas dan air,*,95000000000
+L1.11.TUJUAN,a=pipa transmisi dan jaringan distribusi,*,PABRIK
+L1.11.UMUR,a=pipa transmisi dan jaringan distribusi,*,360
+L1.11.NILAI_SISA,a=pipa transmisi dan jaringan distribusi,*,20000000000
+L1.11.TGL,a=pipa transmisi dan jaringan distribusi,*,2016-07
+L1.11.HARGA_AWAL,a=pipa transmisi dan jaringan distribusi,*,430000000000
+L1.11.AKUM_AWAL,a=pipa transmisi dan jaringan distribusi,*,125000000000
+L1.11.TUJUAN,a=perluasan jaringan pipa,*,PABRIK
+L1.11.UMUR,a=perluasan jaringan pipa,*,360
+L1.11.NILAI_SISA,a=perluasan jaringan pipa,*,1000000000
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,300000000
+L1.11.TGL,a=kendaraan operasional,*,2022-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,3600000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,2200000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,2400000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,1200000000
+L1.11.CAPEX,a=perluasan jaringan pipa,2027-01,6000000000
+L1.11.CAPEX,a=perluasan jaringan pipa,2027-02,4000000000
+L1.11.BULAN_SIAP,a=perluasan jaringan pipa,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,1500000000
+L1.12.PREPAID_BAYAR,,2027-01,1800000000
+L1.12.MULAI_SEWA,l=tangki terminal sewaan,*,2027-02
+L1.12.MASA_SEWA,l=tangki terminal sewaan,*,60
+L1.12.BAYAR_SEWA,l=tangki terminal sewaan,2027-02,250000000
+L1.12.BAYAR_SEWA,l=tangki terminal sewaan,2027-03,250000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.ANGSURAN,f=kredit investasi,2027-01,2000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,2000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,2000000000
+L1.12.PLAFON,f=rekening koran,*,30000000000
+L1.12.KAS_MIN,,*,10000000000
+L1.13.PPH25,,2027-01,1900000000
+L1.13.KOREKSI,,2027-01,120000000
+L1.13.PPH25,,2027-02,1900000000
+L1.13.KOREKSI,,2027-02,120000000
+L1.13.PPH25,,2027-03,1900000000
+L1.13.KOREKSI,,2027-03,120000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,1300000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,1340000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,1380000000
+L1.13.BAYAR_PPH29,,2027-03,3000000000
+L1.13.DIVIDEN,,2027-03,15000000000
+L3.OPS78.PASOK_RITEL_GAS,,2027-01,3150000
+L3.OPS78.PASOK_RITEL_GAS,,2027-02,2985000
+L3.OPS78.PASOK_RITEL_GAS,,2027-03,3220000
+L3.OPS78.PASOK_RITEL_AIR,,2027-01,3270000
+L3.OPS78.PASOK_RITEL_AIR,,2027-02,3200000
+L3.OPS78.PASOK_RITEL_AIR,,2027-03,3420000
+L3.OPS78.VOL_TRANSMISI,p=jasa transmisi gas per volume,2027-01,8200000
+L3.OPS78.VOL_TRANSMISI,p=jasa transmisi gas per volume,2027-02,4600000
+L3.OPS78.VOL_TRANSMISI,p=jasa transmisi gas per volume,2027-03,8600000
+L3.OPS78.VOL_TRANSMISI,p=jasa transmisi gas kapasitas dipesan,*,10000000
+L3.OPS78.TARIF_TRANSMISI,p=jasa transmisi gas per volume,*,430
+L3.OPS78.TARIF_TRANSMISI,p=jasa transmisi gas kapasitas dipesan,*,110
+L3.OPS78.VOL_TERMINAL,p=jasa sewa tangki,*,42000
+L3.OPS78.VOL_TERMINAL,p=jasa lewat terminal,2027-01,155000
+L3.OPS78.VOL_TERMINAL,p=jasa lewat terminal,2027-02,120000
+L3.OPS78.VOL_TERMINAL,p=jasa lewat terminal,2027-03,170000
+L3.OPS78.TARIF_TERMINAL,p=jasa sewa tangki,*,92000
+L3.OPS78.TARIF_TERMINAL,p=jasa lewat terminal,*,14500
+L3.OPS78.DISKON_PCT_E3,p=jasa transmisi gas per volume|c=pengguna transmisi pihak ketiga,*,0.02
+L3.OPS78.KLAIM_PCT_E3,p=jasa lewat terminal|c=penyewa terminal pihak ketiga,*,0.004
+L3.OPS78.RETUR_PCT_E3,p=jasa sewa tangki|c=penyewa terminal pihak ketiga,*,0.003
+L3.OPS78.REND_PCT_E3,p=gas bumi olahan|s=penerimaan,*,0.998
+L3.OPS78.REND_PCT_E3,p=gas bumi olahan|s=pengolahan,*,0.99
+L3.OPS78.REND_PCT_E3,p=gas bumi olahan|s=transmisi,*,0.996
+L3.OPS78.REND_PCT_E3,p=air bersih olahan|s=penerimaan,*,0.99
+L3.OPS78.REND_PCT_E3,p=air bersih olahan|s=pengolahan,*,0.96
+L3.OPS78.REND_PCT_E3,p=air bersih olahan|s=transmisi,*,0.985
+L3.OPS78.JAM_MESIN_UNIT_E3,p=gas bumi olahan|s=penerimaan,*,0.00009
+L3.OPS78.JAM_MESIN_UNIT_E3,p=gas bumi olahan|s=pengolahan,*,0.00012
+L3.OPS78.JAM_MESIN_UNIT_E3,p=gas bumi olahan|s=transmisi,*,0.000068
+L3.OPS78.JAM_MESIN_UNIT_E3,p=air bersih olahan|s=penerimaan,*,0.00008
+L3.OPS78.JAM_MESIN_UNIT_E3,p=air bersih olahan|s=pengolahan,*,0.00012
+L3.OPS78.JAM_MESIN_UNIT_E3,p=air bersih olahan|s=transmisi,*,0.00006
+L3.OPS78.JAM_MESIN_UNIT_E3,p=jasa transmisi gas per volume|s=transmisi,*,0.000068
+L3.OPS78.JAM_MESIN_UNIT_E3,p=jasa sewa tangki|s=terminal,*,0.003
+L3.OPS78.JAM_MESIN_UNIT_E3,p=jasa lewat terminal|s=terminal,*,0.0012
+L3.OPS78.JAM_ORANG_UNIT_E3,p=gas bumi olahan|s=penerimaan,*,0.00004
+L3.OPS78.JAM_ORANG_UNIT_E3,p=gas bumi olahan|s=pengolahan,*,0.00006
+L3.OPS78.JAM_ORANG_UNIT_E3,p=gas bumi olahan|s=transmisi,*,0.00002
+L3.OPS78.JAM_ORANG_UNIT_E3,p=air bersih olahan|s=penerimaan,*,0.00004
+L3.OPS78.JAM_ORANG_UNIT_E3,p=air bersih olahan|s=pengolahan,*,0.00008
+L3.OPS78.JAM_ORANG_UNIT_E3,p=air bersih olahan|s=transmisi,*,0.00003
+L3.OPS78.JAM_ORANG_UNIT_E3,p=jasa transmisi gas per volume|s=transmisi,*,0.000015
+L3.OPS78.JAM_ORANG_UNIT_E3,p=jasa sewa tangki|s=terminal,*,0.004
+L3.OPS78.JAM_ORANG_UNIT_E3,p=jasa lewat terminal|s=terminal,*,0.008
+L3.OPS78.LINI_E3,s=penerimaan,*,2
+L3.OPS78.KAP_JAM_E3,s=penerimaan,*,30000
+L3.OPS78.JAM_SHIFT_E3,s=penerimaan,*,8
+L3.OPS78.SHIFT_E3,s=penerimaan,*,3
+L3.OPS78.HENTI_PCT_E3,s=penerimaan,*,0.03
+L3.OPS78.ORANG_PER_LINI_E3,s=penerimaan,*,4
+L3.OPS78.BASIS_UPAH_E3,s=penerimaan,*,BULANAN
+L3.OPS78.LINI_E3,s=pengolahan,*,2
+L3.OPS78.KAP_JAM_E3,s=pengolahan,*,30000
+L3.OPS78.JAM_SHIFT_E3,s=pengolahan,*,8
+L3.OPS78.SHIFT_E3,s=pengolahan,*,3
+L3.OPS78.HENTI_PCT_E3,s=pengolahan,*,0.04
+L3.OPS78.ORANG_PER_LINI_E3,s=pengolahan,*,8
+L3.OPS78.BASIS_UPAH_E3,s=pengolahan,*,BULANAN
+L3.OPS78.LINI_E3,s=transmisi,*,2
+L3.OPS78.KAP_JAM_E3,s=transmisi,*,30000
+L3.OPS78.JAM_SHIFT_E3,s=transmisi,*,8
+L3.OPS78.SHIFT_E3,s=transmisi,*,3
+L3.OPS78.HENTI_PCT_E3,s=transmisi,*,0.02
+L3.OPS78.ORANG_PER_LINI_E3,s=transmisi,*,4
+L3.OPS78.BASIS_UPAH_E3,s=transmisi,*,BULANAN
+L3.OPS78.LINI_E3,s=terminal,*,1
+L3.OPS78.KAP_JAM_E3,s=terminal,*,60000
+L3.OPS78.JAM_SHIFT_E3,s=terminal,*,8
+L3.OPS78.SHIFT_E3,s=terminal,*,3
+L3.OPS78.HENTI_PCT_E3,s=terminal,*,0.05
+L3.OPS78.ORANG_PER_LINI_E3,s=terminal,*,6
+L3.OPS78.BASIS_UPAH_E3,s=terminal,*,JAM
+L3.OPS78.HC_HARIAN_E3,,*,20
+L3.OPS78.POOL_LISTRIK_DASAR_E3,,*,420000000
+L3.OPS78.POOL_AIR_DASAR_E3,,*,60000000
+L3.OPS78.POOL_PEML_MESIN_DASAR_E3,,*,650000000
+L3.OPS78.POOL_PEML_BANG_DASAR_E3,,*,180000000
+L3.OPS78.POOL_RT_PABRIK_DASAR_E3,,*,120000000
+L3.OPS78.POOL_MUTU_DASAR_E3,,*,210000000
+L3.OPS78.POOL_ASURANSI_PABRIK_DASAR_E3,,*,260000000
+L3.OPS78.POOL_VAR_PCT_E3,g=upah tidak langsung instalasi,*,0.15
+L3.OPS78.POOL_VAR_PCT_E3,g=listrik instalasi,*,0.5
+L3.OPS78.POOL_VAR_PCT_E3,g=air instalasi,*,0.4
+L3.OPS78.POOL_VAR_PCT_E3,g=pemeliharaan mesin instalasi,*,0.35
+L3.OPS78.POOL_VAR_PCT_E3,g=mutu dan laboratorium,*,0.3
+L3.OPS78.KAP_NORMAL_E3,,*,0.8
+L3.OPS78.LUAS_PRODUK_E3,p=gas bumi olahan,*,3500
+L3.OPS78.LUAS_PRODUK_E3,p=air bersih olahan,*,9000
+L3.OPS78.LUAS_PRODUK_E3,p=jasa transmisi gas per volume,*,2500
+L3.OPS78.LUAS_PRODUK_E3,p=jasa transmisi gas kapasitas dipesan,*,500
+L3.OPS78.LUAS_PRODUK_E3,p=jasa sewa tangki,*,12000
+L3.OPS78.LUAS_PRODUK_E3,p=jasa lewat terminal,*,3000
+L3.OPS78.RESEP_MASUK_E3,p=gas bumi olahan|m=gas dari pemasok,*,1
+L3.OPS78.RESEP_MASUK_E3,p=air bersih olahan|m=air baku,*,1
+L3.OPS78.RESEP_MASUK_E3,p=air bersih olahan|m=bahan kimia olah,*,0.032
+L3.OPS78.RESEP_KELUAR_E3,p=gas bumi olahan|m=bahan kimia olah,*,0.0004
+L3.OPS78.REWORK_PCT_E3,p=air bersih olahan,*,0.03
+L3.OPS78.SELISIH_PAKAI_E3,m=bahan kimia olah,*,0.02
+L3.OPS78.HARGA_USD_E3,m=gas dari pemasok,*,0.24
+L3.OPS78.HARGA_LOKAL_E3,m=air baku,*,150
+L3.OPS78.HARGA_LOKAL_E3,m=bahan kimia olah,*,9500
+L3.OPS78.HARGA_LOKAL_E3,m=material pipa dan meter,*,420000
+L3.OPS78.REFAKSI_PCT_E3,m=gas dari pemasok,*,0.005
+L3.OPS78.DIO_BAHAN_E3,m=bahan kimia olah,*,20
+L3.OPS78.DIO_JADI_E3,p=gas bumi olahan,*,0
+L3.OPS78.DIO_JADI_E3,p=air bersih olahan,*,0
+L3.OPS78.DIO_JADI_E3,p=jasa transmisi gas per volume,*,0
+L3.OPS78.DIO_JADI_E3,p=jasa transmisi gas kapasitas dipesan,*,0
+L3.OPS78.DIO_JADI_E3,p=jasa sewa tangki,*,0
+L3.OPS78.DIO_JADI_E3,p=jasa lewat terminal,*,0
+L3.OPS78.HARI_WIP_E3,p=air bersih olahan,*,0.5
+L3.OPS78.HARI_WIP_E3,p=gas bumi olahan,*,0.2
+L3.OPS78.ENERGI_UNIT_E3,p=gas bumi olahan|s=pengolahan|j=listrik instalasi,*,0.012
+L3.OPS78.ENERGI_UNIT_E3,p=gas bumi olahan|s=transmisi|j=bahan bakar kompresor,*,0.0015
+L3.OPS78.ENERGI_UNIT_E3,p=air bersih olahan|s=penerimaan|j=listrik instalasi,*,0.08
+L3.OPS78.ENERGI_UNIT_E3,p=air bersih olahan|s=pengolahan|j=listrik instalasi,*,0.22
+L3.OPS78.ENERGI_UNIT_E3,p=air bersih olahan|s=transmisi|j=listrik instalasi,*,0.18
+L3.OPS78.ENERGI_UNIT_E3,p=jasa transmisi gas per volume|s=transmisi|j=bahan bakar kompresor,*,0.0015
+L3.OPS78.ENERGI_UNIT_E3,p=jasa lewat terminal|s=terminal|j=listrik instalasi,*,0.6
+L3.OPS78.ENERGI_UNIT_E3,p=jasa sewa tangki|s=terminal|j=listrik instalasi,*,0.4
+L3.OPS78.HARGA_ENERGI_E3,j=listrik instalasi,*,1450
+L3.OPS78.HARGA_ENERGI_E3,j=bahan bakar kompresor,*,12500
+L3.OPS78.CAPEX_ASET_LAIN_E3,,2027-02,2500000000
+L3.OPS78.DEPLESI_ASET_LAIN_E3,,*,150000000
+L3.OPS78.BEBAN_PROVISI_E3,,2027-02,400000000
+L3.OPS78.AKRESI_LAIN_E3,,*,45000000
+L3.OPS78.REALISASI_PROVISI_E3,,2027-03,300000000
+L3.OPS78.HARI_BAYAR_ROYALTI_E3,,*,30
+L3.OPS78.TARIF_RETRIBUSI,,*,110
+L3.OPS78.VOL_MIN_KONTRAK,m=gas dari pemasok,*,3200000
+L3.OPS78.PORSI_TEBUS,m=gas dari pemasok,*,0.7
+L3.OPS78.VOL_MIN_KONTRAK,m=air baku,*,3300000
+L3.OPS78.PORSI_TEBUS,m=air baku,*,0
+L3.OPS78.PORSI_BERSAMA_E3,,*,0.55
+L2.E3.SHIFT_CADANGAN,s=terminal,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=terminal,*,45000000
+L2.E3.DIO_IKUTAN,b=produk ikutan olah tidak dipakai,*,0
+L2.E3.TIDAK_LEWAT,p=gas bumi olahan|s=terminal,*,YA
+L2.E3.TIDAK_LEWAT,p=air bersih olahan|s=terminal,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa transmisi gas per volume|s=penerimaan,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa transmisi gas per volume|s=pengolahan,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa transmisi gas per volume|s=terminal,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa transmisi gas kapasitas dipesan|s=penerimaan,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa transmisi gas kapasitas dipesan|s=pengolahan,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa transmisi gas kapasitas dipesan|s=transmisi,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa transmisi gas kapasitas dipesan|s=terminal,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa sewa tangki|s=penerimaan,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa sewa tangki|s=pengolahan,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa sewa tangki|s=transmisi,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa lewat terminal|s=penerimaan,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa lewat terminal|s=pengolahan,*,YA
+L2.E3.TIDAK_LEWAT,p=jasa lewat terminal|s=transmisi,*,YA
+L2.E3.POOL_LISTRIK_TARIF,,*,60000
+L2.E3.POOL_AIR_TARIF,,*,8000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,45000
+L3.OPS78.PEL_BARU_E10,o=rumah tangga gas|c=ritel gas,2027-01,600
+L3.OPS78.PEL_BARU_E10,o=rumah tangga gas|c=ritel gas,2027-02,550
+L3.OPS78.PEL_BARU_E10,o=rumah tangga gas|c=ritel gas,2027-03,700
+L3.OPS78.CHURN_PCT_E10,o=rumah tangga gas,*,0.003
+L3.OPS78.PORSI_AKTIF_BARU_E10,o=rumah tangga gas,*,0.5
+L3.OPS78.ARPU_E10,o=rumah tangga gas|c=ritel gas,*,15000
+L3.OPS78.VOL_PEL_E10,o=rumah tangga gas|c=ritel gas,2027-01,15
+L3.OPS78.VOL_PEL_E10,o=rumah tangga gas|c=ritel gas,2027-02,14
+L3.OPS78.VOL_PEL_E10,o=rumah tangga gas|c=ritel gas,2027-03,15
+L3.OPS78.BATAS_BAWAH_E10,o=rumah tangga gas|t=blok dasar,*,0
+L3.OPS78.BATAS_ATAS_E10,o=rumah tangga gas|t=blok dasar,*,10
+L3.OPS78.BATAS_BAWAH_E10,o=rumah tangga gas|t=blok progresif,*,10
+L3.OPS78.TARIF_JENJANG_E10,o=rumah tangga gas|t=blok dasar,*,4500
+L3.OPS78.TARIF_JENJANG_E10,o=rumah tangga gas|t=blok progresif,*,6000
+L3.OPS78.MUATAN_PEL_E10,o=rumah tangga gas,*,15
+L3.OPS78.PORSI_SEGMEN_E10,o=rumah tangga gas|w=jaringan gas,*,1
+L3.OPS78.PERANGKAT_BARU_E10,o=rumah tangga gas|v=meter pelanggan,*,1
+L3.OPS78.PERANGKAT_BARU_E10,o=rumah tangga gas|v=pipa sambung pelanggan,*,1
+L3.OPS78.UMUR_PELANGGAN_E10,o=rumah tangga gas,*,120
+L3.OPS78.BIAYA_AKTIVASI_E10,o=rumah tangga gas|c=ritel gas,*,500000
+L3.OPS78.HARI_BELUM_TAGIH_E10,o=rumah tangga gas,*,15
+L3.OPS78.PAKAI_BIAYA_E10,o=rumah tangga gas|y=pemeliharaan jaringan distribusi,*,15
+L3.OPS78.PAKAI_BIAYA_E10,o=rumah tangga gas|y=baca meter dan tagih,*,1
+L3.OPS78.PEL_BARU_E10,o=komersial dan industri gas|c=ritel gas,2027-01,5
+L3.OPS78.PEL_BARU_E10,o=komersial dan industri gas|c=ritel gas,2027-02,4
+L3.OPS78.PEL_BARU_E10,o=komersial dan industri gas|c=ritel gas,2027-03,8
+L3.OPS78.CHURN_PCT_E10,o=komersial dan industri gas,*,0.004
+L3.OPS78.PORSI_AKTIF_BARU_E10,o=komersial dan industri gas,*,0.5
+L3.OPS78.ARPU_E10,o=komersial dan industri gas|c=ritel gas,*,250000
+L3.OPS78.VOL_PEL_E10,o=komersial dan industri gas|c=ritel gas,2027-01,4000
+L3.OPS78.VOL_PEL_E10,o=komersial dan industri gas|c=ritel gas,2027-02,3800
+L3.OPS78.VOL_PEL_E10,o=komersial dan industri gas|c=ritel gas,2027-03,4100
+L3.OPS78.BATAS_BAWAH_E10,o=komersial dan industri gas|t=blok dasar,*,0
+L3.OPS78.BATAS_ATAS_E10,o=komersial dan industri gas|t=blok dasar,*,1000
+L3.OPS78.BATAS_BAWAH_E10,o=komersial dan industri gas|t=blok progresif,*,1000
+L3.OPS78.TARIF_JENJANG_E10,o=komersial dan industri gas|t=blok dasar,*,6500
+L3.OPS78.TARIF_JENJANG_E10,o=komersial dan industri gas|t=blok progresif,*,7200
+L3.OPS78.MUATAN_PEL_E10,o=komersial dan industri gas,*,4000
+L3.OPS78.PORSI_SEGMEN_E10,o=komersial dan industri gas|w=jaringan gas,*,1
+L3.OPS78.PERANGKAT_BARU_E10,o=komersial dan industri gas|v=meter pelanggan,*,1
+L3.OPS78.PERANGKAT_BARU_E10,o=komersial dan industri gas|v=pipa sambung pelanggan,*,1
+L3.OPS78.UMUR_PELANGGAN_E10,o=komersial dan industri gas,*,96
+L3.OPS78.BIAYA_AKTIVASI_E10,o=komersial dan industri gas|c=ritel gas,*,5000000
+L3.OPS78.HARI_BELUM_TAGIH_E10,o=komersial dan industri gas,*,15
+L3.OPS78.PAKAI_BIAYA_E10,o=komersial dan industri gas|y=pemeliharaan jaringan distribusi,*,4000
+L3.OPS78.PAKAI_BIAYA_E10,o=komersial dan industri gas|y=baca meter dan tagih,*,1
+L3.OPS78.PEL_BARU_E10,o=rumah tangga air|c=ritel air,2027-01,1500
+L3.OPS78.PEL_BARU_E10,o=rumah tangga air|c=ritel air,2027-02,1300
+L3.OPS78.PEL_BARU_E10,o=rumah tangga air|c=ritel air,2027-03,1700
+L3.OPS78.CHURN_PCT_E10,o=rumah tangga air,*,0.004
+L3.OPS78.PORSI_AKTIF_BARU_E10,o=rumah tangga air,*,0.5
+L3.OPS78.ARPU_E10,o=rumah tangga air|c=ritel air,2027-01,10000
+L3.OPS78.ARPU_E10,o=rumah tangga air|c=ritel air,2027-02,10000
+L3.OPS78.ARPU_E10,o=rumah tangga air|c=ritel air,2027-03,11000
+L3.OPS78.VOL_PEL_E10,o=rumah tangga air|c=ritel air,2027-01,18
+L3.OPS78.VOL_PEL_E10,o=rumah tangga air|c=ritel air,2027-02,17.5
+L3.OPS78.VOL_PEL_E10,o=rumah tangga air|c=ritel air,2027-03,18.5
+L3.OPS78.BATAS_BAWAH_E10,o=rumah tangga air|t=blok dasar,*,0
+L3.OPS78.BATAS_ATAS_E10,o=rumah tangga air|t=blok dasar,*,10
+L3.OPS78.BATAS_BAWAH_E10,o=rumah tangga air|t=blok progresif,*,10
+L3.OPS78.TARIF_JENJANG_E10,o=rumah tangga air|t=blok dasar,*,2500
+L3.OPS78.TARIF_JENJANG_E10,o=rumah tangga air|t=blok progresif,*,4000
+L3.OPS78.MUATAN_PEL_E10,o=rumah tangga air,*,18
+L3.OPS78.PORSI_SEGMEN_E10,o=rumah tangga air|w=jaringan air,*,1
+L3.OPS78.PERANGKAT_BARU_E10,o=rumah tangga air|v=meter pelanggan,*,1
+L3.OPS78.PERANGKAT_BARU_E10,o=rumah tangga air|v=pipa sambung pelanggan,*,1
+L3.OPS78.UMUR_PELANGGAN_E10,o=rumah tangga air,*,144
+L3.OPS78.BIAYA_AKTIVASI_E10,o=rumah tangga air|c=ritel air,*,300000
+L3.OPS78.HARI_BELUM_TAGIH_E10,o=rumah tangga air,*,15
+L3.OPS78.PAKAI_BIAYA_E10,o=rumah tangga air|y=pemeliharaan jaringan distribusi,*,18
+L3.OPS78.PAKAI_BIAYA_E10,o=rumah tangga air|y=baca meter dan tagih,*,1
+L3.OPS78.PEL_BARU_E10,o=niaga dan industri air|c=ritel air,2027-01,40
+L3.OPS78.PEL_BARU_E10,o=niaga dan industri air|c=ritel air,2027-02,35
+L3.OPS78.PEL_BARU_E10,o=niaga dan industri air|c=ritel air,2027-03,45
+L3.OPS78.CHURN_PCT_E10,o=niaga dan industri air,*,0.003
+L3.OPS78.PORSI_AKTIF_BARU_E10,o=niaga dan industri air,*,0.5
+L3.OPS78.ARPU_E10,o=niaga dan industri air|c=ritel air,*,40000
+L3.OPS78.VOL_PEL_E10,o=niaga dan industri air|c=ritel air,2027-01,60
+L3.OPS78.VOL_PEL_E10,o=niaga dan industri air|c=ritel air,2027-02,58
+L3.OPS78.VOL_PEL_E10,o=niaga dan industri air|c=ritel air,2027-03,62
+L3.OPS78.BATAS_BAWAH_E10,o=niaga dan industri air|t=blok dasar,*,0
+L3.OPS78.BATAS_ATAS_E10,o=niaga dan industri air|t=blok dasar,*,10
+L3.OPS78.BATAS_BAWAH_E10,o=niaga dan industri air|t=blok progresif,*,10
+L3.OPS78.TARIF_JENJANG_E10,o=niaga dan industri air|t=blok dasar,*,7000
+L3.OPS78.TARIF_JENJANG_E10,o=niaga dan industri air|t=blok progresif,*,9500
+L3.OPS78.MUATAN_PEL_E10,o=niaga dan industri air,*,60
+L3.OPS78.PORSI_SEGMEN_E10,o=niaga dan industri air|w=jaringan air,*,1
+L3.OPS78.PERANGKAT_BARU_E10,o=niaga dan industri air|v=meter pelanggan,*,1
+L3.OPS78.PERANGKAT_BARU_E10,o=niaga dan industri air|v=pipa sambung pelanggan,*,1
+L3.OPS78.UMUR_PELANGGAN_E10,o=niaga dan industri air,*,120
+L3.OPS78.BIAYA_AKTIVASI_E10,o=niaga dan industri air|c=ritel air,*,1000000
+L3.OPS78.HARI_BELUM_TAGIH_E10,o=niaga dan industri air,*,15
+L3.OPS78.PAKAI_BIAYA_E10,o=niaga dan industri air|y=pemeliharaan jaringan distribusi,*,60
+L3.OPS78.PAKAI_BIAYA_E10,o=niaga dan industri air|y=baca meter dan tagih,*,1
+L3.OPS78.KOMPENSASI_UNIT_E10,o=rumah tangga air|c=ritel air,*,450
+L3.OPS78.DISKON_PCT_E10,o=komersial dan industri gas|c=ritel gas,*,0.015
+L3.OPS78.PORSI_DIJUAL_E10,v=meter pelanggan,*,0
+L3.OPS78.PORSI_DIJUAL_E10,v=pipa sambung pelanggan,*,0.4
+L3.OPS78.PORSI_PRABAYAR_E10,o=rumah tangga air,*,0.25
+L3.OPS78.HARI_MUKA_E10,o=rumah tangga air,*,20
+L3.OPS78.PORSI_KEDALUWARSA_E10,o=rumah tangga air,*,0.002
+L3.OPS78.HARGA_USD_E10,v=meter pelanggan,*,42
+L3.OPS78.HARGA_LOKAL_E10,v=pipa sambung pelanggan,2027-01,380000
+L3.OPS78.HARGA_LOKAL_E10,v=pipa sambung pelanggan,2027-02,380000
+L3.OPS78.HARGA_LOKAL_E10,v=pipa sambung pelanggan,2027-03,395000
+L3.OPS78.DIO_PERANGKAT_E10,v=meter pelanggan,*,30
+L3.OPS78.DIO_PERANGKAT_E10,v=pipa sambung pelanggan,*,45
+L3.OPS78.HARGA_PASANG_E10,v=meter pelanggan,*,950000
+L3.OPS78.HARGA_PASANG_E10,v=pipa sambung pelanggan,*,1650000
+L3.OPS78.UMUR_PERANGKAT_E10,v=meter pelanggan,*,120
+L3.OPS78.UMUR_PERANGKAT_E10,v=pipa sambung pelanggan,*,240
+L3.OPS78.HARGA_BIAYA_E10,y=pemeliharaan jaringan distribusi,*,95
+L3.OPS78.HARGA_BIAYA_E10,y=baca meter dan tagih,*,4500
+L3.OPS78.VOL_DISTRIBUSI_E10,,2027-01,6420000
+L3.OPS78.VOL_DISTRIBUSI_E10,,2027-02,6185000
+L3.OPS78.VOL_DISTRIBUSI_E10,,2027-03,6640000
+L3.OPS78.KAP_JARINGAN_E10,w=jaringan gas,2027-01,3500000
+L3.OPS78.KAP_JARINGAN_E10,w=jaringan gas,2027-02,3500000
+L3.OPS78.KAP_JARINGAN_E10,w=jaringan gas,2027-03,4400000
+L3.OPS78.KAP_JARINGAN_E10,w=jaringan air,2027-01,2900000
+L3.OPS78.KAP_JARINGAN_E10,w=jaringan air,2027-02,2900000
+L3.OPS78.KAP_JARINGAN_E10,w=jaringan air,2027-03,3600000
+L3.OPS78.POOL_PUSAT_DATA_DASAR_E10,,*,380000000
+L3.OPS78.POOL_KEAMANAN_DASAR_E10,,*,120000000
+L3.OPS78.POOL_PEML_PLATFORM_DASAR_E10,,*,520000000
+L3.OPS78.POOL_ASURANSI_DASAR_E10,,*,140000000
+L3.OPS78.POOL_VAR_PCT_E10,g=pusat data tagihan,*,0.3
+L3.OPS78.POOL_VAR_PCT_E10,g=pemeliharaan jaringan distribusi umum,*,0.4
+L3.OPS78.POOL_VAR_PCT_E10,g=upah tidak langsung layanan,*,0.1
+L3.OPS78.KAP_NORMAL_E10,,*,0.8
+L3.OPS78.JAM_ORANG_PLAN_E10,o=rumah tangga gas,*,5200
+L3.OPS78.JAM_MESIN_PLAN_E10,o=rumah tangga gas,*,2600
+L3.OPS78.LUAS_PLAN_E10,o=rumah tangga gas,*,1200
+L3.OPS78.JAM_ORANG_PLAN_E10,o=komersial dan industri gas,*,1800
+L3.OPS78.JAM_MESIN_PLAN_E10,o=komersial dan industri gas,*,900
+L3.OPS78.LUAS_PLAN_E10,o=komersial dan industri gas,*,400
+L3.OPS78.JAM_ORANG_PLAN_E10,o=rumah tangga air,*,9000
+L3.OPS78.JAM_MESIN_PLAN_E10,o=rumah tangga air,*,5200
+L3.OPS78.LUAS_PLAN_E10,o=rumah tangga air,*,2600
+L3.OPS78.JAM_ORANG_PLAN_E10,o=niaga dan industri air,*,1500
+L3.OPS78.JAM_MESIN_PLAN_E10,o=niaga dan industri air,*,800
+L3.OPS78.LUAS_PLAN_E10,o=niaga dan industri air,*,300
+L3.OPS78.PORSI_BERSAMA_E10,,*,0.45
+L2.E10.BAYAR_PERANGKAT,o=rumah tangga gas|v=pipa sambung pelanggan,*,800000
+L2.E10.SSP_BERULANG,o=rumah tangga gas,*,180000
+L2.E10.KOMITMEN_KONTRAK,o=rumah tangga gas,*,180000
+L2.E10.TIKET_PER_PEL,o=rumah tangga gas,*,0.02
+L2.E10.BIAYA_TIKET,o=rumah tangga gas,*,30000
+L2.E10.KOMISI_UNIT,o=rumah tangga gas|c=ritel gas,*,50000
+L2.E10.BAYAR_PERANGKAT,o=komersial dan industri gas|v=pipa sambung pelanggan,*,6000000
+L2.E10.SSP_BERULANG,o=komersial dan industri gas,*,3000000
+L2.E10.KOMITMEN_KONTRAK,o=komersial dan industri gas,*,3000000
+L2.E10.TIKET_PER_PEL,o=komersial dan industri gas,*,0.05
+L2.E10.BIAYA_TIKET,o=komersial dan industri gas,*,120000
+L2.E10.KOMISI_UNIT,o=komersial dan industri gas|c=ritel gas,*,1500000
+L2.E10.BAYAR_PERANGKAT,o=rumah tangga air|v=pipa sambung pelanggan,*,400000
+L2.E10.SSP_BERULANG,o=rumah tangga air,*,120000
+L2.E10.KOMITMEN_KONTRAK,o=rumah tangga air,*,120000
+L2.E10.TIKET_PER_PEL,o=rumah tangga air,*,0.03
+L2.E10.BIAYA_TIKET,o=rumah tangga air,*,25000
+L2.E10.KOMISI_UNIT,o=rumah tangga air|c=ritel air,*,30000
+L2.E10.BAYAR_PERANGKAT,o=niaga dan industri air|v=pipa sambung pelanggan,*,1200000
+L2.E10.SSP_BERULANG,o=niaga dan industri air,*,480000
+L2.E10.KOMITMEN_KONTRAK,o=niaga dan industri air,*,480000
+L2.E10.TIKET_PER_PEL,o=niaga dan industri air,*,0.03
+L2.E10.BIAYA_TIKET,o=niaga dan industri air,*,40000
+L2.E10.KOMISI_UNIT,o=niaga dan industri air|c=ritel air,*,150000
+L2.E10.SSP_PERANGKAT,v=meter pelanggan,*,950000
+L2.E10.SSP_PERANGKAT,v=pipa sambung pelanggan,*,1700000
+L2.E10.GARANSI_PCT,o=komersial dan industri gas,*,0.02
+L2.E10.GARANSI_PCT,o=rumah tangga gas,*,0.01
+L2.E10.PORSI_SELESAI_GARANSI,,*,0.2
+L2.E10.MENIT_HENTI,o=komersial dan industri gas,2027-02,300
+L2.E10.MENIT_TARGET,o=komersial dan industri gas,*,120
+L2.E10.TARIF_KREDIT,o=komersial dan industri gas,*,1500
+L2.E10.PUNGUTAN_PCT,c=ritel gas,*,0.003
+L2.E10.HARI_BAYAR_PUNGUTAN,,*,30
+L2.E10.JAM_OPERASI,,*,17500
+L2.E10.JAM_PRODUKTIF,,*,160
+L2.E10.UMUR_MANFAAT,,*,60
+L2.E10.POOL_PUSAT_DATA_TARIF,,*,25000
+L2.E10.POOL_PEML_PLATFORM_TARIF,,*,900

@@ -1,0 +1,628 @@
+id,indeks,periode,nilai
+L2.E4.POP,h=flok layer berjalan,2027-01,28929.600000
+L2.E4.PANEN,h=flok layer berjalan,2027-01,590.400000
+L2.E4.EKOR_HARI,h=flok layer berjalan,2027-01,913408.800000
+L2.E4.UMUR,h=flok layer berjalan,2027-01,481.000000
+L2.E4.BOBOT,h=flok layer berjalan,2027-01,1.881000
+L2.E4.PANEN_KG,h=flok layer berjalan,2027-01,1110.542400
+L2.E4.HASIL_KG,h=flok layer berjalan,2027-01,45771.097650
+L2.E4.OVH_GERAK,h=flok layer berjalan,2027-01,25677748.185600
+L2.E4.OVH_H,h=flok layer berjalan,2027-01,77435367.344769
+L2.E4.UPAH_H,h=flok layer berjalan,2027-01,61679648.397875
+L2.E4.BELI_MASUK,h=flok layer berjalan,2027-01,0.000000
+L2.E4.KAPITAL,h=flok layer berjalan,2027-01,0.000000
+L2.E4.BIAYA_EKOR,h=flok layer berjalan,2027-01,20000.000000
+L2.E4.KEMATIAN_RP,h=flok layer berjalan,2027-01,9600000.000000
+L2.E4.PANEN_RP,h=flok layer berjalan,2027-01,11808000.000000
+L2.E4.AMORT,h=flok layer berjalan,2027-01,91569797.052632
+L2.E4.BIO_BIAYA,h=flok layer berjalan,2027-01,487022202.947368
+L2.E4.ADJ_NW,h=flok layer berjalan,2027-01,0.000000
+L2.E4.UBAH_NW,h=flok layer berjalan,2027-01,0.000000
+L2.E4.BIAYA_PLASMA,h=flok layer berjalan,2027-01,0.000000
+L2.E4.PDPT_AFKIR,h=flok layer berjalan,2027-01,10157400.000000
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan pullet,2027-01,0.000000
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan layer,2027-01,102484.467360
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan broiler,2027-01,0.000000
+L2.E4.PAKAI,h=flok layer berjalan|m=vaksin,2027-01,9134.088000
+L2.E4.PAKAI,h=flok layer berjalan|m=obat dan vitamin,2027-01,47040.553200
+L2.E4.PAKAI,h=flok layer berjalan|m=desinfektan dan sanitasi,2027-01,182.681760
+L2.E4.PAKAI,h=flok layer berjalan|m=sekam dan litter,2027-01,0.000000
+L2.E4.POP,h=flok layer pengganti,2027-01,6435.000000
+L2.E4.PANEN,h=flok layer pengganti,2027-01,0.000000
+L2.E4.EKOR_HARI,h=flok layer pengganti,2027-01,200492.500000
+L2.E4.UMUR,h=flok layer pengganti,2027-01,115.000000
+L2.E4.BOBOT,h=flok layer pengganti,2027-01,1.310000
+L2.E4.PANEN_KG,h=flok layer pengganti,2027-01,0.000000
+L2.E4.HASIL_KG,h=flok layer pengganti,2027-01,0.000000
+L2.E4.OVH_GERAK,h=flok layer pengganti,2027-01,5636245.160000
+L2.E4.OVH_H,h=flok layer pengganti,2027-01,15173748.052447
+L2.E4.UPAH_H,h=flok layer pengganti,2027-01,11282194.517222
+L2.E4.BELI_MASUK,h=flok layer pengganti,2027-01,0.000000
+L2.E4.KAPITAL,h=flok layer pengganti,2027-01,139758851.793937
+L2.E4.BIAYA_EKOR,h=flok layer pengganti,2027-01,57501.361814
+L2.E4.KEMATIAN_RP,h=flok layer pengganti,2027-01,3737588.517939
+L2.E4.PANEN_RP,h=flok layer pengganti,2027-01,0.000000
+L2.E4.AMORT,h=flok layer pengganti,2027-01,0.000000
+L2.E4.BIO_BIAYA,h=flok layer pengganti,2027-01,370021263.275997
+L2.E4.ADJ_NW,h=flok layer pengganti,2027-01,0.000000
+L2.E4.UBAH_NW,h=flok layer pengganti,2027-01,0.000000
+L2.E4.BIAYA_PLASMA,h=flok layer pengganti,2027-01,0.000000
+L2.E4.PDPT_AFKIR,h=flok layer pengganti,2027-01,919620.000000
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan pullet,2027-01,14724.169200
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan layer,2027-01,0.000000
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan broiler,2027-01,0.000000
+L2.E4.PAKAI,h=flok layer pengganti|m=vaksin,2027-01,2405.910000
+L2.E4.PAKAI,h=flok layer pengganti|m=obat dan vitamin,2027-01,12390.436500
+L2.E4.PAKAI,h=flok layer pengganti|m=desinfektan dan sanitasi,2027-01,40.098500
+L2.E4.PAKAI,h=flok layer pengganti|m=sekam dan litter,2027-01,801.970000
+L2.E4.POP,h=flok broiler mandiri,2027-01,19383.955000
+L2.E4.PANEN,h=flok broiler mandiri,2027-01,17189.545000
+L2.E4.EKOR_HARI,h=flok broiler mandiri,2027-01,598757.474750
+L2.E4.UMUR,h=flok broiler mandiri,2027-01,29.450000
+L2.E4.BOBOT,h=flok broiler mandiri,2027-01,1.809000
+L2.E4.PANEN_KG,h=flok broiler mandiri,2027-01,31095.886905
+L2.E4.HASIL_KG,h=flok broiler mandiri,2027-01,0.000000
+L2.E4.OVH_GERAK,h=flok broiler mandiri,2027-01,16832270.130172
+L2.E4.OVH_H,h=flok broiler mandiri,2027-01,51444293.879326
+L2.E4.UPAH_H,h=flok broiler mandiri,2027-01,50540281.796852
+L2.E4.BELI_MASUK,h=flok broiler mandiri,2027-01,132000000.000000
+L2.E4.KAPITAL,h=flok broiler mandiri,2027-01,574482128.537749
+L2.E4.BIAYA_EKOR,h=flok broiler mandiri,2027-01,33039.003383
+L2.E4.KEMATIAN_RP,h=flok broiler mandiri,2027-01,47130138.325239
+L2.E4.PANEN_RP,h=flok broiler mandiri,2027-01,567925435.399880
+L2.E4.AMORT,h=flok broiler mandiri,2027-01,0.000000
+L2.E4.BIO_BIAYA,h=flok broiler mandiri,2027-01,640426554.812630
+L2.E4.ADJ_NW,h=flok broiler mandiri,2027-01,40611485.176235
+L2.E4.UBAH_NW,h=flok broiler mandiri,2027-01,52625443.728745
+L2.E4.BIAYA_PLASMA,h=flok broiler mandiri,2027-01,0.000000
+L2.E4.PDPT_AFKIR,h=flok broiler mandiri,2027-01,2056833.000000
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan pullet,2027-01,0.000000
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan layer,2027-01,0.000000
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan broiler,2027-01,51657.801134
+L2.E4.PAKAI,h=flok broiler mandiri|m=vaksin,2027-01,42993.787374
+L2.E4.PAKAI,h=flok broiler mandiri|m=obat dan vitamin,2027-01,69937.615919
+L2.E4.PAKAI,h=flok broiler mandiri|m=desinfektan dan sanitasi,2027-01,239.502990
+L2.E4.PAKAI,h=flok broiler mandiri|m=sekam dan litter,2027-01,17962.724243
+L2.E4.POP,h=flok broiler kemitraan,2027-01,13434.854400
+L2.E4.PANEN,h=flok broiler kemitraan,2027-01,11444.505600
+L2.E4.EKOR_HARI,h=flok broiler kemitraan,2027-01,414256.462080
+L2.E4.UMUR,h=flok broiler kemitraan,2027-01,29.450000
+L2.E4.BOBOT,h=flok broiler kemitraan,2027-01,1.750100
+L2.E4.PANEN_KG,h=flok broiler kemitraan,2027-01,20029.029251
+L2.E4.HASIL_KG,h=flok broiler kemitraan,2027-01,0.000000
+L2.E4.OVH_GERAK,h=flok broiler kemitraan,2027-01,11645577.661993
+L2.E4.OVH_H,h=flok broiler kemitraan,2027-01,18170806.861222
+L2.E4.UPAH_H,h=flok broiler kemitraan,2027-01,4662241.216208
+L2.E4.BELI_MASUK,h=flok broiler kemitraan,2027-01,92400000.000000
+L2.E4.KAPITAL,h=flok broiler kemitraan,2027-01,348840250.421875
+L2.E4.BIAYA_EKOR,h=flok broiler kemitraan,2027-01,31186.163478
+L2.E4.KEMATIAN_RP,h=flok broiler kemitraan,2027-01,34948462.239722
+L2.E4.PANEN_RP,h=flok broiler kemitraan,2027-01,356910222.563791
+L2.E4.AMORT,h=flok broiler kemitraan,2027-01,0.000000
+L2.E4.BIO_BIAYA,h=flok broiler kemitraan,2027-01,418981565.618363
+L2.E4.ADJ_NW,h=flok broiler kemitraan,2027-01,0.000000
+L2.E4.UBAH_NW,h=flok broiler kemitraan,2027-01,0.000000
+L2.E4.BIAYA_PLASMA,h=flok broiler kemitraan,2027-01,36052252.651008
+L2.E4.PDPT_AFKIR,h=flok broiler kemitraan,2027-01,1360667.748000
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan pullet,2027-01,0.000000
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan layer,2027-01,0.000000
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan broiler,2027-01,35739.976266
+L2.E4.PAKAI,h=flok broiler kemitraan|m=vaksin,2027-01,30071.282310
+L2.E4.PAKAI,h=flok broiler kemitraan|m=obat dan vitamin,2027-01,48554.732475
+L2.E4.PAKAI,h=flok broiler kemitraan|m=desinfektan dan sanitasi,2027-01,124.276939
+L2.E4.PAKAI,h=flok broiler kemitraan|m=sekam dan litter,2027-01,12427.693862
+L2.E4.UTIL_RATA,,2027-01,0.792898
+L2.E4.JAM_KURANG,s=kandang pullet,2027-01,0.000000
+L2.E4.JAM_KURANG,s=kandang layer,2027-01,0.000000
+L2.E4.JAM_KURANG,s=kandang broiler,2027-01,170.136212
+L2.E4.STOK_TARGET,m=pakan pullet,2027-01,3409.243241
+L2.E4.BELI_RP,m=pakan pullet,2027-01,108287252.062493
+L2.E4.HARGA_RATA,m=pakan pullet,2027-01,7390.349307
+L2.E4.SALDO_BAHAN,m=pakan pullet,2027-01,25195498.421957
+L2.E4.STOK_TARGET,m=pakan layer,2027-01,20156.350704
+L2.E4.BELI_RP,m=pakan layer,2027-01,683485726.448850
+L2.E4.HARGA_RATA,m=pakan layer,2027-01,6989.807635
+L2.E4.SALDO_BAHAN,m=pakan layer,2027-01,140889014.042383
+L2.E4.STOK_TARGET,m=pakan broiler,2027-01,14280.544038
+L2.E4.BELI_RP,m=pakan broiler,2027-01,718962235.791576
+L2.E4.HARGA_RATA,m=pakan broiler,2027-01,8193.115543
+L2.E4.SALDO_BAHAN,m=pakan broiler,2027-01,117002147.324605
+L2.E4.STOK_TARGET,m=vaksin,2027-01,65343.167770
+L2.E4.BELI_RP,m=vaksin,2027-01,49331882.408961
+L2.E4.HARGA_RATA,m=vaksin,2027-01,349.399793
+L2.E4.SALDO_BAHAN,m=vaksin,2027-01,22830889.284338
+L2.E4.STOK_TARGET,m=obat dan vitamin,2027-01,135983.098921
+L2.E4.BELI_RP,m=obat dan vitamin,2027-01,29085965.552377
+L2.E4.HARGA_RATA,m=obat dan vitamin,2027-01,149.235441
+L2.E4.SALDO_BAHAN,m=obat dan vitamin,2027-01,20293497.732382
+L2.E4.STOK_TARGET,m=desinfektan dan sanitasi,2027-01,443.542794
+L2.E4.BELI_RP,m=desinfektan dan sanitasi,2027-01,23502574.573812
+L2.E4.HARGA_RATA,m=desinfektan dan sanitasi,2027-01,24956.315047
+L2.E4.SALDO_BAHAN,m=desinfektan dan sanitasi,2027-01,11069193.714754
+L2.E4.STOK_TARGET,m=sekam dan litter,2027-01,7351.966336
+L2.E4.BELI_RP,m=sekam dan litter,2027-01,32544354.440922
+L2.E4.HARGA_RATA,m=sekam dan litter,2027-01,992.216759
+L2.E4.SALDO_BAHAN,m=sekam dan litter,2027-01,7294744.210167
+L2.E4.UPAH_VARIABEL,,2027-01,21554785.928156
+L2.E4.POOL_LISTRIK_GERAK,,2027-01,42708457.955546
+L2.E4.POOL_SANITASI_GERAK,,2027-01,17083383.182219
+L2.E4.FAKTOR_SERAP,,2027-01,1.000000
+L2.E4.IDLE,,2027-01,0.000000
+L2.E4.PROD_KG_P,p=telur grade besar,2027-01,17393.017107
+L2.E4.BIAYA_MASUK_P,p=telur grade besar,2027-01,365484818.867091
+L2.E4.JUAL_P,p=telur grade besar,2027-01,19108.756835
+L2.E4.HPP_KG,p=telur grade besar,2027-01,21104.307850
+L2.E4.HPP,p=telur grade besar,2027-01,403277086.879975
+L2.E4.SALDO_HASIL,p=telur grade besar,2027-01,47363559.673111
+L2.E4.PDPT_NETO,p=telur grade besar|c=agen dan pedagang telur,2027-01,315294487.778318
+L2.E4.PDPT_NETO,p=telur grade besar|c=ritel modern,2027-01,213368378.820164
+L2.E4.PDPT_NETO,p=telur grade besar|c=industri dan horeka,2027-01,0.000000
+L2.E4.PDPT_NETO,p=telur grade besar|c=pengepul dan rumah potong ayam,2027-01,0.000000
+L2.E4.PROD_KG_P,p=telur grade sedang,2027-01,18308.439060
+L2.E4.BIAYA_MASUK_P,p=telur grade sedang,2027-01,384720861.965359
+L2.E4.JUAL_P,p=telur grade sedang,2027-01,20302.059826
+L2.E4.HPP_KG,p=telur grade sedang,2027-01,21010.729126
+L2.E4.HPP,p=telur grade sedang,2027-01,426561079.714738
+L2.E4.SALDO_HASIL,p=telur grade sedang,2027-01,49635310.169070
+L2.E4.PDPT_NETO,p=telur grade sedang|c=agen dan pedagang telur,2027-01,376603209.779126
+L2.E4.PDPT_NETO,p=telur grade sedang|c=ritel modern,2027-01,164352280.015388
+L2.E4.PDPT_NETO,p=telur grade sedang|c=industri dan horeka,2027-01,0.000000
+L2.E4.PDPT_NETO,p=telur grade sedang|c=pengepul dan rumah potong ayam,2027-01,0.000000
+L2.E4.PROD_KG_P,p=telur grade kecil,2027-01,6407.953671
+L2.E4.BIAYA_MASUK_P,p=telur grade kecil,2027-01,134652301.687876
+L2.E4.JUAL_P,p=telur grade kecil,2027-01,7066.120939
+L2.E4.HPP_KG,p=telur grade kecil,2027-01,20821.100950
+L2.E4.HPP,p=telur grade kecil,2027-01,147124417.397698
+L2.E4.SALDO_HASIL,p=telur grade kecil,2027-01,17215567.775934
+L2.E4.PDPT_NETO,p=telur grade kecil|c=agen dan pedagang telur,2027-01,103871977.806663
+L2.E4.PDPT_NETO,p=telur grade kecil|c=ritel modern,2027-01,0.000000
+L2.E4.PDPT_NETO,p=telur grade kecil|c=industri dan horeka,2027-01,67834761.016596
+L2.E4.PDPT_NETO,p=telur grade kecil|c=pengepul dan rumah potong ayam,2027-01,0.000000
+L2.E4.PROD_KG_P,p=telur retak dan reject,2027-01,3661.687812
+L2.E4.BIAYA_MASUK_P,p=telur retak dan reject,2027-01,76944172.393072
+L2.E4.JUAL_P,p=telur retak dan reject,2027-01,3719.449889
+L2.E4.HPP_KG,p=telur retak dan reject,2027-01,20330.772190
+L2.E4.HPP,p=telur retak dan reject,2027-01,75619288.357604
+L2.E4.SALDO_HASIL,p=telur retak dan reject,2027-01,4802899.402328
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=agen dan pedagang telur,2027-01,0.000000
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=ritel modern,2027-01,0.000000
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=industri dan horeka,2027-01,59511198.218035
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=pengepul dan rumah potong ayam,2027-01,0.000000
+L2.E4.PROD_KG_P,p=ayam hidup broiler,2027-01,51124.916156
+L2.E4.BIAYA_MASUK_P,p=ayam hidup broiler,2027-01,996901869.167188
+L2.E4.JUAL_P,p=ayam hidup broiler,2027-01,51124.916156
+L2.E4.HPP_KG,p=ayam hidup broiler,2027-01,19499.335043
+L2.E4.HPP,p=ayam hidup broiler,2027-01,996901869.167188
+L2.E4.SALDO_HASIL,p=ayam hidup broiler,2027-01,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=agen dan pedagang telur,2027-01,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=ritel modern,2027-01,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=industri dan horeka,2027-01,172853341.521948
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=pengepul dan rumah potong ayam,2027-01,934307842.742859
+L2.E4.PROD_KG_P,p=ayam afkir layer,2027-01,1110.542400
+L2.E4.BIAYA_MASUK_P,p=ayam afkir layer,2027-01,11808000.000000
+L2.E4.JUAL_P,p=ayam afkir layer,2027-01,1110.542400
+L2.E4.HPP_KG,p=ayam afkir layer,2027-01,10632.642212
+L2.E4.HPP,p=ayam afkir layer,2027-01,11808000.000000
+L2.E4.SALDO_HASIL,p=ayam afkir layer,2027-01,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=agen dan pedagang telur,2027-01,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=ritel modern,2027-01,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=industri dan horeka,2027-01,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=pengepul dan rumah potong ayam,2027-01,23321390.400000
+L2.E4.POP,h=flok layer berjalan,2027-02,27897.391872
+L2.E4.PANEN,h=flok layer berjalan,2027-02,569.334528
+L2.E4.EKOR_HARI,h=flok layer berjalan,2027-02,795577.886208
+L2.E4.UMUR,h=flok layer berjalan,2027-02,509.000000
+L2.E4.BOBOT,h=flok layer berjalan,2027-02,1.909000
+L2.E4.PANEN_KG,h=flok layer berjalan,2027-02,1086.859614
+L2.E4.HASIL_KG,h=flok layer berjalan,2027-02,39623.478170
+L2.E4.OVH_GERAK,h=flok layer berjalan,2027-02,16071055.178787
+L2.E4.OVH_H,h=flok layer berjalan,2027-02,77279374.054373
+L2.E4.UPAH_H,h=flok layer berjalan,2027-02,63258037.093178
+L2.E4.BELI_MASUK,h=flok layer berjalan,2027-02,0.000000
+L2.E4.KAPITAL,h=flok layer berjalan,2027-02,0.000000
+L2.E4.BIAYA_EKOR,h=flok layer berjalan,2027-02,16834.736842
+L2.E4.KEMATIAN_RP,h=flok layer berjalan,2027-02,7792355.247158
+L2.E4.PANEN_RP,h=flok layer berjalan,2027-02,9584596.954004
+L2.E4.AMORT,h=flok layer berjalan,2027-02,80223679.309855
+L2.E4.BIO_BIAYA,h=flok layer berjalan,2027-02,389421571.436351
+L2.E4.ADJ_NW,h=flok layer berjalan,2027-02,0.000000
+L2.E4.UBAH_NW,h=flok layer berjalan,2027-02,0.000000
+L2.E4.BIAYA_PLASMA,h=flok layer berjalan,2027-02,0.000000
+L2.E4.PDPT_AFKIR,h=flok layer berjalan,2027-02,9940789.152000
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan pullet,2027-02,0.000000
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan layer,2027-02,89263.838833
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan broiler,2027-02,0.000000
+L2.E4.PAKAI,h=flok layer berjalan|m=vaksin,2027-02,7955.778862
+L2.E4.PAKAI,h=flok layer berjalan|m=obat dan vitamin,2027-02,40972.261140
+L2.E4.PAKAI,h=flok layer berjalan|m=desinfektan dan sanitasi,2027-02,159.115577
+L2.E4.PAKAI,h=flok layer berjalan|m=sekam dan litter,2027-02,0.000000
+L2.E4.POP,h=flok layer pengganti,2027-02,7852.680000
+L2.E4.PANEN,h=flok layer pengganti,2027-02,0.000000
+L2.E4.EKOR_HARI,h=flok layer pengganti,2027-02,200027.520000
+L2.E4.UMUR,h=flok layer pengganti,2027-02,143.000000
+L2.E4.BOBOT,h=flok layer pengganti,2027-02,1.590000
+L2.E4.PANEN_KG,h=flok layer pengganti,2027-02,0.000000
+L2.E4.HASIL_KG,h=flok layer pengganti,2027-02,300.041280
+L2.E4.OVH_GERAK,h=flok layer pengganti,2027-02,4040651.917210
+L2.E4.OVH_H,h=flok layer pengganti,2027-02,16419885.456487
+L2.E4.UPAH_H,h=flok layer pengganti,2027-02,13253833.575121
+L2.E4.BELI_MASUK,h=flok layer pengganti,2027-02,117000000.000000
+L2.E4.KAPITAL,h=flok layer pengganti,2027-02,131744688.073140
+L2.E4.BIAYA_EKOR,h=flok layer pengganti,2027-02,77979.325942
+L2.E4.KEMATIAN_RP,h=flok layer pengganti,2027-02,6419258.111539
+L2.E4.PANEN_RP,h=flok layer pengganti,2027-02,0.000000
+L2.E4.AMORT,h=flok layer pengganti,2027-02,3265849.030601
+L2.E4.BIO_BIAYA,h=flok layer pengganti,2027-02,609080844.206998
+L2.E4.ADJ_NW,h=flok layer pengganti,2027-02,0.000000
+L2.E4.UBAH_NW,h=flok layer pengganti,2027-02,0.000000
+L2.E4.BIAYA_PLASMA,h=flok layer pengganti,2027-02,0.000000
+L2.E4.PDPT_AFKIR,h=flok layer pengganti,2027-02,1362083.040000
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan pullet,2027-02,15098.077210
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan layer,2027-02,0.000000
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan broiler,2027-02,0.000000
+L2.E4.PAKAI,h=flok layer pengganti|m=vaksin,2027-02,3900.330240
+L2.E4.PAKAI,h=flok layer pengganti|m=obat dan vitamin,2027-02,12361.700736
+L2.E4.PAKAI,h=flok layer pengganti|m=desinfektan dan sanitasi,2027-02,40.005504
+L2.E4.PAKAI,h=flok layer pengganti|m=sekam dan litter,2027-02,800.110080
+L2.E4.POP,h=flok broiler mandiri,2027-02,14034.506209
+L2.E4.PANEN,h=flok broiler mandiri,2027-02,17153.285366
+L2.E4.EKOR_HARI,h=flok broiler mandiri,2027-02,392966.173845
+L2.E4.UMUR,h=flok broiler mandiri,2027-02,28.000000
+L2.E4.BOBOT,h=flok broiler mandiri,2027-02,1.722000
+L2.E4.PANEN_KG,h=flok broiler mandiri,2027-02,29537.957401
+L2.E4.HASIL_KG,h=flok broiler mandiri,2027-02,0.000000
+L2.E4.OVH_GERAK,h=flok broiler mandiri,2027-02,7938105.335432
+L2.E4.OVH_H,h=flok broiler mandiri,2027-02,40120806.286631
+L2.E4.UPAH_H,h=flok broiler mandiri,2027-02,39056937.781313
+L2.E4.BELI_MASUK,h=flok broiler mandiri,2027-02,81900000.000000
+L2.E4.KAPITAL,h=flok broiler mandiri,2027-02,389473156.944003
+L2.E4.BIAYA_EKOR,h=flok broiler mandiri,2027-02,34331.807581
+L2.E4.KEMATIAN_RP,h=flok broiler mandiri,2027-02,41066452.541971
+L2.E4.PANEN_RP,h=flok broiler mandiri,2027-02,588903292.568064
+L2.E4.AMORT,h=flok broiler mandiri,2027-02,0.000000
+L2.E4.BIO_BIAYA,h=flok broiler mandiri,2027-02,481829966.646598
+L2.E4.ADJ_NW,h=flok broiler mandiri,2027-02,7767765.301902
+L2.E4.UBAH_NW,h=flok broiler mandiri,2027-02,-23349784.505342
+L2.E4.BIAYA_PLASMA,h=flok broiler mandiri,2027-02,0.000000
+L2.E4.PDPT_AFKIR,h=flok broiler mandiri,2027-02,1669597.215300
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan pullet,2027-02,0.000000
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan layer,2027-02,0.000000
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan broiler,2027-02,33903.156648
+L2.E4.PAKAI,h=flok broiler mandiri|m=vaksin,2027-02,27964.830869
+L2.E4.PAKAI,h=flok broiler mandiri|m=obat dan vitamin,2027-02,45770.412725
+L2.E4.PAKAI,h=flok broiler mandiri|m=desinfektan dan sanitasi,2027-02,157.186470
+L2.E4.PAKAI,h=flok broiler mandiri|m=sekam dan litter,2027-02,11788.985215
+L2.E4.POP,h=flok broiler kemitraan,2027-02,12145.238508
+L2.E4.PANEN,h=flok broiler kemitraan,2027-02,13157.341716
+L2.E4.EKOR_HARI,h=flok broiler kemitraan,2027-02,340066.678211
+L2.E4.UMUR,h=flok broiler kemitraan,2027-02,28.000000
+L2.E4.BOBOT,h=flok broiler kemitraan,2027-02,1.666000
+L2.E4.PANEN_KG,h=flok broiler kemitraan,2027-02,21920.131300
+L2.E4.HASIL_KG,h=flok broiler kemitraan,2027-02,0.000000
+L2.E4.OVH_GERAK,h=flok broiler kemitraan,2027-02,6869510.131859
+L2.E4.OVH_H,h=flok broiler kemitraan,2027-02,13390708.707205
+L2.E4.UPAH_H,h=flok broiler kemitraan,2027-02,4506567.053820
+L2.E4.BELI_MASUK,h=flok broiler kemitraan,2027-02,81900000.000000
+L2.E4.KAPITAL,h=flok broiler kemitraan,2027-02,287066441.907576
+L2.E4.BIAYA_EKOR,h=flok broiler kemitraan,2027-02,29807.162756
+L2.E4.KEMATIAN_RP,h=flok broiler kemitraan,2027-02,33749880.648190
+L2.E4.PANEN_RP,h=flok broiler kemitraan,2027-02,392183025.976430
+L2.E4.AMORT,h=flok broiler kemitraan,2027-02,0.000000
+L2.E4.BIO_BIAYA,h=flok broiler kemitraan,2027-02,362015100.901320
+L2.E4.ADJ_NW,h=flok broiler kemitraan,2027-02,0.000000
+L2.E4.UBAH_NW,h=flok broiler kemitraan,2027-02,0.000000
+L2.E4.BIAYA_PLASMA,h=flok broiler kemitraan,2027-02,39456236.339380
+L2.E4.PDPT_AFKIR,h=flok broiler kemitraan,2027-02,1317315.582912
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan pullet,2027-02,0.000000
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan layer,2027-02,0.000000
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan broiler,2027-02,29339.252663
+L2.E4.PAKAI,h=flok broiler kemitraan|m=vaksin,2027-02,27700.333391
+L2.E4.PAKAI,h=flok broiler kemitraan|m=obat dan vitamin,2027-02,41411.494285
+L2.E4.PAKAI,h=flok broiler kemitraan|m=desinfektan dan sanitasi,2027-02,102.020003
+L2.E4.PAKAI,h=flok broiler kemitraan|m=sekam dan litter,2027-02,10202.000346
+L2.E4.UTIL_RATA,,2027-02,0.714286
+L2.E4.JAM_KURANG,s=kandang pullet,2027-02,0.000000
+L2.E4.JAM_KURANG,s=kandang layer,2027-02,0.000000
+L2.E4.JAM_KURANG,s=kandang broiler,2027-02,0.000000
+L2.E4.STOK_TARGET,m=pakan pullet,2027-02,1852.951747
+L2.E4.BELI_RP,m=pakan pullet,2027-02,100209214.294053
+L2.E4.HARGA_RATA,m=pakan pullet,2027-02,7398.059023
+L2.E4.SALDO_BAHAN,m=pakan pullet,2027-02,13708246.388433
+L2.E4.STOK_TARGET,m=pakan layer,2027-02,27108.727202
+L2.E4.BELI_RP,m=pakan layer,2027-02,687945939.613863
+L2.E4.HARGA_RATA,m=pakan layer,2027-02,7122.253826
+L2.E4.SALDO_BAHAN,m=pakan layer,2027-02,193075236.027746
+L2.E4.STOK_TARGET,m=pakan broiler,2027-02,22169.000018
+L2.E4.BELI_RP,m=pakan broiler,2027-02,583273095.389797
+L2.E4.HARGA_RATA,m=pakan broiler,2027-02,8198.848938
+L2.E4.SALDO_BAHAN,m=pakan broiler,2027-02,181760282.267415
+L2.E4.STOK_TARGET,m=vaksin,2027-02,100699.830503
+L2.E4.BELI_RP,m=vaksin,2027-02,36007277.633455
+L2.E4.HARGA_RATA,m=vaksin,2027-02,349.766858
+L2.E4.SALDO_BAHAN,m=vaksin,2027-02,35221463.297954
+L2.E4.STOK_TARGET,m=obat dan vitamin,2027-02,193636.142501
+L2.E4.BELI_RP,m=obat dan vitamin,2027-02,29725336.869787
+L2.E4.HARGA_RATA,m=obat dan vitamin,2027-02,149.688863
+L2.E4.SALDO_BAHAN,m=obat dan vitamin,2027-02,28985173.976921
+L2.E4.STOK_TARGET,m=desinfektan dan sanitasi,2027-02,617.108468
+L2.E4.BELI_RP,m=desinfektan dan sanitasi,2027-02,15797330.688596
+L2.E4.HARGA_RATA,m=desinfektan dan sanitasi,2027-02,24981.982986
+L2.E4.SALDO_BAHAN,m=desinfektan dan sanitasi,2027-02,15416593.241282
+L2.E4.STOK_TARGET,m=sekam dan litter,2027-02,11358.482901
+L2.E4.BELI_RP,m=sekam dan litter,2027-02,26797612.206372
+L2.E4.HARGA_RATA,m=sekam dan litter,2027-02,998.324368
+L2.E4.SALDO_BAHAN,m=sekam dan litter,2027-02,11339450.263552
+L2.E4.UPAH_VARIABEL,,2027-02,13465795.503431
+L2.E4.POOL_LISTRIK_GERAK,,2027-02,34919322.563288
+L2.E4.POOL_SANITASI_GERAK,,2027-02,0.000000
+L2.E4.FAKTOR_SERAP,,2027-02,0.952381
+L2.E4.IDLE,,2027-02,5073649.623694
+L2.E4.PROD_KG_P,p=telur grade besar,2027-02,15071.923769
+L2.E4.BIAYA_MASUK_P,p=telur grade besar,2027-02,331271611.464306
+L2.E4.JUAL_P,p=telur grade besar,2027-02,15140.609471
+L2.E4.HPP_KG,p=telur grade besar,2027-02,21865.970600
+L2.E4.HPP,p=telur grade besar,2027-02,331064121.558474
+L2.E4.SALDO_HASIL,p=telur grade besar,2027-02,47080320.287709
+L2.E4.PDPT_NETO,p=telur grade besar|c=agen dan pedagang telur,2027-02,249820056.269932
+L2.E4.PDPT_NETO,p=telur grade besar|c=ritel modern,2027-02,169060045.352125
+L2.E4.PDPT_NETO,p=telur grade besar|c=industri dan horeka,2027-02,0.000000
+L2.E4.PDPT_NETO,p=telur grade besar|c=pengepul dan rumah potong ayam,2027-02,0.000000
+L2.E4.PROD_KG_P,p=telur grade sedang,2027-02,15939.403652
+L2.E4.BIAYA_MASUK_P,p=telur grade sedang,2027-02,353135880.184288
+L2.E4.JUAL_P,p=telur grade sedang,2027-02,16001.101429
+L2.E4.HPP_KG,p=telur grade sedang,2027-02,22007.210602
+L2.E4.HPP,p=telur grade sedang,2027-02,352139609.003134
+L2.E4.SALDO_HASIL,p=telur grade sedang,2027-02,50111687.577087
+L2.E4.PDPT_NETO,p=telur grade sedang|c=agen dan pedagang telur,2027-02,296820431.503166
+L2.E4.PDPT_NETO,p=telur grade sedang|c=ritel modern,2027-02,129534516.451167
+L2.E4.PDPT_NETO,p=telur grade sedang|c=industri dan horeka,2027-02,0.000000
+L2.E4.PDPT_NETO,p=telur grade sedang|c=pengepul dan rumah potong ayam,2027-02,0.000000
+L2.E4.PROD_KG_P,p=telur grade kecil,2027-02,5712.309648
+L2.E4.BIAYA_MASUK_P,p=telur grade kecil,2027-02,131564903.793401
+L2.E4.JUAL_P,p=telur grade kecil,2027-02,5714.829817
+L2.E4.HPP_KG,p=telur grade kecil,2027-02,22752.291192
+L2.E4.HPP,p=telur grade kecil,2027-02,130025472.108625
+L2.E4.SALDO_HASIL,p=telur grade kecil,2027-02,18566876.069910
+L2.E4.PDPT_NETO,p=telur grade kecil|c=agen dan pedagang telur,2027-02,84007998.307838
+L2.E4.PDPT_NETO,p=telur grade kecil|c=ritel modern,2027-02,0.000000
+L2.E4.PDPT_NETO,p=telur grade kecil|c=industri dan horeka,2027-02,54862366.241853
+L2.E4.PDPT_NETO,p=telur grade kecil|c=pengepul dan rumah potong ayam,2027-02,0.000000
+L2.E4.PROD_KG_P,p=telur retak dan reject,2027-02,3199.882382
+L2.E4.BIAYA_MASUK_P,p=telur retak dan reject,2027-02,71343341.945073
+L2.E4.JUAL_P,p=telur retak dan reject,2027-02,3202.832519
+L2.E4.HPP_KG,p=telur retak dan reject,2027-02,22160.528325
+L2.E4.HPP,p=telur retak dan reject,2027-02,70976460.763888
+L2.E4.SALDO_HASIL,p=telur retak dan reject,2027-02,5065077.439674
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=agen dan pedagang telur,2027-02,0.000000
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=ritel modern,2027-02,0.000000
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=industri dan horeka,2027-02,51245320.308062
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=pengepul dan rumah potong ayam,2027-02,0.000000
+L2.E4.PROD_KG_P,p=ayam hidup broiler,2027-02,51458.088700
+L2.E4.BIAYA_MASUK_P,p=ayam hidup broiler,2027-02,1030036490.252865
+L2.E4.JUAL_P,p=ayam hidup broiler,2027-02,51458.088700
+L2.E4.HPP_KG,p=ayam hidup broiler,2027-02,20016.998615
+L2.E4.HPP,p=ayam hidup broiler,2027-02,1030036490.252865
+L2.E4.SALDO_HASIL,p=ayam hidup broiler,2027-02,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=agen dan pedagang telur,2027-02,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=ritel modern,2027-02,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=industri dan horeka,2027-02,177761967.415318
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=pengepul dan rumah potong ayam,2027-02,962266258.696324
+L2.E4.PROD_KG_P,p=ayam afkir layer,2027-02,1086.859614
+L2.E4.BIAYA_MASUK_P,p=ayam afkir layer,2027-02,9584596.954004
+L2.E4.JUAL_P,p=ayam afkir layer,2027-02,1086.859614
+L2.E4.HPP_KG,p=ayam afkir layer,2027-02,8818.615423
+L2.E4.HPP,p=ayam afkir layer,2027-02,9584596.954004
+L2.E4.SALDO_HASIL,p=ayam afkir layer,2027-02,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=agen dan pedagang telur,2027-02,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=ritel modern,2027-02,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=industri dan horeka,2027-02,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=pengepul dan rumah potong ayam,2027-02,22280622.086016
+L2.E4.POP,h=flok layer berjalan,2027-03,23333.378562
+L2.E4.PANEN,h=flok layer berjalan,2027-03,4117.655040
+L2.E4.EKOR_HARI,h=flok layer berjalan,2027-03,794076.941723
+L2.E4.UMUR,h=flok layer berjalan,2027-03,540.000000
+L2.E4.BOBOT,h=flok layer berjalan,2027-03,1.940000
+L2.E4.PANEN_KG,h=flok layer berjalan,2027-03,7988.250778
+L2.E4.HASIL_KG,h=flok layer berjalan,2027-03,39063.463736
+L2.E4.OVH_GERAK,h=flok layer berjalan,2027-03,22569314.679289
+L2.E4.OVH_H,h=flok layer berjalan,2027-03,80273518.587237
+L2.E4.UPAH_H,h=flok layer berjalan,2027-03,54612602.023390
+L2.E4.BELI_MASUK,h=flok layer berjalan,2027-03,0.000000
+L2.E4.KAPITAL,h=flok layer berjalan,2027-03,0.000000
+L2.E4.BIAYA_EKOR,h=flok layer berjalan,2027-03,13959.067329
+L2.E4.KEMATIAN_RP,h=flok layer berjalan,2027-03,6230745.142982
+L2.E4.PANEN_RP,h=flok layer berjalan,2027-03,57478623.944005
+L2.E4.AMORT,h=flok layer berjalan,2027-03,74764625.378972
+L2.E4.BIO_BIAYA,h=flok layer berjalan,2027-03,250947576.970392
+L2.E4.ADJ_NW,h=flok layer berjalan,2027-03,0.000000
+L2.E4.UBAH_NW,h=flok layer berjalan,2027-03,0.000000
+L2.E4.BIAYA_PLASMA,h=flok layer berjalan,2027-03,0.000000
+L2.E4.PDPT_AFKIR,h=flok layer berjalan,2027-03,9741769.241702
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan pullet,2027-03,0.000000
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan layer,2027-03,89905.391342
+L2.E4.PAKAI,h=flok layer berjalan|m=pakan broiler,2027-03,0.000000
+L2.E4.PAKAI,h=flok layer berjalan|m=vaksin,2027-03,7940.769417
+L2.E4.PAKAI,h=flok layer berjalan|m=obat dan vitamin,2027-03,40894.962499
+L2.E4.PAKAI,h=flok layer berjalan|m=desinfektan dan sanitasi,2027-03,158.815388
+L2.E4.PAKAI,h=flok layer berjalan|m=sekam dan litter,2027-03,0.000000
+L2.E4.POP,h=flok layer pengganti,2027-03,7774.153200
+L2.E4.PANEN,h=flok layer pengganti,2027-03,0.000000
+L2.E4.EKOR_HARI,h=flok layer pengganti,2027-03,242215.914600
+L2.E4.UMUR,h=flok layer pengganti,2027-03,174.000000
+L2.E4.BOBOT,h=flok layer pengganti,2027-03,1.900000
+L2.E4.PANEN_KG,h=flok layer pengganti,2027-03,0.000000
+L2.E4.HASIL_KG,h=flok layer pengganti,2027-03,2422.159146
+L2.E4.OVH_GERAK,h=flok layer pengganti,2027-03,6884278.978153
+L2.E4.OVH_H,h=flok layer pengganti,2027-03,19969467.923634
+L2.E4.UPAH_H,h=flok layer pengganti,2027-03,13881989.528495
+L2.E4.BELI_MASUK,h=flok layer pengganti,2027-03,0.000000
+L2.E4.KAPITAL,h=flok layer pengganti,2027-03,136794546.673566
+L2.E4.BIAYA_EKOR,h=flok layer pengganti,2027-03,94983.545857
+L2.E4.KEMATIAN_RP,h=flok layer pengganti,2027-03,7458753.908806
+L2.E4.PANEN_RP,h=flok layer pengganti,2027-03,0.000000
+L2.E4.AMORT,h=flok layer pengganti,2027-03,18423272.230281
+L2.E4.BIO_BIAYA,h=flok layer pengganti,2027-03,719993364.741478
+L2.E4.ADJ_NW,h=flok layer pengganti,2027-03,0.000000
+L2.E4.UBAH_NW,h=flok layer pengganti,2027-03,0.000000
+L2.E4.BIAYA_PLASMA,h=flok layer pengganti,2027-03,0.000000
+L2.E4.PDPT_AFKIR,h=flok layer pengganti,2027-03,1611369.936000
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan pullet,2027-03,7411.806987
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan layer,2027-03,18529.517467
+L2.E4.PAKAI,h=flok layer pengganti|m=pakan broiler,2027-03,0.000000
+L2.E4.PAKAI,h=flok layer pengganti|m=vaksin,2027-03,2906.590975
+L2.E4.PAKAI,h=flok layer pengganti|m=obat dan vitamin,2027-03,14968.943522
+L2.E4.PAKAI,h=flok layer pengganti|m=desinfektan dan sanitasi,2027-03,48.443183
+L2.E4.PAKAI,h=flok layer pengganti|m=sekam dan litter,2027-03,968.863658
+L2.E4.POP,h=flok broiler mandiri,2027-03,19757.249185
+L2.E4.PANEN,h=flok broiler mandiri,2027-03,16830.249306
+L2.E4.EKOR_HARI,h=flok broiler mandiri,2027-03,603604.473133
+L2.E4.UMUR,h=flok broiler mandiri,2027-03,29.450000
+L2.E4.BOBOT,h=flok broiler mandiri,2027-03,1.809000
+L2.E4.PANEN_KG,h=flok broiler mandiri,2027-03,30445.920995
+L2.E4.HASIL_KG,h=flok broiler mandiri,2027-03,0.000000
+L2.E4.OVH_GERAK,h=flok broiler mandiri,2027-03,17155691.823019
+L2.E4.OVH_H,h=flok broiler mandiri,2027-03,56955826.099778
+L2.E4.UPAH_H,h=flok broiler mandiri,2027-03,51891084.381609
+L2.E4.BELI_MASUK,h=flok broiler mandiri,2027-03,168000000.000000
+L2.E4.KAPITAL,h=flok broiler mandiri,2027-03,595215355.944838
+L2.E4.BIAYA_EKOR,h=flok broiler mandiri,2027-03,32734.625652
+L2.E4.KEMATIAN_RP,h=flok broiler mandiri,2027-03,47367255.941169
+L2.E4.PANEN_RP,h=flok broiler mandiri,2027-03,550931910.659123
+L2.E4.AMORT,h=flok broiler mandiri,2027-03,0.000000
+L2.E4.BIO_BIAYA,h=flok broiler mandiri,2027-03,646746155.991144
+L2.E4.ADJ_NW,h=flok broiler mandiri,2027-03,44400410.263087
+L2.E4.UBAH_NW,h=flok broiler mandiri,2027-03,74455216.666779
+L2.E4.BIAYA_PLASMA,h=flok broiler mandiri,2027-03,0.000000
+L2.E4.PDPT_AFKIR,h=flok broiler mandiri,2027-03,2057620.251949
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan pullet,2027-03,0.000000
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan layer,2027-03,0.000000
+L2.E4.PAKAI,h=flok broiler mandiri|m=pakan broiler,2027-03,52075.975920
+L2.E4.PAKAI,h=flok broiler mandiri|m=vaksin,2027-03,51018.022366
+L2.E4.PAKAI,h=flok broiler mandiri|m=obat dan vitamin,2027-03,74457.008586
+L2.E4.PAKAI,h=flok broiler mandiri|m=desinfektan dan sanitasi,2027-03,241.441789
+L2.E4.PAKAI,h=flok broiler mandiri|m=sekam dan litter,2027-03,18108.134194
+L2.E4.POP,h=flok broiler kemitraan,2027-03,13765.705353
+L2.E4.PANEN,h=flok broiler kemitraan,2027-03,12207.323615
+L2.E4.EKOR_HARI,h=flok broiler kemitraan,2027-03,424225.142321
+L2.E4.UMUR,h=flok broiler kemitraan,2027-03,29.450000
+L2.E4.BOBOT,h=flok broiler kemitraan,2027-03,1.750100
+L2.E4.PANEN_KG,h=flok broiler kemitraan,2027-03,21364.037058
+L2.E4.HASIL_KG,h=flok broiler kemitraan,2027-03,0.000000
+L2.E4.OVH_GERAK,h=flok broiler kemitraan,2027-03,12057358.964668
+L2.E4.OVH_H,h=flok broiler kemitraan,2027-03,19004637.479581
+L2.E4.UPAH_H,h=flok broiler kemitraan,2027-03,4862677.164014
+L2.E4.BELI_MASUK,h=flok broiler kemitraan,2027-03,105000000.000000
+L2.E4.KAPITAL,h=flok broiler kemitraan,2027-03,363041387.866562
+L2.E4.BIAYA_EKOR,h=flok broiler kemitraan,2027-03,30578.345758
+L2.E4.KEMATIAN_RP,h=flok broiler kemitraan,2027-03,35844228.624211
+L2.E4.PANEN_RP,h=flok broiler kemitraan,2027-03,373279762.267525
+L2.E4.AMORT,h=flok broiler kemitraan,2027-03,0.000000
+L2.E4.BIO_BIAYA,h=flok broiler kemitraan,2027-03,420932497.876145
+L2.E4.ADJ_NW,h=flok broiler kemitraan,2027-03,0.000000
+L2.E4.UBAH_NW,h=flok broiler kemitraan,2027-03,0.000000
+L2.E4.BIAYA_PLASMA,h=flok broiler kemitraan,2027-03,38455266.704219
+L2.E4.PDPT_AFKIR,h=flok broiler kemitraan,2027-03,1420481.187360
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan pullet,2027-03,0.000000
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan layer,2027-03,0.000000
+L2.E4.PAKAI,h=flok broiler kemitraan|m=pakan broiler,2027-03,36600.024154
+L2.E4.PAKAI,h=flok broiler kemitraan|m=vaksin,2027-03,32121.125712
+L2.E4.PAKAI,h=flok broiler kemitraan|m=obat dan vitamin,2027-03,50406.151727
+L2.E4.PAKAI,h=flok broiler kemitraan|m=desinfektan dan sanitasi,2027-03,127.267543
+L2.E4.PAKAI,h=flok broiler kemitraan|m=sekam dan litter,2027-03,12726.754270
+L2.E4.UTIL_RATA,,2027-03,0.759212
+L2.E4.JAM_KURANG,s=kandang pullet,2027-03,0.000000
+L2.E4.JAM_KURANG,s=kandang layer,2027-03,0.000000
+L2.E4.JAM_KURANG,s=kandang broiler,2027-03,177.406710
+L2.E4.STOK_TARGET,m=pakan pullet,2027-03,1673.633836
+L2.E4.BELI_RP,m=pakan pullet,2027-03,53520419.160846
+L2.E4.HARGA_RATA,m=pakan pullet,2027-03,7399.604143
+L2.E4.SALDO_BAHAN,m=pakan pullet,2027-03,12384227.864341
+L2.E4.STOK_TARGET,m=pakan layer,2027-03,24485.301989
+L2.E4.BELI_RP,m=pakan layer,2027-03,767133256.068539
+L2.E4.HARGA_RATA,m=pakan layer,2027-03,7223.946504
+L2.E4.SALDO_BAHAN,m=pakan layer,2027-03,176880511.701947
+L2.E4.STOK_TARGET,m=pakan broiler,2027-03,20023.612920
+L2.E4.BELI_RP,m=pakan broiler,2027-03,722530618.339477
+L2.E4.HARGA_RATA,m=pakan broiler,2027-03,8319.173139
+L2.E4.SALDO_BAHAN,m=pakan broiler,2027-03,166579902.743375
+L2.E4.STOK_TARGET,m=vaksin,2027-03,90954.685616
+L2.E4.BELI_RP,m=vaksin,2027-03,29484477.253802
+L2.E4.HARGA_RATA,m=vaksin,2027-03,349.873055
+L2.E4.SALDO_BAHAN,m=vaksin,2027-03,31822593.713978
+L2.E4.STOK_TARGET,m=obat dan vitamin,2027-03,174897.160969
+L2.E4.BELI_RP,m=obat dan vitamin,2027-03,24298212.720313
+L2.E4.HARGA_RATA,m=obat dan vitamin,2027-03,149.830587
+L2.E4.SALDO_BAHAN,m=obat dan vitamin,2027-03,26204944.277328
+L2.E4.STOK_TARGET,m=desinfektan dan sanitasi,2027-03,557.388293
+L2.E4.BELI_RP,m=desinfektan dan sanitasi,2027-03,12906193.222946
+L2.E4.HARGA_RATA,m=desinfektan dan sanitasi,2027-03,24990.189799
+L2.E4.SALDO_BAHAN,m=desinfektan dan sanitasi,2027-03,13929239.244702
+L2.E4.STOK_TARGET,m=sekam dan litter,2027-03,10259.274878
+L2.E4.BELI_RP,m=sekam dan litter,2027-03,30704544.099384
+L2.E4.HARGA_RATA,m=sekam dan litter,2027-03,999.547521
+L2.E4.SALDO_BAHAN,m=sekam dan litter,2027-03,10254632.771448
+L2.E4.UPAH_VARIABEL,,2027-03,18638773.097508
+L2.E4.POOL_LISTRIK_GERAK,,2027-03,41904746.032235
+L2.E4.POOL_SANITASI_GERAK,,2027-03,16761898.412894
+L2.E4.FAKTOR_SERAP,,2027-03,1.000000
+L2.E4.IDLE,,2027-03,0.000000
+L2.E4.PROD_KG_P,p=telur grade besar,2027-03,14965.224177
+L2.E4.BIAYA_MASUK_P,p=telur grade besar,2027-03,336839799.138759
+L2.E4.JUAL_P,p=telur grade besar,2027-03,15165.828156
+L2.E4.HPP_KG,p=telur grade besar,2027-03,22427.394091
+L2.E4.HPP,p=telur grade besar,2027-03,340130004.773720
+L2.E4.SALDO_HASIL,p=telur grade besar,2027-03,43307223.261228
+L2.E4.PDPT_NETO,p=telur grade besar|c=agen dan pedagang telur,2027-03,259335661.475091
+L2.E4.PDPT_NETO,p=telur grade besar|c=ritel modern,2027-03,174986358.434614
+L2.E4.PDPT_NETO,p=telur grade besar|c=industri dan horeka,2027-03,0.000000
+L2.E4.PDPT_NETO,p=telur grade besar|c=pengepul dan rumah potong ayam,2027-03,0.000000
+L2.E4.PROD_KG_P,p=telur grade sedang,2027-03,16352.033238
+L2.E4.BIAYA_MASUK_P,p=telur grade sedang,2027-03,381684646.061474
+L2.E4.JUAL_P,p=telur grade sedang,2027-03,16496.380554
+L2.E4.HPP_KG,p=telur grade sedang,2027-03,23178.604683
+L2.E4.HPP,p=telur grade sedang,2027-03,382363083.548436
+L2.E4.SALDO_HASIL,p=telur grade sedang,2027-03,48905459.895651
+L2.E4.PDPT_NETO,p=telur grade sedang|c=agen dan pedagang telur,2027-03,317555325.657693
+L2.E4.PDPT_NETO,p=telur grade sedang|c=ritel modern,2027-03,138148938.946512
+L2.E4.PDPT_NETO,p=telur grade sedang|c=industri dan horeka,2027-03,0.000000
+L2.E4.PDPT_NETO,p=telur grade sedang|c=pengepul dan rumah potong ayam,2027-03,0.000000
+L2.E4.PROD_KG_P,p=telur grade kecil,2027-03,6801.072453
+L2.E4.BIAYA_MASUK_P,p=telur grade kecil,2027-03,182370364.443816
+L2.E4.JUAL_P,p=telur grade kecil,2027-03,6731.398511
+L2.E4.HPP_KG,p=telur grade kecil,2027-03,26379.698346
+L2.E4.HPP,p=telur grade kecil,2027-03,177572262.151597
+L2.E4.SALDO_HASIL,p=telur grade kecil,2027-03,23149708.354463
+L2.E4.PDPT_NETO,p=telur grade kecil|c=agen dan pedagang telur,2027-03,102990397.211235
+L2.E4.PDPT_NETO,p=telur grade kecil|c=ritel modern,2027-03,0.000000
+L2.E4.PDPT_NETO,p=telur grade kecil|c=industri dan horeka,2027-03,67313985.105382
+L2.E4.PDPT_NETO,p=telur grade kecil|c=pengepul dan rumah potong ayam,2027-03,0.000000
+L2.E4.PROD_KG_P,p=telur retak dan reject,2027-03,3367.293014
+L2.E4.BIAYA_MASUK_P,p=telur retak dan reject,2027-03,80721714.679468
+L2.E4.JUAL_P,p=telur retak dan reject,2027-03,3374.040070
+L2.E4.HPP_KG,p=telur retak dan reject,2027-03,23857.126411
+L2.E4.HPP,p=telur retak dan reject,2027-03,80494900.456844
+L2.E4.SALDO_HASIL,p=telur retak dan reject,2027-03,5182834.521615
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=agen dan pedagang telur,2027-03,0.000000
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=ritel modern,2027-03,0.000000
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=industri dan horeka,2027-03,55671661.149785
+L2.E4.PDPT_NETO,p=telur retak dan reject|c=pengepul dan rumah potong ayam,2027-03,0.000000
+L2.E4.PROD_KG_P,p=ayam hidup broiler,2027-03,51809.958053
+L2.E4.BIAYA_MASUK_P,p=ayam hidup broiler,2027-03,1000489511.336459
+L2.E4.JUAL_P,p=ayam hidup broiler,2027-03,51809.958053
+L2.E4.HPP_KG,p=ayam hidup broiler,2027-03,19310.757023
+L2.E4.HPP,p=ayam hidup broiler,2027-03,1000489511.336459
+L2.E4.SALDO_HASIL,p=ayam hidup broiler,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=agen dan pedagang telur,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=ritel modern,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=industri dan horeka,2027-03,186593563.926328
+L2.E4.PDPT_NETO,p=ayam hidup broiler|c=pengepul dan rumah potong ayam,2027-03,1012884679.927729
+L2.E4.PROD_KG_P,p=ayam afkir layer,2027-03,7988.250778
+L2.E4.BIAYA_MASUK_P,p=ayam afkir layer,2027-03,57478623.944005
+L2.E4.JUAL_P,p=ayam afkir layer,2027-03,7988.250778
+L2.E4.HPP_KG,p=ayam afkir layer,2027-03,7195.395530
+L2.E4.HPP,p=ayam afkir layer,2027-03,57478623.944005
+L2.E4.SALDO_HASIL,p=ayam afkir layer,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=agen dan pedagang telur,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=ritel modern,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=industri dan horeka,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ayam afkir layer|c=pengepul dan rumah potong ayam,2027-03,179735642.509409

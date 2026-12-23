@@ -1,0 +1,327 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,21000
+L1.9.HC_DASAR,k=LANGSUNG,*,285
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3100000
+L1.9.TUNJANGAN,k=LANGSUNG,*,250000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,25
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3800000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,15
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,5
+L1.9.GAJI_POKOK,k=JUAL,*,6500000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,9500000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,15000000
+L1.9.IMBALAN_KERJA,,2027-02,15000000
+L1.9.IMBALAN_KERJA,,2027-03,15000000
+L1.9.BAYAR_PESANGON,,2027-02,20000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,20000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,40000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,4000000
+L1.8.PROMOSI_DASAR,,*,5000000
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=mesin chipper dan konveyor,*,PABRIK
+L1.11.UMUR,a=mesin chipper dan konveyor,*,120
+L1.11.TGL,a=mesin chipper dan konveyor,*,2022-01
+L1.11.HARGA_AWAL,a=mesin chipper dan konveyor,*,12000000000
+L1.11.AKUM_AWAL,a=mesin chipper dan konveyor,*,4800000000
+L1.11.TUJUAN,a=alat berat kebun baru,*,PABRIK
+L1.11.UMUR,a=alat berat kebun baru,*,96
+L1.11.NILAI_SISA,a=alat berat kebun baru,*,150000000
+L1.11.TUJUAN,a=truk pengangkut chip,*,JUAL
+L1.11.UMUR,a=truk pengangkut chip,*,96
+L1.11.NILAI_SISA,a=truk pengangkut chip,*,150000000
+L1.11.TGL,a=truk pengangkut chip,*,2023-01
+L1.11.HARGA_AWAL,a=truk pengangkut chip,*,1500000000
+L1.11.AKUM_AWAL,a=truk pengangkut chip,*,600000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,150000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,75000000
+L1.11.BULAN_SIAP,a=alat berat kebun baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk pengangkut chip,*,2027-03
+L1.11.HASIL_JUAL,a=truk pengangkut chip,2027-03,800000000
+L1.12.TUJUAN_SEWA,l=lapangan penimbunan sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=lapangan penimbunan sewaan,*,2027-02
+L1.12.MASA_SEWA,l=lapangan penimbunan sewaan,*,24
+L1.12.DISKONTO,l=lapangan penimbunan sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=lapangan penimbunan sewaan,2027-02,45000000
+L1.12.BAYAR_SEWA,l=lapangan penimbunan sewaan,2027-03,45000000
+L1.12.PREPAID_BAYAR,,2027-01,90000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.105
+L1.12.BUNGA_PCT,f=rekening koran,*,0.125
+L1.12.ANGSURAN,f=kredit investasi,2027-01,250000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,250000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,250000000
+L1.12.PLAFON,f=rekening koran,*,8000000000
+L1.12.KAS_MIN,,*,2000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.6
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,10000000
+L1.13.PPH25,,2027-01,250000000
+L1.15.PDPT_BUNGA,,2027-01,2500000
+L1.13.KOREKSI,,2027-02,10000000
+L1.13.PPH25,,2027-02,250000000
+L1.15.PDPT_BUNGA,,2027-02,2500000
+L1.13.KOREKSI,,2027-03,10000000
+L1.13.PPH25,,2027-03,250000000
+L1.15.PDPT_BUNGA,,2027-03,2500000
+L1.15.LAIN_LAIN,,2027-02,4000000
+L1.13.DIVIDEN,,2027-03,3000000000
+L1.11.CAPEX,a=alat berat kebun baru,2027-01,1200000000
+L1.11.CAPEX,a=alat berat kebun baru,2027-02,600000000
+L1.11.TUJUAN,a=bangunan pembibitan dan pabrik chip,*,PABRIK
+L1.11.UMUR,a=bangunan pembibitan dan pabrik chip,*,240
+L1.11.TGL,a=bangunan pembibitan dan pabrik chip,*,2019-01
+L1.11.HARGA_AWAL,a=bangunan pembibitan dan pabrik chip,*,8000000000
+L1.11.AKUM_AWAL,a=bangunan pembibitan dan pabrik chip,*,3200000000
+L1.8.KIRIM_UNIT,c=pabrik pulp dan pembeli chip,*,65000
+L1.14.CKPN_PCT,c=pabrik pulp dan pembeli chip,*,0.005
+L1.14.DSO,c=pabrik pulp dan pembeli chip,*,30
+L1.13.PORSI_KENA_PPN,c=pabrik pulp dan pembeli chip,*,1
+L1.8.KIRIM_UNIT,c=pembeli log pihak ketiga,*,15000
+L1.8.KOMISI_PCT,c=pembeli log pihak ketiga,*,0.01
+L1.14.CKPN_PCT,c=pembeli log pihak ketiga,*,0.01
+L1.14.DSO,c=pembeli log pihak ketiga,*,14
+L1.13.PORSI_KENA_PPN,c=pembeli log pihak ketiga,*,1
+L3.PRD59.LUAS_BLOK,h=blok tanam muda,2027-01,60
+L3.PRD59.LUAS_BLOK,h=blok tanam muda,2027-02,105
+L3.PRD59.LUAS_BLOK,h=blok tanam muda,2027-03,175
+L3.PRD59.POKOK_HA,h=blok tanam muda,*,1111
+L3.PRD59.LUAS_TANAM,h=blok tanam muda,2027-01,60
+L3.PRD59.LUAS_TANAM,h=blok tanam muda,2027-02,45
+L3.PRD59.LUAS_TANAM,h=blok tanam muda,2027-03,70
+L3.PRD59.SULAM_PCT,h=blok tanam muda,*,0.05
+L3.PRD59.UMUR_TANAM,h=blok tanam muda,*,120
+L3.PRD59.BOBOT_AWAL,h=blok tanam muda,*,0.0003
+L3.PRD59.AFKIR_BIBIT_PCT,h=blok tanam muda,*,0.03
+L3.PRD59.DOSIS_TANAM,h=blok tanam muda|m=pupuk,*,0.15
+L3.PRD59.DOSIS_TANAM,h=blok tanam muda|m=herbisida dan pestisida,*,0.005
+L3.PRD59.HAMPARAN_BLOK,h=blok tanam muda,*,hamparan tanam dan pemeliharaan
+L3.PRD59.MORT_POHON,h=blok tanam muda,2027-01,0.01
+L3.PRD59.MORT_POHON,h=blok tanam muda,2027-02,0.008
+L3.PRD59.MORT_POHON,h=blok tanam muda,2027-03,0.01
+L3.PRD59.PORSI_BULAN_BLOK,h=blok tanam muda,*,0.5
+L3.PRD59.PORSI_KAPITAL_BLOK,h=blok tanam muda,*,1
+L3.PRD59.UMUR_DAUR,h=blok tanam muda,*,2190
+L3.PRD59.RIAP_POHON,h=blok tanam muda,*,0.00001
+L3.PRD59.DOSIS_TAHUN,h=blok tanam muda|m=pupuk,*,0.25
+L3.PRD59.DOSIS_TAHUN,h=blok tanam muda|m=herbisida dan pestisida,*,0.02
+L3.PRD59.HK_HA_TAHUN,h=blok tanam muda,*,60
+L3.PRD59.HARGA_WAJAR,h=blok tanam muda,*,300000
+L3.PRD59.BIAYA_JUAL_NW,h=blok tanam muda,*,0.35
+L2.E4.BAURAN_HASIL,h=blok tanam muda|p=kayu bulat hasil tebang,*,1
+L3.PRD59.LUAS_BLOK,h=blok tanam menengah,*,3000
+L3.PRD59.POKOK_HA,h=blok tanam menengah,*,1111
+L3.PRD59.HAMPARAN_BLOK,h=blok tanam menengah,*,hamparan tanam dan pemeliharaan
+L3.PRD59.MORT_POHON,h=blok tanam menengah,*,0.002
+L3.PRD59.PENJARANGAN,h=blok tanam menengah,2027-01,0
+L3.PRD59.PENJARANGAN,h=blok tanam menengah,2027-02,0.01
+L3.PRD59.PENJARANGAN,h=blok tanam menengah,2027-03,0
+L3.PRD59.PORSI_BULAN_BLOK,h=blok tanam menengah,*,0.5
+L3.PRD59.PORSI_KAPITAL_BLOK,h=blok tanam menengah,*,1
+L3.PRD59.UMUR_DAUR,h=blok tanam menengah,*,2190
+L3.PRD59.RIAP_POHON,h=blok tanam menengah,*,0.0001
+L3.PRD59.PORSI_JUAL_JARANG,h=blok tanam menengah,*,0.6
+L3.PRD59.HARGA_JARANG,h=blok tanam menengah,*,250000
+L3.PRD59.DOSIS_TAHUN,h=blok tanam menengah|m=pupuk,*,0.1
+L3.PRD59.DOSIS_TAHUN,h=blok tanam menengah|m=herbisida dan pestisida,*,0.01
+L3.PRD59.HK_HA_TAHUN,h=blok tanam menengah,*,20
+L3.PRD59.HARGA_WAJAR,h=blok tanam menengah,*,400000
+L3.PRD59.BIAYA_JUAL_NW,h=blok tanam menengah,*,0.3
+L3.PRD59.PORSI_NW,h=blok tanam menengah,*,1
+L2.E4.BAURAN_HASIL,h=blok tanam menengah|p=kayu bulat hasil tebang,*,1
+L3.PRD59.LUAS_BLOK,h=blok tanam siap tebang,2027-01,1500
+L3.PRD59.LUAS_BLOK,h=blok tanam siap tebang,2027-02,1440
+L3.PRD59.LUAS_BLOK,h=blok tanam siap tebang,2027-03,1405
+L3.PRD59.POKOK_HA,h=blok tanam siap tebang,*,1111
+L3.PRD59.HAMPARAN_BLOK,h=blok tanam siap tebang,*,hamparan tebang
+L3.PRD59.MORT_POHON,h=blok tanam siap tebang,*,0.002
+L3.PRD59.PORSI_PANEN_BLOK,h=blok tanam siap tebang,2027-01,0.04
+L3.PRD59.PORSI_PANEN_BLOK,h=blok tanam siap tebang,2027-02,0.032
+L3.PRD59.PORSI_PANEN_BLOK,h=blok tanam siap tebang,2027-03,0.05
+L3.PRD59.PORSI_BULAN_BLOK,h=blok tanam siap tebang,*,0.5
+L3.PRD59.PORSI_KAPITAL_BLOK,h=blok tanam siap tebang,*,1
+L3.PRD59.UMUR_DAUR,h=blok tanam siap tebang,*,2190
+L3.PRD59.RIAP_POHON,h=blok tanam siap tebang,*,0.00007
+L3.PRD59.DOSIS_TAHUN,h=blok tanam siap tebang|m=herbisida dan pestisida,*,0.003
+L3.PRD59.HK_HA_TAHUN,h=blok tanam siap tebang,*,8
+L3.PRD59.HARGA_WAJAR,h=blok tanam siap tebang,*,420000
+L3.PRD59.BIAYA_JUAL_NW,h=blok tanam siap tebang,*,0.3
+L3.PRD59.PORSI_NW,h=blok tanam siap tebang,*,1
+L2.E4.BAURAN_HASIL,h=blok tanam siap tebang|p=kayu bulat hasil tebang,*,1
+L3.PRD59.SUSUT_TEBANG,p=kayu bulat hasil tebang,*,0.05
+L3.PRD59.LUAS_IZIN,,*,6000
+L3.PRD59.JAM_PER_HK,,*,7
+L3.PRD59.HARGA_PUPUK,,2027-01,6500
+L3.PRD59.HARGA_PUPUK,,2027-02,6500
+L3.PRD59.HARGA_PUPUK,,2027-03,6800
+L3.PRD59.HARGA_HERBISIDA,,*,85000
+L3.PRD59.DIO_BAHAN_KEBUN,m=pupuk,*,20
+L3.PRD59.DIO_BAHAN_KEBUN,m=herbisida dan pestisida,*,30
+L2.E4.SELISIH_PAKAI,m=pupuk,*,0.02
+L3.PRD59.JML_HAMPARAN,s=hamparan tanam dan pemeliharaan,*,10
+L3.PRD59.POHON_HAMPARAN,s=hamparan tanam dan pemeliharaan,*,350000
+L3.PRD59.PEKERJA_HAMPARAN,s=hamparan tanam dan pemeliharaan,*,22
+L3.PRD59.JAM_ORANG_HAMPARAN,s=hamparan tanam dan pemeliharaan,*,7
+L3.PRD59.TARIF_BORONG,s=hamparan tanam dan pemeliharaan,*,0.4
+L3.PRD59.JML_HAMPARAN,s=hamparan tebang,*,4
+L3.PRD59.POHON_HAMPARAN,s=hamparan tebang,*,380000
+L3.PRD59.PEKERJA_HAMPARAN,s=hamparan tebang,*,10
+L3.PRD59.JAM_ORANG_HAMPARAN,s=hamparan tebang,*,7
+L3.PRD59.TARIF_BORONG,s=hamparan tebang,*,14
+L2.E4.HARI_KOSONG,s=hamparan tebang,2027-01,0
+L2.E4.HARI_KOSONG,s=hamparan tebang,2027-02,2
+L2.E4.HARI_KOSONG,s=hamparan tebang,2027-03,0
+L2.E4.HC_HARIAN,,*,20
+L3.PRD59.LINDUNG_HUTAN,,*,120000000
+L3.PRD59.UKUR_PLOT,,*,25000000
+L3.PRD59.ASURANSI_TANAMAN,,*,30000000
+L3.PRD59.KAMP_LOGISTIK,,*,90000000
+L2.E4.POOL_LISTRIK_DASAR,,*,10000000
+L2.E4.POOL_PEML_KDG_DASAR,,*,80000000
+L2.E4.POOL_LISTRIK_TARIF,,*,0.05
+L2.E4.POOL_SANITASI_TARIF,,*,0.3
+L2.E4.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E4.POOL_VAR_PCT,g=pemeliharaan jalan dan alat kebun,*,0.3
+L2.E4.POOL_VAR_PCT,g=perlindungan hutan,*,0.2
+L3.PRD59.KAP_NORMAL_E4,,*,0.85
+L3.PRD59.PORSI_BERSAMA_E4,,*,0.85
+L3.PRD59.DIO_KAYU,p=kayu bulat hasil tebang,*,5
+L3.PRD59.SUSUT_KAYU,p=kayu bulat hasil tebang,*,0.01
+L3.PRD59.HARGA_LOG_LUAR,p=kayu bulat hasil tebang,2027-01,620000
+L3.PRD59.HARGA_LOG_LUAR,p=kayu bulat hasil tebang,2027-02,620000
+L3.PRD59.HARGA_LOG_LUAR,p=kayu bulat hasil tebang,2027-03,640000
+L3.PRD59.POTONGAN_MUTU_LOG,p=kayu bulat hasil tebang,*,0.02
+L3.PRD59.RETUR_LOG,p=kayu bulat hasil tebang,*,0.005
+L3.PRD59.KLAIM_ASURANSI_PCT,,*,0.6
+L3.PRD59.LINI_TAHAP,s=pembibitan,*,1
+L3.PRD59.SHIFT_TAHAP,s=pembibitan,*,1
+L3.PRD59.JAM_SHIFT_TAHAP,s=pembibitan,*,7
+L3.PRD59.HENTI_TAHAP,s=pembibitan,*,0.05
+L3.PRD59.KAP_JAM_TAHAP,s=pembibitan,*,2000
+L3.PRD59.ORANG_TAHAP,s=pembibitan,*,30
+L3.PRD59.LINI_TAHAP,s=pengolahan log menjadi chip,*,1
+L3.PRD59.SHIFT_TAHAP,s=pengolahan log menjadi chip,*,2
+L3.PRD59.JAM_SHIFT_TAHAP,s=pengolahan log menjadi chip,*,7.5
+L3.PRD59.HENTI_TAHAP,s=pengolahan log menjadi chip,*,0.1
+L3.PRD59.KAP_JAM_TAHAP,s=pengolahan log menjadi chip,*,20
+L3.PRD59.ORANG_TAHAP,s=pengolahan log menjadi chip,*,12
+L3.PRD59.JAM_MESIN_UNIT_L3,p=bibit siap tanam|s=pembibitan,*,0.0004
+L3.PRD59.JAM_MESIN_UNIT_L3,p=chip kayu|s=pengolahan log menjadi chip,*,0.07
+L3.PRD59.JAM_ORANG_UNIT_L3,p=bibit siap tanam|s=pembibitan,*,0.005
+L3.PRD59.JAM_ORANG_UNIT_L3,p=chip kayu|s=pengolahan log menjadi chip,*,0.6
+L2.E3.SHIFT_CADANGAN,s=pengolahan log menjadi chip,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=pengolahan log menjadi chip,*,45000000
+L2.E3.HC_HARIAN,,*,10
+L2.E3.TIDAK_LEWAT,p=bibit siap tanam|s=pengolahan log menjadi chip,*,YA
+L2.E3.TIDAK_LEWAT,p=chip kayu|s=pembibitan,*,YA
+L3.PRD59.REND_BIBIT,,*,0.85
+L3.PRD59.REND_CHIP,,*,0.88
+L3.PRD59.KOEF_KULIT,,*,0.08
+L3.PRD59.HARGA_KULIT,,*,150000
+L2.E3.BIAYA_IKUTAN_PCT,b=kulit kayu dan limbah,*,0.1
+L2.E3.DIO_IKUTAN,b=kulit kayu dan limbah,*,5
+L3.PRD59.RESEP_MEDIA,,*,1
+L3.PRD59.HARGA_MEDIA,,*,380
+L3.PRD59.RESEP_LOG,,*,2
+L3.PRD59.HARGA_ANGKUT,,*,80000
+L3.PRD59.RESEP_PENOLONG,,*,1
+L3.PRD59.HARGA_PENOLONG,,*,12000
+L2.E3.REFAKSI_PCT,m=kayu bulat kebun sendiri,*,0.02
+L2.E3.SELISIH_PAKAI,m=media tanam dan bahan bibit,*,0.02
+L2.E3.SELISIH_PAKAI,m=bahan penolong pabrik chip,*,0.01
+L3.PRD59.DIO_KAYU_PABRIK,m=media tanam dan bahan bibit,*,30
+L3.PRD59.DIO_KAYU_PABRIK,m=kayu bulat kebun sendiri,*,3
+L3.PRD59.DIO_KAYU_PABRIK,m=jasa angkut dan penimbunan kayu,*,0
+L3.PRD59.DIO_KAYU_PABRIK,m=bahan penolong pabrik chip,*,20
+L3.PRD59.LISTRIK_UNIT,,*,45
+L3.PRD59.HARGA_ENERGI_CHIP,,*,1600
+L3.PRD59.LISTRIK_PABRIK,,*,60000000
+L3.PRD59.PEML_ALAT_CHIP,,*,70000000
+L3.PRD59.IURAN_IZIN,,*,85000000
+L3.PRD59.KEAMANAN_PABRIK,,*,35000000
+L3.PRD59.MUTU_UKUR,,*,8000000
+L3.PRD59.ASURANSI_PABRIK,,*,12000000
+L2.E3.POOL_AIR_DASAR,,*,8000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,10000000
+L2.E3.POOL_LISTRIK_TARIF,,*,50000
+L2.E3.POOL_AIR_TARIF,,*,5000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,60000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan uji kadar air,*,0.3
+L2.E3.LUAS_PRODUK,p=bibit siap tanam,*,6000
+L2.E3.LUAS_PRODUK,p=chip kayu,*,12000
+L3.PRD59.KAP_NORMAL_E3,,*,0.85
+L3.PRD59.PORSI_BERSAMA_E3,,*,0.15
+L3.PRD59.DIO_PRODUK_E3,p=bibit siap tanam,*,30
+L3.PRD59.HARI_WIP_E3,p=bibit siap tanam,*,20
+L3.PRD59.AFKIR_BIBIT_NURSERY,p=bibit siap tanam,*,0.03
+L3.PRD59.DIO_PRODUK_E3,p=chip kayu,*,7
+L3.PRD59.HARI_WIP_E3,p=chip kayu,*,1
+L3.PRD59.VOL_CHIP,,2027-01,4200
+L3.PRD59.VOL_CHIP,,2027-02,2600
+L3.PRD59.VOL_CHIP,,2027-03,4600
+L3.PRD59.HARGA_CHIP,,2027-01,1550000
+L3.PRD59.HARGA_CHIP,,2027-02,1550000
+L3.PRD59.HARGA_CHIP,,2027-03,1600000
+L3.PRD59.POTONGAN_MUTU_CHIP,,*,0.015
+L3.PRD59.RETUR_CHIP,,*,0.003
+L3.PRD59.TARIF_PUNGUTAN,,*,12000
+L3.PRD59.HARI_BAYAR_PUNGUTAN,,*,30
+L3.PRD59.JALAN_CAPEX,,2027-01,300000000
+L3.PRD59.JALAN_CAPEX,,2027-02,150000000
+L3.PRD59.JALAN_CAPEX,,2027-03,400000000
+L3.PRD59.SISA_UMUR_JALAN,,2027-01,90
+L3.PRD59.SISA_UMUR_JALAN,,2027-02,89
+L3.PRD59.SISA_UMUR_JALAN,,2027-03,88
+L3.PRD59.PORSI_KANAL_KAYU,p=kayu bulat hasil tebang|c=pabrik chip sendiri,2027-01,0.8201524013640684580346895772636094
+L3.PRD59.PORSI_KANAL_KAYU,p=kayu bulat hasil tebang|c=pembeli log pihak ketiga,2027-01,0.1798475986359315419653104227363906
+L3.PRD59.PORSI_KANAL_KAYU,p=kayu bulat hasil tebang|c=pabrik chip sendiri,2027-02,0.9228518020675931952869219292328442
+L3.PRD59.PORSI_KANAL_KAYU,p=kayu bulat hasil tebang|c=pembeli log pihak ketiga,2027-02,0.0771481979324068047130780707671558
+L3.PRD59.PORSI_KANAL_KAYU,p=kayu bulat hasil tebang|c=pabrik chip sendiri,2027-03,0.8663161974347274632204398972081232
+L3.PRD59.PORSI_KANAL_KAYU,p=kayu bulat hasil tebang|c=pembeli log pihak ketiga,2027-03,0.1336838025652725367795601027918768

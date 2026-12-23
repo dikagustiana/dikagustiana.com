@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E2.INPUT_STASIUN,"p,s",unit,Unit masuk stasiun
+L2.E2.OUTPUT_STASIUN,"p,s",unit,Unit keluar stasiun
+L2.E2.VOL_PROD,p,unit,Produksi barang bagus
+L2.E2.UNIT_HAPUS,p,unit,Unit barang jadi dihapus
+L2.E2.STOK_JADI_UNIT,p,unit,Stok barang jadi akhir
+L2.E2.JAM_MESIN,s,jam,Jam mesin dibutuhkan
+L2.E2.JAM_MESIN_P,p,jam,Jam mesin per produk
+L2.E2.JAM_ORANG_P,p,jam,Jam orang per produk
+L2.E2.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E2.SHIFT_AKTIF,s,shift,Shift tambahan yang dibuka
+L2.E2.BIAYA_SHIFT,s,Rp,Biaya shift tambahan
+L2.E2.SHIFT_PRODUK,p,Rp,Biaya shift tambahan per produk
+L2.E2.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E2.PPN_HT_SELISIH,"p,c",Rp,Selisih dasar PPN hasil tembakau terhadap dasar tagihan
+L2.E2.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E2.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E2.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E2.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E2.UPAH_VAR_PRODUK,p,Rp,Upah variabel per produk
+L2.E2.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E2.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E2.POOL_NILAI,g,Rp,Nilai pool
+L2.E2.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E2.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E2.SALDO_WIP,p,Rp,Saldo barang dalam proses
+L2.E2.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E2.HPP,p,Rp,Beban pokok penjualan per produk
+L2.E2.SALDO_JADI,p,Rp,Saldo barang jadi
+L2.E2.PITA_TEBUS_UNIT,p,unit,Pita ditebus
+L2.E2.PITA_SALDO,p,Rp,Saldo persediaan pita cukai
+L2.E2.RATA_JADI_PUNGUT,p,Rp/unit,Pungutan melekat rata-rata per unit barang jadi
+L2.E2.BEBAN_CUKAI_JUAL,p,Rp,Cukai dan pajak rokok melekat pada barang terjual
+L2.E2.BEBAN_CUKAI_KELUAR,p,Rp,Cukai dan pajak rokok dilunasi saat barang keluar pabrik
+L2.E2.BEBAN_CUKAI_HAPUS,p,Rp,Cukai melekat pada barang afkir dikurangi pengembalian
+L2.E2.CUKAI_JADI_SALDO,p,Rp,Cukai dan pajak rokok melekat di persediaan barang jadi
+L2.E2.UTANG_CUKAI,p,Rp,Saldo utang cukai berjangka
+L2.E2.UTANG_PAJAK_ROKOK,p,Rp,Saldo utang pajak rokok berjangka
+L2.E2.BEBAN_JAMINAN_CUKAI,-,Rp,Biaya jaminan atas penundaan cukai
+L2.E2.BEBAN_NRV,p,Rp,Beban penurunan nilai persediaan barang jadi
+L3.PRD66.TARIF_BORONG_LINTING,-,Rp/unit,Tarif borongan stasiun linting terbobot produk

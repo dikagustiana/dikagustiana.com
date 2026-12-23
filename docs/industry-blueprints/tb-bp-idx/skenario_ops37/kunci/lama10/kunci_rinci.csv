@@ -1,0 +1,631 @@
+id,indeks,periode,nilai
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=kontrak dedicated,2027-01,1600000.000000
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=order spot,2027-01,1520000.000000
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=muatan balik,2027-01,875000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=kontrak dedicated,2027-01,9500000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=order spot,2027-01,8840000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=muatan balik,2027-01,4900000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=kontrak dedicated,2027-01,2200000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=order spot,2027-01,2310000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=muatan balik,2027-01,1260000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=kontrak dedicated,2027-01,5500000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=order spot,2027-01,6000000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=muatan balik,2027-01,0.000000
+L2.E6.UNIT_AKHIR,v=truk engkel,2027-01,30.000000
+L2.E6.UNIT_AKHIR,v=truk tronton,2027-01,44.000000
+L2.E6.UNIT_AKHIR,v=trailer kontainer,2027-01,20.000000
+L2.E6.UNIT_AKHIR,v=truk tangki,2027-01,10.000000
+L2.E6.UNIT_HARI_SIAP,v=truk engkel,2027-01,810.000000
+L2.E6.UNIT_HARI_SIAP,v=truk tronton,2027-01,1080.000000
+L2.E6.UNIT_HARI_SIAP,v=trailer kontainer,2027-01,560.000000
+L2.E6.UNIT_HARI_SIAP,v=truk tangki,2027-01,280.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=kontrak dedicated,2027-01,700.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=order spot,2027-01,270.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=muatan balik,2027-01,100.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=kontrak dedicated,2027-01,300.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=order spot,2027-01,120.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=muatan balik,2027-01,60.000000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=kontrak dedicated,2027-01,350.000000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=order spot,2027-01,102.000000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=muatan balik,2027-01,40.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=kontrak dedicated,2027-01,170.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=order spot,2027-01,20.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=kontrak dedicated,2027-01,1120000000.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=order spot,2027-01,456000000.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=muatan balik,2027-01,87500000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=kontrak dedicated,2027-01,2850000000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=order spot,2027-01,1326000000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=muatan balik,2027-01,294000000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=kontrak dedicated,2027-01,770000000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=order spot,2027-01,277200000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=muatan balik,2027-01,50400000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=kontrak dedicated,2027-01,935000000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=order spot,2027-01,120000000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=kontrak dedicated,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=order spot,2027-01,12000000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=kontrak dedicated,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=order spot,2027-01,52500000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=kontrak dedicated,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=order spot,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=kontrak dedicated,2027-01,25500000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=order spot,2027-01,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=kontrak dedicated,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=order spot,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=kontrak dedicated,2027-01,30000000.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=order spot,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=kontrak dedicated,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=order spot,2027-01,18000000.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=kontrak dedicated,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=order spot,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=muatan balik,2027-01,0.000000
+L2.E6.DISKON,v=truk engkel|c=kontrak dedicated,2027-01,0.000000
+L2.E6.DISKON,v=truk engkel|c=order spot,2027-01,0.000000
+L2.E6.DISKON,v=truk engkel|c=muatan balik,2027-01,0.000000
+L2.E6.DISKON,v=truk tronton|c=kontrak dedicated,2027-01,85500000.000000
+L2.E6.DISKON,v=truk tronton|c=order spot,2027-01,0.000000
+L2.E6.DISKON,v=truk tronton|c=muatan balik,2027-01,0.000000
+L2.E6.DISKON,v=trailer kontainer|c=kontrak dedicated,2027-01,15400000.000000
+L2.E6.DISKON,v=trailer kontainer|c=order spot,2027-01,0.000000
+L2.E6.DISKON,v=trailer kontainer|c=muatan balik,2027-01,0.000000
+L2.E6.DISKON,v=truk tangki|c=kontrak dedicated,2027-01,0.000000
+L2.E6.DISKON,v=truk tangki|c=order spot,2027-01,0.000000
+L2.E6.DISKON,v=truk tangki|c=muatan balik,2027-01,0.000000
+L2.E6.KLAIM,v=truk engkel|c=kontrak dedicated,2027-01,0.000000
+L2.E6.KLAIM,v=truk engkel|c=order spot,2027-01,0.000000
+L2.E6.KLAIM,v=truk engkel|c=muatan balik,2027-01,0.000000
+L2.E6.KLAIM,v=truk tronton|c=kontrak dedicated,2027-01,0.000000
+L2.E6.KLAIM,v=truk tronton|c=order spot,2027-01,3978000.000000
+L2.E6.KLAIM,v=truk tronton|c=muatan balik,2027-01,882000.000000
+L2.E6.KLAIM,v=trailer kontainer|c=kontrak dedicated,2027-01,0.000000
+L2.E6.KLAIM,v=trailer kontainer|c=order spot,2027-01,0.000000
+L2.E6.KLAIM,v=trailer kontainer|c=muatan balik,2027-01,0.000000
+L2.E6.KLAIM,v=truk tangki|c=kontrak dedicated,2027-01,5610000.000000
+L2.E6.KLAIM,v=truk tangki|c=order spot,2027-01,960000.000000
+L2.E6.KLAIM,v=truk tangki|c=muatan balik,2027-01,0.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=kontrak dedicated,2027-01,1120000000.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=order spot,2027-01,468000000.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=muatan balik,2027-01,87500000.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=kontrak dedicated,2027-01,2794500000.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=order spot,2027-01,1374522000.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=muatan balik,2027-01,293118000.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=kontrak dedicated,2027-01,754600000.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=order spot,2027-01,295200000.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=muatan balik,2027-01,50400000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=kontrak dedicated,2027-01,954890000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=order spot,2027-01,119040000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=muatan balik,2027-01,0.000000
+L3.OPS37.LF,v=truk engkel|c=kontrak dedicated,2027-01,0.900000
+L3.OPS37.LF,v=truk engkel|c=order spot,2027-01,0.800000
+L3.OPS37.LF,v=truk engkel|c=muatan balik,2027-01,0.700000
+L3.OPS37.LF,v=truk tronton|c=kontrak dedicated,2027-01,0.900000
+L3.OPS37.LF,v=truk tronton|c=order spot,2027-01,0.848300
+L3.OPS37.LF,v=truk tronton|c=muatan balik,2027-01,0.698600
+L3.OPS37.LF,v=trailer kontainer|c=kontrak dedicated,2027-01,0.880000
+L3.OPS37.LF,v=trailer kontainer|c=order spot,2027-01,0.840000
+L3.OPS37.LF,v=trailer kontainer|c=muatan balik,2027-01,0.720000
+L3.OPS37.LF,v=truk tangki|c=kontrak dedicated,2027-01,0.965844
+L3.OPS37.LF,v=truk tangki|c=order spot,2027-01,0.933750
+L3.OPS37.LF,v=truk tangki|c=muatan balik,2027-01,0.000000
+L2.E6.JARAK_TOTAL,v=truk engkel,2027-01,119304.347826
+L2.E6.JARAK_TOTAL,v=truk tronton,2027-01,285000.000000
+L2.E6.JARAK_TOTAL,v=trailer kontainer,2027-01,39490.909091
+L2.E6.JARAK_TOTAL,v=truk tangki,2027-01,59000.000000
+L2.E6.PAKAI,v=truk engkel|m=solar,2027-01,14746.017391
+L2.E6.PAKAI,v=truk engkel|m=ban,2027-01,11.930435
+L2.E6.PAKAI,v=truk engkel|m=pelumas,2027-01,243.380870
+L2.E6.PAKAI,v=truk tronton|m=solar,2027-01,88065.000000
+L2.E6.PAKAI,v=truk tronton|m=ban,2027-01,40.714286
+L2.E6.PAKAI,v=truk tronton|m=pelumas,2027-01,1162.800000
+L2.E6.PAKAI,v=trailer kontainer|m=solar,2027-01,15456.741818
+L2.E6.PAKAI,v=trailer kontainer|m=ban,2027-01,10.860000
+L2.E6.PAKAI,v=trailer kontainer|m=pelumas,2027-01,201.403636
+L2.E6.PAKAI,v=truk tangki|m=solar,2027-01,17015.600000
+L2.E6.PAKAI,v=truk tangki|m=ban,2027-01,8.428571
+L2.E6.PAKAI,v=truk tangki|m=pelumas,2027-01,240.720000
+L2.E6.BELI_UNIT,m=solar,2027-01,127194.257437
+L2.E6.BELI_UNIT,m=ban,2027-01,64.629445
+L2.E6.BELI_UNIT,m=pelumas,2027-01,2152.396369
+L2.E6.HARGA_RATA,m=solar,2027-01,12500.000000
+L2.E6.HARGA_RATA,m=ban,2027-01,3200000.000000
+L2.E6.HARGA_RATA,m=pelumas,2027-01,55000.000000
+L2.E6.SALDO_BAHAN,m=solar,2027-01,123886227.846487
+L2.E6.SALDO_BAHAN,m=ban,2027-01,168627689.841715
+L2.E6.SALDO_BAHAN,m=pelumas,2027-01,49725052.454418
+L2.E6.BEBAN_BBM,v=truk engkel,2027-01,184325217.391304
+L2.E6.BEBAN_BBM,v=truk tronton,2027-01,1100812500.000000
+L2.E6.BEBAN_BBM,v=trailer kontainer,2027-01,193209272.727273
+L2.E6.BEBAN_BBM,v=truk tangki,2027-01,212695000.000000
+L2.E6.BEBAN_BAHAN_AWAT,v=truk engkel,2027-01,51563339.130435
+L2.E6.BEBAN_BAHAN_AWAT,v=truk tronton,2027-01,194239714.285714
+L2.E6.BEBAN_BAHAN_AWAT,v=trailer kontainer,2027-01,45829200.000000
+L2.E6.BEBAN_BAHAN_AWAT,v=truk tangki,2027-01,40211028.571429
+L2.E6.BEBAN_UJ,v=truk engkel,2027-01,164254400.000000
+L2.E6.BEBAN_UJ,v=truk tronton,2027-01,578304000.000000
+L2.E6.BEBAN_UJ,v=trailer kontainer,2027-01,111162880.000000
+L2.E6.BEBAN_UJ,v=truk tangki,2027-01,98392000.000000
+L2.E6.BEBAN_RUTE,v=truk engkel,2027-01,0.000000
+L2.E6.BEBAN_RUTE,v=truk tronton,2027-01,0.000000
+L2.E6.BEBAN_RUTE,v=trailer kontainer,2027-01,41987280.000000
+L2.E6.BEBAN_RUTE,v=truk tangki,2027-01,0.000000
+L2.E6.BEBAN_TANGANI,v=truk engkel,2027-01,16264800.000000
+L2.E6.BEBAN_TANGANI,v=truk tronton,2027-01,24577920.000000
+L2.E6.BEBAN_TANGANI,v=trailer kontainer,2027-01,0.000000
+L2.E6.BEBAN_TANGANI,v=truk tangki,2027-01,0.000000
+L2.E6.KASBON_SALDO,,2027-01,122853326.451613
+L2.E6.SEWA_VENDOR,v=truk engkel,2027-01,39000000.000000
+L2.E6.SEWA_VENDOR,v=truk tronton,2027-01,228000000.000000
+L2.E6.SEWA_VENDOR,v=trailer kontainer,2027-01,36000000.000000
+L2.E6.SEWA_VENDOR,v=truk tangki,2027-01,0.000000
+L2.E6.BEBAN_SERVIS,v=truk engkel,2027-01,29945391.304348
+L2.E6.BEBAN_SERVIS,v=truk tronton,2027-01,114456000.000000
+L2.E6.BEBAN_SERVIS,v=trailer kontainer,2027-01,18502807.272727
+L2.E6.BEBAN_SERVIS,v=truk tangki,2027-01,37148000.000000
+L2.E6.KLAIM_PULIH,v=truk engkel,2027-01,0.000000
+L2.E6.KLAIM_PULIH,v=truk tronton,2027-01,21000000.000000
+L2.E6.KLAIM_PULIH,v=trailer kontainer,2027-01,0.000000
+L2.E6.KLAIM_PULIH,v=truk tangki,2027-01,0.000000
+L2.E6.PIUTANG_KLAIM,,2027-01,30483870.967742
+L2.E6.LABA_LEPAS,v=truk engkel,2027-01,0.000000
+L2.E6.LABA_LEPAS,v=truk tronton,2027-01,0.000000
+L2.E6.LABA_LEPAS,v=trailer kontainer,2027-01,0.000000
+L2.E6.LABA_LEPAS,v=truk tangki,2027-01,0.000000
+L2.E6.PENY_UNIT,v=truk engkel,2027-01,37500000.000000
+L2.E6.PENY_UNIT,v=truk tronton,2027-01,31666666.666667
+L2.E6.PENY_UNIT,v=trailer kontainer,2027-01,0.000000
+L2.E6.PENY_UNIT,v=truk tangki,2027-01,0.000000
+L2.E6.ASET_UNIT_SALDO,v=truk engkel,2027-01,1462500000.000000
+L2.E6.ASET_UNIT_SALDO,v=truk tronton,2027-01,3768333333.333333
+L2.E6.ASET_UNIT_SALDO,v=trailer kontainer,2027-01,0.000000
+L2.E6.ASET_UNIT_SALDO,v=truk tangki,2027-01,0.000000
+L2.E6.UPAH_VARIABEL,,2027-01,469320600.000000
+L2.E6.UPAH_ARMADA,v=truk engkel,2027-01,311440990.909091
+L2.E6.UPAH_ARMADA,v=truk tronton,2027-01,830509309.090909
+L2.E6.UPAH_ARMADA,v=trailer kontainer,2027-01,249152792.727273
+L2.E6.UPAH_ARMADA,v=truk tangki,2027-01,207627327.272727
+L2.E6.POOL_ASURANSI,,2027-01,87013333.333333
+L2.E6.POOL_BENGKEL_GERAK,,2027-01,16445520.000000
+L2.E6.POOL_UTILITAS_GERAK,,2027-01,6852300.000000
+L2.E6.UTIL_ARMADA,,2027-01,0.880159
+L2.E6.FAKTOR_SERAP,,2027-01,1.000000
+L2.E6.IDLE,,2027-01,0.000000
+L2.E6.OVH_ARMADA,v=truk engkel,2027-01,260338290.399339
+L2.E6.OVH_ARMADA,v=truk tronton,2027-01,399415556.229739
+L2.E6.OVH_ARMADA,v=trailer kontainer,2027-01,185410445.459508
+L2.E6.OVH_ARMADA,v=truk tangki,2027-01,103552181.244747
+L2.E6.HPP,v=truk engkel,2027-01,1094632429.134517
+L2.E6.HPP,v=truk tronton,2027-01,3536981666.273029
+L2.E6.HPP,v=trailer kontainer,2027-01,881254678.186781
+L2.E6.HPP,v=truk tangki,2027-01,699625537.088903
+L3.OPS37.MT_KM,v=truk engkel,2027-01,1881.863246
+L3.OPS37.MT_KM,v=truk tronton,2027-01,1589.358010
+L3.OPS37.MT_KM,v=trailer kontainer,2027-01,4086.667611
+L3.OPS37.MT_KM,v=truk tangki,2027-01,1874.135469
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=kontrak dedicated,2027-02,1600000.000000
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=order spot,2027-02,1520000.000000
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=muatan balik,2027-02,875000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=kontrak dedicated,2027-02,9500000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=order spot,2027-02,8840000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=muatan balik,2027-02,4900000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=kontrak dedicated,2027-02,2200000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=order spot,2027-02,2310000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=muatan balik,2027-02,1260000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=kontrak dedicated,2027-02,5500000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=order spot,2027-02,6000000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=muatan balik,2027-02,0.000000
+L2.E6.UNIT_AKHIR,v=truk engkel,2027-02,28.000000
+L2.E6.UNIT_AKHIR,v=truk tronton,2027-02,44.000000
+L2.E6.UNIT_AKHIR,v=trailer kontainer,2027-02,20.000000
+L2.E6.UNIT_AKHIR,v=truk tangki,2027-02,10.000000
+L2.E6.UNIT_HARI_SIAP,v=truk engkel,2027-02,750.000000
+L2.E6.UNIT_HARI_SIAP,v=truk tronton,2027-02,1056.000000
+L2.E6.UNIT_HARI_SIAP,v=trailer kontainer,2027-02,520.000000
+L2.E6.UNIT_HARI_SIAP,v=truk tangki,2027-02,260.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=kontrak dedicated,2027-02,640.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=order spot,2027-02,153.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=muatan balik,2027-02,50.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=kontrak dedicated,2027-02,270.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=order spot,2027-02,64.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=muatan balik,2027-02,25.000000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=kontrak dedicated,2027-02,300.000000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=order spot,2027-02,51.000000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=muatan balik,2027-02,15.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=kontrak dedicated,2027-02,150.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=order spot,2027-02,10.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=kontrak dedicated,2027-02,1024000000.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=order spot,2027-02,258400000.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=muatan balik,2027-02,43750000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=kontrak dedicated,2027-02,2565000000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=order spot,2027-02,707200000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=muatan balik,2027-02,122500000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=kontrak dedicated,2027-02,660000000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=order spot,2027-02,138600000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=muatan balik,2027-02,18900000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=kontrak dedicated,2027-02,825000000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=order spot,2027-02,60000000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=kontrak dedicated,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=order spot,2027-02,6800000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=kontrak dedicated,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=order spot,2027-02,28000000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=kontrak dedicated,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=order spot,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=kontrak dedicated,2027-02,22500000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=order spot,2027-02,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=kontrak dedicated,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=order spot,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=kontrak dedicated,2027-02,27000000.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=order spot,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=kontrak dedicated,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=order spot,2027-02,9000000.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=kontrak dedicated,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=order spot,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=muatan balik,2027-02,0.000000
+L2.E6.DISKON,v=truk engkel|c=kontrak dedicated,2027-02,0.000000
+L2.E6.DISKON,v=truk engkel|c=order spot,2027-02,0.000000
+L2.E6.DISKON,v=truk engkel|c=muatan balik,2027-02,0.000000
+L2.E6.DISKON,v=truk tronton|c=kontrak dedicated,2027-02,76950000.000000
+L2.E6.DISKON,v=truk tronton|c=order spot,2027-02,0.000000
+L2.E6.DISKON,v=truk tronton|c=muatan balik,2027-02,0.000000
+L2.E6.DISKON,v=trailer kontainer|c=kontrak dedicated,2027-02,13200000.000000
+L2.E6.DISKON,v=trailer kontainer|c=order spot,2027-02,0.000000
+L2.E6.DISKON,v=trailer kontainer|c=muatan balik,2027-02,0.000000
+L2.E6.DISKON,v=truk tangki|c=kontrak dedicated,2027-02,0.000000
+L2.E6.DISKON,v=truk tangki|c=order spot,2027-02,0.000000
+L2.E6.DISKON,v=truk tangki|c=muatan balik,2027-02,0.000000
+L2.E6.KLAIM,v=truk engkel|c=kontrak dedicated,2027-02,0.000000
+L2.E6.KLAIM,v=truk engkel|c=order spot,2027-02,0.000000
+L2.E6.KLAIM,v=truk engkel|c=muatan balik,2027-02,0.000000
+L2.E6.KLAIM,v=truk tronton|c=kontrak dedicated,2027-02,0.000000
+L2.E6.KLAIM,v=truk tronton|c=order spot,2027-02,2121600.000000
+L2.E6.KLAIM,v=truk tronton|c=muatan balik,2027-02,367500.000000
+L2.E6.KLAIM,v=trailer kontainer|c=kontrak dedicated,2027-02,0.000000
+L2.E6.KLAIM,v=trailer kontainer|c=order spot,2027-02,0.000000
+L2.E6.KLAIM,v=trailer kontainer|c=muatan balik,2027-02,0.000000
+L2.E6.KLAIM,v=truk tangki|c=kontrak dedicated,2027-02,4950000.000000
+L2.E6.KLAIM,v=truk tangki|c=order spot,2027-02,480000.000000
+L2.E6.KLAIM,v=truk tangki|c=muatan balik,2027-02,0.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=kontrak dedicated,2027-02,1024000000.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=order spot,2027-02,265200000.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=muatan balik,2027-02,43750000.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=kontrak dedicated,2027-02,2515050000.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=order spot,2027-02,733078400.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=muatan balik,2027-02,122132500.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=kontrak dedicated,2027-02,646800000.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=order spot,2027-02,147600000.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=muatan balik,2027-02,18900000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=kontrak dedicated,2027-02,842550000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=order spot,2027-02,59520000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=muatan balik,2027-02,0.000000
+L3.OPS37.LF,v=truk engkel|c=kontrak dedicated,2027-02,0.900000
+L3.OPS37.LF,v=truk engkel|c=order spot,2027-02,0.800000
+L3.OPS37.LF,v=truk engkel|c=muatan balik,2027-02,0.700000
+L3.OPS37.LF,v=truk tronton|c=kontrak dedicated,2027-02,0.900000
+L3.OPS37.LF,v=truk tronton|c=order spot,2027-02,0.848300
+L3.OPS37.LF,v=truk tronton|c=muatan balik,2027-02,0.698600
+L3.OPS37.LF,v=trailer kontainer|c=kontrak dedicated,2027-02,0.880000
+L3.OPS37.LF,v=trailer kontainer|c=order spot,2027-02,0.840000
+L3.OPS37.LF,v=trailer kontainer|c=muatan balik,2027-02,0.720000
+L3.OPS37.LF,v=truk tangki|c=kontrak dedicated,2027-02,0.965844
+L3.OPS37.LF,v=truk tangki|c=order spot,2027-02,0.933750
+L3.OPS37.LF,v=truk tangki|c=muatan balik,2027-02,0.000000
+L2.E6.JARAK_TOTAL,v=truk engkel,2027-02,92417.391304
+L2.E6.JARAK_TOTAL,v=truk tronton,2027-02,212666.666667
+L2.E6.JARAK_TOTAL,v=trailer kontainer,2027-02,28472.727273
+L2.E6.JARAK_TOTAL,v=truk tangki,2027-02,49000.000000
+L2.E6.PAKAI,v=truk engkel|m=solar,2027-02,11422.789565
+L2.E6.PAKAI,v=truk engkel|m=ban,2027-02,9.241739
+L2.E6.PAKAI,v=truk engkel|m=pelumas,2027-02,188.531478
+L2.E6.PAKAI,v=truk tronton|m=solar,2027-02,65714.000000
+L2.E6.PAKAI,v=truk tronton|m=ban,2027-02,30.380952
+L2.E6.PAKAI,v=truk tronton|m=pelumas,2027-02,867.680000
+L2.E6.PAKAI,v=trailer kontainer|m=solar,2027-02,11144.225455
+L2.E6.PAKAI,v=trailer kontainer|m=ban,2027-02,7.830000
+L2.E6.PAKAI,v=trailer kontainer|m=pelumas,2027-02,145.210909
+L2.E6.PAKAI,v=truk tangki|m=solar,2027-02,14131.600000
+L2.E6.PAKAI,v=truk tangki|m=ban,2027-02,7.000000
+L2.E6.PAKAI,v=truk tangki|m=pelumas,2027-02,199.920000
+L2.E6.BELI_UNIT,m=solar,2027-02,108259.092405
+L2.E6.BELI_UNIT,m=ban,2027-02,85.186230
+L2.E6.BELI_UNIT,m=pelumas,2027-02,1931.377244
+L2.E6.HARGA_RATA,m=solar,2027-02,12500.000000
+L2.E6.HARGA_RATA,m=ban,2027-02,3200000.000000
+L2.E6.HARGA_RATA,m=pelumas,2027-02,55000.000000
+L2.E6.SALDO_BAHAN,m=solar,2027-02,196967195.158103
+L2.E6.SALDO_BAHAN,m=ban,2027-02,266975013.309672
+L2.E6.SALDO_BAHAN,m=pelumas,2027-02,78876969.565217
+L2.E6.BEBAN_BBM,v=truk engkel,2027-02,142784869.565217
+L2.E6.BEBAN_BBM,v=truk tronton,2027-02,821425000.000000
+L2.E6.BEBAN_BBM,v=trailer kontainer,2027-02,139302818.181818
+L2.E6.BEBAN_BBM,v=truk tangki,2027-02,176645000.000000
+L2.E6.BEBAN_BAHAN_AWAT,v=truk engkel,2027-02,39942796.521739
+L2.E6.BEBAN_BAHAN_AWAT,v=truk tronton,2027-02,144941447.619048
+L2.E6.BEBAN_BAHAN_AWAT,v=trailer kontainer,2027-02,33042600.000000
+L2.E6.BEBAN_BAHAN_AWAT,v=truk tangki,2027-02,33395600.000000
+L2.E6.BEBAN_UJ,v=truk engkel,2027-02,129828484.960000
+L2.E6.BEBAN_UJ,v=truk tronton,2027-02,437239389.600000
+L2.E6.BEBAN_UJ,v=trailer kontainer,2027-02,82781567.040000
+L2.E6.BEBAN_UJ,v=truk tangki,2027-02,82316956.000000
+L2.E6.BEBAN_RUTE,v=truk engkel,2027-02,0.000000
+L2.E6.BEBAN_RUTE,v=truk tronton,2027-02,0.000000
+L2.E6.BEBAN_RUTE,v=trailer kontainer,2027-02,31421846.640000
+L2.E6.BEBAN_RUTE,v=truk tangki,2027-02,0.000000
+L2.E6.BEBAN_TANGANI,v=truk engkel,2027-02,9272020.320000
+L2.E6.BEBAN_TANGANI,v=truk tronton,2027-02,13186873.344000
+L2.E6.BEBAN_TANGANI,v=trailer kontainer,2027-02,0.000000
+L2.E6.BEBAN_TANGANI,v=truk tangki,2027-02,0.000000
+L2.E6.KASBON_SALDO,,2027-02,104595199.657143
+L2.E6.SEWA_VENDOR,v=truk engkel,2027-02,22100000.000000
+L2.E6.SEWA_VENDOR,v=truk tronton,2027-02,121600000.000000
+L2.E6.SEWA_VENDOR,v=trailer kontainer,2027-02,18000000.000000
+L2.E6.SEWA_VENDOR,v=truk tangki,2027-02,0.000000
+L2.E6.BEBAN_SERVIS,v=truk engkel,2027-02,23335945.808696
+L2.E6.BEBAN_SERVIS,v=truk tronton,2027-02,85919374.933333
+L2.E6.BEBAN_SERVIS,v=trailer kontainer,2027-02,13420464.349091
+L2.E6.BEBAN_SERVIS,v=truk tangki,2027-02,32320768.000000
+L2.E6.KLAIM_PULIH,v=truk engkel,2027-02,2400000.000000
+L2.E6.KLAIM_PULIH,v=truk tronton,2027-02,0.000000
+L2.E6.KLAIM_PULIH,v=trailer kontainer,2027-02,0.000000
+L2.E6.KLAIM_PULIH,v=truk tangki,2027-02,0.000000
+L2.E6.PIUTANG_KLAIM,,2027-02,3857142.857143
+L2.E6.LABA_LEPAS,v=truk engkel,2027-02,32500000.000000
+L2.E6.LABA_LEPAS,v=truk tronton,2027-02,0.000000
+L2.E6.LABA_LEPAS,v=trailer kontainer,2027-02,0.000000
+L2.E6.LABA_LEPAS,v=truk tangki,2027-02,0.000000
+L2.E6.PENY_UNIT,v=truk engkel,2027-02,25000000.000000
+L2.E6.PENY_UNIT,v=truk tronton,2027-02,31666666.666667
+L2.E6.PENY_UNIT,v=trailer kontainer,2027-02,0.000000
+L2.E6.PENY_UNIT,v=truk tangki,2027-02,0.000000
+L2.E6.ASET_UNIT_SALDO,v=truk engkel,2027-02,950000000.000000
+L2.E6.ASET_UNIT_SALDO,v=truk tronton,2027-02,3736666666.666667
+L2.E6.ASET_UNIT_SALDO,v=trailer kontainer,2027-02,0.000000
+L2.E6.ASET_UNIT_SALDO,v=truk tangki,2027-02,0.000000
+L2.E6.UPAH_VARIABEL,,2027-02,359387700.000000
+L2.E6.UPAH_ARMADA,v=truk engkel,2027-02,275703244.444444
+L2.E6.UPAH_ARMADA,v=truk tronton,2027-02,808729517.037037
+L2.E6.UPAH_ARMADA,v=trailer kontainer,2027-02,220562595.555556
+L2.E6.UPAH_ARMADA,v=truk tangki,2027-02,183802162.962963
+L2.E6.POOL_ASURANSI,,2027-02,91575509.333333
+L2.E6.POOL_BENGKEL_GERAK,,2027-02,15671532.384000
+L2.E6.POOL_UTILITAS_GERAK,,2027-02,6529805.160000
+L2.E6.UTIL_ARMADA,,2027-02,0.713844
+L2.E6.FAKTOR_SERAP,,2027-02,0.870541
+L2.E6.IDLE,,2027-02,118878473.341538
+L2.E6.OVH_ARMADA,v=truk engkel,2027-02,230817719.774174
+L2.E6.OVH_ARMADA,v=truk tronton,2027-02,372154906.254925
+L2.E6.OVH_ARMADA,v=trailer kontainer,2027-02,164678514.790151
+L2.E6.OVH_ARMADA,v=truk tangki,2027-02,91629048.888523
+L2.E6.HPP,v=truk engkel,2027-02,906785081.394270
+L2.E6.HPP,v=truk tronton,2027-02,2836863175.455009
+L2.E6.HPP,v=trailer kontainer,2027-02,703210406.556616
+L2.E6.HPP,v=truk tangki,2027-02,600109535.851486
+L3.OPS37.MT_KM,v=truk engkel,2027-02,2080.162279
+L3.OPS37.MT_KM,v=truk tronton,2027-02,1781.161119
+L3.OPS37.MT_KM,v=trailer kontainer,2027-02,4745.190622
+L3.OPS37.MT_KM,v=truk tangki,2027-02,1944.543324
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=kontrak dedicated,2027-03,1600000.000000
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=order spot,2027-03,1520000.000000
+L3.OPS37.HARGA_TRIP,v=truk engkel|c=muatan balik,2027-03,875000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=kontrak dedicated,2027-03,9500000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=order spot,2027-03,8840000.000000
+L3.OPS37.HARGA_TRIP,v=truk tronton|c=muatan balik,2027-03,4900000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=kontrak dedicated,2027-03,2200000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=order spot,2027-03,2310000.000000
+L3.OPS37.HARGA_TRIP,v=trailer kontainer|c=muatan balik,2027-03,1260000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=kontrak dedicated,2027-03,5500000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=order spot,2027-03,6000000.000000
+L3.OPS37.HARGA_TRIP,v=truk tangki|c=muatan balik,2027-03,0.000000
+L2.E6.UNIT_AKHIR,v=truk engkel,2027-03,28.000000
+L2.E6.UNIT_AKHIR,v=truk tronton,2027-03,44.000000
+L2.E6.UNIT_AKHIR,v=trailer kontainer,2027-03,20.000000
+L2.E6.UNIT_AKHIR,v=truk tangki,2027-03,12.000000
+L2.E6.UNIT_HARI_SIAP,v=truk engkel,2027-03,756.000000
+L2.E6.UNIT_HARI_SIAP,v=truk tronton,2027-03,1188.000000
+L2.E6.UNIT_HARI_SIAP,v=trailer kontainer,2027-03,540.000000
+L2.E6.UNIT_HARI_SIAP,v=truk tangki,2027-03,280.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=kontrak dedicated,2027-03,720.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=order spot,2027-03,288.000000
+L2.E6.VOL_SENDIRI,v=truk engkel|c=muatan balik,2027-03,110.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=kontrak dedicated,2027-03,320.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=order spot,2027-03,136.000000
+L2.E6.VOL_SENDIRI,v=truk tronton|c=muatan balik,2027-03,70.000000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=kontrak dedicated,2027-03,360.000000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=order spot,2027-03,110.500000
+L2.E6.VOL_SENDIRI,v=trailer kontainer|c=muatan balik,2027-03,45.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=kontrak dedicated,2027-03,185.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=order spot,2027-03,25.000000
+L2.E6.VOL_SENDIRI,v=truk tangki|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=kontrak dedicated,2027-03,1152000000.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=order spot,2027-03,486400000.000000
+L2.E6.PDPT_KOTOR,v=truk engkel|c=muatan balik,2027-03,96250000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=kontrak dedicated,2027-03,3040000000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=order spot,2027-03,1502800000.000000
+L2.E6.PDPT_KOTOR,v=truk tronton|c=muatan balik,2027-03,343000000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=kontrak dedicated,2027-03,792000000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=order spot,2027-03,300300000.000000
+L2.E6.PDPT_KOTOR,v=trailer kontainer|c=muatan balik,2027-03,56700000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=kontrak dedicated,2027-03,1017500000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=order spot,2027-03,150000000.000000
+L2.E6.PDPT_KOTOR,v=truk tangki|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=kontrak dedicated,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=order spot,2027-03,12800000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk engkel|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=kontrak dedicated,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=order spot,2027-03,76500000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tronton|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=kontrak dedicated,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=order spot,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=trailer kontainer|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=kontrak dedicated,2027-03,46250000.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=order spot,2027-03,0.000000
+L2.E6.PDPT_TAMBAHAN,v=truk tangki|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=kontrak dedicated,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=order spot,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=truk engkel|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=kontrak dedicated,2027-03,32000000.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=order spot,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=truk tronton|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=kontrak dedicated,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=order spot,2027-03,19500000.000000
+L2.E6.PDPT_LEWAT,v=trailer kontainer|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=kontrak dedicated,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=order spot,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=truk tangki|c=muatan balik,2027-03,0.000000
+L2.E6.DISKON,v=truk engkel|c=kontrak dedicated,2027-03,0.000000
+L2.E6.DISKON,v=truk engkel|c=order spot,2027-03,0.000000
+L2.E6.DISKON,v=truk engkel|c=muatan balik,2027-03,0.000000
+L2.E6.DISKON,v=truk tronton|c=kontrak dedicated,2027-03,91200000.000000
+L2.E6.DISKON,v=truk tronton|c=order spot,2027-03,0.000000
+L2.E6.DISKON,v=truk tronton|c=muatan balik,2027-03,0.000000
+L2.E6.DISKON,v=trailer kontainer|c=kontrak dedicated,2027-03,15840000.000000
+L2.E6.DISKON,v=trailer kontainer|c=order spot,2027-03,0.000000
+L2.E6.DISKON,v=trailer kontainer|c=muatan balik,2027-03,0.000000
+L2.E6.DISKON,v=truk tangki|c=kontrak dedicated,2027-03,0.000000
+L2.E6.DISKON,v=truk tangki|c=order spot,2027-03,0.000000
+L2.E6.DISKON,v=truk tangki|c=muatan balik,2027-03,0.000000
+L2.E6.KLAIM,v=truk engkel|c=kontrak dedicated,2027-03,0.000000
+L2.E6.KLAIM,v=truk engkel|c=order spot,2027-03,0.000000
+L2.E6.KLAIM,v=truk engkel|c=muatan balik,2027-03,0.000000
+L2.E6.KLAIM,v=truk tronton|c=kontrak dedicated,2027-03,0.000000
+L2.E6.KLAIM,v=truk tronton|c=order spot,2027-03,4508400.000000
+L2.E6.KLAIM,v=truk tronton|c=muatan balik,2027-03,1029000.000000
+L2.E6.KLAIM,v=trailer kontainer|c=kontrak dedicated,2027-03,0.000000
+L2.E6.KLAIM,v=trailer kontainer|c=order spot,2027-03,0.000000
+L2.E6.KLAIM,v=trailer kontainer|c=muatan balik,2027-03,0.000000
+L2.E6.KLAIM,v=truk tangki|c=kontrak dedicated,2027-03,6105000.000000
+L2.E6.KLAIM,v=truk tangki|c=order spot,2027-03,1200000.000000
+L2.E6.KLAIM,v=truk tangki|c=muatan balik,2027-03,0.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=kontrak dedicated,2027-03,1152000000.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=order spot,2027-03,499200000.000000
+L2.E6.PDPT_NETO,v=truk engkel|c=muatan balik,2027-03,96250000.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=kontrak dedicated,2027-03,2980800000.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=order spot,2027-03,1574791600.000000
+L2.E6.PDPT_NETO,v=truk tronton|c=muatan balik,2027-03,341971000.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=kontrak dedicated,2027-03,776160000.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=order spot,2027-03,319800000.000000
+L2.E6.PDPT_NETO,v=trailer kontainer|c=muatan balik,2027-03,56700000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=kontrak dedicated,2027-03,1057645000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=order spot,2027-03,148800000.000000
+L2.E6.PDPT_NETO,v=truk tangki|c=muatan balik,2027-03,0.000000
+L3.OPS37.LF,v=truk engkel|c=kontrak dedicated,2027-03,0.900000
+L3.OPS37.LF,v=truk engkel|c=order spot,2027-03,0.800000
+L3.OPS37.LF,v=truk engkel|c=muatan balik,2027-03,0.700000
+L3.OPS37.LF,v=truk tronton|c=kontrak dedicated,2027-03,0.900000
+L3.OPS37.LF,v=truk tronton|c=order spot,2027-03,0.848300
+L3.OPS37.LF,v=truk tronton|c=muatan balik,2027-03,0.698600
+L3.OPS37.LF,v=trailer kontainer|c=kontrak dedicated,2027-03,0.880000
+L3.OPS37.LF,v=trailer kontainer|c=order spot,2027-03,0.840000
+L3.OPS37.LF,v=trailer kontainer|c=muatan balik,2027-03,0.720000
+L3.OPS37.LF,v=truk tangki|c=kontrak dedicated,2027-03,0.965844
+L3.OPS37.LF,v=truk tangki|c=order spot,2027-03,0.933750
+L3.OPS37.LF,v=truk tangki|c=muatan balik,2027-03,0.000000
+L2.E6.JARAK_TOTAL,v=truk engkel,2027-03,124765.217391
+L2.E6.JARAK_TOTAL,v=truk tronton,2027-03,312333.333333
+L2.E6.JARAK_TOTAL,v=trailer kontainer,2027-03,41509.090909
+L2.E6.JARAK_TOTAL,v=truk tangki,2027-03,65500.000000
+L2.E6.PAKAI,v=truk engkel|m=solar,2027-03,15420.980870
+L2.E6.PAKAI,v=truk engkel|m=ban,2027-03,12.476522
+L2.E6.PAKAI,v=truk engkel|m=pelumas,2027-03,254.521043
+L2.E6.PAKAI,v=truk tronton|m=solar,2027-03,96511.000000
+L2.E6.PAKAI,v=truk tronton|m=ban,2027-03,44.619048
+L2.E6.PAKAI,v=truk tronton|m=pelumas,2027-03,1274.320000
+L2.E6.PAKAI,v=trailer kontainer|m=solar,2027-03,16246.658182
+L2.E6.PAKAI,v=trailer kontainer|m=ban,2027-03,11.415000
+L2.E6.PAKAI,v=trailer kontainer|m=pelumas,2027-03,211.696364
+L2.E6.PAKAI,v=truk tangki|m=solar,2027-03,18890.200000
+L2.E6.PAKAI,v=truk tangki|m=ban,2027-03,9.357143
+L2.E6.PAKAI,v=truk tangki|m=pelumas,2027-03,267.240000
+L2.E6.BELI_UNIT,m=solar,2027-03,145543.931734
+L2.E6.BELI_UNIT,m=ban,2027-03,69.793871
+L2.E6.BELI_UNIT,m=pelumas,2027-03,1868.990950
+L2.E6.HARGA_RATA,m=solar,2027-03,12951.155462
+L2.E6.HARGA_RATA,m=ban,2027-03,3200000.000000
+L2.E6.HARGA_RATA,m=pelumas,2027-03,56131.652661
+L2.E6.SALDO_BAHAN,m=solar,2027-03,184326909.502985
+L2.E6.SALDO_BAHAN,m=ban,2027-03,241138721.699058
+L2.E6.SALDO_BAHAN,m=pelumas,2027-03,72709589.701220
+L2.E6.BEBAN_BBM,v=truk engkel,2027-03,199719520.621118
+L2.E6.BEBAN_BBM,v=truk tronton,2027-03,1249928964.810924
+L2.E6.BEBAN_BBM,v=trailer kontainer,2027-03,210412995.853705
+L2.E6.BEBAN_BBM,v=truk tangki,2027-03,244649916.911765
+L2.E6.BEBAN_BAHAN_AWAT,v=truk engkel,2027-03,54211556.372671
+L2.E6.BEBAN_BAHAN_AWAT,v=truk tronton,2027-03,214310640.000000
+L2.E6.BEBAN_BAHAN_AWAT,v=trailer kontainer,2027-03,48410866.753247
+L2.E6.BEBAN_BAHAN_AWAT,v=truk tangki,2027-03,44943480.000000
+L2.E6.BEBAN_UJ,v=truk engkel,2027-03,173415262.660800
+L2.E6.BEBAN_UJ,v=truk tronton,2027-03,640105740.072000
+L2.E6.BEBAN_UJ,v=trailer kontainer,2027-03,117779050.143600
+L2.E6.BEBAN_UJ,v=truk tangki,2027-03,110389310.550000
+L2.E6.BEBAN_RUTE,v=truk engkel,2027-03,0.000000
+L2.E6.BEBAN_RUTE,v=truk tronton,2027-03,0.000000
+L2.E6.BEBAN_RUTE,v=trailer kontainer,2027-03,44478010.253100
+L2.E6.BEBAN_RUTE,v=truk tangki,2027-03,0.000000
+L2.E6.BEBAN_TANGANI,v=truk engkel,2027-03,17540480.793600
+L2.E6.BEBAN_TANGANI,v=truk tronton,2027-03,28162216.385280
+L2.E6.BEBAN_TANGANI,v=trailer kontainer,2027-03,0.000000
+L2.E6.BEBAN_TANGANI,v=truk tangki,2027-03,0.000000
+L2.E6.KASBON_SALDO,,2027-03,134411530.764697
+L2.E6.SEWA_VENDOR,v=truk engkel,2027-03,41600000.000000
+L2.E6.SEWA_VENDOR,v=truk tronton,2027-03,258400000.000000
+L2.E6.SEWA_VENDOR,v=trailer kontainer,2027-03,39000000.000000
+L2.E6.SEWA_VENDOR,v=truk tangki,2027-03,0.000000
+L2.E6.BEBAN_SERVIS,v=truk engkel,2027-03,31661485.812522
+L2.E6.BEBAN_SERVIS,v=truk tronton,2027-03,126816593.392000
+L2.E6.BEBAN_SERVIS,v=trailer kontainer,2027-03,19662908.499055
+L2.E6.BEBAN_SERVIS,v=truk tangki,2027-03,40856733.330000
+L2.E6.KLAIM_PULIH,v=truk engkel,2027-03,0.000000
+L2.E6.KLAIM_PULIH,v=truk tronton,2027-03,0.000000
+L2.E6.KLAIM_PULIH,v=trailer kontainer,2027-03,10000000.000000
+L2.E6.KLAIM_PULIH,v=truk tangki,2027-03,10500000.000000
+L2.E6.PIUTANG_KLAIM,,2027-03,29758064.516129
+L2.E6.LABA_LEPAS,v=truk engkel,2027-03,0.000000
+L2.E6.LABA_LEPAS,v=truk tronton,2027-03,0.000000
+L2.E6.LABA_LEPAS,v=trailer kontainer,2027-03,0.000000
+L2.E6.LABA_LEPAS,v=truk tangki,2027-03,0.000000
+L2.E6.PENY_UNIT,v=truk engkel,2027-03,25000000.000000
+L2.E6.PENY_UNIT,v=truk tronton,2027-03,31666666.666667
+L2.E6.PENY_UNIT,v=trailer kontainer,2027-03,0.000000
+L2.E6.PENY_UNIT,v=truk tangki,2027-03,14666666.666667
+L2.E6.ASET_UNIT_SALDO,v=truk engkel,2027-03,925000000.000000
+L2.E6.ASET_UNIT_SALDO,v=truk tronton,2027-03,3705000000.000000
+L2.E6.ASET_UNIT_SALDO,v=trailer kontainer,2027-03,0.000000
+L2.E6.ASET_UNIT_SALDO,v=truk tangki,2027-03,1745333333.333333
+L2.E6.UPAH_VARIABEL,,2027-03,505418550.000000
+L2.E6.UPAH_ARMADA,v=truk engkel,2027-03,286094964.750000
+L2.E6.UPAH_ARMADA,v=truk tronton,2027-03,899155603.500000
+L2.E6.UPAH_ARMADA,v=trailer kontainer,2027-03,245224255.500000
+L2.E6.UPAH_ARMADA,v=truk tangki,2027-03,204353546.250000
+L2.E6.POOL_ASURANSI,,2027-03,91356670.800000
+L2.E6.POOL_BENGKEL_GERAK,,2027-03,16833989.206080
+L2.E6.POOL_UTILITAS_GERAK,,2027-03,8416994.603040
+L2.E6.UTIL_ARMADA,,2027-03,0.931741
+L2.E6.FAKTOR_SERAP,,2027-03,1.000000
+L2.E6.IDLE,,2027-03,0.000000
+L2.E6.OVH_ARMADA,v=truk engkel,2027-03,248256998.646046
+L2.E6.OVH_ARMADA,v=truk tronton,2027-03,445840791.558183
+L2.E6.OVH_ARMADA,v=trailer kontainer,2027-03,182392123.134199
+L2.E6.OVH_ARMADA,v=truk tangki,2027-03,105080321.242669
+L2.E6.HPP,v=truk engkel,2027-03,1077500269.656757
+L2.E6.HPP,v=truk tronton,2027-03,3894387216.385054
+L2.E6.HPP,v=trailer kontainer,2027-03,927360210.136905
+L2.E6.HPP,v=truk tangki,2027-03,779939974.951101
+L3.OPS37.MT_KM,v=truk engkel,2027-03,1781.840565
+L3.OPS37.MT_KM,v=truk tronton,2027-03,1617.846196
+L3.OPS37.MT_KM,v=trailer kontainer,2027-03,3948.429803
+L3.OPS37.MT_KM,v=truk tangki,2027-03,1812.079536

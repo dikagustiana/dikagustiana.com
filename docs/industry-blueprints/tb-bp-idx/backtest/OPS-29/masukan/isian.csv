@@ -1,0 +1,446 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,18000
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.GAJI_POKOK,k=JUAL,*,4500000
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,6000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,12000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,2000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1500000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,10000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,4000000
+L1.8.PROMOSI_DASAR,,*,25000000
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,12000000
+L1.14.UM_PEMASOK,,2027-02,12000000
+L1.14.UM_PEMASOK,,2027-03,8000000
+L1.11.TUJUAN,a=rak dan alat angkut gudang,*,PABRIK
+L1.11.UMUR,a=rak dan alat angkut gudang,*,120
+L1.11.TGL,a=rak dan alat angkut gudang,*,2022-01
+L1.11.HARGA_AWAL,a=rak dan alat angkut gudang,*,720000000
+L1.11.AKUM_AWAL,a=rak dan alat angkut gudang,*,360000000
+L1.11.TUJUAN,a=ruang pendingin tambahan,*,PABRIK
+L1.11.UMUR,a=ruang pendingin tambahan,*,60
+L1.11.NILAI_SISA,a=ruang pendingin tambahan,*,30000000
+L1.11.TUJUAN,a=kendaraan operasional lama,*,JUAL
+L1.11.UMUR,a=kendaraan operasional lama,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional lama,*,48000000
+L1.11.TGL,a=kendaraan operasional lama,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional lama,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan operasional lama,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=ruang pendingin tambahan,2027-01,100000000
+L1.11.CAPEX,a=ruang pendingin tambahan,2027-02,250000000
+L1.11.BULAN_SIAP,a=ruang pendingin tambahan,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional lama,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional lama,2027-03,150000000
+L1.12.MULAI_SEWA,l=gudang transit,*,2027-02
+L1.12.MASA_SEWA,l=gudang transit,*,24
+L1.12.DISKONTO,l=gudang transit,*,0.12
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,2000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,10000000
+L1.12.KAS_MIN,,*,300000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,10000000
+L1.13.KOREKSI,,2027-02,2000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,2000000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,9000000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.9.HC_DASAR,k=LANGSUNG,*,8
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,3
+L1.9.HC_DASAR,k=STAF_PABRIK,*,4
+L1.9.HC_DASAR,k=JUAL,*,9
+L1.9.HC_DASAR,k=UMUM,*,6
+L1.12.TUJUAN_SEWA,l=gudang transit,*,PABRIK
+L1.12.BAYAR_SEWA,l=gudang transit,2027-02,15000000
+L1.12.BAYAR_SEWA,l=gudang transit,2027-03,15000000
+L1.13.PPH25,,2027-01,12000000
+L1.13.PPH25,,2027-02,12000000
+L1.13.PPH25,,2027-03,12000000
+L1.13.DIVIDEN,,2027-03,80000000
+L1.8.LISTING,c=apotek,2027-01,2000000
+L1.8.LISTING,c=apotek,2027-02,2000000
+L1.8.LISTING,c=apotek,2027-03,2000000
+L1.14.DSO,c=apotek,*,30
+L1.14.DSO,c=rumah sakit dan klinik,*,60
+L1.14.DSO,c=toko obat dan e-katalog,*,40
+L1.14.DPO_BAHAN,,*,45
+L1.12.PLAFON,f=rekening koran,*,1500000000
+L1.14.CKPN_PCT,c=rumah sakit dan klinik,*,0.01
+L1.14.CKPN_PCT,c=toko obat dan e-katalog,*,0.005
+L1.14.UM_PELANGGAN,c=rumah sakit dan klinik,2027-01,15000000
+L1.14.UM_PELANGGAN,c=rumah sakit dan klinik,2027-02,20000000
+L1.14.UM_PELANGGAN,c=rumah sakit dan klinik,2027-03,10000000
+L1.13.PORSI_KENA_PPN,c=apotek,*,1
+L1.13.PORSI_KENA_PPN,c=rumah sakit dan klinik,*,1
+L1.13.PORSI_KENA_PPN,c=toko obat dan e-katalog,*,1
+L2.E1.PROMO_PCT,p=obat bebas|c=apotek,*,0.01
+L2.E1.PROMO_PCT,p=obat bebas|c=toko obat dan e-katalog,*,0.015
+L2.E1.KOMISI_SALURAN_PCT,c=toko obat dan e-katalog,*,0.015
+L2.E1.UKURAN_DROP,c=apotek,*,20
+L2.E1.UKURAN_DROP,c=rumah sakit dan klinik,*,60
+L2.E1.UKURAN_DROP,c=toko obat dan e-katalog,*,40
+L2.E1.KAP_MUAT,c=apotek,*,600
+L2.E1.KAP_MUAT,c=rumah sakit dan klinik,*,900
+L2.E1.KAP_MUAT,c=toko obat dan e-katalog,*,700
+L2.E1.TARIF_ANGKUT,c=rumah sakit dan klinik,*,1500
+L2.E1.TARIF_ANGKUT,c=toko obat dan e-katalog,*,1000
+L2.E1.PERAWATAN_KM,c=apotek,*,600
+L2.E1.PERAWATAN_KM,c=rumah sakit dan klinik,*,800
+L2.E1.PERAWATAN_KM,c=toko obat dan e-katalog,*,700
+L2.E1.HARGA_BBM,,*,10000
+L2.E1.SHIFT,s=terima,*,1
+L2.E1.JAM_SHIFT,s=terima,*,8
+L2.E1.LINI,s=terima,*,2
+L2.E1.KAP_JAM,s=terima,*,110
+L2.E1.ORANG_PER_LINI,s=terima,*,2
+L2.E1.BASIS_UPAH,s=terima,*,BORONG
+L2.E1.HENTI_PCT,s=terima,*,0.05
+L2.E1.SHIFT,s=simpan,*,1
+L2.E1.JAM_SHIFT,s=simpan,*,8
+L2.E1.LINI,s=simpan,*,1
+L2.E1.KAP_JAM,s=simpan,*,230
+L2.E1.ORANG_PER_LINI,s=simpan,*,2
+L2.E1.BASIS_UPAH,s=simpan,*,BULANAN
+L2.E1.SHIFT,s=ambil dan kemas,*,1
+L2.E1.JAM_SHIFT,s=ambil dan kemas,*,8
+L2.E1.LINI,s=ambil dan kemas,*,3
+L2.E1.KAP_JAM,s=ambil dan kemas,*,65
+L2.E1.ORANG_PER_LINI,s=ambil dan kemas,*,3
+L2.E1.BASIS_UPAH,s=ambil dan kemas,*,JAM
+L2.E1.HENTI_PCT,s=ambil dan kemas,*,0.1
+L2.E1.SHIFT,s=muat dan kirim,*,1
+L2.E1.JAM_SHIFT,s=muat dan kirim,*,8
+L2.E1.LINI,s=muat dan kirim,*,2
+L2.E1.KAP_JAM,s=muat dan kirim,*,90
+L2.E1.ORANG_PER_LINI,s=muat dan kirim,*,4
+L2.E1.BASIS_UPAH,s=muat dan kirim,*,JAM
+L2.E1.HENTI_PCT,s=muat dan kirim,*,0.05
+L2.E1.SHIFT,s=retur,*,1
+L2.E1.JAM_SHIFT,s=retur,*,8
+L2.E1.LINI,s=retur,*,1
+L2.E1.KAP_JAM,s=retur,*,10
+L2.E1.ORANG_PER_LINI,s=retur,*,1
+L2.E1.BASIS_UPAH,s=retur,*,JAM
+L2.E1.BOBOT_MASUK,s=terima,*,1
+L2.E1.BOBOT_MASUK,s=simpan,*,1
+L2.E1.BOBOT_KELUAR,s=ambil dan kemas,*,1
+L2.E1.BOBOT_KELUAR,s=muat dan kirim,*,0.9
+L2.E1.BOBOT_RETUR,s=retur,*,1
+L2.E1.BOBOT_RETUR,s=simpan,*,0.5
+L2.E1.TARIF_BORONG,s=terima,*,250
+L2.E1.JAM_MESIN_UNIT,p=obat keras|s=terima,*,0.008
+L2.E1.JAM_MESIN_UNIT,p=obat bebas|s=terima,*,0.006
+L2.E1.JAM_MESIN_UNIT,p=alat kesehatan|s=terima,*,0.012
+L2.E1.JAM_MESIN_UNIT,p=produk rantai dingin|s=terima,*,0.015
+L2.E1.JAM_MESIN_UNIT,p=obat keras|s=simpan,*,0.004
+L2.E1.JAM_MESIN_UNIT,p=obat bebas|s=simpan,*,0.003
+L2.E1.JAM_MESIN_UNIT,p=alat kesehatan|s=simpan,*,0.006
+L2.E1.JAM_MESIN_UNIT,p=produk rantai dingin|s=simpan,*,0.012
+L2.E1.JAM_MESIN_UNIT,p=obat keras|s=ambil dan kemas,*,0.014
+L2.E1.JAM_MESIN_UNIT,p=obat bebas|s=ambil dan kemas,*,0.01
+L2.E1.JAM_MESIN_UNIT,p=alat kesehatan|s=ambil dan kemas,*,0.02
+L2.E1.JAM_MESIN_UNIT,p=produk rantai dingin|s=ambil dan kemas,*,0.03
+L2.E1.JAM_MESIN_UNIT,p=obat keras|s=muat dan kirim,*,0.008
+L2.E1.JAM_MESIN_UNIT,p=obat bebas|s=muat dan kirim,*,0.007
+L2.E1.JAM_MESIN_UNIT,p=alat kesehatan|s=muat dan kirim,*,0.012
+L2.E1.JAM_MESIN_UNIT,p=produk rantai dingin|s=muat dan kirim,*,0.02
+L2.E1.JAM_ORANG_UNIT,p=obat keras|s=terima,*,0.015
+L2.E1.JAM_ORANG_UNIT,p=obat bebas|s=terima,*,0.012
+L2.E1.JAM_ORANG_UNIT,p=alat kesehatan|s=terima,*,0.025
+L2.E1.JAM_ORANG_UNIT,p=produk rantai dingin|s=terima,*,0.035
+L2.E1.JAM_ORANG_UNIT,p=obat keras|s=simpan,*,0.006
+L2.E1.JAM_ORANG_UNIT,p=obat bebas|s=simpan,*,0.005
+L2.E1.JAM_ORANG_UNIT,p=alat kesehatan|s=simpan,*,0.01
+L2.E1.JAM_ORANG_UNIT,p=produk rantai dingin|s=simpan,*,0.02
+L2.E1.JAM_ORANG_UNIT,p=obat keras|s=ambil dan kemas,*,0.035
+L2.E1.JAM_ORANG_UNIT,p=obat bebas|s=ambil dan kemas,*,0.03
+L2.E1.JAM_ORANG_UNIT,p=alat kesehatan|s=ambil dan kemas,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=produk rantai dingin|s=ambil dan kemas,*,0.07
+L2.E1.JAM_ORANG_UNIT,p=obat keras|s=retur,*,0.2
+L2.E1.JAM_ORANG_UNIT,p=obat bebas|s=retur,*,0.15
+L2.E1.JAM_ORANG_UNIT,p=alat kesehatan|s=retur,*,0.25
+L2.E1.JAM_ORANG_UNIT,p=produk rantai dingin|s=retur,*,0.35
+L2.E1.HC_HARIAN,,*,16
+L2.E1.RUANG_UNIT,p=obat keras,*,0.01
+L2.E1.RUANG_UNIT,p=obat bebas,*,0.01
+L2.E1.RUANG_UNIT,p=alat kesehatan,*,0.04
+L2.E1.RUANG_UNIT,p=produk rantai dingin,*,0.03
+L2.E1.KAP_RUANG,,*,600
+L2.E1.KAP_NORMAL,,*,0.85
+L2.E1.PORSI_PRINSIPAL,p=obat keras|r=prinsipal obat,*,1
+L2.E1.PORSI_PRINSIPAL,p=obat bebas|r=prinsipal obat,*,1
+L2.E1.PORSI_PRINSIPAL,p=alat kesehatan|r=prinsipal alat kesehatan,*,1
+L2.E1.PORSI_PRINSIPAL,p=produk rantai dingin|r=prinsipal obat,*,0.7
+L2.E1.PORSI_PRINSIPAL,p=produk rantai dingin|r=prinsipal alat kesehatan,*,0.3
+L2.E1.TOLAK_PCT,r=prinsipal obat,*,0.05
+L2.E1.TOLAK_PCT,r=prinsipal alat kesehatan,*,0.08
+L2.E1.PP_UNIT,p=obat bebas,2027-02,300
+L2.E1.PORSI_DIBIAYAI,p=alat kesehatan,*,0.3
+L2.E1.PORSI_DIBIAYAI,p=produk rantai dingin,*,0.4
+L2.E1.BUNGA_STOK_PCT,,*,0.11
+L2.E1.LUAS_PRODUK,p=obat keras,*,250
+L2.E1.LUAS_PRODUK,p=obat bebas,*,250
+L2.E1.LUAS_PRODUK,p=alat kesehatan,*,300
+L2.E1.LUAS_PRODUK,p=produk rantai dingin,*,200
+L2.E1.UM_PRINSIPAL,r=prinsipal alat kesehatan,2027-01,30000000
+L2.E1.UM_PRINSIPAL,r=prinsipal alat kesehatan,2027-02,40000000
+L2.E1.UM_PRINSIPAL,r=prinsipal alat kesehatan,2027-03,25000000
+L2.E1.PORSI_BERSAMA,,*,1
+L2.E1.POOL_AIR_DASAR,,*,3000000
+L2.E1.POOL_PEML_BANG_DASAR,,*,5000000
+L2.E1.POOL_KEAMANAN_DASAR,,*,7000000
+L2.E1.POOL_MUTU_DASAR,,*,5000000
+L2.E1.POOL_ASURANSI_STOK_DASAR,,*,4000000
+L2.E1.POOL_LISTRIK_TARIF,,*,9000
+L2.E1.POOL_AIR_TARIF,,*,1500
+L2.E1.POOL_PEML_ALAT_TARIF,,*,4000
+L2.E1.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E1.POOL_VAR_PCT,g=listrik,*,0.5
+L2.E1.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E1.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L3.OPS29.UNIT_PESAN,p=obat keras|c=apotek,2027-01,6000
+L3.OPS29.UNIT_PESAN,p=obat keras|c=apotek,2027-02,5800
+L3.OPS29.UNIT_PESAN,p=obat keras|c=apotek,2027-03,4600
+L3.OPS29.UNIT_PESAN,p=obat keras|c=rumah sakit dan klinik,2027-01,4000
+L3.OPS29.UNIT_PESAN,p=obat keras|c=rumah sakit dan klinik,2027-02,3900
+L3.OPS29.UNIT_PESAN,p=obat keras|c=rumah sakit dan klinik,2027-03,3200
+L3.OPS29.UNIT_PESAN,p=obat keras|c=toko obat dan e-katalog,2027-01,1500
+L3.OPS29.UNIT_PESAN,p=obat keras|c=toko obat dan e-katalog,2027-02,1450
+L3.OPS29.UNIT_PESAN,p=obat keras|c=toko obat dan e-katalog,2027-03,1200
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=apotek,2027-01,9000
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=apotek,2027-02,8600
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=apotek,2027-03,7000
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=rumah sakit dan klinik,2027-01,1500
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=rumah sakit dan klinik,2027-02,1450
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=rumah sakit dan klinik,2027-03,1200
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=toko obat dan e-katalog,2027-01,7000
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=toko obat dan e-katalog,2027-02,6700
+L3.OPS29.UNIT_PESAN,p=obat bebas|c=toko obat dan e-katalog,2027-03,5400
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=apotek,2027-01,800
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=apotek,2027-02,780
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=apotek,2027-03,640
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=rumah sakit dan klinik,2027-01,1200
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=rumah sakit dan klinik,2027-02,1150
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=rumah sakit dan klinik,2027-03,950
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=toko obat dan e-katalog,2027-01,600
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=toko obat dan e-katalog,2027-02,580
+L3.OPS29.UNIT_PESAN,p=alat kesehatan|c=toko obat dan e-katalog,2027-03,480
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=apotek,2027-01,300
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=apotek,2027-02,290
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=apotek,2027-03,240
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=rumah sakit dan klinik,2027-01,700
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=rumah sakit dan klinik,2027-02,680
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=rumah sakit dan klinik,2027-03,560
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=toko obat dan e-katalog,2027-01,100
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=toko obat dan e-katalog,2027-02,95
+L3.OPS29.UNIT_PESAN,p=produk rantai dingin|c=toko obat dan e-katalog,2027-03,80
+L3.OPS29.LEAD_TIME_PRINSIPAL,p=obat keras,*,7
+L3.OPS29.SIKLUS_PESAN_SKU,p=obat keras,*,7
+L3.OPS29.HARI_PENGAMAN_DASAR,p=obat keras,*,5
+L3.OPS29.HARI_STOK_TAMBAH,p=obat keras,2027-01,0
+L3.OPS29.HARI_STOK_TAMBAH,p=obat keras,2027-02,4
+L3.OPS29.HARI_STOK_TAMBAH,p=obat keras,2027-03,0
+L3.OPS29.LEAD_TIME_PRINSIPAL,p=obat bebas,*,5
+L3.OPS29.SIKLUS_PESAN_SKU,p=obat bebas,*,7
+L3.OPS29.HARI_PENGAMAN_DASAR,p=obat bebas,*,4
+L3.OPS29.LEAD_TIME_PRINSIPAL,p=alat kesehatan,*,21
+L3.OPS29.SIKLUS_PESAN_SKU,p=alat kesehatan,*,14
+L3.OPS29.HARI_PENGAMAN_DASAR,p=alat kesehatan,*,7
+L3.OPS29.LEAD_TIME_PRINSIPAL,p=produk rantai dingin,*,10
+L3.OPS29.SIKLUS_PESAN_SKU,p=produk rantai dingin,*,7
+L3.OPS29.HARI_PENGAMAN_DASAR,p=produk rantai dingin,*,6
+L3.OPS29.HARI_STOK_TAMBAH,p=produk rantai dingin,*,2
+L3.OPS29.RUSAK_TERIMA_PCT,p=obat keras,*,0.002
+L3.OPS29.KURANG_TERIMA_PCT,p=obat keras,*,0.001
+L3.OPS29.RUSAK_TERIMA_PCT,p=obat bebas,*,0.003
+L3.OPS29.KURANG_TERIMA_PCT,p=obat bebas,*,0.002
+L3.OPS29.RUSAK_TERIMA_PCT,p=alat kesehatan,*,0.004
+L3.OPS29.KURANG_TERIMA_PCT,p=alat kesehatan,*,0.001
+L3.OPS29.RUSAK_TERIMA_PCT,p=produk rantai dingin,*,0.006
+L3.OPS29.KURANG_TERIMA_PCT,p=produk rantai dingin,*,0.002
+L3.OPS29.PORSI_UMUR_LAMA,p=obat keras,*,0.03
+L3.OPS29.SELISIH_OPNAME_PCT,p=obat keras,*,0.001
+L3.OPS29.NRV_POTONGAN,p=obat keras,*,0.5
+L3.OPS29.HAPUS_KADALUWARSA,p=obat keras,*,0.002
+L3.OPS29.PORSI_UMUR_LAMA,p=obat bebas,*,0.04
+L3.OPS29.SELISIH_OPNAME_PCT,p=obat bebas,*,0.002
+L3.OPS29.NRV_POTONGAN,p=obat bebas,*,0.5
+L3.OPS29.HAPUS_KADALUWARSA,p=obat bebas,*,0.003
+L3.OPS29.PORSI_UMUR_LAMA,p=alat kesehatan,*,0.05
+L3.OPS29.SELISIH_OPNAME_PCT,p=alat kesehatan,*,0.002
+L3.OPS29.NRV_POTONGAN,p=alat kesehatan,*,0.3
+L3.OPS29.PORSI_UMUR_LAMA,p=produk rantai dingin,*,0.06
+L3.OPS29.SELISIH_OPNAME_PCT,p=produk rantai dingin,*,0.001
+L3.OPS29.NRV_POTONGAN,p=produk rantai dingin,*,0.8
+L3.OPS29.HAPUS_KADALUWARSA,p=produk rantai dingin,*,0.008
+L3.OPS29.HARGA_FAKTUR,p=obat keras,2027-01,50000
+L3.OPS29.HARGA_FAKTUR,p=obat keras,2027-02,50000
+L3.OPS29.HARGA_FAKTUR,p=obat keras,2027-03,51000
+L3.OPS29.HARGA_FAKTUR,p=obat bebas,*,14000
+L3.OPS29.HARGA_FAKTUR,p=alat kesehatan,*,120000
+L3.OPS29.HARGA_FAKTUR,p=produk rantai dingin,*,210000
+L3.OPS29.DISKON_ONFAKTUR,p=obat keras,*,0.03
+L3.OPS29.DISKON_ONFAKTUR,p=obat bebas,*,0.02
+L3.OPS29.DISKON_ONFAKTUR,p=produk rantai dingin,*,0.04
+L3.OPS29.ANGKUT_MASUK_UNIT,p=obat keras,*,300
+L3.OPS29.ANGKUT_MASUK_UNIT,p=obat bebas,*,150
+L3.OPS29.ANGKUT_MASUK_UNIT,p=alat kesehatan,*,800
+L3.OPS29.ANGKUT_MASUK_UNIT,p=produk rantai dingin,*,2500
+L3.OPS29.HARGA_DAFTAR,p=obat keras|c=apotek,2027-01,72500
+L3.OPS29.HARGA_DAFTAR,p=obat keras|c=apotek,2027-02,72500
+L3.OPS29.HARGA_DAFTAR,p=obat keras|c=apotek,2027-03,74000
+L3.OPS29.HARGA_DAFTAR,p=obat keras|c=rumah sakit dan klinik,*,70000
+L3.OPS29.HARGA_DAFTAR,p=obat keras|c=toko obat dan e-katalog,*,71500
+L3.OPS29.HARGA_DAFTAR,p=obat bebas|c=apotek,*,21500
+L3.OPS29.HARGA_DAFTAR,p=obat bebas|c=rumah sakit dan klinik,*,21000
+L3.OPS29.HARGA_DAFTAR,p=obat bebas|c=toko obat dan e-katalog,*,21000
+L3.OPS29.HARGA_DAFTAR,p=alat kesehatan|c=apotek,*,193000
+L3.OPS29.HARGA_DAFTAR,p=alat kesehatan|c=rumah sakit dan klinik,*,185000
+L3.OPS29.HARGA_DAFTAR,p=alat kesehatan|c=toko obat dan e-katalog,*,189500
+L3.OPS29.HARGA_DAFTAR,p=produk rantai dingin|c=apotek,*,322000
+L3.OPS29.HARGA_DAFTAR,p=produk rantai dingin|c=rumah sakit dan klinik,*,313500
+L3.OPS29.HARGA_DAFTAR,p=produk rantai dingin|c=toko obat dan e-katalog,*,316000
+L3.OPS29.DISKON_PELANGGAN,p=obat keras|c=apotek,*,0.02
+L3.OPS29.DISKON_PELANGGAN,p=obat keras|c=rumah sakit dan klinik,*,0.04
+L3.OPS29.DISKON_PELANGGAN,p=obat keras|c=toko obat dan e-katalog,*,0.05
+L3.OPS29.DISKON_PELANGGAN,p=obat bebas|c=apotek,*,0.02
+L3.OPS29.DISKON_PELANGGAN,p=obat bebas|c=rumah sakit dan klinik,*,0.04
+L3.OPS29.DISKON_PELANGGAN,p=obat bebas|c=toko obat dan e-katalog,*,0.05
+L3.OPS29.DISKON_PELANGGAN,p=alat kesehatan|c=apotek,*,0.02
+L3.OPS29.DISKON_PELANGGAN,p=alat kesehatan|c=rumah sakit dan klinik,*,0.04
+L3.OPS29.DISKON_PELANGGAN,p=alat kesehatan|c=toko obat dan e-katalog,*,0.05
+L3.OPS29.DISKON_PELANGGAN,p=produk rantai dingin|c=apotek,*,0.02
+L3.OPS29.DISKON_PELANGGAN,p=produk rantai dingin|c=rumah sakit dan klinik,*,0.04
+L3.OPS29.DISKON_PELANGGAN,p=produk rantai dingin|c=toko obat dan e-katalog,*,0.05
+L3.OPS29.PORSI_TAHAN_KREDIT,c=apotek,*,0.01
+L3.OPS29.PORSI_TAHAN_KREDIT,c=rumah sakit dan klinik,*,0.06
+L3.OPS29.PORSI_TAHAN_KREDIT,c=toko obat dan e-katalog,*,0.02
+L3.OPS29.PEMENUHAN_STOK,p=obat keras,*,0.98
+L3.OPS29.PEMENUHAN_STOK,p=obat bebas,*,0.99
+L3.OPS29.PEMENUHAN_STOK,p=alat kesehatan,*,0.95
+L3.OPS29.PEMENUHAN_STOK,p=produk rantai dingin,*,0.93
+L3.OPS29.DROP_RUTE,c=apotek,*,15
+L3.OPS29.PORSI_ARMADA_SENDIRI,c=apotek,*,1
+L3.OPS29.KM_RUTE,c=apotek,*,50
+L3.OPS29.BBM_KM,c=apotek,*,0.12
+L3.OPS29.JAM_TRIP,c=apotek,*,8
+L3.OPS29.TOL_PER_TRIP,c=apotek,*,25000
+L3.OPS29.DROP_RUTE,c=rumah sakit dan klinik,*,5
+L3.OPS29.PORSI_ARMADA_SENDIRI,c=rumah sakit dan klinik,*,0.8
+L3.OPS29.KM_RUTE,c=rumah sakit dan klinik,*,70
+L3.OPS29.BBM_KM,c=rumah sakit dan klinik,*,0.15
+L3.OPS29.JAM_TRIP,c=rumah sakit dan klinik,*,6
+L3.OPS29.TOL_PER_TRIP,c=rumah sakit dan klinik,*,50000
+L3.OPS29.DROP_RUTE,c=toko obat dan e-katalog,*,8
+L3.OPS29.PORSI_ARMADA_SENDIRI,c=toko obat dan e-katalog,*,0.4
+L3.OPS29.KM_RUTE,c=toko obat dan e-katalog,*,60
+L3.OPS29.BBM_KM,c=toko obat dan e-katalog,*,0.13
+L3.OPS29.JAM_TRIP,c=toko obat dan e-katalog,*,7
+L3.OPS29.TOL_PER_TRIP,c=toko obat dan e-katalog,*,35000
+L3.OPS29.RETUR_ALASAN_1,p=obat keras|c=apotek,*,0.004
+L3.OPS29.RETUR_ALASAN_1,p=obat keras|c=toko obat dan e-katalog,*,0.003
+L3.OPS29.RETUR_ALASAN_1,p=obat bebas|c=apotek,*,0.004
+L3.OPS29.RETUR_ALASAN_1,p=obat bebas|c=toko obat dan e-katalog,*,0.003
+L3.OPS29.RETUR_ALASAN_1,p=alat kesehatan|c=apotek,*,0.004
+L3.OPS29.RETUR_ALASAN_1,p=alat kesehatan|c=toko obat dan e-katalog,*,0.003
+L3.OPS29.RETUR_ALASAN_1,p=produk rantai dingin|c=apotek,*,0.004
+L3.OPS29.RETUR_ALASAN_1,p=produk rantai dingin|c=toko obat dan e-katalog,*,0.003
+L3.OPS29.RETUR_ALASAN_2,p=obat keras|c=apotek,*,0.004
+L3.OPS29.RETUR_ALASAN_2,p=obat keras|c=rumah sakit dan klinik,*,0.004
+L3.OPS29.RETUR_ALASAN_2,p=obat keras|c=toko obat dan e-katalog,*,0.004
+L3.OPS29.RETUR_ALASAN_2,p=obat bebas|c=apotek,*,0.006
+L3.OPS29.RETUR_ALASAN_2,p=obat bebas|c=rumah sakit dan klinik,*,0.006
+L3.OPS29.RETUR_ALASAN_2,p=obat bebas|c=toko obat dan e-katalog,*,0.006
+L3.OPS29.RETUR_ALASAN_2,p=alat kesehatan|c=apotek,*,0.008
+L3.OPS29.RETUR_ALASAN_2,p=alat kesehatan|c=rumah sakit dan klinik,*,0.008
+L3.OPS29.RETUR_ALASAN_2,p=alat kesehatan|c=toko obat dan e-katalog,*,0.008
+L3.OPS29.RETUR_ALASAN_2,p=produk rantai dingin|c=apotek,*,0.01
+L3.OPS29.RETUR_ALASAN_2,p=produk rantai dingin|c=rumah sakit dan klinik,*,0.01
+L3.OPS29.RETUR_ALASAN_2,p=produk rantai dingin|c=toko obat dan e-katalog,*,0.01
+L3.OPS29.RETUR_ALASAN_3,p=obat bebas|c=apotek,*,0.006
+L3.OPS29.RETUR_ALASAN_3,p=obat bebas|c=toko obat dan e-katalog,*,0.01
+L3.OPS29.RETUR_ALASAN_3,p=obat keras|c=toko obat dan e-katalog,*,0.005
+L3.OPS29.LAYAK_JUAL_PCT,p=obat keras,*,0.7
+L3.OPS29.KLAIM_RUSAK_DITERIMA,p=obat keras,*,0.5
+L3.OPS29.LAYAK_JUAL_PCT,p=obat bebas,*,0.8
+L3.OPS29.KLAIM_RUSAK_DITERIMA,p=obat bebas,*,0.5
+L3.OPS29.LAYAK_JUAL_PCT,p=alat kesehatan,*,0.6
+L3.OPS29.KLAIM_RUSAK_DITERIMA,p=alat kesehatan,*,0.4
+L3.OPS29.LAYAK_JUAL_PCT,p=produk rantai dingin,*,0.1
+L3.OPS29.KLAIM_RUSAK_DITERIMA,p=produk rantai dingin,*,0.3
+L3.OPS29.CAPAI_TARGET,r=prinsipal obat,*,1.02
+L3.OPS29.TARIF_RABAT_TARGET,r=prinsipal obat,*,0.015
+L3.OPS29.HARI_TAGIH,r=prinsipal obat,*,60
+L3.OPS29.CAPAI_TARGET,r=prinsipal alat kesehatan,*,0.95
+L3.OPS29.TARIF_RABAT_TARGET,r=prinsipal alat kesehatan,*,0.02
+L3.OPS29.HARI_TAGIH,r=prinsipal alat kesehatan,*,45
+L3.OPS29.INSENTIF_TARGET_UNIT,p=obat bebas,*,150
+L3.OPS29.INSENTIF_TARGET_UNIT,p=produk rantai dingin,*,2000
+L3.OPS29.LISTRIK_RANTAI_DINGIN,,*,15000000
+L3.OPS29.PEMELIHARAAN_PENDINGIN,,*,6000000

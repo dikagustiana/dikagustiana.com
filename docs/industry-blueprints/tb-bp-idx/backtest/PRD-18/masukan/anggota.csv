@@ -1,0 +1,52 @@
+dimensi,lingkup,anggota,atribut
+p,E2,cat dekoratif air,
+p,E2,cat dekoratif solvent,
+p,E2,cat industri dan coating,
+p,E2,kimia formulasi,
+c,E2,distributor dan toko cat,
+c,E2,kontraktor dan proyek,
+c,E2,pabrik pengguna,
+c,E2,ritel modern,
+c,E2,daring,
+s,E2,penimbangan dan premix,L3.PRD18.GRUP_STASIUN=LAIN;L3.PRD18.BASIS_UPAH_L3=BULANAN
+s,E2,dispersi dan penggilingan,L3.PRD18.GRUP_STASIUN=GILING;L3.PRD18.BASIS_UPAH_L3=BULANAN
+s,E2,let-down dan tinting,L3.PRD18.GRUP_STASIUN=LAIN;L3.PRD18.BASIS_UPAH_L3=JAM
+s,E2,blending kimia,L3.PRD18.GRUP_STASIUN=LAIN;L3.PRD18.BASIS_UPAH_L3=BULANAN
+s,E2,uji dan pengisian,L3.PRD18.GRUP_STASIUN=LAIN;L3.PRD18.BASIS_UPAH_L3=BORONG
+m,E2,titanium dioksida,L3.PRD18.KELOMPOK_BAHAN=FORMULA
+m,E2,pigmen dan ekstender,L3.PRD18.KELOMPOK_BAHAN=FORMULA
+m,E2,resin dan binder,L3.PRD18.KELOMPOK_BAHAN=FORMULA
+m,E2,pelarut dan air,L3.PRD18.KELOMPOK_BAHAN=FORMULA
+m,E2,aditif,L3.PRD18.KELOMPOK_BAHAN=FORMULA
+m,E2,bahan aktif kimia,L3.PRD18.KELOMPOK_BAHAN=AKTIF
+m,E2,tinter,L3.PRD18.KELOMPOK_BAHAN=TINTER
+m,E2,kaleng dan kemasan,L3.PRD18.KELOMPOK_BAHAN=KEMASAN
+j,E2,listrik,
+j,E2,uap,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan sanitasi,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,mesin dispersi dan giling,L1.11.TUJUAN=PABRIK
+a,L1,tangki dan mesin pengisian,L1.11.TUJUAN=PABRIK
+a,L1,mesin giling baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang barang jadi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

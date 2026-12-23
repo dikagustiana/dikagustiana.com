@@ -1,0 +1,56 @@
+id,dimensi,satuan,arus_saldo,label_id,akun_penampung,dipakai_di_contoh_PRD-03
+L1.1.HARI_KAL,-,hari,KUANTITAS,Hari kalender,,
+L1.1.KURS,-,Rp/USD,TARIF,Kurs Rp per USD,,
+L1.9.UTANG_GAJI,k,Rp,SALDO,Utang gaji dan upah,TB:Utang gaji dan upah,ya
+L1.9.UTANG_BPJS,k,Rp,SALDO,Utang iuran BPJS bagian perusahaan,TB:Utang iuran BPJS,ya
+L1.9.UTANG_THR,k,Rp,SALDO,Utang THR,TB:Utang THR,ya
+L1.9.UTANG_BONUS,k,Rp,SALDO,Utang bonus,TB:Utang bonus,ya
+L1.9.LIAB_IMBALAN,-,Rp,SALDO,Liabilitas imbalan kerja,TB:Liabilitas imbalan kerja,ya
+L1.11.HARGA_AWAL,a,Rp,SALDO,Harga perolehan saldo awal,TB:Aset tetap – harga perolehan per kelas,
+L1.11.AKUM_AWAL,a,Rp,SALDO,Akumulasi penyusutan saldo awal,TB:Akumulasi penyusutan per kelas,
+L1.11.ADP,a,Rp,SALDO,Aset dalam penyelesaian,TB:Aset dalam penyelesaian,ya
+L1.11.HARGA,a,Rp,SALDO,Harga perolehan,TB:Aset tetap – harga perolehan per kelas,ya
+L1.11.AKUM,a,Rp,SALDO,Akumulasi penyusutan,TB:Akumulasi penyusutan per kelas,ya
+L1.12.ROU,l,Rp,SALDO,Aset hak guna,TB:Aset hak guna,ya
+L1.12.LIAB_SEWA,l,Rp,SALDO,Liabilitas sewa,TB:Liabilitas sewa,ya
+L1.12.PINJAMAN,f,Rp,SALDO,Saldo pinjaman,TB:Utang bank,ya
+L1.12.DERIVATIF_NW,-,Rp,SALDO,Nilai wajar derivatif neto,TB:Aset (liabilitas) derivatif neto,
+L1.12.KAS_DIBATASI_LAIN,-,Rp,SALDO,Kas dibatasi lain,TB:Kas dibatasi lain,
+L1.12.PREPAID_AMORT_AWAL,-,Rp,MEMO,Amortisasi saldo pembuka biaya dibayar di muka,,
+L1.12.PREPAID_SISA_AWAL,-,Rp,MEMO,Sisa saldo pembuka belum diamortisasi,,
+L1.12.PREPAID_SALDO,-,Rp,SALDO,Biaya dibayar di muka,TB:Biaya dibayar di muka,ya
+L1.12.AKRUAL,-,Rp,SALDO,Beban akrual,TB:Beban akrual,ya
+L1.12.PROVISI,-,Rp,SALDO,Provisi,TB:Provisi,ya
+L1.13.PAJAK_TANGGUHAN_SALDO,-,Rp,SALDO,Aset (liabilitas) pajak tangguhan neto,TB:Aset (liabilitas) pajak tangguhan neto,ya
+L1.13.UTANG_PPH,-,Rp,SALDO,Utang (lebih bayar) PPh badan,TB:Utang PPh badan,ya
+L1.13.SALDO_PPH_FINAL,-,Rp,SALDO,Utang (dibayar di muka) PPh final,TB:Utang (dibayar di muka) PPh final,
+L1.13.SALDO_PPN,-,Rp,SALDO,Saldo PPN kurang (lebih) bayar,TB:Utang PPN (PPN keluaran),ya
+L1.13.AKUM_OCI,-,Rp,SALDO,Akumulasi penghasilan komprehensif lain,TB:Penghasilan komprehensif lain – akumulasi,ya
+L1.13.MODAL,-,Rp,SALDO,Modal disetor,TB:Modal disetor,ya
+L1.13.SALDO_LABA,-,Rp,SALDO,Saldo laba,TB:Saldo laba,ya
+L1.14.PIUTANG,c,Rp,SALDO,Piutang usaha termasuk PPN,TB:Piutang usaha,ya
+L1.14.CKPN_SALDO,c,Rp,SALDO,Cadangan kerugian piutang,TB:Cadangan kerugian piutang,ya
+L1.14.PIUTANG_TALANGAN,-,Rp,SALDO,Piutang dana talangan,TB:Piutang dana talangan pelanggan,
+L1.14.UTANG_BAHAN,-,Rp,SALDO,Utang usaha bahan termasuk PPN,TB:Utang usaha,ya
+L1.14.UTANG_LAIN,-,Rp,SALDO,Utang opex termasuk PPN,TB:Utang lain-lain dan utang capex,ya
+L1.14.UM_PELANGGAN,c,Rp,SALDO,Uang muka pelanggan,TB:Uang muka pelanggan,
+L1.14.UM_PEMASOK,-,Rp,SALDO,Uang muka pemasok,TB:Uang muka pembelian,
+L1.15.KAS,-,Rp,SALDO,Kas dan setara kas,TB:Kas dan bank,ya
+L1.15.MK_ASET,-,Rp,SUBTOTAL,Aset modal kerja,,
+L1.15.MK_LIAB,-,Rp,SUBTOTAL,Liabilitas modal kerja,,
+L1.16.AKTUAL_GL,n,Rp,SALDO,Saldo atau mutasi GL,TB:Akun menurut pemetaan GL,
+L2.E6.UNIT_AKHIR,v,unit,KUANTITAS,Unit armada akhir bulan,,
+L2.E6.KASBON_SALDO,-,Rp,SALDO,Uang muka operasional,TB:Uang muka operasional (kasbon sopir),
+L2.E6.STOK_UNIT,m,satuan,KUANTITAS,Stok input akhir,,ya
+L2.E6.SALDO_BAHAN,m,Rp,SALDO,Saldo persediaan input,"TB:Persediaan BBM, ban, dan pelumas armada",ya
+L2.E6.PIUTANG_KLAIM,-,Rp,SALDO,Piutang klaim asuransi,TB:Piutang klaim asuransi,
+L2.E6.DOCKING_BUKA_ASAL,v,Rp,MEMO,Saldo pembuka docking yang diamortisasi,,
+L2.E6.DOCKING_BUKA_AKHIR,v,Rp,MEMO,Sisa saldo pembuka docking akhir bulan,,
+L2.E6.DOCKING_SALDO,v,Rp,SALDO,Saldo biaya docking dikapitalisasi,TB:Aset tetap – biaya docking dan perawatan besar,
+L2.E6.UNIT_KELOLA,v,unit,KUANTITAS,Unit baru yang dikelola engine,,
+L2.E6.BRUTO_BARU,v,Rp,MEMO,Harga perolehan unit pembelian model yang masih dimiliki,,
+L2.E6.UNIT_BUKA_ASAL,v,Rp,MEMO,Saldo pembuka unit kelolaan yang disusutkan,,
+L2.E6.UNIT_BUKA_AKHIR,v,Rp,MEMO,Sisa saldo pembuka unit kelolaan akhir bulan,,
+L2.E6.ASET_UNIT_SALDO,v,Rp,SALDO,Nilai buku unit armada baru,"TB:Aset tetap – unit armada baru (kelolaan engine), nilai buku",
+L2.E6.ASET_UNIT_GL,v,Rp,SALDO,Nilai buku unit armada baru menurut GL,"TB:Aset tetap – unit armada baru (kelolaan engine), nilai buku",
+L3.OPS37.KASBON_BUKU,-,Rp,SALDO,Saldo kasbon menurut buku,TB:Uang muka operasional (kasbon sopir),

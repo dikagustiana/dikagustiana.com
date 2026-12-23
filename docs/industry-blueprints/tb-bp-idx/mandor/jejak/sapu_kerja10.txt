@@ -1,0 +1,3 @@
+paket 80 | pos laporan dan akun cocok 34965 dari 35049 | sel rinci cocok 39055 dari 39060 | paket yang hasilnya beda dari catatan SELISIH: 0
+ikatan: neraca mesin gagal 0 paket, kas mesin gagal 0, neraca kunci gagal 0, kas kunci gagal 0 | cek neraca dan TB mesin 480 baris, tidak nol 0 | galat mesin (bukan peringatan) 6 | masukan/paket berubah 0 paket
+  OPS-39: galat mesin 6: L3.OPS39.CEK_KONSOL_KELUAR_MASUK

@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E3.INPUT_STASIUN,"p,s",unit,Unit masuk tahap
+L2.E3.VOL_PROD,p,unit,Produksi barang bagus
+L2.E3.JAM_MESIN,s,jam,Jam mesin dibutuhkan
+L2.E3.JAM_TERSEDIA,s,jam,Jam mesin tersedia
+L2.E3.UTIL_PENENTU,-,%,Utilisasi tahap penentu
+L2.E3.JAM_MESIN_P,p,jam,Jam mesin per produk
+L2.E3.JAM_ORANG_P,p,jam,Jam orang per produk
+L2.E3.VOL_IKUTAN,b,unit,Produk ikutan terbentuk
+L2.E3.KREDIT_IKUTAN,p,Rp,Kredit produk ikutan ke biaya produk utama
+L2.E3.VOL_JUAL_IKUTAN,b,unit,Produk ikutan terjual
+L2.E3.PDPT_IKUTAN,b,Rp,Penjualan produk ikutan
+L2.E3.HPP_IKUTAN,b,Rp,Beban pokok produk ikutan terjual
+L2.E3.SALDO_IKUTAN,b,Rp,Saldo persediaan produk ikutan
+L2.E3.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E3.HARGA_BAHAN,m,Rp/satuan,"Harga bahan setelah refaksi, kurs, dan skenario"
+L2.E3.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E3.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E3.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E3.BIAYA_BAHAN,"p,m",Rp,Biaya bahan per produk
+L2.E3.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E3.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E3.OVH_GERAK,p,Rp,Overhead mengikuti kegiatan per objek biaya
+L2.E3.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E3.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E3.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E3.BIAYA_PROD,p,Rp,Biaya produksi setelah kredit produk ikutan
+L2.E3.SALDO_WIP,p,Rp,Saldo barang dalam proses
+L2.E3.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E3.HPP,p,Rp,Beban pokok penjualan per produk
+L2.E3.AFKIR,p,Rp,Penghapusan barang jadi
+L2.E3.SALDO_JADI,p,Rp,Saldo barang jadi
+L2.E3.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E3.SALDO_ASET_LAIN,-,Rp,Saldo aset tetap yang dikelola engine
+L2.E3.SALDO_PROVISI_LAIN,-,Rp,Saldo provisi yang dikelola engine
+L3.PRD80.UMPAN_OLAH,-,unit,Umpan gabungan diolah bulan ini
+L3.PRD80.BOBOT_RSV,p,indeks,Bobot biaya gabungan relatif terhadap massa
+L3.PRD80.SUBSIDI_TON,p,Rp/unit,Klaim subsidi per satuan produk
+L3.PRD80.BAYAR_TOP,-,Rp,Pembayaran volume gas tak diambil
+L3.PRD80.DEPLESI_TOTAL,-,Rp,Amortisasi katalis dan turnaround
+L3.PRD80.BEBAN_DIST,c,Rp,Beban distribusi menurut kanal

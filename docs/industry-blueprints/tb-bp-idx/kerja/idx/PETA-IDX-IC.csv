@@ -1,0 +1,132 @@
+kode_idx,nama_id,nama_en,status,paket,paket_baru_id,paket_baru_en,paket_alternatif,engine,kecocokan,catatan
+A111,Produksi & Penyulingan Minyak & Gas,Oil & Gas Production & Refinery,BARU,PRD-57,Migas hulu,Oil and gas upstream,,E3,kuat,Bagian hulu; kilang ke PRD-80
+A111,Produksi & Penyulingan Minyak & Gas,Oil & Gas Production & Refinery,BARU,PRD-80,"Kilang, petrokimia, dan pupuk","Refining, petrochemicals and fertilisers",,E3,kuat,Bagian penyulingan
+A112,Penyimpanan & Distribusi Minyak & Gas,Oil & Gas Storage & Distribution,ADA,OPS-42,,,,"E1, E6",sedang,Agen BBM dan LPG
+A121,Produksi Batu Bara,Coal Production,ADA,PRD-45,,,,E3,kuat,
+A122,Distribusi Batu Bara,Coal Distribution,ADA,OPS-35,,,,E1,sedang,
+A131,Jasa Pengeboran Minyak & Gas,Oil & Gas Drilling Service,BARU,OPS-58,Jasa pengeboran,Drilling services,,E5,kuat,
+A132,"Jasa, Perlengkapan Minyak, Gas & Batu Bara","Oil, Gas, Coal Equipment",ADA,OPS-44,,,,"E7, E6",sedang,
+A211,Peralatan Energi Alternatif,Alternative Energy Equipment,ADA,PRD-23,,,,E2,sedang,
+A221,Bahan Bakar Alternatif,Alternative Fuels,ADA,PRD-12,,,,E3,sedang,
+B111,Barang Kimia Dasar,Basic Chemicals,BARU,PRD-80,"Kilang, petrokimia, dan pupuk","Refining, petrochemicals and fertilisers",,E3,kuat,Dipindah dari PRD-18 setelah tinjauan
+B112,Barang Kimia Pertanian,Agricultural Chemicals,BARU,PRD-80,"Kilang, petrokimia, dan pupuk","Refining, petrochemicals and fertilisers",PRD-18,E3,kuat,Dipindah dari PRD-18 setelah tinjauan
+B113,Barang Kimia Khusus,Specialty Chemicals,ADA,PRD-18,,,,E2,kuat,
+B121,Material Konstruksi,Construction Materials,ADA,PRD-14,,,PRD-47,E3,kuat,
+B131,Wadah & Kemasan,Containers & Packaging,ADA,PRD-17,,,,E2,kuat,
+B141,Aluminium,Aluminium,ADA,PRD-16,,,,E3,kuat,
+B142,Tembaga,Copper,ADA,PRD-16,,,,E3,kuat,
+B143,Emas,Gold,ADA,PRD-45,,,,E3,kuat,
+B144,Baja & Besi,Iron & Steel,ADA,PRD-16,,,,E3,kuat,
+B145,Logam & Mineral Mulia,Precious Metals & Minerals,ADA,PRD-45,,,,E3,kuat,
+B146,Logam & Mineral Lainnya,Diversified Metals & Minerals,ADA,PRD-45,,,,E3,kuat,
+B147,Jasa & Perlengkapan Pertambangan,Mining Equipment & Services,ADA,OPS-44,,,,"E7, E6",kuat,
+B151,Kayu,Timber,ADA,PRD-20,,,,"E2, E3",kuat,
+B152,Kertas,Paper,ADA,PRD-19,,,,E3,kuat,
+B153,Produk Hutan Lainnya,Diversified Forest,BARU,PRD-59,Hutan tanaman industri,Industrial forest plantations,,"E4, E3",kuat,
+C111,Kedirgantaraan & Pertahanan,Aerospace & Defense,BARU,PRD-60,Kedirgantaraan dan pertahanan,Aerospace and defense,,E7,kuat,
+C121,Produk & Perlengkapan Bangunan,Building Products & Fixtures,ADA,PRD-15,,,,"E2, E3",kuat,
+C131,Komponen & Peralatan Kelistrikan,Electrical Components & Equipment,ADA,PRD-23,,,,E2,kuat,
+C132,Alat Kelistrikan Berat,Heavy Electrical Equipment,ADA,PRD-23,,,,E2,sedang,
+C141,Mesin Konstruksi & Kendaraan Berat,Construction Machinery & Heavy Vehicles,BARU,PRD-61,Perakitan kendaraan dan mesin,Vehicle and machinery assembly,,E2,kuat,
+C142,Mesin Pertanian,Agricultural & Farm Machinery,BARU,PRD-61,Perakitan kendaraan dan mesin,Vehicle and machinery assembly,,E2,kuat,
+C143,Mesin & Komponen Perindustrian,Industrial Machinery & Components,BARU,PRD-61,Perakitan kendaraan dan mesin,Vehicle and machinery assembly,,E2,sedang,
+C211,Perdagangan Aneka Barang Perindustrian,Diversified Industrial Trading,ADA,OPS-35,,,OPS-27,E1,kuat,
+C221,Percetakan Komersial,Commercial Printing,ADA,PRD-26,,,,E2,kuat,
+C222,Jasa Pengelolaan Lingkungan & Sarana,Environmental & Facilities Services,BARU,OPS-62,Pengelolaan limbah dan lingkungan,Waste and environmental services,OPS-53,"E6, E5",kuat,
+C223,Peralatan Kantor,Office Supplies,ADA,OPS-35,,,,E1,sedang,Dipindah ke perdagangan barang industri
+C224,Jasa Pendukung Bisnis,Business Support Services,ADA,OPS-53,,,OPS-54,E8,sedang,
+C231,Jasa Personalia,Human Resource & Employment Services,ADA,OPS-52,,,,E8,kuat,
+C232,Jasa Penelitian & Konsultasi,Research & Consulting Services,BARU,OPS-63,Konsultan dan jasa TI,Consulting and IT services,,"E8, E7",kuat,
+C311,Perusahaan Holding Multi Sektor,Multi-sector Holdings,BARU,OPS-64,Perusahaan holding dan investasi,Holding and investment companies,,E9,kuat,
+D111,Ritel & Distributor Obat-obatan,Drug Retail & Distributors,ADA,OPS-29,,,,E1,kuat,
+D112,Ritel & Distributor Makanan,Food Retail & Distributors,ADA,OPS-28,,,,E1,kuat,
+D113,Supermarket,Supermarkets & Convenience Store,ADA,OPS-30,,,,E1,kuat,
+D211,Minuman Keras,Liquors,BARU,PRD-65,Minuman beralkohol,Alcoholic beverages,,E3,kuat,
+D212,Minuman Ringan,Soft Drinks,ADA,PRD-04,,,,"E3, E2",kuat,
+D221,Produk Susu Olahan,Dairy Products,ADA,PRD-04,,,,"E3, E2",kuat,
+D222,Makanan Olahan,Processed Foods,ADA,PRD-02,,,PRD-03; PRD-05; PRD-11; PRD-01,E3,kuat,
+D231,"Ikan, Daging & Produk Unggas","Fish, Meat, & Poultry",ADA,PRD-06,,,PRD-07; PRD-08,E4,kuat,
+D232,Perkebunan & Tanaman Pangan,Plantations & Crops,ADA,PRD-09,,,PRD-10; PRD-13,"E4, E3",kuat,
+D311,Rokok,Tobacco,BARU,PRD-66,Rokok,Tobacco products,,E2,kuat,
+D411,Produk Keperluan Rumah Tangga,Household Products,ADA,PRD-25,,,,E2,kuat,
+D421,Produk Perawatan Tubuh,Personal Care Products,ADA,PRD-25,,,,E2,kuat,
+E111,Suku Cadang Otomotif,Auto Parts & Equipment,ADA,PRD-22,,,,E2,kuat,
+E112,Ban,Tires,ADA,PRD-22,,,,E2,kuat,
+E121,Produsen Mobil,Car Manufacturers,BARU,PRD-61,Perakitan kendaraan dan mesin,Vehicle and machinery assembly,,E2,kuat,
+E122,Produsen Motor,Motorcycle Manufacturers,BARU,PRD-61,Perakitan kendaraan dan mesin,Vehicle and machinery assembly,,E2,kuat,
+E211,Produsen Furnitur Rumah,Home Furnishings,ADA,PRD-20,,,,"E2, E3",kuat,
+E212,Peralatan Rumah Tangga,Household Appliances,ADA,PRD-23,,,,E2,sedang,
+E213,Perlengkapan Rumah Tangga,Housewares & Specialties,ADA,PRD-17,,,,E2,sedang,
+E311,Barang Elektronik Konsumen,Consumer Electronics,ADA,PRD-23,,,,E2,sedang,
+E321,Peralatan Olah Raga & Barang Hobi,Sport Equipment & Hobbies Goods,ADA,PRD-21,,,,E2,lemah,
+E411,"Pakaian, Aksesoris & Tas","Clothing, Accessories & Bags",ADA,PRD-21,,,,E2,kuat,
+E412,Alas Kaki,Footwear,ADA,PRD-21,,,,E2,kuat,
+E413,Tekstil,Textiles,ADA,PRD-21,,,,E2,kuat,
+E511,Fasilitas Permainan,Gaming Venue,ADA,OPS-55,,,,E5,sedang,
+E512,"Hotel, Resor & Kapal Pesiar","Hotels, Resorts & Cruise Lines",ADA,OPS-48,,,,E5,kuat,
+E513,Agen Perjalanan,Travel Agencies,BARU,OPS-67,Agen perjalanan,Travel agencies,,E12,kuat,
+E514,Fasilitas Rekreasi & Olah Raga,Recreational & Sports Facilities,ADA,OPS-55,,,,E5,kuat,
+E515,Rumah Makan,Restaurants,ADA,OPS-33,,,,"E2, E5, E1",kuat,
+E521,Jasa Pendidikan,Education Services,ADA,OPS-51,,,,E5,kuat,
+E522,Jasa Penunjang Konsumen,Consumer Support Services,ADA,OPS-53,,,,E8,lemah,
+E611,Periklanan,Advertising,BARU,OPS-68,Periklanan,Advertising agencies,,"E12, E8",kuat,
+E612,Penyiaran,Broadcasting,BARU,OPS-69,Media siaran dan film,Broadcasting and film,,"E5, E10",kuat,
+E613,Penyiaran Berbayar,Cable & Satellite,BARU,OPS-69,Media siaran dan film,Broadcasting and film,,"E5, E10",kuat,
+E614,Penerbitan,Consumer Publishing,ADA,PRD-26,,,,E2,sedang,
+E621,Hiburan & Film,Entertainment & Movie Production,BARU,OPS-69,Media siaran dan film,Broadcasting and film,OPS-55,"E5, E10",kuat,
+E711,Distributor Barang Konsumen,Consumer Distributors,ADA,OPS-28,,,OPS-27,E1,kuat,
+E721,Ritel Internet & Homeshop,Internet & Homeshop Retail,BARU,OPS-70,Ritel online dan marketplace,Online retail and marketplaces,,"E1, E12",kuat,
+E731,Department Store,Department Stores,ADA,OPS-31,,,,E1,kuat,
+E741,Ritel Pakaian & Tekstil,Apparel & Textile Retail,ADA,OPS-31,,,,E1,kuat,
+E742,Ritel Elektronik,Electronics Retail,ADA,OPS-32,,,,E1,kuat,
+E743,Ritel Barang Rumah Tangga,Home Improvement Retail,ADA,OPS-30,,,,E1,sedang,
+E744,Toko Khusus,Specialty Stores,ADA,OPS-31,,,,E1,sedang,
+E745,Ritel Otomotif,Automotive Retail,ADA,OPS-34,,,,E1,kuat,
+F111,Peralatan Kesehatan,Healthcare Equipment,ADA,PRD-24,,,,E2,kuat,
+F112,Penyedia & Distribusi Perlengkapan Kesehatan,Healthcare Supplies & Distributions,ADA,OPS-29,,,,E1,kuat,
+F121,Penyedia Jasa Kesehatan,Healthcare Providers,ADA,OPS-49,,,,"E5, E8",kuat,
+F211,Farmasi,Pharmaceuticals,BARU,PRD-71,Farmasi,Pharmaceuticals,,E2,kuat,
+F221,Riset Kesehatan,Healthcare Research,ADA,OPS-50,,,,E8,sedang,
+G111,Bank,Banks,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G211,Pembiayaan Konsumen,Consumer Financing,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G221,Modal Ventura,Venture Capital,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G222,Pembiayaan Usaha Khusus,Specialize Business Financing,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G311,Manajemen Investasi,Investment Management,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G312,Bank Investasi & Perantara Perdagangan,Investment Banking & Brokerage Services,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G313,Penyelenggara Pasar,Market Operators,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G314,Pendukung Jasa Investasi,Investment Service Support,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G411,Pialang Asuransi,Insurance Brokers,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G412,Asuransi Umum,General Insurance,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G413,Asuransi Jiwa,Life Insurance,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G414,Reasuransi,Reinsurance,LUAR,,,,,,,"Bank, pembiayaan, sekuritas, dan asuransi dikecualikan pemilik"
+G511,Perusahaan Holding Keuangan,Financial Holdings,BARU,OPS-64,Perusahaan holding dan investasi,Holding and investment companies,,E9,sedang,
+G512,Perusahaan Investasi,Investment Companies,BARU,OPS-64,Perusahaan holding dan investasi,Holding and investment companies,,E9,kuat,
+H111,Pengembang & Operator Real Estat,Real Estate Development & Management,BARU,PRD-72,Pengembang real estat,Real estate developers,OPS-56,"E11, E5",kuat,
+H112,Jasa Real Estat,Real Estate Services,ADA,OPS-53,,,,E8,lemah,
+I111,Aplikasi & Jasa Internet Online,Applications & Services,BARU,OPS-73,Aplikasi dan platform internet,Internet applications and platforms,,"E12, E10",kuat,
+I121,Jasa & Konsultan TI,IT Services & Consulting,BARU,OPS-63,Konsultan dan jasa TI,Consulting and IT services,OPS-36,"E8, E7",kuat,
+I131,Perangkat Lunak,Software,BARU,OPS-74,Perangkat lunak,Software,,"E10, E8",kuat,
+I211,Peralatan Jaringan,Networking Equipment,ADA,PRD-23,,,,E2,sedang,
+I221,Perangkat Komputer,Computer Hardware,ADA,PRD-23,,,OPS-36,E2,sedang,
+I231,Perangkat & Instrumen Elektronik,Electronic Equipment & Instruments,ADA,PRD-23,,,,E2,sedang,
+I232,Komponen Elektronik & Semi Konduktor,Electronic Components & Semiconductors,ADA,PRD-23,,,,E2,lemah,
+J111,Operator Bandar Udara,Airport Operators,BARU,OPS-75,"Konsesi tol, rel, dan bandara","Toll road, rail track and airport concessions",,E5,kuat,
+J112,Operator Jalan Tol & Rel,Highways & Railtracks,BARU,OPS-75,"Konsesi tol, rel, dan bandara","Toll road, rail track and airport concessions",,E5,kuat,
+J113,Operator Pelabuhan,Marine Ports & Services,ADA,OPS-43,,,,E5,kuat,
+J211,Konstruksi Bangunan,Heavy Constructions & Civil Engineering,ADA,OPS-46,,,,E7,kuat,
+J311,Jasa Telekomunikasi Kabel,Wired Telecommunication Service,BARU,OPS-76,Telekomunikasi,Telecommunications,,"E10, E5",kuat,
+J312,Jasa Telekomunikasi Terintegrasi,Integrated Telecommunication Service,BARU,OPS-76,Telekomunikasi,Telecommunications,,"E10, E5",kuat,
+J321,Jasa Telekomunikasi Nirkabel,Wireless Telecommunication Services,BARU,OPS-76,Telekomunikasi,Telecommunications,,"E10, E5",kuat,
+J411,Utilitas Listrik,Electric Utilities,BARU,PRD-77,Utilitas listrik,Electric utilities,,"E3, E5",kuat,
+J421,Utilitas Gas,Gas Utilities,BARU,OPS-78,Utilitas gas dan air,Gas and water utilities,,"E3, E10",kuat,
+J431,Utilitas Air,Water Utilities,BARU,OPS-78,Utilitas gas dan air,Gas and water utilities,,"E3, E10",kuat,
+K111,Maskapai Penerbangan,Airlines,BARU,OPS-79,"Angkutan berjadwal: udara, laut penumpang, kereta",Scheduled passenger transport,,"E6, E5",kuat,
+K121,Pengangkutan Laut Penumpang,Passenger Marine Transportation,BARU,OPS-79,"Angkutan berjadwal: udara, laut penumpang, kereta",Scheduled passenger transport,OPS-38,"E6, E5",kuat,Keluarga angkutan berjadwal
+K131,Kereta Api,Rail,BARU,OPS-79,"Angkutan berjadwal: udara, laut penumpang, kereta",Scheduled passenger transport,,"E6, E5",kuat,Keluarga angkutan berjadwal
+K132,Transportasi Jalanan,Road Transportation,ADA,OPS-41,,,,E6,kuat,
+K211,Logistik & Pengantaran,Logistics & Deliveries,ADA,OPS-39,,,OPS-37; OPS-38; OPS-40,"E6, E1",kuat,
+Z111,Reksadana / ETF,Mutual Fund / ETFs,LUAR,,,,,,,"Produk investasi, bukan perusahaan operasi"
+Z112,Dana Investasi Real Estate,Real Estate Investment Trusts,LUAR,,,,,,,"Produk investasi, bukan perusahaan operasi"
+Z113,Dana Investasi Infrastruktur,Infrastructure Investment Trusts,LUAR,,,,,,,"Produk investasi, bukan perusahaan operasi"
+Z211,Obligasi Pemerintah,Government Bonds,LUAR,,,,,,,"Produk investasi, bukan perusahaan operasi"
+Z212,Obligasi Korporasi,Corporate Bonds,LUAR,,,,,,,"Produk investasi, bukan perusahaan operasi"

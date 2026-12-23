@@ -1,0 +1,26 @@
+nama,id,lama,baru
+faktor serap ubin tanpa batas atas 1,L2.E3.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL)",L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL
+upah langsung ubin dibagi menurut jam mesin,L2.E3.UPAH_PRODUK,L2.E3.JAM_ORANG_P[p] / JUMLAH_p(L2.E3.JAM_ORANG_P[p]),L2.E3.JAM_MESIN_P[p] / JUMLAH_p(L2.E3.JAM_MESIN_P[p])
+susut terima bahan ubin mengalikan harga,L2.E3.HARGA_BAHAN,/ (L1.0.SATU - L2.E3.REFAKSI_PCT[m]),* (L1.0.SATU - L2.E3.REFAKSI_PCT[m])
+energi ubin dari m2 keluar tahap,L2.E3.ENERGI,"L2.E3.INPUT_STASIUN[p,s]","L2.E3.OUTPUT_STASIUN[p,s]"
+energi sanitasi dari unit masuk stasiun,L2.E2.ENERGI,"L2.E2.OUTPUT_STASIUN[p,s]","L2.E2.INPUT_STASIUN[p,s]"
+ikutan ubin dinilai pada harga jual penuh,L2.E3.NRV_IKUTAN, * (L1.0.SATU - L2.E3.BIAYA_IKUTAN_PCT[b]),
+kredit ikutan tidak mengurangi biaya produksi ubin,L2.E3.BIAYA_PROD, - L2.E3.KREDIT_IKUTAN[p],
+beban pokok ikutan tidak masuk beban pokok ubin,L2.E3.IF_HPP, + JUMLAH_b(L2.E3.HPP_IKUTAN[b]),
+ikutan ubin dari m2 keluar sortir,L2.E3.IKUTAN_STASIUN,"L2.E3.INPUT_STASIUN[p,s]","L2.E3.OUTPUT_STASIUN[p,s]"
+sampel uji tidak mengurangi rendemen sortir,L3.PRD15.REND_SORTIR, - L3.PRD15.SAMPEL_UJI[p],
+daur ulang body tanpa regrind sortir,L3.PRD15.REWORK_E3, + L3.PRD15.REGRIND_RATE[p],
+harga ubin tanpa premi seri,L3.PRD15.HARGA_SERI, * (L1.0.SATU + L3.PRD15.PREMIUM_SERI[p]),
+tarif pool listrik ubin tanpa indeks inflasi,L2.E3.POOL_LISTRIK_GERAK, * L1.1.IDX_INFL,
+utilisasi ubin memakai jam shift tambahan,L2.E3.UTILISASI,L2.E3.JAM_MESIN[s] / L2.E3.JAM_TERSEDIA[s],L2.E3.JAM_MESIN[s] / L2.E3.JAM_EFEKTIF[s]
+biaya shift sanitasi tanpa indeks upah,L2.E2.BIAYA_SHIFT, * L1.1.IDX_UPAH,
+biaya shift sanitasi dibagi menurut jam orang,L2.E2.SHIFT_PRODUK,"L2.E2.JAM_MESIN_UNIT[p,s] / L2.E2.JAM_MESIN[s]","L2.E2.JAM_ORANG_UNIT[p,s] / L2.E2.JAM_ORANG[s]"
+sisa upah sanitasi tanpa mengurangi biaya shift,L2.E2.UPAH_PRODUK,- L2.E2.IF_UPAH_VARIABEL),- L2.E2.UPAH_VARIABEL)
+potongan lot bahan sanitasi tanpa porsi lot,L3.PRD15.HARGA_LANDED_E2,L3.PRD15.POTONGAN_E2[m] * L3.PRD15.PORSI_POTONG_E2[m],L3.PRD15.POTONGAN_E2[m]
+ubin lantai paket dihitung dari unit dituang,L2.E2.PAKAI_STD,"L2.E2.VOL_PROD[p], JIKA(","L2.E2.INPUT_UNIT[p], JIKA("
+produk KW dikurangi porsi daur ulang slip,L2.E2.PDPT_GRADE2,* L2.E2.NRV_GRADE2[p],* L2.E2.NRV_GRADE2[p] * (L1.0.SATU - L2.E2.REWORK_PCT[p])
+barang dalam proses sanitasi dibagi hari kerja,L2.E2.SALDO_WIP,/ L1.1.HARI_KAL,/ L1.1.HARI_KERJA
+penjualan internal tidak dieliminasi dari beban pokok,L1.15.HPP, - L2.IF.PDPT_INTERNAL,
+pembelian bersih tanpa pengurangan penjualan internal,L1.14.UTANG_BAHAN, - L2.IF.PDPT_INTERNAL,
+energi proses ubin tidak ikut biaya konversi diserap,L2.E3.BIAYA_KONVERSI, + L2.E3.ENERGI[p],
+overhead sanitasi tidak ikut biaya konversi diserap,L2.E2.BIAYA_KONVERSI, + L2.E2.OVH_PRODUK[p],

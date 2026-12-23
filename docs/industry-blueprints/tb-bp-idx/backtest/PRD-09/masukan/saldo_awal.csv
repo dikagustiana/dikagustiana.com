@@ -1,0 +1,123 @@
+id,indeks,nilai
+L1.15.KAS,,15000000000
+L1.14.PIUTANG,c=kilang dan pembeli domestik,7000000000
+L1.14.CKPN_SALDO,c=kilang dan pembeli domestik,21000000
+L1.14.PIUTANG,c=pembeli ekspor,9000000000
+L1.14.CKPN_SALDO,c=pembeli ekspor,18000000
+L1.14.PIUTANG,c=PKS sendiri,0
+L1.14.CKPN_SALDO,c=PKS sendiri,0
+L1.14.PIUTANG,c=pabrik kelapa sawit pihak ketiga,250000000
+L1.14.CKPN_SALDO,c=pabrik kelapa sawit pihak ketiga,1250000
+L2.E4.POP,h=blok tanaman belum menghasilkan,53000
+L2.E4.MASUK_KUM,h=blok tanaman belum menghasilkan,54400
+L2.E4.KELUAR_KUM,h=blok tanaman belum menghasilkan,1400
+L2.E4.UMUR,h=blok tanaman belum menghasilkan,540
+L2.E4.BOBOT,h=blok tanaman belum menghasilkan,0
+L2.E4.KG_HIDUP,h=blok tanaman belum menghasilkan,0
+L2.E4.HASIL_KG_KUM,h=blok tanaman belum menghasilkan,0
+L2.E4.BIO_BIAYA,h=blok tanaman belum menghasilkan,28000000000
+L2.E4.ADJ_NW,h=blok tanaman belum menghasilkan,0
+L2.E4.POP,h=blok tanaman menghasilkan muda,94500
+L2.E4.MASUK_KUM,h=blok tanaman menghasilkan muda,95200
+L2.E4.KELUAR_KUM,h=blok tanaman menghasilkan muda,700
+L2.E4.UMUR,h=blok tanaman menghasilkan muda,2000
+L2.E4.BOBOT,h=blok tanaman menghasilkan muda,0
+L2.E4.KG_HIDUP,h=blok tanaman menghasilkan muda,0
+L2.E4.HASIL_KG_KUM,h=blok tanaman menghasilkan muda,0
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan muda,38500000000
+L2.E4.ADJ_NW,h=blok tanaman menghasilkan muda,0
+L2.E4.POP,h=blok tanaman menghasilkan prima,165000
+L2.E4.MASUK_KUM,h=blok tanaman menghasilkan prima,169000
+L2.E4.KELUAR_KUM,h=blok tanaman menghasilkan prima,4000
+L2.E4.UMUR,h=blok tanaman menghasilkan prima,4000
+L2.E4.BOBOT,h=blok tanaman menghasilkan prima,0
+L2.E4.KG_HIDUP,h=blok tanaman menghasilkan prima,0
+L2.E4.HASIL_KG_KUM,h=blok tanaman menghasilkan prima,0
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan prima,52000000000
+L2.E4.ADJ_NW,h=blok tanaman menghasilkan prima,0
+L2.E4.POP,h=blok tanaman menghasilkan tua,70000
+L2.E4.MASUK_KUM,h=blok tanaman menghasilkan tua,72000
+L2.E4.KELUAR_KUM,h=blok tanaman menghasilkan tua,2000
+L2.E4.UMUR,h=blok tanaman menghasilkan tua,7300
+L2.E4.BOBOT,h=blok tanaman menghasilkan tua,0
+L2.E4.KG_HIDUP,h=blok tanaman menghasilkan tua,0
+L2.E4.HASIL_KG_KUM,h=blok tanaman menghasilkan tua,0
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan tua,7200000000
+L2.E4.ADJ_NW,h=blok tanaman menghasilkan tua,0
+L2.E4.STOK_UNIT,m=pupuk,150000
+L2.E4.SALDO_BAHAN,m=pupuk,1080000000
+L2.E4.STOK_UNIT,m=herbisida dan pestisida,3000
+L2.E4.SALDO_BAHAN,m=herbisida dan pestisida,255000000
+L2.E4.STOK_KG,p=TBS panen kebun,80000
+L2.E4.SALDO_HASIL,p=TBS panen kebun,92000000
+L2.E4.UTANG_PLASMA,,0
+L2.E3.STOK_UNIT,m=TBS kebun sendiri,120000
+L2.E3.SALDO_BAHAN,m=TBS kebun sendiri,138000000
+L2.E3.STOK_UNIT,m=TBS plasma,60000
+L2.E3.SALDO_BAHAN,m=TBS plasma,157800000
+L2.E3.STOK_UNIT,m=TBS pihak ketiga,50000
+L2.E3.SALDO_BAHAN,m=TBS pihak ketiga,127500000
+L2.E3.STOK_UNIT,m=jasa angkut TBS,0
+L2.E3.SALDO_BAHAN,m=jasa angkut TBS,0
+L2.E3.STOK_UNIT,m=bahan kimia dan penolong PKS,2000
+L2.E3.SALDO_BAHAN,m=bahan kimia dan penolong PKS,50000000
+L2.E3.SALDO_WIP,p=CPO,190000000
+L2.E3.STOK_JADI_UNIT,p=CPO,600000
+L2.E3.SALDO_JADI,p=CPO,4560000000
+L2.E3.STOK_IKUTAN_UNIT,b=tandan kosong,300000
+L2.E3.SALDO_IKUTAN,b=tandan kosong,8400000
+L2.E3.STOK_IKUTAN_UNIT,b=inti sawit,120000
+L2.E3.SALDO_IKUTAN,b=inti sawit,876000000
+L2.E3.STOK_IKUTAN_UNIT,b=cangkang,200000
+L2.E3.SALDO_IKUTAN,b=cangkang,200000000
+L1.11.HARGA,a=mesin dan instalasi PKS,85000000000
+L1.11.AKUM,a=mesin dan instalasi PKS,34000000000
+L1.11.ADP,a=mesin dan instalasi PKS,0
+L1.11.HARGA,a=jalan jembatan dan bangunan kebun,30000000000
+L1.11.AKUM,a=jalan jembatan dan bangunan kebun,17000000000
+L1.11.ADP,a=jalan jembatan dan bangunan kebun,0
+L1.11.HARGA,a=boiler dan turbin baru,0
+L1.11.AKUM,a=boiler dan turbin baru,0
+L1.11.ADP,a=boiler dan turbin baru,0
+L1.11.HARGA,a=truk tangki CPO,2400000000
+L1.11.AKUM,a=truk tangki CPO,960000000
+L1.11.ADP,a=truk tangki CPO,0
+L1.11.HARGA,a=peralatan kantor,300000000
+L1.11.AKUM,a=peralatan kantor,150000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,25000000000
+L1.12.PINJAMAN,f=rekening koran,5000000000
+L1.12.ROU,l=tangki timbun sewaan,0
+L1.12.LIAB_SEWA,l=tangki timbun sewaan,0
+L1.12.PREPAID_SALDO,,150000000
+L1.12.AKRUAL,,400000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,2600000000
+L1.14.UTANG_LAIN,,900000000
+L1.9.UTANG_GAJI,k=LANGSUNG,260000000
+L1.9.UTANG_BPJS,k=LANGSUNG,55000000
+L1.9.UTANG_THR,k=LANGSUNG,1200000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,24000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,5000000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,110000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,46000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,10000000
+L1.9.UTANG_THR,k=STAF_PABRIK,210000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,7000000
+L1.9.UTANG_BPJS,k=JUAL,1500000
+L1.9.UTANG_THR,k=JUAL,32000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,40000000
+L1.9.UTANG_BPJS,k=UMUM,9000000
+L1.9.UTANG_THR,k=UMUM,190000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,3500000000
+L1.13.SALDO_PPN,,600000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,120000000000
+L1.13.SALDO_LABA,,70184950000
+L1.13.AKUM_OCI,,0

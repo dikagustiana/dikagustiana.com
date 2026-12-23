@@ -1,0 +1,277 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L3.OPS40.POSISI_FISIK,t=posisi palet dingin,*,1200
+L3.OPS40.LUAS_POSISI,t=posisi palet dingin,*,1.5
+L2.E5.PUTARAN,t=posisi palet dingin,*,1
+L2.E5.BASIS_UPAH,t=posisi palet dingin,*,JAM
+L3.OPS40.POSISI_FISIK,t=posisi palet beku,*,800
+L3.OPS40.LUAS_POSISI,t=posisi palet beku,*,1.5
+L2.E5.PUTARAN,t=posisi palet beku,*,1
+L2.E5.BASIS_UPAH,t=posisi palet beku,*,BORONG
+L3.OPS40.POSISI_FISIK,t=area dedicated,*,400
+L3.OPS40.LUAS_POSISI,t=area dedicated,*,2
+L2.E5.PUTARAN,t=area dedicated,*,1
+L2.E5.BASIS_UPAH,t=area dedicated,*,BULANAN
+L3.OPS40.POSISI_TUTUP,t=posisi palet dingin,2027-02,40
+L2.E5.HARI_TUTUP,t=posisi palet beku,2027-03,2
+L2.E5.HARI_TUTUP,t=area dedicated,2027-03,1
+L3.OPS40.PALET_DIMINTA,t=posisi palet dingin|c=pelanggan kontrak,2027-01,18000
+L3.OPS40.PALET_DIMINTA,t=posisi palet dingin|c=pelanggan kontrak,2027-02,19000
+L3.OPS40.PALET_DIMINTA,t=posisi palet dingin|c=pelanggan kontrak,2027-03,16000
+L3.OPS40.PALET_DIMINTA,t=posisi palet dingin|c=pelanggan spot,2027-01,10000
+L3.OPS40.PALET_DIMINTA,t=posisi palet dingin|c=pelanggan spot,2027-02,16000
+L3.OPS40.PALET_DIMINTA,t=posisi palet dingin|c=pelanggan spot,2027-03,8000
+L3.OPS40.PALET_DIMINTA,t=posisi palet beku|c=pelanggan kontrak,2027-01,14000
+L3.OPS40.PALET_DIMINTA,t=posisi palet beku|c=pelanggan kontrak,2027-02,13000
+L3.OPS40.PALET_DIMINTA,t=posisi palet beku|c=pelanggan kontrak,2027-03,12000
+L3.OPS40.PALET_DIMINTA,t=posisi palet beku|c=pelanggan spot,2027-01,6000
+L3.OPS40.PALET_DIMINTA,t=posisi palet beku|c=pelanggan spot,2027-02,5600
+L3.OPS40.PALET_DIMINTA,t=posisi palet beku|c=pelanggan spot,2027-03,5000
+L3.OPS40.PALET_DIMINTA,t=area dedicated|c=pelanggan dedicated,2027-01,8000
+L3.OPS40.PALET_DIMINTA,t=area dedicated|c=pelanggan dedicated,2027-02,7600
+L3.OPS40.PALET_DIMINTA,t=area dedicated|c=pelanggan dedicated,2027-03,8400
+L3.OPS40.TARIF_PALET_HARI,t=posisi palet dingin|c=pelanggan kontrak,*,9000
+L3.OPS40.TARIF_PALET_HARI,t=posisi palet dingin|c=pelanggan spot,*,11000
+L3.OPS40.TARIF_PALET_HARI,t=posisi palet beku|c=pelanggan kontrak,*,12000
+L3.OPS40.TARIF_PALET_HARI,t=posisi palet beku|c=pelanggan spot,*,14500
+L3.OPS40.TARIF_PALET_HARI,t=area dedicated|c=pelanggan dedicated,*,5000
+L3.OPS40.SEWA_AREA_BULAN,t=area dedicated|c=pelanggan dedicated,*,186000
+L3.OPS40.MINIMUM_CHARGE,t=posisi palet beku|c=pelanggan kontrak,*,12400
+L3.OPS40.POSISI_SEWA_TETAP,t=area dedicated|c=pelanggan dedicated,*,300
+L3.OPS40.DISKON_KONTRAK,t=posisi palet dingin|c=pelanggan kontrak,*,0.05
+L3.OPS40.DISKON_KONTRAK,t=posisi palet beku|c=pelanggan kontrak,*,0.04
+L3.OPS40.DISKON_KONTRAK,t=area dedicated|c=pelanggan dedicated,*,0.03
+L3.OPS40.KLAIM_SUHU_PCT,t=posisi palet dingin|c=pelanggan kontrak,*,0.002
+L3.OPS40.KLAIM_SUHU_PCT,t=posisi palet beku|c=pelanggan kontrak,*,0.004
+L3.OPS40.KLAIM_SUHU_PCT,t=posisi palet beku|c=pelanggan spot,*,0.006
+L3.OPS40.KLAIM_HILANG_PCT,t=posisi palet dingin|c=pelanggan kontrak,*,0.001
+L3.OPS40.KLAIM_HILANG_PCT,t=posisi palet dingin|c=pelanggan spot,*,0.002
+L3.OPS40.KLAIM_HILANG_PCT,t=area dedicated|c=pelanggan dedicated,*,0.001
+L3.OPS40.LAMA_SIMPAN,t=posisi palet dingin,*,10
+L3.OPS40.KG_PER_PALET,t=posisi palet dingin,*,600
+L3.OPS40.JASA_TAMBAHAN_POSISI,t=posisi palet dingin,*,0.02
+L3.OPS40.JAM_KOMPRESOR,t=posisi palet dingin,*,0.05
+L3.OPS40.JAM_ORANG_PALET,t=posisi palet dingin,*,0.5
+L3.OPS40.LAMA_SIMPAN,t=posisi palet beku,*,20
+L3.OPS40.KG_PER_PALET,t=posisi palet beku,*,800
+L3.OPS40.PORSI_BLAST,t=posisi palet beku,*,0.25
+L3.OPS40.JASA_TAMBAHAN_POSISI,t=posisi palet beku,*,0.01
+L3.OPS40.JAM_KOMPRESOR,t=posisi palet beku,*,0.08
+L3.OPS40.JAM_ORANG_PALET,t=posisi palet beku,*,0.6
+L3.OPS40.LAMA_SIMPAN,t=area dedicated,*,25
+L3.OPS40.KG_PER_PALET,t=area dedicated,*,700
+L3.OPS40.PORSI_BLAST,t=area dedicated,*,0.1
+L3.OPS40.JASA_TAMBAHAN_POSISI,t=area dedicated,*,0.05
+L3.OPS40.JAM_KOMPRESOR,t=area dedicated,*,0.06
+L3.OPS40.JAM_ORANG_PALET,t=area dedicated,*,0.4
+L3.OPS40.KG_BATCH,,*,4000
+L3.OPS40.JAM_BATCH,,*,8
+L2.E5.JAM_ORANG_HARI,,*,8
+L2.E5.HC_HARIAN,,*,30
+L3.OPS40.TARIF_HANDLING_MASUK,c=pelanggan kontrak,*,20000
+L3.OPS40.TARIF_HANDLING_MASUK,c=pelanggan spot,*,24000
+L3.OPS40.TARIF_HANDLING_MASUK,c=pelanggan dedicated,*,18000
+L3.OPS40.TARIF_HANDLING_KELUAR,c=pelanggan kontrak,*,18000
+L3.OPS40.TARIF_HANDLING_KELUAR,c=pelanggan spot,*,22000
+L3.OPS40.TARIF_HANDLING_KELUAR,c=pelanggan dedicated,*,16000
+L3.OPS40.TARIF_BLASTING,c=pelanggan kontrak,*,450
+L3.OPS40.TARIF_BLASTING,c=pelanggan spot,*,520
+L3.OPS40.TARIF_BLASTING,c=pelanggan dedicated,*,400
+L3.OPS40.TARIF_JASA_TAMBAHAN,c=pelanggan kontrak,*,15000
+L3.OPS40.TARIF_JASA_TAMBAHAN,c=pelanggan spot,*,18000
+L3.OPS40.TARIF_JASA_TAMBAHAN,c=pelanggan dedicated,*,14000
+L2.E5.TERIMA_MUKA,c=pelanggan dedicated,2027-01,90000000
+L2.E5.TERIMA_MUKA,c=pelanggan kontrak,2027-03,60000000
+L2.E5.MASA_MUKA,c=pelanggan dedicated,*,3
+L2.E5.MASA_MUKA,c=pelanggan kontrak,*,2
+L2.E5.DEPOSIT_TERIMA,c=pelanggan spot,2027-01,10000000
+L2.E5.DEPOSIT_KEMBALI,c=pelanggan kontrak,2027-02,5000000
+L2.E5.DEPOSIT_POTONG,c=pelanggan spot,2027-03,3000000
+L2.E5.HARI_BELUM_TAGIH,c=pelanggan kontrak,*,3
+L2.E5.HARI_BELUM_TAGIH,c=pelanggan dedicated,*,5
+L2.E5.BEBAN_JUAL_LAIN,c=pelanggan kontrak,2027-01,4000000
+L2.E5.BEBAN_JUAL_LAIN,c=pelanggan kontrak,2027-02,4000000
+L2.E5.BEBAN_JUAL_LAIN,c=pelanggan kontrak,2027-03,5000000
+L2.E5.BEBAN_JUAL_LAIN,c=pelanggan spot,2027-01,1500000
+L2.E5.BEBAN_JUAL_LAIN,c=pelanggan spot,2027-02,1500000
+L2.E5.BEBAN_JUAL_LAIN,c=pelanggan spot,2027-03,1500000
+L3.OPS40.REFRIGERAN_POSISI_HARI,t=posisi palet dingin,*,0.002
+L3.OPS40.KWH_POSISI_HARI,t=posisi palet dingin,*,1.5
+L3.OPS40.REFRIGERAN_POSISI_HARI,t=posisi palet beku,*,0.004
+L3.OPS40.KWH_POSISI_HARI,t=posisi palet beku,*,3
+L3.OPS40.REFRIGERAN_POSISI_HARI,t=area dedicated,*,0.003
+L3.OPS40.KWH_POSISI_HARI,t=area dedicated,*,2
+L3.OPS40.PEMBUNGKUS_PALET,,*,0.25
+L3.OPS40.KWH_PER_KG_BLAST,,*,0.15
+L3.OPS40.TARIF_LISTRIK,,*,1500
+L2.E5.HARGA_LOKAL,m=bahan pembungkus,2027-01,40000
+L2.E5.HARGA_LOKAL,m=bahan pembungkus,2027-02,40000
+L2.E5.HARGA_LOKAL,m=bahan pembungkus,2027-03,42000
+L2.E5.DIO_BAHAN,m=bahan pembungkus,*,10
+L2.E5.HARGA_LOKAL,m=refrigeran,2027-01,150000
+L2.E5.HARGA_LOKAL,m=refrigeran,2027-02,155000
+L2.E5.HARGA_LOKAL,m=refrigeran,2027-03,155000
+L2.E5.DIO_BAHAN,m=refrigeran,*,30
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L2.E5.TARIF_BORONG,t=posisi palet beku,*,900
+L2.E5.TARIF_BORONG_Q,q=handling masuk,*,2000
+L2.E5.TARIF_BORONG_Q,q=blasting,*,40
+L2.E5.PORSI_BERSAMA,,*,1
+L2.E5.POOL_LISTRIK_DASAR,,*,20000000
+L2.E5.POOL_AIR_DASAR,,*,6000000
+L2.E5.POOL_PEML_ALAT_DASAR,,*,9000000
+L2.E5.POOL_PEML_BANG_DASAR,,*,5000000
+L2.E5.POOL_KEBERSIHAN_DASAR,,*,7000000
+L2.E5.POOL_MUTU_DASAR,,*,4000000
+L2.E5.POOL_ASURANSI_DASAR,,*,3000000
+L2.E5.POOL_LISTRIK_TARIF,,*,5000
+L2.E5.POOL_AIR_TARIF,,*,100
+L2.E5.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E5.POOL_VAR_PCT,g=listrik fasilitas,*,0.5
+L2.E5.POOL_VAR_PCT,g=air dan utilitas,*,0.4
+L2.E5.POOL_VAR_PCT,g=pemeliharaan peralatan,*,0.3
+L2.E5.OKUPANSI_NORMAL,,*,0.8
+L1.9.HC_DASAR,k=LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,4
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3800000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,3
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,3
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,4
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.12.HARI_AKRUAL,,*,6
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,5000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,6000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,1500000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,10000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,3000000
+L1.18.BIAYA_BERSAMA,,2027-01,16000000
+L1.18.BIAYA_BERSAMA,,2027-02,16000000
+L1.18.BIAYA_BERSAMA,,2027-03,16000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.KIRIM_UNIT,c=pelanggan kontrak,*,150
+L1.8.KIRIM_UNIT,c=pelanggan spot,*,250
+L1.8.KOMISI_PCT,c=pelanggan spot,*,0.02
+L1.8.PROMOSI_DASAR,,*,6000000
+L1.8.LISTING,c=pelanggan kontrak,2027-01,3000000
+L1.8.LISTING,c=pelanggan kontrak,2027-03,3000000
+L1.14.CKPN_PCT,c=pelanggan kontrak,*,0.01
+L1.14.DSO,c=pelanggan kontrak,*,30
+L1.14.CKPN_PCT,c=pelanggan spot,*,0.03
+L1.14.DSO,c=pelanggan spot,*,14
+L1.14.CKPN_PCT,c=pelanggan dedicated,*,0.005
+L1.14.DSO,c=pelanggan dedicated,*,20
+L1.14.DPO_BAHAN,,*,25
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=bangunan gudang berpendingin,*,PABRIK
+L1.11.UMUR,a=bangunan gudang berpendingin,*,240
+L1.11.TGL,a=bangunan gudang berpendingin,*,2022-01
+L1.11.HARGA_AWAL,a=bangunan gudang berpendingin,*,3600000000
+L1.11.AKUM_AWAL,a=bangunan gudang berpendingin,*,900000000
+L1.11.TUJUAN,a=mesin pendingin,*,PABRIK
+L1.11.UMUR,a=mesin pendingin,*,120
+L1.11.NILAI_SISA,a=mesin pendingin,*,120000000
+L1.11.TGL,a=mesin pendingin,*,2023-01
+L1.11.HARGA_AWAL,a=mesin pendingin,*,1200000000
+L1.11.AKUM_AWAL,a=mesin pendingin,*,432000000
+L1.11.TUJUAN,a=rak dan pendingin baru,*,PABRIK
+L1.11.UMUR,a=rak dan pendingin baru,*,60
+L1.11.NILAI_SISA,a=rak dan pendingin baru,*,30000000
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,48000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=rak dan pendingin baru,2027-01,200000000
+L1.11.CAPEX,a=rak dan pendingin baru,2027-02,100000000
+L1.11.BULAN_SIAP,a=rak dan pendingin baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=forklift sewa,*,PABRIK
+L1.12.MULAI_SEWA,l=forklift sewa,*,2027-02
+L1.12.MASA_SEWA,l=forklift sewa,*,24
+L1.12.DISKONTO,l=forklift sewa,*,0.12
+L1.12.BAYAR_SEWA,l=forklift sewa,2027-02,12000000
+L1.12.BAYAR_SEWA,l=forklift sewa,2027-03,12000000
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.PROVISI_BEBAN,,2027-01,6000000
+L1.12.PROVISI_PAKAI,,2027-03,2500000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.14
+L1.12.ANGSURAN,f=kredit investasi,2027-01,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,25000000
+L1.12.PLAFON,f=rekening koran,*,500000000
+L1.12.KAS_MIN,,*,200000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_KENA_PPN,c=pelanggan kontrak,*,1
+L1.13.PORSI_KENA_PPN,c=pelanggan spot,*,0.9
+L1.13.PORSI_KENA_PPN,c=pelanggan dedicated,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.13.PPH25,,2027-01,8000000
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,8000000
+L1.13.KOREKSI,,2027-02,2000000
+L1.13.PPH25,,2027-02,8000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,9500000
+L1.13.KOREKSI,,2027-03,2000000
+L1.13.PPH25,,2027-03,8000000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,9000000
+L1.13.BAYAR_PPH29,,2027-03,15000000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.13.DIVIDEN,,2027-03,300000000

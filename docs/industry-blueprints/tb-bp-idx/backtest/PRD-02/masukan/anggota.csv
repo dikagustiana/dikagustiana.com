@@ -1,0 +1,50 @@
+dimensi,lingkup,anggota,atribut
+p,E3,daging olahan beku,
+p,E3,ikan olahan beku,
+p,E3,siap saji beku,
+c,E3,ritel modern,
+c,E3,horeka dan institusi,
+c,E3,distributor beku,
+c,E3,daring,
+s,E3,thawing,L2.E3.BASIS_UPAH=JAM
+s,E3,penggilingan,L2.E3.BASIS_UPAH=JAM
+s,E3,pembentukan,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pemasakan,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pembekuan,L2.E3.BASIS_UPAH=JAM
+s,E3,pengemasan,L2.E3.BASIS_UPAH=BORONG
+m,E3,protein bahan baku,
+m,E3,bahan pengisi dan bumbu,
+m,E3,minyak goreng,
+m,E3,kemasan primer,
+m,E3,karton kemasan,
+b,E3,trimming dan potongan,
+b,E3,produk turun kelas,
+j,E3,gas,
+j,E3,listrik pembekuan,
+j,E3,uap,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,lini produksi beku,L1.11.TUJUAN=PABRIK
+a,L1,freezer spiral baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan berpendingin,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang beku sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

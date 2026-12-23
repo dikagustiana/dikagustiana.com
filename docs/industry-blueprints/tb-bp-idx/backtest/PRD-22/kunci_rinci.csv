@@ -1,0 +1,661 @@
+id,indeks,periode,nilai
+L2.E2.INPUT_STASIUN,p=komponen logam|s=mixing compound,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=komponen dan building,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=curing,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=stamping dan machining,2027-01,61251.456476
+L2.E2.INPUT_STASIUN,p=komponen logam|s=pelapisan,2027-01,60026.427347
+L2.E2.INPUT_STASIUN,p=komponen logam|s=inspeksi dan kemas,2027-01,59426.163073
+L2.E2.INPUT_STASIUN,p=ban baru|s=mixing compound,2027-01,4536.949599
+L2.E2.INPUT_STASIUN,p=ban baru|s=komponen dan building,2027-01,4514.264851
+L2.E2.INPUT_STASIUN,p=ban baru|s=curing,2027-01,4469.122203
+L2.E2.INPUT_STASIUN,p=ban baru|s=stamping dan machining,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=ban baru|s=pelapisan,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=ban baru|s=inspeksi dan kemas,2027-01,4402.085370
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=mixing compound,2027-01,1363.304016
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=komponen dan building,2027-01,1363.304016
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=curing,2027-01,1336.037936
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=stamping dan machining,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=pelapisan,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=inspeksi dan kemas,2027-01,1309.317177
+L2.E2.INPUT_STASIUN,p=komponen logam|s=mixing compound,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=komponen dan building,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=curing,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=stamping dan machining,2027-02,58764.354238
+L2.E2.INPUT_STASIUN,p=komponen logam|s=pelapisan,2027-02,57589.067153
+L2.E2.INPUT_STASIUN,p=komponen logam|s=inspeksi dan kemas,2027-02,57013.176481
+L2.E2.INPUT_STASIUN,p=ban baru|s=mixing compound,2027-02,4832.472593
+L2.E2.INPUT_STASIUN,p=ban baru|s=komponen dan building,2027-02,4808.310230
+L2.E2.INPUT_STASIUN,p=ban baru|s=curing,2027-02,4760.227128
+L2.E2.INPUT_STASIUN,p=ban baru|s=stamping dan machining,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=ban baru|s=pelapisan,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=ban baru|s=inspeksi dan kemas,2027-02,4688.823721
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=mixing compound,2027-02,1443.267696
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=komponen dan building,2027-02,1443.267696
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=curing,2027-02,1414.402342
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=stamping dan machining,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=pelapisan,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=inspeksi dan kemas,2027-02,1386.114295
+L2.E2.INPUT_STASIUN,p=komponen logam|s=mixing compound,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=komponen dan building,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=curing,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=komponen logam|s=stamping dan machining,2027-03,64005.886403
+L2.E2.INPUT_STASIUN,p=komponen logam|s=pelapisan,2027-03,62725.768675
+L2.E2.INPUT_STASIUN,p=komponen logam|s=inspeksi dan kemas,2027-03,62098.510988
+L2.E2.INPUT_STASIUN,p=ban baru|s=mixing compound,2027-03,5628.369747
+L2.E2.INPUT_STASIUN,p=ban baru|s=komponen dan building,2027-03,5600.227899
+L2.E2.INPUT_STASIUN,p=ban baru|s=curing,2027-03,5544.225620
+L2.E2.INPUT_STASIUN,p=ban baru|s=stamping dan machining,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=ban baru|s=pelapisan,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=ban baru|s=inspeksi dan kemas,2027-03,5461.062235
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=mixing compound,2027-03,1959.877397
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=komponen dan building,2027-03,1959.877397
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=curing,2027-03,1920.679849
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=stamping dan machining,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=pelapisan,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=ban vulkanisir|s=inspeksi dan kemas,2027-03,1882.266252
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=mixing compound,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=komponen dan building,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=curing,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=stamping dan machining,2027-01,60026.427347
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=pelapisan,2027-01,59426.163073
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=inspeksi dan kemas,2027-01,59129.032258
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=mixing compound,2027-01,4514.264851
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=komponen dan building,2027-01,4469.122203
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=curing,2027-01,4402.085370
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=stamping dan machining,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=pelapisan,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=inspeksi dan kemas,2027-01,4358.064516
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=mixing compound,2027-01,1363.304016
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=komponen dan building,2027-01,1336.037936
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=curing,2027-01,1309.317177
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=stamping dan machining,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=pelapisan,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=inspeksi dan kemas,2027-01,1289.677419
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=mixing compound,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=komponen dan building,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=curing,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=stamping dan machining,2027-02,57589.067153
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=pelapisan,2027-02,57013.176481
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=inspeksi dan kemas,2027-02,56728.110599
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=mixing compound,2027-02,4808.310230
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=komponen dan building,2027-02,4760.227128
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=curing,2027-02,4688.823721
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=stamping dan machining,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=pelapisan,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=inspeksi dan kemas,2027-02,4641.935484
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=mixing compound,2027-02,1443.267696
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=komponen dan building,2027-02,1414.402342
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=curing,2027-02,1386.114295
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=stamping dan machining,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=pelapisan,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=inspeksi dan kemas,2027-02,1365.322581
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=mixing compound,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=komponen dan building,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=curing,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=stamping dan machining,2027-03,62725.768675
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=pelapisan,2027-03,62098.510988
+L2.E2.OUTPUT_STASIUN,p=komponen logam|s=inspeksi dan kemas,2027-03,61788.018433
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=mixing compound,2027-03,5600.227899
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=komponen dan building,2027-03,5544.225620
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=curing,2027-03,5461.062235
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=stamping dan machining,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=pelapisan,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban baru|s=inspeksi dan kemas,2027-03,5406.451613
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=mixing compound,2027-03,1959.877397
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=komponen dan building,2027-03,1920.679849
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=curing,2027-03,1882.266252
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=stamping dan machining,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=pelapisan,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=ban vulkanisir|s=inspeksi dan kemas,2027-03,1854.032258
+L2.E2.INPUT_UNIT,p=komponen logam,2027-01,61251.456476
+L2.E2.INPUT_UNIT,p=ban baru,2027-01,4536.949599
+L2.E2.INPUT_UNIT,p=ban vulkanisir,2027-01,1363.304016
+L2.E2.INPUT_UNIT,p=komponen logam,2027-02,58764.354238
+L2.E2.INPUT_UNIT,p=ban baru,2027-02,4832.472593
+L2.E2.INPUT_UNIT,p=ban vulkanisir,2027-02,1443.267696
+L2.E2.INPUT_UNIT,p=komponen logam,2027-03,64005.886403
+L2.E2.INPUT_UNIT,p=ban baru,2027-03,5628.369747
+L2.E2.INPUT_UNIT,p=ban vulkanisir,2027-03,1959.877397
+L2.E2.VOL_PROD,p=komponen logam,2027-01,59129.032258
+L2.E2.VOL_PROD,p=ban baru,2027-01,4358.064516
+L2.E2.VOL_PROD,p=ban vulkanisir,2027-01,1289.677419
+L2.E2.VOL_PROD,p=komponen logam,2027-02,56728.110599
+L2.E2.VOL_PROD,p=ban baru,2027-02,4641.935484
+L2.E2.VOL_PROD,p=ban vulkanisir,2027-02,1365.322581
+L2.E2.VOL_PROD,p=komponen logam,2027-03,61788.018433
+L2.E2.VOL_PROD,p=ban baru,2027-03,5406.451613
+L2.E2.VOL_PROD,p=ban vulkanisir,2027-03,1854.032258
+L2.E2.STOK_JADI_UNIT,p=komponen logam,2027-01,16129.032258
+L2.E2.STOK_JADI_UNIT,p=ban baru,2027-01,1258.064516
+L2.E2.STOK_JADI_UNIT,p=ban vulkanisir,2027-01,259.677419
+L2.E2.STOK_JADI_UNIT,p=komponen logam,2027-02,22857.142857
+L2.E2.STOK_JADI_UNIT,p=ban baru,2027-02,2000.000000
+L2.E2.STOK_JADI_UNIT,p=ban vulkanisir,2027-02,475.000000
+L2.E2.STOK_JADI_UNIT,p=komponen logam,2027-03,20645.161290
+L2.E2.STOK_JADI_UNIT,p=ban baru,2027-03,1806.451613
+L2.E2.STOK_JADI_UNIT,p=ban vulkanisir,2027-03,429.032258
+L2.E2.JAM_TERSEDIA,s=mixing compound,2027-01,370.000000
+L2.E2.JAM_TERSEDIA,s=komponen dan building,2027-01,1504.000000
+L2.E2.JAM_TERSEDIA,s=curing,2027-01,4808.000000
+L2.E2.JAM_TERSEDIA,s=stamping dan machining,2027-01,2235.000000
+L2.E2.JAM_TERSEDIA,s=pelapisan,2027-01,748.000000
+L2.E2.JAM_TERSEDIA,s=inspeksi dan kemas,2027-01,1164.000000
+L2.E2.JAM_TERSEDIA,s=mixing compound,2027-02,339.600000
+L2.E2.JAM_TERSEDIA,s=komponen dan building,2027-02,1382.400000
+L2.E2.JAM_TERSEDIA,s=curing,2027-02,4416.960000
+L2.E2.JAM_TERSEDIA,s=stamping dan machining,2027-02,2052.600000
+L2.E2.JAM_TERSEDIA,s=pelapisan,2027-02,687.200000
+L2.E2.JAM_TERSEDIA,s=inspeksi dan kemas,2027-02,1070.880000
+L2.E2.JAM_TERSEDIA,s=mixing compound,2027-03,385.200000
+L2.E2.JAM_TERSEDIA,s=komponen dan building,2027-03,1564.800000
+L2.E2.JAM_TERSEDIA,s=curing,2027-03,5003.520000
+L2.E2.JAM_TERSEDIA,s=stamping dan machining,2027-03,2326.200000
+L2.E2.JAM_TERSEDIA,s=pelapisan,2027-03,778.400000
+L2.E2.JAM_TERSEDIA,s=inspeksi dan kemas,2027-03,1210.560000
+L2.E2.JAM_MESIN,s=mixing compound,2027-01,190.640649
+L2.E2.JAM_MESIN,s=komponen dan building,2027-01,882.537786
+L2.E2.JAM_MESIN,s=curing,2027-01,3791.705785
+L2.E2.JAM_MESIN,s=stamping dan machining,2027-01,1531.286412
+L2.E2.JAM_MESIN,s=pelapisan,2027-01,300.132137
+L2.E2.JAM_MESIN,s=inspeksi dan kemas,2027-01,246.173549
+L2.E2.JAM_MESIN,s=mixing compound,2027-02,202.704886
+L2.E2.JAM_MESIN,s=komponen dan building,2027-02,937.814152
+L2.E2.JAM_MESIN,s=curing,2027-02,4025.694364
+L2.E2.JAM_MESIN,s=stamping dan machining,2027-02,1469.108856
+L2.E2.JAM_MESIN,s=pelapisan,2027-02,287.945336
+L2.E2.JAM_MESIN,s=inspeksi dan kemas,2027-02,249.386256
+L2.E2.JAM_MESIN,s=mixing compound,2027-03,247.246188
+L2.E2.JAM_MESIN,s=komponen dan building,2027-03,1161.996697
+L2.E2.JAM_MESIN,s=curing,2027-03,5098.710021
+L2.E2.JAM_MESIN,s=stamping dan machining,2027-03,1600.147160
+L2.E2.JAM_MESIN,s=pelapisan,2027-03,313.628843
+L2.E2.JAM_MESIN,s=inspeksi dan kemas,2027-03,289.886254
+L2.E2.JAM_MESIN_P,p=komponen logam,2027-01,1950.270875
+L2.E2.JAM_MESIN_P,p=ban baru,2027-01,2553.510859
+L2.E2.JAM_MESIN_P,p=ban vulkanisir,2027-01,2438.694584
+L2.E2.JAM_MESIN_P,p=komponen logam,2027-02,1871.080545
+L2.E2.JAM_MESIN_P,p=ban baru,2027-02,2719.838731
+L2.E2.JAM_MESIN_P,p=ban vulkanisir,2027-02,2581.734574
+L2.E2.JAM_MESIN_P,p=komponen logam,2027-03,2037.973025
+L2.E2.JAM_MESIN_P,p=ban baru,2027-03,3167.789933
+L2.E2.JAM_MESIN_P,p=ban vulkanisir,2027-03,3505.852206
+L2.E2.JAM_ORANG_P,p=komponen logam,2027-01,2675.512620
+L2.E2.JAM_ORANG_P,p=ban baru,2027-01,1754.044728
+L2.E2.JAM_ORANG_P,p=ban vulkanisir,2027-01,1256.993569
+L2.E2.JAM_ORANG_P,p=komponen logam,2027-02,2566.874005
+L2.E2.JAM_ORANG_P,p=ban baru,2027-02,1868.297826
+L2.E2.JAM_ORANG_P,p=ban vulkanisir,2027-02,1330.721681
+L2.E2.JAM_ORANG_P,p=komponen logam,2027-03,2795.828323
+L2.E2.JAM_ORANG_P,p=ban baru,2027-03,2176.002194
+L2.E2.JAM_ORANG_P,p=ban vulkanisir,2027-03,1807.046157
+L2.E2.UTIL_PENENTU,,2027-01,0.788624
+L2.E2.UTIL_PENENTU,,2027-02,0.911417
+L2.E2.UTIL_PENENTU,,2027-03,1.019025
+L2.E2.FAKTOR_SERAP,,2027-01,0.927793
+L2.E2.FAKTOR_SERAP,,2027-02,1.000000
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=mixing compound,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=komponen dan building,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=curing,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=stamping dan machining,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=pelapisan,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=inspeksi dan kemas,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=mixing compound,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=komponen dan building,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=curing,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=stamping dan machining,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=pelapisan,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=inspeksi dan kemas,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=mixing compound,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=komponen dan building,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=curing,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=stamping dan machining,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=pelapisan,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=inspeksi dan kemas,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=mixing compound,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=komponen dan building,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=curing,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=stamping dan machining,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=pelapisan,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=inspeksi dan kemas,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=mixing compound,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=komponen dan building,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=curing,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=stamping dan machining,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=pelapisan,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=inspeksi dan kemas,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=mixing compound,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=komponen dan building,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=curing,2027-03,63600000.000000
+L2.E2.BIAYA_SHIFT,s=stamping dan machining,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=pelapisan,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=inspeksi dan kemas,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=komponen logam,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=ban baru,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=ban vulkanisir,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=komponen logam,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=ban baru,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=ban vulkanisir,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=komponen logam,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=ban baru,2027-03,27662898.886011
+L2.E2.SHIFT_PRODUK,p=ban vulkanisir,2027-03,35937101.113989
+L2.E2.HARGA_BP,p=komponen logam|c=OEM,2027-01,37791.175770
+L2.E2.HARGA_BP,p=komponen logam|c=aftermarket dan distributor,2027-01,37791.175770
+L2.E2.HARGA_BP,p=komponen logam|c=ekspor,2027-01,37791.175770
+L2.E2.HARGA_BP,p=komponen logam|c=daring,2027-01,37791.175770
+L2.E2.HARGA_BP,p=ban baru|c=OEM,2027-01,547309.866648
+L2.E2.HARGA_BP,p=ban baru|c=aftermarket dan distributor,2027-01,547309.866648
+L2.E2.HARGA_BP,p=ban baru|c=ekspor,2027-01,547309.866648
+L2.E2.HARGA_BP,p=ban baru|c=daring,2027-01,547309.866648
+L2.E2.HARGA_BP,p=ban vulkanisir|c=OEM,2027-01,915429.250461
+L2.E2.HARGA_BP,p=ban vulkanisir|c=aftermarket dan distributor,2027-01,915429.250461
+L2.E2.HARGA_BP,p=ban vulkanisir|c=ekspor,2027-01,915429.250461
+L2.E2.HARGA_BP,p=ban vulkanisir|c=daring,2027-01,915429.250461
+L2.E2.HARGA_BP,p=komponen logam|c=OEM,2027-02,37791.175770
+L2.E2.HARGA_BP,p=komponen logam|c=aftermarket dan distributor,2027-02,37791.175770
+L2.E2.HARGA_BP,p=komponen logam|c=ekspor,2027-02,37791.175770
+L2.E2.HARGA_BP,p=komponen logam|c=daring,2027-02,37791.175770
+L2.E2.HARGA_BP,p=ban baru|c=OEM,2027-02,557130.507930
+L2.E2.HARGA_BP,p=ban baru|c=aftermarket dan distributor,2027-02,557130.507930
+L2.E2.HARGA_BP,p=ban baru|c=ekspor,2027-02,557130.507930
+L2.E2.HARGA_BP,p=ban baru|c=daring,2027-02,557130.507930
+L2.E2.HARGA_BP,p=ban vulkanisir|c=OEM,2027-02,933284.961884
+L2.E2.HARGA_BP,p=ban vulkanisir|c=aftermarket dan distributor,2027-02,933284.961884
+L2.E2.HARGA_BP,p=ban vulkanisir|c=ekspor,2027-02,933284.961884
+L2.E2.HARGA_BP,p=ban vulkanisir|c=daring,2027-02,933284.961884
+L2.E2.HARGA_BP,p=komponen logam|c=OEM,2027-03,38240.273061
+L2.E2.HARGA_BP,p=komponen logam|c=aftermarket dan distributor,2027-03,38240.273061
+L2.E2.HARGA_BP,p=komponen logam|c=ekspor,2027-03,38240.273061
+L2.E2.HARGA_BP,p=komponen logam|c=daring,2027-03,38240.273061
+L2.E2.HARGA_BP,p=ban baru|c=OEM,2027-03,552220.187289
+L2.E2.HARGA_BP,p=ban baru|c=aftermarket dan distributor,2027-03,552220.187289
+L2.E2.HARGA_BP,p=ban baru|c=ekspor,2027-03,552220.187289
+L2.E2.HARGA_BP,p=ban baru|c=daring,2027-03,552220.187289
+L2.E2.HARGA_BP,p=ban vulkanisir|c=OEM,2027-03,924357.106172
+L2.E2.HARGA_BP,p=ban vulkanisir|c=aftermarket dan distributor,2027-03,924357.106172
+L2.E2.HARGA_BP,p=ban vulkanisir|c=ekspor,2027-03,924357.106172
+L2.E2.HARGA_BP,p=ban vulkanisir|c=daring,2027-03,924357.106172
+L2.E2.PDPT_KOTOR,p=komponen logam|c=OEM,2027-01,1587229382.322390
+L2.E2.PDPT_KOTOR,p=komponen logam|c=aftermarket dan distributor,2027-01,453494109.234968
+L2.E2.PDPT_KOTOR,p=komponen logam|c=ekspor,2027-01,226747054.617484
+L2.E2.PDPT_KOTOR,p=komponen logam|c=daring,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=ban baru|c=OEM,2027-01,985157759.966163
+L2.E2.PDPT_KOTOR,p=ban baru|c=aftermarket dan distributor,2027-01,862013039.970393
+L2.E2.PDPT_KOTOR,p=ban baru|c=ekspor,2027-01,369434159.987311
+L2.E2.PDPT_KOTOR,p=ban baru|c=daring,2027-01,246289439.991541
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=OEM,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=aftermarket dan distributor,2027-01,952046420.479149
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=ekspor,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=daring,2027-01,238011605.119787
+L2.E2.PDPT_KOTOR,p=komponen logam|c=OEM,2027-02,1322691151.935325
+L2.E2.PDPT_KOTOR,p=komponen logam|c=aftermarket dan distributor,2027-02,377911757.695807
+L2.E2.PDPT_KOTOR,p=komponen logam|c=ekspor,2027-02,188955878.847904
+L2.E2.PDPT_KOTOR,p=komponen logam|c=daring,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=ban baru|c=OEM,2027-02,869123592.371477
+L2.E2.PDPT_KOTOR,p=ban baru|c=aftermarket dan distributor,2027-02,760483143.325042
+L2.E2.PDPT_KOTOR,p=ban baru|c=ekspor,2027-02,325921347.139304
+L2.E2.PDPT_KOTOR,p=ban baru|c=daring,2027-02,217280898.092869
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=OEM,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=aftermarket dan distributor,2027-02,858622164.932881
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=ekspor,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=daring,2027-02,214655541.233220
+L2.E2.PDPT_KOTOR,p=komponen logam|c=OEM,2027-03,1713164233.153244
+L2.E2.PDPT_KOTOR,p=komponen logam|c=aftermarket dan distributor,2027-03,489475495.186641
+L2.E2.PDPT_KOTOR,p=komponen logam|c=ekspor,2027-03,244737747.593321
+L2.E2.PDPT_KOTOR,p=komponen logam|c=daring,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=ban baru|c=OEM,2027-03,1236973219.527699
+L2.E2.PDPT_KOTOR,p=ban baru|c=aftermarket dan distributor,2027-03,1082351567.086736
+L2.E2.PDPT_KOTOR,p=ban baru|c=ekspor,2027-03,463864957.322887
+L2.E2.PDPT_KOTOR,p=ban baru|c=daring,2027-03,309243304.881925
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=OEM,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=aftermarket dan distributor,2027-03,1405022801.381658
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=ekspor,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=ban vulkanisir|c=daring,2027-03,351255700.345414
+L2.E2.PDPT_NETO,p=komponen logam|c=OEM,2027-01,1539771223.790950
+L2.E2.PDPT_NETO,p=komponen logam|c=aftermarket dan distributor,2027-01,415423278.764693
+L2.E2.PDPT_NETO,p=komponen logam|c=ekspor,2027-01,223357186.150953
+L2.E2.PDPT_NETO,p=komponen logam|c=daring,2027-01,0.000000
+L2.E2.PDPT_NETO,p=ban baru|c=OEM,2027-01,955701542.943175
+L2.E2.PDPT_NETO,p=ban baru|c=aftermarket dan distributor,2027-01,789647045.264879
+L2.E2.PDPT_NETO,p=ban baru|c=ekspor,2027-01,363911119.295501
+L2.E2.PDPT_NETO,p=ban baru|c=daring,2027-01,215010681.112615
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=OEM,2027-01,0.000000
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=aftermarket dan distributor,2027-01,872122123.479925
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=ekspor,2027-01,0.000000
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=daring,2027-01,207784131.269574
+L2.E2.PDPT_NETO,p=komponen logam|c=OEM,2027-02,1283142686.492459
+L2.E2.PDPT_NETO,p=komponen logam|c=aftermarket dan distributor,2027-02,346186065.637244
+L2.E2.PDPT_NETO,p=komponen logam|c=ekspor,2027-02,186130988.459127
+L2.E2.PDPT_NETO,p=komponen logam|c=daring,2027-02,0.000000
+L2.E2.PDPT_NETO,p=ban baru|c=OEM,2027-02,843136796.959569
+L2.E2.PDPT_NETO,p=ban baru|c=aftermarket dan distributor,2027-02,696640583.442905
+L2.E2.PDPT_NETO,p=ban baru|c=ekspor,2027-02,321048822.999571
+L2.E2.PDPT_NETO,p=ban baru|c=daring,2027-02,189686224.035075
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=OEM,2027-02,0.000000
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=aftermarket dan distributor,2027-02,786540834.186765
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=ekspor,2027-02,0.000000
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=daring,2027-02,187394287.496601
+L2.E2.PDPT_NETO,p=komponen logam|c=OEM,2027-03,1661940622.581962
+L2.E2.PDPT_NETO,p=komponen logam|c=aftermarket dan distributor,2027-03,448384027.365723
+L2.E2.PDPT_NETO,p=komponen logam|c=ekspor,2027-03,241078918.266800
+L2.E2.PDPT_NETO,p=komponen logam|c=daring,2027-03,0.000000
+L2.E2.PDPT_NETO,p=ban baru|c=OEM,2027-03,1199987720.263820
+L2.E2.PDPT_NETO,p=ban baru|c=aftermarket dan distributor,2027-03,991488153.029805
+L2.E2.PDPT_NETO,p=ban baru|c=ekspor,2027-03,456930176.210910
+L2.E2.PDPT_NETO,p=ban baru|c=daring,2027-03,269969405.161920
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=OEM,2027-03,0.000000
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=aftermarket dan distributor,2027-03,1287071137.205668
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=ekspor,2027-03,0.000000
+L2.E2.PDPT_NETO,p=ban vulkanisir|c=daring,2027-03,306646226.401547
+L2.E2.PDPT_GRADE2,p=komponen logam,2027-01,5093818.124075
+L2.E2.PDPT_GRADE2,p=ban baru,2027-01,1341638.124391
+L2.E2.PDPT_GRADE2,p=ban vulkanisir,2027-01,589012.773524
+L2.E2.PDPT_GRADE2,p=komponen logam,2027-02,4886984.732863
+L2.E2.PDPT_GRADE2,p=ban baru,2027-02,1429028.320502
+L2.E2.PDPT_GRADE2,p=ban vulkanisir,2027-02,623560.921446
+L2.E2.PDPT_GRADE2,p=komponen logam,2027-03,5322883.127395
+L2.E2.PDPT_GRADE2,p=ban baru,2027-03,1664386.007756
+L2.E2.PDPT_GRADE2,p=ban vulkanisir,2027-03,846761.109513
+L2.E2.HARGA_BAHAN,m=baja coil,2027-01,14122.367101
+L2.E2.HARGA_BAHAN,m=karet dan polimer,2027-01,32144.288577
+L2.E2.HARGA_BAHAN,m=bahan kimia karet,2027-01,40703.517588
+L2.E2.HARGA_BAHAN,m=kain ban dan bead,2027-01,55325.000000
+L2.E2.HARGA_BAHAN,m=cat dan pelapis,2027-01,86868.686869
+L2.E2.HARGA_BAHAN,m=jasa subkon,2027-01,2575.000000
+L2.E2.HARGA_BAHAN,m=kemasan,2027-01,5075.376884
+L2.E2.HARGA_BAHAN,m=baja coil,2027-02,14122.367101
+L2.E2.HARGA_BAHAN,m=karet dan polimer,2027-02,34128.256513
+L2.E2.HARGA_BAHAN,m=bahan kimia karet,2027-02,40703.517588
+L2.E2.HARGA_BAHAN,m=kain ban dan bead,2027-02,55325.000000
+L2.E2.HARGA_BAHAN,m=cat dan pelapis,2027-02,86868.686869
+L2.E2.HARGA_BAHAN,m=jasa subkon,2027-02,2575.000000
+L2.E2.HARGA_BAHAN,m=kemasan,2027-02,5075.376884
+L2.E2.HARGA_BAHAN,m=baja coil,2027-03,14621.364092
+L2.E2.HARGA_BAHAN,m=karet dan polimer,2027-03,33136.272545
+L2.E2.HARGA_BAHAN,m=bahan kimia karet,2027-03,40703.517588
+L2.E2.HARGA_BAHAN,m=kain ban dan bead,2027-03,55325.000000
+L2.E2.HARGA_BAHAN,m=cat dan pelapis,2027-03,86868.686869
+L2.E2.HARGA_BAHAN,m=jasa subkon,2027-03,2575.000000
+L2.E2.HARGA_BAHAN,m=kemasan,2027-03,5075.376884
+L2.E2.PAKAI,p=komponen logam|m=baja coil,2027-01,53417.395193
+L2.E2.PAKAI,p=komponen logam|m=karet dan polimer,2027-01,0.000000
+L2.E2.PAKAI,p=komponen logam|m=bahan kimia karet,2027-01,0.000000
+L2.E2.PAKAI,p=komponen logam|m=kain ban dan bead,2027-01,0.000000
+L2.E2.PAKAI,p=komponen logam|m=cat dan pelapis,2027-01,918.134219
+L2.E2.PAKAI,p=komponen logam|m=jasa subkon,2027-01,59129.032258
+L2.E2.PAKAI,p=komponen logam|m=kemasan,2027-01,2388.812903
+L2.E2.PAKAI,p=ban baru|m=baja coil,2027-01,0.000000
+L2.E2.PAKAI,p=ban baru|m=karet dan polimer,2027-01,22794.769025
+L2.E2.PAKAI,p=ban baru|m=bahan kimia karet,2027-01,4997.903679
+L2.E2.PAKAI,p=ban baru|m=kain ban dan bead,2027-01,6598.539497
+L2.E2.PAKAI,p=ban baru|m=cat dan pelapis,2027-01,0.000000
+L2.E2.PAKAI,p=ban baru|m=jasa subkon,2027-01,0.000000
+L2.E2.PAKAI,p=ban baru|m=kemasan,2027-01,4401.645161
+L2.E2.PAKAI,p=ban vulkanisir|m=baja coil,2027-01,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=karet dan polimer,2027-01,11831.093077
+L2.E2.PAKAI,p=ban vulkanisir|m=bahan kimia karet,2027-01,1981.562387
+L2.E2.PAKAI,p=ban vulkanisir|m=kain ban dan bead,2027-01,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=cat dan pelapis,2027-01,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=jasa subkon,2027-01,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=kemasan,2027-01,1302.574194
+L2.E2.PAKAI,p=komponen logam|m=baja coil,2027-02,51248.393331
+L2.E2.PAKAI,p=komponen logam|m=karet dan polimer,2027-02,0.000000
+L2.E2.PAKAI,p=komponen logam|m=bahan kimia karet,2027-02,0.000000
+L2.E2.PAKAI,p=komponen logam|m=kain ban dan bead,2027-02,0.000000
+L2.E2.PAKAI,p=komponen logam|m=cat dan pelapis,2027-02,880.853577
+L2.E2.PAKAI,p=komponen logam|m=jasa subkon,2027-02,56728.110599
+L2.E2.PAKAI,p=komponen logam|m=kemasan,2027-02,2291.815668
+L2.E2.PAKAI,p=ban baru|m=baja coil,2027-02,0.000000
+L2.E2.PAKAI,p=ban baru|m=karet dan polimer,2027-02,24279.550427
+L2.E2.PAKAI,p=ban baru|m=bahan kimia karet,2027-02,5323.451809
+L2.E2.PAKAI,p=ban baru|m=kain ban dan bead,2027-02,7028.348140
+L2.E2.PAKAI,p=ban baru|m=cat dan pelapis,2027-02,0.000000
+L2.E2.PAKAI,p=ban baru|m=jasa subkon,2027-02,0.000000
+L2.E2.PAKAI,p=ban baru|m=kemasan,2027-02,4688.354839
+L2.E2.PAKAI,p=ban vulkanisir|m=baja coil,2027-02,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=karet dan polimer,2027-02,12525.037881
+L2.E2.PAKAI,p=ban vulkanisir|m=bahan kimia karet,2027-02,2097.789596
+L2.E2.PAKAI,p=ban vulkanisir|m=kain ban dan bead,2027-02,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=cat dan pelapis,2027-02,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=jasa subkon,2027-02,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=kemasan,2027-02,1378.975806
+L2.E2.PAKAI,p=komponen logam|m=baja coil,2027-03,55819.533532
+L2.E2.PAKAI,p=komponen logam|m=karet dan polimer,2027-03,0.000000
+L2.E2.PAKAI,p=komponen logam|m=bahan kimia karet,2027-03,0.000000
+L2.E2.PAKAI,p=komponen logam|m=kain ban dan bead,2027-03,0.000000
+L2.E2.PAKAI,p=komponen logam|m=cat dan pelapis,2027-03,959.421995
+L2.E2.PAKAI,p=komponen logam|m=jasa subkon,2027-03,61788.018433
+L2.E2.PAKAI,p=komponen logam|m=kemasan,2027-03,2496.235945
+L2.E2.PAKAI,p=ban baru|m=baja coil,2027-03,0.000000
+L2.E2.PAKAI,p=ban baru|m=karet dan polimer,2027-03,28278.336703
+L2.E2.PAKAI,p=ban baru|m=bahan kimia karet,2027-03,6200.212114
+L2.E2.PAKAI,p=ban baru|m=kain ban dan bead,2027-03,8185.900960
+L2.E2.PAKAI,p=ban baru|m=cat dan pelapis,2027-03,0.000000
+L2.E2.PAKAI,p=ban baru|m=jasa subkon,2027-03,0.000000
+L2.E2.PAKAI,p=ban baru|m=kemasan,2027-03,5460.516129
+L2.E2.PAKAI,p=ban vulkanisir|m=baja coil,2027-03,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=karet dan polimer,2027-03,17008.306018
+L2.E2.PAKAI,p=ban vulkanisir|m=bahan kimia karet,2027-03,2848.681796
+L2.E2.PAKAI,p=ban vulkanisir|m=kain ban dan bead,2027-03,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=cat dan pelapis,2027-03,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=jasa subkon,2027-03,0.000000
+L2.E2.PAKAI,p=ban vulkanisir|m=kemasan,2027-03,1872.572581
+L2.E2.PAKAI_M,m=baja coil,2027-01,53417.395193
+L2.E2.PAKAI_M,m=karet dan polimer,2027-01,34625.862102
+L2.E2.PAKAI_M,m=bahan kimia karet,2027-01,6979.466066
+L2.E2.PAKAI_M,m=kain ban dan bead,2027-01,6598.539497
+L2.E2.PAKAI_M,m=cat dan pelapis,2027-01,918.134219
+L2.E2.PAKAI_M,m=jasa subkon,2027-01,59129.032258
+L2.E2.PAKAI_M,m=kemasan,2027-01,8093.032258
+L2.E2.PAKAI_M,m=baja coil,2027-02,51248.393331
+L2.E2.PAKAI_M,m=karet dan polimer,2027-02,36804.588308
+L2.E2.PAKAI_M,m=bahan kimia karet,2027-02,7421.241405
+L2.E2.PAKAI_M,m=kain ban dan bead,2027-02,7028.348140
+L2.E2.PAKAI_M,m=cat dan pelapis,2027-02,880.853577
+L2.E2.PAKAI_M,m=jasa subkon,2027-02,56728.110599
+L2.E2.PAKAI_M,m=kemasan,2027-02,8359.146313
+L2.E2.PAKAI_M,m=baja coil,2027-03,55819.533532
+L2.E2.PAKAI_M,m=karet dan polimer,2027-03,45286.642721
+L2.E2.PAKAI_M,m=bahan kimia karet,2027-03,9048.893910
+L2.E2.PAKAI_M,m=kain ban dan bead,2027-03,8185.900960
+L2.E2.PAKAI_M,m=cat dan pelapis,2027-03,959.421995
+L2.E2.PAKAI_M,m=jasa subkon,2027-03,61788.018433
+L2.E2.PAKAI_M,m=kemasan,2027-03,9829.324654
+L2.E2.BELI_RP,m=baja coil,2027-01,684664710.771792
+L2.E2.BELI_RP,m=karet dan polimer,2027-01,974196365.834420
+L2.E2.BELI_RP,m=bahan kimia karet,2027-01,238576039.957510
+L2.E2.BELI_RP,m=kain ban dan bead,2027-01,298764224.296463
+L2.E2.BELI_RP,m=cat dan pelapis,2027-01,75625547.633569
+L2.E2.BELI_RP,m=jasa subkon,2027-01,152257258.064516
+L2.E2.BELI_RP,m=kemasan,2027-01,37994423.006963
+L2.E2.BELI_RP,m=baja coil,2027-02,819888273.547366
+L2.E2.BELI_RP,m=karet dan polimer,2027-02,1623070638.111773
+L2.E2.BELI_RP,m=bahan kimia karet,2027-02,404374727.166382
+L2.E2.BELI_RP,m=kain ban dan bead,2027-02,497777231.330011
+L2.E2.BELI_RP,m=cat dan pelapis,2027-02,91765194.053400
+L2.E2.BELI_RP,m=jasa subkon,2027-02,146074884.792627
+L2.E2.BELI_RP,m=kemasan,2027-02,50688270.463682
+L2.E2.BELI_RP,m=baja coil,2027-03,759741290.750830
+L2.E2.BELI_RP,m=karet dan polimer,2027-03,1370967759.142663
+L2.E2.BELI_RP,m=bahan kimia karet,2027-03,330131762.734286
+L2.E2.BELI_RP,m=kain ban dan bead,2027-03,405926851.560677
+L2.E2.BELI_RP,m=cat dan pelapis,2027-03,74702097.967968
+L2.E2.BELI_RP,m=jasa subkon,2027-03,159104147.465438
+L2.E2.BELI_RP,m=kemasan,2027-03,46439080.563791
+L2.E2.HARGA_RATA,m=baja coil,2027-01,14156.479270
+L2.E2.HARGA_RATA,m=karet dan polimer,2027-01,32438.100973
+L2.E2.HARGA_RATA,m=bahan kimia karet,2027-01,40701.455916
+L2.E2.HARGA_RATA,m=kain ban dan bead,2027-01,55489.177062
+L2.E2.HARGA_RATA,m=cat dan pelapis,2027-01,86833.772648
+L2.E2.HARGA_RATA,m=jasa subkon,2027-01,2575.000000
+L2.E2.HARGA_RATA,m=kemasan,2027-01,5064.086586
+L2.E2.HARGA_RATA,m=baja coil,2027-02,14134.744991
+L2.E2.HARGA_RATA,m=karet dan polimer,2027-02,33478.770505
+L2.E2.HARGA_RATA,m=bahan kimia karet,2027-02,40702.652538
+L2.E2.HARGA_RATA,m=kain ban dan bead,2027-02,55395.680060
+L2.E2.HARGA_RATA,m=cat dan pelapis,2027-02,86853.094794
+L2.E2.HARGA_RATA,m=jasa subkon,2027-02,2575.000000
+L2.E2.HARGA_RATA,m=kemasan,2027-02,5071.417965
+L2.E2.HARGA_RATA,m=baja coil,2027-03,14410.086891
+L2.E2.HARGA_RATA,m=karet dan polimer,2027-03,33305.555657
+L2.E2.HARGA_RATA,m=bahan kimia karet,2027-03,40703.046571
+L2.E2.HARGA_RATA,m=kain ban dan bead,2027-03,55363.485044
+L2.E2.HARGA_RATA,m=cat dan pelapis,2027-03,86860.197039
+L2.E2.HARGA_RATA,m=jasa subkon,2027-03,2575.000000
+L2.E2.HARGA_RATA,m=kemasan,2027-03,5073.658026
+L2.E2.SALDO_BAHAN,m=baja coil,2027-01,468062463.087074
+L2.E2.SALDO_BAHAN,m=karet dan polimer,2027-01,962799154.687986
+L2.E2.SALDO_BAHAN,m=bahan kimia karet,2027-01,292311609.554546
+L2.E2.SALDO_BAHAN,m=kain ban dan bead,2027-01,377416697.779901
+L2.E2.SALDO_BAHAN,m=cat dan pelapis,2027-01,74020489.558297
+L2.E2.SALDO_BAHAN,m=jasa subkon,2027-01,0.000000
+L2.E2.SALDO_BAHAN,m=kemasan,2027-01,27310606.911631
+L2.E2.SALDO_BAHAN,m=baja coil,2027-02,563567765.707022
+L2.E2.SALDO_BAHAN,m=karet dan polimer,2027-02,1353697427.312887
+L2.E2.SALDO_BAHAN,m=bahan kimia karet,2027-02,394622126.426236
+L2.E2.SALDO_BAHAN,m=kain ban dan bead,2027-02,485853804.218151
+L2.E2.SALDO_BAHAN,m=cat dan pelapis,2027-02,89280824.420245
+L2.E2.SALDO_BAHAN,m=jasa subkon,2027-02,0.000000
+L2.E2.SALDO_BAHAN,m=kemasan,2027-02,35606152.593736
+L2.E2.SALDO_BAHAN,m=baja coil,2027-03,518944728.022687
+L2.E2.SALDO_BAHAN,m=karet dan polimer,2027-03,1216368386.810513
+L2.E2.SALDO_BAHAN,m=bahan kimia karet,2027-03,356436338.931404
+L2.E2.SALDO_BAHAN,m=kain ban dan bead,2027-03,438580650.383030
+L2.E2.SALDO_BAHAN,m=cat dan pelapis,2027-03,80647338.879449
+L2.E2.SALDO_BAHAN,m=jasa subkon,2027-03,0.000000
+L2.E2.SALDO_BAHAN,m=kemasan,2027-03,32174601.238246
+L2.E2.UPAH_VARIABEL,,2027-01,79593429.189084
+L2.E2.UPAH_VARIABEL,,2027-02,76642432.471563
+L2.E2.UPAH_VARIABEL,,2027-03,147420815.289406
+L2.E2.UPAH_VAR_PRODUK,p=komponen logam,2027-01,76899456.285858
+L2.E2.UPAH_VAR_PRODUK,p=ban baru,2027-01,2078796.774194
+L2.E2.UPAH_VAR_PRODUK,p=ban vulkanisir,2027-01,615176.129032
+L2.E2.UPAH_VAR_PRODUK,p=komponen logam,2027-02,73776970.374789
+L2.E2.UPAH_VAR_PRODUK,p=ban baru,2027-02,2214203.225806
+L2.E2.UPAH_VAR_PRODUK,p=ban vulkanisir,2027-02,651258.870968
+L2.E2.UPAH_VAR_PRODUK,p=komponen logam,2027-03,80357564.482954
+L2.E2.UPAH_VAR_PRODUK,p=ban baru,2027-03,2578877.419355
+L2.E2.UPAH_VAR_PRODUK,p=ban vulkanisir,2027-03,884373.387097
+L2.E2.UPAH_PRODUK,p=komponen logam,2027-01,392185316.730989
+L2.E2.UPAH_PRODUK,p=ban baru,2027-01,208777691.431590
+L2.E2.UPAH_PRODUK,p=ban vulkanisir,2027-01,148740920.693171
+L2.E2.UPAH_PRODUK,p=komponen logam,2027-02,372098335.197215
+L2.E2.UPAH_PRODUK,p=ban baru,2027-02,219347243.794774
+L2.E2.UPAH_PRODUK,p=ban vulkanisir,2027-02,155307353.146241
+L2.E2.UPAH_PRODUK,p=komponen logam,2027-03,356732840.881650
+L2.E2.UPAH_PRODUK,p=ban baru,2027-03,245345544.582597
+L2.E2.UPAH_PRODUK,p=ban vulkanisir,2027-03,215452929.491825
+L2.E2.ENERGI,p=komponen logam,2027-01,100989620.826891
+L2.E2.ENERGI,p=ban baru,2027-01,140621068.553450
+L2.E2.ENERGI,p=ban vulkanisir,2027-01,102726581.767026
+L2.E2.ENERGI,p=komponen logam,2027-02,97276514.792966
+L2.E2.ENERGI,p=ban baru,2027-02,150379816.816438
+L2.E2.ENERGI,p=ban vulkanisir,2027-02,109186948.063596
+L2.E2.ENERGI,p=komponen logam,2027-03,106376981.672255
+L2.E2.ENERGI,p=ban baru,2027-03,175847615.897351
+L2.E2.ENERGI,p=ban vulkanisir,2027-03,148862892.364205
+L2.E2.POOL_LISTRIK_GERAK,,2027-01,139404924.446053
+L2.E2.POOL_LISTRIK_GERAK,,2027-02,144602996.849813
+L2.E2.POOL_LISTRIK_GERAK,,2027-03,176331465.221439
+L2.E2.POOL_AIR_GERAK,,2027-01,27880984.889211
+L2.E2.POOL_AIR_GERAK,,2027-02,28920599.369963
+L2.E2.POOL_AIR_GERAK,,2027-03,35266293.044288
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-01,83642954.667632
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-02,86761798.109888
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-03,105798879.132864
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-01,191289826.000000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-01,148862329.600000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-01,90000000.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-01,60240000.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-01,15060000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-01,40160000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-01,12048000.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-01,10040000.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-01,20080000.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-01,10040000.000000
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-02,191289826.000000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-02,148862329.600000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-02,117463184.275170
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-02,60480960.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-02,15120240.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-02,40320640.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-02,12096192.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-02,10080160.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-02,20160320.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-02,10080160.000000
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-03,191289826.000000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-03,148862329.600000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-03,117463184.275170
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-03,60722883.840000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-03,15180720.960000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-03,40481922.560000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-03,12144576.768000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-03,10120480.640000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-03,20240961.280000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-03,10120480.640000
+L2.E2.IDLE,,2027-01,39686818.357739
+L2.E2.IDLE,,2027-02,0.000000
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.OVH_GERAK,p=komponen logam,2027-01,70490590.498486
+L2.E2.OVH_GERAK,p=ban baru,2027-01,92294096.476572
+L2.E2.OVH_GERAK,p=ban vulkanisir,2027-01,88144177.027838
+L2.E2.OVH_GERAK,p=komponen logam,2027-02,67898848.547463
+L2.E2.OVH_GERAK,p=ban baru,2027-02,98699074.499708
+L2.E2.OVH_GERAK,p=ban vulkanisir,2027-02,93687471.282492
+L2.E2.OVH_GERAK,p=komponen logam,2027-03,74250959.575117
+L2.E2.OVH_GERAK,p=ban baru,2027-03,115414404.070158
+L2.E2.OVH_GERAK,p=ban vulkanisir,2027-03,127731273.753316
+L2.E2.OVH_PRODUK,p=komponen logam,2027-01,299604204.266403
+L2.E2.OVH_PRODUK,p=ban baru,2027-01,274873588.679613
+L2.E2.OVH_PRODUK,p=ban vulkanisir,2027-01,234584408.299140
+L2.E2.OVH_PRODUK,p=komponen logam,2027-02,307825063.536394
+L2.E2.OVH_PRODUK,p=ban baru,2027-02,312800096.347235
+L2.E2.OVH_PRODUK,p=ban vulkanisir,2027-02,265614246.321206
+L2.E2.OVH_PRODUK,p=komponen logam,2027-03,296177993.673585
+L2.E2.OVH_PRODUK,p=ban baru,2027-03,324981314.785276
+L2.E2.OVH_PRODUK,p=ban vulkanisir,2027-03,322864695.502900
+L2.E2.BIAYA_PROD,p=komponen logam,2027-01,1793060861.027653
+L2.E2.BIAYA_PROD,p=ban baru,2027-01,1955551162.931266
+L2.E2.BIAYA_PROD,p=ban vulkanisir,2027-01,957078925.275152
+L2.E2.BIAYA_PROD,p=komponen logam,2027-02,1735785383.589145
+L2.E2.BIAYA_PROD,p=ban baru,2027-02,2125171994.773950
+L2.E2.BIAYA_PROD,p=ban vulkanisir,2027-02,1041810380.019367
+L2.E2.BIAYA_PROD,p=komponen logam,2027-03,1818756923.171571
+L2.E2.BIAYA_PROD,p=ban baru,2027-03,2421272511.481984
+L2.E2.BIAYA_PROD,p=ban vulkanisir,2027-03,1379102420.796688
+L2.E2.SALDO_WIP,p=komponen logam,2027-01,115681345.872752
+L2.E2.SALDO_WIP,p=ban baru,2027-01,63082295.578428
+L2.E2.SALDO_WIP,p=ban vulkanisir,2027-01,92620541.155660
+L2.E2.SALDO_WIP,p=komponen logam,2027-02,123984670.256367
+L2.E2.SALDO_WIP,p=ban baru,2027-02,75898999.813355
+L2.E2.SALDO_WIP,p=ban vulkanisir,2027-02,111622540.716361
+L2.E2.SALDO_WIP,p=komponen logam,2027-03,117339156.333650
+L2.E2.SALDO_WIP,p=ban baru,2027-03,78105564.886516
+L2.E2.SALDO_WIP,p=ban vulkanisir,2027-03,133461524.593228
+L2.E2.HPP_UNIT,p=komponen logam,2027-01,29711.129224
+L2.E2.HPP_UNIT,p=ban baru,2027-01,441201.876123
+L2.E2.HPP_UNIT,p=ban vulkanisir,2027-01,736087.071514
+L2.E2.HPP_UNIT,p=komponen logam,2027-02,30287.954404
+L2.E2.HPP_UNIT,p=ban baru,2027-02,452104.358532
+L2.E2.HPP_UNIT,p=ban vulkanisir,2027-02,747048.351760
+L2.E2.HPP_UNIT,p=komponen logam,2027-03,29744.151932
+L2.E2.HPP_UNIT,p=ban baru,2027-03,448699.976340
+L2.E2.HPP_UNIT,p=ban vulkanisir,2027-03,735117.084822
+L2.E2.HPP,p=komponen logam,2027-01,1782667753.469541
+L2.E2.HPP,p=ban baru,2027-01,1985408442.553058
+L2.E2.HPP,p=ban vulkanisir,2027-01,956913192.968264
+L2.E2.HPP,p=komponen logam,2027-02,1514397720.219238
+L2.E2.HPP,p=ban baru,2027-02,1763206998.274802
+L2.E2.HPP,p=ban vulkanisir,2027-02,859105604.523926
+L2.E2.HPP,p=komponen logam,2027-03,1903625723.676687
+L2.E2.HPP,p=ban baru,2027-03,2512719867.503843
+L2.E2.HPP,p=ban vulkanisir,2027-03,1396722461.162618
+L2.E2.SALDO_JADI,p=komponen logam,2027-01,479211761.685361
+L2.E2.SALDO_JADI,p=ban baru,2027-01,555060424.799780
+L2.E2.SALDO_JADI,p=ban vulkanisir,2027-01,191145191.151229
+L2.E2.SALDO_JADI,p=komponen logam,2027-02,692296100.671652
+L2.E2.SALDO_JADI,p=ban baru,2027-02,904208717.064001
+L2.E2.SALDO_JADI,p=ban vulkanisir,2027-02,354847967.085969
+L2.E2.SALDO_JADI,p=komponen logam,2027-03,614072814.089254
+L2.E2.SALDO_JADI,p=ban baru,2027-03,810554795.968982
+L2.E2.SALDO_JADI,p=ban vulkanisir,2027-03,315388942.843172

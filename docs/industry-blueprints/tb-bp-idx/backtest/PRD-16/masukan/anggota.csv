@@ -1,0 +1,44 @@
+dimensi,lingkup,anggota,atribut
+p,E3,baja batang dan profil,
+p,E3,lembaran slitting,
+p,E3,baja struktur fabrikasi,
+c,E3,distributor dan toko besi,
+c,E3,proyek dan kontraktor,
+s,E3,pemanasan ulang billet,L2.E3.BASIS_UPAH=BULANAN
+s,E3,rolling mill,L2.E3.BASIS_UPAH=BULANAN
+s,E3,slitting dan shearing,L2.E3.BASIS_UPAH=JAM
+s,E3,fabrikasi struktur,L2.E3.BASIS_UPAH=BORONG
+m,E3,billet,
+m,E3,hot rolled coil,
+m,E3,plat dan profil baja,
+m,E3,kawat las dan cat,
+m,E3,kemasan dan pengikat,
+b,E3,scrap mill dan afal,
+j,E3,gas furnace,
+j,E3,listrik,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,lini furnace dan rolling mill,L1.11.TUJUAN=PABRIK
+a,L1,mesin las otomatis baru,L1.11.TUJUAN=PABRIK
+a,L1,truk angkut,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang coil sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

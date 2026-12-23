@@ -1,0 +1,382 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.HC_DASAR,k=LANGSUNG,*,58
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3900000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,6
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,400000
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,4
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,3
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,5
+L1.9.GAJI_POKOK,k=UMUM,*,8500000
+L1.9.TUNJANGAN,k=UMUM,*,1500000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.08
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.9.IMBALAN_KERJA,,*,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.12.HARI_AKRUAL,,*,5
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,45000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,9000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1200000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,2500000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,1800000
+L1.10.TI_DASAR,d=keuangan dan umum,*,3500000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,900000
+L1.8.PROMOSI_DASAR,,*,30000000
+L1.8.LISTING,c=delivery online,2027-02,6000000
+L1.14.DSO,c=dine-in,*,2
+L1.13.PORSI_KENA_PPN,c=dine-in,*,1
+L1.14.DSO,c=take-away,*,1
+L1.13.PORSI_KENA_PPN,c=take-away,*,1
+L1.14.CKPN_PCT,c=delivery online,*,0.005
+L1.14.DSO,c=delivery online,*,7
+L1.13.PORSI_KENA_PPN,c=delivery online,*,1
+L1.14.DPO_BAHAN,,*,14
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=peralatan dapur sentral,*,PABRIK
+L1.11.UMUR,a=peralatan dapur sentral,*,96
+L1.11.NILAI_SISA,a=peralatan dapur sentral,*,60000000
+L1.11.TGL,a=peralatan dapur sentral,*,2023-01
+L1.11.HARGA_AWAL,a=peralatan dapur sentral,*,720000000
+L1.11.AKUM_AWAL,a=peralatan dapur sentral,*,360000000
+L1.11.TUJUAN,a=renovasi dan interior outlet,*,PABRIK
+L1.11.UMUR,a=renovasi dan interior outlet,*,60
+L1.11.TGL,a=renovasi dan interior outlet,*,2024-07
+L1.11.HARGA_AWAL,a=renovasi dan interior outlet,*,900000000
+L1.11.AKUM_AWAL,a=renovasi dan interior outlet,*,450000000
+L1.11.TUJUAN,a=ruang dingin dan rak gudang,*,PABRIK
+L1.11.UMUR,a=ruang dingin dan rak gudang,*,96
+L1.11.NILAI_SISA,a=ruang dingin dan rak gudang,*,30000000
+L1.11.TGL,a=ruang dingin dan rak gudang,*,2023-07
+L1.11.HARGA_AWAL,a=ruang dingin dan rak gudang,*,360000000
+L1.11.AKUM_AWAL,a=ruang dingin dan rak gudang,*,146250000
+L1.11.TUJUAN,a=oven kombinasi baru,*,PABRIK
+L1.11.UMUR,a=oven kombinasi baru,*,96
+L1.11.NILAI_SISA,a=oven kombinasi baru,*,20000000
+L1.11.TUJUAN,a=kendaraan belanja dan antar,*,JUAL
+L1.11.UMUR,a=kendaraan belanja dan antar,*,96
+L1.11.NILAI_SISA,a=kendaraan belanja dan antar,*,30000000
+L1.11.TGL,a=kendaraan belanja dan antar,*,2024-01
+L1.11.HARGA_AWAL,a=kendaraan belanja dan antar,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan belanja dan antar,*,78750000
+L1.11.TUJUAN,a=peralatan kantor dan kasir,*,UMUM
+L1.11.UMUR,a=peralatan kantor dan kasir,*,48
+L1.11.TGL,a=peralatan kantor dan kasir,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor dan kasir,*,96000000
+L1.11.AKUM_AWAL,a=peralatan kantor dan kasir,*,48000000
+L1.11.CAPEX,a=oven kombinasi baru,2027-02,180000000
+L1.11.BULAN_SIAP,a=oven kombinasi baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan belanja dan antar,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan belanja dan antar,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=sewa ruko outlet kedua,*,PABRIK
+L1.12.MULAI_SEWA,l=sewa ruko outlet kedua,*,2027-03
+L1.12.MASA_SEWA,l=sewa ruko outlet kedua,*,36
+L1.12.DISKONTO,l=sewa ruko outlet kedua,*,0.11
+L1.12.BAYAR_SEWA,l=sewa ruko outlet kedua,2027-03,25000000
+L1.12.PREPAID_BAYAR,,2027-01,18000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.13
+L1.12.CAIR,f=kredit investasi,2027-02,150000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,20000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,20000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,22000000
+L1.12.PLAFON,f=rekening koran,*,400000000
+L1.12.KAS_MIN,,*,250000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.RUGI_FISKAL_AWAL,,*,0
+L1.13.KOREKSI,,2027-01,2500000
+L1.13.PPH25,,2027-01,12000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,5000000
+L1.13.KOREKSI,,2027-02,2500000
+L1.13.PPH25,,2027-02,12000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,4500000
+L1.13.KOREKSI,,2027-03,2500000
+L1.13.PPH25,,2027-03,12000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,4000000
+L1.13.BAYAR_PPH29,,2027-03,9000000
+L1.13.DIVIDEN,,2027-03,200000000
+L1.15.PDPT_BUNGA,,*,300000
+L1.15.LAIN_LAIN,,2027-02,1500000
+L3.OPS33.TRANSAKSI_DINE_IN,t=area duduk utama,2027-01,3600
+L3.OPS33.TRANSAKSI_DINE_IN,t=area duduk utama,2027-02,3150
+L3.OPS33.TRANSAKSI_DINE_IN,t=area duduk utama,2027-03,3900
+L3.OPS33.COVER_PER_TX,t=area duduk utama,*,2.5
+L3.OPS33.TRANSAKSI_DINE_IN,t=teras dan area luar,2027-01,1100
+L3.OPS33.TRANSAKSI_DINE_IN,t=teras dan area luar,2027-02,1000
+L3.OPS33.TRANSAKSI_DINE_IN,t=teras dan area luar,2027-03,1300
+L3.OPS33.COVER_PER_TX,t=teras dan area luar,*,2
+L3.OPS33.KURSI,t=area duduk utama,*,100
+L3.OPS33.JAM_BUKA,t=area duduk utama,*,12
+L3.OPS33.JAM_DUDUK,t=area duduk utama,*,1.5
+L3.OPS33.BIAYA_LAYANAN_COVER,t=area duduk utama,*,5000
+L3.OPS33.PAKAI_PERLENGKAPAN,t=area duduk utama,*,0.5
+L2.E5.LUAS_UNIT,t=area duduk utama,*,1.4
+L2.E5.JAM_ORANG_UNIT,t=area duduk utama,*,0.1
+L2.E5.JAM_ALAT_UNIT,t=area duduk utama,*,0.05
+L2.E5.ENERGI_UNIT,t=area duduk utama|j=listrik ruang makan,*,0.15
+L3.OPS33.KURSI,t=teras dan area luar,*,40
+L3.OPS33.JAM_BUKA,t=teras dan area luar,*,10
+L3.OPS33.JAM_DUDUK,t=teras dan area luar,*,1.25
+L3.OPS33.BIAYA_LAYANAN_COVER,t=teras dan area luar,*,3000
+L3.OPS33.PAKAI_PERLENGKAPAN,t=teras dan area luar,*,0.5
+L2.E5.LUAS_UNIT,t=teras dan area luar,*,1.6
+L2.E5.JAM_ORANG_UNIT,t=teras dan area luar,*,0.08
+L2.E5.JAM_ALAT_UNIT,t=teras dan area luar,*,0.03
+L2.E5.ENERGI_UNIT,t=teras dan area luar|j=listrik ruang makan,*,0.05
+L3.OPS33.KURSI_TUTUP,t=teras dan area luar,2027-02,10
+L3.OPS33.HARI_TUTUP_OUTLET,t=area duduk utama,2027-03,1
+L3.OPS33.HARI_TUTUP_OUTLET,t=teras dan area luar,2027-03,1
+L3.OPS33.HARGA_PERLENGKAPAN,,*,1200
+L2.E5.DIO_BAHAN,m=perlengkapan meja dan kebersihan,*,10
+L2.E5.HARGA_ENERGI,j=listrik ruang makan,*,1500
+L2.E5.JAM_ORANG_HARI,,*,8
+L3.OPS33.LISTRIK_RUANG_MAKAN,,*,9000000
+L3.OPS33.AIR_RUANG_MAKAN,,*,2500000
+L3.OPS33.PEML_RUANG_MAKAN,,*,3000000
+L3.OPS33.KEBERSIHAN_RUANG,,*,4000000
+L2.E5.POOL_PEML_ALAT_DASAR,,*,1500000
+L2.E5.POOL_MUTU_DASAR,,*,1000000
+L2.E5.POOL_ASURANSI_DASAR,,*,1200000
+L2.E5.POOL_VAR_PCT,g=listrik ruang makan,*,0.4
+L2.E5.POOL_VAR_PCT,g=air dan utilitas,*,0.3
+L3.OPS33.OKUPANSI_NORMAL_KURSI,,*,0.35
+L3.OPS33.PORSI_BERSAMA_RUANG_MAKAN,,*,0.3
+L3.OPS33.PORSI_PER_COVER,p=menu makanan utama,*,0.9
+L3.OPS33.PORSI_TX_TA,p=menu makanan utama,*,1.2
+L3.OPS33.PORSI_TX_DLV,p=menu makanan utama,*,1.5
+L3.OPS33.PORSI_PER_COVER,p=menu minuman,*,1.1
+L3.OPS33.PORSI_TX_TA,p=menu minuman,*,0.8
+L3.OPS33.PORSI_TX_DLV,p=menu minuman,*,1
+L3.OPS33.PORSI_PER_COVER,p=camilan dan dessert,*,0.4
+L3.OPS33.PORSI_TX_TA,p=camilan dan dessert,*,0.3
+L3.OPS33.PORSI_TX_DLV,p=camilan dan dessert,*,0.4
+L3.OPS33.TRANSAKSI_TAKE_AWAY,,2027-01,2400
+L3.OPS33.TRANSAKSI_TAKE_AWAY,,2027-02,2100
+L3.OPS33.TRANSAKSI_TAKE_AWAY,,2027-03,2600
+L3.OPS33.TRANSAKSI_DELIVERY,,2027-01,3000
+L3.OPS33.TRANSAKSI_DELIVERY,,2027-02,2700
+L3.OPS33.TRANSAKSI_DELIVERY,,2027-03,3300
+L3.OPS33.HARGA_MENU,p=menu makanan utama|c=dine-in,*,45000
+L3.OPS33.HARGA_MENU,p=menu makanan utama|c=take-away,*,45000
+L3.OPS33.HARGA_MENU,p=menu makanan utama|c=delivery online,*,50000
+L3.OPS33.DISKON_PROMO_PCT,p=menu makanan utama|c=delivery online,*,0.1
+L3.OPS33.VOID_PCT,p=menu makanan utama|c=dine-in,*,0.005
+L3.OPS33.HARGA_MENU,p=menu minuman|c=dine-in,*,20000
+L3.OPS33.HARGA_MENU,p=menu minuman|c=take-away,*,20000
+L3.OPS33.HARGA_MENU,p=menu minuman|c=delivery online,*,23000
+L3.OPS33.DISKON_PROMO_PCT,p=menu minuman|c=delivery online,*,0.1
+L3.OPS33.VOID_PCT,p=menu minuman|c=dine-in,*,0.005
+L3.OPS33.HARGA_MENU,p=camilan dan dessert|c=dine-in,*,25000
+L3.OPS33.HARGA_MENU,p=camilan dan dessert|c=take-away,*,25000
+L3.OPS33.HARGA_MENU,p=camilan dan dessert|c=delivery online,*,28000
+L3.OPS33.DISKON_PROMO_PCT,p=camilan dan dessert|c=delivery online,*,0.1
+L3.OPS33.VOID_PCT,p=camilan dan dessert|c=dine-in,*,0.005
+L3.OPS33.KOMISI_PLATFORM_PCT,,*,0.2
+L3.OPS33.GRAMASI,p=menu makanan utama|m=protein,*,0.15
+L3.OPS33.GRAMASI,p=menu makanan utama|m=sayur dan buah,*,0.08
+L3.OPS33.GRAMASI,p=menu makanan utama|m=bahan kering dan bumbu,*,0.03
+L3.OPS33.GRAMASI,p=menu makanan utama|m=kemasan,*,0.5
+L3.OPS33.GRAMASI,p=menu minuman|m=susu dan minuman dasar,*,0.12
+L3.OPS33.GRAMASI,p=menu minuman|m=bahan kering dan bumbu,*,0.02
+L3.OPS33.GRAMASI,p=menu minuman|m=kemasan,*,0.4
+L3.OPS33.GRAMASI,p=camilan dan dessert|m=bahan kering dan bumbu,*,0.06
+L3.OPS33.GRAMASI,p=camilan dan dessert|m=susu dan minuman dasar,*,0.03
+L3.OPS33.GRAMASI,p=camilan dan dessert|m=sayur dan buah,*,0.05
+L3.OPS33.GRAMASI,p=camilan dan dessert|m=kemasan,*,0.5
+L3.OPS33.LOSS_PREP_PCT,p=menu makanan utama,*,0.05
+L3.OPS33.LOSS_PREP_PCT,p=camilan dan dessert,*,0.02
+L3.OPS33.OVERPORSI_PCT,m=protein,*,0.02
+L3.OPS33.OVERPORSI_PCT,m=sayur dan buah,*,0.04
+L3.OPS33.ASAL_BAHAN,m=protein,*,INTERNAL
+L3.OPS33.ASAL_BAHAN,m=sayur dan buah,*,INTERNAL
+L3.OPS33.ASAL_BAHAN,m=bahan kering dan bumbu,*,INTERNAL
+L3.OPS33.ASAL_BAHAN,m=susu dan minuman dasar,*,BELI
+L3.OPS33.ASAL_BAHAN,m=kemasan,*,BELI
+L3.OPS33.PRODUK_ASAL,m=protein,*,daging dan ayam beku
+L3.OPS33.PRODUK_ASAL,m=sayur dan buah,*,sayur dan buah segar
+L3.OPS33.PRODUK_ASAL,m=bahan kering dan bumbu,*,bahan kering dan bumbu
+L2.E2.HARGA_LOKAL,m=susu dan minuman dasar,2027-01,22000
+L2.E2.HARGA_LOKAL,m=susu dan minuman dasar,2027-02,22000
+L2.E2.HARGA_LOKAL,m=susu dan minuman dasar,2027-03,23000
+L2.E2.HARGA_LOKAL,m=kemasan,*,1500
+L2.E2.DIO_BAHAN,m=protein,*,2
+L2.E2.DIO_BAHAN,m=sayur dan buah,*,1
+L2.E2.DIO_BAHAN,m=bahan kering dan bumbu,*,4
+L2.E2.DIO_BAHAN,m=susu dan minuman dasar,*,3
+L2.E2.DIO_BAHAN,m=kemasan,*,10
+L3.OPS33.KAP_PREP_JAM,s=persiapan dapur sentral,*,180
+L3.OPS33.LINI_STASIUN,s=persiapan dapur sentral,*,2
+L3.OPS33.JAM_SHIFT_DAPUR,s=persiapan dapur sentral,*,8
+L3.OPS33.SHIFT_DAPUR,s=persiapan dapur sentral,*,2
+L3.OPS33.HENTI_STASIUN,s=persiapan dapur sentral,*,0.05
+L3.OPS33.KRU_PER_LINI,s=persiapan dapur sentral,*,3
+L3.OPS33.KAP_PREP_JAM,s=masak dapur outlet,*,90
+L3.OPS33.LINI_STASIUN,s=masak dapur outlet,*,4
+L3.OPS33.JAM_SHIFT_DAPUR,s=masak dapur outlet,*,8
+L3.OPS33.SHIFT_DAPUR,s=masak dapur outlet,*,2
+L3.OPS33.HENTI_STASIUN,s=masak dapur outlet,*,0.05
+L3.OPS33.KRU_PER_LINI,s=masak dapur outlet,*,2
+L3.OPS33.KAP_PREP_JAM,s=rakit dan kemas,*,200
+L3.OPS33.LINI_STASIUN,s=rakit dan kemas,*,2
+L3.OPS33.JAM_SHIFT_DAPUR,s=rakit dan kemas,*,8
+L3.OPS33.SHIFT_DAPUR,s=rakit dan kemas,*,2
+L3.OPS33.KRU_PER_LINI,s=rakit dan kemas,*,2
+L3.OPS33.JAM_KRU_PORSI,p=menu makanan utama|s=persiapan dapur sentral,*,0.04
+L3.OPS33.JAM_KRU_PORSI,p=menu makanan utama|s=masak dapur outlet,*,0.08
+L3.OPS33.JAM_KRU_PORSI,p=menu makanan utama|s=rakit dan kemas,*,0.02
+L3.OPS33.JAM_KRU_PORSI,p=menu minuman|s=persiapan dapur sentral,*,0.01
+L3.OPS33.JAM_KRU_PORSI,p=menu minuman|s=masak dapur outlet,*,0.03
+L3.OPS33.JAM_KRU_PORSI,p=menu minuman|s=rakit dan kemas,*,0.01
+L3.OPS33.JAM_KRU_PORSI,p=camilan dan dessert|s=persiapan dapur sentral,*,0.03
+L3.OPS33.JAM_KRU_PORSI,p=camilan dan dessert|s=masak dapur outlet,*,0.04
+L3.OPS33.JAM_KRU_PORSI,p=camilan dan dessert|s=rakit dan kemas,*,0.02
+L2.E2.JAM_MESIN_UNIT,p=menu makanan utama|s=persiapan dapur sentral,*,0.01
+L2.E2.JAM_MESIN_UNIT,p=menu makanan utama|s=masak dapur outlet,*,0.03
+L2.E2.JAM_MESIN_UNIT,p=menu minuman|s=masak dapur outlet,*,0.01
+L2.E2.JAM_MESIN_UNIT,p=camilan dan dessert|s=persiapan dapur sentral,*,0.01
+L2.E2.JAM_MESIN_UNIT,p=camilan dan dessert|s=masak dapur outlet,*,0.02
+L3.OPS33.ENERGI_PORSI,p=menu makanan utama|s=masak dapur outlet|j=gas dapur,*,0.06
+L3.OPS33.ENERGI_PORSI,p=menu makanan utama|s=masak dapur outlet|j=listrik dapur,*,0.1
+L3.OPS33.ENERGI_PORSI,p=menu minuman|s=masak dapur outlet|j=listrik dapur,*,0.05
+L3.OPS33.ENERGI_PORSI,p=camilan dan dessert|s=masak dapur outlet|j=gas dapur,*,0.03
+L3.OPS33.ENERGI_PORSI,p=camilan dan dessert|s=masak dapur outlet|j=listrik dapur,*,0.08
+L3.OPS33.ENERGI_PORSI,p=menu makanan utama|s=persiapan dapur sentral|j=listrik dapur,*,0.03
+L3.OPS33.ENERGI_PORSI,p=camilan dan dessert|s=persiapan dapur sentral|j=listrik dapur,*,0.02
+L3.OPS33.HARGA_ENERGI_DAPUR,j=gas dapur,*,19000
+L3.OPS33.HARGA_ENERGI_DAPUR,j=listrik dapur,*,1500
+L2.E2.LUAS_PRODUK,p=menu makanan utama,*,1.2
+L2.E2.LUAS_PRODUK,p=menu minuman,*,0.4
+L2.E2.LUAS_PRODUK,p=camilan dan dessert,*,0.8
+L3.OPS33.PEML_ALAT_DAPUR,,*,3500000
+L3.OPS33.MUTU_HIGIENE,,*,2500000
+L3.OPS33.AIR_DAPUR,,*,4000000
+L2.E2.POOL_LISTRIK_DASAR,,*,7000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,2000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,1500000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,1000000
+L2.E2.POOL_VAR_PCT,g=listrik dapur,*,0.5
+L2.E2.POOL_VAR_PCT,g=air dan utilitas,*,0.4
+L2.E2.POOL_VAR_PCT,g=pemeliharaan alat dapur,*,0.3
+L3.OPS33.UTIL_NORMAL_DAPUR,,*,0.6
+L3.OPS33.PORSI_BERSAMA_DAPUR,,*,0.6
+L3.OPS33.HARGA_BELI_KG,p=daging dan ayam beku,2027-01,85000
+L3.OPS33.HARGA_BELI_KG,p=daging dan ayam beku,2027-02,85000
+L3.OPS33.HARGA_BELI_KG,p=daging dan ayam beku,2027-03,88000
+L3.OPS33.LEAD_TIME_BAHAN,p=daging dan ayam beku,*,3
+L3.OPS33.SIKLUS_PESAN_BAHAN,p=daging dan ayam beku,*,4
+L3.OPS33.HARI_PAR_LEVEL,p=daging dan ayam beku,*,2
+L3.OPS33.WASTE_PCT,p=daging dan ayam beku,*,0.01
+L3.OPS33.TOLAK_TERIMA_PCT,p=daging dan ayam beku,*,0.005
+L3.OPS33.PORSI_PEMASOK,p=daging dan ayam beku|r=pemasok bahan segar,*,1
+L3.OPS33.PEMENUHAN_DAPUR,p=daging dan ayam beku,*,1
+L2.E1.RUANG_UNIT,p=daging dan ayam beku,*,0.004
+L2.E1.LUAS_PRODUK,p=daging dan ayam beku,*,30
+L2.E1.JAM_MESIN_UNIT,p=daging dan ayam beku|s=terima dan periksa,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=daging dan ayam beku|s=terima dan periksa,*,0.004
+L2.E1.JAM_MESIN_UNIT,p=daging dan ayam beku|s=simpan dan opname,*,0.001
+L2.E1.JAM_ORANG_UNIT,p=daging dan ayam beku|s=simpan dan opname,*,0.002
+L2.E1.JAM_MESIN_UNIT,p=daging dan ayam beku|s=keluarkan ke dapur,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=daging dan ayam beku|s=keluarkan ke dapur,*,0.003
+L3.OPS33.HARGA_BELI_KG,p=sayur dan buah segar,2027-01,18000
+L3.OPS33.HARGA_BELI_KG,p=sayur dan buah segar,2027-02,20000
+L3.OPS33.HARGA_BELI_KG,p=sayur dan buah segar,2027-03,18000
+L3.OPS33.LEAD_TIME_BAHAN,p=sayur dan buah segar,*,1
+L3.OPS33.SIKLUS_PESAN_BAHAN,p=sayur dan buah segar,*,2
+L3.OPS33.HARI_PAR_LEVEL,p=sayur dan buah segar,*,1
+L3.OPS33.WASTE_PCT,p=sayur dan buah segar,*,0.05
+L3.OPS33.HAPUS_UMUR_PCT,p=sayur dan buah segar,*,0.02
+L3.OPS33.TOLAK_TERIMA_PCT,p=sayur dan buah segar,*,0.02
+L3.OPS33.PORSI_PEMASOK,p=sayur dan buah segar|r=pemasok bahan segar,*,1
+L3.OPS33.PEMENUHAN_DAPUR,p=sayur dan buah segar,*,1
+L2.E1.RUANG_UNIT,p=sayur dan buah segar,*,0.006
+L2.E1.LUAS_PRODUK,p=sayur dan buah segar,*,15
+L2.E1.JAM_MESIN_UNIT,p=sayur dan buah segar|s=terima dan periksa,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=sayur dan buah segar|s=terima dan periksa,*,0.004
+L2.E1.JAM_MESIN_UNIT,p=sayur dan buah segar|s=simpan dan opname,*,0.001
+L2.E1.JAM_ORANG_UNIT,p=sayur dan buah segar|s=simpan dan opname,*,0.002
+L2.E1.JAM_MESIN_UNIT,p=sayur dan buah segar|s=keluarkan ke dapur,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=sayur dan buah segar|s=keluarkan ke dapur,*,0.003
+L3.OPS33.HARGA_BELI_KG,p=bahan kering dan bumbu,*,32000
+L3.OPS33.LEAD_TIME_BAHAN,p=bahan kering dan bumbu,*,5
+L3.OPS33.SIKLUS_PESAN_BAHAN,p=bahan kering dan bumbu,*,7
+L3.OPS33.HARI_PAR_LEVEL,p=bahan kering dan bumbu,*,3
+L3.OPS33.WASTE_PCT,p=bahan kering dan bumbu,*,0.005
+L3.OPS33.PORSI_PEMASOK,p=bahan kering dan bumbu|r=pemasok bahan kering,*,1
+L3.OPS33.PEMENUHAN_DAPUR,p=bahan kering dan bumbu,*,1
+L2.E1.RUANG_UNIT,p=bahan kering dan bumbu,*,0.003
+L2.E1.LUAS_PRODUK,p=bahan kering dan bumbu,*,25
+L2.E1.JAM_MESIN_UNIT,p=bahan kering dan bumbu|s=terima dan periksa,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=bahan kering dan bumbu|s=terima dan periksa,*,0.004
+L2.E1.JAM_MESIN_UNIT,p=bahan kering dan bumbu|s=simpan dan opname,*,0.001
+L2.E1.JAM_ORANG_UNIT,p=bahan kering dan bumbu|s=simpan dan opname,*,0.002
+L2.E1.JAM_MESIN_UNIT,p=bahan kering dan bumbu|s=keluarkan ke dapur,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=bahan kering dan bumbu|s=keluarkan ke dapur,*,0.003
+L3.OPS33.PORSI_TRANSFER_DAPUR,,*,1
+L2.E1.LINI,s=terima dan periksa,*,1
+L2.E1.KAP_JAM,s=terima dan periksa,*,150
+L2.E1.JAM_SHIFT,s=terima dan periksa,*,8
+L2.E1.SHIFT,s=terima dan periksa,*,1
+L2.E1.BOBOT_MASUK,s=terima dan periksa,*,1
+L2.E1.ORANG_PER_LINI,s=terima dan periksa,*,2
+L2.E1.LINI,s=simpan dan opname,*,1
+L2.E1.KAP_JAM,s=simpan dan opname,*,400
+L2.E1.JAM_SHIFT,s=simpan dan opname,*,8
+L2.E1.SHIFT,s=simpan dan opname,*,1
+L2.E1.BOBOT_MASUK,s=simpan dan opname,*,0.5
+L2.E1.BOBOT_KELUAR,s=simpan dan opname,*,0.5
+L2.E1.ORANG_PER_LINI,s=simpan dan opname,*,1
+L2.E1.LINI,s=keluarkan ke dapur,*,1
+L2.E1.KAP_JAM,s=keluarkan ke dapur,*,200
+L2.E1.JAM_SHIFT,s=keluarkan ke dapur,*,8
+L2.E1.SHIFT,s=keluarkan ke dapur,*,1
+L2.E1.BOBOT_KELUAR,s=keluarkan ke dapur,*,1
+L2.E1.ORANG_PER_LINI,s=keluarkan ke dapur,*,2
+L2.E1.KAP_RUANG,,*,60
+L3.OPS33.LISTRIK_RUANG_DINGIN,,*,6000000
+L3.OPS33.PEML_PENDINGIN,,*,1500000
+L3.OPS33.KEAMANAN_GUDANG,,*,1000000
+L3.OPS33.MUTU_OPNAME,,*,800000
+L3.OPS33.ASURANSI_STOK,,*,600000
+L2.E1.POOL_AIR_DASAR,,*,500000
+L2.E1.POOL_PEML_BANG_DASAR,,*,700000
+L2.E1.POOL_VAR_PCT,g=listrik,*,0.3
+L3.OPS33.UTIL_NORMAL_GUDANG,,*,0.25
+L3.OPS33.PORSI_BERSAMA_GUDANG,,*,0.1

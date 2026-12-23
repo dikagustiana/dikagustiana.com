@@ -1,0 +1,393 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,23000
+L1.9.HC_DASAR,k=LANGSUNG,*,24
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,5
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,7
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,6
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,6000000
+L1.9.IMBALAN_KERJA,,2027-02,6000000
+L1.9.IMBALAN_KERJA,,2027-03,6000000
+L1.9.BAYAR_PESANGON,,2027-02,8000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,9000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,15000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2000000
+L1.8.PROMOSI_DASAR,,*,25000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini produksi beku,*,PABRIK
+L1.11.UMUR,a=lini produksi beku,*,120
+L1.11.TGL,a=lini produksi beku,*,2022-04
+L1.11.HARGA_AWAL,a=lini produksi beku,*,2400000000
+L1.11.AKUM_AWAL,a=lini produksi beku,*,900000000
+L1.11.TUJUAN,a=freezer spiral baru,*,PABRIK
+L1.11.UMUR,a=freezer spiral baru,*,96
+L1.11.NILAI_SISA,a=freezer spiral baru,*,60000000
+L1.11.TUJUAN,a=kendaraan berpendingin,*,JUAL
+L1.11.UMUR,a=kendaraan berpendingin,*,96
+L1.11.NILAI_SISA,a=kendaraan berpendingin,*,90000000
+L1.11.TGL,a=kendaraan berpendingin,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan berpendingin,*,540000000
+L1.11.AKUM_AWAL,a=kendaraan berpendingin,*,210000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,60000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,30000000
+L1.11.BULAN_SIAP,a=freezer spiral baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan berpendingin,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan berpendingin,2027-03,300000000
+L1.12.TUJUAN_SEWA,l=gudang beku sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang beku sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang beku sewaan,*,24
+L1.12.DISKONTO,l=gudang beku sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang beku sewaan,2027-02,25000000
+L1.12.BAYAR_SEWA,l=gudang beku sewaan,2027-03,25000000
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,25000000
+L1.12.PLAFON,f=rekening koran,*,800000000
+L1.12.KAS_MIN,,*,400000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,30000000
+L1.15.PDPT_BUNGA,,2027-01,500000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,30000000
+L1.15.PDPT_BUNGA,,2027-02,500000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,30000000
+L1.15.PDPT_BUNGA,,2027-03,500000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,200000000
+L1.11.CAPEX,a=freezer spiral baru,2027-01,250000000
+L1.11.CAPEX,a=freezer spiral baru,2027-02,150000000
+L1.8.KIRIM_UNIT,c=ritel modern,*,1400
+L1.8.LISTING,c=ritel modern,2027-01,18000000
+L1.8.LISTING,c=ritel modern,2027-02,18000000
+L1.8.LISTING,c=ritel modern,2027-03,18000000
+L1.14.CKPN_PCT,c=ritel modern,*,0.01
+L1.14.DSO,c=ritel modern,*,45
+L1.13.PORSI_KENA_PPN,c=ritel modern,*,1
+L1.8.KIRIM_UNIT,c=horeka dan institusi,*,1100
+L1.14.CKPN_PCT,c=horeka dan institusi,*,0.015
+L1.14.DSO,c=horeka dan institusi,*,30
+L1.13.PORSI_KENA_PPN,c=horeka dan institusi,*,1
+L1.8.KIRIM_UNIT,c=distributor beku,*,700
+L1.8.KOMISI_PCT,c=distributor beku,*,0.02
+L1.14.CKPN_PCT,c=distributor beku,*,0.02
+L1.14.DSO,c=distributor beku,*,21
+L1.13.PORSI_KENA_PPN,c=distributor beku,*,1
+L1.8.KIRIM_UNIT,c=daring,*,2800
+L1.8.KOMISI_PCT,c=daring,*,0.06
+L1.14.CKPN_PCT,c=daring,*,0.005
+L1.14.DSO,c=daring,*,7
+L1.13.PORSI_KENA_PPN,c=daring,*,1
+L2.E3.VOL_JUAL,p=daging olahan beku|c=ritel modern,2027-01,9000
+L2.E3.VOL_JUAL,p=daging olahan beku|c=ritel modern,2027-02,6000
+L2.E3.VOL_JUAL,p=daging olahan beku|c=ritel modern,2027-03,11500
+L2.E3.VOL_JUAL,p=daging olahan beku|c=horeka dan institusi,2027-01,4000
+L2.E3.VOL_JUAL,p=daging olahan beku|c=horeka dan institusi,2027-02,2800
+L2.E3.VOL_JUAL,p=daging olahan beku|c=horeka dan institusi,2027-03,5200
+L2.E3.VOL_JUAL,p=daging olahan beku|c=distributor beku,2027-01,6000
+L2.E3.VOL_JUAL,p=daging olahan beku|c=distributor beku,2027-02,4000
+L2.E3.VOL_JUAL,p=daging olahan beku|c=distributor beku,2027-03,7800
+L2.E3.VOL_JUAL,p=daging olahan beku|c=daring,2027-01,1500
+L2.E3.VOL_JUAL,p=daging olahan beku|c=daring,2027-02,1100
+L2.E3.VOL_JUAL,p=daging olahan beku|c=daring,2027-03,2000
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=ritel modern,2027-01,5000
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=ritel modern,2027-02,3400
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=ritel modern,2027-03,6400
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=horeka dan institusi,2027-01,2500
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=horeka dan institusi,2027-02,1800
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=horeka dan institusi,2027-03,3200
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=distributor beku,2027-01,4000
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=distributor beku,2027-02,2700
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=distributor beku,2027-03,5100
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=daring,2027-01,800
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=daring,2027-02,600
+L2.E3.VOL_JUAL,p=ikan olahan beku|c=daring,2027-03,1000
+L2.E3.VOL_JUAL,p=siap saji beku|c=ritel modern,2027-01,2500
+L2.E3.VOL_JUAL,p=siap saji beku|c=ritel modern,2027-02,1800
+L2.E3.VOL_JUAL,p=siap saji beku|c=ritel modern,2027-03,3200
+L2.E3.VOL_JUAL,p=siap saji beku|c=horeka dan institusi,2027-01,3000
+L2.E3.VOL_JUAL,p=siap saji beku|c=horeka dan institusi,2027-02,2100
+L2.E3.VOL_JUAL,p=siap saji beku|c=horeka dan institusi,2027-03,3800
+L2.E3.VOL_JUAL,p=siap saji beku|c=daring,2027-01,1200
+L2.E3.VOL_JUAL,p=siap saji beku|c=daring,2027-02,900
+L2.E3.VOL_JUAL,p=siap saji beku|c=daring,2027-03,1500
+L2.E3.HARGA,p=daging olahan beku|c=ritel modern,*,68000
+L2.E3.HARGA,p=daging olahan beku|c=horeka dan institusi,*,64000
+L2.E3.HARGA,p=daging olahan beku|c=distributor beku,*,70000
+L2.E3.HARGA,p=daging olahan beku|c=daring,*,72000
+L2.E3.HARGA,p=ikan olahan beku|c=ritel modern,*,70000
+L2.E3.HARGA,p=ikan olahan beku|c=horeka dan institusi,*,66000
+L2.E3.HARGA,p=ikan olahan beku|c=distributor beku,*,71000
+L2.E3.HARGA,p=ikan olahan beku|c=daring,*,74000
+L2.E3.HARGA,p=siap saji beku|c=ritel modern,*,85000
+L2.E3.HARGA,p=siap saji beku|c=horeka dan institusi,*,79000
+L2.E3.HARGA,p=siap saji beku|c=daring,*,89000
+L2.E3.DISKON_PCT,p=daging olahan beku|c=ritel modern,*,0.08
+L2.E3.KLAIM_PCT,p=daging olahan beku|c=ritel modern,*,0.01
+L2.E3.RETUR_PCT,p=daging olahan beku|c=ritel modern,*,0.015
+L2.E3.DISKON_PCT,p=daging olahan beku|c=horeka dan institusi,*,0.03
+L2.E3.DISKON_PCT,p=daging olahan beku|c=distributor beku,*,0.1
+L2.E3.DISKON_PCT,p=daging olahan beku|c=daring,*,0.05
+L2.E3.RETUR_PCT,p=daging olahan beku|c=daring,*,0.01
+L2.E3.DISKON_PCT,p=ikan olahan beku|c=ritel modern,*,0.08
+L2.E3.KLAIM_PCT,p=ikan olahan beku|c=ritel modern,*,0.01
+L2.E3.RETUR_PCT,p=ikan olahan beku|c=ritel modern,*,0.015
+L2.E3.DISKON_PCT,p=ikan olahan beku|c=horeka dan institusi,*,0.03
+L2.E3.DISKON_PCT,p=ikan olahan beku|c=distributor beku,*,0.1
+L2.E3.DISKON_PCT,p=ikan olahan beku|c=daring,*,0.05
+L2.E3.RETUR_PCT,p=ikan olahan beku|c=daring,*,0.01
+L2.E3.DISKON_PCT,p=siap saji beku|c=ritel modern,*,0.08
+L2.E3.KLAIM_PCT,p=siap saji beku|c=ritel modern,*,0.01
+L2.E3.RETUR_PCT,p=siap saji beku|c=ritel modern,*,0.015
+L2.E3.DISKON_PCT,p=siap saji beku|c=horeka dan institusi,*,0.03
+L2.E3.DISKON_PCT,p=siap saji beku|c=daring,*,0.05
+L2.E3.RETUR_PCT,p=siap saji beku|c=daring,*,0.01
+L3.PRD02.HARGA_IKUTAN_L3,b=trimming dan potongan,2027-01,9000
+L3.PRD02.HARGA_IKUTAN_L3,b=trimming dan potongan,2027-02,9000
+L3.PRD02.HARGA_IKUTAN_L3,b=trimming dan potongan,2027-03,9500
+L3.PRD02.BIAYA_OLAH_IKUTAN,b=trimming dan potongan,*,0.1
+L2.E3.DIO_IKUTAN,b=trimming dan potongan,*,4
+L3.PRD02.HARGA_IKUTAN_L3,b=produk turun kelas,*,30000
+L3.PRD02.BIAYA_OLAH_IKUTAN,b=produk turun kelas,*,0.15
+L2.E3.DIO_IKUTAN,b=produk turun kelas,*,10
+L2.E3.LINI,s=thawing,*,2
+L2.E3.SHIFT,s=thawing,*,2
+L2.E3.JAM_SHIFT,s=thawing,*,8
+L2.E3.BASIS_UPAH,s=thawing,*,JAM
+L3.PRD02.HENTI_TAHAP,s=thawing,*,0.03
+L2.E3.LINI,s=penggilingan,*,1
+L2.E3.SHIFT,s=penggilingan,*,2
+L2.E3.JAM_SHIFT,s=penggilingan,*,8
+L2.E3.BASIS_UPAH,s=penggilingan,*,JAM
+L3.PRD02.HENTI_TAHAP,s=penggilingan,*,0.05
+L2.E3.LINI,s=pembentukan,*,2
+L2.E3.SHIFT,s=pembentukan,*,2
+L2.E3.JAM_SHIFT,s=pembentukan,*,8
+L2.E3.BASIS_UPAH,s=pembentukan,*,BULANAN
+L3.PRD02.HENTI_TAHAP,s=pembentukan,*,0.05
+L2.E3.LINI,s=pemasakan,*,1
+L2.E3.SHIFT,s=pemasakan,*,2
+L2.E3.JAM_SHIFT,s=pemasakan,*,8
+L2.E3.BASIS_UPAH,s=pemasakan,*,BULANAN
+L3.PRD02.HENTI_TAHAP,s=pemasakan,*,0.08
+L2.E3.LINI,s=pembekuan,*,1
+L2.E3.SHIFT,s=pembekuan,*,2
+L2.E3.JAM_SHIFT,s=pembekuan,*,8
+L2.E3.BASIS_UPAH,s=pembekuan,*,JAM
+L3.PRD02.HENTI_TAHAP,s=pembekuan,*,0.05
+L2.E3.LINI,s=pengemasan,*,2
+L2.E3.SHIFT,s=pengemasan,*,2
+L2.E3.JAM_SHIFT,s=pengemasan,*,8
+L2.E3.BASIS_UPAH,s=pengemasan,*,BORONG
+L3.PRD02.HENTI_TAHAP,s=pengemasan,*,0.04
+L2.E3.ORANG_PER_LINI,s=thawing,*,1
+L2.E3.ORANG_PER_LINI,s=penggilingan,*,1
+L2.E3.ORANG_PER_LINI,s=pembentukan,*,2
+L2.E3.ORANG_PER_LINI,s=pemasakan,*,2
+L2.E3.ORANG_PER_LINI,s=pembekuan,*,1
+L2.E3.ORANG_PER_LINI,s=pengemasan,*,2
+L2.E3.HC_HARIAN,,*,6
+L2.E3.SHIFT_CADANGAN,s=pemasakan,*,1
+L2.E3.SHIFT_CADANGAN,s=pembekuan,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=pemasakan,*,22000000
+L2.E3.BIAYA_SHIFT_DASAR,s=pembekuan,*,26000000
+L2.E3.JAM_MESIN_UNIT,p=daging olahan beku|s=thawing,*,0.0012
+L3.PRD02.JAM_GILING,p=daging olahan beku,*,0.0035
+L2.E3.JAM_MESIN_UNIT,p=daging olahan beku|s=pembentukan,*,0.006
+L2.E3.JAM_MESIN_UNIT,p=daging olahan beku|s=pemasakan,*,0.007
+L3.PRD02.JAM_BEKU,p=daging olahan beku,*,0.0072
+L2.E3.JAM_MESIN_UNIT,p=daging olahan beku|s=pengemasan,*,0.005
+L3.PRD02.JAM_ORANG_TAHAP,p=daging olahan beku|s=thawing,*,0.004
+L3.PRD02.JAM_ORANG_TAHAP,p=daging olahan beku|s=penggilingan,*,0.006
+L3.PRD02.JAM_ORANG_TAHAP,p=daging olahan beku|s=pembentukan,*,0.012
+L3.PRD02.JAM_ORANG_TAHAP,p=daging olahan beku|s=pemasakan,*,0.006
+L3.PRD02.JAM_ORANG_TAHAP,p=daging olahan beku|s=pembekuan,*,0.004
+L3.PRD02.JAM_ORANG_TAHAP,p=daging olahan beku|s=pengemasan,*,0.015
+L2.E3.JAM_MESIN_UNIT,p=ikan olahan beku|s=thawing,*,0.001
+L3.PRD02.JAM_GILING,p=ikan olahan beku,*,0.003
+L2.E3.JAM_MESIN_UNIT,p=ikan olahan beku|s=pembentukan,*,0.0065
+L2.E3.JAM_MESIN_UNIT,p=ikan olahan beku|s=pemasakan,*,0.0068
+L3.PRD02.JAM_BEKU,p=ikan olahan beku,*,0.007
+L2.E3.JAM_MESIN_UNIT,p=ikan olahan beku|s=pengemasan,*,0.0055
+L3.PRD02.JAM_ORANG_TAHAP,p=ikan olahan beku|s=thawing,*,0.004
+L3.PRD02.JAM_ORANG_TAHAP,p=ikan olahan beku|s=penggilingan,*,0.006
+L3.PRD02.JAM_ORANG_TAHAP,p=ikan olahan beku|s=pembentukan,*,0.014
+L3.PRD02.JAM_ORANG_TAHAP,p=ikan olahan beku|s=pemasakan,*,0.006
+L3.PRD02.JAM_ORANG_TAHAP,p=ikan olahan beku|s=pembekuan,*,0.004
+L3.PRD02.JAM_ORANG_TAHAP,p=ikan olahan beku|s=pengemasan,*,0.016
+L2.E3.JAM_MESIN_UNIT,p=siap saji beku|s=thawing,*,0.0015
+L3.PRD02.JAM_GILING,p=siap saji beku,*,0.002
+L2.E3.JAM_MESIN_UNIT,p=siap saji beku|s=pembentukan,*,0.008
+L2.E3.JAM_MESIN_UNIT,p=siap saji beku|s=pemasakan,*,0.0095
+L3.PRD02.JAM_BEKU,p=siap saji beku,*,0.009
+L2.E3.JAM_MESIN_UNIT,p=siap saji beku|s=pengemasan,*,0.0045
+L3.PRD02.JAM_ORANG_TAHAP,p=siap saji beku|s=thawing,*,0.005
+L3.PRD02.JAM_ORANG_TAHAP,p=siap saji beku|s=penggilingan,*,0.004
+L3.PRD02.JAM_ORANG_TAHAP,p=siap saji beku|s=pembentukan,*,0.02
+L3.PRD02.JAM_ORANG_TAHAP,p=siap saji beku|s=pemasakan,*,0.01
+L3.PRD02.JAM_ORANG_TAHAP,p=siap saji beku|s=pembekuan,*,0.005
+L3.PRD02.JAM_ORANG_TAHAP,p=siap saji beku|s=pengemasan,*,0.014
+L3.PRD02.KAP_NORMAL_L3,,*,0.82
+L2.E3.TARIF_BORONG,s=pengemasan,*,350
+L3.PRD02.BERAT_PAK,p=daging olahan beku,*,500
+L3.PRD02.DRIP,p=daging olahan beku,*,0.04
+L3.PRD02.REND_GILING,p=daging olahan beku,*,0.96
+L3.PRD02.KOEF_TRIMMING,p=daging olahan beku,*,0.03
+L3.PRD02.REND_BENTUK,p=daging olahan beku,*,0.98
+L3.PRD02.REWORK_BENTUK,p=daging olahan beku,*,0.03
+L3.PRD02.LOSS_MASAK,p=daging olahan beku,*,0.08
+L3.PRD02.REND_BEKU,p=daging olahan beku,*,0.99
+L3.PRD02.REJECT_KEMAS,p=daging olahan beku,*,0.03
+L3.PRD02.KOEF_TURUN_KELAS,p=daging olahan beku,*,0.02
+L3.PRD02.RESEP_PROTEIN,p=daging olahan beku,*,0.8
+L3.PRD02.PORSI_PENGISI,p=daging olahan beku,*,0.22
+L3.PRD02.MINYAK_KG,p=daging olahan beku,*,0.03
+L3.PRD02.KEMASAN_PAK,p=daging olahan beku,*,1
+L3.PRD02.KARTON_PAK,p=daging olahan beku,*,0.05
+L3.PRD02.GAS_KG,p=daging olahan beku,*,0.045
+L3.PRD02.LISTRIK_BEKU,p=daging olahan beku,*,0.28
+L2.E3.ENERGI_UNIT,p=daging olahan beku|s=pengemasan|j=listrik pembekuan,*,0.02
+L2.E3.HARI_WIP,p=daging olahan beku,*,1
+L3.PRD02.HARI_STOK_JADI,p=daging olahan beku,*,14
+L3.PRD02.KEDALUWARSA,p=daging olahan beku,*,0.005
+L3.PRD02.UMUR_SIMPAN,p=daging olahan beku,*,270
+L2.E3.LUAS_PRODUK,p=daging olahan beku,*,500
+L3.PRD02.BERAT_PAK,p=ikan olahan beku,*,400
+L3.PRD02.DRIP,p=ikan olahan beku,*,0.05
+L3.PRD02.REND_GILING,p=ikan olahan beku,*,0.95
+L3.PRD02.KOEF_TRIMMING,p=ikan olahan beku,*,0.04
+L3.PRD02.REND_BENTUK,p=ikan olahan beku,*,0.97
+L3.PRD02.REWORK_BENTUK,p=ikan olahan beku,*,0.04
+L3.PRD02.LOSS_MASAK,p=ikan olahan beku,*,0.07
+L3.PRD02.REND_BEKU,p=ikan olahan beku,*,0.99
+L3.PRD02.REJECT_KEMAS,p=ikan olahan beku,*,0.035
+L3.PRD02.KOEF_TURUN_KELAS,p=ikan olahan beku,*,0.025
+L3.PRD02.RESEP_PROTEIN,p=ikan olahan beku,*,0.85
+L3.PRD02.PORSI_PENGISI,p=ikan olahan beku,*,0.18
+L3.PRD02.MINYAK_KG,p=ikan olahan beku,*,0.04
+L3.PRD02.KEMASAN_PAK,p=ikan olahan beku,*,1
+L3.PRD02.KARTON_PAK,p=ikan olahan beku,*,0.041666666667
+L3.PRD02.GAS_KG,p=ikan olahan beku,*,0.04
+L3.PRD02.LISTRIK_BEKU,p=ikan olahan beku,*,0.27
+L2.E3.ENERGI_UNIT,p=ikan olahan beku|s=pengemasan|j=listrik pembekuan,*,0.02
+L2.E3.HARI_WIP,p=ikan olahan beku,*,1
+L3.PRD02.HARI_STOK_JADI,p=ikan olahan beku,*,12
+L3.PRD02.KEDALUWARSA,p=ikan olahan beku,*,0.008
+L3.PRD02.UMUR_SIMPAN,p=ikan olahan beku,*,180
+L2.E3.LUAS_PRODUK,p=ikan olahan beku,*,350
+L3.PRD02.BERAT_PAK,p=siap saji beku,*,1000
+L3.PRD02.DRIP,p=siap saji beku,*,0.03
+L3.PRD02.REND_GILING,p=siap saji beku,*,0.97
+L3.PRD02.KOEF_TRIMMING,p=siap saji beku,*,0.02
+L3.PRD02.REND_BENTUK,p=siap saji beku,*,0.98
+L3.PRD02.REWORK_BENTUK,p=siap saji beku,*,0.02
+L3.PRD02.LOSS_MASAK,p=siap saji beku,*,0.1
+L3.PRD02.REND_BEKU,p=siap saji beku,*,0.985
+L3.PRD02.REJECT_KEMAS,p=siap saji beku,*,0.025
+L3.PRD02.KOEF_TURUN_KELAS,p=siap saji beku,*,0.015
+L3.PRD02.RESEP_PROTEIN,p=siap saji beku,*,0.6
+L3.PRD02.PORSI_PENGISI,p=siap saji beku,*,0.38
+L3.PRD02.MINYAK_KG,p=siap saji beku,*,0.02
+L3.PRD02.KEMASAN_PAK,p=siap saji beku,*,1
+L3.PRD02.KARTON_PAK,p=siap saji beku,*,0.083333333333
+L3.PRD02.GAS_KG,p=siap saji beku,*,0.06
+L3.PRD02.LISTRIK_BEKU,p=siap saji beku,*,0.32
+L2.E3.ENERGI_UNIT,p=siap saji beku|s=pengemasan|j=listrik pembekuan,*,0.02
+L2.E3.ENERGI_UNIT,p=siap saji beku|s=pemasakan|j=uap,*,0.35
+L2.E3.HARI_WIP,p=siap saji beku,*,1
+L3.PRD02.HARI_STOK_JADI,p=siap saji beku,*,10
+L3.PRD02.KEDALUWARSA,p=siap saji beku,*,0.012
+L3.PRD02.UMUR_SIMPAN,p=siap saji beku,*,120
+L2.E3.LUAS_PRODUK,p=siap saji beku,*,300
+L3.PRD02.SELISIH_TAKARAN,m=protein bahan baku,*,0.005
+L3.PRD02.SELISIH_TAKARAN,m=bahan pengisi dan bumbu,*,0.01
+L3.PRD02.SELISIH_TAKARAN,m=minyak goreng,*,0.02
+L3.PRD02.SELISIH_TAKARAN,m=kemasan primer,*,0.01
+L3.PRD02.SELISIH_TAKARAN,m=karton kemasan,*,0.005
+L3.PRD02.GLAZING,,*,0.05
+L3.PRD02.HARGA_PROTEIN,,2027-01,34000
+L3.PRD02.HARGA_PROTEIN,,2027-02,34000
+L3.PRD02.HARGA_PROTEIN,,2027-03,35500
+L2.E3.HARGA_LOKAL,m=bahan pengisi dan bumbu,*,15000
+L2.E3.HARGA_LOKAL,m=minyak goreng,*,19000
+L2.E3.HARGA_LOKAL,m=kemasan primer,*,950
+L2.E3.HARGA_LOKAL,m=karton kemasan,*,7500
+L2.E3.DIO_BAHAN,m=protein bahan baku,*,10
+L2.E3.DIO_BAHAN,m=bahan pengisi dan bumbu,*,20
+L2.E3.DIO_BAHAN,m=minyak goreng,*,15
+L2.E3.DIO_BAHAN,m=kemasan primer,*,30
+L2.E3.DIO_BAHAN,m=karton kemasan,*,30
+L3.PRD02.HARGA_ENERGI_L3,j=gas,*,7500
+L3.PRD02.HARGA_ENERGI_L3,j=listrik pembekuan,*,1450
+L3.PRD02.HARGA_ENERGI_L3,j=uap,*,320
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,18000000
+L2.E3.POOL_AIR_DASAR,,*,6000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,9000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,4000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,3000000
+L2.E3.POOL_MUTU_DASAR,,*,8000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,2500000
+L2.E3.POOL_LISTRIK_TARIF,,*,18000
+L2.E3.POOL_AIR_TARIF,,*,4000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,7000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

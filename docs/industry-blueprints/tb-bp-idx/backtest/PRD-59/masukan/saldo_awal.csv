@@ -1,0 +1,115 @@
+id,indeks,nilai
+L1.15.KAS,,4000000000
+L1.14.PIUTANG,c=kebun tanam sendiri,0
+L1.14.CKPN_SALDO,c=kebun tanam sendiri,0
+L1.14.PIUTANG,c=pabrik pulp dan pembeli chip,6500000000
+L1.14.CKPN_SALDO,c=pabrik pulp dan pembeli chip,32500000
+L1.14.PIUTANG,c=pabrik chip sendiri,0
+L1.14.CKPN_SALDO,c=pabrik chip sendiri,0
+L1.14.PIUTANG,c=pembeli log pihak ketiga,450000000
+L1.14.CKPN_SALDO,c=pembeli log pihak ketiga,4500000
+L2.E4.POP,h=blok tanam muda,0
+L2.E4.MASUK_KUM,h=blok tanam muda,0
+L2.E4.KELUAR_KUM,h=blok tanam muda,0
+L2.E4.UMUR,h=blok tanam muda,0
+L2.E4.BOBOT,h=blok tanam muda,0
+L2.E4.KG_HIDUP,h=blok tanam muda,0
+L2.E4.HASIL_KG_KUM,h=blok tanam muda,0
+L2.E4.BIO_BIAYA,h=blok tanam muda,0
+L2.E4.ADJ_NW,h=blok tanam muda,0
+L2.E4.POP,h=blok tanam menengah,3000000
+L2.E4.MASUK_KUM,h=blok tanam menengah,3500000
+L2.E4.KELUAR_KUM,h=blok tanam menengah,500000
+L2.E4.UMUR,h=blok tanam menengah,900
+L2.E4.BOBOT,h=blok tanam menengah,0.06
+L2.E4.KG_HIDUP,h=blok tanam menengah,180000
+L2.E4.HASIL_KG_KUM,h=blok tanam menengah,0
+L2.E4.BIO_BIAYA,h=blok tanam menengah,48000000000
+L2.E4.ADJ_NW,h=blok tanam menengah,2400000000
+L2.E4.POP,h=blok tanam siap tebang,1417500
+L2.E4.MASUK_KUM,h=blok tanam siap tebang,1750000
+L2.E4.KELUAR_KUM,h=blok tanam siap tebang,270000
+L2.E4.UMUR,h=blok tanam siap tebang,2190
+L2.E4.BOBOT,h=blok tanam siap tebang,0.19
+L2.E4.KG_HIDUP,h=blok tanam siap tebang,269325
+L2.E4.HASIL_KG_KUM,h=blok tanam siap tebang,0
+L2.E4.BIO_BIAYA,h=blok tanam siap tebang,42000000000
+L2.E4.ADJ_NW,h=blok tanam siap tebang,37181550000
+L2.E4.STOK_UNIT,m=pupuk,45000
+L2.E4.SALDO_BAHAN,m=pupuk,292500000
+L2.E4.STOK_UNIT,m=herbisida dan pestisida,900
+L2.E4.SALDO_BAHAN,m=herbisida dan pestisida,76500000
+L2.E4.STOK_KG,p=kayu bulat hasil tebang,2000
+L2.E4.SALDO_HASIL,p=kayu bulat hasil tebang,600000000
+L2.E4.UTANG_PLASMA,,0
+L2.E3.STOK_UNIT,m=media tanam dan bahan bibit,100000
+L2.E3.SALDO_BAHAN,m=media tanam dan bahan bibit,38000000
+L2.E3.STOK_UNIT,m=kayu bulat kebun sendiri,800
+L2.E3.SALDO_BAHAN,m=kayu bulat kebun sendiri,240000000
+L2.E3.STOK_UNIT,m=jasa angkut dan penimbunan kayu,0
+L2.E3.SALDO_BAHAN,m=jasa angkut dan penimbunan kayu,0
+L2.E3.STOK_UNIT,m=bahan penolong pabrik chip,3000
+L2.E3.SALDO_BAHAN,m=bahan penolong pabrik chip,36000000
+L2.E3.SALDO_WIP,p=bibit siap tanam,60000000
+L2.E3.STOK_JADI_UNIT,p=bibit siap tanam,75000
+L2.E3.SALDO_JADI,p=bibit siap tanam,105000000
+L2.E3.SALDO_WIP,p=chip kayu,120000000
+L2.E3.STOK_JADI_UNIT,p=chip kayu,900
+L2.E3.SALDO_JADI,p=chip kayu,945000000
+L2.E3.HPP_UNIT,p=bibit siap tanam,1400
+L2.E3.STOK_IKUTAN_UNIT,b=kulit kayu dan limbah,200
+L2.E3.SALDO_IKUTAN,b=kulit kayu dan limbah,27000000
+L2.E3.SALDO_ASET_LAIN,,9000000000
+L2.E3.SALDO_UTANG_ROYALTI,,116000000
+L2.E3.SALDO_PROVISI_LAIN,,0
+L1.11.HARGA,a=mesin chipper dan konveyor,12000000000
+L1.11.AKUM,a=mesin chipper dan konveyor,4800000000
+L1.11.ADP,a=mesin chipper dan konveyor,0
+L1.11.HARGA,a=bangunan pembibitan dan pabrik chip,8000000000
+L1.11.AKUM,a=bangunan pembibitan dan pabrik chip,3200000000
+L1.11.ADP,a=bangunan pembibitan dan pabrik chip,0
+L1.11.HARGA,a=alat berat kebun baru,0
+L1.11.AKUM,a=alat berat kebun baru,0
+L1.11.ADP,a=alat berat kebun baru,0
+L1.11.HARGA,a=truk pengangkut chip,1500000000
+L1.11.AKUM,a=truk pengangkut chip,600000000
+L1.11.ADP,a=truk pengangkut chip,0
+L1.11.HARGA,a=peralatan kantor,150000000
+L1.11.AKUM,a=peralatan kantor,75000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,15000000000
+L1.12.PINJAMAN,f=rekening koran,2000000000
+L1.12.ROU,l=lapangan penimbunan sewaan,0
+L1.12.LIAB_SEWA,l=lapangan penimbunan sewaan,0
+L1.12.PREPAID_SALDO,,60000000
+L1.12.AKRUAL,,120000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,1900000000
+L1.14.UTANG_LAIN,,500000000
+L1.9.UTANG_GAJI,k=LANGSUNG,150000000
+L1.9.UTANG_BPJS,k=LANGSUNG,36000000
+L1.9.UTANG_THR,k=LANGSUNG,750000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,15000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,4000000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,80000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,20000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,5000000
+L1.9.UTANG_THR,k=STAF_PABRIK,100000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,5000000
+L1.9.UTANG_BPJS,k=JUAL,1500000
+L1.9.UTANG_THR,k=JUAL,27000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,19000000
+L1.9.UTANG_BPJS,k=UMUM,5000000
+L1.9.UTANG_THR,k=UMUM,95000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,900000000
+L1.13.SALDO_PPN,,350000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,40000000000
+L1.13.SALDO_LABA,,102871050000
+L1.13.AKUM_OCI,,0

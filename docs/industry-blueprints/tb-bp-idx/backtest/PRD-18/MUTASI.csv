@@ -1,0 +1,28 @@
+nama,id,lama,baru
+retur dihitung dari pendapatan kotor tanpa dikurangi potongan,L2.E2.RETUR,"(L2.E2.PDPT_KOTOR[p,c] - L2.E2.DISKON[p,c]) * L2.E2.RETUR_PCT[p,c]","L2.E2.PDPT_KOTOR[p,c] * L2.E2.RETUR_PCT[p,c]"
+klaim dihitung sesudah potongan,L2.E2.KLAIM,"L2.E2.PDPT_KOTOR[p,c] * L2.E2.KLAIM_PCT[p,c]","(L2.E2.PDPT_KOTOR[p,c] - L2.E2.DISKON[p,c]) * L2.E2.KLAIM_PCT[p,c]"
+afal dihitung dari seluruh unit input,L2.E2.PDPT_GRADE2,L2.E2.INPUT_UNIT[p] - L2.E2.VOL_PROD[p],L2.E2.INPUT_UNIT[p]
+penanda tidak lewat diabaikan,L2.E2.LEWAT,"JIKA(SAMA(L2.E2.TIDAK_LEWAT[p,s], YA), L1.0.NOL, L1.0.SATU)",L1.0.SATU
+persen henti tanpa jumlah penggantian,L3.PRD18.HENTI_TOTAL,L3.PRD18.SETUP_JAM[s] * L3.PRD18.SETUP_KALI[s] / (,L3.PRD18.SETUP_JAM[s] / (
+jam giling tanpa giling ulang,L3.PRD18.JAM_MESIN_GILING, * (L1.0.SATU + L3.PRD18.ULANG_GILING_PCT[p]),
+utilisasi memakai jam efektif termasuk shift tambahan,L2.E2.UTILISASI,L2.E2.JAM_MESIN[s] / L2.E2.JAM_TERSEDIA[s],L2.E2.JAM_MESIN[s] / L2.E2.JAM_EFEKTIF[s]
+shift tambahan tidak dibulatkan ke atas,L2.E2.SHIFT_AKTIF,BULAT_ATAS(L2.E2.KURANG_JAM[s] / L2.E2.JAM_PER_SHIFT[s]),(L2.E2.KURANG_JAM[s] / L2.E2.JAM_PER_SHIFT[s])
+biaya shift tanpa indeks upah,L2.E2.BIAYA_SHIFT, * L1.1.IDX_UPAH,
+biaya shift tidak dibayar lewat upah,L2.E2.IF_UPAH_VARIABEL, + JUMLAH_s(L2.E2.BIAYA_SHIFT[s]),
+biaya shift per produk menurut jam orang,L2.E2.SHIFT_PRODUK,"L2.E2.INPUT_STASIUN[p,s] * L2.E2.JAM_MESIN_UNIT[p,s] / L2.E2.JAM_MESIN[s]","L2.E2.INPUT_STASIUN[p,s] * L2.E2.JAM_ORANG_UNIT[p,s] / L2.E2.JAM_ORANG[s]"
+harga landed tanpa susut terima,L3.PRD18.HARGA_LANDED, / (L1.0.SATU - L3.PRD18.SUSUT_TERIMA[m]),
+potongan lot juga atas ongkos angkut,L3.PRD18.HARGA_LANDED,L3.PRD18.HARGA_PO[m] * (L1.0.SATU - L3.PRD18.POTONGAN_LOT[m]) + L3.PRD18.ONGKOS_ANGKUT[m],(L3.PRD18.HARGA_PO[m] + L3.PRD18.ONGKOS_ANGKUT[m]) * (L1.0.SATU - L3.PRD18.POTONGAN_LOT[m])
+bahan aktif tanpa kelebihan dosis,L3.PRD18.RESEP_AKTIF, * (L1.0.SATU + L3.PRD18.KELEBIHAN_AKTIF[p]),
+tinter dari liter masuk let-down bukan liter keluar,L2.E2.PAKAI_STD,"JUMLAH_s(L2.E2.OUTPUT_STASIUN[p,s: L2.E2.STASIUN_PROSES=YA])","JUMLAH_s(L2.E2.INPUT_STASIUN[p,s: L2.E2.STASIUN_PROSES=YA])"
+rework tidak mengurangi bahan berbasis masuk,L2.E2.PAKAI_STD, * (L1.0.SATU - L2.E2.REWORK_PCT[p]),
+kemasan dari unit input bukan produksi bagus,L2.E2.PAKAI_STD,"SAMA(L2.E2.BASIS_PAKAI[m], BAGUS), L2.E2.VOL_PROD[p]","SAMA(L2.E2.BASIS_PAKAI[m], BAGUS), L2.E2.INPUT_UNIT[p]"
+target stok bahan dari pemakaian bulan itu bukan bulan berikut,L2.E2.STOK_TARGET,BERIKUT(L2.E2.PAKAI_M[m]),L2.E2.PAKAI_M[m]
+target stok barang jadi dari penjualan bulan itu,L2.E2.STOK_JADI_TARGET,BERIKUT(L2.E2.VOL_JUAL_P[p]),L2.E2.VOL_JUAL_P[p]
+energi per liter masuk stasiun,L2.E2.ENERGI,"L2.E2.OUTPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT[p,s,j]","L2.E2.INPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT[p,s,j]"
+upah borongan per liter masuk stasiun,L2.E2.UPAH_VAR_PRODUK,"L2.E2.OUTPUT_STASIUN[p,s: L2.E2.BASIS_UPAH=BORONG] * (L2.E2.TARIF_BORONG[s]","L2.E2.INPUT_STASIUN[p,s: L2.E2.BASIS_UPAH=BORONG] * (L2.E2.TARIF_BORONG[s]"
+sisa upah langsung dibagi menurut jam mesin,L2.E2.UPAH_PRODUK,L2.E2.JAM_ORANG_P[p] / JUMLAH_p(L2.E2.JAM_ORANG_P[p]),L2.E2.JAM_MESIN_P[p] / JUMLAH_p(L2.E2.JAM_MESIN_P[p])
+bagian mengikuti kegiatan tidak masuk overhead per produk,L2.E2.OVH_PRODUK, + L2.E2.OVH_GERAK[p],
+tarif listrik dikali jam orang,L2.E2.POOL_LISTRIK_GERAK,JUMLAH_p(L2.E2.JAM_MESIN_P[p]),JUMLAH_p(L2.E2.JAM_ORANG_P[p])
+bagian mengikuti kegiatan pemeliharaan mesin ikut nilai pool,L2.E2.POOL_NILAI,L2.E2.POOL_PEML_MESIN_POKOK,L2.E2.POOL_PEML_MESIN
+faktor serap tanpa batas seratus persen,L2.E2.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E2.UTIL_PENENTU / L2.E2.KAP_NORMAL)",L2.E2.UTIL_PENENTU / L2.E2.KAP_NORMAL
+energi proses tidak ikut biaya konversi yang diserap,L2.E2.BIAYA_KONVERSI, + L2.E2.ENERGI[p],

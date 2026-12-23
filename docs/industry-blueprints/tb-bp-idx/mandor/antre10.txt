@@ -1,0 +1,34 @@
+# Paket yang ditinjau ulang di kerja 10. Kolom: KODE tahap jenis
+# jenis: penuh = angka laporan berubah, kebijakan dan kunci ditinjau ulang; tb = hanya akun TB; kalimat = rumus berubah tetapi angka tetap
+OPS-49 1 penuh
+OPS-50 1 penuh
+OPS-52 1 penuh
+OPS-53 1 penuh
+OPS-54 1 penuh
+OPS-63 1 penuh
+OPS-67 1 penuh
+OPS-68 1 penuh
+OPS-70 1 penuh
+OPS-73 1 penuh
+OPS-74 1 penuh
+PRD-60 1 tb
+OPS-69 1 tb
+OPS-76 1 tb
+OPS-78 1 tb
+PRD-13 2 penuh
+OPS-27 2 penuh
+OPS-28 2 penuh
+OPS-29 2 penuh
+OPS-36 2 penuh
+OPS-37 2 penuh
+OPS-38 2 penuh
+OPS-39 2 penuh
+OPS-41 2 penuh
+OPS-42 2 penuh
+OPS-62 2 penuh
+OPS-79 2 penuh
+PRD-47 2 penuh
+OPS-30 2 kalimat
+OPS-35 2 kalimat
+OPS-44 2 kalimat
+OPS-46 2 kalimat

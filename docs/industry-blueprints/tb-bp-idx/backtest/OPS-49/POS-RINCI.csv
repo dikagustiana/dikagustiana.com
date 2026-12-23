@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E5.TERJUAL,"t,c",unit-waktu,Unit-waktu terjual
+L2.E5.PDPT_KOTOR,"t,c",Rp,Pendapatan kotor kapasitas
+L2.E5.KLAIM,"t,c",Rp,Klaim pelanggan
+L2.E5.PDPT_LAYANAN,"q,c",Rp,Pendapatan layanan tambahan
+L2.E5.PDPT_NETO_KANAL,c,Rp,Pendapatan bersih per kanal
+L2.E5.SALDO_MUKA,c,Rp,Pendapatan diterima di muka
+L2.E5.ASET_KONTRAK,c,Rp,Pendapatan masih harus ditagih
+L2.E5.BELI_UNIT,m,satuan,Pembelian bahan
+L2.E5.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E5.ENERGI_T,t,Rp,Biaya energi langsung menurut tipe
+L2.E5.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E5.UPAH_T,t,Rp,Upah langsung per tipe
+L2.E5.OKUPANSI_TOTAL,-,%,Okupansi seluruh tipe
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.OVH_T,t,Rp,Overhead menurut tipe
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe
+L2.E5.HPP_Q,q,Rp,Beban pokok menurut layanan
+L3.OPS49.GAP_TARIF,"t,c",%,Selisih tarif rumah sakit terhadap paket per hari
+L3.OPS49.JASA_VISITE,q,Rp/layanan,Jasa dokter per layanan harian
+L3.OPS49.SELISIH_KLAIM_LAYANAN,"p,c",%,Selisih klaim layanan terhadap pendapatan
+L3.OPS49.JASA_MEDIS_UNIT,p,Rp/layanan,Jasa medis per layanan
+L3.OPS49.PENGURANG_KLAIM,-,Rp,Selisih klaim sebagai pengurang pendapatan
+L2.E8.VOL_KERJA_P,p,unit,Unit dikerjakan per lini jasa
+L2.E8.PDPT_NETO,"p,c",Rp,Pendapatan bersih jasa
+L2.E8.ASET_BELUM_TAGIH,c,Rp,Aset kontrak – pekerjaan belum ditagih
+L2.E8.DIAKUI_DARI_MUKA,c,Rp,Pendapatan diakui dari uang muka
+L2.E8.TAGIHAN,c,Rp,Dasar tagihan ke pelanggan
+L2.E8.IF_DASAR_PPN,c,Rp,"Ekspor: dasar PPN keluaran per kanal, termasuk uang muka diterima"
+L2.E8.JAM_DIBUTUHKAN,r,jam,Jam dibutuhkan
+L2.E8.UTIL_PENENTU,-,%,Utilisasi peran penentu
+L2.E8.TERSERAP_PCT,-,%,Porsi kapasitas orang terserap
+L2.E8.JAM_ALAT_P,p,jam,Jam alat per lini jasa
+L2.E8.PAKAI,"p,m",satuan,Pemakaian rencana
+L2.E8.SALDO_BAHAN,m,Rp,Saldo persediaan bahan habis pakai
+L2.E8.BIAYA_SUBKON,p,Rp,Biaya subkontraktor
+L2.E8.UPAH_VARIABEL,-,Rp,Upah harian dan pengganti
+L2.E8.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E8.BENCH,-,Rp,Beban tenaga menganggur
+L2.E8.OVH_PRODUK,p,Rp,Overhead per lini jasa
+L2.E8.HPP,p,Rp,Beban pokok jasa per lini jasa

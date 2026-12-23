@@ -1,0 +1,53 @@
+# ------------------------------------------------------------------ TCE (K-O.1)
+TCE = {t: {v: bagi(sum(REV[t][(v, c)][n_] for c in C for n_ in ('kot', 'tamb', 'lewat')) - BO[t][v]['bbm'] - BO[t][v]['rute'],
+                   CO[t][v]['terpakai']) for v in V} for t in T}
+
+# ------------------------------------------------------------------ pemeriksaan sendiri
+def periksa():
+    out = []
+    for i, t in enumerate(T):
+        x = R[t]; c_ = CO[t]['_']
+        out.append((t, 'aset - liabilitas - ekuitas', x['aset'] - x['liab'] - x['ek']))
+        out.append((t, 'kas tidak langsung - kas langsung', x['kas'] - x['kas_langsung']))
+        out.append((t, 'kas awal + arus kas bersih - kas akhir', x['kas0'] + x['op'] + x['inv'] + x['fin'] - x['kas']))
+        for v in V:
+            f = FL[t][v]; e = EA[t][v]
+            awal = F(UNIT0[v]) if i == 0 else FL[T[i - 1]][v]['akhir']
+            out.append((t, f'mutasi armada {v}', awal + f['beli'] - f['keluar'] - f['akhir']))
+            out.append((t, f'mutasi nilai buku kapal kelolaan {v}', e['nb0'] + e['beli_rp'] - e['peny'] - e['nb_lepas'] - e['nb']))
+            out.append((t, f'mutasi unit kelolaan {v}', e['uk0'] + e['ubeli'] - e['lepas_u'] - e['uk']))
+            out.append((t, f'mutasi docking {v}', e['d0'] + e['bayar'] - e['amort'] - e['dsaldo']))
+            out.append((t, f'unit-hari terpakai = jumlah voyage sendiri x hari voyage {v}',
+                        CO[t][v]['terpakai'] - sum(REV[t][(v, c)]['sendiri'] * REV[t][(v, c)]['hvoy'] for c in C)))
+            assert e['nb'] >= 0 and e['dsaldo'] >= 0 and f['hs'] > 0
+        for m in M:
+            n = INV[t][m]
+            out.append((t, f'mutasi stok {m}', n['su'] + n['beli'] - n['pakai'] - n['akhir']))
+            out.append((t, f'saldo Rp = stok akhir x harga rata-rata {m}', n['ev'] - n['akhir'] * n['avg']))
+            out.append((t, f'stok akhir = target, atau di atasnya bila pembelian nol {m}', n['akhir'] - n['target'] if n['beli'] else min(F(0), n['akhir'] - n['target'])))
+            out.append((t, f'nilai dipakai = beban per kelas {m}', n['nilai_pakai'] - sum(BO[t][v]['b_in'][m] for v in V)))
+        out.append((t, 'pool dasar - (alokasi + menganggur)',
+                    sum(c_['pool'].values()) - sum(CO[t][v]['ovh_alok'] for v in V) - c_['idle']))
+        out.append((t, 'kontrol K-37: overhead kelas + menganggur - (pool + bertarif)',
+                    sum(CO[t][v]['ovh'] for v in V) + c_['idle'] - sum(c_['pool'].values()) - c_['gerak_tot']))
+        out.append((t, 'SDM langsung - upah awak kelas', SD[t]['LANGSUNG']['tot'] - sum(CO[t][v]['upah'] for v in V)))
+        out.append((t, 'voyage = sendiri + carteran masuk', sum(r['vol'] - r['sendiri'] - r['sub'] for r in REV[t].values())))
+        out.append((t, 'mutasi aset register', x['fa_h'] - x['fa_ak'] + x['adp'] - sum(d['h_awal'] - d['ak_awal'] + d['adp_awal'] + d['capex'] - d['peny'] - d['lepas_h'] + d['lepas_ak'] for d in FA[t].values())))
+    return out
+
+if __name__ == '__main__':
+    for t in T:
+        x = R[t]; c_ = CO[t]['_']
+        print('==', t, 'pend', rnd(x['pend']), 'hpp', rnd(x['hpp']), 'idle', rnd(x['idle']), 'util', round(float(c_['util']), 4), 'fs', round(float(c_['fs']), 4))
+        for v in V:
+            print('  ', v, float(FL[t][v]['sedia']), 'uhs', float(FL[t][v]['uhs']), 'terpakai', round(float(CO[t][v]['terpakai']), 3), 'layar', round(float(OPS[t][v]['total']), 4),
+                  'hpp', rnd(CO[t][v]['hpp']), 'nb', rnd(EA[t][v]['nb']), 'laba', rnd(EA[t][v]['laba']), 'tce', rnd(TCE[t][v]))
+        for m in M: print('  ', m, {k_: round(float(INV[t][m][k_]), 2) for k_ in ('pakai', 'target', 'beli', 'akhir', 'avg', 'ev')})
+        for k_ in ('bj', 'bu', 'lain', 'ebit', 'keu', 'lsp', 'pph', 'lb', 'op', 'inv', 'fin0', 'rv', 'kas', 'ppn_akhir', 'pph_akhir', 'mka', 'mkl', 'aset', 'liab', 'ek'):
+            print('  ', k_, fmt(x[k_], 0), end=';')
+        print()
+        print('   premi+harian', float(SD[t]['LANGSUNG']['upah_hb']), 'PV', rnd(PV))
+    bad = [(t, n, float(v)) for t, n, v in periksa() if v != 0]
+    print('periksa:', len(periksa()), 'butir; selisih tidak nol =', bad)
+    # isian yang tidak pernah dibaca: hanya boleh yang memang tidak mengubah angka
+    print('isian tak terbaca:', sorted({k_ for k_ in _IS if k_ not in DIBACA}))

@@ -1,0 +1,49 @@
+dimensi,lingkup,anggota,atribut
+p,E2,produk cair (sampo dan sabun cair),
+p,E2,deterjen bubuk,
+p,E2,sabun batangan,
+p,E2,maklon private label,
+c,E2,ritel modern,
+c,E2,distributor dan grosir,
+c,E2,pemilik merek maklon,
+c,E2,daring,
+s,E2,penimbangan dan mixing bulk,L3.PRD25.BASIS_UPAH_L3=BULANAN
+s,E2,filling dan capping,L3.PRD25.BASIS_UPAH_L3=JAM
+s,E2,plodding dan stamping,L3.PRD25.BASIS_UPAH_L3=BULANAN
+s,E2,labeling dan packing,L3.PRD25.BASIS_UPAH_L3=BORONG
+s,E2,uji dan rilis,L3.PRD25.BASIS_UPAH_L3=BULANAN
+m,E2,bahan baku bulk,
+m,E2,noodle sabun,
+m,E2,pewangi dan aktif,
+m,E2,kemasan primer,
+m,E2,label,
+m,E2,karton,
+j,E2,listrik,
+j,E2,uap,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan sanitasi,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,tangki mixing dan lini filling,L1.11.TUJUAN=PABRIK
+a,L1,lini plodding dan stamping,L1.11.TUJUAN=PABRIK
+a,L1,mesin filling tambahan,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang bahan kemasan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

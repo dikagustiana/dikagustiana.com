@@ -1,0 +1,941 @@
+{
+ "slug": "ops64",
+ "file_code": "OPS-64-holding-and-investment-companies",
+ "title": "Perusahaan holding dan investasi, laporan tersendiri entitas induk (Holding and investment companies)",
+ "summary": {
+  "ringkasan": "Perusahaan holding (multi sektor atau keuangan) dan perusahaan investasi, dimodelkan sebagai entitas induk yang menyusun laporan keuangan tersendiri (PSAK 227): menetapkan strategi alokasi, melakukan akuisisi atau penempatan investasi, memantau investee, memberi pinjaman dan jasa manajemen ke entitas anak, menerima dividen dan bunga, mengukur investasi per investee (biaya, ekuitas, nilai wajar lewat laba rugi, atau nilai wajar lewat OCI), mendanai induk dengan utang atau ekuitas, membayar dividen, dan melepas investasi. Uang bergerak lewat portofolio: nilai investasi, hasil per investasi, dan biaya pendanaan induk, bukan lewat unit produksi.",
+  "batas": "Lingkup: TB entitas induk (laporan tersendiri). Mulai dari strategi dan keputusan investasi; berhenti saat hasil investasi (dividen, bunga, jasa manajemen, bagian laba ekuitas, perubahan nilai, laba divestasi) diakui dan dilaporkan. Di luar paket: operasi entitas anak (paket operasi masing-masing), konsolidasi dan eliminasinya, kepentingan nonpengendali (laporan konsolidasian dikerjakan di luar templat), pembelian barang dan jasa induk (P2P), gaji induk (PAY). Batas HPP untuk pohon UE: pendapatan investasi usaha (dividen, bunga pinjaman ke anak, jasa manajemen, bagian laba ekuitas, perubahan nilai wajar lewat laba rugi, laba pelepasan) dikurangi beban pokok investasi (penurunan nilai investasi, biaya transaksi investasi yang dibebankan); di luar HPP: biaya pendanaan, beban umum induk, pajak, dividen dibayar.",
+  "varian": "holding multi sektor (anak pada biaya atau ekuitas di laporan tersendiri) · holding keuangan (anak perbankan, asuransi, pembiayaan) · perusahaan investasi atau entitas investasi (anak dan portofolio diukur nilai wajar lewat laba rugi, tanpa konsolidasi) · holding murni (hanya induk dan pendapatan jasa manajemen)",
+  "sumber": "Engine final: E9 portofolio dan investasi, pemilik pendapatan semua kanal (dividen, bunga, jasa manajemen, bagian laba ekuitas, perubahan nilai, laba pelepasan). Tidak ada modul IDX yang sudah jadi; angka contoh dikosongkan. Standar: PSAK 227 laporan keuangan tersendiri (metode per investee: biaya, ekuitas menurut PSAK 228, atau PSAK 109), PSAK 110 hanya untuk penentuan kendali, PSAK 228 asosiasi dan ventura bersama, PSAK 111 pengaturan bersama (kendali bersama), PSAK 109 instrumen keuangan dan kerugian kredit pinjaman ke anak, PSAK 236 penurunan nilai, PSAK 115 jasa manajemen.",
+  "cara_baca": "Tiap halaman OP-E adalah satu tahap siklus investasi pada TB entitas induk. Engine final: E9 menggerakkan seluruh uang: hasil per investasi × portofolio dikurangi biaya pendanaan dan biaya induk; E1-E8 tidak cocok karena tidak ada unit fisik, jam orang, atau kapasitas. Jasa manajemen ke anak adalah pendapatan usaha kanal E9, bukan kanal engine lain. Antarmuka lapis umum yang dipakai: INVESTASI (saldo penyertaan, investasi keuangan, pinjaman ke anak), PDPT_INVESTASI_USAHA (holding), NONKAS_INVESTASI (bagian laba ekuitas dan penghasilan akrual dikurangi kas diterima, ditambah balik di arus kas operasi), OCI_INVESTASI (perubahan NW-OCI ke akumulasi OCI), ARUS_INVESTASI_NETO (akuisisi, pinjaman ke anak sebagai kas keluar, pelepasan dan pelunasan sebagai kas masuk), PPH_FINAL_BEBAN dan PPH_FINAL_SETOR (bunga dan penjualan saham di bursa), KOREKSI_FISKAL (dividen dikecualikan, laba ekuitas dan nilai wajar belum terealisasi, penurunan nilai). Metode per investee (biaya, ekuitas, NW-LR, NW-OCI) menjadi atribut tiap investee; varian entitas investasi menaruh anak pada NW-LR. Akar pohon UE adalah laba kotor (pendapatan investasi neto sebelum biaya pendanaan) dengan batas tertulis di batas; halaman FSLI map memuat pembanding model lawan laporan investee, rekening koran, harga pasar, dan konfirmasi pihak luar."
+ },
+ "connections": [
+  "OP-E2 pembayaran akuisisi -> TRS (kas keluar investasi)",
+  "OP-E3 pinjaman ke anak dan jasa manajemen -> R2C dan TRS (piutang dan kas)",
+  "OP-E4 penerimaan dividen dan bunga -> TRS",
+  "OP-E6 utang induk dan bunga -> TRS (pembayaran bunga, pokok)",
+  "OP-E5 penilaian dan laporan tersendiri -> pelaporan keuangan (PSAK 227, 228, 109)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Strategi dan alokasi investasi",
+   "varian": "semua varian",
+   "tujuan": "Menetapkan sektor sasaran, batas alokasi, dan kriteria investasi",
+   "pemicu": "Siklus rencana tahunan atau peluang masuk",
+   "frek": "Tahunan; per peluang",
+   "ue_ringkas": "Kriteria hasil minimum dan batas alokasi menentukan komposisi portofolio yang kemudian menentukan hasil per investasi.",
+   "start": "Siklus rencana atau peluang masuk",
+   "end": "Mandat dan anggaran investasi disetujui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Direksi",
+     "text": "Menetapkan strategi, sektor sasaran, dan batas alokasi per sektor dan per investasi.",
+     "doc": "Kebijakan investasi",
+     "data": "batas alokasi, sektor",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim investasi",
+     "text": "Menyaring peluang berdasarkan kriteria: hasil minimum yang diminta, risiko, dan horizon.",
+     "doc": "Memo penyaringan",
+     "data": "hasil diminta, horizon",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Tim keuangan",
+     "text": "Menghitung kapasitas pendanaan: kas induk, dividen masuk yang diperkirakan, utang yang dapat ditambah.",
+     "doc": "Proyeksi kas induk",
+     "data": "kas tersedia, utang baru",
+     "ue": "rasio utang induk ÷ nilai portofolio",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Komite investasi",
+     "text": "Menyetujui anggaran investasi tahunan dan kewenangan keputusan.",
+     "doc": "Risalah komite",
+     "data": "anggaran investasi (Rp)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Sekretaris perusahaan",
+     "text": "Mengumumkan keputusan material sesuai aturan pasar modal bila memenuhi ambang.",
+     "doc": "Keterbukaan informasi",
+     "data": "jenis transaksi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Akuisisi, klasifikasi, dan penempatan investasi",
+   "varian": "semua varian",
+   "tujuan": "Menilai calon investasi, menutup transaksi, dan menetapkan metode pencatatan per investee di laporan tersendiri",
+   "pemicu": "Keputusan komite investasi",
+   "frek": "Per transaksi",
+   "ue_ringkas": "Harga akuisisi menentukan basis investasi; klasifikasi kendali dan metode per investee (biaya, ekuitas, nilai wajar) menentukan cara hasilnya muncul di laporan tersendiri.",
+   "start": "Komite menyetujui",
+   "end": "Investasi tercatat, diklasifikasikan, dan dibayar",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim investasi",
+     "text": "Melakukan uji tuntas (keuangan, hukum, pajak) dan menilai nilai wajar target.",
+     "doc": "Laporan uji tuntas",
+     "data": "nilai wajar target, harga",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Direksi",
+     "text": "Menyetujui harga dan menandatangani perjanjian jual beli; transaksi benturan kepentingan atau afiliasi diatur terpisah.",
+     "doc": "Perjanjian jual beli",
+     "data": "harga, % kepemilikan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Menetapkan klasifikasi per investee berdasarkan kendali, bukan persentase saja: kendali (kekuasaan, eksposur imbal hasil variabel, kemampuan memakai kekuasaan) menjadikan anak; pengaruh signifikan menjadikan asosiasi; kendali bersama menjadikan ventura bersama. Di laporan tersendiri (PSAK 227) investasi pada anak, asosiasi, dan ventura bersama dicatat pada biaya, metode ekuitas, atau nilai wajar menurut PSAK 109, satu kebijakan per kategori; biaya perolehan memuat biaya transaksi.",
+     "doc": "Kertas kerja klasifikasi dan metode per investee",
+     "data": "% kepemilikan, penilaian kendali, metode terpilih",
+     "ue": "metode per investee: biaya, ekuitas, NW-LR, atau NW-OCI",
+     "fsli": "Investasi pada entitas anak, asosiasi, dan ventura bersama",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mencatat investasi di bawah ambang pengaruh pada nilai wajar lewat laba rugi (NW-LR) atau lewat penghasilan komprehensif lain (NW-OCI, pilihan tak terbatalkan untuk instrumen ekuitas); pada varian entitas investasi, anak dan portofolio juga diukur NW-LR tanpa konsolidasi.",
+     "doc": "Kertas kerja klasifikasi instrumen",
+     "data": "jumlah saham, harga, kategori NW",
+     "fsli": "Investasi nilai wajar (NW-LR dan NW-OCI)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Membebankan biaya transaksi investasi NW-LR ke laba rugi saat terjadi; biaya transaksi investasi metode biaya atau ekuitas masuk biaya perolehan.",
+     "doc": "Rincian biaya transaksi",
+     "data": "biaya transaksi (Rp)",
+     "fsli": "Beban pokok – biaya transaksi investasi",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Treasuri",
+     "text": "Membayar dan menutup transaksi; kas keluar akuisisi menaikkan investasi dan menurunkan kas.",
+     "doc": "Bukti pembayaran akuisisi",
+     "data": "kas keluar (Rp)",
+     "ue": "kas akuisisi = harga + biaya transaksi",
+     "fsli": "Investasi pada entitas anak, asosiasi, dan ventura bersama; Investasi nilai wajar (NW-LR dan NW-OCI)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Pemantauan investee, pinjaman ke anak, dan jasa manajemen",
+   "varian": "holding, perusahaan investasi",
+   "tujuan": "Memantau kinerja dan tata kelola investee, mendanai anak lewat pinjaman, serta mengenakan jasa manajemen",
+   "pemicu": "Laporan periodik investee",
+   "frek": "Bulanan; triwulanan",
+   "ue_ringkas": "Kualitas pemantauan memengaruhi dividen yang dapat ditarik; jasa manajemen dan bunga pinjaman ke anak adalah pendapatan induk yang dapat diprediksi.",
+   "start": "Laporan investee masuk",
+   "end": "Laporan pemantauan portofolio terbit",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim portofolio",
+     "text": "Menerima laporan keuangan dan kinerja investee dan membandingkannya dengan rencana.",
+     "doc": "Laporan investee",
+     "data": "pendapatan, laba, kas investee",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim portofolio",
+     "text": "Menilai risiko dan kepatuhan kovenan di investee; memberi arahan melalui wakil di dewan komisaris.",
+     "doc": "Memo pemantauan",
+     "data": "status kovenan, risiko",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Tim keuangan",
+     "text": "Menagih jasa manajemen atau jasa bersama ke entitas anak sesuai perjanjian; diakui sebagai pendapatan usaha sepanjang jasa diberikan (PSAK 115).",
+     "doc": "Faktur jasa manajemen",
+     "data": "jasa manajemen (Rp)",
+     "ue": "jasa = % × dasar perhitungan",
+     "fsli": "Pendapatan usaha – jasa manajemen ke entitas anak; Piutang pihak berelasi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Treasuri",
+     "text": "Mencairkan pinjaman ke entitas anak sesuai perjanjian (pokok, tenor, bunga) dan mencatatnya pada biaya perolehan diamortisasi dengan cadangan kerugian kredit (PSAK 109); kas keluar masuk arus investasi.",
+     "doc": "Perjanjian pinjaman dan bukti pencairan",
+     "data": "pokok (Rp), tenor, suku bunga",
+     "ue": "bunga anak = pokok × suku bunga efektif",
+     "fsli": "Pinjaman kepada entitas anak",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Tim keuangan",
+     "text": "Mencatat saldo antar entitas: piutang dari tagihan jasa bersama dan utang kepada anak (titipan kas), dan merekonsiliasinya dengan konfirmasi saldo anak.",
+     "doc": "Konfirmasi saldo antar entitas",
+     "data": "saldo piutang, saldo utang",
+     "fsli": "Piutang pihak berelasi; Utang pihak berelasi",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Tim portofolio",
+     "text": "Merangkum posisi portofolio untuk direksi: nilai, metode, hasil, dan risiko per investasi.",
+     "doc": "Laporan portofolio",
+     "data": "hasil per investasi",
+     "ue": "hasil portofolio = Σ hasil ÷ Σ nilai investasi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Penerimaan dividen, bunga, dan hasil investasi",
+   "varian": "semua varian",
+   "tujuan": "Menerima dan mengakui dividen, bunga, dan hasil lain dari investasi",
+   "pemicu": "Keputusan dividen investee atau tanggal kupon",
+   "frek": "Per kejadian; tahunan",
+   "ue_ringkas": "Dividen, bunga, dan pelunasan pinjaman anak adalah arus kas utama induk untuk membayar utang, biaya, dan dividen sendiri; pengakuan mengikuti tanggal hak, bukan tanggal kas.",
+   "start": "Pengumuman dividen atau tanggal kupon",
+   "end": "Hasil investasi diakui dan kas diterima",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim keuangan",
+     "text": "Memantau pengumuman dividen investee dan tanggal pencatatan hak.",
+     "doc": "Kalender dividen",
+     "data": "tanggal hak, dividen per saham",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mengakui dividen dari anak, asosiasi, ventura bersama (metode biaya), dan investasi nilai wajar sebagai pendapatan saat hak menerima ditetapkan; pada metode ekuitas, dividen mengurangi nilai tercatat investasi, bukan pendapatan.",
+     "doc": "Jurnal dividen",
+     "data": "dividen (Rp), metode investee",
+     "ue": "hasil dividen = dividen ÷ nilai investasi",
+     "fsli": "Pendapatan dividen; Investasi pada entitas anak, asosiasi, dan ventura bersama",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mengakui bunga atas obligasi dan deposito berdasarkan suku bunga efektif; bunga tertentu dikenai pajak final.",
+     "doc": "Jadwal bunga",
+     "data": "bunga (Rp)",
+     "fsli": "Pendapatan bunga – obligasi dan deposito",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mengakui bunga pinjaman ke entitas anak berdasarkan suku bunga efektif sebagai pendapatan usaha induk.",
+     "doc": "Jadwal bunga pinjaman anak",
+     "data": "bunga (Rp)",
+     "ue": "bunga anak = pokok × suku bunga efektif",
+     "fsli": "Pendapatan bunga – pinjaman kepada entitas anak",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Treasuri",
+     "text": "Menerima kas dividen, bunga, dan pelunasan pinjaman, lalu mencocokkannya dengan pengumuman dan jadwal.",
+     "doc": "Rekening koran",
+     "data": "kas diterima",
+     "ue": "kas dividen = piutang dividen yang jatuh tempo",
+     "fsli": "Piutang dividen",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Penilaian, metode ekuitas, dan penurunan nilai",
+   "varian": "semua varian",
+   "tujuan": "Mengukur ulang investasi menurut metode per investee, menguji penurunan nilai, dan menyusun laporan tersendiri",
+   "pemicu": "Akhir periode pelaporan",
+   "frek": "Triwulanan; tahunan",
+   "ue_ringkas": "Perubahan nilai wajar, bagian laba ekuitas, dan penurunan nilai membuat laba induk berfluktuasi tanpa arus kas; kas hanya bergerak lewat dividen dan bunga.",
+   "start": "Akhir periode",
+   "end": "Laporan keuangan tersendiri induk terbit",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Akuntan",
+     "text": "Mengambil harga pasar akhir periode untuk investasi tercatat dan menyusun penilaian model untuk investasi tidak tercatat, termasuk portofolio entitas investasi.",
+     "doc": "Kertas kerja penilaian",
+     "data": "harga pasar, nilai model",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mencatat keuntungan atau kerugian nilai wajar: NW-LR ke laba rugi, NW-OCI ke penghasilan komprehensif lain (diakumulasi di ekuitas).",
+     "doc": "Jurnal nilai wajar",
+     "data": "perubahan nilai (Rp)",
+     "ue": "hasil total = hasil dividen + perubahan nilai ÷ nilai awal",
+     "fsli": "Keuntungan (kerugian) nilai wajar investasi; Akumulasi penghasilan komprehensif lain – nilai wajar investasi; Investasi nilai wajar (NW-LR dan NW-OCI)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Untuk investee metode ekuitas, menambah nilai tercatat dengan bagian laba atau rugi investee setelah akuisisi (laporan investee diaudit), dan mengurangi dengan dividen.",
+     "doc": "Kertas kerja metode ekuitas",
+     "data": "laba investee, % kepemilikan",
+     "ue": "bagian laba = laba investee × %",
+     "fsli": "Bagian laba (rugi) asosiasi dan ventura bersama; Investasi pada entitas anak, asosiasi, dan ventura bersama",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menguji penurunan nilai investasi pada anak, asosiasi, dan ventura bersama (PSAK 236) dan kerugian kredit pinjaman ke anak (PSAK 109).",
+     "doc": "Uji penurunan nilai",
+     "data": "jumlah terpulihkan vs tercatat",
+     "ue": "beban = tercatat − jumlah terpulihkan",
+     "fsli": "Beban penurunan nilai investasi; Investasi pada entitas anak, asosiasi, dan ventura bersama; Pinjaman kepada entitas anak",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Direktur keuangan",
+     "text": "Menyetujui laporan keuangan tersendiri induk; pengungkapan memuat daftar investee beserta metode pencatatannya.",
+     "doc": "Laporan keuangan tersendiri",
+     "data": "laba induk, daftar investee",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Pendanaan induk dan pembagian dividen",
+   "varian": "semua varian",
+   "tujuan": "Mendanai investasi dengan utang atau ekuitas dan membagikan dividen kepada pemegang saham",
+   "pemicu": "Kebutuhan pendanaan atau keputusan dividen",
+   "frek": "Per transaksi; tahunan",
+   "ue_ringkas": "Biaya pendanaan induk (bunga) adalah pengurang hasil portofolio; dividen yang dibagikan dibatasi saldo laba positif dan kas induk.",
+   "start": "Kebutuhan pendanaan atau RUPS",
+   "end": "Pendanaan diterima dan dividen dibayar",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Treasuri",
+     "text": "Menyusun rencana pendanaan: pinjaman bank, obligasi, atau penambahan modal sesuai kapasitas dan kovenan.",
+     "doc": "Rencana pendanaan",
+     "data": "pokok, tenor, bunga",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Treasuri",
+     "text": "Mencatat penarikan utang atau penerbitan obligasi dan biaya transaksi yang diamortisasi.",
+     "doc": "Perjanjian kredit dan prospektus",
+     "data": "pokok (Rp), biaya transaksi",
+     "fsli": "Utang bank dan obligasi",
+     "ue": "beban bunga efektif = pokok × suku bunga efektif",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mengakui beban bunga dan amortisasi biaya transaksi per periode.",
+     "doc": "Jadwal beban bunga",
+     "data": "beban bunga (Rp)",
+     "fsli": "Beban bunga dan keuangan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "RUPS",
+     "text": "Menetapkan dividen dan menetapkan tanggal pembayaran; dividen diakui sebagai liabilitas sejak disetujui.",
+     "doc": "Risalah RUPS",
+     "data": "dividen (Rp), tanggal",
+     "fsli": "Utang dividen",
+     "ue": "rasio pembayaran = dividen ÷ laba",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan pajak",
+     "text": "Menghitung pajak penghasilan badan induk: dasar pajak adalah laba komersial dikoreksi fiskal (dividen dikecualikan bila memenuhi syarat, bagian laba ekuitas dan nilai wajar belum terealisasi bukan objek pajak, penurunan nilai).",
+     "doc": "Kertas kerja pajak",
+     "data": "dasar pajak, koreksi fiskal, tarif",
+     "fsli": "Beban pajak penghasilan",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Akuntan pajak",
+     "text": "Menghitung pajak final atas bunga deposito atau obligasi dan atas penjualan saham di bursa (dasar nilai transaksi), dan menyetorkannya atas kas yang diterima.",
+     "doc": "Kertas kerja pajak final",
+     "data": "penghasilan final, tarif final",
+     "fsli": "Beban pajak final",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Divestasi dan keluar dari investasi",
+   "varian": "semua varian",
+   "tujuan": "Menjual atau melepas investasi, mengakui laba atau rugi, dan mengembalikan kas",
+   "pemicu": "Keputusan komite atau jatuh tempo",
+   "frek": "Per transaksi",
+   "ue_ringkas": "Laba divestasi = harga jual − nilai tercatat (ditambah akumulasi penghasilan komprehensif lain yang direklasifikasi); ini sering menjadi pos laba terbesar induk.",
+   "start": "Keputusan divestasi",
+   "end": "Kas diterima dan laba atau rugi diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Komite investasi",
+     "text": "Menyetujui divestasi berdasarkan target hasil, perubahan strategi, atau batas alokasi.",
+     "doc": "Risalah komite",
+     "data": "target harga, alasan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim investasi",
+     "text": "Menegosiasikan harga dan menutup transaksi; transaksi material memerlukan persetujuan pemegang saham.",
+     "doc": "Perjanjian jual beli",
+     "data": "harga jual (Rp), % dilepas",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Menghitung laba atau rugi pelepasan: harga jual − nilai tercatat menurut metode investee (biaya, ekuitas, NW); biaya penjualan dikurangkan.",
+     "doc": "Jurnal pelepasan",
+     "data": "laba atau rugi (Rp)",
+     "ue": "laba divestasi = harga jual − nilai tercatat",
+     "fsli": "Keuntungan (kerugian) pelepasan investasi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Memindahkan akumulasi OCI atas investasi yang dilepas: instrumen ekuitas NW-OCI ke saldo laba di dalam ekuitas (tanpa melalui laba rugi); instrumen utang NW-OCI direklasifikasi ke laba rugi.",
+     "doc": "Jurnal reklasifikasi",
+     "data": "saldo OCI (Rp)",
+     "fsli": "Akumulasi penghasilan komprehensif lain – nilai wajar investasi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Treasuri",
+     "text": "Menerima kas pelepasan atau pelunasan pinjaman anak dan menggunakannya melunasi utang atau membayar dividen.",
+     "doc": "Rekening koran",
+     "data": "kas diterima",
+     "ue": "kas divestasi bersih",
+     "fsli": "Investasi pada entitas anak, asosiasi, dan ventura bersama; Investasi nilai wajar (NW-LR dan NW-OCI); Pinjaman kepada entitas anak",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = (dividen + bunga pinjaman anak + bunga obligasi dan deposito + jasa manajemen + bagian laba ekuitas + perubahan nilai LR + laba pelepasan) − (penurunan nilai + biaya transaksi dibebankan); di luar HPP: biaya pendanaan, beban umum induk, pajak, dividen dibayar; hasil per investasi = hasil ÷ nilai investasi",
+  "nodes": [
+   {
+    "id": "m",
+    "parent": null,
+    "label": "Laba kotor: pendapatan investasi neto sebelum biaya pendanaan",
+    "formula": "pendapatan investasi usaha − beban pokok investasi",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": null,
+    "fsli": "Laba kotor",
+    "_t": "N",
+    "i": "m"
+   },
+   {
+    "id": "inc",
+    "parent": "m",
+    "label": "Pendapatan investasi usaha",
+    "formula": "dividen + bunga + jasa manajemen + laba ekuitas + perubahan nilai LR + laba pelepasan",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E3.3, OP-E4.2, OP-E4.4, OP-E5.2, OP-E5.3, OP-E7.3",
+    "fsli": "Pendapatan usaha",
+    "_t": "N",
+    "i": "inc"
+   },
+   {
+    "id": "div",
+    "parent": "inc",
+    "label": "Pendapatan dividen",
+    "formula": "dividen per saham × saham dimiliki (investee metode biaya dan NW)",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E4.2",
+    "fsli": "Pendapatan dividen",
+    "_t": "N",
+    "i": "div"
+   },
+   {
+    "id": "intl",
+    "parent": "inc",
+    "label": "Bunga pinjaman ke entitas anak",
+    "formula": "pokok pinjaman × suku bunga efektif",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E3.4, OP-E4.4",
+    "fsli": "Pendapatan bunga – pinjaman kepada entitas anak",
+    "_t": "N",
+    "i": "intl"
+   },
+   {
+    "id": "intb",
+    "parent": "inc",
+    "label": "Bunga obligasi dan deposito",
+    "formula": "pokok × suku bunga efektif",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E4.3",
+    "fsli": "Pendapatan bunga – obligasi dan deposito",
+    "_t": "N",
+    "i": "intb"
+   },
+   {
+    "id": "fee",
+    "parent": "inc",
+    "label": "Jasa manajemen ke entitas anak",
+    "formula": "% × dasar perhitungan",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E3.3",
+    "fsli": "Pendapatan usaha – jasa manajemen ke entitas anak",
+    "_t": "N",
+    "i": "fee"
+   },
+   {
+    "id": "eq",
+    "parent": "inc",
+    "label": "Bagian laba asosiasi dan ventura bersama",
+    "formula": "laba investee × % kepemilikan (metode ekuitas)",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E5.3",
+    "fsli": "Bagian laba (rugi) asosiasi dan ventura bersama",
+    "_t": "N",
+    "i": "eq"
+   },
+   {
+    "id": "fv",
+    "parent": "inc",
+    "label": "Perubahan nilai wajar lewat laba rugi",
+    "formula": "nilai akhir − nilai awal (NW-LR, termasuk anak pada entitas investasi)",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E5.2",
+    "fsli": "Keuntungan (kerugian) nilai wajar investasi",
+    "_t": "N",
+    "i": "fv"
+   },
+   {
+    "id": "gain",
+    "parent": "inc",
+    "label": "Laba pelepasan investasi",
+    "formula": "harga jual − nilai tercatat",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E7.3",
+    "fsli": "Keuntungan (kerugian) pelepasan investasi",
+    "_t": "N",
+    "i": "gain"
+   },
+   {
+    "id": "cost",
+    "parent": "m",
+    "label": "Beban pokok investasi",
+    "formula": "penurunan nilai + biaya transaksi dibebankan",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": null,
+    "fsli": "Beban pokok pendapatan",
+    "_t": "N",
+    "i": "cost"
+   },
+   {
+    "id": "imp",
+    "parent": "cost",
+    "label": "Penurunan nilai investasi",
+    "formula": "tercatat − jumlah terpulihkan",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E5.4",
+    "fsli": "Beban penurunan nilai investasi",
+    "_t": "N",
+    "i": "imp"
+   },
+   {
+    "id": "txc",
+    "parent": "cost",
+    "label": "Biaya transaksi investasi NW-LR",
+    "formula": "biaya transaksi dibebankan",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E2.5",
+    "fsli": "Beban pokok – biaya transaksi investasi",
+    "_t": "N",
+    "i": "txc"
+   },
+   {
+    "id": "below",
+    "parent": "m",
+    "label": "Memo: pos di bawah laba kotor dan neraca",
+    "formula": "biaya pendanaan + beban umum induk + pajak; saldo investasi dan antar entitas",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": null,
+    "fsli": null,
+    "_t": "N",
+    "i": "below"
+   },
+   {
+    "id": "book",
+    "parent": "below",
+    "label": "Memo: nilai investasi",
+    "formula": "biaya perolehan + bagian laba − dividen ± nilai wajar − penurunan nilai",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E2.3, OP-E2.4, OP-E5.2, OP-E5.3, OP-E5.4",
+    "fsli": "Investasi pada entitas anak, asosiasi, dan ventura bersama",
+    "_t": "N",
+    "i": "book"
+   },
+   {
+    "id": "loan",
+    "parent": "below",
+    "label": "Memo: pinjaman kepada entitas anak",
+    "formula": "pencairan − pelunasan − cadangan kerugian kredit",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E3.4, OP-E7.5",
+    "fsli": "Pinjaman kepada entitas anak",
+    "_t": "N",
+    "i": "loan"
+   },
+   {
+    "id": "fund",
+    "parent": "below",
+    "label": "Memo: biaya pendanaan",
+    "formula": "utang × suku bunga efektif",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E6.2, OP-E6.3",
+    "fsli": "Beban bunga dan keuangan",
+    "_t": "N",
+    "i": "fund"
+   },
+   {
+    "id": "lev",
+    "parent": "fund",
+    "label": "Memo: utang induk",
+    "formula": "bank + obligasi",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E6.2",
+    "fsli": "Utang bank dan obligasi",
+    "_t": "N",
+    "i": "lev"
+   },
+   {
+    "id": "tax",
+    "parent": "below",
+    "label": "Memo: pajak",
+    "formula": "dasar pajak × tarif + pajak final",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E6.5, OP-E6.6",
+    "fsli": "Beban pajak penghasilan",
+    "_t": "N",
+    "i": "tax"
+   },
+   {
+    "id": "pay",
+    "parent": "below",
+    "label": "Memo: pembagian dividen",
+    "formula": "laba × rasio pembayaran",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E6.4",
+    "fsli": "Utang dividen",
+    "_t": "N",
+    "i": "pay"
+   },
+   {
+    "id": "rel",
+    "parent": "below",
+    "label": "Memo: saldo antar entitas",
+    "formula": "piutang − utang pihak berelasi",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E3.5",
+    "fsli": "Piutang pihak berelasi",
+    "_t": "N",
+    "i": "rel"
+   }
+  ],
+  "catatan": "Banyak hasil (bagian laba asosiasi, perubahan nilai wajar) tidak berupa kas; arus kas induk hanya dividen, bunga, imbalan, dan divestasi. Pada laporan konsolidasian, hasil anak digantikan oleh pos operasional anak sehingga pos di atas muncul hanya pada laporan induk."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan dividen",
+    "lk": "P&L",
+    "steps": "OP-E4.2",
+    "driver": "dividen per saham × saham dimiliki (metode biaya dan NW)",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan bunga – obligasi dan deposito",
+    "lk": "P&L",
+    "steps": "OP-E4.3",
+    "driver": "pokok × suku bunga efektif",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan bunga – pinjaman kepada entitas anak",
+    "lk": "P&L",
+    "steps": "OP-E4.4",
+    "driver": "pokok pinjaman × suku bunga efektif",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – jasa manajemen ke entitas anak",
+    "lk": "P&L",
+    "steps": "OP-E3.3",
+    "driver": "% × dasar perhitungan",
+    "var": "—"
+   },
+   {
+    "fsli": "Bagian laba (rugi) asosiasi dan ventura bersama",
+    "lk": "P&L",
+    "steps": "OP-E5.3",
+    "driver": "laba investee × % kepemilikan (metode ekuitas)",
+    "var": "—"
+   },
+   {
+    "fsli": "Keuntungan (kerugian) nilai wajar investasi",
+    "lk": "P&L",
+    "steps": "OP-E5.2",
+    "driver": "nilai akhir − nilai awal (NW-LR)",
+    "var": "—"
+   },
+   {
+    "fsli": "Keuntungan (kerugian) pelepasan investasi",
+    "lk": "P&L",
+    "steps": "OP-E7.3",
+    "driver": "harga jual − nilai tercatat",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – biaya transaksi investasi",
+    "lk": "P&L",
+    "steps": "OP-E2.5",
+    "driver": "biaya transaksi investasi NW-LR",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban penurunan nilai investasi",
+    "lk": "P&L",
+    "steps": "OP-E5.4",
+    "driver": "tercatat − jumlah terpulihkan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban bunga dan keuangan",
+    "lk": "P&L",
+    "steps": "OP-E6.3",
+    "driver": "utang × suku bunga efektif",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pajak penghasilan",
+    "lk": "P&L",
+    "steps": "OP-E6.5",
+    "driver": "dasar pajak × tarif",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pajak final",
+    "lk": "P&L",
+    "steps": "OP-E6.6",
+    "driver": "penghasilan final × tarif final",
+    "var": "—"
+   },
+   {
+    "fsli": "Investasi pada entitas anak, asosiasi, dan ventura bersama",
+    "lk": "BS",
+    "steps": "OP-E2.3, OP-E2.6, OP-E4.2, OP-E5.3, OP-E5.4, OP-E7.5",
+    "driver": "harga perolehan + bagian laba − dividen − penurunan nilai (menurut metode per investee)",
+    "var": "—"
+   },
+   {
+    "fsli": "Investasi nilai wajar (NW-LR dan NW-OCI)",
+    "lk": "BS",
+    "steps": "OP-E2.4, OP-E2.6, OP-E5.2, OP-E7.5",
+    "driver": "jumlah saham atau unit × harga pasar",
+    "var": "—"
+   },
+   {
+    "fsli": "Akumulasi penghasilan komprehensif lain – nilai wajar investasi",
+    "lk": "BS",
+    "steps": "OP-E5.2, OP-E7.4",
+    "driver": "perubahan nilai investasi NW-OCI; bukan laba rugi, ke ekuitas",
+    "var": "—"
+   },
+   {
+    "fsli": "Pinjaman kepada entitas anak",
+    "lk": "BS",
+    "steps": "OP-E3.4, OP-E5.4, OP-E7.5",
+    "driver": "pencairan − pelunasan − cadangan kerugian kredit",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang pihak berelasi",
+    "lk": "BS",
+    "steps": "OP-E3.3, OP-E3.5",
+    "driver": "tagihan jasa bersama antar entitas",
+    "var": "—"
+   },
+   {
+    "fsli": "Utang pihak berelasi",
+    "lk": "BS",
+    "steps": "OP-E3.5",
+    "driver": "titipan kas dari entitas anak",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang dividen",
+    "lk": "BS",
+    "steps": "OP-E4.5",
+    "driver": "dividen diumumkan − diterima",
+    "var": "—"
+   },
+   {
+    "fsli": "Utang bank dan obligasi",
+    "lk": "BS",
+    "steps": "OP-E6.2",
+    "driver": "pokok − pelunasan",
+    "var": "—"
+   },
+   {
+    "fsli": "Utang dividen",
+    "lk": "BS",
+    "steps": "OP-E6.4",
+    "driver": "dividen disetujui − dibayar",
+    "var": "—"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Dividen diumumkan = dividen diterima",
+    "model": "Σ dividen per tanggal hak (OP-E4.2)",
+    "lapor": "Σ kas dividen di rekening koran (OP-E4.5)",
+    "selisih": "selisih = piutang dividen yang jatuh tempo",
+    "status": "Pembanding model lawan rekening koran, per kejadian"
+   },
+   {
+    "cek": "Investasi metode ekuitas lawan laporan investee",
+    "model": "ekuitas investee × % kepemilikan (laporan keuangan investee, OP-E5.3)",
+    "lapor": "nilai tercatat investasi di buku besar (OP-E2.3)",
+    "selisih": "selisih = penyesuaian kebijakan akuntansi atau laba belum direalisasi, diselidiki",
+    "status": "Pembanding dokumen pihak luar lawan GL, triwulanan"
+   },
+   {
+    "cek": "Nilai wajar investasi vs harga pasar",
+    "model": "jumlah saham × harga penutup bursa (OP-E5.1)",
+    "lapor": "saldo investasi nilai wajar di buku besar",
+    "selisih": "harus 0 setelah penilaian akhir periode",
+    "status": "Pembanding data pasar lawan GL, akhir periode"
+   },
+   {
+    "cek": "Pinjaman ke anak lawan konfirmasi saldo",
+    "model": "pokok − pelunasan menurut jadwal (OP-E3.4)",
+    "lapor": "konfirmasi saldo utang dari entitas anak",
+    "selisih": "selisih = transaksi dalam perjalanan, diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar, triwulanan"
+   },
+   {
+    "cek": "Utang induk vs perjanjian kredit",
+    "model": "pokok − pelunasan menurut jadwal (OP-E6.2)",
+    "lapor": "konfirmasi bank atau agen wali amanat dan saldo buku besar",
+    "selisih": "harus 0",
+    "status": "Pembanding model lawan dokumen pihak luar, triwulanan"
+   },
+   {
+    "cek": "Bunga deposito dan obligasi vs konfirmasi",
+    "model": "pokok × suku bunga efektif (OP-E4.3)",
+    "lapor": "nota bunga bank atau laporan kustodian",
+    "selisih": "selisih di luar pembulatan = diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar, bulanan"
+   }
+  ],
+  "catatan": "Belum ada angka klien dan tidak ada modul IDX untuk sub-industri ini. Engine E9 mengikuti keputusan final. Templat ini TB entitas induk (laporan tersendiri); konsolidasi, eliminasi, kepentingan nonpengendali, dan selisih harga akuisisi konsolidasian di luar templat. Perubahan NW-OCI adalah penghasilan komprehensif lain, dicatat di ekuitas (akumulasi OCI), bukan di laba rugi."
+ }
+}

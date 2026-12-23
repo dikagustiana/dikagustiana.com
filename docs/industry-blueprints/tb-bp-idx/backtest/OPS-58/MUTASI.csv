@@ -1,0 +1,25 @@
+nama,id,lama,baru
+rig dalam perawatan besar tetap dijual,L2.E5.UNIT_TERSEDIA, - L2.E5.UNIT_TUTUP[t],
+kapasitas tanpa mengurangi hari henti inspeksi,L2.E5.KAP_BULAN,L2.E5.HARI_JUAL[t],L1.1.HARI_KAL
+terjual tidak dibatasi kapasitas,L2.E5.TERJUAL," * MIN(L1.0.SATU, JIKA(JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L2.E5.KAP_BULAN[t] / JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L1.0.NOL))",
+potongan henti tidak dipakai,L3.OPS58.POTONGAN_HENTI_PCT,L3.OPS58.NPT_KONTRAKTOR[t],L1.0.NOL
+sengketa dihitung sebelum potongan henti,L2.E5.KLAIM," - L2.E5.DISKON[t,c]",
+layanan ditolak tidak mengurangi tarif,L3.OPS58.TARIF_LAYANAN_NETO, * (L1.0.SATU - L3.OPS58.LAYANAN_DITOLAK_PCT[q]),
+layanan dihitung dari hari rig diminta,L2.E5.VOL_LAYANAN,"L2.E5.TERJUAL[t,c]","L2.E5.PERMINTAAN_BP[t,c]"
+seluruh tagihan diterima di muka,L3.OPS58.MOBILISASI_DITERIMA,L3.OPS58.PORSI_MOBILISASI_MUKA[c] * ,
+dasar tagihan tidak dikurangi mobilisasi yang diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+mobilisasi diterima di muka tidak kena PPN,L2.E5.IF_DASAR_PPN, + L2.E5.TERIMA_MUKA[c],
+aset kontrak termasuk layanan,L2.E5.ASET_KONTRAK,"JUMLAH_t(L2.E5.PDPT_NETO[t,c])",L2.E5.PDPT_NETO_KANAL[c]
+harga dolar tidak dikali kurs,L2.E5.HARGA_BAHAN, * L1.1.KURS,
+target stok bahan memakai bulan berjalan,L2.E5.STOK_TARGET,BERIKUT(L2.E5.PAKAI_M[m]),L2.E5.PAKAI_M[m]
+pemakaian dinilai harga beli bulan itu,L2.E5.PAKAI_RP,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]
+upah harian untuk semua kelas,L2.E5.UPAH_VARIABEL,L2.E5.JAM_ORANG_T[t: L2.E5.BASIS_UPAH=JAM],L2.E5.JAM_ORANG_T[t]
+upah langsung dibagi menurut jam alat,L2.E5.UPAH_T,L2.E5.JAM_ORANG_T[t] / JUMLAH_t(L2.E5.JAM_ORANG_T[t]),L2.E5.JAM_MESIN_T[t] / JUMLAH_t(L2.E5.JAM_MESIN_T[t])
+tarif air memakai jam alat,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+bagian listrik mengikuti kegiatan ikut nilai pool,L2.E5.POOL_NILAI,L2.E5.POOL_LISTRIK_POKOK,L2.E5.POOL_LISTRIK
+biaya mobilisasi tidak masuk biaya operasi tunai,L2.E5.POOL_TUNAI, + L2.E5.POOL_PEML_BANG,
+faktor serap tanpa utilisasi normal,L2.E5.FAKTOR_SERAP,L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL,L2.E5.OKUPANSI_TOTAL
+pool tanpa basis tidak dibebankan,L2.E5.IDLE," + JUMLAH_g(JIKA(JUMLAH_t(L2.E5.DRIVER_T[g,t]), L1.0.NOL, L2.E5.POOL_VAR[g] + L2.E5.TETAP_DISERAP[g]))",
+bagian mengikuti kegiatan tidak masuk overhead per kelas,L2.E5.OVH_T, + L2.E5.OVH_GERAK[t],
+beban kapasitas menganggur tidak masuk beban pokok,L2.E5.IF_HPP, + L2.E5.IDLE,
+biaya bahan sub-kontrak tidak dibebankan,L2.E5.BIAYA_BAHAN_Q,L2.E5.HARGA_RATA[m],L1.0.NOL

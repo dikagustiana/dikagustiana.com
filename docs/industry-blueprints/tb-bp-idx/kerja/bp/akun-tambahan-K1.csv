@@ -1,0 +1,31 @@
+kunci,nama,lapis,jenis
+PERS_DAGANG,Persediaan barang dagang,2,aset
+PENYISIHAN_PERS,Penyisihan penurunan nilai persediaan,2,aset
+PIUTANG_PRINSIPAL,Piutang lain-lain – klaim dan rabat prinsipal,2,aset
+UM_PRINSIPAL,Uang muka kepada prinsipal dan penangkar,2,aset
+UTANG_PEMBIAYAAN,Utang pembiayaan persediaan,2,liabilitas
+PENJ_DAGANG,Penjualan barang dagang – per kategori,2,pendapatan
+PROMO_RAFAKSI,Promo dan rafaksi penjualan,2,pendapatan
+PDPT_JASA,Pendapatan jasa pendukung,2,pendapatan
+RUSAK_RETUR,Beban pokok – barang rusak dari retur,2,beban
+SUSUT_SELISIH,Beban pokok – susut dan selisih persediaan,2,beban
+BEBAN_NRV,Beban pokok – penurunan nilai persediaan,2,beban
+BEBAN_KLAIM_TOLAK,Beban pokok – klaim dan rabat prinsipal ditolak,2,beban
+PENGURANG_PRINSIPAL,Pengurang beban pokok – insentif dan klaim prinsipal,2,beban
+HPP_JASA,Beban pokok – jasa pendukung,2,beban
+GDG_LISTRIK,Biaya gudang dan toko – listrik,2,beban
+GDG_AIR,Biaya gudang dan toko – air dan utilitas,2,beban
+GDG_PEML_ALAT,Biaya gudang dan toko – pemeliharaan alat angkut dan rak,2,beban
+GDG_PEML_BANG,Biaya gudang dan toko – pemeliharaan bangunan,2,beban
+GDG_KEAMANAN,Biaya gudang dan toko – keamanan dan kebersihan,2,beban
+GDG_MUTU,"Biaya gudang dan toko – pengendalian mutu, tanggal kedaluwarsa, dan opname",2,beban
+GDG_ASURANSI,Biaya gudang dan toko – asuransi persediaan,2,beban
+KIRIM_BBM,Beban penjualan – BBM armada pengiriman,2,beban
+KIRIM_PERAWATAN,Beban penjualan – perawatan armada pengiriman,2,beban
+KIRIM_TOL,"Beban penjualan – tol, parkir, dan retribusi",2,beban
+KIRIM_JASA,Beban penjualan – jasa angkut pihak ketiga,2,beban
+BIAYA_SALURAN,Beban penjualan – biaya saluran dan metode bayar,2,beban
+BEBAN_GARANSI,Beban penjualan – garansi dan servis,2,beban
+VARIANS_GUDANG,Beban pokok – varians biaya gudang dan layan,2,beban
+BEBAN_BUNGA_STOK,Beban keuangan – bunga pembiayaan persediaan,2,beban
+K1_PIUTANG_KARYAWAN,Piutang lain-lain – karyawan (setoran kurang),3,aset

@@ -1,0 +1,38 @@
+dimensi,lingkup,anggota,atribut
+p,E3,minyak mentah,
+p,E3,gas bumi,
+c,E3,pembeli minyak mentah,
+c,E3,pembeli gas pipa,
+c,E3,kargo LNG,
+s,E3,angkat sumur dan pemisahan,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pengolahan fasilitas dan titik serah,L2.E3.BASIS_UPAH=BULANAN
+m,E3,bahan kimia produksi,
+m,E3,jasa angkat dan perawatan sumur,
+j,E3,listrik fasilitas,
+j,E3,gas bakar fasilitas,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,kendaraan dan alat berat lapangan,L1.11.TUJUAN=PABRIK
+a,L1,perangkat lunak reservoir,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan kantor,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,kantor pusat sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.OPS39.CW_SHIPMENT,"v,c",unit,Chargeable weight per shipment
+L3.OPS39.HARGA_SHIPMENT,"v,c",Rp/unit,Sell rate per shipment
+L3.OPS39.BUY_SHIPMENT,"v,c",Rp/unit,Buy rate per shipment
+L2.E6.VOL_SENDIRI,"v,c",layanan,Layanan dengan armada sendiri
+L2.E6.PDPT_KOTOR,"v,c",Rp,Pendapatan tarif dasar
+L2.E6.PDPT_TAMBAHAN,"v,c",Rp,Pendapatan tambahan dan penyesuaian BBM
+L2.E6.DISKON,"v,c",Rp,Potongan penjualan
+L2.E6.PDPT_NETO,"v,c",Rp,Pendapatan bersih
+L2.E6.SEWA_VENDOR,v,Rp,Beban sewa armada pihak ketiga
+L2.E6.UNIT_HARI_SIAP,v,unit-hari,Unit-hari siap operasi
+L2.E6.JARAK_TOTAL,v,satuan aktivitas,Aktivitas total termasuk kosong
+L2.E6.PAKAI,"v,m",satuan,Pemakaian rencana
+L2.E6.BELI_UNIT,m,satuan,Pembelian input
+L2.E6.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E6.SALDO_BAHAN,m,Rp,Saldo persediaan input
+L2.E6.BEBAN_SERVIS,v,Rp,Beban servis dan suku cadang
+L2.E6.BEBAN_UJ,v,Rp,Beban uang jalan dan tol
+L2.E6.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E6.UPAH_ARMADA,v,Rp,Upah awak per kelas
+L2.E6.UTIL_ARMADA,-,%,Utilisasi armada keseluruhan
+L2.E6.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E6.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E6.OVH_ARMADA,v,Rp,Overhead per kelas
+L2.E6.HPP,v,Rp,Beban pokok per kelas
+L3.OPS39.GP_PER_KG,v,Rp/unit,GP per kg chargeable
+L3.OPS39.M3_KONSOL,c,unit,Volume konsolidasi dari shipment LCL
+L2.E1.VOL_JUAL_BP,"p,c",unit,Volume penjualan setelah skenario
+L2.E1.BELI_UNIT,p,unit,Unit dibeli
+L2.E1.STOK_UNIT,p,unit,Stok akhir dalam unit
+L2.E1.UNIT_AKTIVITAS,"p,s",unit,Unit ditangani per aktivitas
+L2.E1.UTILISASI,s,%,"Utilisasi aktivitas (tertinggi dari jam alat, kapasitas unit, dan jam orang)"
+L2.E1.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E1.OVH_GERAK,p,Rp,Overhead mengikuti kegiatan per objek biaya
+L2.E1.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E1.IDLE,-,Rp,Beban kapasitas gudang menganggur
+L2.E1.BIAYA_LAYAN,p,Rp,Biaya gudang dan layan per produk
+L3.OPS39.VOL_KEPABEANAN,-,unit,Volume jasa kepabeanan dan dokumen
+L3.OPS39.VOL_AGEN,-,unit,Volume jasa agen tujuan
+L2.E1.PDPT_JASA,v,Rp,Pendapatan jasa pendukung
+L2.E1.HPP_JASA,v,Rp,Beban pokok jasa pendukung

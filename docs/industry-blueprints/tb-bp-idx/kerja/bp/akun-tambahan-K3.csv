@@ -1,0 +1,16 @@
+kunci,nama,lapis,jenis
+PERS_IKUTAN,Persediaan produk ikutan,2,aset
+HPP_IKUTAN,Beban pokok – produk ikutan,2,beban
+K3_ASET_ENGINE,Aset tetap yang dikelola engine,2,aset
+K3_DEPLESI,Beban pokok – deplesi dan amortisasi aset engine,2,beban
+K3_BEBAN_PROVISI,Beban pokok – penambahan provisi engine,2,beban
+K3_AKRESI,Beban keuangan – akresi provisi engine,2,beban
+K3_PROVISI_ENGINE,Provisi yang dikelola engine,2,liabilitas
+K3_ROYALTI,Beban pokok – royalti dan iuran atas penjualan,2,beban
+K3_ASET_KONTRAK,Aset kontrak,2,aset
+K3_PDPT_PROGRES,Pendapatan – kontrak menurut progres,2,pendapatan
+K3_LIAB_KONTRAK,Liabilitas kontrak,2,liabilitas
+K3_UTANG_ROYALTI,Utang royalti dan iuran,2,liabilitas
+K3_OVH_GL,Overhead pabrik – total menurut buku besar (kontrol),2,beban
+K3_HAK_BAHAN,Uang muka – hak ambil-atau-bayar bahan,2,aset
+K3_BEBAN_HAK_BAHAN,Beban pokok – ambil-atau-bayar bahan,2,beban

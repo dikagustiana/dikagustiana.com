@@ -1,0 +1,346 @@
+id,indeks,periode,nilai
+L3.OPS43.KAPASITAS_TUTUP,t=dermaga tambat,2027-01,0.000000
+L3.OPS43.KAPASITAS_TUTUP,t=alat bongkar muat,2027-01,0.280645
+L3.OPS43.KAPASITAS_TUTUP,t=lapangan penumpukan,2027-01,0.000000
+L2.E5.KAP_BULAN,t=dermaga tambat,2027-01,186000.000000
+L2.E5.KAP_BULAN,t=alat bongkar muat,2027-01,1686.000000
+L2.E5.KAP_BULAN,t=lapangan penumpukan,2027-01,372000.000000
+L2.E5.TERJUAL,t=dermaga tambat|c=pemilik barang kontrak,2027-01,95000.000000
+L2.E5.TERJUAL,t=dermaga tambat|c=pemilik barang spot,2027-01,50000.000000
+L2.E5.TERJUAL,t=alat bongkar muat|c=pemilik barang kontrak,2027-01,850.000000
+L2.E5.TERJUAL,t=alat bongkar muat|c=pemilik barang spot,2027-01,450.000000
+L2.E5.TERJUAL,t=lapangan penumpukan|c=pemilik barang kontrak,2027-01,200000.000000
+L2.E5.TERJUAL,t=lapangan penumpukan|c=pemilik barang spot,2027-01,130000.000000
+L2.E5.DITOLAK,t=dermaga tambat|c=pemilik barang kontrak,2027-01,0.000000
+L2.E5.DITOLAK,t=dermaga tambat|c=pemilik barang spot,2027-01,0.000000
+L2.E5.DITOLAK,t=alat bongkar muat|c=pemilik barang kontrak,2027-01,0.000000
+L2.E5.DITOLAK,t=alat bongkar muat|c=pemilik barang spot,2027-01,0.000000
+L2.E5.DITOLAK,t=lapangan penumpukan|c=pemilik barang kontrak,2027-01,0.000000
+L2.E5.DITOLAK,t=lapangan penumpukan|c=pemilik barang spot,2027-01,0.000000
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.851013
+L3.OPS43.TARIF_EFEKTIF,t=dermaga tambat|c=pemilik barang kontrak,2027-01,297.916667
+L3.OPS43.TARIF_EFEKTIF,t=dermaga tambat|c=pemilik barang spot,2027-01,352.083333
+L3.OPS43.TARIF_EFEKTIF,t=alat bongkar muat|c=pemilik barang kontrak,2027-01,0.000000
+L3.OPS43.TARIF_EFEKTIF,t=alat bongkar muat|c=pemilik barang spot,2027-01,0.000000
+L3.OPS43.TARIF_EFEKTIF,t=lapangan penumpukan|c=pemilik barang kontrak,2027-01,1114.285714
+L3.OPS43.TARIF_EFEKTIF,t=lapangan penumpukan|c=pemilik barang spot,2027-01,1800.000000
+L2.E5.PDPT_KOTOR,t=dermaga tambat|c=pemilik barang kontrak,2027-01,28302083.333333
+L2.E5.PDPT_KOTOR,t=dermaga tambat|c=pemilik barang spot,2027-01,17604166.666667
+L2.E5.PDPT_KOTOR,t=alat bongkar muat|c=pemilik barang kontrak,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=alat bongkar muat|c=pemilik barang spot,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=lapangan penumpukan|c=pemilik barang kontrak,2027-01,222857142.857143
+L2.E5.PDPT_KOTOR,t=lapangan penumpukan|c=pemilik barang spot,2027-01,234000000.000000
+L2.E5.DISKON,t=dermaga tambat|c=pemilik barang kontrak,2027-01,1415104.166667
+L2.E5.DISKON,t=dermaga tambat|c=pemilik barang spot,2027-01,0.000000
+L2.E5.DISKON,t=alat bongkar muat|c=pemilik barang kontrak,2027-01,0.000000
+L2.E5.DISKON,t=alat bongkar muat|c=pemilik barang spot,2027-01,0.000000
+L2.E5.DISKON,t=lapangan penumpukan|c=pemilik barang kontrak,2027-01,11142857.142857
+L2.E5.DISKON,t=lapangan penumpukan|c=pemilik barang spot,2027-01,0.000000
+L2.E5.KLAIM,t=dermaga tambat|c=pemilik barang kontrak,2027-01,0.000000
+L2.E5.KLAIM,t=dermaga tambat|c=pemilik barang spot,2027-01,0.000000
+L2.E5.KLAIM,t=alat bongkar muat|c=pemilik barang kontrak,2027-01,0.000000
+L2.E5.KLAIM,t=alat bongkar muat|c=pemilik barang spot,2027-01,0.000000
+L2.E5.KLAIM,t=lapangan penumpukan|c=pemilik barang kontrak,2027-01,635142.857143
+L2.E5.KLAIM,t=lapangan penumpukan|c=pemilik barang spot,2027-01,1170000.000000
+L2.E5.PDPT_NETO,t=dermaga tambat|c=pemilik barang kontrak,2027-01,26886979.166667
+L2.E5.PDPT_NETO,t=dermaga tambat|c=pemilik barang spot,2027-01,17604166.666667
+L2.E5.PDPT_NETO,t=alat bongkar muat|c=pemilik barang kontrak,2027-01,0.000000
+L2.E5.PDPT_NETO,t=alat bongkar muat|c=pemilik barang spot,2027-01,0.000000
+L2.E5.PDPT_NETO,t=lapangan penumpukan|c=pemilik barang kontrak,2027-01,211079142.857143
+L2.E5.PDPT_NETO,t=lapangan penumpukan|c=pemilik barang spot,2027-01,232830000.000000
+L2.E5.VOL_LAYANAN,q=jasa kapal|c=pemilik barang kontrak,2027-01,26.388889
+L2.E5.VOL_LAYANAN,q=jasa kapal|c=pemilik barang spot,2027-01,13.888889
+L2.E5.VOL_LAYANAN,q=bongkar muat|c=pemilik barang kontrak,2027-01,102000.000000
+L2.E5.VOL_LAYANAN,q=bongkar muat|c=pemilik barang spot,2027-01,54000.000000
+L2.E5.VOL_LAYANAN,q=timbang dan gerbang|c=pemilik barang kontrak,2027-01,5304.761905
+L2.E5.VOL_LAYANAN,q=timbang dan gerbang|c=pemilik barang spot,2027-01,3038.095238
+L2.E5.PDPT_LAYANAN,q=jasa kapal|c=pemilik barang kontrak,2027-01,79166666.666667
+L2.E5.PDPT_LAYANAN,q=jasa kapal|c=pemilik barang spot,2027-01,48611111.111111
+L2.E5.PDPT_LAYANAN,q=bongkar muat|c=pemilik barang kontrak,2027-01,1530000000.000000
+L2.E5.PDPT_LAYANAN,q=bongkar muat|c=pemilik barang spot,2027-01,972000000.000000
+L2.E5.PDPT_LAYANAN,q=timbang dan gerbang|c=pemilik barang kontrak,2027-01,265238095.238095
+L2.E5.PDPT_LAYANAN,q=timbang dan gerbang|c=pemilik barang spot,2027-01,182285714.285714
+L2.E5.PDPT_NETO_KANAL,c=pemilik barang kontrak,2027-01,2112370883.928571
+L2.E5.PDPT_NETO_KANAL,c=pemilik barang spot,2027-01,1453330992.063492
+L2.E5.DIAKUI_MUKA,c=pemilik barang kontrak,2027-01,100000000.000000
+L2.E5.DIAKUI_MUKA,c=pemilik barang spot,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=pemilik barang kontrak,2027-01,200000000.000000
+L2.E5.SALDO_MUKA,c=pemilik barang spot,2027-01,0.000000
+L2.E5.SALDO_DEPOSIT,c=pemilik barang kontrak,2027-01,150000000.000000
+L2.E5.SALDO_DEPOSIT,c=pemilik barang spot,2027-01,160000000.000000
+L2.E5.ASET_KONTRAK,c=pemilik barang kontrak,2027-01,30705306.067588
+L2.E5.ASET_KONTRAK,c=pemilik barang spot,2027-01,16157043.010753
+L3.OPS43.TON_MASUK_LAPANGAN,c=pemilik barang kontrak,2027-01,57142.857143
+L3.OPS43.TON_MASUK_LAPANGAN,c=pemilik barang spot,2027-01,37142.857143
+L2.E5.JAM_ORANG_T,t=dermaga tambat,2027-01,290.000000
+L2.E5.JAM_ORANG_T,t=alat bongkar muat,2027-01,5590.000000
+L2.E5.JAM_ORANG_T,t=lapangan penumpukan,2027-01,165.000000
+L2.E5.JAM_MESIN_T,t=dermaga tambat,2027-01,0.000000
+L2.E5.JAM_MESIN_T,t=alat bongkar muat,2027-01,1300.000000
+L2.E5.JAM_MESIN_T,t=lapangan penumpukan,2027-01,0.000000
+L2.E5.UPAH_VARIABEL,,2027-01,1075750000.000000
+L3.OPS43.F_TKBM,,2027-01,936000000.000000
+L2.E5.UPAH_T,t=dermaga tambat,2027-01,56768040.981527
+L2.E5.UPAH_T,t=alat bongkar muat,2027-01,1094252927.885305
+L2.E5.UPAH_T,t=lapangan penumpukan,2027-01,32299057.799835
+L2.E5.PAKAI_M,m=air bersih,2027-01,805.555556
+L2.E5.PAKAI_M,m=suku cadang alat,2027-01,650.000000
+L2.E5.BELI_RP,m=air bersih,2027-01,24867741.935484
+L2.E5.BELI_RP,m=suku cadang alat,2027-01,191532258.064516
+L2.E5.HARGA_RATA,m=air bersih,2027-01,30000.000000
+L2.E5.HARGA_RATA,m=suku cadang alat,2027-01,250000.000000
+L2.E5.SALDO_BAHAN,m=air bersih,2027-01,4301075.268817
+L2.E5.SALDO_BAHAN,m=suku cadang alat,2027-01,254032258.064516
+L2.E5.ENERGI_T,t=dermaga tambat,2027-01,0.000000
+L2.E5.ENERGI_T,t=alat bongkar muat,2027-01,339352000.000000
+L2.E5.ENERGI_T,t=lapangan penumpukan,2027-01,0.000000
+L2.E5.POOL_LISTRIK_GERAK,,2027-01,19578000.000000
+L2.E5.POOL_AIR_GERAK,,2027-01,956410.400000
+L2.E5.POOL_PEML_ALAT_GERAK,,2027-01,52208000.000000
+L2.E5.OVH_GERAK,t=dermaga tambat,2027-01,291160.000000
+L2.E5.OVH_GERAK,t=alat bongkar muat,2027-01,71788610.400000
+L2.E5.OVH_GERAK,t=lapangan penumpukan,2027-01,662640.000000
+L2.E5.FAKTOR_SERAP,,2027-01,1.000000
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.OVH_T,t=dermaga tambat,2027-01,41541133.368595
+L2.E5.OVH_T,t=alat bongkar muat,2027-01,527368899.524191
+L2.E5.OVH_T,t=lapangan penumpukan,2027-01,86937590.840547
+L2.E5.HPP_T,t=dermaga tambat,2027-01,98309174.350123
+L2.E5.HPP_T,t=alat bongkar muat,2027-01,2123473827.409496
+L2.E5.HPP_T,t=lapangan penumpukan,2027-01,119236648.640382
+L2.E5.HPP_Q,q=jasa kapal,2027-01,24166666.666667
+L2.E5.HPP_Q,q=bongkar muat,2027-01,0.000000
+L2.E5.HPP_Q,q=timbang dan gerbang,2027-01,0.000000
+L3.OPS43.F_PERAWATAN,,2027-01,274948000.000000
+L3.OPS43.YIELD_PER_TON,,2027-01,22857.063308
+L3.OPS43.BIAYA_PER_TON,,2027-01,15161.450750
+L3.OPS43.KAPASITAS_TUTUP,t=dermaga tambat,2027-02,8.928571
+L3.OPS43.KAPASITAS_TUTUP,t=alat bongkar muat,2027-02,0.198214
+L3.OPS43.KAPASITAS_TUTUP,t=lapangan penumpukan,2027-02,0.000000
+L2.E5.KAP_BULAN,t=dermaga tambat,2027-02,162000.000000
+L2.E5.KAP_BULAN,t=alat bongkar muat,2027-02,1569.000000
+L2.E5.KAP_BULAN,t=lapangan penumpukan,2027-02,336000.000000
+L2.E5.TERJUAL,t=dermaga tambat|c=pemilik barang kontrak,2027-02,100000.000000
+L2.E5.TERJUAL,t=dermaga tambat|c=pemilik barang spot,2027-02,60000.000000
+L2.E5.TERJUAL,t=alat bongkar muat|c=pemilik barang kontrak,2027-02,900.000000
+L2.E5.TERJUAL,t=alat bongkar muat|c=pemilik barang spot,2027-02,500.000000
+L2.E5.TERJUAL,t=lapangan penumpukan|c=pemilik barang kontrak,2027-02,196000.000000
+L2.E5.TERJUAL,t=lapangan penumpukan|c=pemilik barang spot,2027-02,140000.000000
+L2.E5.DITOLAK,t=dermaga tambat|c=pemilik barang kontrak,2027-02,0.000000
+L2.E5.DITOLAK,t=dermaga tambat|c=pemilik barang spot,2027-02,0.000000
+L2.E5.DITOLAK,t=alat bongkar muat|c=pemilik barang kontrak,2027-02,0.000000
+L2.E5.DITOLAK,t=alat bongkar muat|c=pemilik barang spot,2027-02,0.000000
+L2.E5.DITOLAK,t=lapangan penumpukan|c=pemilik barang kontrak,2027-02,14000.000000
+L2.E5.DITOLAK,t=lapangan penumpukan|c=pemilik barang spot,2027-02,10000.000000
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.995658
+L3.OPS43.TARIF_EFEKTIF,t=dermaga tambat|c=pemilik barang kontrak,2027-02,297.916667
+L3.OPS43.TARIF_EFEKTIF,t=dermaga tambat|c=pemilik barang spot,2027-02,352.083333
+L3.OPS43.TARIF_EFEKTIF,t=alat bongkar muat|c=pemilik barang kontrak,2027-02,0.000000
+L3.OPS43.TARIF_EFEKTIF,t=alat bongkar muat|c=pemilik barang spot,2027-02,0.000000
+L3.OPS43.TARIF_EFEKTIF,t=lapangan penumpukan|c=pemilik barang kontrak,2027-02,1114.285714
+L3.OPS43.TARIF_EFEKTIF,t=lapangan penumpukan|c=pemilik barang spot,2027-02,1800.000000
+L2.E5.PDPT_KOTOR,t=dermaga tambat|c=pemilik barang kontrak,2027-02,29791666.666667
+L2.E5.PDPT_KOTOR,t=dermaga tambat|c=pemilik barang spot,2027-02,21125000.000000
+L2.E5.PDPT_KOTOR,t=alat bongkar muat|c=pemilik barang kontrak,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=alat bongkar muat|c=pemilik barang spot,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=lapangan penumpukan|c=pemilik barang kontrak,2027-02,218400000.000000
+L2.E5.PDPT_KOTOR,t=lapangan penumpukan|c=pemilik barang spot,2027-02,252000000.000000
+L2.E5.DISKON,t=dermaga tambat|c=pemilik barang kontrak,2027-02,1489583.333333
+L2.E5.DISKON,t=dermaga tambat|c=pemilik barang spot,2027-02,0.000000
+L2.E5.DISKON,t=alat bongkar muat|c=pemilik barang kontrak,2027-02,0.000000
+L2.E5.DISKON,t=alat bongkar muat|c=pemilik barang spot,2027-02,0.000000
+L2.E5.DISKON,t=lapangan penumpukan|c=pemilik barang kontrak,2027-02,10920000.000000
+L2.E5.DISKON,t=lapangan penumpukan|c=pemilik barang spot,2027-02,0.000000
+L2.E5.KLAIM,t=dermaga tambat|c=pemilik barang kontrak,2027-02,0.000000
+L2.E5.KLAIM,t=dermaga tambat|c=pemilik barang spot,2027-02,0.000000
+L2.E5.KLAIM,t=alat bongkar muat|c=pemilik barang kontrak,2027-02,0.000000
+L2.E5.KLAIM,t=alat bongkar muat|c=pemilik barang spot,2027-02,0.000000
+L2.E5.KLAIM,t=lapangan penumpukan|c=pemilik barang kontrak,2027-02,622440.000000
+L2.E5.KLAIM,t=lapangan penumpukan|c=pemilik barang spot,2027-02,1260000.000000
+L2.E5.PDPT_NETO,t=dermaga tambat|c=pemilik barang kontrak,2027-02,28302083.333333
+L2.E5.PDPT_NETO,t=dermaga tambat|c=pemilik barang spot,2027-02,21125000.000000
+L2.E5.PDPT_NETO,t=alat bongkar muat|c=pemilik barang kontrak,2027-02,0.000000
+L2.E5.PDPT_NETO,t=alat bongkar muat|c=pemilik barang spot,2027-02,0.000000
+L2.E5.PDPT_NETO,t=lapangan penumpukan|c=pemilik barang kontrak,2027-02,206857560.000000
+L2.E5.PDPT_NETO,t=lapangan penumpukan|c=pemilik barang spot,2027-02,250740000.000000
+L2.E5.VOL_LAYANAN,q=jasa kapal|c=pemilik barang kontrak,2027-02,27.777778
+L2.E5.VOL_LAYANAN,q=jasa kapal|c=pemilik barang spot,2027-02,16.666667
+L2.E5.VOL_LAYANAN,q=bongkar muat|c=pemilik barang kontrak,2027-02,108000.000000
+L2.E5.VOL_LAYANAN,q=bongkar muat|c=pemilik barang spot,2027-02,60000.000000
+L2.E5.VOL_LAYANAN,q=timbang dan gerbang|c=pemilik barang kontrak,2027-02,5466.666667
+L2.E5.VOL_LAYANAN,q=timbang dan gerbang|c=pemilik barang spot,2027-02,3333.333333
+L2.E5.PDPT_LAYANAN,q=jasa kapal|c=pemilik barang kontrak,2027-02,83333333.333333
+L2.E5.PDPT_LAYANAN,q=jasa kapal|c=pemilik barang spot,2027-02,58333333.333333
+L2.E5.PDPT_LAYANAN,q=bongkar muat|c=pemilik barang kontrak,2027-02,1620000000.000000
+L2.E5.PDPT_LAYANAN,q=bongkar muat|c=pemilik barang spot,2027-02,1080000000.000000
+L2.E5.PDPT_LAYANAN,q=timbang dan gerbang|c=pemilik barang kontrak,2027-02,273333333.333333
+L2.E5.PDPT_LAYANAN,q=timbang dan gerbang|c=pemilik barang spot,2027-02,200000000.000000
+L2.E5.PDPT_NETO_KANAL,c=pemilik barang kontrak,2027-02,2211826310.000000
+L2.E5.PDPT_NETO_KANAL,c=pemilik barang spot,2027-02,1610198333.333333
+L2.E5.DIAKUI_MUKA,c=pemilik barang kontrak,2027-02,100000000.000000
+L2.E5.DIAKUI_MUKA,c=pemilik barang spot,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=pemilik barang kontrak,2027-02,100000000.000000
+L2.E5.SALDO_MUKA,c=pemilik barang spot,2027-02,0.000000
+L2.E5.SALDO_DEPOSIT,c=pemilik barang kontrak,2027-02,150000000.000000
+L2.E5.SALDO_DEPOSIT,c=pemilik barang spot,2027-02,120000000.000000
+L2.E5.ASET_KONTRAK,c=pemilik barang kontrak,2027-02,33594234.761905
+L2.E5.ASET_KONTRAK,c=pemilik barang spot,2027-02,19418928.571429
+L3.OPS43.TON_MASUK_LAPANGAN,c=pemilik barang kontrak,2027-02,56000.000000
+L3.OPS43.TON_MASUK_LAPANGAN,c=pemilik barang spot,2027-02,40000.000000
+L2.E5.JAM_ORANG_T,t=dermaga tambat,2027-02,320.000000
+L2.E5.JAM_ORANG_T,t=alat bongkar muat,2027-02,6020.000000
+L2.E5.JAM_ORANG_T,t=lapangan penumpukan,2027-02,168.000000
+L2.E5.JAM_MESIN_T,t=dermaga tambat,2027-02,0.000000
+L2.E5.JAM_MESIN_T,t=alat bongkar muat,2027-02,1400.000000
+L2.E5.JAM_MESIN_T,t=lapangan penumpukan,2027-02,0.000000
+L2.E5.UPAH_VARIABEL,,2027-02,1204840000.000000
+L3.OPS43.F_TKBM,,2027-02,1048320000.000000
+L2.E5.UPAH_T,t=dermaga tambat,2027-02,64743101.548043
+L2.E5.UPAH_T,t=alat bongkar muat,2027-02,1217979597.872567
+L2.E5.UPAH_T,t=lapangan penumpukan,2027-02,33990128.312723
+L2.E5.PAKAI_M,m=air bersih,2027-02,888.888889
+L2.E5.PAKAI_M,m=suku cadang alat,2027-02,700.000000
+L2.E5.BELI_RP,m=air bersih,2027-02,25788210.445469
+L2.E5.BELI_RP,m=suku cadang alat,2027-02,121860599.078341
+L2.E5.HARGA_RATA,m=air bersih,2027-02,30000.000000
+L2.E5.HARGA_RATA,m=suku cadang alat,2027-02,250000.000000
+L2.E5.SALDO_BAHAN,m=air bersih,2027-02,3422619.047619
+L2.E5.SALDO_BAHAN,m=suku cadang alat,2027-02,200892857.142857
+L2.E5.ENERGI_T,t=dermaga tambat,2027-02,0.000000
+L2.E5.ENERGI_T,t=alat bongkar muat,2027-02,366552368.000000
+L2.E5.ENERGI_T,t=lapangan penumpukan,2027-02,0.000000
+L2.E5.POOL_LISTRIK_GERAK,,2027-02,21147252.000000
+L2.E5.POOL_AIR_GERAK,,2027-02,1001775.537600
+L2.E5.POOL_PEML_ALAT_GERAK,,2027-02,56392672.000000
+L2.E5.OVH_GERAK,t=dermaga tambat,2027-02,322243.840000
+L2.E5.OVH_GERAK,t=alat bongkar muat,2027-02,77542743.633600
+L2.E5.OVH_GERAK,t=lapangan penumpukan,2027-02,676712.064000
+L2.E5.FAKTOR_SERAP,,2027-02,1.000000
+L2.E5.IDLE,,2027-02,0.000000
+L2.E5.OVH_T,t=dermaga tambat,2027-02,41922584.724121
+L2.E5.OVH_T,t=alat bongkar muat,2027-02,558890148.850359
+L2.E5.OVH_T,t=lapangan penumpukan,2027-02,87193898.394888
+L2.E5.HPP_T,t=dermaga tambat,2027-02,106665686.272165
+L2.E5.HPP_T,t=alat bongkar muat,2027-02,2318422114.722927
+L2.E5.HPP_T,t=lapangan penumpukan,2027-02,121184026.707611
+L2.E5.HPP_Q,q=jasa kapal,2027-02,26666666.666667
+L2.E5.HPP_Q,q=bongkar muat,2027-02,0.000000
+L2.E5.HPP_Q,q=timbang dan gerbang,2027-02,0.000000
+L3.OPS43.F_PERAWATAN,,2027-02,291813392.000000
+L3.OPS43.YIELD_PER_TON,,2027-02,22750.146687
+L3.OPS43.BIAYA_PER_TON,,2027-02,15315.110086
+L3.OPS43.KAPASITAS_TUTUP,t=dermaga tambat,2027-03,0.000000
+L3.OPS43.KAPASITAS_TUTUP,t=alat bongkar muat,2027-03,0.391935
+L3.OPS43.KAPASITAS_TUTUP,t=lapangan penumpukan,2027-03,0.000000
+L2.E5.KAP_BULAN,t=dermaga tambat,2027-03,186000.000000
+L2.E5.KAP_BULAN,t=alat bongkar muat,2027-03,1617.000000
+L2.E5.KAP_BULAN,t=lapangan penumpukan,2027-03,348000.000000
+L2.E5.TERJUAL,t=dermaga tambat|c=pemilik barang kontrak,2027-03,80000.000000
+L2.E5.TERJUAL,t=dermaga tambat|c=pemilik barang spot,2027-03,35000.000000
+L2.E5.TERJUAL,t=alat bongkar muat|c=pemilik barang kontrak,2027-03,700.000000
+L2.E5.TERJUAL,t=alat bongkar muat|c=pemilik barang spot,2027-03,300.000000
+L2.E5.TERJUAL,t=lapangan penumpukan|c=pemilik barang kontrak,2027-03,160000.000000
+L2.E5.TERJUAL,t=lapangan penumpukan|c=pemilik barang spot,2027-03,90000.000000
+L2.E5.DITOLAK,t=dermaga tambat|c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.DITOLAK,t=dermaga tambat|c=pemilik barang spot,2027-03,0.000000
+L2.E5.DITOLAK,t=alat bongkar muat|c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.DITOLAK,t=alat bongkar muat|c=pemilik barang spot,2027-03,0.000000
+L2.E5.DITOLAK,t=lapangan penumpukan|c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.DITOLAK,t=lapangan penumpukan|c=pemilik barang spot,2027-03,0.000000
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.683324
+L3.OPS43.TARIF_EFEKTIF,t=dermaga tambat|c=pemilik barang kontrak,2027-03,297.916667
+L3.OPS43.TARIF_EFEKTIF,t=dermaga tambat|c=pemilik barang spot,2027-03,352.083333
+L3.OPS43.TARIF_EFEKTIF,t=alat bongkar muat|c=pemilik barang kontrak,2027-03,0.000000
+L3.OPS43.TARIF_EFEKTIF,t=alat bongkar muat|c=pemilik barang spot,2027-03,0.000000
+L3.OPS43.TARIF_EFEKTIF,t=lapangan penumpukan|c=pemilik barang kontrak,2027-03,1114.285714
+L3.OPS43.TARIF_EFEKTIF,t=lapangan penumpukan|c=pemilik barang spot,2027-03,1800.000000
+L2.E5.PDPT_KOTOR,t=dermaga tambat|c=pemilik barang kontrak,2027-03,23833333.333333
+L2.E5.PDPT_KOTOR,t=dermaga tambat|c=pemilik barang spot,2027-03,12322916.666667
+L2.E5.PDPT_KOTOR,t=alat bongkar muat|c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=alat bongkar muat|c=pemilik barang spot,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=lapangan penumpukan|c=pemilik barang kontrak,2027-03,178285714.285714
+L2.E5.PDPT_KOTOR,t=lapangan penumpukan|c=pemilik barang spot,2027-03,162000000.000000
+L2.E5.DISKON,t=dermaga tambat|c=pemilik barang kontrak,2027-03,1191666.666667
+L2.E5.DISKON,t=dermaga tambat|c=pemilik barang spot,2027-03,0.000000
+L2.E5.DISKON,t=alat bongkar muat|c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.DISKON,t=alat bongkar muat|c=pemilik barang spot,2027-03,0.000000
+L2.E5.DISKON,t=lapangan penumpukan|c=pemilik barang kontrak,2027-03,8914285.714286
+L2.E5.DISKON,t=lapangan penumpukan|c=pemilik barang spot,2027-03,0.000000
+L2.E5.KLAIM,t=dermaga tambat|c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.KLAIM,t=dermaga tambat|c=pemilik barang spot,2027-03,0.000000
+L2.E5.KLAIM,t=alat bongkar muat|c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.KLAIM,t=alat bongkar muat|c=pemilik barang spot,2027-03,0.000000
+L2.E5.KLAIM,t=lapangan penumpukan|c=pemilik barang kontrak,2027-03,508114.285714
+L2.E5.KLAIM,t=lapangan penumpukan|c=pemilik barang spot,2027-03,810000.000000
+L2.E5.PDPT_NETO,t=dermaga tambat|c=pemilik barang kontrak,2027-03,22641666.666667
+L2.E5.PDPT_NETO,t=dermaga tambat|c=pemilik barang spot,2027-03,12322916.666667
+L2.E5.PDPT_NETO,t=alat bongkar muat|c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.PDPT_NETO,t=alat bongkar muat|c=pemilik barang spot,2027-03,0.000000
+L2.E5.PDPT_NETO,t=lapangan penumpukan|c=pemilik barang kontrak,2027-03,168863314.285714
+L2.E5.PDPT_NETO,t=lapangan penumpukan|c=pemilik barang spot,2027-03,161190000.000000
+L2.E5.VOL_LAYANAN,q=jasa kapal|c=pemilik barang kontrak,2027-03,22.222222
+L2.E5.VOL_LAYANAN,q=jasa kapal|c=pemilik barang spot,2027-03,9.722222
+L2.E5.VOL_LAYANAN,q=bongkar muat|c=pemilik barang kontrak,2027-03,84000.000000
+L2.E5.VOL_LAYANAN,q=bongkar muat|c=pemilik barang spot,2027-03,36000.000000
+L2.E5.VOL_LAYANAN,q=timbang dan gerbang|c=pemilik barang kontrak,2027-03,4323.809524
+L2.E5.VOL_LAYANAN,q=timbang dan gerbang|c=pemilik barang spot,2027-03,2057.142857
+L2.E5.PDPT_LAYANAN,q=jasa kapal|c=pemilik barang kontrak,2027-03,66666666.666667
+L2.E5.PDPT_LAYANAN,q=jasa kapal|c=pemilik barang spot,2027-03,34027777.777778
+L2.E5.PDPT_LAYANAN,q=bongkar muat|c=pemilik barang kontrak,2027-03,1260000000.000000
+L2.E5.PDPT_LAYANAN,q=bongkar muat|c=pemilik barang spot,2027-03,648000000.000000
+L2.E5.PDPT_LAYANAN,q=timbang dan gerbang|c=pemilik barang kontrak,2027-03,216190476.190476
+L2.E5.PDPT_LAYANAN,q=timbang dan gerbang|c=pemilik barang spot,2027-03,123428571.428571
+L2.E5.PDPT_NETO_KANAL,c=pemilik barang kontrak,2027-03,1734362123.809524
+L2.E5.PDPT_NETO_KANAL,c=pemilik barang spot,2027-03,978969265.873016
+L2.E5.DIAKUI_MUKA,c=pemilik barang kontrak,2027-03,100000000.000000
+L2.E5.DIAKUI_MUKA,c=pemilik barang spot,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=pemilik barang kontrak,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=pemilik barang spot,2027-03,0.000000
+L2.E5.SALDO_DEPOSIT,c=pemilik barang kontrak,2027-03,150000000.000000
+L2.E5.SALDO_DEPOSIT,c=pemilik barang spot,2027-03,110000000.000000
+L2.E5.ASET_KONTRAK,c=pemilik barang kontrak,2027-03,24710320.122888
+L2.E5.ASET_KONTRAK,c=pemilik barang spot,2027-03,11194381.720430
+L3.OPS43.TON_MASUK_LAPANGAN,c=pemilik barang kontrak,2027-03,45714.285714
+L3.OPS43.TON_MASUK_LAPANGAN,c=pemilik barang spot,2027-03,25714.285714
+L2.E5.JAM_ORANG_T,t=dermaga tambat,2027-03,230.000000
+L2.E5.JAM_ORANG_T,t=alat bongkar muat,2027-03,4300.000000
+L2.E5.JAM_ORANG_T,t=lapangan penumpukan,2027-03,125.000000
+L2.E5.JAM_MESIN_T,t=dermaga tambat,2027-03,0.000000
+L2.E5.JAM_MESIN_T,t=alat bongkar muat,2027-03,1000.000000
+L2.E5.JAM_MESIN_T,t=lapangan penumpukan,2027-03,0.000000
+L2.E5.UPAH_VARIABEL,,2027-03,860600000.000000
+L3.OPS43.F_TKBM,,2027-03,748800000.000000
+L2.E5.UPAH_T,t=dermaga tambat,2027-03,48049140.790261
+L2.E5.UPAH_T,t=alat bongkar muat,2027-03,898310023.470104
+L2.E5.UPAH_T,t=lapangan penumpukan,2027-03,26113663.472968
+L2.E5.PAKAI_M,m=air bersih,2027-03,638.888889
+L2.E5.PAKAI_M,m=suku cadang alat,2027-03,500.000000
+L2.E5.BELI_RP,m=air bersih,2027-03,20091141.833077
+L2.E5.BELI_RP,m=suku cadang alat,2027-03,105558755.760369
+L2.E5.HARGA_RATA,m=air bersih,2027-03,31692.460317
+L2.E5.HARGA_RATA,m=suku cadang alat,2027-03,250000.000000
+L2.E5.SALDO_BAHAN,m=air bersih,2027-03,3265800.122319
+L2.E5.SALDO_BAHAN,m=suku cadang alat,2027-03,181451612.903226
+L2.E5.ENERGI_T,t=dermaga tambat,2027-03,0.000000
+L2.E5.ENERGI_T,t=alat bongkar muat,2027-03,263132235.600000
+L2.E5.ENERGI_T,t=lapangan penumpukan,2027-03,0.000000
+L2.E5.POOL_LISTRIK_GERAK,,2027-03,15180705.900000
+L2.E5.POOL_AIR_GERAK,,2027-03,740818.447920
+L2.E5.POOL_PEML_ALAT_GERAK,,2027-03,40481882.400000
+L2.E5.OVH_GERAK,t=dermaga tambat,2027-03,232770.823800
+L2.E5.OVH_GERAK,t=alat bongkar muat,2027-03,55664612.394120
+L2.E5.OVH_GERAK,t=lapangan penumpukan,2027-03,506023.530000
+L2.E5.FAKTOR_SERAP,,2027-03,0.911099
+L2.E5.IDLE,,2027-03,47599916.371524
+L2.E5.OVH_T,t=dermaga tambat,2027-03,38995972.456947
+L2.E5.OVH_T,t=alat bongkar muat,2027-03,500797447.072464
+L2.E5.OVH_T,t=lapangan penumpukan,2027-03,79985521.278753
+L2.E5.HPP_T,t=dermaga tambat,2027-03,87045113.247209
+L2.E5.HPP_T,t=alat bongkar muat,2027-03,1787239706.142568
+L2.E5.HPP_T,t=lapangan penumpukan,2027-03,106099184.751722
+L2.E5.HPP_Q,q=jasa kapal,2027-03,20247960.758377
+L2.E5.HPP_Q,q=bongkar muat,2027-03,0.000000
+L2.E5.HPP_Q,q=timbang dan gerbang,2027-03,0.000000
+L3.OPS43.F_PERAWATAN,,2027-03,226204706.000000
+L3.OPS43.YIELD_PER_TON,,2027-03,22611.094914
+L3.OPS43.BIAYA_PER_TON,,2027-03,16671.933041

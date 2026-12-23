@@ -1,0 +1,47 @@
+dimensi,lingkup,anggota,atribut
+p,E8,kebersihan,
+p,E8,keamanan,
+p,E8,mekanikal elektrikal,
+p,E8,taman,
+p,E8,pest control,
+p,E8,pekerjaan tambahan,
+c,E8,lokasi gedung perkantoran,
+c,E8,lokasi pabrik,
+c,E8,lokasi kawasan komersial,
+r,E8,petugas kebersihan,
+r,E8,petugas keamanan,
+r,E8,teknisi mekanikal elektrikal,
+r,E8,petugas taman dan pest control,
+s,E8,mesin poles dan peralatan kebersihan,
+s,E8,genset portabel dan peralatan teknik,
+s,E8,kendaraan operasional lokasi,
+m,E8,bahan kimia kebersihan,
+m,E8,material dan suku cadang,
+g,E8,upah tidak langsung,
+g,E8,gaji staf penyelia,
+g,E8,penyusutan peralatan layanan,
+g,E8,pemeliharaan dan kalibrasi peralatan,
+g,E8,kendaraan operasional,
+g,E8,akreditasi dan lisensi layanan,
+g,E8,utilitas operasi,
+g,E8,asuransi operasi dan tanggung gugat,
+g,E8,pelatihan dan sertifikasi personel,
+g,E8,pemeliharaan fasilitas operasi,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+a,L1,peralatan layanan lama,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasi,L1.11.TUJUAN=PABRIK
+a,L1,peralatan layanan baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang dan mes operasi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

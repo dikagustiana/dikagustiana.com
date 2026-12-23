@@ -1,0 +1,146 @@
+id,indeks,nilai
+L1.15.KAS,,16000000000
+L1.14.PIUTANG,c=tiket pesawat,0
+L1.14.CKPN_SALDO,c=tiket pesawat,0
+L1.14.PIUTANG,c=hotel dan akomodasi darat,0
+L1.14.CKPN_SALDO,c=hotel dan akomodasi darat,0
+L1.14.PIUTANG,c=paket tur grup,0
+L1.14.CKPN_SALDO,c=paket tur grup,0
+L1.14.PIUTANG,c=visa dan dokumen perjalanan,0
+L1.14.CKPN_SALDO,c=visa dan dokumen perjalanan,0
+L1.14.PIUTANG,c=perjalanan ibadah,0
+L1.14.CKPN_SALDO,c=perjalanan ibadah,0
+L1.14.PIUTANG,c=korporat berkredit,1750000000
+L1.14.CKPN_SALDO,c=korporat berkredit,17500000
+L2.E12.STOK_UNIT,c=tiket pesawat,50
+L2.E12.STOK_UNIT,c=hotel dan akomodasi darat,30
+L2.E12.STOK_UNIT,c=paket tur grup,150
+L2.E12.STOK_UNIT,c=visa dan dokumen perjalanan,10
+L2.E12.STOK_UNIT,c=perjalanan ibadah,40
+L2.E12.STOK_UNIT,c=korporat berkredit,20
+L2.E12.SALDO_BLOK,c=tiket pesawat,70000000
+L2.E12.SALDO_BLOK,c=hotel dan akomodasi darat,24000000
+L2.E12.SALDO_BLOK,c=paket tur grup,435000000
+L2.E12.SALDO_BLOK,c=visa dan dokumen perjalanan,3000000
+L2.E12.SALDO_BLOK,c=perjalanan ibadah,460000000
+L2.E12.SALDO_BLOK,c=korporat berkredit,36000000
+L2.E12.DEPOSIT,c=tiket pesawat,0
+L2.E12.DEPOSIT,c=hotel dan akomodasi darat,0
+L2.E12.DEPOSIT,c=paket tur grup,300000000
+L2.E12.DEPOSIT,c=visa dan dokumen perjalanan,0
+L2.E12.DEPOSIT,c=perjalanan ibadah,0
+L2.E12.DEPOSIT,c=korporat berkredit,0
+L2.E12.UM_PEMANDU,c=tiket pesawat,0
+L2.E12.UM_PEMANDU,c=hotel dan akomodasi darat,0
+L2.E12.UM_PEMANDU,c=paket tur grup,130000000
+L2.E12.UM_PEMANDU,c=visa dan dokumen perjalanan,0
+L2.E12.UM_PEMANDU,c=perjalanan ibadah,140000000
+L2.E12.UM_PEMANDU,c=korporat berkredit,0
+L2.E12.PIUT_REFUND,c=tiket pesawat,150000000
+L2.E12.PIUT_REFUND,c=hotel dan akomodasi darat,48000000
+L2.E12.PIUT_REFUND,c=paket tur grup,0
+L2.E12.PIUT_REFUND,c=visa dan dokumen perjalanan,0
+L2.E12.PIUT_REFUND,c=perjalanan ibadah,0
+L2.E12.PIUT_REFUND,c=korporat berkredit,12000000
+L2.E12.KAS_DIBATASI_E,c=tiket pesawat,400000000
+L2.E12.KAS_DIBATASI_E,c=hotel dan akomodasi darat,0
+L2.E12.KAS_DIBATASI_E,c=paket tur grup,0
+L2.E12.KAS_DIBATASI_E,c=visa dan dokumen perjalanan,0
+L2.E12.KAS_DIBATASI_E,c=perjalanan ibadah,4000000000
+L2.E12.KAS_DIBATASI_E,c=korporat berkredit,58000000
+L2.E12.DANA_TITIPAN,c=tiket pesawat,550000000
+L2.E12.DANA_TITIPAN,c=hotel dan akomodasi darat,430000000
+L2.E12.DANA_TITIPAN,c=paket tur grup,0
+L2.E12.DANA_TITIPAN,c=visa dan dokumen perjalanan,70000000
+L2.E12.DANA_TITIPAN,c=perjalanan ibadah,0
+L2.E12.DANA_TITIPAN,c=korporat berkredit,70000000
+L2.E12.UTANG_PEMASOK,c=tiket pesawat,0
+L2.E12.UTANG_PEMASOK,c=hotel dan akomodasi darat,0
+L2.E12.UTANG_PEMASOK,c=paket tur grup,0
+L2.E12.UTANG_PEMASOK,c=visa dan dokumen perjalanan,0
+L2.E12.UTANG_PEMASOK,c=perjalanan ibadah,0
+L2.E12.UTANG_PEMASOK,c=korporat berkredit,700000000
+L2.E12.UTANG_BIAYA,c=tiket pesawat,0
+L2.E12.UTANG_BIAYA,c=hotel dan akomodasi darat,0
+L2.E12.UTANG_BIAYA,c=paket tur grup,1200000000
+L2.E12.UTANG_BIAYA,c=visa dan dokumen perjalanan,0
+L2.E12.UTANG_BIAYA,c=perjalanan ibadah,2000000000
+L2.E12.UTANG_BIAYA,c=korporat berkredit,0
+L2.E12.UM_PELANGGAN,c=tiket pesawat,0
+L2.E12.UM_PELANGGAN,c=hotel dan akomodasi darat,0
+L2.E12.UM_PELANGGAN,c=paket tur grup,1700000000
+L2.E12.UM_PELANGGAN,c=visa dan dokumen perjalanan,0
+L2.E12.UM_PELANGGAN,c=perjalanan ibadah,4300000000
+L2.E12.UM_PELANGGAN,c=korporat berkredit,0
+L2.E12.DANA_JAMAAH,c=tiket pesawat,0
+L2.E12.DANA_JAMAAH,c=hotel dan akomodasi darat,0
+L2.E12.DANA_JAMAAH,c=paket tur grup,0
+L2.E12.DANA_JAMAAH,c=visa dan dokumen perjalanan,0
+L2.E12.DANA_JAMAAH,c=perjalanan ibadah,4000000000
+L2.E12.DANA_JAMAAH,c=korporat berkredit,0
+L2.E12.UTANG_PUNGUTAN,c=tiket pesawat,280000000
+L2.E12.UTANG_PUNGUTAN,c=hotel dan akomodasi darat,0
+L2.E12.UTANG_PUNGUTAN,c=paket tur grup,0
+L2.E12.UTANG_PUNGUTAN,c=visa dan dokumen perjalanan,0
+L2.E12.UTANG_PUNGUTAN,c=perjalanan ibadah,0
+L2.E12.UTANG_PUNGUTAN,c=korporat berkredit,0
+L2.E12.LIAB_POIN,c=tiket pesawat,40000000
+L2.E12.LIAB_POIN,c=hotel dan akomodasi darat,0
+L2.E12.LIAB_POIN,c=paket tur grup,20000000
+L2.E12.LIAB_POIN,c=visa dan dokumen perjalanan,0
+L2.E12.LIAB_POIN,c=perjalanan ibadah,0
+L2.E12.LIAB_POIN,c=korporat berkredit,0
+L2.E12.LIAB_DOMPET,c=tiket pesawat,190000000
+L2.E12.LIAB_DOMPET,c=hotel dan akomodasi darat,25000000
+L2.E12.LIAB_DOMPET,c=paket tur grup,0
+L2.E12.LIAB_DOMPET,c=visa dan dokumen perjalanan,0
+L2.E12.LIAB_DOMPET,c=perjalanan ibadah,0
+L2.E12.LIAB_DOMPET,c=korporat berkredit,0
+L1.11.HARGA,a=renovasi ruang layanan,960000000
+L1.11.AKUM,a=renovasi ruang layanan,360000000
+L1.11.ADP,a=renovasi ruang layanan,0
+L1.11.HARGA,a=perangkat layanan baru,0
+L1.11.AKUM,a=perangkat layanan baru,0
+L1.11.ADP,a=perangkat layanan baru,0
+L1.11.HARGA,a=kendaraan pemasaran,240000000
+L1.11.AKUM,a=kendaraan pemasaran,96000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=peralatan kantor,36000000
+L1.11.AKUM,a=peralatan kantor,18000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,3000000000
+L1.12.PINJAMAN,f=rekening koran,500000000
+L1.12.ROU,l=kantor layanan,0
+L1.12.LIAB_SEWA,l=kantor layanan,0
+L1.12.PREPAID_SALDO,,6000000
+L1.12.AKRUAL,,120000000
+L1.12.PROVISI,,20000000
+L1.14.UTANG_BAHAN,,0
+L1.14.UTANG_LAIN,,300000000
+L1.9.UTANG_GAJI,k=LANGSUNG,26000000
+L1.9.UTANG_BPJS,k=LANGSUNG,4000000
+L1.9.UTANG_THR,k=LANGSUNG,90000000
+L1.9.UTANG_BONUS,k=LANGSUNG,50000000
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,6000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,1000000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,18000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,10000000
+L1.9.UTANG_GAJI,k=STAF_PABRIK,5000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,1200000
+L1.9.UTANG_THR,k=STAF_PABRIK,29250000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,32500000
+L1.9.UTANG_GAJI,k=JUAL,6000000
+L1.9.UTANG_BPJS,k=JUAL,1500000
+L1.9.UTANG_THR,k=JUAL,29250000
+L1.9.UTANG_BONUS,k=JUAL,32500000
+L1.9.UTANG_GAJI,k=UMUM,9000000
+L1.9.UTANG_BPJS,k=UMUM,3000000
+L1.9.UTANG_THR,k=UMUM,99000000
+L1.9.UTANG_BONUS,k=UMUM,110000000
+L1.9.LIAB_IMBALAN,,400000000
+L1.13.SALDO_PPN,,120000000
+L1.13.UTANG_PPH,,25000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,10000000
+L1.13.MODAL,,3000000000
+L1.13.SALDO_LABA,,1153300000
+L1.13.AKUM_OCI,,0

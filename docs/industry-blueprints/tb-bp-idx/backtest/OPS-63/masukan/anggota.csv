@@ -1,0 +1,67 @@
+dimensi,lingkup,anggota,atribut
+c,L1,jam orang (T&M),
+c,L1,perangkat dan lisensi pihak ketiga,
+c,L1,proyek harga tetap dan milestone,
+c,L1,layanan terkelola berlangganan,
+r,E8,konsultan senior,
+r,E8,konsultan menengah,
+r,E8,konsultan junior,
+p,E8,jam konsultasi dan implementasi,
+p,E8,perangkat keras pihak ketiga,
+p,E8,lisensi pihak ketiga,
+c,E8,jam orang (T&M),
+c,E8,perangkat dan lisensi pihak ketiga,
+c,E8,proyek harga tetap dan milestone,
+c,E8,layanan terkelola berlangganan,
+m,E8,perangkat keras untuk dijual kembali,
+m,E8,lisensi untuk dijual kembali,
+s,E8,lingkungan pengembangan dan uji internal,
+g,E8,upah tidak langsung,
+g,E8,gaji staf penyelia,
+g,E8,penyusutan peralatan layanan,
+g,E8,pemeliharaan perangkat,
+g,E8,kendaraan operasional,
+g,E8,lisensi perangkat lunak alat kerja,
+g,E8,utilitas operasi,
+g,E8,asuransi tanggung gugat profesi,
+g,E8,pelatihan dan sertifikasi,
+g,E8,pemeliharaan fasilitas operasi,
+r,E7,proyek harga tetap per milestone,
+r,E7,layanan terkelola berlangganan,
+i,E7,analisis dan desain,L2.E7.BASIS_UPAH=BULANAN
+i,E7,pembangunan dan integrasi,L2.E7.BASIS_UPAH=BULANAN
+i,E7,operasi dan dukungan,L2.E7.BASIS_UPAH=BULANAN
+c,E7,jam orang (T&M),
+c,E7,perangkat dan lisensi pihak ketiga,
+c,E7,proyek harga tetap dan milestone,
+c,E7,layanan terkelola berlangganan,
+m,E7,lisensi dan layanan cloud proyek,
+s,E7,lingkungan pengembangan dan uji proyek,
+g,E7,sdm tidak langsung proyek,
+g,E7,staf manajemen proyek,
+g,E7,penyusutan perangkat proyek,
+g,E7,ruang tim proyek,
+g,E7,utilitas dan cloud dasar,
+g,E7,pemeliharaan perangkat proyek,
+g,E7,keamanan informasi,
+g,E7,asuransi proyek,
+g,E7,pengamanan akses data,
+g,E7,uji mutu dan pengujian,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+a,L1,server dan perangkat jaringan,L1.11.TUJUAN=PABRIK
+a,L1,laptop konsultan,L1.11.TUJUAN=PABRIK
+a,L1,perangkat lab pengujian baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,ruang kantor proyek,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

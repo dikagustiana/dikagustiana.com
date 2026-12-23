@@ -1,0 +1,316 @@
+id,indeks,periode,nilai
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=pulping dan pembersihan stock,2027-01,832.288736
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=mesin kertas,2027-01,689.135074
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=rewinding dan potong,2027-01,661.569671
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=converting karton gelombang,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=pulping dan pembersihan stock,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=mesin kertas,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=rewinding dan potong,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=converting karton gelombang,2027-01,274.038569
+L2.E3.VOL_PROD,p=kertas kemasan,2027-01,641.722581
+L2.E3.VOL_PROD,p=karton gelombang,2027-01,252.115484
+L2.E3.JAM_MESIN,s=pulping dan pembersihan stock,2027-01,166.457747
+L2.E3.JAM_MESIN,s=mesin kertas,2027-01,283.594681
+L2.E3.JAM_MESIN,s=rewinding dan potong,2027-01,92.619754
+L2.E3.JAM_MESIN,s=converting karton gelombang,2027-01,260.336641
+L2.E3.UTIL_PENENTU,,2027-01,0.739593
+L2.E3.SHIFT_AKTIF,s=pulping dan pembersihan stock,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=mesin kertas,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=rewinding dan potong,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=converting karton gelombang,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pulping dan pembersihan stock,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=mesin kertas,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=rewinding dan potong,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=converting karton gelombang,2027-01,0.000000
+L2.E3.JAM_MESIN_P,p=kertas kemasan,2027-01,542.672182
+L2.E3.JAM_MESIN_P,p=karton gelombang,2027-01,260.336641
+L2.E3.JAM_ORANG_P,p=kertas kemasan,2027-01,825.803543
+L2.E3.JAM_ORANG_P,p=karton gelombang,2027-01,876.923422
+L2.E3.VOL_IKUTAN,b=afal kertas dan trim,2027-01,26.933322
+L2.E3.KREDIT_IKUTAN,p=kertas kemasan,2027-01,27388984.369804
+L2.E3.KREDIT_IKUTAN,p=karton gelombang,2027-01,28362991.935484
+L2.E3.VOL_JUAL_IKUTAN,b=afal kertas dan trim,2027-01,40.179542
+L2.E3.PDPT_IKUTAN,b=afal kertas dan trim,2027-01,92412945.600051
+L2.E3.HPP_IKUTAN,b=afal kertas dan trim,2027-01,81817718.821101
+L2.E3.SALDO_IKUTAN,b=afal kertas dan trim,2027-01,23934257.484187
+L2.E3.PAKAI_M,m=kertas bekas OCC,2027-01,807.320074
+L2.E3.PAKAI_M,m=pulp beli,2027-01,32.086129
+L2.E3.PAKAI_M,m=pati dan bahan kimia,2027-01,19.251677
+L2.E3.PAKAI_M,m=bahan bakar boiler,2027-01,279.009818
+L2.E3.PAKAI_M,m=kertas roll untuk converting,2027-01,273.928954
+L2.E3.PAKAI_M,m=lem tinta dan kemasan,2027-01,12.651510
+L2.E3.HARGA_BAHAN,m=kertas bekas OCC,2027-01,3061224.489796
+L2.E3.HARGA_BAHAN,m=pulp beli,2027-01,9000000.000000
+L2.E3.HARGA_BAHAN,m=pati dan bahan kimia,2027-01,8000000.000000
+L2.E3.HARGA_BAHAN,m=bahan bakar boiler,2027-01,1300000.000000
+L2.E3.HARGA_BAHAN,m=kertas roll untuk converting,2027-01,7800000.000000
+L2.E3.HARGA_BAHAN,m=lem tinta dan kemasan,2027-01,12000000.000000
+L2.E3.BELI_RP,m=kertas bekas OCC,2027-01,2148279761.994529
+L2.E3.BELI_RP,m=pulp beli,2027-01,381860447.450572
+L2.E3.BELI_RP,m=pati dan bahan kimia,2027-01,155658905.306972
+L2.E3.BELI_RP,m=bahan bakar boiler,2027-01,248107849.613175
+L2.E3.BELI_RP,m=kertas roll untuk converting,2027-01,2240190209.146270
+L2.E3.BELI_RP,m=lem tinta dan kemasan,2027-01,184223750.260146
+L2.E3.HARGA_RATA,m=kertas bekas OCC,2027-01,2997254.823040
+L2.E3.HARGA_RATA,m=pulp beli,2027-01,9000000.000000
+L2.E3.HARGA_RATA,m=pati dan bahan kimia,2027-01,8000000.000000
+L2.E3.HARGA_RATA,m=bahan bakar boiler,2027-01,1300000.000000
+L2.E3.HARGA_RATA,m=kertas roll untuk converting,2027-01,7800000.000000
+L2.E3.HARGA_RATA,m=lem tinta dan kemasan,2027-01,12000000.000000
+L2.E3.SALDO_BAHAN,m=kertas bekas OCC,2027-01,2531035775.616258
+L2.E3.SALDO_BAHAN,m=pulp beli,2027-01,453085286.160250
+L2.E3.SALDO_BAHAN,m=pati dan bahan kimia,2027-01,241645485.952133
+L2.E3.SALDO_BAHAN,m=bahan bakar boiler,2027-01,379395086.639823
+L2.E3.SALDO_BAHAN,m=kertas roll untuk converting,2027-01,1507544367.968149
+L2.E3.SALDO_BAHAN,m=lem tinta dan kemasan,2027-01,176405634.131113
+L2.E3.ENERGI,p=kertas kemasan,2027-01,443537343.880191
+L2.E3.ENERGI,p=karton gelombang,2027-01,35940843.476508
+L2.E3.UPAH_VARIABEL,,2027-01,25605721.840054
+L2.E3.UPAH_PRODUK,p=kertas kemasan,2027-01,175001128.236012
+L2.E3.UPAH_PRODUK,p=karton gelombang,2027-01,185834257.604042
+L2.E3.POOL_LISTRIK_GERAK,,2027-01,20175596.669780
+L2.E3.POOL_PEML_MESIN_GERAK,,2027-01,48421432.007471
+L2.E3.OVH_GERAK,p=kertas kemasan,2027-01,54538554.263271
+L2.E3.OVH_GERAK,p=karton gelombang,2027-01,26163832.415849
+L2.E3.FAKTOR_SERAP,,2027-01,0.870109
+L2.E3.IDLE,,2027-01,55853171.109931
+L2.E3.OVH_PRODUK,p=kertas kemasan,2027-01,351284971.707529
+L2.E3.BIAYA_PROD,p=kertas kemasan,2027-01,4198482473.321681
+L2.E3.SALDO_WIP,p=kertas kemasan,2027-01,135434918.494248
+L2.E3.HPP_UNIT,p=kertas kemasan,2027-01,6806956.733512
+L2.E3.HPP,p=kertas kemasan,2027-01,6602748031.506463
+L2.E3.AFKIR,p=kertas kemasan,2027-01,9529739.426917
+L2.E3.SALDO_JADI,p=kertas kemasan,2027-01,2520769783.894054
+L2.E3.OVH_PRODUK,p=karton gelombang,2027-01,209556623.861660
+L2.E3.BIAYA_PROD,p=karton gelombang,2027-01,2660630006.442911
+L2.E3.SALDO_WIP,p=karton gelombang,2027-01,171653548.802768
+L2.E3.HPP_UNIT,p=karton gelombang,2027-01,10492835.590925
+L2.E3.HPP,p=karton gelombang,2027-01,2728137253.640562
+L2.E3.AFKIR,p=karton gelombang,2027-01,1888710.406367
+L2.E3.SALDO_JADI,p=karton gelombang,2027-01,544950493.593214
+L2.E3.PDPT_NETO,p=kertas kemasan|c=pabrik karton dan konverter,2027-01,6730402560.000000
+L2.E3.PDPT_NETO,p=kertas kemasan|c=pabrik pengguna kemasan,2027-01,1273872931.200000
+L2.E3.PDPT_NETO,p=karton gelombang|c=pabrik karton dan konverter,2027-01,0.000000
+L2.E3.PDPT_NETO,p=karton gelombang|c=pabrik pengguna kemasan,2027-01,3361959435.120000
+L3.PRD19.REND_STOCK,p=kertas kemasan,2027-01,0.828000
+L3.PRD19.JAM_MESIN_KERTAS,p=kertas kemasan,2027-01,0.411523
+L3.PRD19.BBM_TON,p=kertas kemasan,2027-01,0.434783
+L3.PRD19.RESEP_KERTAS,p=kertas kemasan,2027-01,0.000000
+L3.PRD19.REND_STOCK,p=karton gelombang,2027-01,1.000000
+L3.PRD19.JAM_MESIN_KERTAS,p=karton gelombang,2027-01,0.000000
+L3.PRD19.BBM_TON,p=karton gelombang,2027-01,0.000000
+L3.PRD19.RESEP_KERTAS,p=karton gelombang,2027-01,0.999600
+L3.PRD19.HARGA_DAFTAR,p=kertas kemasan|c=pabrik karton dan konverter,2027-01,8332800.000000
+L3.PRD19.HARGA_DAFTAR,p=kertas kemasan|c=pabrik pengguna kemasan,2027-01,8630400.000000
+L3.PRD19.HARGA_DAFTAR,p=karton gelombang|c=pabrik karton dan konverter,2027-01,0.000000
+L3.PRD19.HARGA_DAFTAR,p=karton gelombang|c=pabrik pengguna kemasan,2027-01,13140600.000000
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=pulping dan pembersihan stock,2027-02,1349.380967
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=mesin kertas,2027-02,1117.287440
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=rewinding dan potong,2027-02,1072.595943
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=converting karton gelombang,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=pulping dan pembersihan stock,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=mesin kertas,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=rewinding dan potong,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=converting karton gelombang,2027-02,299.696003
+L2.E3.VOL_PROD,p=kertas kemasan,2027-02,1040.418065
+L2.E3.VOL_PROD,p=karton gelombang,2027-02,275.720323
+L2.E3.JAM_MESIN,s=pulping dan pembersihan stock,2027-02,269.876193
+L2.E3.JAM_MESIN,s=mesin kertas,2027-02,459.789070
+L2.E3.JAM_MESIN,s=rewinding dan potong,2027-02,150.163432
+L2.E3.JAM_MESIN,s=converting karton gelombang,2027-02,284.711203
+L2.E3.UTIL_PENENTU,,2027-02,0.946535
+L2.E3.SHIFT_AKTIF,s=pulping dan pembersihan stock,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=mesin kertas,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=rewinding dan potong,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=converting karton gelombang,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pulping dan pembersihan stock,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=mesin kertas,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=rewinding dan potong,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=converting karton gelombang,2027-02,0.000000
+L2.E3.JAM_MESIN_P,p=kertas kemasan,2027-02,879.828695
+L2.E3.JAM_MESIN_P,p=karton gelombang,2027-02,284.711203
+L2.E3.JAM_ORANG_P,p=kertas kemasan,2027-02,1338.866590
+L2.E3.JAM_ORANG_P,p=karton gelombang,2027-02,959.027209
+L2.E3.VOL_IKUTAN,b=afal kertas dan trim,2027-02,36.436719
+L2.E3.KREDIT_IKUTAN,p=kertas kemasan,2027-02,44405472.031926
+L2.E3.KREDIT_IKUTAN,p=karton gelombang,2027-02,31018536.290323
+L2.E3.VOL_JUAL_IKUTAN,b=afal kertas dan trim,2027-02,32.520598
+L2.E3.PDPT_IKUTAN,b=afal kertas dan trim,2027-02,74797374.648238
+L2.E3.HPP_IKUTAN,b=afal kertas dan trim,2027-02,67050357.094157
+L2.E3.SALDO_IKUTAN,b=afal kertas dan trim,2027-02,32307908.712278
+L2.E3.PAKAI_M,m=kertas bekas OCC,2027-02,1308.899538
+L2.E3.PAKAI_M,m=pulp beli,2027-02,52.020903
+L2.E3.PAKAI_M,m=pati dan bahan kimia,2027-02,31.212542
+L2.E3.PAKAI_M,m=bahan bakar boiler,2027-02,452.355680
+L2.E3.PAKAI_M,m=kertas roll untuk converting,2027-02,299.576124
+L2.E3.PAKAI_M,m=lem tinta dan kemasan,2027-02,15.190485
+L2.E3.HARGA_BAHAN,m=kertas bekas OCC,2027-02,3163265.306122
+L2.E3.HARGA_BAHAN,m=pulp beli,2027-02,9000000.000000
+L2.E3.HARGA_BAHAN,m=pati dan bahan kimia,2027-02,8000000.000000
+L2.E3.HARGA_BAHAN,m=bahan bakar boiler,2027-02,1300000.000000
+L2.E3.HARGA_BAHAN,m=kertas roll untuk converting,2027-02,7800000.000000
+L2.E3.HARGA_BAHAN,m=lem tinta dan kemasan,2027-02,12000000.000000
+L2.E3.BELI_RP,m=kertas bekas OCC,2027-02,4664420273.858781
+L2.E3.BELI_RP,m=pulp beli,2027-02,557071541.028690
+L2.E3.BELI_RP,m=pati dan bahan kimia,2027-02,297104821.881968
+L2.E3.BELI_RP,m=bahan bakar boiler,2027-02,662489718.008544
+L2.E3.BELI_RP,m=kertas roll untuk converting,2027-02,3134659070.019228
+L2.E3.BELI_RP,m=lem tinta dan kemasan,2027-02,259559504.855062
+L2.E3.HARGA_RATA,m=kertas bekas OCC,2027-02,3102813.746285
+L2.E3.HARGA_RATA,m=pulp beli,2027-02,9000000.000000
+L2.E3.HARGA_RATA,m=pati dan bahan kimia,2027-02,8000000.000000
+L2.E3.HARGA_RATA,m=bahan bakar boiler,2027-02,1300000.000000
+L2.E3.HARGA_RATA,m=kertas roll untuk converting,2027-02,7800000.000000
+L2.E3.HARGA_RATA,m=lem tinta dan kemasan,2027-02,12000000.000000
+L2.E3.SALDO_BAHAN,m=kertas bekas OCC,2027-02,3134184571.436077
+L2.E3.SALDO_BAHAN,m=pulp beli,2027-02,541968698.156682
+L2.E3.SALDO_BAHAN,m=pati dan bahan kimia,2027-02,289049972.350230
+L2.E3.SALDO_BAHAN,m=bahan bakar boiler,2027-02,453822420.356642
+L2.E3.SALDO_BAHAN,m=kertas roll untuk converting,2027-02,2305509667.636746
+L2.E3.SALDO_BAHAN,m=lem tinta dan kemasan,2027-02,253679317.050691
+L2.E3.ENERGI,p=kertas kemasan,2027-02,722697938.599105
+L2.E3.ENERGI,p=karton gelombang,2027-02,39502409.407929
+L2.E3.UPAH_VARIABEL,,2027-02,30825466.724888
+L2.E3.UPAH_PRODUK,p=kertas kemasan,2027-02,213281825.676070
+L2.E3.UPAH_PRODUK,p=karton gelombang,2027-02,152773305.048818
+L2.E3.POOL_LISTRIK_GERAK,,2027-02,29405360.265082
+L2.E3.POOL_PEML_MESIN_GERAK,,2027-02,70572864.636197
+L2.E3.OVH_GERAK,p=kertas kemasan,2027-02,88864897.813177
+L2.E3.OVH_GERAK,p=karton gelombang,2027-02,28756543.247151
+L2.E3.FAKTOR_SERAP,,2027-02,1.000000
+L2.E3.IDLE,,2027-02,0.000000
+L2.E3.OVH_PRODUK,p=kertas kemasan,2027-02,504629768.185467
+L2.E3.BIAYA_PROD,p=kertas kemasan,2027-02,6813366454.372306
+L2.E3.SALDO_WIP,p=kertas kemasan,2027-02,243334516.227582
+L2.E3.HPP_UNIT,p=kertas kemasan,2027-02,6539994.911310
+L2.E3.HPP,p=kertas kemasan,2027-02,5362795827.274200
+L2.E3.AFKIR,p=kertas kemasan,2027-02,4843815.585925
+L2.E3.SALDO_JADI,p=kertas kemasan,2027-02,3858596997.672900
+L2.E3.OVH_PRODUK,p=karton gelombang,2027-02,202000959.160661
+L2.E3.BIAYA_PROD,p=karton gelombang,2027-02,2832297662.516426
+L2.E3.SALDO_WIP,p=karton gelombang,2027-02,202306975.894030
+L2.E3.HPP_UNIT,p=karton gelombang,2027-02,10213750.719881
+L2.E3.HPP,p=karton gelombang,2027-02,2349162665.572649
+L2.E3.AFKIR,p=karton gelombang,2027-02,1591368.257323
+L2.E3.SALDO_JADI,p=karton gelombang,2027-02,995840695.188405
+L2.E3.PDPT_NETO,p=kertas kemasan|c=pabrik karton dan konverter,2027-02,5745465600.000000
+L2.E3.PDPT_NETO,p=kertas kemasan|c=pabrik pengguna kemasan,2027-02,1019098344.960000
+L2.E3.PDPT_NETO,p=karton gelombang|c=pabrik karton dan konverter,2027-02,0.000000
+L2.E3.PDPT_NETO,p=karton gelombang|c=pabrik pengguna kemasan,2027-02,2974041038.760000
+L3.PRD19.REND_STOCK,p=kertas kemasan,2027-02,0.828000
+L3.PRD19.JAM_MESIN_KERTAS,p=kertas kemasan,2027-02,0.411523
+L3.PRD19.BBM_TON,p=kertas kemasan,2027-02,0.434783
+L3.PRD19.RESEP_KERTAS,p=kertas kemasan,2027-02,0.000000
+L3.PRD19.REND_STOCK,p=karton gelombang,2027-02,1.000000
+L3.PRD19.JAM_MESIN_KERTAS,p=karton gelombang,2027-02,0.000000
+L3.PRD19.BBM_TON,p=karton gelombang,2027-02,0.000000
+L3.PRD19.RESEP_KERTAS,p=karton gelombang,2027-02,0.999600
+L3.PRD19.HARGA_DAFTAR,p=kertas kemasan|c=pabrik karton dan konverter,2027-02,8332800.000000
+L3.PRD19.HARGA_DAFTAR,p=kertas kemasan|c=pabrik pengguna kemasan,2027-02,8630400.000000
+L3.PRD19.HARGA_DAFTAR,p=karton gelombang|c=pabrik karton dan konverter,2027-02,0.000000
+L3.PRD19.HARGA_DAFTAR,p=karton gelombang|c=pabrik pengguna kemasan,2027-02,13140600.000000
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=pulping dan pembersihan stock,2027-03,1457.891363
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=mesin kertas,2027-03,1207.134048
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=rewinding dan potong,2027-03,1158.848686
+L2.E3.INPUT_STASIUN,p=kertas kemasan|s=converting karton gelombang,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=pulping dan pembersihan stock,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=mesin kertas,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=rewinding dan potong,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=karton gelombang|s=converting karton gelombang,2027-03,413.975018
+L2.E3.VOL_PROD,p=kertas kemasan,2027-03,1124.083226
+L2.E3.VOL_PROD,p=karton gelombang,2027-03,380.857016
+L2.E3.JAM_MESIN,s=pulping dan pembersihan stock,2027-03,291.578273
+L2.E3.JAM_MESIN,s=mesin kertas,2027-03,496.762983
+L2.E3.JAM_MESIN,s=rewinding dan potong,2027-03,162.238816
+L2.E3.JAM_MESIN,s=converting karton gelombang,2027-03,393.276267
+L2.E3.UTIL_PENENTU,,2027-03,1.074291
+L2.E3.SHIFT_AKTIF,s=pulping dan pembersihan stock,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=mesin kertas,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=rewinding dan potong,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=converting karton gelombang,2027-03,1.000000
+L2.E3.BIAYA_SHIFT,s=pulping dan pembersihan stock,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=mesin kertas,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=rewinding dan potong,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=converting karton gelombang,2027-03,39900000.000000
+L2.E3.JAM_MESIN_P,p=kertas kemasan,2027-03,950.580071
+L2.E3.JAM_MESIN_P,p=karton gelombang,2027-03,393.276267
+L2.E3.JAM_ORANG_P,p=kertas kemasan,2027-03,1446.531473
+L2.E3.JAM_ORANG_P,p=karton gelombang,2027-03,1324.720056
+L2.E3.VOL_IKUTAN,b=afal kertas dan trim,2027-03,43.875725
+L2.E3.KREDIT_IKUTAN,p=kertas kemasan,2027-03,51105227.070170
+L2.E3.KREDIT_IKUTAN,p=karton gelombang,2027-03,45640745.682854
+L2.E3.VOL_JUAL_IKUTAN,b=afal kertas dan trim,2027-03,45.392167
+L2.E3.PDPT_IKUTAN,b=afal kertas dan trim,2027-03,111210808.412974
+L2.E3.HPP_IKUTAN,b=afal kertas dan trim,2027-03,98378935.106826
+L2.E3.SALDO_IKUTAN,b=afal kertas dan trim,2027-03,30674946.358476
+L2.E3.PAKAI_M,m=kertas bekas OCC,2027-03,1414.154622
+L2.E3.PAKAI_M,m=pulp beli,2027-03,56.204161
+L2.E3.PAKAI_M,m=pati dan bahan kimia,2027-03,33.722497
+L2.E3.PAKAI_M,m=bahan bakar boiler,2027-03,488.731837
+L2.E3.PAKAI_M,m=kertas roll untuk converting,2027-03,413.809428
+L2.E3.PAKAI_M,m=lem tinta dan kemasan,2027-03,19.730614
+L2.E3.HARGA_BAHAN,m=kertas bekas OCC,2027-03,2959183.673469
+L2.E3.HARGA_BAHAN,m=pulp beli,2027-03,9000000.000000
+L2.E3.HARGA_BAHAN,m=pati dan bahan kimia,2027-03,8000000.000000
+L2.E3.HARGA_BAHAN,m=bahan bakar boiler,2027-03,1300000.000000
+L2.E3.HARGA_BAHAN,m=kertas roll untuk converting,2027-03,7800000.000000
+L2.E3.HARGA_BAHAN,m=lem tinta dan kemasan,2027-03,12000000.000000
+L2.E3.BELI_RP,m=kertas bekas OCC,2027-03,4975409047.583287
+L2.E3.BELI_RP,m=pulp beli,2027-03,453388867.920321
+L2.E3.BELI_RP,m=pati dan bahan kimia,2027-03,241807396.224171
+L2.E3.BELI_RP,m=bahan bakar boiler,2027-03,591433089.755108
+L2.E3.BELI_RP,m=kertas roll untuk converting,2027-03,3004599695.887888
+L2.E3.BELI_RP,m=lem tinta dan kemasan,2027-03,212217751.253159
+L2.E3.HARGA_RATA,m=kertas bekas OCC,2027-03,3013088.422347
+L2.E3.HARGA_RATA,m=pulp beli,2027-03,9000000.000000
+L2.E3.HARGA_RATA,m=pati dan bahan kimia,2027-03,8000000.000000
+L2.E3.HARGA_RATA,m=bahan bakar boiler,2027-03,1300000.000000
+L2.E3.HARGA_RATA,m=kertas roll untuk converting,2027-03,7800000.000000
+L2.E3.HARGA_RATA,m=lem tinta dan kemasan,2027-03,12000000.000000
+L2.E3.SALDO_BAHAN,m=kertas bekas OCC,2027-03,3848620700.551563
+L2.E3.SALDO_BAHAN,m=pulp beli,2027-03,489520114.464100
+L2.E3.SALDO_BAHAN,m=pati dan bahan kimia,2027-03,261077394.380853
+L2.E3.SALDO_BAHAN,m=bahan bakar boiler,2027-03,409904121.612451
+L2.E3.SALDO_BAHAN,m=kertas roll untuk converting,2027-03,2082395828.833190
+L2.E3.SALDO_BAHAN,m=lem tinta dan kemasan,2027-03,229129705.723205
+L2.E3.ENERGI,p=kertas kemasan,2027-03,784717721.750033
+L2.E3.ENERGI,p=karton gelombang,2027-03,54838154.418138
+L2.E3.UPAH_VARIABEL,,2027-03,39970324.925464
+L2.E3.UPAH_PRODUK,p=kertas kemasan,2027-03,216672933.568502
+L2.E3.UPAH_PRODUK,p=karton gelombang,2027-03,198427055.356962
+L2.E3.POOL_LISTRIK_GERAK,,2027-03,34102878.510670
+L2.E3.POOL_PEML_MESIN_GERAK,,2027-03,81846908.425607
+L2.E3.OVH_GERAK,p=kertas kemasan,2027-03,96491018.489245
+L2.E3.OVH_GERAK,p=karton gelombang,2027-03,39920495.553434
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.OVH_PRODUK,p=kertas kemasan,2027-03,483095731.081542
+L2.E3.BIAYA_PROD,p=kertas kemasan,2027-03,7159278886.942169
+L2.E3.SALDO_WIP,p=kertas kemasan,2027-03,230944480.223941
+L2.E3.HPP_UNIT,p=kertas kemasan,2027-03,6435081.887829
+L2.E3.HPP,p=kertas kemasan,2027-03,7593396627.638294
+L2.E3.AFKIR,p=kertas kemasan,2027-03,7593396.627638
+L2.E3.SALDO_JADI,p=kertas kemasan,2027-03,3429275896.352778
+L2.E3.OVH_PRODUK,p=karton gelombang,2027-03,243451247.121936
+L2.E3.BIAYA_PROD,p=karton gelombang,2027-03,3861600613.647562
+L2.E3.SALDO_WIP,p=karton gelombang,2027-03,249135523.461133
+L2.E3.HPP_UNIT,p=karton gelombang,2027-03,10056532.253248
+L2.E3.HPP,p=karton gelombang,2027-03,3922047578.766539
+L2.E3.AFKIR,p=karton gelombang,2027-03,2941535.684075
+L2.E3.SALDO_JADI,p=karton gelombang,2027-03,885623646.818251
+L2.E3.PDPT_NETO,p=kertas kemasan|c=pabrik karton dan konverter,2027-03,8207808000.000000
+L2.E3.PDPT_NETO,p=kertas kemasan|c=pabrik pengguna kemasan,2027-03,1528647517.440000
+L2.E3.PDPT_NETO,p=karton gelombang|c=pabrik karton dan konverter,2027-03,0.000000
+L2.E3.PDPT_NETO,p=karton gelombang|c=pabrik pengguna kemasan,2027-03,5042939152.680000
+L3.PRD19.REND_STOCK,p=kertas kemasan,2027-03,0.828000
+L3.PRD19.JAM_MESIN_KERTAS,p=kertas kemasan,2027-03,0.411523
+L3.PRD19.BBM_TON,p=kertas kemasan,2027-03,0.434783
+L3.PRD19.RESEP_KERTAS,p=kertas kemasan,2027-03,0.000000
+L3.PRD19.REND_STOCK,p=karton gelombang,2027-03,1.000000
+L3.PRD19.JAM_MESIN_KERTAS,p=karton gelombang,2027-03,0.000000
+L3.PRD19.BBM_TON,p=karton gelombang,2027-03,0.000000
+L3.PRD19.RESEP_KERTAS,p=karton gelombang,2027-03,0.999600
+L3.PRD19.HARGA_DAFTAR,p=kertas kemasan|c=pabrik karton dan konverter,2027-03,8332800.000000
+L3.PRD19.HARGA_DAFTAR,p=kertas kemasan|c=pabrik pengguna kemasan,2027-03,8630400.000000
+L3.PRD19.HARGA_DAFTAR,p=karton gelombang|c=pabrik karton dan konverter,2027-03,0.000000
+L3.PRD19.HARGA_DAFTAR,p=karton gelombang|c=pabrik pengguna kemasan,2027-03,13140600.000000

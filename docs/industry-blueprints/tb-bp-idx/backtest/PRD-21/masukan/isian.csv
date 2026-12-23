@@ -1,0 +1,411 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,8
+L1.1.INFLASI,,2027-01,0.003
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.003
+L1.1.NAIK_UPAH,,2027-01,0.065
+L2.E2.VOL_JUAL,p=garmen FOB atasan|c=pembeli merek FOB,2027-01,17000
+L2.E2.VOL_JUAL,p=garmen FOB atasan|c=pembeli merek FOB,2027-02,12325
+L2.E2.VOL_JUAL,p=garmen FOB atasan|c=pembeli merek FOB,2027-03,21675
+L2.E2.VOL_JUAL,p=garmen FOB atasan|c=ritel dan daring,2027-01,3000
+L2.E2.VOL_JUAL,p=garmen FOB atasan|c=ritel dan daring,2027-02,2175
+L2.E2.VOL_JUAL,p=garmen FOB atasan|c=ritel dan daring,2027-03,3825
+L2.E2.VOL_JUAL,p=garmen FOB bawahan|c=pembeli merek FOB,2027-01,10200
+L2.E2.VOL_JUAL,p=garmen FOB bawahan|c=pembeli merek FOB,2027-02,7480
+L2.E2.VOL_JUAL,p=garmen FOB bawahan|c=pembeli merek FOB,2027-03,13175
+L2.E2.VOL_JUAL,p=garmen FOB bawahan|c=ritel dan daring,2027-01,1800
+L2.E2.VOL_JUAL,p=garmen FOB bawahan|c=ritel dan daring,2027-02,1320
+L2.E2.VOL_JUAL,p=garmen FOB bawahan|c=ritel dan daring,2027-03,2325
+L2.E2.VOL_JUAL,p=garmen CMT|c=pembeli CMT,2027-01,15000
+L2.E2.VOL_JUAL,p=garmen CMT|c=pembeli CMT,2027-02,11000
+L2.E2.VOL_JUAL,p=garmen CMT|c=pembeli CMT,2027-03,18500
+L2.E2.VOL_JUAL,p=kain jadi|c=distributor kain,2027-01,48000
+L2.E2.VOL_JUAL,p=kain jadi|c=distributor kain,2027-02,41600
+L2.E2.VOL_JUAL,p=kain jadi|c=distributor kain,2027-03,52800
+L2.E2.VOL_JUAL,p=kain jadi|c=ritel dan daring,2027-01,12000
+L2.E2.VOL_JUAL,p=kain jadi|c=ritel dan daring,2027-02,10400
+L2.E2.VOL_JUAL,p=kain jadi|c=ritel dan daring,2027-03,13200
+L3.PRD21.HARGA_FOB_CMT,p=garmen FOB atasan|c=pembeli merek FOB,*,74000
+L3.PRD21.HARGA_FOB_CMT,p=garmen FOB atasan|c=ritel dan daring,*,98000
+L3.PRD21.HARGA_FOB_CMT,p=garmen FOB bawahan|c=pembeli merek FOB,*,108000
+L3.PRD21.HARGA_FOB_CMT,p=garmen FOB bawahan|c=ritel dan daring,*,139000
+L3.PRD21.HARGA_FOB_CMT,p=garmen CMT|c=pembeli CMT,*,25000
+L3.PRD21.HARGA_FOB_CMT,p=kain jadi|c=distributor kain,*,22500
+L3.PRD21.HARGA_FOB_CMT,p=kain jadi|c=ritel dan daring,*,27500
+L3.PRD21.DISKON_KANAL,c=pembeli merek FOB,*,0.02
+L3.PRD21.DISKON_KANAL,c=distributor kain,*,0.03
+L3.PRD21.DISKON_KANAL,c=ritel dan daring,*,0.12
+L3.PRD21.RETUR_KANAL,p=garmen FOB atasan|c=pembeli merek FOB,*,0.005
+L3.PRD21.RETUR_KANAL,p=garmen FOB atasan|c=ritel dan daring,*,0.03
+L3.PRD21.RETUR_KANAL,p=garmen FOB bawahan|c=pembeli merek FOB,*,0.005
+L3.PRD21.RETUR_KANAL,p=garmen FOB bawahan|c=ritel dan daring,*,0.035
+L3.PRD21.RETUR_KANAL,p=garmen CMT|c=pembeli CMT,*,0.002
+L3.PRD21.RETUR_KANAL,p=kain jadi|c=distributor kain,*,0.01
+L3.PRD21.RETUR_KANAL,p=kain jadi|c=ritel dan daring,*,0.02
+L3.PRD21.JATAH_KAIN,p=garmen CMT,*,1.3
+L3.PRD21.KONSUMSI_CMT,p=garmen CMT,*,1.33
+L3.PRD21.HARGA_KAIN_PEMBELI,p=garmen CMT,*,30000
+L3.PRD21.AFAL_JUAL_PCT,p=garmen FOB atasan,*,0.5
+L3.PRD21.AFAL_JUAL_PCT,p=garmen FOB bawahan,*,0.5
+L3.PRD21.AFAL_JUAL_PCT,p=kain jadi,*,0.6
+L3.PRD21.NRV_AFAL,p=garmen FOB atasan,*,15000
+L3.PRD21.NRV_AFAL,p=garmen FOB bawahan,*,22000
+L3.PRD21.NRV_AFAL,p=kain jadi,*,6000
+L3.PRD21.GRUP_STASIUN,s=potong,*,LAIN
+L3.PRD21.BASIS_UPAH_L3,s=potong,*,JAM
+L3.PRD21.LINI_L3,s=potong,*,2
+L3.PRD21.SHIFT_L3,s=potong,*,1
+L3.PRD21.JAM_SHIFT_L3,s=potong,*,7.5
+L3.PRD21.KAP_JAM_L3,s=potong,*,250
+L3.PRD21.HENTI_LAIN_PCT,s=potong,*,0.05
+L3.PRD21.ORANG_LINI,s=potong,*,6
+L3.PRD21.SETUP_JAM,s=potong,*,0.5
+L3.PRD21.SETUP_KALI,s=potong,*,40
+L3.PRD21.GRUP_STASIUN,s=jahit,*,JAHIT
+L3.PRD21.BASIS_UPAH_L3,s=jahit,*,BULANAN
+L3.PRD21.LINI_L3,s=jahit,*,6
+L3.PRD21.SHIFT_L3,s=jahit,*,1
+L3.PRD21.JAM_SHIFT_L3,s=jahit,*,7.5
+L3.PRD21.KAP_JAM_L3,s=jahit,*,50
+L3.PRD21.HENTI_LAIN_PCT,s=jahit,*,0.05
+L3.PRD21.ORANG_LINI,s=jahit,*,20
+L3.PRD21.SETUP_JAM,s=jahit,*,2
+L3.PRD21.SETUP_KALI,s=jahit,*,30
+L3.PRD21.GRUP_STASIUN,s=washing dan finishing,*,LAIN
+L3.PRD21.BASIS_UPAH_L3,s=washing dan finishing,*,BULANAN
+L3.PRD21.LINI_L3,s=washing dan finishing,*,2
+L3.PRD21.SHIFT_L3,s=washing dan finishing,*,2
+L3.PRD21.JAM_SHIFT_L3,s=washing dan finishing,*,7
+L3.PRD21.KAP_JAM_L3,s=washing dan finishing,*,60
+L3.PRD21.HENTI_LAIN_PCT,s=washing dan finishing,*,0.06
+L3.PRD21.ORANG_LINI,s=washing dan finishing,*,4
+L3.PRD21.SETUP_JAM,s=washing dan finishing,*,1
+L3.PRD21.SETUP_KALI,s=washing dan finishing,*,20
+L3.PRD21.GRUP_STASIUN,s=tenun atau rajut,*,LAIN
+L3.PRD21.BASIS_UPAH_L3,s=tenun atau rajut,*,BULANAN
+L3.PRD21.LINI_L3,s=tenun atau rajut,*,14
+L3.PRD21.SHIFT_L3,s=tenun atau rajut,*,3
+L3.PRD21.JAM_SHIFT_L3,s=tenun atau rajut,*,7
+L3.PRD21.KAP_JAM_L3,s=tenun atau rajut,*,12
+L3.PRD21.HENTI_LAIN_PCT,s=tenun atau rajut,*,0.08
+L3.PRD21.ORANG_LINI,s=tenun atau rajut,*,0.5
+L3.PRD21.SETUP_JAM,s=tenun atau rajut,*,3
+L3.PRD21.SETUP_KALI,s=tenun atau rajut,*,10
+L3.PRD21.GRUP_STASIUN,s=celup kain,*,LAIN
+L3.PRD21.BASIS_UPAH_L3,s=celup kain,*,BULANAN
+L3.PRD21.LINI_L3,s=celup kain,*,2
+L3.PRD21.SHIFT_L3,s=celup kain,*,3
+L3.PRD21.JAM_SHIFT_L3,s=celup kain,*,7
+L3.PRD21.KAP_JAM_L3,s=celup kain,*,100
+L3.PRD21.HENTI_LAIN_PCT,s=celup kain,*,0.06
+L3.PRD21.ORANG_LINI,s=celup kain,*,3
+L3.PRD21.SETUP_JAM,s=celup kain,*,1.5
+L3.PRD21.SETUP_KALI,s=celup kain,*,40
+L3.PRD21.GRUP_STASIUN,s=uji dan kemas,*,LAIN
+L3.PRD21.BASIS_UPAH_L3,s=uji dan kemas,*,BORONG
+L3.PRD21.LINI_L3,s=uji dan kemas,*,2
+L3.PRD21.SHIFT_L3,s=uji dan kemas,*,1
+L3.PRD21.JAM_SHIFT_L3,s=uji dan kemas,*,7.5
+L3.PRD21.KAP_JAM_L3,s=uji dan kemas,*,600
+L3.PRD21.HENTI_LAIN_PCT,s=uji dan kemas,*,0.03
+L3.PRD21.ORANG_LINI,s=uji dan kemas,*,8
+L2.E2.SHIFT_CADANGAN,s=jahit,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=jahit,*,180000000
+L2.E2.HC_HARIAN,,*,30
+L3.PRD21.UTIL_NORMAL,,*,0.85
+L3.PRD21.SAM_JAM,p=garmen FOB atasan,*,0.22
+L3.PRD21.SAM_JAM,p=garmen FOB bawahan,*,0.3
+L3.PRD21.SAM_JAM,p=garmen CMT,*,0.18
+L3.PRD21.EFISIENSI_LINI,p=garmen FOB atasan,*,0.62
+L3.PRD21.EFISIENSI_LINI,p=garmen FOB bawahan,*,0.58
+L3.PRD21.EFISIENSI_LINI,p=garmen CMT,*,0.65
+L3.PRD21.EFISIENSI_TARGET,p=garmen FOB atasan,*,0.68
+L3.PRD21.EFISIENSI_TARGET,p=garmen FOB bawahan,*,0.64
+L3.PRD21.EFISIENSI_TARGET,p=garmen CMT,*,0.7
+L3.PRD21.JAM_ORANG_LAIN,p=garmen FOB atasan|s=potong,*,0.03
+L3.PRD21.JAM_ORANG_LAIN,p=garmen FOB bawahan|s=potong,*,0.035
+L3.PRD21.JAM_ORANG_LAIN,p=garmen FOB atasan|s=washing dan finishing,*,0.03
+L3.PRD21.JAM_ORANG_LAIN,p=garmen FOB bawahan|s=washing dan finishing,*,0.05
+L3.PRD21.JAM_ORANG_LAIN,p=garmen CMT|s=washing dan finishing,*,0.025
+L3.PRD21.JAM_ORANG_LAIN,p=kain jadi|s=tenun atau rajut,*,0.04
+L3.PRD21.JAM_ORANG_LAIN,p=kain jadi|s=celup kain,*,0.02
+L3.PRD21.JAM_ORANG_LAIN,p=garmen FOB atasan|s=uji dan kemas,*,0.02
+L3.PRD21.JAM_ORANG_LAIN,p=garmen FOB bawahan|s=uji dan kemas,*,0.02
+L3.PRD21.JAM_ORANG_LAIN,p=garmen CMT|s=uji dan kemas,*,0.018
+L3.PRD21.JAM_ORANG_LAIN,p=kain jadi|s=uji dan kemas,*,0.005
+L3.PRD21.JAM_MESIN_STD,p=garmen FOB atasan|s=potong,*,0.004
+L3.PRD21.JAM_MESIN_STD,p=garmen FOB bawahan|s=potong,*,0.0045
+L3.PRD21.JAM_MESIN_STD,p=garmen FOB atasan|s=washing dan finishing,*,0.006
+L3.PRD21.JAM_MESIN_STD,p=garmen FOB bawahan|s=washing dan finishing,*,0.02
+L3.PRD21.JAM_MESIN_STD,p=garmen CMT|s=washing dan finishing,*,0.005
+L3.PRD21.JAM_MESIN_STD,p=kain jadi|s=tenun atau rajut,*,0.083333333333
+L3.PRD21.JAM_MESIN_STD,p=kain jadi|s=celup kain,*,0.01
+L3.PRD21.JAM_MESIN_STD,p=garmen FOB atasan|s=uji dan kemas,*,0.002
+L3.PRD21.JAM_MESIN_STD,p=garmen FOB bawahan|s=uji dan kemas,*,0.002
+L3.PRD21.JAM_MESIN_STD,p=garmen CMT|s=uji dan kemas,*,0.002
+L3.PRD21.JAM_MESIN_STD,p=kain jadi|s=uji dan kemas,*,0.001
+L3.PRD21.JAM_MESIN_STD,p=garmen FOB atasan|s=jahit,*,0.017741935484
+L3.PRD21.JAM_MESIN_STD,p=garmen FOB bawahan|s=jahit,*,0.025862068966
+L3.PRD21.JAM_MESIN_STD,p=garmen CMT|s=jahit,*,0.013846153846
+L3.PRD21.REJECT_STASIUN,p=garmen FOB atasan|s=potong,*,0.005
+L3.PRD21.REJECT_STASIUN,p=garmen FOB atasan|s=jahit,*,0.02
+L3.PRD21.REJECT_STASIUN,p=garmen FOB atasan|s=washing dan finishing,*,0.005
+L3.PRD21.REJECT_STASIUN,p=garmen FOB atasan|s=uji dan kemas,*,0.005
+L3.PRD21.REJECT_STASIUN,p=garmen FOB bawahan|s=potong,*,0.005
+L3.PRD21.REJECT_STASIUN,p=garmen FOB bawahan|s=jahit,*,0.025
+L3.PRD21.REJECT_STASIUN,p=garmen FOB bawahan|s=washing dan finishing,*,0.015
+L3.PRD21.REJECT_STASIUN,p=garmen FOB bawahan|s=uji dan kemas,*,0.005
+L3.PRD21.REJECT_STASIUN,p=garmen CMT|s=jahit,*,0.02
+L3.PRD21.REJECT_STASIUN,p=garmen CMT|s=uji dan kemas,*,0.005
+L3.PRD21.REJECT_STASIUN,p=kain jadi|s=tenun atau rajut,*,0.02
+L3.PRD21.REJECT_STASIUN,p=kain jadi|s=celup kain,*,0.03
+L3.PRD21.REJECT_STASIUN,p=kain jadi|s=uji dan kemas,*,0.005
+L3.PRD21.REWORK_L3,p=garmen FOB atasan,*,0.3
+L3.PRD21.REWORK_L3,p=garmen FOB bawahan,*,0.3
+L3.PRD21.REWORK_L3,p=garmen CMT,*,0.3
+L3.PRD21.REWORK_L3,p=kain jadi,*,0.1
+L3.PRD21.TARIF_BORONG_L3,s=uji dan kemas,*,220
+L2.E2.TIDAK_LEWAT,p=garmen FOB atasan|s=tenun atau rajut,*,YA
+L2.E2.TIDAK_LEWAT,p=garmen FOB atasan|s=celup kain,*,YA
+L2.E2.TIDAK_LEWAT,p=garmen FOB bawahan|s=tenun atau rajut,*,YA
+L2.E2.TIDAK_LEWAT,p=garmen FOB bawahan|s=celup kain,*,YA
+L2.E2.TIDAK_LEWAT,p=garmen CMT|s=potong,*,YA
+L2.E2.TIDAK_LEWAT,p=garmen CMT|s=tenun atau rajut,*,YA
+L2.E2.TIDAK_LEWAT,p=garmen CMT|s=celup kain,*,YA
+L2.E2.TIDAK_LEWAT,p=kain jadi|s=potong,*,YA
+L2.E2.TIDAK_LEWAT,p=kain jadi|s=jahit,*,YA
+L2.E2.TIDAK_LEWAT,p=kain jadi|s=washing dan finishing,*,YA
+L1.9.TARIF_JAM_HARIAN,,*,23000
+L3.PRD21.METER_PCS_STD,p=garmen FOB atasan,*,1.05
+L3.PRD21.METER_PCS_STD,p=garmen FOB bawahan,*,1.2
+L3.PRD21.MARKER_EFF,p=garmen FOB atasan,*,0.84
+L3.PRD21.MARKER_EFF,p=garmen FOB bawahan,*,0.86
+L3.PRD21.AKSESORI_PCS,p=garmen FOB atasan,*,6
+L3.PRD21.AKSESORI_PCS,p=garmen FOB bawahan,*,9
+L3.PRD21.PCS_PER_KARTON,p=garmen FOB atasan,*,60
+L3.PRD21.PCS_PER_KARTON,p=garmen FOB bawahan,*,40
+L3.PRD21.PCS_PER_KARTON,p=garmen CMT,*,50
+L3.PRD21.PCS_PER_KARTON,p=kain jadi,*,80
+L3.PRD21.KIMIA_UNIT,p=garmen FOB atasan,*,0.005
+L3.PRD21.KIMIA_UNIT,p=garmen FOB bawahan,*,0.06
+L3.PRD21.KIMIA_UNIT,p=garmen CMT,*,0.004
+L3.PRD21.KIMIA_UNIT,p=kain jadi,*,0.035
+L3.PRD21.ULANG_CELUP_PCT,p=garmen FOB bawahan,*,0.03
+L3.PRD21.ULANG_CELUP_PCT,p=kain jadi,*,0.06
+L3.PRD21.BENANG_METER,p=kain jadi,*,0.16
+L3.PRD21.SELISIH_PAKAI_STD,m=kain utama,*,0.015
+L3.PRD21.SELISIH_PAKAI_STD,m=benang,*,0.01
+L3.PRD21.SELISIH_PAKAI_STD,m=aksesori,*,0.02
+L3.PRD21.SELISIH_PAKAI_STD,m=zat warna dan kimia,*,0.03
+L3.PRD21.SELISIH_PAKAI_STD,m=karton dan kemasan,*,0.01
+L2.E2.BASIS_PAKAI,m=kain utama,*,MASUK
+L2.E2.BASIS_PAKAI,m=benang,*,MASUK
+L2.E2.BASIS_PAKAI,m=aksesori,*,BAGUS
+L2.E2.BASIS_PAKAI,m=zat warna dan kimia,*,PROSES
+L2.E2.BASIS_PAKAI,m=karton dan kemasan,*,BAGUS
+L2.E2.STASIUN_PROSES,s=washing dan finishing,*,YA
+L2.E2.STASIUN_PROSES,s=celup kain,*,YA
+L3.PRD21.HARGA_PO,m=kain utama,2027-01,26000
+L3.PRD21.HARGA_PO,m=kain utama,2027-02,26500
+L3.PRD21.HARGA_PO,m=kain utama,2027-03,26500
+L3.PRD21.ONGKOS_ANGKUT,m=kain utama,*,300
+L3.PRD21.POTONGAN_LOT,m=kain utama,*,0.01
+L3.PRD21.SUSUT_TERIMA,m=kain utama,*,0.005
+L3.PRD21.HARI_STOK,m=kain utama,*,20
+L3.PRD21.HARGA_PO,m=benang,2027-01,48000
+L3.PRD21.HARGA_PO,m=benang,2027-02,46500
+L3.PRD21.HARGA_PO,m=benang,2027-03,47000
+L3.PRD21.ONGKOS_ANGKUT,m=benang,*,400
+L3.PRD21.POTONGAN_LOT,m=benang,*,0.005
+L3.PRD21.SUSUT_TERIMA,m=benang,*,0.003
+L3.PRD21.HARI_STOK,m=benang,*,25
+L3.PRD21.HARGA_PO,m=aksesori,*,450
+L3.PRD21.ONGKOS_ANGKUT,m=aksesori,*,10
+L3.PRD21.POTONGAN_LOT,m=aksesori,*,0.02
+L3.PRD21.SUSUT_TERIMA,m=aksesori,*,0.01
+L3.PRD21.HARI_STOK,m=aksesori,*,30
+L3.PRD21.HARGA_PO,m=zat warna dan kimia,*,38000
+L3.PRD21.ONGKOS_ANGKUT,m=zat warna dan kimia,*,500
+L3.PRD21.SUSUT_TERIMA,m=zat warna dan kimia,*,0.01
+L3.PRD21.HARI_STOK,m=zat warna dan kimia,*,30
+L3.PRD21.HARGA_PO,m=karton dan kemasan,*,9500
+L3.PRD21.ONGKOS_ANGKUT,m=karton dan kemasan,*,300
+L3.PRD21.HARI_STOK,m=karton dan kemasan,*,20
+L3.PRD21.ENERGI_STD,p=garmen FOB atasan|s=potong|j=listrik,*,0.05
+L3.PRD21.ENERGI_STD,p=garmen FOB bawahan|s=potong|j=listrik,*,0.05
+L3.PRD21.ENERGI_STD,p=garmen FOB atasan|s=jahit|j=listrik,*,0.25
+L3.PRD21.ENERGI_STD,p=garmen FOB bawahan|s=jahit|j=listrik,*,0.35
+L3.PRD21.ENERGI_STD,p=garmen CMT|s=jahit|j=listrik,*,0.2
+L3.PRD21.ENERGI_STD,p=garmen FOB atasan|s=washing dan finishing|j=listrik,*,0.15
+L3.PRD21.ENERGI_STD,p=garmen FOB bawahan|s=washing dan finishing|j=listrik,*,0.4
+L3.PRD21.ENERGI_STD,p=garmen CMT|s=washing dan finishing|j=listrik,*,0.12
+L3.PRD21.ENERGI_STD,p=garmen FOB atasan|s=washing dan finishing|j=uap,*,1
+L3.PRD21.ENERGI_STD,p=garmen FOB bawahan|s=washing dan finishing|j=uap,*,3
+L3.PRD21.ENERGI_STD,p=garmen CMT|s=washing dan finishing|j=uap,*,0.8
+L3.PRD21.ENERGI_STD,p=garmen FOB bawahan|s=washing dan finishing|j=gas,*,0.03
+L3.PRD21.ENERGI_STD,p=kain jadi|s=tenun atau rajut|j=listrik,*,0.6
+L3.PRD21.ENERGI_STD,p=kain jadi|s=celup kain|j=listrik,*,0.25
+L3.PRD21.ENERGI_STD,p=kain jadi|s=celup kain|j=uap,*,4
+L3.PRD21.ENERGI_STD,p=kain jadi|s=celup kain|j=gas,*,0.05
+L3.PRD21.ENERGI_STD,p=garmen FOB atasan|s=uji dan kemas|j=listrik,*,0.02
+L3.PRD21.ENERGI_STD,p=garmen FOB bawahan|s=uji dan kemas|j=listrik,*,0.02
+L3.PRD21.ENERGI_STD,p=garmen CMT|s=uji dan kemas|j=listrik,*,0.02
+L3.PRD21.ENERGI_STD,p=kain jadi|s=uji dan kemas|j=listrik,*,0.01
+L3.PRD21.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD21.HARGA_ENERGI_L3,j=gas,*,7500
+L3.PRD21.HARGA_ENERGI_L3,j=uap,*,450
+L3.PRD21.HARI_FG,p=garmen FOB atasan,*,10
+L3.PRD21.HARI_FG,p=garmen FOB bawahan,*,12
+L3.PRD21.HARI_FG,p=garmen CMT,*,3
+L3.PRD21.HARI_FG,p=kain jadi,*,15
+L3.PRD21.HARI_BDP,p=garmen FOB atasan,*,4
+L3.PRD21.HARI_BDP,p=garmen FOB bawahan,*,5
+L3.PRD21.HARI_BDP,p=garmen CMT,*,3
+L3.PRD21.HARI_BDP,p=kain jadi,*,3
+L2.E2.LUAS_PRODUK,p=garmen FOB atasan,*,800
+L2.E2.LUAS_PRODUK,p=garmen FOB bawahan,*,900
+L2.E2.LUAS_PRODUK,p=garmen CMT,*,500
+L2.E2.LUAS_PRODUK,p=kain jadi,*,2500
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,60000000
+L2.E2.POOL_AIR_DASAR,,*,15000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,35000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,10000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,12000000
+L2.E2.POOL_MUTU_DASAR,,*,18000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,8000000
+L2.E2.POOL_LISTRIK_TARIF,,*,8000
+L2.E2.POOL_AIR_TARIF,,*,1500
+L2.E2.POOL_PEML_MESIN_TARIF,,*,3000
+L3.PRD21.POOL_VAR_L3,g=listrik pabrik,*,0.5
+L3.PRD21.POOL_VAR_L3,g=air dan utilitas,*,0.4
+L3.PRD21.POOL_VAR_L3,g=pemeliharaan mesin,*,0.3
+L1.9.HC_DASAR,k=LANGSUNG,*,180
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.08
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,25
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,12
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,8
+L1.9.GAJI_POKOK,k=JUAL,*,5500000
+L1.9.TUNJANGAN,k=JUAL,*,1200000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,10
+L1.9.GAJI_POKOK,k=UMUM,*,8500000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,9000000
+L1.9.BAYAR_PESANGON,,2027-02,12000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,12000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,20000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,3000000
+L1.8.KIRIM_UNIT,c=pembeli merek FOB,*,600
+L1.8.KIRIM_UNIT,c=pembeli CMT,*,300
+L1.8.KIRIM_UNIT,c=distributor kain,*,250
+L1.8.KIRIM_UNIT,c=ritel dan daring,*,2500
+L1.8.KOMISI_PCT,c=distributor kain,*,0.01
+L1.8.PROMOSI_DASAR,,*,25000000
+L1.8.LISTING,c=ritel dan daring,*,10000000
+L1.14.DSO,c=pembeli merek FOB,*,45
+L1.14.CKPN_PCT,c=pembeli merek FOB,*,0.01
+L1.13.PORSI_KENA_PPN,c=pembeli merek FOB,*,1
+L1.14.DSO,c=pembeli CMT,*,30
+L1.14.CKPN_PCT,c=pembeli CMT,*,0.01
+L1.13.PORSI_KENA_PPN,c=pembeli CMT,*,1
+L1.14.DSO,c=distributor kain,*,45
+L1.14.CKPN_PCT,c=distributor kain,*,0.015
+L1.13.PORSI_KENA_PPN,c=distributor kain,*,1
+L1.14.DSO,c=ritel dan daring,*,30
+L1.14.CKPN_PCT,c=ritel dan daring,*,0.02
+L1.13.PORSI_KENA_PPN,c=ritel dan daring,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,20000000
+L1.15.PDPT_BUNGA,,2027-01,500000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,20000000
+L1.15.PDPT_BUNGA,,2027-02,500000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,20000000
+L1.15.PDPT_BUNGA,,2027-03,500000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,400000000
+L1.11.TUJUAN,a=mesin jahit dan potong,*,PABRIK
+L1.11.UMUR,a=mesin jahit dan potong,*,96
+L1.11.TGL,a=mesin jahit dan potong,*,2023-01
+L1.11.HARGA_AWAL,a=mesin jahit dan potong,*,3000000000
+L1.11.AKUM_AWAL,a=mesin jahit dan potong,*,1500000000
+L1.11.TUJUAN,a=mesin rajut dan celup,*,PABRIK
+L1.11.UMUR,a=mesin rajut dan celup,*,120
+L1.11.TGL,a=mesin rajut dan celup,*,2021-01
+L1.11.HARGA_AWAL,a=mesin rajut dan celup,*,4800000000
+L1.11.AKUM_AWAL,a=mesin rajut dan celup,*,2880000000
+L1.11.TUJUAN,a=mesin stenter baru,*,PABRIK
+L1.11.UMUR,a=mesin stenter baru,*,96
+L1.11.NILAI_SISA,a=mesin stenter baru,*,50000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,72000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,360000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,144000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,48000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,24000000
+L1.11.CAPEX,a=mesin stenter baru,2027-01,500000000
+L1.11.CAPEX,a=mesin stenter baru,2027-02,300000000
+L1.11.BULAN_SIAP,a=mesin stenter baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,230000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi,*,2027-02
+L1.12.MASA_SEWA,l=gudang barang jadi,*,24
+L1.12.DISKONTO,l=gudang barang jadi,*,0.12
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-02,18000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-03,18000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.14
+L1.12.CAIR,f=kredit investasi,2027-01,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,40000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,40000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,40000000
+L1.12.PLAFON,f=rekening koran,*,2000000000
+L1.12.KAS_MIN,,*,500000000

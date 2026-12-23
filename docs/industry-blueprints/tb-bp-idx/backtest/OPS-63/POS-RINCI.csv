@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.OPS63.HARGA_EFEKTIF_HW,-,Rp/unit,"Harga pengakuan perangkat keras: bruto bila prinsipal, komisi bila agen"
+L3.OPS63.HARGA_EFEKTIF_LIS,-,Rp/unit,"Harga pengakuan lisensi: bruto bila prinsipal, komisi bila agen"
+L3.OPS63.FSLI_5,-,Rp,Beban pokok – subkontraktor (peta)
+L3.OPS63.FSLI_10,-,Rp,Aset kontrak (tagihan belum ditagih) (peta)
+L3.OPS63.FSLI_11,-,Rp,Liabilitas kontrak – penagihan di muka (peta)
+L2.E8.VOL_KERJA_P,p,unit,Unit dikerjakan per lini jasa
+L2.E8.PDPT_NETO,"p,c",Rp,Pendapatan bersih jasa
+L2.E8.IF_PDPT_INTERNAL,-,Rp,Ekspor: penjualan ke engine lain dalam paket
+L2.E8.ASET_BELUM_TAGIH,c,Rp,Aset kontrak – pekerjaan belum ditagih
+L2.E8.DIAKUI_DARI_MUKA,c,Rp,Pendapatan diakui dari uang muka
+L2.E8.TAGIHAN,c,Rp,Dasar tagihan ke pelanggan
+L2.E8.IF_DASAR_PPN,c,Rp,"Ekspor: dasar PPN keluaran per kanal, termasuk uang muka diterima"
+L2.E8.JAM_TERSEDIA,r,jam,Jam tersedia reguler
+L2.E8.JAM_DIBUTUHKAN,r,jam,Jam dibutuhkan
+L2.E8.TERSERAP_PCT,-,%,Porsi kapasitas orang terserap
+L2.E8.JAM_ORANG_P,p,jam,Jam orang per lini jasa
+L2.E8.PAKAI,"p,m",satuan,Pemakaian rencana
+L2.E8.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E8.SALDO_BAHAN,m,Rp,Saldo persediaan bahan habis pakai
+L2.E8.BIAYA_DINAS,p,Rp,Biaya perjalanan dinas
+L2.E8.AMORT_PENGEMBANGAN,-,Rp,Amortisasi aset pengembangan
+L2.E8.UPAH_VARIABEL,-,Rp,Upah harian dan pengganti
+L2.E8.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E8.OVH_PRODUK,p,Rp,Overhead per lini jasa
+L2.E8.UPAH_PRODUK,p,Rp,Upah langsung per lini jasa
+L2.E8.BENCH,-,Rp,Beban tenaga menganggur
+L2.E8.HPP,p,Rp,Beban pokok jasa per lini jasa
+L2.E7.NILAI_EFEKTIF,r,Rp,Nilai kontrak efektif
+L2.E7.EV_BULAN,r,Rp,Nilai terpasang bulan ini menurut RAP
+L2.E7.PROGRES_KUM,r,%,Progres fisik kumulatif
+L2.E7.EAC,r,Rp,Estimasi biaya sampai selesai (EAC)
+L2.E7.POC_KUM,r,%,Persentase penyelesaian kumulatif
+L2.E7.PDPT_POC,r,Rp,Pendapatan bulan ini menurut progres
+L2.E7.TAGIH_PIUTANG,r,Rp,Dasar piutang usaha: termin neto dan retensi yang ditagih
+L2.E7.BELI_RP,m,Rp,Nilai material diterima
+L2.E7.BIAYA_SUBKON_SEWA,r,Rp,Biaya subkon dan sewa alat per proyek
+L2.E7.UPAH_PROYEK,r,Rp,Upah langsung per proyek
+L2.E7.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E7.OVH_PROYEK,r,Rp,Overhead lapangan per proyek
+L2.E7.BIAYA_KONTRAK,r,Rp,Biaya kontrak per proyek

@@ -1,0 +1,118 @@
+id,indeks,nilai
+L1.15.KAS,,7000000000
+L1.14.PIUTANG,c=pelanggan pemerintah,6500000000
+L1.14.CKPN_SALDO,c=pelanggan pemerintah,32500000
+L1.14.UM_PELANGGAN,c=pelanggan pemerintah,0
+L1.14.PIUTANG,c=pelanggan komersial dan ekspor,4200000000
+L1.14.CKPN_SALDO,c=pelanggan komersial dan ekspor,42000000
+L1.14.UM_PELANGGAN,c=pelanggan komersial dan ekspor,0
+L2.E7.KURVA_S_KUM,r=kontrak produksi serial|i=rekayasa kontrak,0.85
+L2.E7.KURVA_S_KUM,r=kontrak produksi serial|i=produksi dan integrasi,0.35
+L2.E7.KURVA_S_KUM,r=kontrak produksi serial|i=uji penerimaan,0.3
+L2.E7.VO_SAH_KUM,r=kontrak produksi serial,0
+L2.E7.BUKU_PESANAN,r=kontrak produksi serial,32656431536
+L2.E7.EV_KUM,r=kontrak produksi serial,11564850000
+L2.E7.BIAYA_KUM,r=kontrak produksi serial,14028097207
+L2.E7.PDPT_KUM,r=kontrak produksi serial,19343568464
+L2.E7.TERMIN_KUM,r=kontrak produksi serial,18720000000
+L2.E7.UM_SALDO,r=kontrak produksi serial,3328000000
+L2.E7.RETENSI_SALDO,r=kontrak produksi serial,0
+L2.E7.NETO_KONTRAK,r=kontrak produksi serial,623568464
+L2.E7.ASET_KONTRAK,r=kontrak produksi serial,623568464
+L2.E7.LIAB_KONTRAK,r=kontrak produksi serial,0
+L2.E7.PROVISI_PEML,r=kontrak produksi serial,300000000
+L2.E7.RUGI_KONTRAK_SALDO,r=kontrak produksi serial,0
+L2.E7.KURVA_S_KUM,r=kontrak sistem pertahanan|i=rekayasa kontrak,0.7
+L2.E7.KURVA_S_KUM,r=kontrak sistem pertahanan|i=produksi dan integrasi,0.45
+L2.E7.KURVA_S_KUM,r=kontrak sistem pertahanan|i=uji penerimaan,0.25
+L2.E7.VO_SAH_KUM,r=kontrak sistem pertahanan,0
+L2.E7.BUKU_PESANAN,r=kontrak sistem pertahanan,14505317908
+L2.E7.EV_KUM,r=kontrak sistem pertahanan,8422000000
+L2.E7.BIAYA_KUM,r=kontrak sistem pertahanan,10856968962
+L2.E7.PDPT_KUM,r=kontrak sistem pertahanan,14594682092
+L2.E7.TERMIN_KUM,r=kontrak sistem pertahanan,14550000000
+L2.E7.UM_SALDO,r=kontrak sistem pertahanan,2182500000
+L2.E7.RETENSI_SALDO,r=kontrak sistem pertahanan,727500000
+L2.E7.NETO_KONTRAK,r=kontrak sistem pertahanan,44682092
+L2.E7.ASET_KONTRAK,r=kontrak sistem pertahanan,44682092
+L2.E7.LIAB_KONTRAK,r=kontrak sistem pertahanan,0
+L2.E7.PROVISI_PEML,r=kontrak sistem pertahanan,250000000
+L2.E7.RUGI_KONTRAK_SALDO,r=kontrak sistem pertahanan,0
+L2.E7.VO_SAH_KUM,r=kontrak purna jual dan perawatan,0
+L2.E7.BUKU_PESANAN,r=kontrak purna jual dan perawatan,0
+L2.E7.EV_KUM,r=kontrak purna jual dan perawatan,0
+L2.E7.BIAYA_KUM,r=kontrak purna jual dan perawatan,0
+L2.E7.PDPT_KUM,r=kontrak purna jual dan perawatan,0
+L2.E7.TERMIN_KUM,r=kontrak purna jual dan perawatan,0
+L2.E7.UM_SALDO,r=kontrak purna jual dan perawatan,0
+L2.E7.RETENSI_SALDO,r=kontrak purna jual dan perawatan,0
+L2.E7.NETO_KONTRAK,r=kontrak purna jual dan perawatan,0
+L2.E7.ASET_KONTRAK,r=kontrak purna jual dan perawatan,0
+L2.E7.LIAB_KONTRAK,r=kontrak purna jual dan perawatan,0
+L2.E7.PROVISI_PEML,r=kontrak purna jual dan perawatan,0
+L2.E7.RUGI_KONTRAK_SALDO,r=kontrak purna jual dan perawatan,0
+L2.E7.STOK_UNIT,m=bahan baku dan komponen long-lead,8
+L2.E7.SALDO_MATERIAL,m=bahan baku dan komponen long-lead,2544000000
+L2.E7.CAD_USANG_BAHAN,m=bahan baku dan komponen long-lead,0
+L2.E7.STOK_UNIT,m=elektronik dan avionik,12
+L2.E7.SALDO_MATERIAL,m=elektronik dan avionik,2256000000
+L2.E7.CAD_USANG_BAHAN,m=elektronik dan avionik,0
+L2.E7.STOK_UNIT,m=suku cadang dan komponen purna jual,100
+L2.E7.SALDO_MATERIAL,m=suku cadang dan komponen purna jual,900000000
+L2.E7.CAD_USANG_BAHAN,m=suku cadang dan komponen purna jual,27000000
+L2.E7.SALDO_PENGEMBANGAN,,0
+L1.11.HARGA,a=mesin perkakas lima sumbu,14400000000
+L1.11.AKUM,a=mesin perkakas lima sumbu,8640000000
+L1.11.ADP,a=mesin perkakas lima sumbu,0
+L1.11.HARGA,a=oven komposit,6000000000
+L1.11.AKUM,a=oven komposit,2400000000
+L1.11.ADP,a=oven komposit,0
+L1.11.HARGA,a=sel uji getaran baru,0
+L1.11.AKUM,a=sel uji getaran baru,0
+L1.11.ADP,a=sel uji getaran baru,0
+L1.11.HARGA,a=kendaraan operasional pabrik,330000000
+L1.11.AKUM,a=kendaraan operasional pabrik,300000000
+L1.11.ADP,a=kendaraan operasional pabrik,0
+L1.11.HARGA,a=kendaraan pemasaran,240000000
+L1.11.AKUM,a=kendaraan pemasaran,96000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=peralatan kantor,60000000
+L1.11.AKUM,a=peralatan kantor,30000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,8000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=hanggar dan gudang komponen,0
+L1.12.LIAB_SEWA,l=hanggar dan gudang komponen,0
+L1.12.PREPAID_SALDO,,15000000
+L1.12.AKRUAL,,150000000
+L1.12.PROVISI,,40000000
+L1.14.UTANG_BAHAN,,4500000000
+L1.14.UTANG_LAIN,,450000000
+L1.14.UM_PEMASOK,,100000000
+L1.9.UTANG_GAJI,k=LANGSUNG,61700000
+L1.9.UTANG_BPJS,k=LANGSUNG,38200000
+L1.9.UTANG_THR,k=LANGSUNG,286900000
+L1.9.UTANG_BONUS,k=LANGSUNG,159400000
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,35600000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,22100000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,165600000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,92000000
+L1.9.UTANG_GAJI,k=STAF_PABRIK,36100000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,22400000
+L1.9.UTANG_THR,k=STAF_PABRIK,168000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,93300000
+L1.9.UTANG_GAJI,k=JUAL,13500000
+L1.9.UTANG_BPJS,k=JUAL,8400000
+L1.9.UTANG_THR,k=JUAL,63000000
+L1.9.UTANG_BONUS,k=JUAL,35000000
+L1.9.UTANG_GAJI,k=UMUM,31900000
+L1.9.UTANG_BPJS,k=UMUM,19800000
+L1.9.UTANG_THR,k=UMUM,148500000
+L1.9.UTANG_BONUS,k=UMUM,82500000
+L1.9.LIAB_IMBALAN,,700000000
+L1.13.SALDO_PPN,,250000000
+L1.13.UTANG_PPH,,80000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,20000000
+L1.13.MODAL,,6000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,6578850556

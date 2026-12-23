@@ -1,0 +1,418 @@
+id,indeks,periode,nilai
+L2.E5.KAP_BULAN,t=posisi palet dingin,2027-01,37200.000000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan kontrak,2027-01,18000.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan kontrak,2027-01,18000.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan kontrak,2027-01,162000000.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan kontrak,2027-01,8100000.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan kontrak,2027-01,461700.000000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan kontrak,2027-01,153438300.000000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan spot,2027-01,10000.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan spot,2027-01,10000.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan spot,2027-01,110000000.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan spot,2027-01,0.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan spot,2027-01,220000.000000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan spot,2027-01,109780000.000000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.JAM_ORANG_T,t=posisi palet dingin,2027-01,2800.000000
+L2.E5.JAM_MESIN_T,t=posisi palet dingin,2027-01,1400.000000
+L2.E5.UPAH_T,t=posisi palet dingin,2027-01,96138421.052632
+L2.E5.ENERGI_T,t=posisi palet dingin,2027-01,63252000.000000
+L2.E5.OVH_GERAK,t=posisi palet dingin,2027-01,9839200.000000
+L2.E5.OVH_T,t=posisi palet dingin,2027-01,71596097.058874
+L2.E5.HPP_T,t=posisi palet dingin,2027-01,239333509.398860
+L2.E5.KAP_BULAN,t=posisi palet beku,2027-01,24800.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan kontrak,2027-01,14000.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan kontrak,2027-01,14000.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan kontrak,2027-01,168000000.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan kontrak,2027-01,6720000.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan kontrak,2027-01,645120.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan kontrak,2027-01,160634880.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan spot,2027-01,6000.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan spot,2027-01,6000.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan spot,2027-01,87000000.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan spot,2027-01,0.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan spot,2027-01,522000.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan spot,2027-01,86478000.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan dedicated,2027-01,0.000000
+L2.E5.JAM_ORANG_T,t=posisi palet beku,2027-01,1200.000000
+L2.E5.JAM_MESIN_T,t=posisi palet beku,2027-01,2000.000000
+L2.E5.UPAH_T,t=posisi palet beku,2027-01,41202180.451128
+L2.E5.ENERGI_T,t=posisi palet beku,2027-01,90360000.000000
+L2.E5.OVH_GERAK,t=posisi palet beku,2027-01,12048000.000000
+L2.E5.OVH_T,t=posisi palet beku,2027-01,60269633.516342
+L2.E5.HPP_T,t=posisi palet beku,2027-01,203756087.235119
+L2.E5.KAP_BULAN,t=area dedicated,2027-01,12400.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan kontrak,2027-01,0.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan kontrak,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan kontrak,2027-01,0.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan kontrak,2027-01,0.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan kontrak,2027-01,0.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan kontrak,2027-01,0.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan spot,2027-01,0.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan spot,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan spot,2027-01,0.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan spot,2027-01,0.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan spot,2027-01,0.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan spot,2027-01,0.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan dedicated,2027-01,8000.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan dedicated,2027-01,9300.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan dedicated,2027-01,102300000.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan dedicated,2027-01,3069000.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan dedicated,2027-01,99231.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan dedicated,2027-01,99131769.000000
+L2.E5.JAM_ORANG_T,t=area dedicated,2027-01,256.000000
+L2.E5.JAM_MESIN_T,t=area dedicated,2027-01,524.800000
+L2.E5.UPAH_T,t=area dedicated,2027-01,8789798.496241
+L2.E5.ENERGI_T,t=area dedicated,2027-01,24096000.000000
+L2.E5.OVH_GERAK,t=area dedicated,2027-01,3437696.000000
+L2.E5.OVH_T,t=area dedicated,2027-01,17326240.148798
+L2.E5.HPP_T,t=area dedicated,2027-01,53789320.625334
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.752688
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan kontrak,2027-01,2500.000000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan kontrak,2027-01,50000000.000000
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan spot,2027-01,1300.000000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan spot,2027-01,31200000.000000
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan dedicated,2027-01,320.000000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan dedicated,2027-01,5760000.000000
+L2.E5.ENERGI_Q,q=handling masuk,2027-01,0.000000
+L2.E5.HPP_Q,q=handling masuk,2027-01,40903906.340559
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan kontrak,2027-01,2500.000000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan kontrak,2027-01,45000000.000000
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan spot,2027-01,1300.000000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan spot,2027-01,28600000.000000
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan dedicated,2027-01,320.000000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan dedicated,2027-01,5120000.000000
+L2.E5.ENERGI_Q,q=handling keluar,2027-01,0.000000
+L2.E5.HPP_Q,q=handling keluar,2027-01,0.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan kontrak,2027-01,140000.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan kontrak,2027-01,63000000.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan spot,2027-01,60000.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan spot,2027-01,31200000.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan dedicated,2027-01,22400.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan dedicated,2027-01,8960000.000000
+L2.E5.ENERGI_Q,q=blasting,2027-01,50240160.000000
+L2.E5.HPP_Q,q=blasting,2027-01,50240160.000000
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan kontrak,2027-01,500.000000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan kontrak,2027-01,7500000.000000
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan spot,2027-01,260.000000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan spot,2027-01,4680000.000000
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan dedicated,2027-01,400.000000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan dedicated,2027-01,5600000.000000
+L2.E5.ENERGI_Q,q=jasa tambahan,2027-01,0.000000
+L2.E5.HPP_Q,q=jasa tambahan,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pelanggan kontrak,2027-01,479573180.000000
+L2.E5.DIAKUI_MUKA,c=pelanggan kontrak,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=pelanggan kontrak,2027-01,0.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan kontrak,2027-01,50000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan kontrak,2027-01,30394178.709677
+L2.E5.PDPT_NETO_KANAL,c=pelanggan spot,2027-01,291938000.000000
+L2.E5.DIAKUI_MUKA,c=pelanggan spot,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=pelanggan spot,2027-01,0.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan spot,2027-01,30000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan spot,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pelanggan dedicated,2027-01,124571769.000000
+L2.E5.DIAKUI_MUKA,c=pelanggan dedicated,2027-01,30000000.000000
+L2.E5.SALDO_MUKA,c=pelanggan dedicated,2027-01,72000000.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan dedicated,2027-01,30000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan dedicated,2027-01,15988995.000000
+L2.E5.UPAH_VARIABEL,,2027-01,96736000.000000
+L2.E5.PAKAI_M,m=bahan pembungkus,2027-01,1030.000000
+L2.E5.BELI_RP,m=bahan pembungkus,2027-01,39658064.516129
+L2.E5.SALDO_BAHAN,m=bahan pembungkus,2027-01,14354158.175570
+L2.E5.PAKAI_M,m=refrigeran,2027-01,160.000000
+L2.E5.BELI_RP,m=refrigeran,2027-01,25039354.838710
+L2.E5.SALDO_BAHAN,m=refrigeran,2027-01,23390808.303411
+L2.E5.POOL_LISTRIK_GERAK,,2027-01,19702496.000000
+L2.E5.POOL_AIR_GERAK,,2027-01,5622400.000000
+L2.E5.POOL_PEML_ALAT_GERAK,,2027-01,0.000000
+L2.E5.FAKTOR_SERAP,,2027-01,0.940860
+L2.E5.IDLE,,2027-01,6560418.609319
+L2.E5.IF_HPP,,2027-01,594583402.209190
+L2.E5.KAP_BULAN,t=posisi palet dingin,2027-02,32480.000000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan kontrak,2027-02,17632.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan kontrak,2027-02,17632.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan kontrak,2027-02,158688000.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan kontrak,2027-02,7934400.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan kontrak,2027-02,452260.800000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan kontrak,2027-02,150301339.200000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan spot,2027-02,14848.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan spot,2027-02,14848.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan spot,2027-02,163328000.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan spot,2027-02,0.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan spot,2027-02,326656.000000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan spot,2027-02,163001344.000000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.JAM_ORANG_T,t=posisi palet dingin,2027-02,3248.000000
+L2.E5.JAM_MESIN_T,t=posisi palet dingin,2027-02,1624.000000
+L2.E5.UPAH_T,t=posisi palet dingin,2027-02,113530137.426637
+L2.E5.ENERGI_T,t=posisi palet dingin,2027-02,73592436.960000
+L2.E5.OVH_GERAK,t=posisi palet dingin,2027-02,11447712.416000
+L2.E5.OVH_T,t=posisi palet dingin,2027-02,90060903.791690
+L2.E5.HPP_T,t=posisi palet dingin,2027-02,287058879.035038
+L2.E5.KAP_BULAN,t=posisi palet beku,2027-02,22400.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan kontrak,2027-02,13000.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan kontrak,2027-02,13000.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan kontrak,2027-02,156000000.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan kontrak,2027-02,6240000.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan kontrak,2027-02,599040.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan kontrak,2027-02,149160960.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan spot,2027-02,5600.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan spot,2027-02,5600.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan spot,2027-02,81200000.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan spot,2027-02,0.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan spot,2027-02,487200.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan spot,2027-02,80712800.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan dedicated,2027-02,0.000000
+L2.E5.JAM_ORANG_T,t=posisi palet beku,2027-02,1116.000000
+L2.E5.JAM_MESIN_T,t=posisi palet beku,2027-02,1860.000000
+L2.E5.UPAH_T,t=posisi palet beku,2027-02,39008507.810384
+L2.E5.ENERGI_T,t=posisi palet beku,2027-02,84286904.400000
+L2.E5.OVH_GERAK,t=posisi palet beku,2027-02,11238253.920000
+L2.E5.OVH_T,t=posisi palet beku,2027-02,64831346.821887
+L2.E5.HPP_T,t=posisi palet beku,2027-02,199437255.087371
+L2.E5.KAP_BULAN,t=area dedicated,2027-02,11200.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan kontrak,2027-02,0.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan kontrak,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan kontrak,2027-02,0.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan kontrak,2027-02,0.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan kontrak,2027-02,0.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan kontrak,2027-02,0.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan spot,2027-02,0.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan spot,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan spot,2027-02,0.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan spot,2027-02,0.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan spot,2027-02,0.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan spot,2027-02,0.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan dedicated,2027-02,7600.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan dedicated,2027-02,8400.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan dedicated,2027-02,97800000.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan dedicated,2027-02,2934000.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan dedicated,2027-02,94866.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan dedicated,2027-02,94771134.000000
+L2.E5.JAM_ORANG_T,t=area dedicated,2027-02,243.200000
+L2.E5.JAM_MESIN_T,t=area dedicated,2027-02,498.560000
+L2.E5.UPAH_T,t=area dedicated,2027-02,8500778.762980
+L2.E5.ENERGI_T,t=area dedicated,2027-02,22959873.600000
+L2.E5.OVH_GERAK,t=area dedicated,2027-02,3275608.633600
+L2.E5.OVH_T,t=area dedicated,2027-02,18975835.987792
+L2.E5.HPP_T,t=area dedicated,2027-02,53902608.109593
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.888015
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan kontrak,2027-02,2413.200000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan kontrak,2027-02,48264000.000000
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan spot,2027-02,1764.800000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan spot,2027-02,42355200.000000
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan dedicated,2027-02,304.000000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan dedicated,2027-02,5472000.000000
+L2.E5.ENERGI_Q,q=handling masuk,2027-02,0.000000
+L2.E5.HPP_Q,q=handling masuk,2027-02,44739185.960765
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan kontrak,2027-02,2413.200000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan kontrak,2027-02,43437600.000000
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan spot,2027-02,1764.800000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan spot,2027-02,38825600.000000
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan dedicated,2027-02,304.000000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan dedicated,2027-02,4864000.000000
+L2.E5.ENERGI_Q,q=handling keluar,2027-02,0.000000
+L2.E5.HPP_Q,q=handling keluar,2027-02,0.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan kontrak,2027-02,130000.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan kontrak,2027-02,58500000.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan spot,2027-02,56000.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan spot,2027-02,29120000.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan dedicated,2027-02,21280.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan dedicated,2027-02,8512000.000000
+L2.E5.ENERGI_Q,q=blasting,2027-02,46965025.656000
+L2.E5.HPP_Q,q=blasting,2027-02,46965025.656000
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan kontrak,2027-02,482.640000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan kontrak,2027-02,7239600.000000
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan spot,2027-02,352.960000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan spot,2027-02,6353280.000000
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan dedicated,2027-02,380.000000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan dedicated,2027-02,5320000.000000
+L2.E5.ENERGI_Q,q=jasa tambahan,2027-02,0.000000
+L2.E5.HPP_Q,q=jasa tambahan,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pelanggan kontrak,2027-02,456903499.200000
+L2.E5.DIAKUI_MUKA,c=pelanggan kontrak,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=pelanggan kontrak,2027-02,0.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan kontrak,2027-02,45000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan kontrak,2027-02,32085246.342857
+L2.E5.PDPT_NETO_KANAL,c=pelanggan spot,2027-02,360368224.000000
+L2.E5.DIAKUI_MUKA,c=pelanggan spot,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=pelanggan spot,2027-02,0.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan spot,2027-02,30000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan spot,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pelanggan dedicated,2027-02,118939134.000000
+L2.E5.DIAKUI_MUKA,c=pelanggan dedicated,2027-02,30000000.000000
+L2.E5.SALDO_MUKA,c=pelanggan dedicated,2027-02,42000000.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan dedicated,2027-02,30000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan dedicated,2027-02,16923416.785714
+L2.E5.UPAH_VARIABEL,,2027-02,109669248.000000
+L2.E5.PAKAI_M,m=bahan pembungkus,2027-02,1120.500000
+L2.E5.BELI_RP,m=bahan pembungkus,2027-02,43169078.341014
+L2.E5.SALDO_BAHAN,m=bahan pembungkus,2027-02,12784050.555819
+L2.E5.PAKAI_M,m=refrigeran,2027-02,162.160000
+L2.E5.BELI_RP,m=refrigeran,2027-02,24260085.714286
+L2.E5.SALDO_BAHAN,m=refrigeran,2027-02,22998877.347064
+L2.E5.POOL_LISTRIK_GERAK,,2027-02,20052428.553600
+L2.E5.POOL_AIR_GERAK,,2027-02,5909146.416000
+L2.E5.POOL_PEML_ALAT_GERAK,,2027-02,0.000000
+L2.E5.FAKTOR_SERAP,,2027-02,1.000000
+L2.E5.IDLE,,2027-02,0.000000
+L2.E5.IF_HPP,,2027-02,632102953.848767
+L2.E5.KAP_BULAN,t=posisi palet dingin,2027-03,37200.000000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan kontrak,2027-03,16000.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan kontrak,2027-03,16000.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan kontrak,2027-03,144000000.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan kontrak,2027-03,7200000.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan kontrak,2027-03,410400.000000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan kontrak,2027-03,136389600.000000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan spot,2027-03,8000.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan spot,2027-03,8000.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan spot,2027-03,88000000.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan spot,2027-03,0.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan spot,2027-03,176000.000000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan spot,2027-03,87824000.000000
+L2.E5.TERJUAL,t=posisi palet dingin|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.TAGIH,t=posisi palet dingin|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=posisi palet dingin|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.DISKON,t=posisi palet dingin|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.KLAIM,t=posisi palet dingin|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.PDPT_NETO,t=posisi palet dingin|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.JAM_ORANG_T,t=posisi palet dingin,2027-03,2400.000000
+L2.E5.JAM_MESIN_T,t=posisi palet dingin,2027-03,1200.000000
+L2.E5.UPAH_T,t=posisi palet dingin,2027-03,89592379.960963
+L2.E5.ENERGI_T,t=posisi palet dingin,2027-03,54650541.240000
+L2.E5.OVH_GERAK,t=posisi palet dingin,2027-03,8501195.304000
+L2.E5.OVH_T,t=posisi palet dingin,2027-03,70234090.650300
+L2.E5.HPP_T,t=posisi palet dingin,2027-03,221839200.161017
+L2.E5.KAP_BULAN,t=posisi palet beku,2027-03,23200.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan kontrak,2027-03,12000.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan kontrak,2027-03,12400.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan kontrak,2027-03,148800000.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan kontrak,2027-03,5952000.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan kontrak,2027-03,571392.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan kontrak,2027-03,142276608.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan spot,2027-03,5000.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan spot,2027-03,5000.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan spot,2027-03,72500000.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan spot,2027-03,0.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan spot,2027-03,435000.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan spot,2027-03,72065000.000000
+L2.E5.TERJUAL,t=posisi palet beku|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.TAGIH,t=posisi palet beku|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=posisi palet beku|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.DISKON,t=posisi palet beku|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.KLAIM,t=posisi palet beku|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.PDPT_NETO,t=posisi palet beku|c=pelanggan dedicated,2027-03,0.000000
+L2.E5.JAM_ORANG_T,t=posisi palet beku,2027-03,1020.000000
+L2.E5.JAM_MESIN_T,t=posisi palet beku,2027-03,1700.000000
+L2.E5.UPAH_T,t=posisi palet beku,2027-03,38076761.483409
+L2.E5.ENERGI_T,t=posisi palet beku,2027-03,77421600.090000
+L2.E5.OVH_GERAK,t=posisi palet beku,2027-03,10322880.012000
+L2.E5.OVH_T,t=posisi palet beku,2027-03,60695919.216860
+L2.E5.HPP_T,t=posisi palet beku,2027-03,186624047.562421
+L2.E5.KAP_BULAN,t=area dedicated,2027-03,12000.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan kontrak,2027-03,0.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan kontrak,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan kontrak,2027-03,0.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan kontrak,2027-03,0.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan kontrak,2027-03,0.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan kontrak,2027-03,0.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan spot,2027-03,0.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan spot,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan spot,2027-03,0.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan spot,2027-03,0.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan spot,2027-03,0.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan spot,2027-03,0.000000
+L2.E5.TERJUAL,t=area dedicated|c=pelanggan dedicated,2027-03,8400.000000
+L2.E5.TAGIH,t=area dedicated|c=pelanggan dedicated,2027-03,9000.000000
+L2.E5.PDPT_KOTOR,t=area dedicated|c=pelanggan dedicated,2027-03,99000000.000000
+L2.E5.DISKON,t=area dedicated|c=pelanggan dedicated,2027-03,2970000.000000
+L2.E5.KLAIM,t=area dedicated|c=pelanggan dedicated,2027-03,96030.000000
+L2.E5.PDPT_NETO,t=area dedicated|c=pelanggan dedicated,2027-03,95933970.000000
+L2.E5.JAM_ORANG_T,t=area dedicated,2027-03,268.800000
+L2.E5.JAM_MESIN_T,t=area dedicated,2027-03,551.040000
+L2.E5.UPAH_T,t=area dedicated,2027-03,10034346.555628
+L2.E5.ENERGI_T,t=area dedicated,2027-03,25503585.912000
+L2.E5.OVH_GERAK,t=area dedicated,2027-03,3638511.590112
+L2.E5.OVH_T,t=area dedicated,2027-03,20825375.090023
+L2.E5.HPP_T,t=area dedicated,2027-03,60228456.420272
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.682320
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan kontrak,2027-03,2200.000000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan kontrak,2027-03,44000000.000000
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan spot,2027-03,1050.000000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan spot,2027-03,25200000.000000
+L2.E5.VOL_LAYANAN,q=handling masuk|c=pelanggan dedicated,2027-03,336.000000
+L2.E5.PDPT_LAYANAN,q=handling masuk|c=pelanggan dedicated,2027-03,6048000.000000
+L2.E5.ENERGI_Q,q=handling masuk,2027-03,0.000000
+L2.E5.HPP_Q,q=handling masuk,2027-03,37151367.493424
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan kontrak,2027-03,2200.000000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan kontrak,2027-03,39600000.000000
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan spot,2027-03,1050.000000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan spot,2027-03,23100000.000000
+L2.E5.VOL_LAYANAN,q=handling keluar|c=pelanggan dedicated,2027-03,336.000000
+L2.E5.PDPT_LAYANAN,q=handling keluar|c=pelanggan dedicated,2027-03,5376000.000000
+L2.E5.ENERGI_Q,q=handling keluar,2027-03,0.000000
+L2.E5.HPP_Q,q=handling keluar,2027-03,0.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan kontrak,2027-03,120000.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan kontrak,2027-03,54000000.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan spot,2027-03,50000.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan spot,2027-03,26000000.000000
+L2.E5.VOL_LAYANAN,q=blasting|c=pelanggan dedicated,2027-03,23520.000000
+L2.E5.PDPT_LAYANAN,q=blasting|c=pelanggan dedicated,2027-03,9408000.000000
+L2.E5.ENERGI_Q,q=blasting,2027-03,44066553.086520
+L2.E5.HPP_Q,q=blasting,2027-03,44066553.086520
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan kontrak,2027-03,440.000000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan kontrak,2027-03,6600000.000000
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan spot,2027-03,210.000000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan spot,2027-03,3780000.000000
+L2.E5.VOL_LAYANAN,q=jasa tambahan|c=pelanggan dedicated,2027-03,420.000000
+L2.E5.PDPT_LAYANAN,q=jasa tambahan|c=pelanggan dedicated,2027-03,5880000.000000
+L2.E5.ENERGI_Q,q=jasa tambahan,2027-03,0.000000
+L2.E5.HPP_Q,q=jasa tambahan,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pelanggan kontrak,2027-03,422866208.000000
+L2.E5.DIAKUI_MUKA,c=pelanggan kontrak,2027-03,30000000.000000
+L2.E5.SALDO_MUKA,c=pelanggan kontrak,2027-03,30000000.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan kontrak,2027-03,45000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan kontrak,2027-03,26967697.548387
+L2.E5.PDPT_NETO_KANAL,c=pelanggan spot,2027-03,237969000.000000
+L2.E5.DIAKUI_MUKA,c=pelanggan spot,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=pelanggan spot,2027-03,0.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan spot,2027-03,27000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan spot,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pelanggan dedicated,2027-03,122645970.000000
+L2.E5.DIAKUI_MUKA,c=pelanggan dedicated,2027-03,30000000.000000
+L2.E5.SALDO_MUKA,c=pelanggan dedicated,2027-03,12000000.000000
+L2.E5.SALDO_DEPOSIT,c=pelanggan dedicated,2027-03,30000000.000000
+L2.E5.ASET_KONTRAK,c=pelanggan dedicated,2027-03,15473220.967742
+L2.E5.UPAH_VARIABEL,,2027-03,86333312.000000
+L2.E5.PAKAI_M,m=bahan pembungkus,2027-03,896.500000
+L2.E5.BELI_RP,m=bahan pembungkus,2027-03,36351629.032258
+L2.E5.SALDO_BAHAN,m=bahan pembungkus,2027-03,11984312.094653
+L2.E5.PAKAI_M,m=refrigeran,2027-03,141.200000
+L2.E5.BELI_RP,m=refrigeran,2027-03,19616714.285714
+L2.E5.SALDO_BAHAN,m=refrigeran,2027-03,20958487.688252
+L2.E5.POOL_LISTRIK_GERAK,,2027-03,17463074.429712
+L2.E5.POOL_AIR_GERAK,,2027-03,4999512.476400
+L2.E5.POOL_PEML_ALAT_GERAK,,2027-03,0.000000
+L2.E5.FAKTOR_SERAP,,2027-03,0.852901
+L2.E5.IDLE,,2027-03,18885606.820697
+L2.E5.IF_HPP,,2027-03,568795231.544352

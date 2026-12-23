@@ -1,0 +1,980 @@
+{
+ "slug": "prd66",
+ "file_code": "PRD-66-tobacco-products",
+ "title": "Rokok (Tobacco products)",
+ "summary": {
+  "ringkasan": "Pabrik rokok: kretek (tembakau dan cengkeh), rokok putih, dan varian mesin atau lintingan tangan. Daun dan cengkeh dibeli saat musim panen dan ditimbun berbulan-bulan, diracik dengan saus, dibuat menjadi batang (mesin atau upah borongan per seribu batang), dikemas dengan pita cukai, dan dijual ke distributor. Cukai per batang dan pajak rokok (persen dari cukai) ditebus lewat pita, menempel ke barang jadi, dan baru menjadi beban saat jual; PPN hasil tembakau dipungut sekali di pabrikan atas harga jual eceran. Penundaan bayar cukai dengan jaminan bank menggeser kas dan utang, bukan biaya.",
+  "batas": "Mulai dari pembelian daun musiman; berhenti saat barang dikirim, pendapatan diakui, dan opname menutup selisih. Bukan bagian: pembayaran pemasok (P2P), gaji staf (PAY; upah borongan pelinting tetap di PR-E4), penyusutan mesin dan gudang (FA), penagihan dan kas (R2C), pajak penghasilan dan PPN (TAX).",
+  "varian": "Kretek mesin · kretek lintingan tangan (borongan) · rokok putih mesin · rokok elektrik dan tembakau iris sebagai varian kecil. Golongan cukai menurut jenis dan skala produksi.",
+  "sumber": "Disusun dari pola proses industri rokok yang lazim, ketentuan umum barang kena cukai, pajak rokok, dan PPN hasil tembakau, dan standar akuntansi umum: PSAK 202 (persediaan), PSAK 237 (provisi), PSAK 115 (pendapatan), PSAK 223 (biaya pinjaman). Tidak memakai data entitas nyata. Pembanding bentuk: PRD-02, PRD-04, PRD-11.",
+  "cara_baca": "Engine: E2 (konversi BOM) pemilik pendapatan dan satu-satunya engine; racikan, kemasan, upah, dan overhead per pak digerakkan di E2, yield racikan dan gram per batang menjadi koefisien BOM. E3 dan E8 tidak dipakai; upah borongan pelinting harus tertampung di L2.E2.UPAH_VARIABEL (per seribu batang). Cukai lewat blok pungutan per unit di E2, satu alur: tebus pita (cukai plus pajak rokok persen cukai), lalu persediaan pita, lalu cukai dan pajak rokok melekat ke barang jadi saat pita ditempel, lalu beban pokok saat jual; utang cukai timbul saat tebus bila ada penundaan dengan jaminan bank. Varian mode pelunasan: cukai dilunasi saat barang keluar pabrik, tanpa persediaan pita. PPN hasil tembakau lewat IF_DASAR_PPN engine (dasar harga jual eceran), disetor bersama pelunasan cukai. Tarif efektif dan dasar PPN hasil tembakau perlu dikonfirmasi ke aturan berlaku (belum diverifikasi di spec ini). Batas HPP (akar laba kotor): racikan, saus, upah, overhead dan penyusutan mesin, kemasan, cukai dan pajak rokok melekat; di luar HPP: pemasaran, distribusi, bunga dan jaminan penundaan, kurs. Lapis 1 yang mungkin perlu ditambah: persediaan pita cukai, utang cukai, utang pajak rokok, PPN hasil tembakau dibayar di muka, uang muka pembelian bahan, beban jaminan dan bunga. Kandidat lapis 2: keluarga barang kena cukai bersama PRD-65."
+ },
+ "connections": [
+  "P2P tembakau, cengkeh, saus, kemasan, dan pita cukai -> PR-E1, PR-E5, PR-E6",
+  "PAY gaji staf; upah borongan pelinting dihitung di PR-E4 -> PAY",
+  "FA penyusutan mesin linting, mesin kemas, gudang pematangan -> UE (konversi per pak)",
+  "PR-E7 penjualan ke distributor -> R2C",
+  "TAX cukai, pajak rokok, dan PPN -> PR-E6"
+ ],
+ "pages": [
+  {
+   "pid": "PR-E1",
+   "name": "Pembelian tembakau dan cengkeh musiman",
+   "varian": "tembakau rajangan · tembakau impor · cengkeh · bahan saus",
+   "tujuan": "Membeli daun tembakau dan cengkeh pada musim panen melalui petani atau pengepul, menilai mutu (grade), dan menimbun untuk setahun",
+   "pemicu": "Musim panen",
+   "frek": "Musiman (beberapa bulan), pembayaran harian",
+   "ue_ringkas": "Harga per kg per grade dan volume musim menentukan biaya bahan sepanjang tahun; stok ditimbun jauh sebelum dipakai.",
+   "start": "Musim panen dibuka",
+   "end": "Daun dan cengkeh diterima, dinilai, dan dibayar",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pengadaan bahan",
+     "text": "Menetapkan harga acuan per grade dan kuota pembelian per wilayah dan pemasok.",
+     "doc": "Daftar harga grade",
+     "data": "harga per kg per grade, kuota",
+     "ue": "biaya bahan = Σ kg × harga grade",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Penilai mutu",
+     "text": "Menimbang dan menilai mutu daun per lot: kadar air, kebersihan, warna, aroma; menetapkan grade.",
+     "doc": "Nota penerimaan, kartu grade",
+     "data": "kg, grade, kadar air",
+     "ue": "kg bersih = kg kotor × (1 − koreksi kadar air)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Kasir pembelian",
+     "text": "Membayar pemasok daun dan cengkeh (tunai atau transfer) atas lot yang sudah dinilai dan mencatat uang muka ke pengepul.",
+     "doc": "Bukti bayar, nota",
+     "data": "nilai bayar, uang muka",
+     "ue": "uang muka dilunasi dengan pasokan",
+     "_t": "S",
+     "fsli": "Utang usaha – pemasok bahan"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat persediaan daun dan cengkeh per grade dan lot.",
+     "data": "nilai lot",
+     "ue": "nilai = kg × harga grade",
+     "sistem": "ERP pembelian",
+     "fsli": "Persediaan tembakau dan cengkeh",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat uang muka pemasok sebagai aset sampai pasokan datang.",
+     "data": "saldo uang muka",
+     "ue": "saldo = muka − pasokan",
+     "fsli": "Uang muka pembelian bahan",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "Staf perbendaharaan",
+     "text": "Menghitung kebutuhan pembiayaan musim panen dan bunga atas pinjaman modal kerja musiman.",
+     "doc": "Rencana pendanaan musim",
+     "data": "kebutuhan dana, bunga",
+     "ue": "bunga dikapitalisasi hanya bila memenuhi kriteria aset kualifikasi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E2",
+   "name": "Pengeringan, penyimpanan, dan pematangan daun",
+   "varian": "gudang pematangan (aging) · pengeringan · fumigasi",
+   "tujuan": "Mengeringkan, memfermentasi, menyimpan, dan memfumigasi daun sampai siap diracik; mencatat susut kadar air dan serangan hama",
+   "pemicu": "Stok daun masuk gudang",
+   "frek": "Bulanan (opname), musiman (pemakaian)",
+   "ue_ringkas": "Susut berat dan hari simpan membentuk modal kerja besar yang menahan kas berbulan-bulan.",
+   "start": "Daun masuk gudang",
+   "end": "Daun matang siap diracik",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kepala gudang bahan",
+     "text": "Mengatur penyimpanan per grade dan jadwal pematangan sesuai umur target.",
+     "doc": "Jadwal pematangan",
+     "data": "umur target (bulan)",
+     "ue": "hari persediaan = umur simpan + hari proses",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Mencatat kadar air dan berat tiap lot saat masuk dan keluar gudang.",
+     "doc": "Kartu lot",
+     "data": "kg masuk, kg keluar, kadar air",
+     "ue": "susut berat % = (kg masuk − kg keluar) ÷ kg masuk",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf mutu",
+     "text": "Memfumigasi, memeriksa hama dan jamur, serta memisahkan lot rusak.",
+     "doc": "Laporan fumigasi, laporan lot rusak",
+     "data": "kg rusak",
+     "ue": "biaya fumigasi per kg = biaya ÷ kg",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menilai nilai bersih terealisasi daun yang rusak atau lama dan mencadangkan penurunan nilainya.",
+     "doc": "Memo penurunan nilai",
+     "data": "nilai buku, NRV",
+     "ue": "penurunan = nilai buku − NRV",
+     "fsli": "Cadangan penurunan nilai persediaan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan daun matang ke persediaan bahan siap racik.",
+     "data": "nilai matang",
+     "ue": "nilai = harga lot + biaya simpan",
+     "sistem": "ERP gudang",
+     "fsli": "Persediaan bahan siap racik",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E3",
+   "name": "Racikan (blending), pemotongan, dan saus",
+   "varian": "racikan tembakau dan cengkeh · saus dan perasa · pemotongan rajangan",
+   "tujuan": "Meracik tembakau, cengkeh, dan saus sesuai resep rahasia, memotong, dan menyetel kadar air agar siap digiling atau dilinting",
+   "pemicu": "Perintah produksi harian",
+   "frek": "Per batch racikan",
+   "ue_ringkas": "Yield racikan (kg racikan ÷ kg bahan) dan kadar air akhir menentukan berat per batang dan biaya.",
+   "start": "Daun matang dikeluarkan",
+   "end": "Racikan siap ke lini batang",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kepala racikan",
+     "text": "Menyusun resep racikan per merek dan batch: proporsi grade tembakau, cengkeh, saus.",
+     "doc": "Resep racikan",
+     "data": "kg per komponen",
+     "ue": "kg racikan = Σ kg komponen × (1 − susut proses)",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator",
+     "text": "Menimbang komponen, mencampur, memotong, dan mencatat berat dan kadar air hasil.",
+     "doc": "Lembar batch racikan",
+     "data": "kg masuk, kg hasil, kadar air",
+     "ue": "yield = kg racikan ÷ kg bahan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf mutu",
+     "text": "Memeriksa kadar air, ukuran rajangan, dan kesesuaian aroma terhadap standar.",
+     "doc": "Hasil uji racikan",
+     "data": "kadar air, ukuran",
+     "ue": "berat per batang bergantung kadar air",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Menghitung biaya racikan per kg dan membebankan selisih yield di atas normal sebagai kerugian abnormal.",
+     "doc": "Kertas kerja biaya racikan",
+     "data": "biaya per kg racikan",
+     "ue": "biaya = bahan + saus + upah + overhead",
+     "fsli": "Beban kerugian produksi abnormal",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan nilai ke barang dalam proses (racikan).",
+     "data": "nilai racikan",
+     "ue": "BDP += bahan + saus + upah",
+     "sistem": "ERP produksi",
+     "fsli": "Persediaan barang dalam proses",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E4",
+   "name": "Pembuatan batang: mesin dan lintingan tangan",
+   "varian": "mesin (kapasitas batang per menit) · lintingan tangan (upah borongan per seribu batang) · rokok putih",
+   "tujuan": "Mengubah racikan menjadi batang rokok dengan mesin atau lintingan tangan, mencatat output per jam atau per pelinting",
+   "pemicu": "Racikan siap",
+   "frek": "Harian, per shift",
+   "ue_ringkas": "Untuk mesin: batang per jam dan reject; untuk tangan: upah borongan per seribu batang dan produktivitas pelinting.",
+   "start": "Racikan dikeluarkan",
+   "end": "Batang jadi siap kemas",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Supervisor lini",
+     "text": "Menjadwalkan mesin dan menugaskan kelompok pelinting per merek dan target batang.",
+     "doc": "Jadwal lini",
+     "data": "batang target",
+     "ue": "target batang = jam mesin × batang per jam",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator mesin",
+     "text": "Mencatat output batang, jam jalan, dan reject (batang cacat) per mesin.",
+     "doc": "Lembar mesin",
+     "data": "batang baik, reject, jam",
+     "ue": "reject % = batang cacat ÷ batang produksi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Mandor pelinting",
+     "text": "Mencatat setoran batang per pelinting untuk dasar upah borongan.",
+     "doc": "Daftar setoran harian",
+     "data": "batang disetor per pelinting",
+     "ue": "upah = batang ÷ 1.000 × tarif borongan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menghitung upah borongan, overhead pabrik, dan penyusutan mesin linting dan menambahkannya ke biaya batang.",
+     "data": "upah borongan",
+     "ue": "biaya konversi = Σ setoran × tarif + overhead + penyusutan mesin",
+     "sistem": "Aplikasi upah borongan",
+     "fsli": "Persediaan barang dalam proses",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Menghitung gram tembakau per batang aktual dan membandingkannya dengan standar; mengembalikan sisa racikan ke stok.",
+     "doc": "Kertas kerja berat per batang",
+     "data": "gram per batang",
+     "ue": "selisih bahan = (gram aktual − gram standar) × batang",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E5",
+   "name": "Pengemasan dan pita cukai",
+   "varian": "pak 12–20 batang · slop dan karton · pita cukai pada tiap pak",
+   "tujuan": "Mengemas batang ke pak, menempelkan pita cukai, dan menyusun ke slop, karton, dan palet",
+   "pemicu": "Batang jadi tersedia",
+   "frek": "Per batch kemas",
+   "ue_ringkas": "Pita cukai terpasang per pak dan harga banderol menetapkan batas harga jual dan nilai cukai.",
+   "start": "Batang jadi tersedia",
+   "end": "Barang jadi berpita siap kirim",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana produksi",
+     "text": "Menjadwalkan pengemasan per merek dan isi pak sesuai pesanan distributor.",
+     "doc": "Jadwal kemas",
+     "data": "pak rencana",
+     "ue": "pak = batang ÷ isi per pak",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator kemas",
+     "text": "Mengemas dan menempelkan pita cukai; mencatat pita terpakai, rusak, dan pak baik. Saat pita ditempel, cukai dan pajak rokok melekat ke barang jadi: nilai pita keluar dari persediaan pita.",
+     "doc": "Lembar kemas",
+     "data": "pak baik, pita terpakai, rusak",
+     "ue": "pita terpakai = pak baik + pita rusak; cukai melekat = pita terpakai × nilai pita",
+     "_t": "S",
+     "fsli": "Persediaan pita cukai"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf cukai",
+     "text": "Mencatat nomor seri pita dan merek per batch untuk dilaporkan ke otoritas.",
+     "doc": "Catatan pemakaian pita",
+     "data": "seri pita, jumlah",
+     "ue": "pita awal + beli − pakai = akhir",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf cukai",
+     "text": "Memastikan harga jual eceran (banderol) per pak sesuai batas minimum dan golongan produk.",
+     "doc": "Daftar harga banderol",
+     "data": "banderol per pak",
+     "ue": "cukai per batang bergantung golongan dan banderol",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menyelesaikan biaya per pak (racikan, upah, kemasan, konversi, cukai dan pajak rokok melekat) dan memindahkan ke barang jadi.",
+     "data": "biaya per pak",
+     "ue": "biaya = racikan + upah + kemasan + konversi + cukai dan pajak melekat",
+     "sistem": "ERP produksi",
+     "fsli": "Persediaan barang jadi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E6",
+   "name": "Cukai, pajak rokok, PPN hasil tembakau, dan jaminan penundaan",
+   "varian": "tebus pita (alur utama) · penundaan dengan jaminan bank · pelunasan saat keluar pabrik (varian) · pajak rokok persen cukai",
+   "tujuan": "Menebus pita, mengelola persediaan pita, melekatkan cukai dan pajak rokok ke barang jadi, menyetor PPN hasil tembakau, dan melunasi utang cukai",
+   "pemicu": "Rencana pengemasan (tebus pita) atau pengeluaran dari pabrik (varian)",
+   "frek": "Per pengeluaran; laporan bulanan",
+   "ue_ringkas": "Cukai (per batang) dan pajak rokok adalah biaya terbesar per pak; penundaan bayar menggeser kas tapi tidak biaya.",
+   "start": "Pita dipesan atau barang akan dikeluarkan",
+   "end": "Cukai, pajak rokok, dan PPN tertebus atau terbayar dan dilaporkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf cukai",
+     "text": "Menebus pita cukai per golongan dan jenis: nilai pita = cukai per batang × batang per lembar; dibayar tunai atau ditunda dengan jaminan bank, dan utang cukai timbul saat tebus (bukan saat barang keluar).",
+     "doc": "Pesanan pita, bukti bayar",
+     "data": "lembar pita",
+     "ue": "nilai pita = lembar × nilai per lembar; utang cukai = nilai ditunda",
+     "_t": "S",
+     "fsli": "Utang cukai"
+    },
+    {
+     "n": 2,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat pita yang ditebus dan belum terpakai sebagai persediaan pita, termasuk pajak rokok yang ditebus bersamanya.",
+     "data": "lembar tersisa",
+     "ue": "persediaan pita = cukai + pajak rokok ditebus − ditempel",
+     "sistem": "ERP",
+     "fsli": "Persediaan pita cukai",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan pajak",
+     "text": "Menghitung PPN hasil tembakau: tarif × harga jual eceran per pak; dipungut sekali di pabrikan, disetor bersama tebus pita, dan dicatat sebagai dibayar di muka sampai penyerahan.",
+     "doc": "Kertas kerja PPN hasil tembakau",
+     "data": "harga jual eceran, tarif efektif",
+     "ue": "PPN = tarif × harga jual eceran × pak",
+     "fsli": "PPN hasil tembakau dibayar di muka",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan pajak",
+     "text": "Menghitung pajak rokok (persentase dari cukai) yang dipungut bersamaan tebus pita dan disetor ke daerah; menempel ke barang jadi bersama cukai.",
+     "doc": "Kertas kerja pajak rokok",
+     "data": "cukai, persentase",
+     "ue": "pajak rokok = % × cukai",
+     "fsli": "Utang pajak rokok",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf perbendaharaan",
+     "text": "Mengelola jaminan bank atas penundaan dan melunasi utang cukai pada jatuh tempo; biaya jaminan adalah beban keuangan.",
+     "doc": "Surat jaminan, bukti bayar",
+     "data": "nilai jaminan, jatuh tempo",
+     "ue": "biaya jaminan = % × nilai × waktu; utang akhir = awal + tunda − lunas",
+     "fsli": "Beban jaminan dan bunga",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan cukai dan pajak rokok yang melekat pada pak terjual dari persediaan barang jadi ke beban pokok.",
+     "data": "cukai terjual",
+     "ue": "beban = pak terjual × (cukai + pajak) melekat per pak",
+     "sistem": "ERP",
+     "fsli": "Beban cukai dan pajak rokok dalam beban pokok",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pemrosesan",
+     "actor": "Staf cukai",
+     "text": "Varian pelunasan saat keluar pabrik: cukai dan pajak rokok dihitung atas barang yang dikeluarkan dan dilunasi saat itu; tanpa persediaan pita, utang timbul saat keluar dan langsung menjadi beban pokok.",
+     "doc": "Dokumen pengeluaran barang kena cukai",
+     "data": "batang keluar, tarif per batang",
+     "ue": "cukai = batang × tarif per batang",
+     "fsli": "Utang cukai",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E7",
+   "name": "Penjualan ke distributor dan harga transaksi",
+   "varian": "distributor wilayah · pelanggan modern · ekspor",
+   "tujuan": "Menjual ke distributor dengan harga transaksi di atas batas minimum dan mengelola diskon, promosi, dan retur",
+   "pemicu": "Pesanan distributor",
+   "frek": "Harian",
+   "ue_ringkas": "Harga neto per pak setelah diskon, bonus, dan promosi; cukai sudah menjadi bagian harga.",
+   "start": "Pesanan diterima",
+   "end": "Barang dikirim dan pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf penjualan",
+     "text": "Menerima pesanan dan mengalokasikan sesuai kuota wilayah dan batas kredit distributor.",
+     "doc": "Pesanan, alokasi",
+     "data": "pak per distributor",
+     "ue": "kuota = volume wilayah × porsi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf logistik",
+     "text": "Mengirim barang dengan dokumen pengangkutan barang kena cukai.",
+     "doc": "Surat jalan, dokumen pengangkutan",
+     "data": "pak keluar",
+     "ue": "pendapatan diakui saat kendali beralih",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan penjualan",
+     "text": "Menghitung diskon tunai, bonus volume, dan promosi serta estimasi retur kemasan rusak.",
+     "doc": "Kertas kerja diskon",
+     "data": "diskon, bonus, retur",
+     "ue": "pendapatan neto = faktur − diskon − bonus − retur",
+     "fsli": "Liabilitas diskon dan promosi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mengakui pendapatan dan memindahkan biaya barang jadi (termasuk cukai) ke beban pokok.",
+     "data": "pendapatan, biaya per pak",
+     "ue": "beban pokok = pak × biaya per pak",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan penjualan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf piutang",
+     "text": "Mencatat piutang distributor dan memantau umur serta batas kredit.",
+     "doc": "Daftar piutang",
+     "data": "piutang per distributor",
+     "ue": "umur = tanggal bayar − tanggal faktur",
+     "fsli": "Piutang usaha",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E8",
+   "name": "Opname, selisih, dan pemusnahan",
+   "varian": "opname daun, racikan, barang jadi, dan pita · pemusnahan afkir",
+   "tujuan": "Menghitung fisik, menelusuri selisih, dan memusnahkan barang afkir dengan berita acara",
+   "pemicu": "Akhir bulan atau permintaan pengawas",
+   "frek": "Bulanan; tahunan penuh",
+   "ue_ringkas": "Selisih di atas susut normal (kadar air, debu) menjadi beban; cukai atas barang musnah diperhitungkan.",
+   "start": "Jadwal opname",
+   "end": "Selisih diselesaikan dan berita acara ditandatangani",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf gudang dan cukai",
+     "text": "Membekukan mutasi dan menghitung fisik daun, racikan, barang jadi, dan pita.",
+     "doc": "Lembar opname",
+     "data": "kg, pak, lembar pita",
+     "ue": "selisih = fisik − buku",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Memisahkan susut normal (kadar air, debu) dari selisih tak wajar dan membebankannya.",
+     "doc": "Kertas kerja selisih",
+     "data": "selisih tak wajar",
+     "ue": "kerugian = selisih tak wajar × biaya per kg",
+     "fsli": "Beban kerugian produksi abnormal",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf mutu",
+     "text": "Memusnahkan barang afkir di hadapan pengawas dan membuat berita acara.",
+     "doc": "Berita acara pemusnahan",
+     "data": "kg atau pak musnah",
+     "ue": "cukai atas barang musnah dapat dimintakan pengembalian",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menyesuaikan nilai persediaan dan cukai melekat atas barang musnah (cukai yang dimintakan kembali mengurangi kerugian).",
+     "doc": "Jurnal penyesuaian",
+     "data": "nilai musnah",
+     "ue": "kerugian = nilai buku barang musnah",
+     "_t": "S",
+     "fsli": "Beban kerugian produksi abnormal"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menyajikan saldo akhir per kategori persediaan.",
+     "data": "saldo akhir",
+     "ue": "saldo = buku ± penyesuaian",
+     "sistem": "ERP",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = harga neto − (racikan + upah + overhead dan penyusutan mesin + kemasan + cukai dan pajak rokok melekat). Di luar HPP: PPN hasil tembakau (pungutan), pemasaran, distribusi, bunga dan jaminan penundaan, kurs.",
+  "nodes": [
+   {
+    "id": "gm",
+    "parent": null,
+    "label": "Laba kotor",
+    "formula": "harga neto − biaya per pak (termasuk cukai dan pajak rokok melekat)",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E7.4; PR-E6.6",
+    "_t": "N",
+    "i": "gm",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "asp",
+    "parent": "gm",
+    "label": "Harga neto per pak",
+    "formula": "harga transaksi − diskon − bonus − retur",
+    "unit": "Rp/pak",
+    "lever": "harga",
+    "steps": "PR-E7.3",
+    "fsli": "Pendapatan penjualan",
+    "_t": "N",
+    "i": "asp"
+   },
+   {
+    "id": "promo",
+    "parent": "asp",
+    "label": "Diskon dan promosi",
+    "formula": "% diskon + % bonus",
+    "unit": "%",
+    "lever": "harga",
+    "steps": "PR-E7.3",
+    "fsli": "Liabilitas diskon dan promosi",
+    "_t": "N",
+    "i": "promo"
+   },
+   {
+    "id": "tax",
+    "parent": "cu",
+    "label": "Cukai dan pajak rokok melekat per pak",
+    "formula": "(tarif cukai × isi) × (1 + % pajak rokok), dari pita terpakai",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "steps": "PR-E5.2; PR-E6.4; PR-E6.6",
+    "fsli": "Beban cukai dan pajak rokok dalam beban pokok",
+    "_t": "N",
+    "i": "tax"
+   },
+   {
+    "id": "cu",
+    "parent": "gm",
+    "label": "Biaya per pak",
+    "formula": "racikan + upah + konversi + kemasan + cukai dan pajak melekat",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "steps": "PR-E5.5",
+    "_t": "N",
+    "i": "cu"
+   },
+   {
+    "id": "tob",
+    "parent": "cu",
+    "label": "Racikan per pak",
+    "formula": "gram per batang × isi × biaya per gram",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "steps": "PR-E3.4; PR-E4.5",
+    "_t": "N",
+    "i": "tob"
+   },
+   {
+    "id": "gram",
+    "parent": "tob",
+    "label": "Gram per batang",
+    "formula": "kg racikan ÷ batang",
+    "unit": "g/batang",
+    "lever": "volume",
+    "steps": "PR-E4.5",
+    "_t": "N",
+    "i": "gram"
+   },
+   {
+    "id": "leaf",
+    "parent": "tob",
+    "label": "Harga daun dan cengkeh",
+    "formula": "harga grade rata-rata × bauran grade",
+    "unit": "Rp/kg",
+    "lever": "biaya",
+    "steps": "PR-E1.2; PR-E1.4",
+    "fsli": "Persediaan tembakau dan cengkeh",
+    "_t": "N",
+    "i": "leaf"
+   },
+   {
+    "id": "y",
+    "parent": "tob",
+    "label": "Yield racikan",
+    "formula": "kg racikan ÷ kg bahan",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E3.2",
+    "fsli": "Beban kerugian produksi abnormal",
+    "_t": "N",
+    "i": "y"
+   },
+   {
+    "id": "loss",
+    "parent": "leaf",
+    "label": "Susut simpan",
+    "formula": "(kg masuk − kg keluar) ÷ kg masuk",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E2.2",
+    "_t": "N",
+    "i": "loss"
+   },
+   {
+    "id": "lab",
+    "parent": "cu",
+    "label": "Upah per seribu batang",
+    "formula": "upah borongan atau gaji ÷ batang",
+    "unit": "Rp/1.000 btg",
+    "lever": "kapasitas",
+    "steps": "PR-E4.3; PR-E4.4",
+    "_t": "N",
+    "i": "lab"
+   },
+   {
+    "id": "mch",
+    "parent": "lab",
+    "label": "Output mesin per jam",
+    "formula": "batang baik ÷ jam jalan",
+    "unit": "batang/jam",
+    "lever": "kapasitas",
+    "steps": "PR-E4.2",
+    "_t": "N",
+    "i": "mch"
+   },
+   {
+    "id": "pk",
+    "parent": "cu",
+    "label": "Kemasan per pak",
+    "formula": "bahan kemasan per pak",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "steps": "PR-E5.2",
+    "_t": "N",
+    "i": "pk"
+   },
+   {
+    "id": "wc",
+    "parent": "gm",
+    "label": "Memo: modal kerja musiman",
+    "formula": "hari daun + hari matang + hari barang jadi + saldo pita",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "PR-E1.4; PR-E2.1; PR-E5.5; PR-E6.2",
+    "fsli": "Persediaan bahan siap racik",
+    "_t": "N",
+    "i": "wc"
+   },
+   {
+    "id": "conv",
+    "parent": "cu",
+    "label": "Konversi pabrik per pak",
+    "formula": "(overhead pabrik + penyusutan mesin) ÷ pak",
+    "unit": "Rp/pak",
+    "lever": "kapasitas",
+    "steps": "PR-E4.2; PR-E4.4",
+    "fsli": "Persediaan barang dalam proses",
+    "_t": "N",
+    "i": "conv"
+   },
+   {
+    "id": "ppn",
+    "parent": "gm",
+    "label": "Memo: PPN hasil tembakau per pak (pungutan)",
+    "formula": "tarif × harga jual eceran",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "steps": "PR-E6.3",
+    "fsli": "PPN hasil tembakau dibayar di muka",
+    "_t": "N",
+    "i": "ppn"
+   },
+   {
+    "id": "guar",
+    "parent": "gm",
+    "label": "Memo: beban jaminan dan bunga penundaan",
+    "formula": "% × nilai ditunda × waktu",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E6.5",
+    "fsli": "Beban jaminan dan bunga",
+    "_t": "N",
+    "i": "guar"
+   }
+  ],
+  "catatan": "Margin rokok dibatasi harga banderol, sehingga kenaikan tarif cukai hanya bisa diteruskan sebagian; modal kerja musiman besar karena daun ditimbun sebelum dipakai."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan penjualan",
+    "lk": "P&L",
+    "steps": "PR-E7.4",
+    "driver": "pak × harga neto",
+    "var": "volume, harga neto",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok penjualan – bahan dan konversi",
+    "lk": "P&L",
+    "steps": "PR-E7.4",
+    "driver": "pak × biaya per pak",
+    "var": "biaya per pak",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban cukai dan pajak rokok dalam beban pokok",
+    "lk": "P&L",
+    "steps": "PR-E6.6",
+    "driver": "pak terjual × (cukai + pajak) melekat per pak",
+    "var": "tarif cukai",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban jaminan dan bunga",
+    "lk": "P&L",
+    "steps": "PR-E6.5",
+    "driver": "% × nilai jaminan × waktu",
+    "var": "jangka tunda",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan tembakau dan cengkeh",
+    "lk": "BS",
+    "steps": "PR-E1.4",
+    "driver": "kg × harga grade",
+    "var": "hari bahan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Uang muka pembelian bahan",
+    "lk": "BS",
+    "steps": "PR-E1.5",
+    "driver": "uang muka − pasokan",
+    "var": "saldo muka",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan bahan siap racik",
+    "lk": "BS",
+    "steps": "PR-E2.5",
+    "driver": "kg matang × biaya",
+    "var": "umur pematangan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang dalam proses",
+    "lk": "BS",
+    "steps": "PR-E3.5; PR-E4.4",
+    "driver": "bahan + upah borongan + overhead + penyusutan mesin",
+    "var": "kg dalam proses",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang jadi",
+    "lk": "BS",
+    "steps": "PR-E5.5; PR-E6.2",
+    "driver": "pak × biaya per pak (termasuk cukai dan pajak melekat)",
+    "var": "hari barang jadi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan pita cukai",
+    "lk": "BS",
+    "steps": "PR-E5.2; PR-E6.2",
+    "driver": "pita ditebus (cukai + pajak rokok) − pita ditempel",
+    "var": "lembar tersisa",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang cukai",
+    "lk": "BS",
+    "steps": "PR-E6.1; PR-E6.5; PR-E6.7",
+    "driver": "nilai pita ditebus tunda (atau cukai saat keluar) − dilunasi",
+    "var": "penundaan, tarif",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang pajak rokok",
+    "lk": "BS",
+    "steps": "PR-E6.4",
+    "driver": "% × cukai ditebus − disetor",
+    "var": "pajak rokok",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas diskon dan promosi",
+    "lk": "BS",
+    "steps": "PR-E7.3",
+    "driver": "faktur × % diskon dan promosi",
+    "var": "diskon",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "PR-E7.5",
+    "driver": "faktur − pembayaran",
+    "var": "umur piutang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Cadangan penurunan nilai persediaan",
+    "lk": "BS",
+    "steps": "PR-E2.4",
+    "driver": "nilai buku − NRV",
+    "var": "nilai bersih terealisasi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban kerugian produksi abnormal",
+    "lk": "P&L",
+    "steps": "PR-E3.4; PR-E8.2; PR-E8.4",
+    "driver": "selisih tak wajar × biaya per kg",
+    "var": "yield, susut",
+    "_t": "R"
+   },
+   {
+    "fsli": "PPN hasil tembakau dibayar di muka",
+    "lk": "BS",
+    "steps": "PR-E6.3",
+    "driver": "tarif × harga jual eceran × pak, dibayar saat tebus pita",
+    "var": "tarif efektif, harga eceran",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang usaha – pemasok bahan",
+    "lk": "BS",
+    "steps": "PR-E1.3",
+    "driver": "tagihan lot − pembayaran",
+    "var": "hari bayar pemasok",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Pita terpakai = pak baik berpita",
+    "model": "pak baik dari lini kemas (PR-E5.2)",
+    "lapor": "Catatan pemakaian pita dan laporan ke otoritas (PR-E5.3)",
+    "selisih": "Selisih = pita rusak atau hilang atau pak tanpa pita",
+    "status": "usulan"
+   },
+   {
+    "cek": "Cukai terutang model = cukai dibayar",
+    "model": "batang keluar × tarif per batang (PR-E6.3)",
+    "lapor": "Bukti bayar cukai dan saldo utang cukai di buku besar",
+    "selisih": "Selisih = golongan atau tarif salah atau pengeluaran tak tercatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Berat tembakau seimbang",
+    "model": "kg daun masuk gudang − susut simpan − racikan dikeluarkan (PR-E2.2)",
+    "lapor": "Hasil opname fisik gudang daun (PR-E8.1)",
+    "selisih": "Selisih = susut tak wajar atau lot hilang",
+    "status": "usulan"
+   },
+   {
+    "cek": "Upah borongan model = upah dibayar",
+    "model": "Σ setoran pelinting ÷ 1.000 × tarif (PR-E4.4)",
+    "lapor": "Akun upah langsung di buku besar dan bukti pembayaran upah",
+    "selisih": "Selisih = setoran tak terbayar atau upah ganda",
+    "status": "usulan"
+   },
+   {
+    "cek": "Nilai pita ditebus model = dokumen pemesanan cukai dan bukti bayar",
+    "model": "Lembar ditebus × nilai per lembar (PR-E6.1)",
+    "lapor": "Dokumen pemesanan cukai dari otoritas dan mutasi rekening koran",
+    "selisih": "Selisih = pita belum tercatat atau bayar ganda",
+    "status": "usulan"
+   },
+   {
+    "cek": "PPN hasil tembakau model = bukti setor",
+    "model": "Tarif × harga jual eceran × pak ditebus (PR-E6.3)",
+    "lapor": "Bukti setor pajak dan saldo PPN dibayar di muka di buku besar",
+    "selisih": "Selisih = dasar eceran atau tarif salah",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Belum ada angka klien. Cukai dan pajak rokok ditebus lewat pita, menempel ke barang jadi, dan baru menjadi beban pokok saat jual; disajikan terpisah dari biaya bahan supaya tarif bisa ditelusuri. Tarif efektif PPN hasil tembakau dan mode pelunasan per golongan perlu dikonfirmasi ke aturan berlaku."
+ }
+}

@@ -1,0 +1,340 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,*,0
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,40000
+L1.9.HC_DASAR,k=LANGSUNG,*,76
+L1.9.GAJI_POKOK,k=LANGSUNG,*,9000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,2000000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,30
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,7000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,25
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,16000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,4000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,10
+L1.9.GAJI_POKOK,k=JUAL,*,14000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,30
+L1.9.GAJI_POKOK,k=UMUM,*,18000000
+L1.9.TUNJANGAN,k=UMUM,*,5000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,150000000
+L1.9.IMBALAN_KERJA,,2027-02,150000000
+L1.9.IMBALAN_KERJA,,2027-03,150000000
+L1.9.BAYAR_PESANGON,,2027-02,200000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,150000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,800000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,30000000
+L1.8.PROMOSI_DASAR,,*,50000000
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=peralatan kilang dan pabrik pupuk,*,PABRIK
+L1.11.UMUR,a=peralatan kilang dan pabrik pupuk,*,300
+L1.11.TGL,a=peralatan kilang dan pabrik pupuk,*,2022-01
+L1.11.HARGA_AWAL,a=peralatan kilang dan pabrik pupuk,*,2400000000000
+L1.11.AKUM_AWAL,a=peralatan kilang dan pabrik pupuk,*,900000000000
+L1.11.TUJUAN,a=tangki timbun baru,*,PABRIK
+L1.11.UMUR,a=tangki timbun baru,*,240
+L1.11.NILAI_SISA,a=tangki timbun baru,*,0
+L1.11.TUJUAN,a=truk tangki distribusi,*,JUAL
+L1.11.UMUR,a=truk tangki distribusi,*,96
+L1.11.NILAI_SISA,a=truk tangki distribusi,*,3000000000
+L1.11.TGL,a=truk tangki distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=truk tangki distribusi,*,30000000000
+L1.11.AKUM_AWAL,a=truk tangki distribusi,*,12000000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,6000000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,3000000000
+L1.11.BULAN_SIAP,a=tangki timbun baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk tangki distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=truk tangki distribusi,2027-03,15000000000
+L1.12.TUJUAN_SEWA,l=gudang pupuk sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang pupuk sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang pupuk sewaan,*,24
+L1.12.DISKONTO,l=gudang pupuk sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang pupuk sewaan,2027-02,1500000000
+L1.12.BAYAR_SEWA,l=gudang pupuk sewaan,2027-03,1500000000
+L1.12.PREPAID_BAYAR,,2027-01,6000000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.ANGSURAN,f=kredit investasi,2027-01,25000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,25000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,25000000000
+L1.12.PLAFON,f=rekening koran,*,800000000000
+L1.12.KAS_MIN,,*,200000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000000
+L1.13.PPH25,,2027-01,25000000000
+L1.15.PDPT_BUNGA,,2027-01,500000000
+L1.13.KOREKSI,,2027-02,2000000000
+L1.13.PPH25,,2027-02,25000000000
+L1.15.PDPT_BUNGA,,2027-02,500000000
+L1.13.KOREKSI,,2027-03,2000000000
+L1.13.PPH25,,2027-03,25000000000
+L1.15.PDPT_BUNGA,,2027-03,500000000
+L1.15.LAIN_LAIN,,2027-02,200000000
+L1.13.DIVIDEN,,2027-03,150000000000
+L1.11.CAPEX,a=tangki timbun baru,2027-01,20000000000
+L1.11.CAPEX,a=tangki timbun baru,2027-02,15000000000
+L1.1.KURS,,2027-01,16200
+L1.1.KURS,,2027-02,16300
+L1.1.KURS,,2027-03,16250
+L1.14.CKPN_PCT,c=pembeli komersial,*,0.003
+L1.14.DSO,c=pembeli komersial,*,30
+L1.13.PORSI_KENA_PPN,c=pembeli komersial,*,1
+L1.14.CKPN_PCT,c=pemerintah penugasan,*,0.001
+L1.14.DSO,c=pemerintah penugasan,*,60
+L1.13.PORSI_KENA_PPN,c=pemerintah penugasan,*,1
+L1.14.CKPN_PCT,c=pelanggan jasa olah,*,0.005
+L1.14.DSO,c=pelanggan jasa olah,*,30
+L1.13.PORSI_KENA_PPN,c=pelanggan jasa olah,*,1
+L3.PRD80.LINI_PROSES,s=unit proses utama,*,1
+L3.PRD80.KAP_JAM_PROSES,s=unit proses utama,*,180
+L3.PRD80.SHIFT_PROSES,s=unit proses utama,*,3
+L3.PRD80.JAM_SHIFT_PROSES,s=unit proses utama,*,8
+L3.PRD80.HENTI_LAIN,s=unit proses utama,*,0.03
+L3.PRD80.ORANG_LINI,s=unit proses utama,*,12
+L2.E3.BASIS_UPAH,s=unit proses utama,*,BULANAN
+L3.PRD80.LINI_PROSES,s=blending dan tangki penerima,*,1
+L3.PRD80.KAP_JAM_PROSES,s=blending dan tangki penerima,*,300
+L3.PRD80.SHIFT_PROSES,s=blending dan tangki penerima,*,3
+L3.PRD80.JAM_SHIFT_PROSES,s=blending dan tangki penerima,*,8
+L3.PRD80.HENTI_LAIN,s=blending dan tangki penerima,*,0.02
+L3.PRD80.ORANG_LINI,s=blending dan tangki penerima,*,5
+L2.E3.BASIS_UPAH,s=blending dan tangki penerima,*,BULANAN
+L3.PRD80.LINI_PROSES,s=unit amonia dan urea,*,1
+L3.PRD80.KAP_JAM_PROSES,s=unit amonia dan urea,*,40
+L3.PRD80.SHIFT_PROSES,s=unit amonia dan urea,*,3
+L3.PRD80.JAM_SHIFT_PROSES,s=unit amonia dan urea,*,8
+L3.PRD80.HENTI_LAIN,s=unit amonia dan urea,*,0.04
+L3.PRD80.ORANG_LINI,s=unit amonia dan urea,*,8
+L2.E3.BASIS_UPAH,s=unit amonia dan urea,*,BULANAN
+L3.PRD80.HARI_HENTI_TA,,2027-02,10
+L3.PRD80.FAKTOR_OPERASI,,2027-01,0.92
+L3.PRD80.FAKTOR_OPERASI,,2027-02,0.8
+L3.PRD80.FAKTOR_OPERASI,,2027-03,0.9
+L3.PRD80.KAP_NORMAL_PROSES,,*,0.85
+L3.PRD80.HASIL_PCT,p=produk ringan,*,0.3
+L3.PRD80.GABUNGAN,p=produk ringan,*,1
+L3.PRD80.PORSI_UTAMA,p=produk ringan,*,1
+L3.PRD80.SHARE_KANAL,p=produk ringan|c=pembeli komersial,*,1
+L3.PRD80.KOEF_IKUT,p=produk ringan|b=belerang,*,0.003
+L3.PRD80.KOEF_IKUT,p=produk ringan|b=gas sisa terjual,*,0.03
+L3.PRD80.BIAYA_LANJUT,p=produk ringan,*,400000
+L3.PRD80.RESEP_KIMIA,p=produk ringan,*,1.5
+L3.PRD80.HARI_WIP_P,p=produk ringan,*,1
+L3.PRD80.DIO_PRODUK,p=produk ringan,2027-01,15
+L3.PRD80.DIO_PRODUK,p=produk ringan,2027-02,7
+L3.PRD80.DIO_PRODUK,p=produk ringan,2027-03,8
+L3.PRD80.SUSUT_TANGKI,p=produk ringan,*,0.002
+L3.PRD80.HARGA_ACUAN_USD,p=produk ringan,2027-01,760
+L3.PRD80.HARGA_ACUAN_USD,p=produk ringan,2027-02,775
+L3.PRD80.HARGA_ACUAN_USD,p=produk ringan,2027-03,770
+L3.PRD80.PREMI_USD,p=produk ringan,*,15
+L3.PRD80.PENYESUAIAN_HARGA,p=produk ringan,*,-0.01
+L3.PRD80.KLAIM_MUTU,p=produk ringan,*,0.001
+L3.PRD80.BIAYA_JUAL_NRV,p=produk ringan,*,0.03
+L2.E3.REND_PCT,p=produk ringan|s=blending dan tangki penerima,*,0.997
+L2.E3.TIDAK_LEWAT,p=produk ringan|s=unit amonia dan urea,*,YA
+L2.E3.JAM_MESIN_UNIT,p=produk ringan|s=blending dan tangki penerima,*,0.003333333333
+L2.E3.JAM_ORANG_UNIT,p=produk ringan|s=blending dan tangki penerima,*,0.015
+L2.E3.LUAS_PRODUK,p=produk ringan,*,3
+L3.PRD80.HASIL_PCT,p=produk tengah,*,0.4
+L3.PRD80.GABUNGAN,p=produk tengah,*,1
+L3.PRD80.PORSI_UTAMA,p=produk tengah,*,1
+L3.PRD80.SHARE_KANAL,p=produk tengah|c=pembeli komersial,*,0.6
+L3.PRD80.SHARE_KANAL,p=produk tengah|c=pemerintah penugasan,*,0.4
+L3.PRD80.KUOTA_PENUGASAN,p=produk tengah,*,18000
+L3.PRD80.KOEF_IKUT,p=produk tengah|b=belerang,*,0.006
+L3.PRD80.KOEF_IKUT,p=produk tengah|b=gas sisa terjual,*,0.03
+L3.PRD80.BIAYA_LANJUT,p=produk tengah,*,250000
+L3.PRD80.RESEP_KIMIA,p=produk tengah,*,1
+L3.PRD80.REWORK_OFFSPEC,p=produk tengah,*,0.005
+L3.PRD80.HARI_WIP_P,p=produk tengah,*,1
+L3.PRD80.DIO_PRODUK,p=produk tengah,2027-01,20
+L3.PRD80.DIO_PRODUK,p=produk tengah,2027-02,9
+L3.PRD80.DIO_PRODUK,p=produk tengah,2027-03,10
+L3.PRD80.SUSUT_TANGKI,p=produk tengah,*,0.001
+L3.PRD80.STOK_WAJIB,p=produk tengah,*,6000
+L3.PRD80.HARGA_ACUAN_USD,p=produk tengah,2027-01,740
+L3.PRD80.HARGA_ACUAN_USD,p=produk tengah,2027-02,750
+L3.PRD80.HARGA_ACUAN_USD,p=produk tengah,2027-03,745
+L3.PRD80.PREMI_USD,p=produk tengah,*,20
+L3.PRD80.PENYESUAIAN_HARGA,p=produk tengah,*,-0.01
+L3.PRD80.DISKON_VOLUME,p=produk tengah,*,0.01
+L3.PRD80.HET,p=produk tengah,*,9000000
+L3.PRD80.MARGIN_SUBSIDI,p=produk tengah,*,0.05
+L3.PRD80.KOREKSI_VERIF,p=produk tengah,*,0.02
+L3.PRD80.BIAYA_JUAL_NRV,p=produk tengah,*,0.03
+L2.E3.REND_PCT,p=produk tengah|s=blending dan tangki penerima,*,0.997
+L2.E3.TIDAK_LEWAT,p=produk tengah|s=unit amonia dan urea,*,YA
+L2.E3.JAM_MESIN_UNIT,p=produk tengah|s=blending dan tangki penerima,*,0.003333333333
+L2.E3.JAM_ORANG_UNIT,p=produk tengah|s=blending dan tangki penerima,*,0.015
+L2.E3.LUAS_PRODUK,p=produk tengah,*,4
+L3.PRD80.HASIL_PCT,p=produk berat,*,0.22
+L3.PRD80.GABUNGAN,p=produk berat,*,1
+L3.PRD80.PORSI_UTAMA,p=produk berat,*,1
+L3.PRD80.SHARE_KANAL,p=produk berat|c=pembeli komersial,*,1
+L3.PRD80.KOEF_IKUT,p=produk berat|b=belerang,*,0.015
+L3.PRD80.KOEF_IKUT,p=produk berat|b=gas sisa terjual,*,0.03
+L3.PRD80.BIAYA_LANJUT,p=produk berat,*,100000
+L3.PRD80.RESEP_KIMIA,p=produk berat,*,0.5
+L3.PRD80.REWORK_OFFSPEC,p=produk berat,*,0.01
+L3.PRD80.HARI_WIP_P,p=produk berat,*,1.5
+L3.PRD80.DIO_PRODUK,p=produk berat,2027-01,15
+L3.PRD80.DIO_PRODUK,p=produk berat,2027-02,7
+L3.PRD80.DIO_PRODUK,p=produk berat,2027-03,8
+L3.PRD80.SUSUT_TANGKI,p=produk berat,*,0.0005
+L3.PRD80.HARGA_ACUAN_USD,p=produk berat,2027-01,500
+L3.PRD80.HARGA_ACUAN_USD,p=produk berat,2027-02,490
+L3.PRD80.HARGA_ACUAN_USD,p=produk berat,2027-03,505
+L3.PRD80.PREMI_USD,p=produk berat,*,-15
+L3.PRD80.PENYESUAIAN_HARGA,p=produk berat,*,-0.01
+L3.PRD80.DISKON_VOLUME,p=produk berat,*,0.015
+L3.PRD80.KLAIM_MUTU,p=produk berat,*,0.003
+L3.PRD80.BIAYA_JUAL_NRV,p=produk berat,*,0.03
+L2.E3.REND_PCT,p=produk berat|s=blending dan tangki penerima,*,0.997
+L2.E3.TIDAK_LEWAT,p=produk berat|s=unit amonia dan urea,*,YA
+L2.E3.JAM_MESIN_UNIT,p=produk berat|s=blending dan tangki penerima,*,0.003333333333
+L2.E3.JAM_ORANG_UNIT,p=produk berat|s=blending dan tangki penerima,*,0.015
+L2.E3.LUAS_PRODUK,p=produk berat,*,2
+L3.PRD80.TARGET_LAIN,p=pupuk urea,2027-01,25000
+L3.PRD80.TARGET_LAIN,p=pupuk urea,2027-02,11500
+L3.PRD80.TARGET_LAIN,p=pupuk urea,2027-03,24000
+L3.PRD80.SHARE_KANAL,p=pupuk urea|c=pembeli komersial,*,0.3
+L3.PRD80.SHARE_KANAL,p=pupuk urea|c=pemerintah penugasan,*,0.7
+L3.PRD80.KUOTA_PENUGASAN,p=pupuk urea,*,19000
+L3.PRD80.RESEP_GAS,p=pupuk urea,*,22
+L3.PRD80.RESEP_KIMIA,p=pupuk urea,*,2
+L3.PRD80.HARI_WIP_P,p=pupuk urea,*,0.5
+L3.PRD80.DIO_PRODUK,p=pupuk urea,2027-01,10
+L3.PRD80.DIO_PRODUK,p=pupuk urea,2027-02,3
+L3.PRD80.DIO_PRODUK,p=pupuk urea,2027-03,5
+L3.PRD80.SUSUT_TANGKI,p=pupuk urea,*,0.001
+L3.PRD80.STOK_WAJIB,p=pupuk urea,*,2000
+L3.PRD80.HARGA_ACUAN_USD,p=pupuk urea,2027-01,380
+L3.PRD80.HARGA_ACUAN_USD,p=pupuk urea,2027-02,390
+L3.PRD80.HARGA_ACUAN_USD,p=pupuk urea,2027-03,385
+L3.PRD80.PREMI_USD,p=pupuk urea,*,5
+L3.PRD80.HET,p=pupuk urea,*,2250000
+L3.PRD80.MARGIN_SUBSIDI,p=pupuk urea,*,0.1
+L3.PRD80.KOREKSI_VERIF,p=pupuk urea,*,0.02
+L3.PRD80.BIAYA_JUAL_NRV,p=pupuk urea,*,0.03
+L2.E3.REND_PCT,p=pupuk urea|s=blending dan tangki penerima,*,1
+L2.E3.TIDAK_LEWAT,p=pupuk urea|s=unit proses utama,*,YA
+L2.E3.JAM_MESIN_UNIT,p=pupuk urea|s=blending dan tangki penerima,*,0.003333333333
+L2.E3.JAM_ORANG_UNIT,p=pupuk urea|s=blending dan tangki penerima,*,0.015
+L2.E3.LUAS_PRODUK,p=pupuk urea,*,5
+L3.PRD80.TARGET_LAIN,p=jasa olah umpan pelanggan,2027-01,25000
+L3.PRD80.TARGET_LAIN,p=jasa olah umpan pelanggan,2027-02,15000
+L3.PRD80.TARGET_LAIN,p=jasa olah umpan pelanggan,2027-03,25000
+L3.PRD80.PORSI_UTAMA,p=jasa olah umpan pelanggan,*,1
+L3.PRD80.SHARE_KANAL,p=jasa olah umpan pelanggan|c=pelanggan jasa olah,*,1
+L3.PRD80.RESEP_KIMIA,p=jasa olah umpan pelanggan,*,0.8
+L2.E3.REND_PCT,p=jasa olah umpan pelanggan|s=blending dan tangki penerima,*,1
+L2.E3.TIDAK_LEWAT,p=jasa olah umpan pelanggan|s=unit amonia dan urea,*,YA
+L2.E3.JAM_MESIN_UNIT,p=jasa olah umpan pelanggan|s=blending dan tangki penerima,*,0.003333333333
+L2.E3.JAM_ORANG_UNIT,p=jasa olah umpan pelanggan|s=blending dan tangki penerima,*,0.015
+L2.E3.LUAS_PRODUK,p=jasa olah umpan pelanggan,*,1
+L3.PRD80.REND_PUPUK,,*,0.98
+L3.PRD80.HARGA_IKUT,b=belerang,2027-01,2400000
+L3.PRD80.HARGA_IKUT,b=belerang,2027-02,2450000
+L3.PRD80.HARGA_IKUT,b=belerang,2027-03,2500000
+L3.PRD80.BIAYA_JUAL_IKUT,b=belerang,*,0.08
+L3.PRD80.DIO_IKUT,b=belerang,*,20
+L3.PRD80.HARGA_IKUT,b=gas sisa terjual,*,3800000
+L3.PRD80.BIAYA_JUAL_IKUT,b=gas sisa terjual,*,0.04
+L3.PRD80.ACUAN_UMPAN_USD,,2027-01,545
+L3.PRD80.ACUAN_UMPAN_USD,,2027-02,555
+L3.PRD80.ACUAN_UMPAN_USD,,2027-03,550
+L3.PRD80.PREMI_UMPAN_USD,,*,-8
+L3.PRD80.BIAYA_DARAT_UMPAN,,*,250000
+L3.PRD80.DIO_UMPAN,,*,15
+L3.PRD80.HARGA_GAS_USD,,*,6.5
+L3.PRD80.HARGA_KIMIA,,*,25000
+L3.PRD80.DIO_KIMIA,,*,45
+L3.PRD80.ENERGI_GAS_UTAMA,,*,0.9
+L3.PRD80.ENERGI_LISTRIK_UTAMA,,*,35
+L3.PRD80.ENERGI_GAS_PUPUK,,*,5
+L3.PRD80.HARGA_LISTRIK_BELI,,*,1500
+L3.PRD80.JAM_DASAR_UTAMA,,*,0.005555555556
+L3.PRD80.JAM_DASAR_PUPUK,,*,0.025
+L3.PRD80.ORANG_DASAR_UTAMA,,*,0.06
+L3.PRD80.ORANG_DASAR_PUPUK,,*,0.2
+L3.PRD80.LISTRIK_TETAP,,*,3000000000
+L3.PRD80.AIR_UTILITAS,,*,1500000000
+L3.PRD80.PEML_RUTIN,,*,4000000000
+L3.PRD80.PEML_BANGUNAN,,*,800000000
+L3.PRD80.LINGKUNGAN_LIMBAH,,*,1200000000
+L3.PRD80.MUTU_LAB,,*,1000000000
+L3.PRD80.ASURANSI_PABRIK,,*,2200000000
+L3.PRD80.MIN_GAS_HARIAN,,*,16000
+L3.PRD80.MIN_GAS_PCT,,*,0.9
+L3.PRD80.PORSI_BISA_DIAMBIL,,*,0.8
+L3.PRD80.TARIF_OLAH,,*,950000
+L3.PRD80.PORSI_VALAS_UTANG,,*,0.6
+L3.PRD80.ESTIMASI_BONGKAR,,*,600000000000
+L3.PRD80.FAKTOR_NK,,*,0.25
+L3.PRD80.SISA_BULAN_ARO,,*,240
+L3.PRD80.TARIF_AKRESI,,*,0.005
+L3.PRD80.SISA_SUSULAN,,2027-01,20000
+L3.PRD80.SISA_SUSULAN,,2027-02,190000
+L3.PRD80.SISA_SUSULAN,,2027-03,185000
+L3.PRD80.PAKAI_SUSULAN,,2027-01,5000
+L3.PRD80.PAKAI_SUSULAN,,2027-03,30000
+L3.PRD80.KATALIS_PASANG,,2027-02,45000000000
+L3.PRD80.KAP_KATALIS,,2027-01,1100000
+L3.PRD80.KAP_KATALIS,,2027-02,1600000
+L3.PRD80.KAP_KATALIS,,2027-03,1550000
+L3.PRD80.TA_BIAYA_KAP,,2027-02,60000000000
+L3.PRD80.TA_BIAYA_BEBAN,,2027-02,9000000000
+L3.PRD80.TA_HAPUS_SISA,,2027-02,3000000000
+L3.PRD80.SISA_BULAN_TA,,2027-01,2
+L3.PRD80.SISA_BULAN_TA,,2027-02,48
+L3.PRD80.SISA_BULAN_TA,,2027-03,47
+L3.PRD80.REALISASI_BONGKAR,,2027-03,600000000
+L3.PRD80.ONGKOS_DIST,c=pembeli komersial,*,150000
+L3.PRD80.ONGKOS_DIST,c=pemerintah penugasan,*,400000
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_TARIF,,*,1200000
+L2.E3.POOL_AIR_TARIF,,*,250000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,900000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.1
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.5
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.2

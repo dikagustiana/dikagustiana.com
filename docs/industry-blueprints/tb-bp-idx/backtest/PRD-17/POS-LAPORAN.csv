@@ -1,0 +1,42 @@
+id,label_id,arus_saldo,akun_penampung,fsli
+L1.13.PPH_YTD,PPh badan tahun berjalan,MEMO,,Beban pajak penghasilan
+L1.13.PPH,Beban PPh badan bulan ini,ARUS,TB:Beban pajak kini,Beban pajak penghasilan
+L1.13.PAJAK_TANGGUHAN,Beban (manfaat) pajak tangguhan,ARUS,TB:Beban (manfaat) pajak tangguhan,Beban pajak penghasilan – tangguhan
+L1.13.UTANG_PPH,Utang (lebih bayar) PPh badan,SALDO,TB:Utang PPh badan,Utang pajak
+L1.13.PPH_FINAL,Beban PPh final,ARUS,TB:Beban pajak final,Beban pajak final
+L1.13.SALDO_PPH_FINAL,Utang (dibayar di muka) PPh final,SALDO,TB:Utang (dibayar di muka) PPh final,Utang pajak final
+L1.13.PPN_KELUARAN,PPN keluaran,ARUS,TB:Utang PPN (PPN keluaran),Utang PPN
+L1.13.DASAR_BELI_LAIN,Pembelian non-bahan kena PPN,SUBTOTAL,,Dasar PPN masukan
+L1.13.PPN_MASUKAN,PPN masukan,ARUS,TB:PPN masukan,PPN masukan
+L1.13.SETOR_PPN,Setoran PPN,ARUS,TB:Utang PPN (PPN keluaran),Utang PPN
+L1.13.SALDO_PPN,Saldo PPN kurang (lebih) bayar,SALDO,TB:Utang PPN (PPN keluaran),Utang PPN
+L1.13.OCI_UKUR_ULANG,OCI pengukuran kembali imbalan kerja,ARUS,TB:Penghasilan komprehensif lain – akumulasi,Penghasilan komprehensif lain
+L1.13.OCI_LINDUNG,OCI lindung nilai arus kas,ARUS,TB:Penghasilan komprehensif lain – akumulasi,Penghasilan komprehensif lain
+L1.13.OCI,Penghasilan komprehensif lain,SUBTOTAL,,Penghasilan komprehensif lain
+L1.13.AKUM_OCI,Akumulasi penghasilan komprehensif lain,SALDO,TB:Penghasilan komprehensif lain – akumulasi,Penghasilan komprehensif lain – akumulasi
+L1.13.MODAL,Modal disetor,SALDO,TB:Modal disetor,Modal disetor
+L1.13.SALDO_LABA,Saldo laba,SALDO,TB:Saldo laba,Saldo laba
+L1.15.PENDAPATAN,Pendapatan bersih,SUBTOTAL,,Pendapatan
+L1.15.HPP,Beban pokok penjualan,SUBTOTAL,,Beban pokok penjualan
+L1.15.LABA_KOTOR,Laba kotor,SUBTOTAL,,Laba kotor
+L1.15.BEBAN_JUAL,Beban penjualan,SUBTOTAL,,Beban penjualan
+L1.15.BEBAN_UMUM,Beban umum dan administrasi,SUBTOTAL,,Beban umum dan administrasi
+L1.15.LAIN,Pendapatan (beban) lain-lain,SUBTOTAL,,Lain-lain
+L1.15.EBIT,Laba usaha,SUBTOTAL,,Laba usaha
+L1.15.PENY_TOTAL,Penyusutan,SUBTOTAL,,Memo
+L1.15.EBITDA,Laba usaha sebelum penyusutan (EBITDA),SUBTOTAL,,Memo
+L1.15.KEUANGAN,Beban keuangan bersih,SUBTOTAL,,Beban keuangan
+L1.15.LSP,Laba sebelum pajak,SUBTOTAL,,Laba sebelum pajak
+L1.15.LABA_BERSIH,Laba bersih,SUBTOTAL,,Laba bersih
+L1.15.LABA_KOMPREHENSIF,Laba komprehensif,SUBTOTAL,,Laba komprehensif
+L1.15.KAS,Kas dan setara kas,SALDO,TB:Kas dan bank,Kas dan setara kas
+L1.15.MK_ASET,Aset modal kerja,SUBTOTAL,,Aset modal kerja
+L1.15.MK_LIAB,Liabilitas modal kerja,SUBTOTAL,,Liabilitas modal kerja
+L1.15.TOTAL_ASET,Jumlah aset,SUBTOTAL,,Jumlah aset
+L1.15.TOTAL_LIAB,Jumlah liabilitas,SUBTOTAL,,Jumlah liabilitas
+L1.15.EKUITAS,Ekuitas,SUBTOTAL,,Ekuitas
+L1.15.AK_OPERASI,Arus kas operasi,SUBTOTAL,,Laporan arus kas
+L1.15.AK_INVESTASI,Arus kas investasi,SUBTOTAL,,Laporan arus kas
+L1.15.AK_PENDANAAN_DASAR,Arus kas pendanaan sebelum rekening koran,SUBTOTAL,,Laporan arus kas
+L1.15.AK_PENDANAAN,Arus kas pendanaan,SUBTOTAL,,Laporan arus kas
+L1.15.ARUS_KAS_BERSIH,Arus kas bersih,SUBTOTAL,,Laporan arus kas

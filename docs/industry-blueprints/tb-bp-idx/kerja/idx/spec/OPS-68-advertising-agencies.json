@@ -1,0 +1,778 @@
+{
+ "slug": "ops68",
+ "file_code": "OPS-68-advertising-agencies",
+ "title": "Periklanan (Advertising agencies)",
+ "summary": {
+  "ringkasan": "Biro iklan dan agensi komunikasi pemasaran: pitch dan kontrak dengan pengiklan, brief dan perencanaan media, produksi kreatif (jam orang dan biaya produksi pihak ketiga), pembelian dan penayangan media (televisi, digital, luar ruang, cetak), verifikasi tayang dan pelaporan kampanye, penagihan fee dan media, sampai pembayaran ke pemilik media dan penerimaan rebate. Uang digerakkan oleh jam orang (fee dan retainer) dan oleh proyek yang diakui sepanjang kampanye, sementara media adalah arus pass-through bernilai besar.",
+  "batas": "Mulai dari pitch dan kontrak pengiklan; berhenti saat kampanye selesai, ditagih, dan hak pendapatan (fee, komisi, atau bruto) diakui. Bukan bagian siklus ini: penagihan dan piutang (R2C), pembelian peralatan produksi (P2P, FA), gaji bulanan (PAY). Di luar paket: pemilik media luar ruang yang memiliki sendiri papan reklame, layar, atau ruang iklan (aset tetap, sewa lahan, dan penjualan slot; ikut paket konsesi atau sewa). Batas HPP untuk pohon UE: HPP = gaji dan tunjangan staf kreatif, biaya produksi pihak ketiga, biaya media bila prinsipal; di luar HPP = biaya pitch, pemasaran agensi, overhead, bunga, pajak, dan modal kerja media.",
+  "varian": "agensi kreatif dan full service (fee dan retainer) · agensi media (komisi dan pembelian media) · agensi digital dan performa (fee dan persentase belanja iklan) · produksi konten dan acara (proyek)",
+  "sumber": "Engine final: E12 (perantara) pemilik pendapatan kanal media pihak ketiga (komisi media, rebate dan insentif volume, media bruto bila prinsipal; utang media dikelola engine sendiri); E8 (jam orang) pemilik pendapatan kanal fee kreatif (fee, retainer, fee kinerja, produksi yang ditagih balik) dan biaya orang kreatif. Engine yang bukan pemilik kanal mengekspor nol untuk kanal itu. Archetype b2b_services dipakai sebagai pembanding struktur. Tidak ada modul IDX yang sudah jadi untuk sub-industri ini; angka contoh dikosongkan. Standar: PSAK 115 (prinsipal atau agen, aset dan liabilitas kontrak).",
+  "cara_baca": "Tiap halaman OP-E adalah satu tahap operasi. Engine final: E12 menggerakkan kanal media pihak ketiga (nilai media × tingkat komisi, rebate, dan bruto bila prinsipal) dan memegang utang media serta piutang pass-through; E8 menggerakkan kanal fee kreatif (jam kreatif × utilisasi × tarif, retainer, fee kinerja) dan biaya orang. Satu kanal satu pemilik pendapatan; E7 tidak dipakai. Engine pengelola utang sendiri: IF_BELI nol, dasar PPN masukan lewat DASAR_PPN_MASUKAN, utang media di IF_LIAB_OPS_LAIN, IF_DASAR_PIUTANG hanya tagihan yang belum dibayar. Usul tambahan lapis 1: utang media dan piutang pengiklan yang jauh lebih besar dari pendapatan neto karena pass-through; penanda agen atau prinsipal per kampanye; aset kontrak (WIP kreatif); uang muka pengiklan; rebate sebagai pos terpisah. Akar pohon UE adalah laba kotor dengan batas HPP tertulis di batas; FSLI map memuat pembanding model lawan bukti tayang, faktur pemilik media, dan buku besar."
+ },
+ "connections": [
+  "OP-E6 faktur pengiklan -> R2C (piutang bruto media + fee)",
+  "OP-E4 dan OP-E7 tagihan pemilik media -> P2P (utang media)",
+  "OP-E3 produksi pihak ketiga -> P2P",
+  "OP-E3 jam kreatif -> PAY (biaya orang) dan UE (utilisasi)",
+  "OP-E7 rebate volume -> UE (margin kampanye)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Pitch dan kontrak pengiklan",
+   "varian": "semua varian",
+   "tujuan": "Merebut akun pengiklan dan menetapkan kontrak, fee, dan lingkup",
+   "pemicu": "Undangan pitch atau perpanjangan kontrak",
+   "frek": "Per akun",
+   "ue_ringkas": "Struktur kontrak (retainer, proyek, komisi) menentukan siapa memikul risiko jam yang meleset dan media yang dikembalikan.",
+   "start": "Undangan pitch",
+   "end": "Kontrak aktif",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Direktur akun",
+     "text": "Mencatat brief pitch dan menilai kecocokan, konflik kategori, dan anggaran pengiklan.",
+     "doc": "Catatan peluang",
+     "data": "anggaran, kategori",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim kreatif dan strategi",
+     "text": "Mengestimasi jam per peran untuk pitch dan menyusun kredensial.",
+     "doc": "Estimasi jam pitch",
+     "data": "jam pitch",
+     "fsli": "Beban usaha – biaya pitch",
+     "ue": "biaya pitch tidak tertagih (investasi akun baru)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Direktur akun",
+     "text": "Menyusun struktur imbalan: retainer bulanan, fee proyek, dan persentase belanja media.",
+     "doc": "Penawaran imbalan",
+     "data": "retainer, fee, % media",
+     "ue": "billing_rate = biaya jam ÷ (1 − margin)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Legal",
+     "text": "Menyusun kontrak: lingkup, hak kekayaan intelektual, persetujuan materi, syarat pembayaran media, dan siapa menanggung risiko pembayaran ke pemilik media.",
+     "doc": "Kontrak pengiklan",
+     "data": "syarat bayar, tanggung jawab media",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Direktur akun",
+     "text": "Menandatangani kontrak dan mencatat uang muka atau jaminan pengiklan bila ada.",
+     "doc": "Kontrak ditandatangani",
+     "data": "uang muka (Rp)",
+     "fsli": "Uang muka pengiklan (Pendapatan diterima di muka)",
+     "sistem": "Sistem kontrak",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Brief dan perencanaan media",
+   "varian": "semua varian",
+   "tujuan": "Menerjemahkan brief menjadi strategi, anggaran, dan rencana media",
+   "pemicu": "Brief kampanye dari pengiklan",
+   "frek": "Per kampanye",
+   "ue_ringkas": "Anggaran media dan tingkat fee atas media menentukan pendapatan; rencana jam kreatif menentukan biaya.",
+   "start": "Brief diterima",
+   "end": "Rencana kampanye disetujui pengiklan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer akun",
+     "text": "Menerima brief dan menetapkan tujuan, target audiens, anggaran, dan periode kampanye.",
+     "doc": "Brief kampanye",
+     "data": "anggaran total, periode",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Perencana media",
+     "text": "Menyusun rencana media: saluran, durasi, frekuensi, dan harga acuan per saluran.",
+     "doc": "Rencana media",
+     "data": "belanja per saluran, tarif acuan",
+     "ue": "biaya per ribu tayang (CPM) = biaya ÷ tayang × 1000",
+     "sistem": "Perangkat perencanaan media",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Menyusun anggaran jam kreatif dan biaya produksi pihak ketiga per kampanye.",
+     "doc": "Anggaran kampanye",
+     "data": "jam per peran, biaya produksi (Rp)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Perencana media",
+     "text": "Menghitung imbalan agensi: komisi atas media, fee proyek, dan margin diharapkan.",
+     "doc": "Lembar margin kampanye",
+     "data": "fee, komisi, margin",
+     "ue": "margin kampanye = (fee + komisi) − biaya orang − biaya produksi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Direktur akun",
+     "text": "Memperoleh persetujuan pengiklan atas rencana dan anggaran; kampanye diberi kode proyek.",
+     "doc": "Persetujuan rencana",
+     "data": "anggaran disetujui",
+     "sistem": "Sistem proyek",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Produksi kreatif",
+   "varian": "semua varian",
+   "tujuan": "Memproduksi materi kreatif dan mencatat jam orang dan biaya pihak ketiga",
+   "pemicu": "Persetujuan konsep",
+   "frek": "Per materi",
+   "ue_ringkas": "Jam kreatif dan biaya produksi pihak ketiga (studio, sutradara, fotografer) adalah biaya utama; pekerjaan yang belum ditagih menjadi aset kontrak.",
+   "start": "Rencana disetujui",
+   "end": "Materi disetujui pengiklan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "Tim kreatif",
+     "text": "Mengisi timesheet per kampanye dan jenis pekerjaan (konsep, desain, penulisan, revisi).",
+     "doc": "Timesheet",
+     "data": "jam per kampanye",
+     "fsli": "Beban pokok – gaji dan tunjangan staf kreatif",
+     "ue": "billable_utilisation = jam tertagih ÷ jam tersedia",
+     "sistem": "Sistem timesheet",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Produser",
+     "text": "Memesan produksi dari pihak ketiga (studio, bintang iklan, fotografer) dengan anggaran per materi.",
+     "doc": "SPK produksi",
+     "data": "biaya produksi (Rp)",
+     "fsli": "Beban pokok – biaya produksi pihak ketiga",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Produser",
+     "text": "Mencatat biaya produksi belum ditagih sebagai pekerjaan dalam proses sampai ditagih.",
+     "doc": "Laporan WIP produksi",
+     "data": "WIP (Rp)",
+     "fsli": "Aset kontrak (pekerjaan dalam proses)",
+     "ue": "umur WIP",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Mengendalikan revisi di luar lingkup dan mencatat change request.",
+     "doc": "Change request",
+     "data": "jam revisi, nilai tambahan",
+     "ue": "scope creep = jam revisi ÷ jam anggaran",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Direktur kreatif",
+     "text": "Menyerahkan materi ke pengiklan untuk persetujuan dan mencatat tanggal persetujuan.",
+     "doc": "Persetujuan materi",
+     "data": "tanggal setuju",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Pembelian dan penayangan media",
+   "varian": "semua varian",
+   "tujuan": "Memesan slot media dan memastikan penayangan sesuai rencana",
+   "pemicu": "Materi disetujui",
+   "frek": "Per kampanye",
+   "ue_ringkas": "Selisih tarif beli vs tarif tagih media dan rebate adalah margin media; media dibayar sebelum pengiklan membayar menimbulkan kebutuhan modal kerja.",
+   "start": "Materi disetujui",
+   "end": "Media tayang",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Pembeli media",
+     "text": "Menegosiasikan dan memesan slot dengan pemilik media melalui kontrak pembelian (IO atau insertion order).",
+     "doc": "Insertion order",
+     "data": "slot, tarif beli, periode",
+     "ue": "tarif net vs tarif rate card",
+     "sistem": "Sistem pembelian media",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Pembeli media",
+     "text": "Mencatat komitmen media per kampanye dan jadwal pembayaran ke pemilik media.",
+     "doc": "Register komitmen media",
+     "data": "komitmen (Rp), jatuh tempo",
+     "fsli": "Utang media (pemilik media)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Perencana media",
+     "text": "Memantau penayangan dan menyesuaikan alokasi (pindah saluran atau slot) sesuai performa.",
+     "doc": "Laporan tayang harian",
+     "data": "tayang, klik, jangkauan",
+     "ue": "biaya per hasil (CPA, CPC)",
+     "sistem": "Dasbor media",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Pembeli media",
+     "text": "Mencatat media tidak tayang atau tayang kurang dan klaim kompensasi ke pemilik media.",
+     "doc": "Laporan makegood",
+     "data": "nilai kurang tayang (Rp)",
+     "fsli": "Piutang klaim media",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Pembeli media",
+     "text": "Mengonfirmasi tayang akhir bulan dan menyiapkan dasar penagihan.",
+     "doc": "Bukti tayang",
+     "data": "tayang aktual, nilai (Rp)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Verifikasi dan pelaporan kampanye",
+   "varian": "semua varian",
+   "tujuan": "Memverifikasi penayangan dan melaporkan hasil kampanye ke pengiklan",
+   "pemicu": "Periode kampanye berjalan atau selesai",
+   "frek": "Mingguan; akhir kampanye",
+   "ue_ringkas": "Bukti penayangan menjadi dasar tagihan media ke pengiklan; laporan hasil mendukung perpanjangan dan fee berbasis kinerja.",
+   "start": "Kampanye berjalan",
+   "end": "Laporan akhir kampanye diterima",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Analis media",
+     "text": "Mengumpulkan bukti tayang (tear sheet, bukti video, data platform) dan membandingkan dengan pesanan.",
+     "doc": "Bukti tayang",
+     "data": "tayang aktual vs pesanan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Analis media",
+     "text": "Menghitung kinerja: jangkauan, frekuensi, dan hasil sesuai tujuan kampanye.",
+     "doc": "Laporan kinerja",
+     "data": "jangkauan, hasil",
+     "ue": "biaya per hasil aktual vs rencana",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Manajer akun",
+     "text": "Menghitung fee berbasis kinerja atau bonus bila kontrak menyediakannya.",
+     "doc": "Perhitungan fee kinerja",
+     "data": "fee kinerja (Rp)",
+     "fsli": "Pendapatan usaha – fee kinerja",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Menghitung sisa anggaran media dan kreatif serta usulan perpanjangan.",
+     "doc": "Laporan sisa anggaran",
+     "data": "sisa anggaran (Rp)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer akun",
+     "text": "Menyerahkan laporan akhir kampanye ke pengiklan dan menutup proyek.",
+     "doc": "Laporan akhir",
+     "data": "hasil vs target",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Penagihan dan pengakuan pendapatan",
+   "varian": "semua varian",
+   "tujuan": "Menagih media dan fee ke pengiklan dan mengakui pendapatan",
+   "pemicu": "Bukti tayang atau akhir periode",
+   "frek": "Bulanan; per kampanye",
+   "ue_ringkas": "Pendapatan neto (fee dan komisi) berbeda dari tagihan bruto yang meliputi media; salah klasifikasi bruto vs neto mengubah ukuran pendapatan.",
+   "start": "Bukti tayang tersedia",
+   "end": "Faktur terbit dan pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Admin penagihan",
+     "text": "Menarik bukti tayang dan jam disetujui untuk periode tagih.",
+     "doc": "Rekap tagihan",
+     "data": "nilai media, jam",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Admin penagihan",
+     "text": "Menyusun faktur: media (pass-through), fee agensi, dan biaya produksi yang ditagih balik.",
+     "doc": "Draf faktur",
+     "data": "nilai media, fee, produksi",
+     "fsli": "Piutang usaha",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menilai peran agen atau prinsipal per kampanye; bila agen, hanya fee dan komisi diakui sebagai pendapatan, media tidak.",
+     "doc": "Kertas kerja agen-prinsipal",
+     "data": "peran, pendapatan neto",
+     "fsli": "Pendapatan usaha – fee dan komisi agensi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Bila prinsipal, mengakui pendapatan bruto sebesar tagihan media dan beban pokok sebesar biaya media.",
+     "doc": "Jurnal pendapatan bruto",
+     "data": "pendapatan bruto (Rp)",
+     "fsli": "Pendapatan usaha – penjualan media (bruto)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntan",
+     "text": "Mengurangi uang muka pengiklan sesuai tagihan; mengakui aset kontrak untuk pekerjaan yang belum ditagih.",
+     "doc": "Jurnal aset kontrak",
+     "data": "aset kontrak, uang muka terpakai",
+     "fsli": "Aset kontrak (pekerjaan dalam proses); Uang muka pengiklan (Pendapatan diterima di muka)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Pembayaran media dan rebate",
+   "varian": "semua varian",
+   "tujuan": "Membayar pemilik media dan menerima rebate atau insentif volume",
+   "pemicu": "Jatuh tempo pemilik media",
+   "frek": "Bulanan",
+   "ue_ringkas": "Pembayaran ke pemilik media biasanya mendahului atau setara tagihan pengiklan; rebate volume adalah pendapatan margin yang dihitung di akhir periode.",
+   "start": "Jatuh tempo",
+   "end": "Utang media disetel dan rebate diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf keuangan",
+     "text": "Mencocokkan tagihan pemilik media dengan insertion order dan bukti tayang.",
+     "doc": "Rekonsiliasi tagihan media",
+     "data": "selisih tagihan (Rp)",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf keuangan",
+     "text": "Menjadwalkan pembayaran sesuai jatuh tempo kontrak dan ketersediaan kas; menahan pembayaran bila pengiklan belum membayar sesuai klausul.",
+     "doc": "Jadwal pembayaran media",
+     "data": "jatuh tempo, kas tersedia",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Treasuri",
+     "text": "Membayar pemilik media.",
+     "doc": "Bukti pembayaran",
+     "data": "pembayaran (Rp)",
+     "fsli": "Utang media (pemilik media)",
+     "ue": "hari utang media vs hari piutang pengiklan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Pembeli media",
+     "text": "Menghitung rebate atau insentif volume dari pemilik media atas pembelian agregat.",
+     "doc": "Perhitungan rebate",
+     "data": "rebate (Rp)",
+     "fsli": "Pendapatan usaha – rebate dan insentif media",
+     "ue": "rebate % = rebate ÷ belanja media",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Direktur keuangan",
+     "text": "Meninjau margin per kampanye dan selisih modal kerja media.",
+     "doc": "Laporan margin kampanye",
+     "data": "margin (Rp), modal kerja media (Rp)",
+     "ue": "margin kampanye aktual vs rencana",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor per kampanye = (fee + komisi + rebate + fee kinerja [+ media bruto bila prinsipal]) − (biaya orang kreatif + biaya produksi pihak ketiga [+ biaya media bila bruto]); di luar HPP: biaya pitch, overhead, bunga, pajak; utilisasi jam kreatif dan selisih modal kerja media adalah penggerak",
+  "nodes": [
+   {
+    "id": "m",
+    "label": "Laba kotor per kampanye",
+    "formula": "fee + komisi + rebate + fee kinerja − biaya orang − biaya produksi − media bruto",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "OP-E2.4, OP-E7.5",
+    "fsli": "Laba kotor",
+    "_t": "N",
+    "i": "m"
+   },
+   {
+    "id": "rev",
+    "parent": "m",
+    "label": "Pendapatan agensi",
+    "formula": "fee + komisi + rebate + fee kinerja",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E6.3, OP-E7.4",
+    "fsli": "Pendapatan usaha",
+    "_t": "N",
+    "i": "rev"
+   },
+   {
+    "id": "fee",
+    "parent": "rev",
+    "label": "Fee dan retainer",
+    "formula": "retainer + fee proyek",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E1.3, OP-E6.3",
+    "fsli": "Pendapatan usaha – fee dan komisi agensi",
+    "_t": "N",
+    "i": "fee"
+   },
+   {
+    "id": "com",
+    "parent": "rev",
+    "label": "Komisi media",
+    "formula": "% × belanja media",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E2.4, OP-E6.3",
+    "fsli": "Pendapatan usaha – fee dan komisi agensi",
+    "_t": "N",
+    "i": "com"
+   },
+   {
+    "id": "reb",
+    "parent": "rev",
+    "label": "Rebate media",
+    "formula": "rebate % × belanja media",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E7.4",
+    "fsli": "Pendapatan usaha – rebate dan insentif media",
+    "_t": "N",
+    "i": "reb"
+   },
+   {
+    "id": "perf",
+    "parent": "rev",
+    "label": "Fee kinerja",
+    "formula": "bonus atas hasil vs target",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E5.3",
+    "fsli": "Pendapatan usaha – fee kinerja",
+    "_t": "N",
+    "i": "perf"
+   },
+   {
+    "id": "cost",
+    "parent": "m",
+    "label": "HPP kampanye",
+    "formula": "orang + produksi pihak ketiga + media bruto",
+    "unit": "Rp",
+    "lever": "biaya",
+    "fsli": "Beban pokok pendapatan",
+    "_t": "N",
+    "i": "cost"
+   },
+   {
+    "id": "staff",
+    "parent": "cost",
+    "label": "Biaya orang kreatif",
+    "formula": "jam tersedia × biaya per jam",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.1",
+    "fsli": "Beban pokok – gaji dan tunjangan staf kreatif",
+    "_t": "N",
+    "i": "staff"
+   },
+   {
+    "id": "hrs",
+    "parent": "staff",
+    "label": "Jam tertagih",
+    "formula": "jam tersedia × utilisasi",
+    "unit": "jam",
+    "lever": "volume",
+    "steps": "OP-E3.1, OP-E3.4",
+    "_t": "N",
+    "i": "hrs"
+   },
+   {
+    "id": "prod",
+    "parent": "cost",
+    "label": "Biaya produksi pihak ketiga",
+    "formula": "SPK produksi aktual",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.2",
+    "fsli": "Beban pokok – biaya produksi pihak ketiga",
+    "_t": "N",
+    "i": "prod"
+   },
+   {
+    "id": "media",
+    "parent": "cost",
+    "label": "Biaya media (bila bruto)",
+    "formula": "tarif beli × slot",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E4.1, OP-E4.2",
+    "fsli": "Beban pokok – biaya media (bruto)",
+    "_t": "N",
+    "i": "media"
+   },
+   {
+    "id": "wip",
+    "parent": "m",
+    "label": "Memo: Aset kontrak",
+    "formula": "biaya belum ditagih",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E3.3, OP-E6.5",
+    "fsli": "Aset kontrak (pekerjaan dalam proses)",
+    "_t": "N",
+    "i": "wip"
+   },
+   {
+    "id": "wc",
+    "parent": "m",
+    "label": "Memo: Selisih modal kerja media",
+    "formula": "hari piutang pengiklan − hari utang media",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "OP-E4.2, OP-E7.3",
+    "fsli": "Utang media (pemilik media)",
+    "_t": "N",
+    "i": "wc"
+   },
+   {
+    "id": "pitch",
+    "parent": "m",
+    "label": "Memo: Biaya pitch",
+    "formula": "jam pitch × biaya per jam",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E1.2",
+    "fsli": "Beban usaha – biaya pitch",
+    "_t": "N",
+    "i": "pitch"
+   }
+  ],
+  "catatan": "Tagihan media meliputi hampir seluruh tagihan tetapi bukan pendapatan agen bila agen bertindak sebagai agen; hari piutang pengiklan yang lebih panjang daripada hari utang media membuat agensi mendanai media dari modal sendiri."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan usaha – fee dan komisi agensi",
+    "lk": "P&L",
+    "steps": "OP-E6.3",
+    "driver": "retainer + fee proyek + % × media",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – penjualan media (bruto)",
+    "lk": "P&L",
+    "steps": "OP-E6.4",
+    "driver": "tagihan media bila prinsipal",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – rebate dan insentif media",
+    "lk": "P&L",
+    "steps": "OP-E7.4",
+    "driver": "rebate % × belanja media",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – fee kinerja",
+    "lk": "P&L",
+    "steps": "OP-E5.3",
+    "driver": "bonus atas hasil vs target",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – gaji dan tunjangan staf kreatif",
+    "lk": "P&L",
+    "steps": "OP-E3.1",
+    "driver": "jam × biaya per jam",
+    "var": "employee_cost_ratio"
+   },
+   {
+    "fsli": "Beban pokok – biaya produksi pihak ketiga",
+    "lk": "P&L",
+    "steps": "OP-E3.2",
+    "driver": "SPK produksi aktual",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – biaya media (bruto)",
+    "lk": "P&L",
+    "steps": "OP-E4.1",
+    "driver": "tarif beli × slot, bila prinsipal",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban usaha – biaya pitch",
+    "lk": "P&L",
+    "steps": "OP-E1.2",
+    "driver": "jam pitch × biaya per jam",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "OP-E6.2",
+    "driver": "faktur belum tertagih",
+    "var": "—"
+   },
+   {
+    "fsli": "Utang media (pemilik media)",
+    "lk": "BS",
+    "steps": "OP-E4.2, OP-E7.3",
+    "driver": "tagihan media − pembayaran",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang klaim media",
+    "lk": "BS",
+    "steps": "OP-E4.4",
+    "driver": "klaim makegood belum diterima",
+    "var": "—"
+   },
+   {
+    "fsli": "Aset kontrak (pekerjaan dalam proses)",
+    "lk": "BS",
+    "steps": "OP-E3.3, OP-E6.5",
+    "driver": "biaya belum ditagih",
+    "var": "—"
+   },
+   {
+    "fsli": "Uang muka pengiklan (Pendapatan diterima di muka)",
+    "lk": "BS",
+    "steps": "OP-E1.5, OP-E6.5",
+    "driver": "uang muka diterima − dipakai",
+    "var": "—"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Tagihan media = tayang terbukti",
+    "model": "Σ nilai pesanan media (OP-E4.1)",
+    "lapor": "Σ nilai pada bukti tayang (OP-E4.5)",
+    "selisih": "selisih = media tak tayang, klaim ke pemilik media",
+    "status": "Cek struktural per kampanye"
+   },
+   {
+    "cek": "Utang media vs konfirmasi pemilik media",
+    "model": "Σ tagihan media − pembayaran (OP-E7.3)",
+    "lapor": "konfirmasi saldo pemilik media dan saldo utang media di buku besar",
+    "selisih": "harus 0 setelah rekonsiliasi",
+    "status": "Pembanding model lawan dokumen pihak luar, bulanan"
+   },
+   {
+    "cek": "Tagihan pemilik media lawan insertion order",
+    "model": "slot × tarif beli menurut insertion order (OP-E4.1)",
+    "lapor": "faktur pemilik media (OP-E7.1)",
+    "selisih": "selisih = tarif atau volume tidak sesuai kontrak, diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar, per faktur"
+   },
+   {
+    "cek": "Jam timesheet vs jam tertagih",
+    "model": "Σ jam disetujui (OP-E3.1)",
+    "lapor": "Σ jam yang terfaktur sebagai fee (OP-E6.2)",
+    "selisih": "selisih = jam write-off atau retainer",
+    "status": "Cek struktural bulanan"
+   },
+   {
+    "cek": "Aset kontrak vs biaya belum ditagih",
+    "model": "Σ biaya produksi belum ditagih (OP-E3.3)",
+    "lapor": "saldo aset kontrak di buku besar",
+    "selisih": "harus 0",
+    "status": "Cek struktural bulanan"
+   },
+   {
+    "cek": "Pendapatan fee dan komisi model lawan buku besar",
+    "model": "retainer + fee proyek + komisi % × media per kampanye (OP-E6.3)",
+    "lapor": "saldo akun pendapatan fee dan komisi di buku besar",
+    "selisih": "selisih di luar pembulatan = diselidiki",
+    "status": "Pembanding model lawan GL, bulanan"
+   }
+  ],
+  "catatan": "Belum ada angka klien dan tidak ada modul IDX untuk sub-industri ini. Pilihan pendapatan neto atau bruto memengaruhi bentuk templat: perlu penanda agen vs prinsipal per kampanye."
+ }
+}

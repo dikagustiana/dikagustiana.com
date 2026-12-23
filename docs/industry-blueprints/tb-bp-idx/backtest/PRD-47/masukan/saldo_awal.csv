@@ -1,0 +1,130 @@
+id,indeks,nilai
+L1.15.KAS,,6000000000
+L1.14.PIUTANG,c=penjualan ready mix,7100000000
+L1.14.CKPN_SALDO,c=penjualan ready mix,106500000
+L1.14.UM_PELANGGAN,c=penjualan ready mix,0
+L1.14.PIUTANG,c=penjualan precast putus,3000000000
+L1.14.CKPN_SALDO,c=penjualan precast putus,30000000
+L1.14.UM_PELANGGAN,c=penjualan precast putus,0
+L1.14.PIUTANG,c=pasokan ke kontrak precast,0
+L1.14.CKPN_SALDO,c=pasokan ke kontrak precast,0
+L1.14.UM_PELANGGAN,c=pasokan ke kontrak precast,0
+L1.14.PIUTANG,c=pemilik swasta,1800000000
+L1.14.CKPN_SALDO,c=pemilik swasta,18000000
+L1.14.UM_PELANGGAN,c=pemilik swasta,0
+L1.14.PIUTANG,c=pemilik pemerintah,0
+L1.14.CKPN_SALDO,c=pemilik pemerintah,0
+L1.14.UM_PELANGGAN,c=pemilik pemerintah,0
+L2.E2.STOK_UNIT,m=semen,480
+L2.E2.SALDO_BAHAN,m=semen,619200000
+L2.E2.STOK_UNIT,m=agregat,3500
+L2.E2.SALDO_BAHAN,m=agregat,857500000
+L2.E2.STOK_UNIT,m=admixture dan air,12000
+L2.E2.SALDO_BAHAN,m=admixture dan air,312000000
+L2.E2.STOK_UNIT,m=besi tulangan,70000
+L2.E2.SALDO_BAHAN,m=besi tulangan,938000000
+L2.E2.SALDO_WIP,p=beton siap pakai mutu rendah,0
+L2.E2.STOK_JADI_UNIT,p=beton siap pakai mutu rendah,0
+L2.E2.SALDO_JADI,p=beton siap pakai mutu rendah,0
+L2.E2.SALDO_WIP,p=beton siap pakai mutu tinggi,0
+L2.E2.STOK_JADI_UNIT,p=beton siap pakai mutu tinggi,0
+L2.E2.SALDO_JADI,p=beton siap pakai mutu tinggi,0
+L2.E2.SALDO_WIP,p=precast struktur,25000000
+L2.E2.STOK_JADI_UNIT,p=precast struktur,180
+L2.E2.SALDO_JADI,p=precast struktur,918000000
+L2.E2.SALDO_WIP,p=precast pelat dan dinding,20000000
+L2.E2.STOK_JADI_UNIT,p=precast pelat dan dinding,300
+L2.E2.SALDO_JADI,p=precast pelat dan dinding,630000000
+L2.E7.STOK_UNIT,m=elemen struktur,0
+L2.E7.SALDO_MATERIAL,m=elemen struktur,0
+L2.E7.CAD_USANG_BAHAN,m=elemen struktur,0
+L2.E7.STOK_UNIT,m=elemen pelat dan dinding,0
+L2.E7.SALDO_MATERIAL,m=elemen pelat dan dinding,0
+L2.E7.CAD_USANG_BAHAN,m=elemen pelat dan dinding,0
+L2.E7.STOK_UNIT,m=grout dan bahan sambung,2000
+L2.E7.SALDO_MATERIAL,m=grout dan bahan sambung,15400000
+L2.E7.CAD_USANG_BAHAN,m=grout dan bahan sambung,0
+L2.E7.VO_SAH_KUM,r=kontrak precast gedung,0
+L2.E7.BUKU_PESANAN,r=kontrak precast gedung,5110000000
+L2.E7.EV_KUM,r=kontrak precast gedung,11300000000
+L2.E7.BIAYA_KUM,r=kontrak precast gedung,12400000000
+L2.E7.PDPT_KUM,r=kontrak precast gedung,14390000000
+L2.E7.TERMIN_KUM,r=kontrak precast gedung,13260000000
+L2.E7.UM_SALDO,r=kontrak precast gedung,624000000
+L2.E7.RETENSI_SALDO,r=kontrak precast gedung,663000000
+L2.E7.NETO_KONTRAK,r=kontrak precast gedung,1130000000
+L2.E7.ASET_KONTRAK,r=kontrak precast gedung,1130000000
+L2.E7.LIAB_KONTRAK,r=kontrak precast gedung,0
+L2.E7.PROVISI_PEML,r=kontrak precast gedung,120000000
+L2.E7.RUGI_KONTRAK_SALDO,r=kontrak precast gedung,0
+L2.E7.VO_SAH_KUM,r=kontrak precast infrastruktur,0
+L2.E7.BUKU_PESANAN,r=kontrak precast infrastruktur,0
+L2.E7.EV_KUM,r=kontrak precast infrastruktur,0
+L2.E7.BIAYA_KUM,r=kontrak precast infrastruktur,0
+L2.E7.PDPT_KUM,r=kontrak precast infrastruktur,0
+L2.E7.TERMIN_KUM,r=kontrak precast infrastruktur,0
+L2.E7.UM_SALDO,r=kontrak precast infrastruktur,0
+L2.E7.RETENSI_SALDO,r=kontrak precast infrastruktur,0
+L2.E7.NETO_KONTRAK,r=kontrak precast infrastruktur,0
+L2.E7.ASET_KONTRAK,r=kontrak precast infrastruktur,0
+L2.E7.LIAB_KONTRAK,r=kontrak precast infrastruktur,0
+L2.E7.PROVISI_PEML,r=kontrak precast infrastruktur,0
+L2.E7.RUGI_KONTRAK_SALDO,r=kontrak precast infrastruktur,0
+L2.E7.KURVA_S_KUM,r=kontrak precast gedung|i=ereksi struktur,0.75
+L2.E7.KURVA_S_KUM,r=kontrak precast gedung|i=ereksi pelat dan dinding,0.7
+L2.E7.KURVA_S_KUM,r=kontrak precast gedung|i=sambungan dan grouting,0.65
+L1.11.HARGA,a=batching plant dan cetakan,8400000000
+L1.11.AKUM,a=batching plant dan cetakan,3100000000
+L1.11.ADP,a=batching plant dan cetakan,0
+L1.11.HARGA,a=truk mixer dan pompa,3600000000
+L1.11.AKUM,a=truk mixer dan pompa,1600000000
+L1.11.ADP,a=truk mixer dan pompa,0
+L1.11.HARGA,a=crane ereksi baru,0
+L1.11.AKUM,a=crane ereksi baru,0
+L1.11.ADP,a=crane ereksi baru,0
+L1.11.HARGA,a=kendaraan operasional lapangan,330000000
+L1.11.AKUM,a=kendaraan operasional lapangan,300000000
+L1.11.ADP,a=kendaraan operasional lapangan,0
+L1.11.HARGA,a=kendaraan pemasaran,240000000
+L1.11.AKUM,a=kendaraan pemasaran,96000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=peralatan kantor,36000000
+L1.11.AKUM,a=peralatan kantor,18000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,8000000000
+L1.12.PINJAMAN,f=rekening koran,2000000000
+L1.12.ROU,l=lahan yard sewaan,0
+L1.12.LIAB_SEWA,l=lahan yard sewaan,0
+L1.12.PREPAID_SALDO,,12000000
+L1.12.AKRUAL,,150000000
+L1.12.PROVISI,,30000000
+L1.14.UTANG_BAHAN,,8000000000
+L1.14.UTANG_LAIN,,400000000
+L1.14.UM_PEMASOK,,90000000
+L1.9.UTANG_GAJI,k=LANGSUNG,40000000
+L1.9.UTANG_BPJS,k=LANGSUNG,11000000
+L1.9.UTANG_THR,k=LANGSUNG,140000000
+L1.9.UTANG_BONUS,k=LANGSUNG,80000000
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,15000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,4000000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,64000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,35000000
+L1.9.UTANG_GAJI,k=STAF_PABRIK,25000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,7000000
+L1.9.UTANG_THR,k=STAF_PABRIK,80000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,90000000
+L1.9.UTANG_GAJI,k=JUAL,9000000
+L1.9.UTANG_BPJS,k=JUAL,2500000
+L1.9.UTANG_THR,k=JUAL,45000000
+L1.9.UTANG_BONUS,k=JUAL,50000000
+L1.9.UTANG_GAJI,k=UMUM,18000000
+L1.9.UTANG_BPJS,k=UMUM,5000000
+L1.9.UTANG_THR,k=UMUM,85000000
+L1.9.UTANG_BONUS,k=UMUM,95000000
+L1.9.LIAB_IMBALAN,,700000000
+L1.13.SALDO_PPN,,420000000
+L1.13.UTANG_PPH,,150000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,15000000
+L1.13.MODAL,,8000000000
+L1.13.SALDO_LABA,,1988100000
+L1.13.AKUM_OCI,,0

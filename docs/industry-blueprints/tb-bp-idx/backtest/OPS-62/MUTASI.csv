@@ -1,0 +1,34 @@
+nama,id,lama,baru
+ton ditagih lupa minimum tagih,L2.E5.TAGIH,"L2.E5.MIN_TAGIH[t,c]",L1.0.NOL
+klaim dihitung sebelum potongan,L2.E5.KLAIM,"(L2.E5.PDPT_KOTOR[t,c] - L2.E5.DISKON[t,c])","L2.E5.PDPT_KOTOR[t,c]"
+retainer dan surcharge dari ton ditagih,L2.E5.VOL_LAYANAN,"L2.E5.TERJUAL[t,c]","L2.E5.TAGIH[t,c]"
+uang muka dihitung dari pendapatan neto,L3.OPS62.UANG_MUKA_TERIMA,"L2.E5.PDPT_KOTOR[t,c]","L2.E5.PDPT_NETO[t,c]"
+dasar piutang tidak dikurangi uang muka diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+uang muka diterima tanpa PPN keluaran,L2.E5.IF_DASAR_PPN, + L2.E5.TERIMA_MUKA[c],
+pungutan titipan dihitung setelah klaim,L2.E5.PUNGUT,"L2.E5.PDPT_KOTOR[t,c] - L2.E5.DISKON[t,c]","L2.E5.PDPT_NETO[t,c]"
+aset kontrak dibagi hari kerja,L2.E5.ASET_KONTRAK,L1.1.HARI_KAL,L1.1.HARI_KERJA
+ton ditimbun lupa residu jalur sortir,L3.OPS62.TON_TIMBUN," + L3.OPS62.RESIDU_SORTIR_PCT * JUMLAH_c(L2.E5.TERJUAL[t=jalur sortir dan daur ulang,c])",
+volume sel dikali kepadatan,L3.OPS62.M3_TERPAKAI_MODEL,) / L3.OPS62.KEPADATAN_URUG),) * L3.OPS62.KEPADATAN_URUG)
+akresi provisi setahun dibebankan sebulan,L2.E5.AKRESI_PROVISI, / L1.0.BULAN_PER_TAHUN,
+PPN masukan lupa pekerjaan penutupan,L2.E5.BLOK_PPN_MASUKAN, + L2.E5.PAKAI_PROVISI[o],
+sanksi tidak masuk pendapatan beban lain,L2.E5.BLOK_PL_LAIN, - JUMLAH_o(L2.E5.BEBAN_DENDA[o]),
+target stok bahan olah memakai pemakaian bulan itu,L2.E5.STOK_TARGET,BERIKUT(L2.E5.PAKAI_M[m]),L2.E5.PAKAI_M[m]
+tarif pool air dikalikan jam alat,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+upah operator tanpa porsi biaya bersama,L2.E5.UPAH_T,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E5.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+trip dihitung dari ton terolah,L3.OPS62.TRIP_ANGKUT,"L2.E5.TAGIH[t,c]","L2.E5.TERJUAL[t,c]"
+angkutan pihak ketiga dari seluruh trip,L2.E6.SEWA_VENDOR,"L2.E6.VOL_SUBKON[v,c]","L2.E6.VOL_BP[v,c]"
+truk tersedia memakai unit akhir bulan itu,L2.E6.UNIT_TERSEDIA,AWAL(L2.E6.UNIT_AKHIR[v]),L2.E6.UNIT_AKHIR[v]
+km kosong sebagai tambahan persen,L2.E6.JARAK_TOTAL,L2.E6.JARAK_MUAT[v] / (L1.0.SATU - L2.E6.KOSONG_PCT[v]),L2.E6.JARAK_MUAT[v] * (L1.0.SATU + L2.E6.KOSONG_PCT[v])
+utilisasi armada memakai seluruh trip,L2.E6.HARI_JALAN,L2.E6.VOL_SENDIRI_V[v],L2.E6.VOL_JUAL_V[v]
+tarif bengkel dikalikan unit-hari terpakai,L2.E6.POOL_BENGKEL_GERAK,L2.E6.UNIT_HARI_SIAP[v],L2.E6.HARI_JALAN[v]
+amortisasi docking lupa saldo pembuka,L2.E6.DOCKING_AMORT, + L2.E6.DOCKING_AMORT_BUKA[v],
+laba pelepasan truk lupa nilai buku,L2.E6.LABA_LEPAS, - L2.E6.BUKU_LEPAS[v],
+PPN masukan lupa pembelian truk dan docking,L2.E6.IF_DASAR_PPN_MASUKAN,L2.E6.IF_CAPEX_LAIN,L1.0.NOL
+uang jalan ikut overhead tunai,L2.E6.IF_OVH_TUNAI,L2.E6.BEBAN_SERVIS[v],L2.E6.BEBAN_SERVIS[v] + L2.E6.BEBAN_UJ[v]
+truk yang dilepas tetap disusutkan,L2.E6.UNIT_BUKA_ASAL, * (L1.0.SATU - L2.E6.PORSI_LEPAS[v]),
+porsi unit dilepas dibagi unit akhir bulan itu,L2.E6.PORSI_LEPAS, / AWAL(L2.E6.UNIT_KELOLA[v]), / L2.E6.UNIT_KELOLA[v]
+dasar penyusutan truk baru memakai harga perolehan kumulatif,L2.E6.CAPEX_SUSUT,L2.E6.CAPEX_UNIT[v] - L2.E6.BRUTO_LEPAS[v],L2.E6.BRUTO_BARU[v]
+truk baru memakai sisa umur truk pembuka,L2.E6.PENY_UNIT_BARU,L2.E6.UMUR_UNIT[v],L2.E6.UNIT_SISA_UMUR[v]
+hari piutang tanpa pendapatan material,L3.OPS62.HARI_PIUTANG, / (L3.OPS62.F_JASA + L3.OPS62.F_MATERIAL), / L3.OPS62.F_JASA
+piutang klaim tidak dibatasi sebesar klaimnya,L2.E6.PIUTANG_KLAIM,"MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KAL)",L2.E6.HARI_KLAIM / L1.1.HARI_KAL
+beban bahan olah dinilai harga beli bulan itu,L2.E5.BIAYA_BAHAN_T,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]

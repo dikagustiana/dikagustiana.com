@@ -1,0 +1,127 @@
+id,indeks,nilai
+L1.15.KAS,,3500000000
+L1.14.PIUTANG,c=pembeli ekspor,11500000000
+L1.14.CKPN_SALDO,c=pembeli ekspor,57500000
+L1.14.PIUTANG,c=distributor dalam negeri,1000000000
+L1.14.CKPN_SALDO,c=distributor dalam negeri,10000000
+L1.14.PIUTANG,c=pabrik pengolahan sendiri,0
+L1.14.CKPN_SALDO,c=pabrik pengolahan sendiri,0
+L1.14.PIUTANG,c=pasar segar dan pengepul,30000000
+L1.14.CKPN_SALDO,c=pasar segar dan pengepul,150000
+L2.E4.POP,h=kohort kolam udang intensif,2850000
+L2.E4.MASUK_KUM,h=kohort kolam udang intensif,3600000
+L2.E4.KELUAR_KUM,h=kohort kolam udang intensif,750000
+L2.E4.UMUR,h=kohort kolam udang intensif,95
+L2.E4.BOBOT,h=kohort kolam udang intensif,0.019
+L2.E4.KG_HIDUP,h=kohort kolam udang intensif,54150
+L2.E4.HASIL_KG_KUM,h=kohort kolam udang intensif,0
+L2.E4.BIO_BIAYA,h=kohort kolam udang intensif,2900000000
+L2.E4.ADJ_NW,h=kohort kolam udang intensif,0
+L2.E4.POP,h=kohort kolam udang tradisional,0
+L2.E4.MASUK_KUM,h=kohort kolam udang tradisional,1600000
+L2.E4.KELUAR_KUM,h=kohort kolam udang tradisional,600000
+L2.E4.UMUR,h=kohort kolam udang tradisional,0
+L2.E4.BOBOT,h=kohort kolam udang tradisional,0
+L2.E4.KG_HIDUP,h=kohort kolam udang tradisional,0
+L2.E4.HASIL_KG_KUM,h=kohort kolam udang tradisional,0
+L2.E4.BIO_BIAYA,h=kohort kolam udang tradisional,0
+L2.E4.ADJ_NW,h=kohort kolam udang tradisional,0
+L2.E4.POP,h=kohort kolam ikan,90000
+L2.E4.MASUK_KUM,h=kohort kolam ikan,100000
+L2.E4.KELUAR_KUM,h=kohort kolam ikan,10000
+L2.E4.UMUR,h=kohort kolam ikan,110
+L2.E4.BOBOT,h=kohort kolam ikan,0.42
+L2.E4.KG_HIDUP,h=kohort kolam ikan,37800
+L2.E4.HASIL_KG_KUM,h=kohort kolam ikan,0
+L2.E4.BIO_BIAYA,h=kohort kolam ikan,640000000
+L2.E4.ADJ_NW,h=kohort kolam ikan,0
+L2.E4.STOK_UNIT,m=pakan pelet,12000
+L2.E4.SALDO_BAHAN,m=pakan pelet,180000000
+L2.E4.STOK_UNIT,m=kapur dan probiotik persiapan,6000
+L2.E4.SALDO_BAHAN,m=kapur dan probiotik persiapan,15000000
+L2.E4.STOK_UNIT,m=obat dan kimia tambak,400
+L2.E4.SALDO_BAHAN,m=obat dan kimia tambak,24000000
+L2.E4.STOK_KG,p=udang panen segar,1500
+L2.E4.SALDO_HASIL,p=udang panen segar,75000000
+L2.E4.STOK_KG,p=ikan panen segar,500
+L2.E4.SALDO_HASIL,p=ikan panen segar,9500000
+L2.E4.UTANG_PLASMA,,0
+L2.E3.STOK_UNIT,m=udang segar tambak sendiri,0
+L2.E3.SALDO_BAHAN,m=udang segar tambak sendiri,0
+L2.E3.STOK_UNIT,m=udang segar pemasok,3000
+L2.E3.SALDO_BAHAN,m=udang segar pemasok,238800000
+L2.E3.STOK_UNIT,m=ikan segar tambak sendiri,0
+L2.E3.SALDO_BAHAN,m=ikan segar tambak sendiri,0
+L2.E3.STOK_UNIT,m=ikan segar pemasok,600
+L2.E3.SALDO_BAHAN,m=ikan segar pemasok,14220000
+L2.E3.STOK_UNIT,m=karton dan kemasan,8000
+L2.E3.SALDO_BAHAN,m=karton dan kemasan,96000000
+L2.E3.STOK_UNIT,m=air dan es glazing,5000
+L2.E3.SALDO_BAHAN,m=air dan es glazing,2000000
+L2.E3.SALDO_WIP,p=udang beku headless ukuran besar,110000000
+L2.E3.STOK_JADI_UNIT,p=udang beku headless ukuran besar,21000
+L2.E3.SALDO_JADI,p=udang beku headless ukuran besar,2583000000
+L2.E3.SALDO_WIP,p=udang beku headless ukuran kecil,70000000
+L2.E3.STOK_JADI_UNIT,p=udang beku headless ukuran kecil,13000
+L2.E3.SALDO_JADI,p=udang beku headless ukuran kecil,1261000000
+L2.E3.SALDO_WIP,p=udang beku kupas,45000000
+L2.E3.STOK_JADI_UNIT,p=udang beku kupas,7000
+L2.E3.SALDO_JADI,p=udang beku kupas,994000000
+L2.E3.SALDO_WIP,p=fillet ikan beku,15000000
+L2.E3.STOK_JADI_UNIT,p=fillet ikan beku,3500
+L2.E3.SALDO_JADI,p=fillet ikan beku,192500000
+L2.E3.STOK_IKUTAN_UNIT,b=kepala dan kulit udang,5000
+L2.E3.SALDO_IKUTAN,b=kepala dan kulit udang,20000000
+L2.E3.STOK_IKUTAN_UNIT,b=tulang dan kepala ikan,1000
+L2.E3.SALDO_IKUTAN,b=tulang dan kepala ikan,2200000
+L1.11.HARGA,a=lini pembekuan dan cold storage,9000000000
+L1.11.AKUM,a=lini pembekuan dan cold storage,3600000000
+L1.11.ADP,a=lini pembekuan dan cold storage,0
+L1.11.HARGA,a=kolam dan saluran tambak,6000000000
+L1.11.AKUM,a=kolam dan saluran tambak,1800000000
+L1.11.ADP,a=kolam dan saluran tambak,0
+L1.11.HARGA,a=kincir dan pompa tambak baru,0
+L1.11.AKUM,a=kincir dan pompa tambak baru,0
+L1.11.ADP,a=kincir dan pompa tambak baru,0
+L1.11.HARGA,a=truk berpendingin,900000000
+L1.11.AKUM,a=truk berpendingin,360000000
+L1.11.ADP,a=truk berpendingin,0
+L1.11.HARGA,a=peralatan kantor,120000000
+L1.11.AKUM,a=peralatan kantor,60000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,6000000000
+L1.12.PINJAMAN,f=rekening koran,1500000000
+L1.12.ROU,l=cold storage sewaan,0
+L1.12.LIAB_SEWA,l=cold storage sewaan,0
+L1.12.PREPAID_SALDO,,30000000
+L1.12.AKRUAL,,60000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,1700000000
+L1.14.UTANG_LAIN,,300000000
+L1.9.UTANG_GAJI,k=LANGSUNG,75000000
+L1.9.UTANG_BPJS,k=LANGSUNG,18000000
+L1.9.UTANG_THR,k=LANGSUNG,380000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,8000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,2000000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,40000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,12000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,3000000
+L1.9.UTANG_THR,k=STAF_PABRIK,60000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,6000000
+L1.9.UTANG_BPJS,k=JUAL,1500000
+L1.9.UTANG_THR,k=JUAL,27000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,11000000
+L1.9.UTANG_BPJS,k=UMUM,2500000
+L1.9.UTANG_THR,k=UMUM,55000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,450000000
+L1.13.SALDO_PPN,,120000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,15000000000
+L1.13.SALDO_LABA,,9848570000
+L1.13.AKUM_OCI,,0

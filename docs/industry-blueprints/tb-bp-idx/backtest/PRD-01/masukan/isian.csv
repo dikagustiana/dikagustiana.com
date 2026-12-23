@@ -1,0 +1,273 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L2.E3.VOL_JUAL,p=pati|c=industri pengguna,2027-01,30000
+L2.E3.VOL_JUAL,p=pati|c=industri pengguna,2027-02,33000
+L2.E3.VOL_JUAL,p=pati|c=industri pengguna,2027-03,25000
+L2.E3.VOL_JUAL,p=pati|c=distributor,2027-01,20000
+L2.E3.VOL_JUAL,p=pati|c=distributor,2027-02,23000
+L2.E3.VOL_JUAL,p=pati|c=distributor,2027-03,17000
+L2.E3.VOL_JUAL,p=tepung|c=industri pengguna,2027-01,24000
+L2.E3.VOL_JUAL,p=tepung|c=industri pengguna,2027-02,27000
+L2.E3.VOL_JUAL,p=tepung|c=industri pengguna,2027-03,20000
+L2.E3.VOL_JUAL,p=tepung|c=distributor,2027-01,16000
+L2.E3.VOL_JUAL,p=tepung|c=distributor,2027-02,18000
+L2.E3.VOL_JUAL,p=tepung|c=distributor,2027-03,13000
+L3.PRD01.HARGA_GRADE_ATAS,p=pati|c=industri pengguna,*,13000
+L3.PRD01.HARGA_GRADE_ATAS,p=pati|c=distributor,*,13500
+L3.PRD01.HARGA_GRADE_ATAS,p=tepung|c=industri pengguna,*,11000
+L3.PRD01.HARGA_GRADE_ATAS,p=tepung|c=distributor,*,11500
+L3.PRD01.HARGA_GRADE_BAWAH,p=pati|c=industri pengguna,*,11500
+L3.PRD01.HARGA_GRADE_BAWAH,p=pati|c=distributor,*,12000
+L3.PRD01.HARGA_GRADE_BAWAH,p=tepung|c=industri pengguna,*,9800
+L3.PRD01.HARGA_GRADE_BAWAH,p=tepung|c=distributor,*,10000
+L3.PRD01.PORSI_GRADE_ATAS,p=pati,*,0.8
+L3.PRD01.PORSI_GRADE_ATAS,p=tepung,*,0.7
+L2.E3.DISKON_PCT,p=pati|c=industri pengguna,*,0.03
+L2.E3.DISKON_PCT,p=pati|c=distributor,*,0.06
+L2.E3.DISKON_PCT,p=tepung|c=industri pengguna,*,0.02
+L2.E3.DISKON_PCT,p=tepung|c=distributor,*,0.05
+L2.E3.KLAIM_PCT,p=pati|c=industri pengguna,*,0.01
+L2.E3.KLAIM_PCT,p=tepung|c=industri pengguna,*,0.005
+L2.E3.RETUR_PCT,p=pati|c=industri pengguna,*,0.01
+L2.E3.RETUR_PCT,p=pati|c=distributor,*,0.02
+L2.E3.RETUR_PCT,p=tepung|c=industri pengguna,*,0.01
+L2.E3.RETUR_PCT,p=tepung|c=distributor,*,0.03
+L3.PRD01.HARGA_IKUTAN_L3,b=ampas dan bungkil,2027-01,600
+L3.PRD01.HARGA_IKUTAN_L3,b=ampas dan bungkil,2027-02,600
+L3.PRD01.HARGA_IKUTAN_L3,b=ampas dan bungkil,2027-03,650
+L3.PRD01.BIAYA_OLAH_IKUTAN,b=ampas dan bungkil,*,0.1
+L2.E3.DIO_IKUTAN,b=ampas dan bungkil,*,5
+L3.PRD01.HARGA_IKUTAN_L3,b=limbah persiapan,*,200
+L3.PRD01.BIAYA_OLAH_IKUTAN,b=limbah persiapan,*,0.2
+L2.E3.DIO_IKUTAN,b=limbah persiapan,*,3
+L2.E3.LINI,s=persiapan bahan,*,1
+L2.E3.SHIFT,s=persiapan bahan,*,2
+L2.E3.JAM_SHIFT,s=persiapan bahan,*,8
+L2.E3.BASIS_UPAH,s=persiapan bahan,*,JAM
+L2.E3.LINI,s=proses utama,*,1
+L2.E3.SHIFT,s=proses utama,*,2
+L2.E3.JAM_SHIFT,s=proses utama,*,8
+L2.E3.BASIS_UPAH,s=proses utama,*,BULANAN
+L2.E3.LINI,s=pengeringan,*,2
+L2.E3.SHIFT,s=pengeringan,*,1
+L2.E3.JAM_SHIFT,s=pengeringan,*,8
+L2.E3.BASIS_UPAH,s=pengeringan,*,JAM
+L2.E3.LINI,s=kemas,*,1
+L2.E3.SHIFT,s=kemas,*,1
+L2.E3.JAM_SHIFT,s=kemas,*,8
+L2.E3.BASIS_UPAH,s=kemas,*,BORONG
+L3.PRD01.HENTI_TAHAP,s=persiapan bahan,*,0.05
+L3.PRD01.HENTI_TAHAP,s=proses utama,*,0.1
+L3.PRD01.HENTI_TAHAP,s=pengeringan,*,0.05
+L2.E3.SHIFT_CADANGAN,s=proses utama,*,1
+L2.E3.SHIFT_CADANGAN,s=pengeringan,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=proses utama,*,18000000
+L2.E3.BIAYA_SHIFT_DASAR,s=pengeringan,*,9000000
+L3.PRD01.JAM_PERSIAPAN,p=pati,*,0.001
+L3.PRD01.JAM_PROSES,p=pati,*,0.0012
+L2.E3.JAM_MESIN_UNIT,p=pati|s=pengeringan,*,0.002
+L2.E3.JAM_MESIN_UNIT,p=pati|s=kemas,*,0.0015
+L3.PRD01.JAM_ORANG_TAHAP,p=pati|s=persiapan bahan,*,0.002
+L3.PRD01.JAM_ORANG_TAHAP,p=pati|s=proses utama,*,0.0015
+L3.PRD01.JAM_ORANG_TAHAP,p=pati|s=pengeringan,*,0.001
+L3.PRD01.JAM_ORANG_TAHAP,p=pati|s=kemas,*,0.004
+L3.PRD01.JAM_PERSIAPAN,p=tepung,*,0.0008
+L3.PRD01.JAM_PROSES,p=tepung,*,0.0014
+L2.E3.JAM_MESIN_UNIT,p=tepung|s=pengeringan,*,0.0025
+L2.E3.JAM_MESIN_UNIT,p=tepung|s=kemas,*,0.002
+L3.PRD01.JAM_ORANG_TAHAP,p=tepung|s=persiapan bahan,*,0.0025
+L3.PRD01.JAM_ORANG_TAHAP,p=tepung|s=proses utama,*,0.002
+L3.PRD01.JAM_ORANG_TAHAP,p=tepung|s=pengeringan,*,0.0012
+L3.PRD01.JAM_ORANG_TAHAP,p=tepung|s=kemas,*,0.005
+L3.PRD01.KAP_NORMAL_L3,,*,0.85
+L2.E3.TARIF_BORONG,s=kemas,*,120
+L1.9.TARIF_JAM_HARIAN,,*,20000
+L3.PRD01.REND_PERSIAPAN,p=pati,*,0.9
+L3.PRD01.KADAR_ZAT,p=pati,*,0.4
+L3.PRD01.LOSS_STANDAR,p=pati,*,0.05
+L3.PRD01.SUSUT_KERING,p=pati,*,0.2
+L3.PRD01.REND_KEMAS,p=pati,*,0.99
+L3.PRD01.KOEF_LIMBAH,p=pati,*,0.06
+L3.PRD01.KOEF_AMPAS,p=pati,*,0.25
+L3.PRD01.REND_PERSIAPAN,p=tepung,*,0.85
+L3.PRD01.KADAR_ZAT,p=tepung,*,0.6
+L3.PRD01.LOSS_STANDAR,p=tepung,*,0.04
+L3.PRD01.SUSUT_KERING,p=tepung,*,0.25
+L3.PRD01.REND_KEMAS,p=tepung,*,0.98
+L3.PRD01.KOEF_LIMBAH,p=tepung,*,0.08
+L3.PRD01.KOEF_AMPAS,p=tepung,*,0.15
+L3.PRD01.RESEP_UTAMA,p=pati,*,1
+L2.E3.RESEP_MASUK,p=pati|m=bahan penolong,*,0.002
+L3.PRD01.KEMASAN_KG,p=pati,*,0.04
+L3.PRD01.PROSES_ULANG,p=pati,*,0.02
+L3.PRD01.RESEP_UTAMA,p=tepung,*,1.05
+L2.E3.RESEP_MASUK,p=tepung|m=bahan penolong,*,0.001
+L3.PRD01.KEMASAN_KG,p=tepung,*,0.05
+L3.PRD01.PROSES_ULANG,p=tepung,*,0.03
+L2.E3.SELISIH_PAKAI,m=bahan baku utama,*,0.01
+L2.E3.SELISIH_PAKAI,m=kemasan,*,0.02
+L3.PRD01.HARGA_KIRIMAN,,2027-01,1500
+L3.PRD01.HARGA_KIRIMAN,,2027-02,1560
+L3.PRD01.HARGA_KIRIMAN,,2027-03,1560
+L3.PRD01.REFAKSI,,*,0.04
+L2.E3.HARGA_LOKAL,m=bahan penolong,*,12000
+L2.E3.HARGA_LOKAL,m=kemasan,*,3000
+L2.E3.DIO_BAHAN,m=bahan baku utama,*,4
+L2.E3.DIO_BAHAN,m=bahan penolong,*,20
+L2.E3.DIO_BAHAN,m=kemasan,*,15
+L3.PRD01.LISTRIK_KG,p=pati,*,0.05
+L3.PRD01.GAS_KG,p=pati,*,0.002
+L3.PRD01.BIOMASSA_KG,p=pati,*,0.08
+L2.E3.ENERGI_UNIT,p=pati|s=kemas|j=listrik,*,0.01
+L3.PRD01.LISTRIK_KG,p=tepung,*,0.04
+L3.PRD01.GAS_KG,p=tepung,*,0.003
+L3.PRD01.BIOMASSA_KG,p=tepung,*,0.1
+L2.E3.ENERGI_UNIT,p=tepung|s=kemas|j=listrik,*,0.012
+L3.PRD01.HARGA_ENERGI_L3,j=listrik,*,1500
+L3.PRD01.HARGA_ENERGI_L3,j=gas,*,6000
+L3.PRD01.HARGA_ENERGI_L3,j=biomassa,*,800
+L2.E3.HARI_WIP,p=pati,*,2
+L2.E3.DIO_JADI,p=pati,*,7
+L2.E3.PENGHAPUSAN_PCT,p=pati,*,0.01
+L2.E3.LUAS_PRODUK,p=pati,*,600
+L2.E3.HARI_WIP,p=tepung,*,1
+L2.E3.DIO_JADI,p=tepung,*,5
+L2.E3.PENGHAPUSAN_PCT,p=tepung,*,0.02
+L2.E3.LUAS_PRODUK,p=tepung,*,400
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,12000000
+L2.E3.POOL_AIR_DASAR,,*,5000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,6000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,3000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,2000000
+L2.E3.POOL_MUTU_DASAR,,*,4000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,1500000
+L2.E3.POOL_LISTRIK_TARIF,,*,20000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,8000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L1.9.HC_DASAR,k=LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,4
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3800000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,3
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,4
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,4
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,3000000
+L1.9.IMBALAN_KERJA,,2027-02,3000000
+L1.9.IMBALAN_KERJA,,2027-03,3000000
+L1.9.BAYAR_PESANGON,,2027-02,5000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,6000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,10000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1000000
+L1.8.KIRIM_UNIT,c=industri pengguna,*,150
+L1.8.KIRIM_UNIT,c=distributor,*,250
+L1.8.KOMISI_PCT,c=distributor,*,0.02
+L1.8.PROMOSI_DASAR,,*,8000000
+L1.8.LISTING,c=distributor,2027-01,4000000
+L1.8.LISTING,c=distributor,2027-02,4000000
+L1.8.LISTING,c=distributor,2027-03,4000000
+L1.14.CKPN_PCT,c=industri pengguna,*,0.01
+L1.14.DSO,c=industri pengguna,*,30
+L1.14.CKPN_PCT,c=distributor,*,0.03
+L1.14.DSO,c=distributor,*,15
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=mesin proses utama,*,PABRIK
+L1.11.UMUR,a=mesin proses utama,*,120
+L1.11.TGL,a=mesin proses utama,*,2022-01
+L1.11.HARGA_AWAL,a=mesin proses utama,*,720000000
+L1.11.AKUM_AWAL,a=mesin proses utama,*,360000000
+L1.11.TUJUAN,a=pengering baru,*,PABRIK
+L1.11.UMUR,a=pengering baru,*,60
+L1.11.NILAI_SISA,a=pengering baru,*,30000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,48000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=pengering baru,2027-01,100000000
+L1.11.CAPEX,a=pengering baru,2027-02,50000000
+L1.11.BULAN_SIAP,a=pengering baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi,*,2027-02
+L1.12.MASA_SEWA,l=gudang barang jadi,*,24
+L1.12.DISKONTO,l=gudang barang jadi,*,0.12
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-02,10000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-03,10000000
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,10000000
+L1.12.PLAFON,f=rekening koran,*,300000000
+L1.12.KAS_MIN,,*,150000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_KENA_PPN,c=industri pengguna,*,1
+L1.13.PORSI_KENA_PPN,c=distributor,*,0.8
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.13.PPH25,,2027-01,5000000
+L1.15.PDPT_BUNGA,,2027-01,200000
+L1.13.KOREKSI,,2027-02,2000000
+L1.13.PPH25,,2027-02,5000000
+L1.15.PDPT_BUNGA,,2027-02,200000
+L1.13.KOREKSI,,2027-03,2000000
+L1.13.PPH25,,2027-03,5000000
+L1.15.PDPT_BUNGA,,2027-03,200000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.13.DIVIDEN,,2027-03,400000000

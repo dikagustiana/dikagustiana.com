@@ -1,0 +1,475 @@
+id,indeks,periode,nilai
+L3.OPS38.HARI_TIDAK_SIAP,v=tug dan tongkang,2027-01,0.500000
+L2.E6.UNIT_HARI_SIAP,v=tug dan tongkang,2027-01,305.000000
+L3.OPS38.HARI_VOYAGE_RATA,v=tug dan tongkang,2027-01,7.566595
+L2.E6.JARAK_TOTAL,v=tug dan tongkang,2027-01,253.146853
+L2.E6.BEBAN_BBM,v=tug dan tongkang,2027-01,11664029749.510456
+L2.E6.BEBAN_RUTE,v=tug dan tongkang,2027-01,1325280000.000000
+L2.E6.BEBAN_TANGANI,v=tug dan tongkang,2027-01,0.000000
+L2.E6.SEWA_VENDOR,v=tug dan tongkang,2027-01,0.000000
+L2.E6.BEBAN_SERVIS,v=tug dan tongkang,2027-01,903600000.000000
+L2.E6.DOCKING_AMORT,v=tug dan tongkang,2027-01,333333333.333333
+L2.E6.DOCKING_SALDO,v=tug dan tongkang,2027-01,5666666666.666667
+L2.E6.PENY_UNIT,v=tug dan tongkang,2027-01,400000000.000000
+L2.E6.LABA_LEPAS,v=tug dan tongkang,2027-01,0.000000
+L2.E6.ASET_UNIT_SALDO,v=tug dan tongkang,2027-01,43600000000.000000
+L2.E6.UPAH_ARMADA,v=tug dan tongkang,2027-01,1624941262.135922
+L2.E6.HARI_JALAN,v=tug dan tongkang,2027-01,272.397436
+L2.E6.OVH_ARMADA,v=tug dan tongkang,2027-01,3315461010.887224
+L2.E6.HPP,v=tug dan tongkang,2027-01,20256469971.251551
+L3.OPS38.TCE_HARI,v=tug dan tongkang,2027-01,53116197.088445
+L2.E6.PAKAI,v=tug dan tongkang|m=bunker,2027-01,903.734266
+L2.E6.PAKAI,v=tug dan tongkang|m=pelumas,2027-01,10429.650350
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,3.846154
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,7.596154
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,741000000.000000
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,7800.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,16302000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,12.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,660000000.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,122265000.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=kontrak angkut per ton,2027-01,16513695000.000000
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,3.076923
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,5.910256
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,650128205.128205
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,7600.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,5201025641.025641
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,64.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=sewa berjangka per hari,2027-01,5201025641.025641
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=voyage spot,2027-01,5.000000
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=voyage spot,2027-01,9.666667
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=voyage spot,2027-01,862500000.000000
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=voyage spot,2027-01,7500.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=voyage spot,2027-01,5175000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=voyage spot,2027-01,8.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=voyage spot,2027-01,120000000.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=voyage spot,2027-01,31050000.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=voyage spot,2027-01,5263950000.000000
+L3.OPS38.HARI_TIDAK_SIAP,v=kapal kontainer,2027-01,0.750000
+L2.E6.UNIT_HARI_SIAP,v=kapal kontainer,2027-01,60.500000
+L3.OPS38.HARI_VOYAGE_RATA,v=kapal kontainer,2027-01,5.648148
+L2.E6.JARAK_TOTAL,v=kapal kontainer,2027-01,38.431373
+L2.E6.BEBAN_BBM,v=kapal kontainer,2027-01,7083077149.155650
+L2.E6.BEBAN_RUTE,v=kapal kontainer,2027-01,722880000.000000
+L2.E6.BEBAN_TANGANI,v=kapal kontainer,2027-01,0.000000
+L2.E6.SEWA_VENDOR,v=kapal kontainer,2027-01,0.000000
+L2.E6.BEBAN_SERVIS,v=kapal kontainer,2027-01,602400000.000000
+L2.E6.DOCKING_AMORT,v=kapal kontainer,2027-01,450000000.000000
+L2.E6.DOCKING_SALDO,v=kapal kontainer,2027-01,8550000000.000000
+L2.E6.PENY_UNIT,v=kapal kontainer,2027-01,0.000000
+L2.E6.LABA_LEPAS,v=kapal kontainer,2027-01,0.000000
+L2.E6.ASET_UNIT_SALDO,v=kapal kontainer,2027-01,0.000000
+L2.E6.UPAH_ARMADA,v=kapal kontainer,2027-01,794415728.155340
+L2.E6.HARI_JALAN,v=kapal kontainer,2027-01,50.833333
+L2.E6.OVH_ARMADA,v=kapal kontainer,2027-01,725191152.474696
+L2.E6.HPP,v=kapal kontainer,2027-01,10586969206.256275
+L3.OPS38.TCE_HARI,v=kapal kontainer,2027-01,127292646.246118
+L2.E6.PAKAI,v=kapal kontainer|m=bunker,2027-01,548.800000
+L2.E6.PAKAI,v=kapal kontainer|m=pelumas,2027-01,4750.117647
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=kontrak angkut per ton,2027-01,4.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=kontrak angkut per ton,2027-01,6.250000
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=kontrak angkut per ton,2027-01,1890000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=kontrak angkut per ton,2027-01,9000.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=kontrak angkut per ton,2027-01,7560000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=kontrak angkut per ton,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=kontrak angkut per ton,2027-01,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=kontrak angkut per ton,2027-01,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=kontrak angkut per ton,2027-01,7560000000.000000
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=sewa berjangka per hari,2027-01,3.333333
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=sewa berjangka per hari,2027-01,5.166667
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=sewa berjangka per hari,2027-01,1343333333.333333
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=sewa berjangka per hari,2027-01,8500.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=sewa berjangka per hari,2027-01,6716666666.666667
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=sewa berjangka per hari,2027-01,44.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=sewa berjangka per hari,2027-01,6716666666.666667
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=voyage spot,2027-01,0.000000
+L3.OPS38.HARI_TIDAK_SIAP,v=kapal kargo umum,2027-01,1.000000
+L2.E6.UNIT_HARI_SIAP,v=kapal kargo umum,2027-01,120.000000
+L3.OPS38.HARI_VOYAGE_RATA,v=kapal kargo umum,2027-01,10.000000
+L2.E6.JARAK_TOTAL,v=kapal kargo umum,2027-01,66.346154
+L2.E6.BEBAN_BBM,v=kapal kargo umum,2027-01,7860791951.352202
+L2.E6.BEBAN_RUTE,v=kapal kargo umum,2027-01,1355400000.000000
+L2.E6.BEBAN_TANGANI,v=kapal kargo umum,2027-01,790650000.000000
+L2.E6.SEWA_VENDOR,v=kapal kargo umum,2027-01,1500000000.000000
+L2.E6.BEBAN_SERVIS,v=kapal kargo umum,2027-01,822797307.692308
+L2.E6.DOCKING_AMORT,v=kapal kargo umum,2027-01,416666666.666667
+L2.E6.DOCKING_SALDO,v=kapal kargo umum,2027-01,4583333333.333333
+L2.E6.PENY_UNIT,v=kapal kargo umum,2027-01,0.000000
+L2.E6.LABA_LEPAS,v=kapal kargo umum,2027-01,0.000000
+L2.E6.ASET_UNIT_SALDO,v=kapal kargo umum,2027-01,0.000000
+L2.E6.UPAH_ARMADA,v=kapal kargo umum,2027-01,1299953009.708738
+L2.E6.HARI_JALAN,v=kapal kargo umum,2027-01,105.000000
+L2.E6.OVH_ARMADA,v=kapal kargo umum,2027-01,1397179674.971413
+L2.E6.HPP,v=kapal kargo umum,2027-01,15819523225.775943
+L3.OPS38.TCE_HARI,v=kapal kargo umum,2027-01,86931505.225217
+L2.E6.PAKAI,v=kapal kargo umum|m=bunker,2027-01,609.057692
+L2.E6.PAKAI,v=kapal kargo umum|m=pelumas,2027-01,5466.923077
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,3.750000
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,9.250000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,1360000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,6800.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,8160000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,8.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,140000000.000000
+L2.E6.KLAIM,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,0.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=kontrak angkut per ton,2027-01,8300000000.000000
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.KLAIM,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=sewa berjangka per hari,2027-01,0.000000
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=voyage spot,2027-01,4.583333
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=voyage spot,2027-01,11.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=voyage spot,2027-01,1624000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=voyage spot,2027-01,7000.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=voyage spot,2027-01,9744000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=voyage spot,2027-01,16.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=voyage spot,2027-01,300000000.000000
+L2.E6.KLAIM,v=kapal kargo umum|c=voyage spot,2027-01,58464000.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=voyage spot,2027-01,9985536000.000000
+L2.E6.BELI_UNIT,m=bunker,2027-01,1366.342240
+L2.E6.HARGA_RATA,m=bunker,2027-01,12906481.685779
+L2.E6.SALDO_BAHAN,m=bunker,2027-01,6514550270.216296
+L2.E6.BELI_UNIT,m=pelumas,2027-01,0.000000
+L2.E6.HARGA_RATA,m=pelumas,2027-01,44000.000000
+L2.E6.SALDO_BAHAN,m=pelumas,2027-01,1731545592.760181
+L2.E6.KASBON_SALDO,,2027-01,82749032.258065
+L2.E6.PIUTANG_KLAIM,,2027-01,0.000000
+L2.E6.UPAH_VARIABEL,,2027-01,74970000.000000
+L2.E6.POOL_ASURANSI,,2027-01,1045833333.333333
+L2.E6.POOL_BENGKEL_GERAK,,2027-01,73116300.000000
+L2.E6.POOL_UTILITAS_GERAK,,2027-01,19497680.000000
+L2.E6.FAKTOR_SERAP,,2027-01,1.000000
+L2.E6.IDLE,,2027-01,0.000000
+L3.OPS38.HARI_TIDAK_SIAP,v=tug dan tongkang,2027-02,2.500000
+L2.E6.UNIT_HARI_SIAP,v=tug dan tongkang,2027-02,255.000000
+L3.OPS38.HARI_VOYAGE_RATA,v=tug dan tongkang,2027-02,7.236686
+L2.E6.JARAK_TOTAL,v=tug dan tongkang,2027-02,174.825175
+L2.E6.BEBAN_BBM,v=tug dan tongkang,2027-02,8100834592.139812
+L2.E6.BEBAN_RUTE,v=tug dan tongkang,2027-02,838319920.000000
+L2.E6.BEBAN_TANGANI,v=tug dan tongkang,2027-02,0.000000
+L2.E6.SEWA_VENDOR,v=tug dan tongkang,2027-02,0.000000
+L2.E6.BEBAN_SERVIS,v=tug dan tongkang,2027-02,909021600.000000
+L2.E6.DOCKING_AMORT,v=tug dan tongkang,2027-02,483333333.333333
+L2.E6.DOCKING_SALDO,v=tug dan tongkang,2027-02,9683333333.333333
+L2.E6.PENY_UNIT,v=tug dan tongkang,2027-02,588888888.888889
+L2.E6.LABA_LEPAS,v=tug dan tongkang,2027-02,0.000000
+L2.E6.ASET_UNIT_SALDO,v=tug dan tongkang,2027-02,77011111111.111111
+L2.E6.UPAH_ARMADA,v=tug dan tongkang,2027-02,1615858252.427184
+L2.E6.HARI_JALAN,v=tug dan tongkang,2027-02,188.153846
+L2.E6.OVH_ARMADA,v=tug dan tongkang,2027-02,3046208929.627527
+L2.E6.HPP,v=tug dan tongkang,2027-02,17548282789.833283
+L3.OPS38.TCE_HARI,v=tug dan tongkang,2027-02,55076584.086474
+L2.E6.PAKAI,v=tug dan tongkang|m=bunker,2027-02,624.125874
+L2.E6.PAKAI,v=tug dan tongkang|m=pelumas,2027-02,7202.797203
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,3.846154
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,7.596154
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,741000000.000000
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,7800.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,11856000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,12.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,480000000.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,88920000.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=kontrak angkut per ton,2027-02,12009960000.000000
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,3.076923
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,5.910256
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,650128205.128205
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,7600.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,5201025641.025641
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,64.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=sewa berjangka per hari,2027-02,5201025641.025641
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=voyage spot,2027-02,5.000000
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=voyage spot,2027-02,9.666667
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=voyage spot,2027-02,862500000.000000
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=voyage spot,2027-02,7500.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=voyage spot,2027-02,1725000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=voyage spot,2027-02,8.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=voyage spot,2027-02,40000000.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=voyage spot,2027-02,10350000.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=voyage spot,2027-02,1754650000.000000
+L3.OPS38.HARI_TIDAK_SIAP,v=kapal kontainer,2027-02,0.750000
+L2.E6.UNIT_HARI_SIAP,v=kapal kontainer,2027-02,54.500000
+L3.OPS38.HARI_VOYAGE_RATA,v=kapal kontainer,2027-02,5.572917
+L2.E6.JARAK_TOTAL,v=kapal kontainer,2027-02,33.725490
+L2.E6.BEBAN_BBM,v=kapal kontainer,2027-02,6250921651.083006
+L2.E6.BEBAN_RUTE,v=kapal kontainer,2027-02,545412960.000000
+L2.E6.BEBAN_TANGANI,v=kapal kontainer,2027-02,0.000000
+L2.E6.SEWA_VENDOR,v=kapal kontainer,2027-02,0.000000
+L2.E6.BEBAN_SERVIS,v=kapal kontainer,2027-02,606014400.000000
+L2.E6.DOCKING_AMORT,v=kapal kontainer,2027-02,450000000.000000
+L2.E6.DOCKING_SALDO,v=kapal kontainer,2027-02,8100000000.000000
+L2.E6.PENY_UNIT,v=kapal kontainer,2027-02,0.000000
+L2.E6.LABA_LEPAS,v=kapal kontainer,2027-02,0.000000
+L2.E6.ASET_UNIT_SALDO,v=kapal kontainer,2027-02,0.000000
+L2.E6.UPAH_ARMADA,v=kapal kontainer,2027-02,789975145.631068
+L2.E6.HARI_JALAN,v=kapal kontainer,2027-02,44.583333
+L2.E6.OVH_ARMADA,v=kapal kontainer,2027-02,716585808.189250
+L2.E6.HPP,v=kapal kontainer,2027-02,9543150654.610834
+L3.OPS38.TCE_HARI,v=kapal kontainer,2027-02,125390625.545802
+L2.E6.PAKAI,v=kapal kontainer|m=bunker,2027-02,481.600000
+L2.E6.PAKAI,v=kapal kontainer|m=pelumas,2027-02,4168.470588
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=kontrak angkut per ton,2027-02,4.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=kontrak angkut per ton,2027-02,6.250000
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=kontrak angkut per ton,2027-02,1890000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=kontrak angkut per ton,2027-02,9000.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=kontrak angkut per ton,2027-02,5670000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=kontrak angkut per ton,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=kontrak angkut per ton,2027-02,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=kontrak angkut per ton,2027-02,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=kontrak angkut per ton,2027-02,5670000000.000000
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=sewa berjangka per hari,2027-02,3.333333
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=sewa berjangka per hari,2027-02,5.166667
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=sewa berjangka per hari,2027-02,1343333333.333333
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=sewa berjangka per hari,2027-02,8500.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=sewa berjangka per hari,2027-02,6716666666.666667
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=sewa berjangka per hari,2027-02,44.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=sewa berjangka per hari,2027-02,6716666666.666667
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=voyage spot,2027-02,0.000000
+L3.OPS38.HARI_TIDAK_SIAP,v=kapal kargo umum,2027-02,1.000000
+L2.E6.UNIT_HARI_SIAP,v=kapal kargo umum,2027-02,108.000000
+L3.OPS38.HARI_VOYAGE_RATA,v=kapal kargo umum,2027-02,9.906250
+L2.E6.JARAK_TOTAL,v=kapal kargo umum,2027-02,50.000000
+L2.E6.BEBAN_BBM,v=kapal kargo umum,2027-02,5957585211.476536
+L2.E6.BEBAN_RUTE,v=kapal kargo umum,2027-02,1030224480.000000
+L2.E6.BEBAN_TANGANI,v=kapal kargo umum,2027-02,530262600.000000
+L2.E6.SEWA_VENDOR,v=kapal kargo umum,2027-02,1000000000.000000
+L2.E6.BEBAN_SERVIS,v=kapal kargo umum,2027-02,802969080.000000
+L2.E6.DOCKING_AMORT,v=kapal kargo umum,2027-02,416666666.666667
+L2.E6.DOCKING_SALDO,v=kapal kargo umum,2027-02,4166666666.666667
+L2.E6.PENY_UNIT,v=kapal kargo umum,2027-02,0.000000
+L2.E6.LABA_LEPAS,v=kapal kargo umum,2027-02,0.000000
+L2.E6.ASET_UNIT_SALDO,v=kapal kargo umum,2027-02,0.000000
+L2.E6.UPAH_ARMADA,v=kapal kargo umum,2027-02,1292686601.941748
+L2.E6.HARI_JALAN,v=kapal kargo umum,2027-02,79.250000
+L2.E6.OVH_ARMADA,v=kapal kargo umum,2027-02,1380065044.664580
+L2.E6.HPP,v=kapal kargo umum,2027-02,12695580488.855790
+L3.OPS38.TCE_HARI,v=kapal kargo umum,2027-02,83594409.781579
+L2.E6.PAKAI,v=kapal kargo umum|m=bunker,2027-02,459.000000
+L2.E6.PAKAI,v=kapal kargo umum|m=pelumas,2027-02,4120.000000
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,3.750000
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,9.250000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,1360000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,6800.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,6800000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,8.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,116666666.666667
+L2.E6.KLAIM,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,0.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=kontrak angkut per ton,2027-02,6916666666.666667
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.KLAIM,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=sewa berjangka per hari,2027-02,0.000000
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=voyage spot,2027-02,4.583333
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=voyage spot,2027-02,11.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=voyage spot,2027-02,1624000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=voyage spot,2027-02,7000.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=voyage spot,2027-02,6496000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=voyage spot,2027-02,16.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=voyage spot,2027-02,200000000.000000
+L2.E6.KLAIM,v=kapal kargo umum|c=voyage spot,2027-02,38976000.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=voyage spot,2027-02,6657024000.000000
+L2.E6.BELI_UNIT,m=bunker,2027-02,1796.560944
+L2.E6.HARGA_RATA,m=bunker,2027-02,12979488.478162
+L2.E6.SALDO_BAHAN,m=bunker,2027-02,9560501091.386233
+L2.E6.BELI_UNIT,m=pelumas,2027-02,9754.238100
+L2.E6.HARGA_RATA,m=pelumas,2027-02,44198.630123
+L2.E6.SALDO_BAHAN,m=pelumas,2027-02,1485793492.035957
+L2.E6.KASBON_SALDO,,2027-02,62621488.000000
+L2.E6.PIUTANG_KLAIM,,2027-02,1050000000.000000
+L2.E6.UPAH_VARIABEL,,2027-02,54180000.000000
+L2.E6.POOL_ASURANSI,,2027-02,1052108333.333333
+L2.E6.POOL_BENGKEL_GERAK,,2027-02,63252753.000000
+L2.E6.POOL_UTILITAS_GERAK,,2027-02,16867400.800000
+L2.E6.FAKTOR_SERAP,,2027-02,0.934093
+L2.E6.IDLE,,2027-02,340301925.823953
+L3.OPS38.HARI_TIDAK_SIAP,v=tug dan tongkang,2027-03,1.000000
+L2.E6.UNIT_HARI_SIAP,v=tug dan tongkang,2027-03,330.000000
+L3.OPS38.HARI_VOYAGE_RATA,v=tug dan tongkang,2027-03,7.579167
+L2.E6.JARAK_TOTAL,v=tug dan tongkang,2027-03,281.818182
+L2.E6.BEBAN_BBM,v=tug dan tongkang,2027-03,13514256041.037787
+L2.E6.BEBAN_RUTE,v=tug dan tongkang,2027-03,1487083585.800000
+L2.E6.BEBAN_TANGANI,v=tug dan tongkang,2027-03,0.000000
+L2.E6.SEWA_VENDOR,v=tug dan tongkang,2027-03,0.000000
+L2.E6.BEBAN_SERVIS,v=tug dan tongkang,2027-03,1004923378.800000
+L2.E6.DOCKING_AMORT,v=tug dan tongkang,2027-03,483333333.333333
+L2.E6.DOCKING_SALDO,v=tug dan tongkang,2027-03,9200000000.000000
+L2.E6.PENY_UNIT,v=tug dan tongkang,2027-03,392592592.592593
+L2.E6.LABA_LEPAS,v=tug dan tongkang,2027-03,-2870370370.370370
+L2.E6.ASET_UNIT_SALDO,v=tug dan tongkang,2027-03,50948148148.148148
+L2.E6.UPAH_ARMADA,v=tug dan tongkang,2027-03,1715078302.325581
+L2.E6.HARI_JALAN,v=tug dan tongkang,2027-03,303.166667
+L2.E6.OVH_ARMADA,v=tug dan tongkang,2027-03,3633368368.525614
+L2.E6.HPP,v=tug dan tongkang,2027-03,23009870239.934560
+L3.OPS38.TCE_HARI,v=tug dan tongkang,2027-03,52107561.597947
+L2.E6.PAKAI,v=tug dan tongkang|m=bunker,2027-03,1006.090909
+L2.E6.PAKAI,v=tug dan tongkang|m=pelumas,2027-03,11610.909091
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,3.846154
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,7.596154
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,741000000.000000
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,7800.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,17784000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,12.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,720000000.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,133380000.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=kontrak angkut per ton,2027-03,18014940000.000000
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,3.076923
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,5.910256
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,679679487.179487
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,7600.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,6117115384.615385
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,64.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=sewa berjangka per hari,2027-03,6117115384.615385
+L3.OPS38.HARI_LAYAR,v=tug dan tongkang|c=voyage spot,2027-03,5.000000
+L3.OPS38.HARI_VOYAGE,v=tug dan tongkang|c=voyage spot,2027-03,9.666667
+L3.OPS38.HARGA_VOYAGE,v=tug dan tongkang|c=voyage spot,2027-03,862500000.000000
+L2.E6.MUATAN_EFEKTIF,v=tug dan tongkang|c=voyage spot,2027-03,7500.000000
+L2.E6.PDPT_KOTOR,v=tug dan tongkang|c=voyage spot,2027-03,6037500000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=tug dan tongkang|c=voyage spot,2027-03,8.000000
+L2.E6.PDPT_LEWAT,v=tug dan tongkang|c=voyage spot,2027-03,140000000.000000
+L2.E6.KLAIM,v=tug dan tongkang|c=voyage spot,2027-03,36225000.000000
+L2.E6.PDPT_NETO,v=tug dan tongkang|c=voyage spot,2027-03,6141275000.000000
+L3.OPS38.HARI_TIDAK_SIAP,v=kapal kontainer,2027-03,0.750000
+L2.E6.UNIT_HARI_SIAP,v=kapal kontainer,2027-03,60.500000
+L3.OPS38.HARI_VOYAGE_RATA,v=kapal kontainer,2027-03,5.648148
+L2.E6.JARAK_TOTAL,v=kapal kontainer,2027-03,38.431373
+L2.E6.BEBAN_BBM,v=kapal kontainer,2027-03,7371723219.349138
+L2.E6.BEBAN_RUTE,v=kapal kontainer,2027-03,730853366.400000
+L2.E6.BEBAN_TANGANI,v=kapal kontainer,2027-03,0.000000
+L2.E6.SEWA_VENDOR,v=kapal kontainer,2027-03,0.000000
+L2.E6.BEBAN_SERVIS,v=kapal kontainer,2027-03,609044472.000000
+L2.E6.DOCKING_AMORT,v=kapal kontainer,2027-03,450000000.000000
+L2.E6.DOCKING_SALDO,v=kapal kontainer,2027-03,7650000000.000000
+L2.E6.PENY_UNIT,v=kapal kontainer,2027-03,0.000000
+L2.E6.LABA_LEPAS,v=kapal kontainer,2027-03,0.000000
+L2.E6.ASET_UNIT_SALDO,v=kapal kontainer,2027-03,0.000000
+L2.E6.UPAH_ARMADA,v=kapal kontainer,2027-03,762257023.255814
+L2.E6.HARI_JALAN,v=kapal kontainer,2027-03,50.833333
+L2.E6.OVH_ARMADA,v=kapal kontainer,2027-03,735231685.456593
+L2.E6.HPP,v=kapal kontainer,2027-03,10872005863.007801
+L3.OPS38.TCE_HARI,v=kapal kontainer,2027-03,121457509.788542
+L2.E6.PAKAI,v=kapal kontainer|m=bunker,2027-03,548.800000
+L2.E6.PAKAI,v=kapal kontainer|m=pelumas,2027-03,4750.117647
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=kontrak angkut per ton,2027-03,4.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=kontrak angkut per ton,2027-03,6.250000
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=kontrak angkut per ton,2027-03,1890000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=kontrak angkut per ton,2027-03,9000.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=kontrak angkut per ton,2027-03,7560000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=kontrak angkut per ton,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=kontrak angkut per ton,2027-03,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=kontrak angkut per ton,2027-03,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=kontrak angkut per ton,2027-03,7560000000.000000
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=sewa berjangka per hari,2027-03,3.333333
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=sewa berjangka per hari,2027-03,5.166667
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=sewa berjangka per hari,2027-03,1343333333.333333
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=sewa berjangka per hari,2027-03,8500.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=sewa berjangka per hari,2027-03,6716666666.666667
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=sewa berjangka per hari,2027-03,44.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=sewa berjangka per hari,2027-03,6716666666.666667
+L3.OPS38.HARI_LAYAR,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L2.E6.KLAIM,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L2.E6.PDPT_NETO,v=kapal kontainer|c=voyage spot,2027-03,0.000000
+L3.OPS38.HARI_TIDAK_SIAP,v=kapal kargo umum,2027-03,6.000000
+L2.E6.UNIT_HARI_SIAP,v=kapal kargo umum,2027-03,100.000000
+L3.OPS38.HARI_VOYAGE_RATA,v=kapal kargo umum,2027-03,10.000000
+L2.E6.JARAK_TOTAL,v=kapal kargo umum,2027-03,55.288462
+L2.E6.BEBAN_BBM,v=kapal kargo umum,2027-03,6817609226.657888
+L2.E6.BEBAN_RUTE,v=kapal kargo umum,2027-03,1141958385.000000
+L2.E6.BEBAN_TANGANI,v=kapal kargo umum,2027-03,666142391.250000
+L2.E6.SEWA_VENDOR,v=kapal kargo umum,2027-03,1250000000.000000
+L2.E6.BEBAN_SERVIS,v=kapal kargo umum,2027-03,815036196.063462
+L2.E6.DOCKING_AMORT,v=kapal kargo umum,2027-03,650000000.000000
+L2.E6.DOCKING_SALDO,v=kapal kargo umum,2027-03,10516666666.666667
+L2.E6.PENY_UNIT,v=kapal kargo umum,2027-03,0.000000
+L2.E6.LABA_LEPAS,v=kapal kargo umum,2027-03,0.000000
+L2.E6.ASET_UNIT_SALDO,v=kapal kargo umum,2027-03,0.000000
+L2.E6.UPAH_ARMADA,v=kapal kargo umum,2027-03,1247329674.418605
+L2.E6.HARI_JALAN,v=kapal kargo umum,2027-03,87.500000
+L2.E6.OVH_ARMADA,v=kapal kargo umum,2027-03,1180108748.382469
+L2.E6.HPP,v=kapal kargo umum,2027-03,14686566031.675450
+L3.OPS38.TCE_HARI,v=kapal kargo umum,2027-03,83738274.914386
+L2.E6.PAKAI,v=kapal kargo umum|m=bunker,2027-03,507.548077
+L2.E6.PAKAI,v=kapal kargo umum|m=pelumas,2027-03,4555.769231
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,3.750000
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,9.250000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,1360000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,6800.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,6800000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,8.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,116666666.666667
+L2.E6.KLAIM,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,0.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=kontrak angkut per ton,2027-03,6916666666.666667
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.KLAIM,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=sewa berjangka per hari,2027-03,0.000000
+L3.OPS38.HARI_LAYAR,v=kapal kargo umum|c=voyage spot,2027-03,4.583333
+L3.OPS38.HARI_VOYAGE,v=kapal kargo umum|c=voyage spot,2027-03,11.000000
+L3.OPS38.HARGA_VOYAGE,v=kapal kargo umum|c=voyage spot,2027-03,1624000000.000000
+L2.E6.MUATAN_EFEKTIF,v=kapal kargo umum|c=voyage spot,2027-03,7000.000000
+L2.E6.PDPT_KOTOR,v=kapal kargo umum|c=voyage spot,2027-03,8120000000.000000
+L3.OPS38.JAM_LEWAT_LAYTIME,v=kapal kargo umum|c=voyage spot,2027-03,16.000000
+L2.E6.PDPT_LEWAT,v=kapal kargo umum|c=voyage spot,2027-03,250000000.000000
+L2.E6.KLAIM,v=kapal kargo umum|c=voyage spot,2027-03,48720000.000000
+L2.E6.PDPT_NETO,v=kapal kargo umum|c=voyage spot,2027-03,8321280000.000000
+L2.E6.BELI_UNIT,m=bunker,2027-03,1991.156533
+L2.E6.HARGA_RATA,m=bunker,2027-03,13432440.268493
+L2.E6.SALDO_BAHAN,m=bunker,2027-03,8936641447.433811
+L2.E6.BELI_UNIT,m=pelumas,2027-03,17663.607656
+L2.E6.HARGA_RATA,m=pelumas,2027-03,44819.120781
+L2.E6.SALDO_BAHAN,m=pelumas,2027-03,1360847039.325871
+L2.E6.KASBON_SALDO,,2027-03,84234779.796774
+L2.E6.PIUTANG_KLAIM,,2027-03,1350000000.000000
+L2.E6.UPAH_VARIABEL,,2027-03,80325000.000000
+L2.E6.POOL_ASURANSI,,2027-03,1095434154.500000
+L2.E6.POOL_BENGKEL_GERAK,,2027-03,74684078.379000
+L2.E6.POOL_UTILITAS_GERAK,,2027-03,22405223.513700
+L2.E6.FAKTOR_SERAP,,2027-03,1.000000
+L2.E6.IDLE,,2027-03,0.000000

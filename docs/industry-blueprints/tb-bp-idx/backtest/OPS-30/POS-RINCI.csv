@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E1.VOL_JUAL_BP,"p,c",unit,Volume penjualan setelah skenario
+L2.E1.PDPT_KOTOR,"p,c",Rp,Pendapatan kotor
+L2.E1.PROMO,"p,c",Rp,Promo dan rafaksi
+L2.E1.RETUR,"p,c",Rp,Retur penjualan
+L2.E1.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E1.BIAYA_SALURAN,c,Rp,Beban biaya saluran
+L2.E1.TRIP,c,trip,Trip armada sendiri
+L2.E1.BIAYA_KIRIM,c,Rp,Biaya pengiriman
+L2.E1.UNIT_AKTIVITAS,"p,s",unit,Unit ditangani per aktivitas
+L2.E1.JAM_ORANG,s,jam,Jam orang dibutuhkan
+L2.E1.UTILISASI,s,%,"Utilisasi aktivitas (tertinggi dari jam alat, kapasitas unit, dan jam orang)"
+L2.E1.UTIL_RUANG,-,%,Utilisasi ruang simpan
+L2.E1.STOK_TARGET,p,unit,Stok target akhir bulan
+L2.E1.FAKTOR_TERIMA,p,x,Faktor unit layak per unit dibeli
+L2.E1.BELI_UNIT,p,unit,Unit dibeli
+L2.E1.STOK_UNIT,p,unit,Stok akhir dalam unit
+L2.E1.HARGA_BELI,p,Rp/unit,Harga perolehan per unit dibeli
+L2.E1.RABAT_BELI_RP,p,Rp,Rabat pembelian pengurang persediaan
+L2.E1.KLAIM_TERIMA_RP,p,Rp,Klaim barang kurang atau rusak saat terima
+L2.E1.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit persediaan
+L2.E1.HPP_BARANG,p,Rp,Beban pokok barang terjual bersih retur
+L2.E1.SALDO_DAGANG,p,Rp,Saldo persediaan barang dagang
+L2.E1.PENYISIHAN_SALDO,p,Rp,Penyisihan penurunan nilai persediaan
+L2.E1.INSENTIF_RP,p,Rp,Insentif prinsipal pengurang beban pokok
+L2.E1.KLAIM_TERHITUNG,r,Rp,Klaim dan rabat terhitung per prinsipal
+L2.E1.PIUTANG_PRINSIPAL,r,Rp,Piutang klaim dan rabat prinsipal
+L2.E1.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E1.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E1.IDLE,-,Rp,Beban kapasitas gudang menganggur
+L2.E1.OVH_PRODUK,p,Rp,Biaya gudang per produk
+L2.E1.BIAYA_LAYAN,p,Rp,Biaya gudang dan layan per produk
+L2.E1.SALDO_PEMBIAYAAN,-,Rp,Saldo pembiayaan persediaan
+L3.OPS30.PESANAN_DARI_STRUK,"p,c",unit,Permintaan = toko × struk × hari buka × unit per struk
+L3.OPS30.PEMENUHAN_TOKO,"p,c",%,Pemenuhan = fill rate DC × ketersediaan rak × kepatuhan planogram
+L3.OPS30.HARGA_BELI_KG,p,Rp/unit,Harga beli per unit dari harga per kg
+L3.OPS30.HC_TOKO_TOTAL,-,orang,Karyawan seluruh toko sebagai headcount kelompok penjualan
+L3.OPS30.LISTRIK_TOKO_TOTAL,-,Rp,Listrik seluruh toko dan pusat distribusi
+L3.OPS30.RUANG_JUAL_TOTAL,-,ruang,Ruang jual seluruh toko
+L3.OPS30.JAM_AWAK_UNIT,-,jam/unit,Jam awak per unit ditangani muat dan kirim
+L3.OPS30.RABAT_PCT,r,%,Rabat terhitung atas pembelian

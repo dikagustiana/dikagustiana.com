@@ -1,0 +1,22 @@
+kunci,nama,lapis,jenis
+K17_HAK_KONSESI,Hak pengusahaan konsesi,2,aset
+K17_PIUT_KONSESI,Aset keuangan konsesi,2,aset
+K17_PIUT_KOMPENSASI,Piutang kompensasi pemberi konsesi,2,aset
+K17_ASET_KONTEN,Aset konten dan pustaka tayang,2,aset
+K17_UTANG_KONTRAKTOR,Utang kontraktor pembangunan konsesi,2,liabilitas
+K17_LIAB_KONSESI,Liabilitas konsesi kepada pemberi konsesi,2,liabilitas
+K17_UTANG_PEMBERI,Utang bagi hasil kepada pemberi konsesi,2,liabilitas
+K17_PROVISI_PEML,Provisi pemeliharaan besar konsesi,2,liabilitas
+K17_PDPT_KONSTRUKSI,Pendapatan usaha – pendapatan konstruksi konsesi,2,pendapatan
+K17_PDPT_KOMPENSASI,Pendapatan usaha – kompensasi dan subsidi pemberi konsesi,2,pendapatan
+K17_PDPT_BUNGA_EFEKTIF,Pendapatan keuangan – bunga efektif aset keuangan konsesi,2,pendapatan
+K17_BEBAN_KONSTRUKSI,Beban pokok pendapatan – beban konstruksi konsesi,2,beban
+K17_BEBAN_AMORT_HAK,Beban pokok pendapatan – amortisasi hak konsesi,2,beban
+K17_BEBAN_BAGI_HASIL,Beban pokok pendapatan – bagi hasil kepada pemberi konsesi,2,beban
+K17_BEBAN_PEML_PERIODIK,Beban pokok pendapatan – pemeliharaan periodik konsesi,2,beban
+K17_BEBAN_LAYANAN_BAYAR,Beban pokok pendapatan – biaya layanan pembayaran,2,beban
+K17_BEBAN_AMORT_KONTEN,Beban pokok pendapatan – amortisasi konten tayang,2,beban
+K17_BEBAN_TURUN_KONTEN,Beban pokok pendapatan – penurunan nilai konten tayang,2,beban
+K17_BEBAN_AKRESI_PROVISI,Beban keuangan – akresi provisi pemeliharaan besar,2,beban
+K17_BEBAN_AKRESI_LIAB,Beban keuangan – akresi liabilitas konsesi,2,beban
+K17_BEBAN_DENDA,Beban denda pelayanan konsesi,2,beban

@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E1.VOL_JUAL_BP,"p,c",unit,Volume penjualan setelah skenario
+L2.E1.PDPT_KOTOR,"p,c",Rp,Pendapatan kotor
+L2.E1.RETUR,"p,c",Rp,Retur penjualan
+L2.E1.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E1.BIAYA_KIRIM,c,Rp,Biaya pengiriman
+L2.E1.BELI_UNIT,p,unit,Unit dibeli
+L2.E1.BELI_RP,p,Rp,Nilai pembelian barang dagang
+L2.E1.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit persediaan
+L2.E1.HPP_BARANG,p,Rp,Beban pokok barang terjual bersih retur
+L2.E1.SALDO_DAGANG,p,Rp,Saldo persediaan barang dagang
+L2.E1.PENYISIHAN_SALDO,p,Rp,Penyisihan penurunan nilai persediaan
+L2.E1.KLAIM_TERHITUNG,r,Rp,Klaim dan rabat terhitung per prinsipal
+L2.E1.PIUTANG_PRINSIPAL,r,Rp,Piutang klaim dan rabat prinsipal
+L2.E1.JAM_ORANG,s,jam,Jam orang dibutuhkan
+L2.E1.UTILISASI,s,%,"Utilisasi aktivitas (tertinggi dari jam alat, kapasitas unit, dan jam orang)"
+L2.E1.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E1.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E1.IDLE,-,Rp,Beban kapasitas gudang menganggur
+L2.E1.OVH_PRODUK,p,Rp,Biaya gudang per produk
+L2.E1.BIAYA_LAYAN,p,Rp,Biaya gudang dan layan per produk
+L2.E12.GTV,c,Rp,Nilai transaksi bruto (GTV)
+L2.E12.KOMISI_BATAL,c,Rp,Komisi batal
+L2.E12.PENGURANG_PROMO,c,Rp,Pengurang pendapatan: promo dan insentif kepada pelanggan
+L2.E12.BEBAN_PROMO,c,Rp,Beban pemasaran: kelebihan promo dan insentif di luar pengurang pendapatan
+L2.E12.PDPT_NETO,c,Rp,Pendapatan neto
+L2.E12.TAGIH_KREDIT,c,Rp,Tagihan kepada pelanggan korporat berkredit
+L2.E12.IF_DASAR_PPN,c,Rp,Ekspor: dasar ppn keluaran per kanal
+L2.E12.LIAB_POIN,c,Rp,Liabilitas poin loyalitas
+L2.E12.DANA_TITIPAN,c,Rp,Dana titipan pelanggan
+L2.E12.UTANG_PEMASOK,c,Rp,Utang pemasok dan merchant
+L2.E12.KAS_DIBATASI_E,c,Rp,Kas dibatasi di rekening penampung
+L2.E12.UM_PELANGGAN,c,Rp,Uang muka pelanggan atas keberangkatan berikutnya
+L2.E12.BIAYA_TUR,c,Rp,Biaya tur dan akomodasi
+L2.E12.UTANG_BIAYA,c,Rp,Utang pemasok blok dan biaya langsung (termasuk PPN)
+L2.E12.UPAH_VARIABEL,-,Rp,Upah pemandu dan tenaga lepas harian
+L2.E12.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E12.IDLE,-,Rp,Beban kapasitas layanan menganggur
+L2.E12.OVH_KANAL,c,Rp,Overhead per kanal
+L2.E12.BIAYA_LANGSUNG,c,Rp,Biaya langsung per kanal
+L2.IF.PDPT_INTERNAL,-,Rp,Antarmuka: penjualan ke engine lain dalam paket

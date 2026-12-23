@@ -1,0 +1,26 @@
+nama,id,lama,baru
+populasi-hari tanpa porsi bulan,L2.E4.EKOR_HARI, * L2.E4.PORSI_BULAN[h],
+amortisasi dari biaya tersedia tanpa dikurangi kematian dan tebang,L2.E4.AMORT,(L2.E4.BIAYA_SUMBER[h] - L2.E4.KEMATIAN_RP[h] - L2.E4.PANEN_RP[h]),L2.E4.BIAYA_SUMBER[h]
+sisa hari produksi tanpa hari bulan berjalan,L2.E4.SISA_HARI_PRODUKSI,L2.E4.UMUR_AFKIR[h] - L2.E4.UMUR[h] + L1.1.HARI_KAL,L2.E4.UMUR_AFKIR[h] - L2.E4.UMUR[h]
+upah borongan kebun tanpa indeks upah,L2.E4.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+jam tersedia pekerja kebun memakai hari kalender,L2.E4.JAM_ORANG_TERSEDIA,L1.1.HARI_KERJA,L1.1.HARI_KAL
+kematian tanaman tidak dibebankan,L2.E4.KEMATIAN_RP,(L2.E4.MATI[h] + L2.E4.CULL[h]),L2.E4.CULL[h]
+tarif listrik kebun memakai jam orang,L2.E4.POOL_LISTRIK_GERAK,JUMLAH_h(L2.E4.EKOR_HARI[h]),JUMLAH_h(L2.E4.JAM_ORANG_H[h])
+hasil rata-rata hamparan tanpa kg tebang,L3.PRD10.KG_RATA,JUMLAH_h(L2.E4.KG_OUT[h: L2.E4.KANDANG_H=s]),JUMLAH_h(L2.E4.HASIL_KG[h: L2.E4.KANDANG_H=s])
+stok target hasil kebun dari hasil bulan berikut,L2.E4.STOK_TARGET_P,L2.E4.PROD_KG_P[p] * L2.E4.DIO_STOK[p],BERIKUT(L2.E4.PROD_KG_P[p]) * L2.E4.DIO_STOK[p]
+harga transfer karet dari harga jual luar,L3.PRD10.HARGA_TRANSFER_KARET,L2.E4.HPP_KG[p=karet kering kebun],L3.PRD10.HARGA_JUAL_LUAR[p=karet kering kebun]
+upah langsung kebun tanpa porsi biaya bersama,L2.E4.UPAH_H,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E4.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+pool penyusutan kebun tanpa aset hak guna,L2.E4.POOL_PENY, + (L1.12.PENY_ROU_TUJUAN[u=PABRIK] * L2.E4.PORSI_BERSAMA),
+penjualan internal kebun memuat semua kanal,L2.E4.IF_PDPT_INTERNAL,JUMLAH_c(L2.E4.IF_PDPT_NETO[c] * L2.E4.PORSI_INTERNAL[c]),JUMLAH_c(L2.E4.IF_PDPT_NETO[c])
+susut persediaan hasil kebun tidak dibebankan,L2.E4.IF_HPP, + JUMLAH_p(L2.E4.SUSUT_RP[p]),
+kg masuk tahap tanpa penanda rute,L2.E3.INPUT_STASIUN,"JIKA(L2.E3.LEWAT[p,s], L2.E3.INPUT_RANTAI[p,s], L1.0.NOL)","L2.E3.INPUT_RANTAI[p,s]"
+harga bahan pabrik tanpa refaksi,L2.E3.HARGA_BAHAN, / (L1.0.SATU - L2.E3.REFAKSI_PCT[m]),
+bahan penolong dan kemasan per kg input produksi,L2.E3.PAKAI_STD,"L2.E3.VOL_PROD[p] * L2.E3.RESEP_KELUAR[p,m]","L2.E3.INPUT_UNIT[p] * L2.E3.RESEP_KELUAR[p,m]"
+harga tebu rakyat tanpa porsi petani,L3.PRD10.HARGA_TEBU_RAKYAT,L3.PRD10.PORSI_PETANI * L3.PRD10.REND_GULA,L3.PRD10.REND_GULA
+harga karet petani dikali kadar karet kering,L3.PRD10.HARGA_KERING_KARET,L3.PRD10.HARGA_BASAH_KARET / L3.PRD10.KKK_PCT,L3.PRD10.HARGA_BASAH_KARET * L3.PRD10.KKK_PCT
+faktor serap pabrik tanpa batas atas 1,L2.E3.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL)",L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL
+upah harian pabrik dari jam orang semua tahap,L2.E3.UPAH_VARIABEL,JUMLAH_s(L2.E3.JAM_ORANG[s: L2.E3.BASIS_UPAH=JAM]),JUMLAH_s(L2.E3.JAM_ORANG[s])
+produk ikutan dinilai harga jual penuh,L2.E3.NRV_IKUTAN, * (L1.0.SATU - L2.E3.BIAYA_IKUTAN_PCT[b]),
+penjualan internal tidak dikurangkan dari dasar PPN masukan,L1.13.PPN_MASUKAN,L2.IF.BELI - L2.IF.PDPT_INTERNAL,L2.IF.BELI
+biaya konversi budidaya tanpa overhead,L2.E4.BIAYA_KONVERSI, + L2.E4.OVH_H[h],
+biaya konversi pabrik tanpa energi,L2.E3.BIAYA_KONVERSI, + L2.E3.ENERGI[p],

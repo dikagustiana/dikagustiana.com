@@ -1,0 +1,337 @@
+id,indeks,periode,nilai
+L3.OPS33.VOL_DINE_IN,p=menu makanan utama,2027-01,10080.000000
+L3.OPS33.VOL_DINE_IN,p=menu minuman,2027-01,12320.000000
+L3.OPS33.VOL_DINE_IN,p=camilan dan dessert,2027-01,4480.000000
+L3.OPS33.KIRIM_KE_DAPUR,p=daging dan ayam beku,2027-01,2882.589983
+L3.OPS33.KIRIM_KE_DAPUR,p=sayur dan buah segar,2027-01,1892.077616
+L3.OPS33.KIRIM_KE_DAPUR,p=bahan kering dan bumbu,2027-01,1375.038987
+L3.OPS33.HARGA_JUAL_TRANSFER,p=daging dan ayam beku,2027-01,84895.218221
+L3.OPS33.HARGA_JUAL_TRANSFER,p=sayur dan buah segar,2027-01,17971.651131
+L3.OPS33.HARGA_JUAL_TRANSFER,p=bahan kering dan bumbu,2027-01,31540.267901
+L3.OPS33.KOMISI_PLATFORM,,2027-01,58968000.000000
+L2.E1.STOK_TARGET,p=daging dan ayam beku,2027-01,740.194734
+L2.E1.STOK_TARGET,p=sayur dan buah segar,2027-01,216.008913
+L2.E1.STOK_TARGET,p=bahan kering dan bumbu,2027-01,578.122883
+L2.E1.BELI_UNIT,p=daging dan ayam beku,2027-01,3262.899214
+L2.E1.BELI_UNIT,p=sayur dan buah segar,2027-01,2037.231152
+L2.E1.BELI_UNIT,p=bahan kering dan bumbu,2027-01,1057.661869
+L2.E1.UTILISASI,s=terima dan periksa,2027-01,0.203775
+L2.E1.UTILISASI,s=simpan dan opname,2027-01,0.075165
+L2.E1.UTILISASI,s=keluarkan ke dapur,2027-01,0.147829
+L2.E1.HPP_UNIT,p=daging dan ayam beku,2027-01,84895.218221
+L2.E1.HPP_UNIT,p=sayur dan buah segar,2027-01,17971.651131
+L2.E1.HPP_UNIT,p=bahan kering dan bumbu,2027-01,31540.267901
+L2.E1.STOK_UNIT,p=daging dan ayam beku,2027-01,740.194734
+L2.E1.STOK_UNIT,p=sayur dan buah segar,2027-01,216.008913
+L2.E1.STOK_UNIT,p=bahan kering dan bumbu,2027-01,578.122883
+L2.E1.SUSUT_RP,p=daging dan ayam beku,2027-01,322601.829238
+L2.E1.SUSUT_RP,p=sayur dan buah segar,2027-01,107829.906784
+L2.E1.SUSUT_RP,p=bahan kering dan bumbu,2027-01,141931.205555
+L2.E1.AFKIR,p=daging dan ayam beku,2027-01,0.000000
+L2.E1.AFKIR,p=sayur dan buah segar,2027-01,43131.962714
+L2.E1.AFKIR,p=bahan kering dan bumbu,2027-01,0.000000
+L2.E1.SALDO_DAGANG,p=daging dan ayam beku,2027-01,62838993.510654
+L2.E1.SALDO_DAGANG,p=sayur dan buah segar,2027-01,3882036.828696
+L2.E1.SALDO_DAGANG,p=bahan kering dan bumbu,2027-01,18234150.594770
+L2.E1.IF_PDPT_INTERNAL,,2027-01,322090962.499271
+L2.E1.IDLE,,2027-01,3662887.699969
+L2.E1.OVH_PRODUK,p=daging dan ayam beku,2027-01,8704889.252205
+L2.E1.OVH_PRODUK,p=sayur dan buah segar,2027-01,5452897.013903
+L2.E1.OVH_PRODUK,p=bahan kering dan bumbu,2027-01,3796795.233924
+L2.E1.UPAH_PRODUK,p=daging dan ayam beku,2027-01,17445325.682204
+L2.E1.UPAH_PRODUK,p=sayur dan buah segar,2027-01,11123506.820641
+L2.E1.UPAH_PRODUK,p=bahan kering dan bumbu,2027-01,6759176.297155
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=persiapan dapur sentral,2027-01,18378.947368
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=masak dapur outlet,2027-01,17460.000000
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=rakit dan kemas,2027-01,17460.000000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=persiapan dapur sentral,2027-01,17240.000000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=masak dapur outlet,2027-01,17240.000000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=rakit dan kemas,2027-01,17240.000000
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=persiapan dapur sentral,2027-01,6530.612245
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=masak dapur outlet,2027-01,6400.000000
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=rakit dan kemas,2027-01,6400.000000
+L2.E2.UTIL_PENENTU,,2027-01,0.521382
+L2.E2.PAKAI_M,m=protein,2027-01,2811.978947
+L2.E2.PAKAI_M,m=sayur dan buah,2027-01,1868.720258
+L2.E2.PAKAI_M,m=bahan kering dan bumbu,2027-01,1288.005156
+L2.E2.PAKAI_M,m=susu dan minuman dasar,2027-01,2264.718367
+L2.E2.PAKAI_M,m=kemasan,2027-01,19350.779807
+L2.E2.BELI_RP,m=protein,2027-01,244718105.649052
+L2.E2.BELI_RP,m=sayur dan buah,2027-01,34003758.829834
+L2.E2.BELI_RP,m=bahan kering dan bumbu,2027-01,43369098.020385
+L2.E2.BELI_RP,m=susu dan minuman dasar,2027-01,51666904.410797
+L2.E2.BELI_RP,m=kemasan,2027-01,23810176.847649
+L2.E2.HARGA_RATA,m=protein,2027-01,84868.114032
+L2.E2.HARGA_RATA,m=sayur dan buah,2027-01,17964.289548
+L2.E2.HARGA_RATA,m=bahan kering dan bumbu,2027-01,31517.678916
+L2.E2.HARGA_RATA,m=susu dan minuman dasar,2027-01,22000.000000
+L2.E2.HARGA_RATA,m=kemasan,2027-01,1500.000000
+L2.E2.SALDO_BAHAN,m=protein,2027-01,13630755.688628
+L2.E2.SALDO_BAHAN,m=sayur dan buah,2027-01,958527.035310
+L2.E2.SALDO_BAHAN,m=bahan kering dan bumbu,2027-01,4634165.079114
+L2.E2.SALDO_BAHAN,m=susu dan minuman dasar,2027-01,4263100.329164
+L2.E2.SALDO_BAHAN,m=kemasan,2027-01,8284007.137660
+L2.E2.PDPT_NETO,p=menu makanan utama|c=dine-in,2027-01,451332000.000000
+L2.E2.PDPT_NETO,p=menu makanan utama|c=take-away,2027-01,129600000.000000
+L2.E2.PDPT_NETO,p=menu makanan utama|c=delivery online,2027-01,202500000.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=dine-in,2027-01,245168000.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=take-away,2027-01,38400000.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=delivery online,2027-01,62100000.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=dine-in,2027-01,111440000.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=take-away,2027-01,18000000.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=delivery online,2027-01,30240000.000000
+L2.E2.UPAH_PRODUK,p=menu makanan utama,2027-01,134059644.141958
+L2.E2.UPAH_PRODUK,p=menu minuman,2027-01,46574792.154703
+L2.E2.UPAH_PRODUK,p=camilan dan dessert,2027-01,31333616.503339
+L2.E2.ENERGI,p=menu makanan utama,2027-01,23402336.400000
+L2.E2.ENERGI,p=menu minuman,2027-01,1298172.000000
+L2.E2.ENERGI,p=camilan dan dessert,2027-01,4626432.000000
+L2.E2.OVH_PRODUK,p=menu makanan utama,2027-01,46964025.544651
+L2.E2.OVH_PRODUK,p=menu minuman,2027-01,15013441.547480
+L2.E2.OVH_PRODUK,p=camilan dan dessert,2027-01,12193819.910063
+L2.E2.IDLE,,2027-01,10253128.197807
+L2.E2.HPP_UNIT,p=menu makanan utama,2027-01,28734.543250
+L2.E2.HPP_UNIT,p=menu minuman,2027-01,7518.056925
+L2.E2.HPP_UNIT,p=camilan dan dessert,2027-01,11845.678461
+L2.E5.KAP_BULAN,t=area duduk utama,2027-01,24800.000000
+L2.E5.KAP_BULAN,t=teras dan area luar,2027-01,9920.000000
+L2.E5.TERJUAL,t=area duduk utama|c=dine-in,2027-01,9000.000000
+L2.E5.TERJUAL,t=teras dan area luar|c=dine-in,2027-01,2200.000000
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.322581
+L2.E5.FAKTOR_SERAP,,2027-01,0.921659
+L2.E5.PDPT_NETO,t=area duduk utama|c=dine-in,2027-01,45000000.000000
+L2.E5.PDPT_NETO,t=teras dan area luar|c=dine-in,2027-01,6600000.000000
+L2.E5.BELI_RP,m=perlengkapan meja dan kebersihan,2027-01,5991290.322581
+L2.E5.ENERGI_T,t=area duduk utama,2027-01,2033100.000000
+L2.E5.ENERGI_T,t=teras dan area luar,2027-01,165660.000000
+L2.E5.UPAH_T,t=area duduk utama,2027-01,88648349.219331
+L2.E5.UPAH_T,t=teras dan area luar,2027-01,17335677.180669
+L2.E5.OVH_T,t=area duduk utama,2027-01,41254712.627391
+L2.E5.OVH_T,t=teras dan area luar,2027-01,8587901.750489
+L2.E5.IDLE,,2027-01,3865393.222120
+L2.E5.HPP_T,t=area duduk utama,2027-01,137336161.846722
+L2.E5.HPP_T,t=teras dan area luar,2027-01,27409238.931158
+L3.OPS33.VOL_DINE_IN,p=menu makanan utama,2027-02,8887.500000
+L3.OPS33.VOL_DINE_IN,p=menu minuman,2027-02,10862.500000
+L3.OPS33.VOL_DINE_IN,p=camilan dan dessert,2027-02,3950.000000
+L3.OPS33.KIRIM_KE_DAPUR,p=daging dan ayam beku,2027-02,2549.559641
+L3.OPS33.KIRIM_KE_DAPUR,p=sayur dan buah segar,2027-02,1674.069077
+L3.OPS33.KIRIM_KE_DAPUR,p=bahan kering dan bumbu,2027-02,1194.787291
+L3.OPS33.HARGA_JUAL_TRANSFER,p=daging dan ayam beku,2027-02,84978.110764
+L3.OPS33.HARGA_JUAL_TRANSFER,p=sayur dan buah segar,2027-02,19778.891656
+L3.OPS33.HARGA_JUAL_TRANSFER,p=bahan kering dan bumbu,2027-02,31863.410892
+L3.OPS33.KOMISI_PLATFORM,,2027-02,53071200.000000
+L2.E1.STOK_TARGET,p=daging dan ayam beku,2027-02,986.283228
+L2.E1.STOK_TARGET,p=sayur dan buah segar,2027-02,292.379272
+L2.E1.STOK_TARGET,p=bahan kering dan bumbu,2027-02,748.170123
+L2.E1.BELI_UNIT,p=daging dan ayam beku,2027-02,2817.135760
+L2.E1.BELI_UNIT,p=sayur dan buah segar,2027-02,1801.591897
+L2.E1.BELI_UNIT,p=bahan kering dan bumbu,2027-02,1367.725146
+L2.E1.UTILISASI,s=terima dan periksa,2027-02,0.207863
+L2.E1.UTILISASI,s=simpan dan opname,2027-02,0.074250
+L2.E1.UTILISASI,s=keluarkan ke dapur,2027-02,0.141105
+L2.E1.HPP_UNIT,p=daging dan ayam beku,2027-02,84978.110764
+L2.E1.HPP_UNIT,p=sayur dan buah segar,2027-02,19778.891656
+L2.E1.HPP_UNIT,p=bahan kering dan bumbu,2027-02,31863.410892
+L2.E1.STOK_UNIT,p=daging dan ayam beku,2027-02,986.283228
+L2.E1.STOK_UNIT,p=sayur dan buah segar,2027-02,292.379272
+L2.E1.STOK_UNIT,p=bahan kering dan bumbu,2027-02,748.170123
+L2.E1.SUSUT_RP,p=daging dan ayam beku,2027-02,629003.501350
+L2.E1.SUSUT_RP,p=sayur dan buah segar,2027-02,213620.844516
+L2.E1.SUSUT_RP,p=bahan kering dan bumbu,2027-02,92104.834761
+L2.E1.AFKIR,p=daging dan ayam beku,2027-02,0.000000
+L2.E1.AFKIR,p=sayur dan buah segar,2027-02,85448.337807
+L2.E1.AFKIR,p=bahan kering dan bumbu,2027-02,0.000000
+L2.E1.SALDO_DAGANG,p=daging dan ayam beku,2027-02,83812485.376718
+L2.E1.SALDO_DAGANG,p=sayur dan buah segar,2027-02,5782937.933580
+L2.E1.SALDO_DAGANG,p=bahan kering dan bumbu,2027-02,23839252.050320
+L2.E1.IF_PDPT_INTERNAL,,2027-02,287837990.843864
+L2.E1.IDLE,,2027-02,3376519.627173
+L2.E1.OVH_PRODUK,p=daging dan ayam beku,2027-02,8612281.321797
+L2.E1.OVH_PRODUK,p=sayur dan buah segar,2027-02,5455315.137728
+L2.E1.OVH_PRODUK,p=bahan kering dan bumbu,2027-02,4406886.179969
+L2.E1.UPAH_PRODUK,p=daging dan ayam beku,2027-02,16624106.547745
+L2.E1.UPAH_PRODUK,p=sayur dan buah segar,2027-02,10750690.885871
+L2.E1.UPAH_PRODUK,p=bahan kering dan bumbu,2027-02,7953211.366384
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=persiapan dapur sentral,2027-02,16271.052632
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=masak dapur outlet,2027-02,15457.500000
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=rakit dan kemas,2027-02,15457.500000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=persiapan dapur sentral,2027-02,15242.500000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=masak dapur outlet,2027-02,15242.500000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=rakit dan kemas,2027-02,15242.500000
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=persiapan dapur sentral,2027-02,5775.510204
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=masak dapur outlet,2027-02,5660.000000
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=rakit dan kemas,2027-02,5660.000000
+L2.E2.UTIL_PENENTU,,2027-02,0.499829
+L2.E2.PAKAI_M,m=protein,2027-02,2489.471053
+L2.E2.PAKAI_M,m=sayur dan buah,2027-02,1654.078110
+L2.E2.PAKAI_M,m=bahan kering dan bumbu,2027-02,1139.512191
+L2.E2.PAKAI_M,m=susu dan minuman dasar,2027-02,2002.365306
+L2.E2.PAKAI_M,m=kemasan,2027-02,17120.281418
+L2.E2.BELI_RP,m=protein,2027-02,216656761.575970
+L2.E2.BELI_RP,m=sayur dan buah,2027-02,33111230.900051
+L2.E2.BELI_RP,m=bahan kering dan bumbu,2027-02,38069998.367842
+L2.E2.BELI_RP,m=susu dan minuman dasar,2027-02,45661310.458008
+L2.E2.BELI_RP,m=kemasan,2027-02,28793846.322521
+L2.E2.HARGA_RATA,m=protein,2027-02,84971.592101
+L2.E2.HARGA_RATA,m=sayur dan buah,2027-02,19722.841584
+L2.E2.HARGA_RATA,m=bahan kering dan bumbu,2027-02,31825.526337
+L2.E2.HARGA_RATA,m=susu dan minuman dasar,2027-02,22000.000000
+L2.E2.HARGA_RATA,m=kemasan,2027-02,1500.000000
+L2.E2.SALDO_BAHAN,m=protein,2027-02,18753198.432537
+L2.E2.SALDO_BAHAN,m=sayur dan buah,2027-02,1446637.412528
+L2.E2.SALDO_BAHAN,m=bahan kering dan bumbu,2027-02,6438588.195403
+L2.E2.SALDO_BAHAN,m=susu dan minuman dasar,2027-02,5872374.052478
+L2.E2.SALDO_BAHAN,m=kemasan,2027-02,11397431.333436
+L2.E2.PDPT_NETO,p=menu makanan utama|c=dine-in,2027-02,397937812.500000
+L2.E2.PDPT_NETO,p=menu makanan utama|c=take-away,2027-02,113400000.000000
+L2.E2.PDPT_NETO,p=menu makanan utama|c=delivery online,2027-02,182250000.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=dine-in,2027-02,216163750.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=take-away,2027-02,33600000.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=delivery online,2027-02,55890000.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=dine-in,2027-02,98256250.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=take-away,2027-02,15750000.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=delivery online,2027-02,27216000.000000
+L2.E2.UPAH_PRODUK,p=menu makanan utama,2027-02,134119630.812004
+L2.E2.UPAH_PRODUK,p=menu minuman,2027-02,46533866.432317
+L2.E2.UPAH_PRODUK,p=camilan dan dessert,2027-02,31314555.555679
+L2.E2.ENERGI,p=menu makanan utama,2027-02,20842615.383300
+L2.E2.ENERGI,p=menu minuman,2027-02,1154646.811500
+L2.E2.ENERGI,p=camilan dan dessert,2027-02,4116049.804800
+L2.E2.OVH_PRODUK,p=menu makanan utama,2027-02,45830128.480924
+L2.E2.OVH_PRODUK,p=menu minuman,2027-02,14577172.182152
+L2.E2.OVH_PRODUK,p=camilan dan dessert,2027-02,11900260.843700
+L2.E2.IDLE,,2027-02,13246369.693225
+L2.E2.HPP_UNIT,p=menu makanan utama,2027-02,30196.658925
+L2.E2.HPP_UNIT,p=menu minuman,2027-02,7961.515311
+L2.E2.HPP_UNIT,p=camilan dan dessert,2027-02,12796.139100
+L2.E5.KAP_BULAN,t=area duduk utama,2027-02,22400.000000
+L2.E5.KAP_BULAN,t=teras dan area luar,2027-02,6720.000000
+L2.E5.TERJUAL,t=area duduk utama|c=dine-in,2027-02,7875.000000
+L2.E5.TERJUAL,t=teras dan area luar|c=dine-in,2027-02,2000.000000
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.339114
+L2.E5.FAKTOR_SERAP,,2027-02,0.968897
+L2.E5.PDPT_NETO,t=area duduk utama|c=dine-in,2027-02,39375000.000000
+L2.E5.PDPT_NETO,t=teras dan area luar|c=dine-in,2027-02,6000000.000000
+L2.E5.BELI_RP,m=perlengkapan meja dan kebersihan,2027-02,6660138.248848
+L2.E5.ENERGI_T,t=area duduk utama,2027-02,1789636.275000
+L2.E5.ENERGI_T,t=teras dan area luar,2027-02,151503.600000
+L2.E5.UPAH_T,t=area duduk utama,2027-02,88086987.641161
+L2.E5.UPAH_T,t=teras dan area luar,2027-02,17897038.758839
+L2.E5.OVH_T,t=area duduk utama,2027-02,43876649.700716
+L2.E5.OVH_T,t=teras dan area luar,2027-02,8911562.528954
+L2.E5.IDLE,,2027-02,1553528.170330
+L2.E5.HPP_T,t=area duduk utama,2027-02,138478273.616877
+L2.E5.HPP_T,t=teras dan area luar,2027-02,28160104.887793
+L3.OPS33.VOL_DINE_IN,p=menu makanan utama,2027-03,11115.000000
+L3.OPS33.VOL_DINE_IN,p=menu minuman,2027-03,13585.000000
+L3.OPS33.VOL_DINE_IN,p=camilan dan dessert,2027-03,4940.000000
+L3.OPS33.KIRIM_KE_DAPUR,p=daging dan ayam beku,2027-03,3068.436709
+L3.OPS33.KIRIM_KE_DAPUR,p=sayur dan buah segar,2027-03,2046.654901
+L3.OPS33.KIRIM_KE_DAPUR,p=bahan kering dan bumbu,2027-03,1396.584230
+L3.OPS33.HARGA_JUAL_TRANSFER,p=daging dan ayam beku,2027-03,87249.096361
+L3.OPS33.HARGA_JUAL_TRANSFER,p=sayur dan buah segar,2027-03,18223.108150
+L3.OPS33.HARGA_JUAL_TRANSFER,p=bahan kering dan bumbu,2027-03,31950.776793
+L3.OPS33.KOMISI_PLATFORM,,2027-03,64864800.000000
+L2.E1.STOK_TARGET,p=daging dan ayam beku,2027-03,890.836464
+L2.E1.STOK_TARGET,p=sayur dan buah segar,2027-03,264.084503
+L2.E1.STOK_TARGET,p=bahan kering dan bumbu,2027-03,675.766563
+L2.E1.BELI_UNIT,p=daging dan ayam beku,2027-03,2997.841987
+L2.E1.BELI_UNIT,p=sayur dan buah segar,2027-03,2080.435389
+L2.E1.BELI_UNIT,p=bahan kering dan bumbu,2027-03,1327.921520
+L2.E1.UTILISASI,s=terima dan periksa,2027-03,0.205327
+L2.E1.UTILISASI,s=simpan dan opname,2027-03,0.077631
+L2.E1.UTILISASI,s=keluarkan ke dapur,2027-03,0.156531
+L2.E1.HPP_UNIT,p=daging dan ayam beku,2027-03,87249.096361
+L2.E1.HPP_UNIT,p=sayur dan buah segar,2027-03,18223.108150
+L2.E1.HPP_UNIT,p=bahan kering dan bumbu,2027-03,31950.776793
+L2.E1.STOK_UNIT,p=daging dan ayam beku,2027-03,890.836464
+L2.E1.STOK_UNIT,p=sayur dan buah segar,2027-03,264.084503
+L2.E1.STOK_UNIT,p=bahan kering dan bumbu,2027-03,675.766563
+L2.E1.SUSUT_RP,p=daging dan ayam beku,2027-03,860523.203815
+L2.E1.SUSUT_RP,p=sayur dan buah segar,2027-03,266402.954272
+L2.E1.SUSUT_RP,p=bahan kering dan bumbu,2027-03,119523.083034
+L2.E1.AFKIR,p=daging dan ayam beku,2027-03,0.000000
+L2.E1.AFKIR,p=sayur dan buah segar,2027-03,106561.181709
+L2.E1.AFKIR,p=bahan kering dan bumbu,2027-03,0.000000
+L2.E1.SALDO_DAGANG,p=daging dan ayam beku,2027-03,77724676.473597
+L2.E1.SALDO_DAGANG,p=sayur dan buah segar,2027-03,4812440.464274
+L2.E1.SALDO_DAGANG,p=bahan kering dan bumbu,2027-03,21591266.612574
+L2.E1.IF_PDPT_INTERNAL,,2027-03,349636694.673163
+L2.E1.IDLE,,2027-03,3970642.909212
+L2.E1.OVH_PRODUK,p=daging dan ayam beku,2027-03,9349461.226324
+L2.E1.OVH_PRODUK,p=sayur dan buah segar,2027-03,6212958.633707
+L2.E1.OVH_PRODUK,p=bahan kering dan bumbu,2027-03,4514611.732853
+L2.E1.UPAH_PRODUK,p=daging dan ayam beku,2027-03,16583749.227790
+L2.E1.UPAH_PRODUK,p=sayur dan buah segar,2027-03,11307355.361589
+L2.E1.UPAH_PRODUK,p=bahan kering dan bumbu,2027-03,7436904.210621
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=persiapan dapur sentral,2027-03,20194.736842
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=masak dapur outlet,2027-03,19185.000000
+L2.E2.INPUT_STASIUN,p=menu makanan utama|s=rakit dan kemas,2027-03,19185.000000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=persiapan dapur sentral,2027-03,18965.000000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=masak dapur outlet,2027-03,18965.000000
+L2.E2.INPUT_STASIUN,p=menu minuman|s=rakit dan kemas,2027-03,18965.000000
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=persiapan dapur sentral,2027-03,7183.673469
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=masak dapur outlet,2027-03,7040.000000
+L2.E2.INPUT_STASIUN,p=camilan dan dessert|s=rakit dan kemas,2027-03,7040.000000
+L2.E2.UTIL_PENENTU,,2027-03,0.573128
+L2.E2.PAKAI_M,m=protein,2027-03,3089.794737
+L2.E2.PAKAI_M,m=sayur dan buah,2027-03,2053.753126
+L2.E2.PAKAI_M,m=bahan kering dan bumbu,2027-03,1416.162513
+L2.E2.PAKAI_M,m=susu dan minuman dasar,2027-03,2491.310204
+L2.E2.PAKAI_M,m=kemasan,2027-03,21275.205156
+L2.E2.BELI_RP,m=protein,2027-03,267718330.075721
+L2.E2.BELI_RP,m=sayur dan buah,2027-03,37296413.598122
+L2.E2.BELI_RP,m=bahan kering dan bumbu,2027-03,44621950.999320
+L2.E2.BELI_RP,m=susu dan minuman dasar,2027-03,56706008.873319
+L2.E2.BELI_RP,m=kemasan,2027-03,30809830.507803
+L2.E2.HARGA_RATA,m=protein,2027-03,87096.276811
+L2.E2.HARGA_RATA,m=sayur dan buah,2027-03,18274.996248
+L2.E2.HARGA_RATA,m=bahan kering dan bumbu,2027-03,31934.928776
+L2.E2.HARGA_RATA,m=susu dan minuman dasar,2027-03,22902.310924
+L2.E2.HARGA_RATA,m=kemasan,2027-03,1500.000000
+L2.E2.SALDO_BAHAN,m=protein,2027-03,17361910.818682
+L2.E2.SALDO_BAHAN,m=sayur dan buah,2027-03,1210720.344083
+L2.E2.SALDO_BAHAN,m=bahan kering dan bumbu,2027-03,5835490.193683
+L2.E2.SALDO_BAHAN,m=susu dan minuman dasar,2027-03,5521622.022864
+L2.E2.SALDO_BAHAN,m=kemasan,2027-03,10294454.107619
+L2.E2.PDPT_NETO,p=menu makanan utama|c=dine-in,2027-03,497674125.000000
+L2.E2.PDPT_NETO,p=menu makanan utama|c=take-away,2027-03,140400000.000000
+L2.E2.PDPT_NETO,p=menu makanan utama|c=delivery online,2027-03,222750000.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=dine-in,2027-03,270341500.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=take-away,2027-03,41600000.000000
+L2.E2.PDPT_NETO,p=menu minuman|c=delivery online,2027-03,68310000.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=dine-in,2027-03,122882500.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=take-away,2027-03,19500000.000000
+L2.E2.PDPT_NETO,p=camilan dan dessert|c=delivery online,2027-03,33264000.000000
+L2.E2.UPAH_PRODUK,p=menu makanan utama,2027-03,134004177.274334
+L2.E2.UPAH_PRODUK,p=menu minuman,2027-03,46608939.486044
+L2.E2.UPAH_PRODUK,p=camilan dan dessert,2027-03,31354936.039621
+L2.E2.ENERGI,p=menu makanan utama,2027-03,25998052.984587
+L2.E2.ENERGI,p=menu minuman,2027-03,1443816.051435
+L2.E2.ENERGI,p=camilan dan dessert,2027-03,5145207.699456
+L2.E2.OVH_PRODUK,p=menu makanan utama,2027-03,60057206.099509
+L2.E2.OVH_PRODUK,p=menu minuman,2027-03,18587428.626804
+L2.E2.OVH_PRODUK,p=camilan dan dessert,2027-03,15729322.710552
+L2.E2.IDLE,,2027-03,4132246.763708
+L2.E2.HPP_UNIT,p=menu makanan utama,2027-03,28895.924854
+L2.E2.HPP_UNIT,p=menu minuman,2027-03,7500.826884
+L2.E2.HPP_UNIT,p=camilan dan dessert,2027-03,11810.248975
+L2.E5.KAP_BULAN,t=area duduk utama,2027-03,24000.000000
+L2.E5.KAP_BULAN,t=teras dan area luar,2027-03,9600.000000
+L2.E5.TERJUAL,t=area duduk utama|c=dine-in,2027-03,9750.000000
+L2.E5.TERJUAL,t=teras dan area luar|c=dine-in,2027-03,2600.000000
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.367560
+L2.E5.FAKTOR_SERAP,,2027-03,1.000000
+L2.E5.PDPT_NETO,t=area duduk utama|c=dine-in,2027-03,48750000.000000
+L2.E5.PDPT_NETO,t=teras dan area luar|c=dine-in,2027-03,7800000.000000
+L2.E5.BELI_RP,m=perlengkapan meja dan kebersihan,2027-03,7153894.009217
+L2.E5.ENERGI_T,t=area duduk utama,2027-03,2226818.850750
+L2.E5.ENERGI_T,t=teras dan area luar,2027-03,197939.453400
+L2.E5.UPAH_T,t=area duduk utama,2027-03,87349472.307692
+L2.E5.UPAH_T,t=teras dan area luar,2027-03,18634554.092308
+L2.E5.OVH_T,t=area duduk utama,2027-03,50069206.572718
+L2.E5.OVH_T,t=teras dan area luar,2027-03,10806494.201570
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.HPP_T,t=area duduk utama,2027-03,145495497.731160
+L2.E5.HPP_T,t=teras dan area luar,2027-03,31198987.747277

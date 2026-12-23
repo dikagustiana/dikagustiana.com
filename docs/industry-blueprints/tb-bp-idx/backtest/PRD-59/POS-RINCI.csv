@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.PRD59.TANAM_POHON,h,pohon,Pohon ditanam termasuk sulam
+L2.E4.MATI,h,ekor,Ekor mati
+L2.E4.CULL,h,ekor,Ekor di-culling
+L2.E4.PANEN,h,ekor,Ekor dipanen atau diafkir
+L2.E4.POP,h,ekor,Populasi hidup akhir bulan
+L2.E4.EKOR_HARI,h,ekor-hari,Ekor-hari terisi
+L2.E4.BOBOT,h,kg/ekor,Bobot rata-rata per ekor akhir bulan
+L2.E4.KG_HIDUP,h,kg,Bobot hidup populasi
+L2.E4.PANEN_KG,h,kg,Bobot hidup dipanen atau diafkir
+L2.E4.UTIL_RATA,-,%,Utilisasi kandang rata-rata
+L2.E4.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E4.BELI_MASUK,h,Rp,Pembelian ternak masuk
+L2.E4.UPAH_H,h,Rp,Upah langsung per kohort
+L2.E4.OVH_H,h,Rp,Overhead per kohort
+L2.E4.KEMATIAN_RP,h,Rp,Beban kematian dan culling
+L2.E4.BIO_BIAYA,h,Rp,Aset biologis menurut biaya akumulasi
+L2.E4.ADJ_LEPAS,h,Rp,Penyesuaian nilai wajar dilepas saat panen
+L2.E4.UBAH_NW,h,Rp,Keuntungan (kerugian) nilai wajar bulan ini
+L2.E4.PDPT_AFKIR,h,Rp,Hasil penjualan ekor culling
+L2.E4.JUAL_P,p,kg,Volume penjualan per produk
+L2.E4.HPP_KG,p,Rp/kg,Biaya rata-rata per kg produk
+L2.E4.SALDO_HASIL,p,Rp,Saldo persediaan produk
+L2.E3.VOL_PROD,p,unit,Produksi barang bagus
+L2.E3.INPUT_STASIUN,"p,s",unit,Unit masuk tahap
+L2.E3.SHIFT_AKTIF,s,shift,Shift tambahan yang dibuka
+L2.E3.BIAYA_SHIFT,s,Rp,Biaya shift tambahan
+L2.E3.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E3.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E3.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E3.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E3.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E3.BIAYA_PROD,p,Rp,Biaya produksi setelah kredit produk ikutan
+L2.E3.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E3.AFKIR,p,Rp,Penghapusan barang jadi
+L2.E3.SALDO_JADI,p,Rp,Saldo barang jadi
+L2.E3.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L3.PRD59.PUNGUTAN_BULAN,-,Rp,Pungutan hasil hutan bulan ini
+L3.PRD59.PENY_JALAN,-,Rp,Penyusutan jalan hutan garis lurus
+L2.E3.SALDO_ASET_LAIN,-,Rp,Saldo aset tetap yang dikelola engine
+L2.IF.PDPT_INTERNAL,-,Rp,Antarmuka: penjualan ke engine lain dalam paket

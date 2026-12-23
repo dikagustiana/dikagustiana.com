@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.OPS44.JAM_OP_PLAN,"v,c",jam,Jam operasi untuk volume rencana
+L2.E6.UNIT_HARI_SIAP,v,unit-hari,Unit-hari siap operasi
+L2.E6.HARI_JALAN,v,unit-hari,Unit-hari terpakai
+L2.E6.UTIL_ARMADA,-,%,Utilisasi armada keseluruhan
+L2.E6.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E6.BELI_RP,m,Rp,Nilai pembelian input
+L2.E6.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E6.BEBAN_BBM,v,Rp,Beban BBM
+L2.E6.BEBAN_BAHAN_AWAT,v,Rp,Beban ban dan pelumas
+L2.E6.BEBAN_SERVIS,v,Rp,Beban servis dan suku cadang
+L2.E6.PIUTANG_KLAIM,-,Rp,Piutang klaim asuransi
+L2.E6.PENY_UNIT,v,Rp,Penyusutan unit armada baru
+L2.E6.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E6.UPAH_ARMADA,v,Rp,Upah awak per kelas
+L2.E6.POOL_GERAK_TOTAL,-,Rp,Overhead mengikuti kegiatan
+L2.E6.OVH_ARMADA,v,Rp,Overhead per kelas
+L2.E6.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E6.HPP,v,Rp,Beban pokok per kelas
+L2.E6.IF_OVH_TUNAI,-,Rp,Ekspor: overhead tunai
+L3.OPS44.TARIF_EFEKTIF,"r,i",Rp/unit,Tarif efektif per satuan item
+L3.OPS44.BIAYA_ARMADA_E7,r,Rp,Biaya armada milik sendiri yang dibebankan ke kontrak (memo progres)
+L3.OPS44.BEBAN_MOBIL,r,Rp,Beban mobilisasi diamortisasi dan demobilisasi
+L2.E7.NILAI_KONTRAK_AWAL,r,Rp,Nilai kontrak awal
+L2.E7.NILAI_VO_SAH,r,Rp,Nilai VO sah
+L2.E7.EV_BULAN,r,Rp,Nilai terpasang bulan ini menurut RAP
+L2.E7.PROGRES_KUM,r,%,Progres fisik kumulatif
+L2.E7.EAC,r,Rp,Estimasi biaya sampai selesai (EAC)
+L2.E7.POC_KUM,r,%,Persentase penyelesaian kumulatif
+L2.E7.PDPT_POC,r,Rp,Pendapatan bulan ini menurut progres
+L2.E7.POTONG_UM,r,Rp,Pelunasan uang muka dari termin
+L2.E7.RETENSI_CAIR,r,Rp,Retensi ditagih setelah serah terima akhir
+L2.E7.TAGIH_PIUTANG,r,Rp,Dasar piutang usaha: termin neto dan retensi yang ditagih
+L2.E7.ASET_KONTRAK,r,Rp,Aset kontrak (tagihan bruto)
+L2.E7.LIAB_KONTRAK,r,Rp,Liabilitas kontrak (termin lebih tagih)
+L2.E7.UTIL_PENENTU,-,%,Utilisasi sumber daya penentu
+L2.E7.BIAYA_SUBKON_SEWA,r,Rp,Biaya subkon dan sewa alat per proyek
+L2.E7.UPAH_PROYEK,r,Rp,Upah langsung per proyek
+L2.E7.OVH_PROYEK,r,Rp,Overhead lapangan per proyek
+L2.E7.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E7.BIAYA_KONTRAK,r,Rp,Biaya kontrak per proyek

@@ -1,0 +1,73 @@
+id,lapis,bagian,label_id,label_en,satuan,tipe,arus_saldo,rumus,dimensi,sifat,basis_alokasi,masuk_ke,ue_node,fsli_ref,tie_ref,langkah,fsli,akun_penampung,sumber_aktual,catatan,pemilik,jenis_link
+L3.PRD01.PRODUK,3,3,Anggota produk,Product members,daftar,DIMENSI,TEKS,,p,,,L2.E3.PRODUK,,,,PR-E4.3,,,,produk pati; produk gula kelapa; produk minyak nabati; produk karet olahan; produk kopra olahan,Petugas QC,
+L3.PRD01.STASIUN,3,2,Anggota tahap,Stage members,daftar,DIMENSI,TEKS,,s,,,L2.E3.STASIUN,,,,PR-E2.2; PR-E3.1; PR-E4.1; PR-E4.2,,,,persiapan bahan; proses utama; pengeringan; kemas,Operator,
+L3.PRD01.BAHAN,3,5,Anggota bahan,Material members,daftar,DIMENSI,TEKS,,m,,,L2.E3.BAHAN,,,,PR-E1.1; PR-E4.2,,,,bahan baku utama; bahan penolong; kemasan,Operator timbang,
+L3.PRD01.KANAL,3,3,Anggota kanal,Channel members,daftar,DIMENSI,TEKS,,c,,,L2.E3.KANAL,,,,PR-E4.3,,,,industri pengguna; distributor; ekspor,Petugas QC,
+L3.PRD01.JENIS_ENERGI,3,6,Anggota energi,Energy members,daftar,DIMENSI,TEKS,,j,,,L2.E3.JENIS_ENERGI,,,,PR-E3.2,,,,listrik; gas; biomassa; solar,Operator,
+L3.PRD01.IKUTAN,3,6,Anggota produk ikutan,By-product members,daftar,DIMENSI,TEKS,,b,,,L2.E3.IKUTAN,,,,PR-E3.3; PR-E2.5,,,,ampas dan bungkil; limbah persiapan,Operator,
+L3.PRD01.TERIMA_AKTUAL,3,5,Bahan diterima netto aktual,Actual net material received,kg,AKTUAL,KUANTITAS,,m,,,,,,,PR-E1.1,,,Tiket timbang,,Operator timbang,
+L3.PRD01.KADAR_ZAT,3,5,Kadar zat utama bahan,Main substance content of material,%,ASUMSI,TARIF,,p,,,,,,,PR-E1.2,,,Lembar uji mutu bahan,Dasar rendemen teoretis; kadar air dan kotoran tercermin lewat loss standar,Petugas QC,
+L3.PRD01.LOSS_STANDAR,3,5,Loss standar proses utama,Standard main-process loss,%,ASUMSI,TARIF,,p,,,,,,,PR-E1.2,,,Standar pabrik,,Petugas QC,
+L3.PRD01.REND_TEORETIS,3,6,Rendemen teoretis proses utama,Theoretical main-process yield,%,RUMUS,TARIF,L3.PRD01.KADAR_ZAT[p] * (L1.0.SATU - L3.PRD01.LOSS_STANDAR[p]),p,,,"L2.E3.REND_PCT[p,s=proses utama]",y,,,PR-E1.2,,,,,Petugas QC,DEFINISI
+L3.PRD01.REFAKSI,3,5,Refaksi mutu bahan,Quality deduction on material,%,ASUMSI,TARIF,,-,,,L2.E3.REFAKSI_PCT[m=bahan baku utama],px,,,PR-E1.4,,,Berita acara refaksi,,Kepala QC,
+L3.PRD01.HARGA_KIRIMAN,3,5,Harga bahan per kg bayar,Material price per paid kg,Rp/unit,ASUMSI,TARIF,,-,,,L2.E3.HARGA_LOKAL[m=bahan baku utama],px,,,PR-E1.5,,,Tiket timbang dan faktur,,Kepala QC,
+L3.PRD01.HARGA_BERSIH,3,5,Harga bahan bersih per kg,Net material price per kg,Rp/unit,RUMUS,TARIF,L2.E3.HARGA_BAHAN[m=bahan baku utama],-,,,,px,,,PR-E1.4; PR-E1.5,,,,,Kepala QC,DEFINISI
+L3.PRD01.RESEP_UTAMA,3,5,Bahan baku utama per kg masuk proses,Main material per input kg,kg/kg,ASUMSI,TARIF,,p,,,"L2.E3.RESEP_MASUK[p,m=bahan baku utama]",,,,PR-E2.1,,,Bon keluar bahan,,Kepala shift,
+L3.PRD01.REND_PERSIAPAN,3,6,Rendemen persiapan,Preparation yield,%,ASUMSI,TARIF,,p,,,"L2.E3.REND_PCT[p,s=persiapan bahan]",y,,,PR-E2.2,,,Lembar hasil persiapan,,Operator,
+L3.PRD01.KOEF_LIMBAH,3,6,Porsi limbah persiapan bernilai jual,Saleable preparation waste share,%,ASUMSI,TARIF,,p,,,"L2.E3.KOEF_IKUTAN[p,b=limbah persiapan,s=persiapan bahan]",,,,PR-E2.2; PR-E2.5,,,Lembar hasil persiapan,,Operator,
+L3.PRD01.JAM_PERSIAPAN,3,2,Jam mesin persiapan per kg masuk,Preparation machine hours per input kg,jam/unit,ASUMSI,TARIF,,p,,,"L2.E3.JAM_MESIN_UNIT[p,s=persiapan bahan]",,,,PR-E2.2,,,,,Operator,
+L3.PRD01.JAM_PROSES,3,2,Jam mesin proses utama per kg masuk,Main-process machine hours per input kg,jam/unit,ASUMSI,TARIF,,p,,,"L2.E3.JAM_MESIN_UNIT[p,s=proses utama]",,,,PR-E3.1,,,,,Operator,
+L3.PRD01.KOEF_AMPAS,3,6,Porsi ampas dan bungkil dari input proses utama,Residue share of main-process input,%,ASUMSI,TARIF,,p,,,"L2.E3.KOEF_IKUTAN[p,b=ampas dan bungkil,s=proses utama]",,,,PR-E3.3,,,,,Operator,
+L3.PRD01.LISTRIK_KG,3,6,Listrik proses utama per kg masuk,Main-process electricity per input kg,kWh/unit,ASUMSI,TARIF,,p,,,"L2.E3.ENERGI_UNIT[p,s=proses utama,j=listrik]",en,,,PR-E3.2,,,Lembar energi,,Operator,
+L3.PRD01.GAS_KG,3,6,Gas proses utama per kg masuk,Main-process gas per input kg,m³/unit,ASUMSI,TARIF,,p,,,"L2.E3.ENERGI_UNIT[p,s=proses utama,j=gas]",en,,,PR-E3.2,,,Lembar energi,,Operator,
+L3.PRD01.BIOMASSA_KG,3,6,Biomassa pengering per kg masuk,Dryer biomass per input kg,kg/unit,ASUMSI,TARIF,,p,,,"L2.E3.ENERGI_UNIT[p,s=pengeringan,j=biomassa]",en,,,PR-E3.2; PR-E4.1,,,Lembar pengeringan,,Operator,
+L3.PRD01.HARGA_ENERGI_L3,3,6,Harga energi per jenis,Energy price by type,Rp/satuan,ASUMSI,TARIF,,j,,,L2.E3.HARGA_ENERGI,en,,,PR-E3.2,,,,,Operator,
+L3.PRD01.HARGA_IKUTAN_L3,3,3,Harga jual produk ikutan,By-product selling price,Rp/unit,ASUMSI,TARIF,,b,,,L2.E3.HARGA_IKUTAN,co,,,PR-E3.4,,,Daftar harga,,Operator,
+L3.PRD01.BIAYA_OLAH_IKUTAN,3,3,Biaya olah dan jual produk ikutan,By-product handling and selling cost,%,ASUMSI,TARIF,,b,,,L2.E3.BIAYA_IKUTAN_PCT,co,,,PR-E3.4,,,,,Operator,
+L3.PRD01.SUSUT_KERING,3,6,Susut pengeringan,Drying loss,%,ASUMSI,TARIF,,p,,,,,,,PR-E4.1,,,Lembar pengeringan,,Operator,
+L3.PRD01.REND_KERING,3,6,Rendemen pengeringan,Drying yield,%,RUMUS,TARIF,L1.0.SATU - L3.PRD01.SUSUT_KERING[p],p,,,"L2.E3.REND_PCT[p,s=pengeringan]",y,,,PR-E4.1,,,,,Operator,DEFINISI
+L3.PRD01.REND_KEMAS,3,6,Rendemen kemas,Packing yield,%,ASUMSI,TARIF,,p,,,"L2.E3.REND_PCT[p,s=kemas]",y,,,PR-E4.2,,,Lembar kemas,,Operator kemas,
+L3.PRD01.KEMASAN_KG,3,5,Kemasan per kg terkemas,Packaging per packed kg,satuan/unit,ASUMSI,TARIF,,p,,,"L2.E3.RESEP_KELUAR[p,m=kemasan]",pk,,,PR-E4.2,,,Lembar kemas,,Operator kemas,
+L3.PRD01.HARGA_GRADE_ATAS,3,3,Harga jual kelas mutu atas,Upper grade selling price,Rp/unit,ASUMSI,TARIF,,"p,c",,,,,,,PR-E4.3,,,Daftar harga,,Petugas QC,
+L3.PRD01.HARGA_GRADE_BAWAH,3,3,Harga jual kelas mutu bawah,Lower grade selling price,Rp/unit,ASUMSI,TARIF,,"p,c",,,,,,,PR-E4.3,,,Daftar harga,,Petugas QC,
+L3.PRD01.PORSI_GRADE_ATAS,3,3,Porsi kelas mutu atas,Upper grade share,%,ASUMSI,TARIF,,p,,,,,,,PR-E4.3,,,Sertifikat mutu,,Petugas QC,
+L3.PRD01.HARGA_RATA_GRADE,3,3,Harga jual rata-rata menurut bauran kelas mutu,Average selling price by grade mix,Rp/unit,RUMUS,TARIF,"L3.PRD01.HARGA_GRADE_ATAS[p,c] * L3.PRD01.PORSI_GRADE_ATAS[p] + L3.PRD01.HARGA_GRADE_BAWAH[p,c] * (L1.0.SATU - L3.PRD01.PORSI_GRADE_ATAS[p])","p,c",,,L2.E3.HARGA,asp,,,PR-E4.3,,,,,Petugas QC,DEFINISI
+L3.PRD01.PROSES_ULANG,3,5,Porsi proses ulang atau penurunan kelas,Reprocess or downgrade share,%,ASUMSI,TARIF,,p,,,L2.E3.REWORK_PCT,,,,PR-E4.5,,,Catatan proses ulang,Biaya proses ulang ikut biaya tahap yang dilalui ulang,Kepala produksi,
+L3.PRD01.HENTI_TAHAP,3,2,Waktu henti per tahap,Downtime by stage,%,ASUMSI,TARIF,,s,,,L2.E3.HENTI_PCT,,,,PR-E5.1,,,Lembar waktu henti,,Kepala shift,
+L3.PRD01.JAM_ORANG_TAHAP,3,2,Jam orang per kg masuk per tahap,Labour hours per input kg by stage,jam/unit,ASUMSI,TARIF,,"p,s",,,L2.E3.JAM_ORANG_UNIT,,,,PR-E5.2,,,Rekap absensi,,Staf HR,
+L3.PRD01.KAP_NORMAL_L3,3,4,Utilisasi kapasitas normal pembebanan,Normal utilisation for absorption,%,ASUMSI,TARIF,,-,,,L2.E3.KAP_NORMAL,oh,,,PR-E5.3,,,,,Staf HR,
+L3.PRD01.JAM_JALAN_AKTUAL,3,2,Jam jalan aktual per tahap,Actual running hours by stage,jam,AKTUAL,KUANTITAS,,s,,,,,,,PR-E5.1,,,Lembar waktu henti,,Kepala shift,
+L3.PRD01.CEK_JAM_JALAN,3,2,Cek jam jalan aktual tidak melebihi jam tersedia,Running hours vs available hours check,jam,CEK,MEMO,L3.PRD01.JAM_JALAN_AKTUAL[s] - L2.E3.JAM_TERSEDIA[s],s,,,,,,,PR-E5.1,,,,,Kepala shift,
+L3.PRD01.MASUK_AKTUAL,3,6,Bahan masuk proses aktual,Actual process input,kg,AKTUAL,KUANTITAS,,p,,,,,,,PR-E3.1; PR-E2.1,,,Lembar batch,,Operator,
+L3.PRD01.HASIL_AKTUAL,3,6,Produk utama diterima gudang aktual,Actual main product received,kg,AKTUAL,KUANTITAS,,p,,,,,,,PR-E3.3; PR-E6.1,,,Bukti serah terima produksi,,Operator,
+L3.PRD01.IKUTAN_AKTUAL,3,6,Produk ikutan aktual,Actual by-product,kg,AKTUAL,KUANTITAS,,p,,,,,,,PR-E3.3,,,Lembar hasil batch,,Operator,
+L3.PRD01.LOSS_AKTUAL,3,6,Loss tercatat aktual,Actual recorded loss,kg,AKTUAL,KUANTITAS,,p,,,,,,,PR-E2.5,,,Lembar hasil persiapan,,Kepala produksi,
+L3.PRD01.BDP_AKTUAL,3,6,Barang dalam proses akhir aktual,Actual closing work in process,kg,AKTUAL,KUANTITAS,,p,,,,,,,PR-E6.2,,,Lembar hitung fisik,,Leader stasiun,
+L3.PRD01.CEK_MASSA_AKTUAL,3,16,Cek keseimbangan kg per tahap,Mass balance check against records,kg,CEK,MEMO,L3.PRD01.MASUK_AKTUAL[p] - L3.PRD01.HASIL_AKTUAL[p] - L3.PRD01.IKUTAN_AKTUAL[p] - L3.PRD01.LOSS_AKTUAL[p] - L3.PRD01.BDP_AKTUAL[p],p,,,,,,T1,PR-E6.3,,,,,Leader stasiun,
+L3.PRD01.LOSS_TAK_JELAS,3,6,Loss tak terjelaskan terhadap bahan masuk,Unexplained loss ratio,%,RUMUS,TARIF,"JIKA(L3.PRD01.MASUK_AKTUAL[p], (L3.PRD01.MASUK_AKTUAL[p] - L3.PRD01.HASIL_AKTUAL[p] - L3.PRD01.IKUTAN_AKTUAL[p] - L3.PRD01.LOSS_AKTUAL[p] - L3.PRD01.BDP_AKTUAL[p]) / L3.PRD01.MASUK_AKTUAL[p], L1.0.NOL)",p,,,,,,,PR-E6.3,,,,,Leader stasiun,DEFINISI
+L3.PRD01.CEK_TERIMA,3,5,Cek pembelian rencana vs bahan diterima,Planned purchases vs received check,kg,CEK,MEMO,L2.E3.BELI_UNIT[m] - L3.PRD01.TERIMA_AKTUAL[m],m,,,,,,,PR-E1.1,,,,Hanya bulan AKTUAL,Operator timbang,
+L3.PRD01.PINDAH_GL,3,16,Biaya pindah ke barang jadi menurut buku besar,Cost transferred to finished goods per ledger,Rp,AKTUAL,ARUS,,-,,,,,,,PR-E4.6,,TB:Persediaan barang jadi,Neraca saldo dan kartu biaya,Hanya bulan AKTUAL,Kepala produksi,
+L3.PRD01.HPP_GL,3,16,Beban pokok penjualan produk menurut buku besar,Cost of sales per ledger,Rp,AKTUAL,ARUS,,-,,,,,,,PR-E6.6,,TB:Beban pokok penjualan – per produk,Neraca saldo,Hanya bulan AKTUAL,Kepala produksi,
+L3.PRD01.CEK_PINDAH_BDP,3,16,Cek biaya pindah ke barang jadi lawan buku besar,Cost transfer against ledger,Rp,CEK,MEMO,JUMLAH_p(L2.E3.BIAYA_SELESAI[p]) - L3.PRD01.PINDAH_GL,-,,,,,,T2,PR-E4.6,,,,,Kepala produksi,
+L3.PRD01.CEK_PERS_HPP,3,16,Cek beban pokok menurut mutasi persediaan lawan buku besar,COGS from inventory movement against ledger,Rp,CEK,MEMO,AWAL(JUMLAH_p(L2.E3.SALDO_JADI[p])) + JUMLAH_p(L2.E3.BIAYA_SELESAI[p]) - JUMLAH_p(L2.E3.SALDO_JADI[p]) - JUMLAH_p(L2.E3.AFKIR[p]) - L3.PRD01.HPP_GL,-,,,,,,T3,PR-E6.6,,,,,Kepala produksi,
+L3.PRD01.HARGA_JUAL,3,6,Harga jual bersih per unit,Net selling price per unit,Rp/unit,RUMUS,TARIF,L2.E3.HARGA_NETO[p],p,,,,asp,,,PR-E4.3,,,,,Petugas QC,DEFINISI
+L3.PRD01.BIAYA_UNIT,3,6,Biaya per unit barang jadi,Cost per finished unit,Rp/unit,RUMUS,TARIF,L2.E3.HPP_UNIT[p],p,,,,c,,,PR-E6.6,,,,,Kepala produksi,DEFINISI
+L3.PRD01.MARGIN_UNIT,3,6,Margin kotor per unit,Gross margin per unit,Rp/unit,RUMUS,TARIF,L3.PRD01.HARGA_JUAL[p] - L3.PRD01.BIAYA_UNIT[p],p,,,,m,,,PR-E4.6; PR-E6.6,,,,,Kepala produksi,DEFINISI
+L3.PRD01.BAHAN_UNIT,3,6,Biaya bahan per unit barang jadi,Material cost per finished unit,Rp/unit,RUMUS,TARIF,"JIKA(L2.E3.VOL_PROD[p], JUMLAH_m(L2.E3.BIAYA_BAHAN[p,m]) / L2.E3.VOL_PROD[p], L1.0.NOL)",p,,,,rm,,,PR-E1.5,,,,,Kepala QC,DEFINISI
+L3.PRD01.REND_KUM,3,6,Rendemen kumulatif,Cumulative yield,%,RUMUS,TARIF,"JIKA(L2.E3.INPUT_UNIT[p], L2.E3.VOL_PROD[p] / L2.E3.INPUT_UNIT[p], L1.0.NOL)",p,,,,y,,,PR-E2.2; PR-E3.3; PR-E4.1,,,,,Operator,DEFINISI
+L3.PRD01.ENERGI_UNIT_RP,3,6,Biaya energi per unit barang jadi,Energy cost per finished unit,Rp/unit,RUMUS,TARIF,"JIKA(L2.E3.VOL_PROD[p], L2.E3.ENERGI[p] / L2.E3.VOL_PROD[p], L1.0.NOL)",p,,,,en,,,PR-E3.2,,,,,Operator,DEFINISI
+L3.PRD01.UPAH_UNIT,3,6,Upah langsung per unit barang jadi,Direct labour per finished unit,Rp/unit,RUMUS,TARIF,"JIKA(L2.E3.VOL_PROD[p], L2.E3.UPAH_PRODUK[p] / L2.E3.VOL_PROD[p], L1.0.NOL)",p,,,,lab,,,PR-E5.2,,,,,Staf HR,DEFINISI
+L3.PRD01.OVH_UNIT,3,6,Overhead per unit barang jadi,Overhead per finished unit,Rp/unit,RUMUS,TARIF,"JIKA(L2.E3.VOL_PROD[p], L2.E3.OVH_PRODUK[p] / L2.E3.VOL_PROD[p], L1.0.NOL)",p,,,,oh,,,PR-E5.3,,,,,Staf HR,DEFINISI
+L3.PRD01.UTIL_PENENTU,3,6,Utilisasi tahap penentu,Bottleneck stage utilisation,%,RUMUS,TARIF,L2.E3.UTIL_PENENTU,-,,,,ut,,,PR-E5.1,,,,,Kepala shift,DEFINISI
+L3.PRD01.KREDIT_UNIT,3,6,Kredit produk ikutan per unit barang jadi,By-product credit per finished unit,Rp/unit,RUMUS,TARIF,"JIKA(L2.E3.VOL_PROD[p], L2.E3.KREDIT_IKUTAN[p] / L2.E3.VOL_PROD[p], L1.0.NOL)",p,,,,co,,,PR-E3.4,,,,,Operator,DEFINISI
+L3.PRD01.KEMAS_UNIT,3,6,Biaya kemasan per unit barang jadi,Packaging cost per finished unit,Rp/unit,RUMUS,TARIF,"JIKA(L2.E3.VOL_PROD[p], L2.E3.BIAYA_BAHAN[p,m=kemasan] / L2.E3.VOL_PROD[p], L1.0.NOL)",p,,,,pk,,,PR-E4.2,,,,,Operator kemas,DEFINISI
+L3.PRD01.VARIANS_BIAYA,3,6,Varians produksi menurut kartu biaya,Production variance per cost card,Rp,RUMUS,SUBTOTAL,L2.E3.VARIANS,-,,,,,,,PR-E5.4,Beban pokok – varians,,,,Cost accounting,DEFINISI
+L3.PRD01.FSLI_1,3,15,Peta FSLI: Pendapatan usaha,FSLI map: Pendapatan usaha,Rp,RUMUS,SUBTOTAL,"JUMLAH_c(JUMLAH_p(L2.E3.PDPT_NETO[p,c]))",-,,,,,F1,,PR-E4.3,Pendapatan usaha,,,,Petugas QC,DEFINISI
+L3.PRD01.FSLI_2,3,15,Peta FSLI: Persediaan bahan baku,FSLI map: Persediaan bahan baku,Rp,RUMUS,SUBTOTAL,JUMLAH_m(L2.E3.SALDO_BAHAN[m]),-,,,,,F2,,PR-E1.5; PR-E2.1,Persediaan bahan baku,,,,Kepala QC,DEFINISI
+L3.PRD01.FSLI_3,3,15,Peta FSLI: Barang dalam proses,FSLI map: Barang dalam proses,Rp,RUMUS,SUBTOTAL,JUMLAH_p(L2.E3.SALDO_WIP[p]),-,,,,,F3,,PR-E2.5; PR-E3.4; PR-E6.2,Barang dalam proses,,,,Kepala produksi,DEFINISI
+L3.PRD01.FSLI_4,3,15,Peta FSLI: Persediaan barang jadi,FSLI map: Persediaan barang jadi,Rp,RUMUS,SUBTOTAL,JUMLAH_p(L2.E3.SALDO_JADI[p]),-,,,,,F4,,PR-E4.6; PR-E6.1,Persediaan barang jadi,,,,Kepala produksi,DEFINISI
+L3.PRD01.FSLI_5,3,15,Peta FSLI: Beban pokok – bahan baku,FSLI map: Beban pokok – bahan baku,Rp,RUMUS,SUBTOTAL,"JUMLAH_p(JUMLAH_m(L2.E3.BIAYA_BAHAN[p,m]))",-,,,,,F5,,PR-E1.5,Beban pokok – bahan baku,,,,Kepala QC,DEFINISI
+L3.PRD01.FSLI_6,3,15,Peta FSLI: Beban pokok – upah langsung,FSLI map: Beban pokok – upah langsung,Rp,RUMUS,SUBTOTAL,JUMLAH_p(L2.E3.UPAH_PRODUK[p]),-,,,,,F6,,PR-E5.2,Beban pokok – upah langsung,,,,Staf HR,DEFINISI
+L3.PRD01.FSLI_7,3,15,"Peta FSLI: Beban pokok – overhead pabrik (energi, penyusutan, perawatan)","FSLI map: Beban pokok – overhead pabrik (energi, penyusutan, perawatan)",Rp,RUMUS,SUBTOTAL,JUMLAH_p(L2.E3.OVH_PRODUK[p]) + JUMLAH_p(L2.E3.ENERGI[p]),-,,,,,F7,,PR-E3.2; PR-E5.3,"Beban pokok – overhead pabrik (energi, penyusutan, perawatan)",,,,Operator,DEFINISI
+L3.PRD01.FSLI_8,3,15,Peta FSLI: Beban kapasitas tidak terpakai,FSLI map: Beban kapasitas tidak terpakai,Rp,RUMUS,SUBTOTAL,L2.E3.IDLE,-,,,,,F8,,PR-E5.3,Beban kapasitas tidak terpakai,,,,Staf HR,DEFINISI
+L3.PRD01.FSLI_IKT,3,15,Peta FSLI: Persediaan produk ikutan,FSLI map: Persediaan produk ikutan,Rp,RUMUS,SUBTOTAL,JUMLAH_b(L2.E3.SALDO_IKUTAN[b]),-,,,,,,,PR-E3.4,Persediaan produk ikutan,,,,Operator,DEFINISI

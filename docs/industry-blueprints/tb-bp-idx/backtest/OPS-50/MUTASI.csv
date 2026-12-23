@@ -1,0 +1,29 @@
+nama,id,lama,baru
+sampel ditolak saat penerimaan tetap diuji,L3.OPS50.SAMPEL_UJI, * (L1.0.SATU - L3.OPS50.TOLAK_SAMPEL_PCT[p]),
+parameter ditolak karena kapasitas tidak dikurangkan,L2.E8.VOL_JUAL," - L2.E8.TOLAK_UNIT[p,c]",
+potongan SLA dihitung sebelum diskon kontrak,L2.E8.POTONGAN_SLA,"(L2.E8.PDPT_KOTOR[p,c] - L2.E8.DISKON[p,c])","L2.E8.PDPT_KOTOR[p,c]"
+jam tersedia memakai hari kalender bukan hari kerja,L2.E8.JAM_TERSEDIA,L1.1.HARI_KERJA - L2.E8.HARI_ABSEN[r],L1.1.HARI_KAL - L2.E8.HARI_ABSEN[r]
+waktu henti tanpa jam kalibrasi,L3.OPS50.HENTI_PCT,(L3.OPS50.JAM_KALIBRASI[s] + L3.OPS50.JAM_HENTI[s]),L3.OPS50.JAM_HENTI[s]
+jam preparasi tidak dibagi parameter per sampel,L3.OPS50.JAM_ANALIS_PARAM,L3.OPS50.JAM_PREP_SAMPEL[p] / L3.OPS50.PARAM_PER_SAMPEL[p],L3.OPS50.JAM_PREP_SAMPEL[p]
+porsi QC terhadap sampel ditambah QC,L3.OPS50.PORSI_QC,L3.OPS50.SAMPEL_QC_BATCH[p] / L3.OPS50.SAMPEL_BATCH[p],L3.OPS50.SAMPEL_QC_BATCH[p] / (L3.OPS50.SAMPEL_BATCH[p] + L3.OPS50.SAMPEL_QC_BATCH[p])
+pekerjaan ulang tanpa hasil diulang saat verifikasi,L3.OPS50.ULANG_TOTAL, + L3.OPS50.ULANG_HASIL[p],
+jarak per parameter tidak dibagi sampel per order,L3.OPS50.KM_PER_PARAM,L3.OPS50.KM_PER_ORDER[p] / (L3.OPS50.SAMPEL_PER_ORDER[p] * L3.OPS50.PARAM_PER_SAMPEL[p]),L3.OPS50.KM_PER_ORDER[p] / L3.OPS50.PARAM_PER_SAMPEL[p]
+gas per parameter lupa jumlah injeksi,L3.OPS50.GAS_PER_PARAM,L3.OPS50.INJEKSI_PER_PARAM[p] * ,
+porsi kapasitas terserap memakai jam tersedia tanpa lembur,L2.E8.TERSERAP_PCT,/ JUMLAH_r(L2.E8.JAM_KAPASITAS[r]),/ JUMLAH_r(L2.E8.JAM_TERSEDIA[r])
+faktor serap memakai utilisasi tertagih bukan utilisasi total,L2.E8.UTIL_PENENTU,L2.E8.UTIL_TOTAL[r],L2.E8.UTIL_TAGIH[r]
+pengakuan dari uang muka tidak dibatasi pendapatan bulan itu,L2.E8.DIAKUI_DARI_MUKA,"MIN(AWAL(L2.E8.PDPT_MUKA[c]) + L2.E8.UM_KONTRAK_TERIMA[c], JUMLAH_p(L2.E8.PDPT_NETO[p,c]))",AWAL(L2.E8.PDPT_MUKA[c]) + L2.E8.UM_KONTRAK_TERIMA[c]
+dasar tagihan lupa mengurangkan pendapatan dari uang muka,L2.E8.TAGIHAN, - L2.E8.DIAKUI_DARI_MUKA[c],
+dasar tagihan mengurangkan saldo aset kontrak bukan kenaikannya,L2.E8.TAGIHAN,(L2.E8.ASET_BELUM_TAGIH[c] - AWAL(L2.E8.ASET_BELUM_TAGIH[c])),L2.E8.ASET_BELUM_TAGIH[c]
+biaya bahan dinilai harga beli bulan itu bukan harga rata-rata,L2.E8.BIAYA_BAHAN,L2.E8.HARGA_RATA[m],L2.E8.HARGA_BAHAN[m]
+biaya sampling dari parameter ditagih bukan dikerjakan,L2.E8.BIAYA_DINAS,L2.E8.VOL_KERJA_P[p],L2.E8.VOL_JUAL_P[p]
+kapitalisasi pengembangan tidak mengurangi pool upah tidak langsung,L2.E8.POOL_SDM_TL, - L2.E8.KAPITAL_SDM_TL,
+kapitalisasi pengembangan masuk dasar PPN masukan,L2.E8.IF_DASAR_PPN_MASUKAN, - L2.E8.KAPITAL_PENGEMBANGAN,
+amortisasi pengembangan tidak masuk beban pokok,L2.E8.IF_HPP, + L2.E8.AMORT_PENGEMBANGAN,
+tarif kendaraan dikali jam instrumen bukan jam orang,L2.E8.POOL_KENDARAAN_GERAK,JUMLAH_p(L2.E8.JAM_ORANG_P[p]),JUMLAH_p(L2.E8.JAM_ALAT_P[p])
+bagian bertarif pemeliharaan alat dibagi ke lini menurut jam orang,L2.E8.OVH_GERAK,L2.E8.POOL_PEML_ALAT_GERAK * L2.E8.JAM_ALAT_P[p] / JUMLAH_p(L2.E8.JAM_ALAT_P[p]),L2.E8.POOL_PEML_ALAT_GERAK * L2.E8.JAM_ORANG_P[p] / JUMLAH_p(L2.E8.JAM_ORANG_P[p])
+bagian mengikuti kegiatan tidak masuk overhead per lini,L2.E8.OVH_PRODUK, + L2.E8.OVH_GERAK[p],
+uang muka kontrak tidak masuk dasar PPN saat diterima,L2.E8.IF_DASAR_PPN, + L2.E8.UM_KONTRAK_TERIMA[c],
+penagihan ulang memuat perjalanan pekerjaan tanpa tagihan,L2.E8.PDPT_TAGIH_DINAS," * JIKA(L2.E8.VOL_KERJA_P[p], L2.E8.VOL_JUAL_P[p] / L2.E8.VOL_KERJA_P[p], L1.0.NOL)",
+liabilitas kontrak tidak masuk liabilitas operasi engine,L2.E8.IF_LIAB_OPS_LAIN,JUMLAH_c(L2.E8.PDPT_MUKA[c]),L1.0.NOL
+gaji staf penyelia dikapitalisasi seluruhnya,L2.E8.KAPITAL_STAF, * L2.E8.PORSI_KAPITAL,
+saldo pembuka pengembangan diamortisasi memakai masa amortisasi,L2.E8.PENGEMBANGAN_AWAL_LEPAS,"JIKA(L2.E8.SISA_MASA_PENGEMBANGAN, AWAL(L2.E8.SALDO_PENGEMBANGAN) / L2.E8.SISA_MASA_PENGEMBANGAN, L1.0.NOL)",AWAL(L2.E8.SALDO_PENGEMBANGAN) / L2.E8.MASA_AMORT_PENGEMBANGAN

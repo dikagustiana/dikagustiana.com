@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E12.KOMISI_BATAL,c,Rp,Komisi batal
+L2.E12.PDPT_NETO,c,Rp,Pendapatan neto
+L2.E12.TAGIH_KREDIT,c,Rp,Tagihan kepada pelanggan korporat berkredit
+L2.E12.SETOR_T,c,Rp,Setoran ke pemasok dari dana titipan
+L2.E12.DANA_TITIPAN,c,Rp,Dana titipan pelanggan
+L2.E12.PIUT_REFUND,c,Rp,Piutang refund dari pemasok
+L2.E12.UTANG_PEMASOK,c,Rp,Utang pemasok dan merchant
+L2.E12.UM_PELANGGAN,c,Rp,Uang muka pelanggan atas keberangkatan berikutnya
+L2.E12.SALDO_BLOK,c,Rp,Saldo persediaan blok
+L2.E12.HANGUS_RP,c,Rp,Kerugian blok hangus
+L2.E12.DEPOSIT,c,Rp,Uang muka dan deposit ke pemasok
+L2.E12.BIAYA_TUR,c,Rp,Biaya tur dan akomodasi
+L2.E12.UTANG_BIAYA,c,Rp,Utang pemasok blok dan biaya langsung (termasuk PPN)
+L2.E12.UPAH_KANAL,c,Rp,Upah layanan langsung per kanal
+L2.E12.POOL_PUSAT_LAYANAN_GERAK,-,Rp,"Pusat layanan pelanggan, bagian mengikuti kegiatan"
+L2.E12.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E12.IDLE,-,Rp,Beban kapasitas layanan menganggur
+L2.E12.OVH_KANAL,c,Rp,Overhead per kanal
+L2.E12.BIAYA_LANGSUNG,c,Rp,Biaya langsung per kanal
+L2.E12.PPN_PIUTANG,c,Rp,PPN di dalam tagihan kredit
+L2.E8.VOL_KERJA_P,p,unit,Unit dikerjakan per lini jasa
+L2.E8.PDPT_NETO,"p,c",Rp,Pendapatan bersih jasa
+L2.E8.PDPT_TAGIH_DINAS,p,Rp,Pendapatan penagihan ulang biaya perjalanan
+L2.E8.ASET_BELUM_TAGIH,c,Rp,Aset kontrak – pekerjaan belum ditagih
+L2.E8.DIAKUI_DARI_MUKA,c,Rp,Pendapatan diakui dari uang muka
+L2.E8.TAGIHAN,c,Rp,Dasar tagihan ke pelanggan
+L2.E8.JAM_DIBUTUHKAN,r,jam,Jam dibutuhkan
+L2.E8.UTIL_PENENTU,-,%,Utilisasi peran penentu
+L2.E8.TERSERAP_PCT,-,%,Porsi kapasitas orang terserap
+L2.E8.JAM_ORANG_P,p,jam,Jam orang per lini jasa
+L2.E8.JAM_ALAT_P,p,jam,Jam alat per lini jasa
+L2.E8.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E8.UPAH_PRODUK,p,Rp,Upah langsung per lini jasa
+L2.E8.BENCH,-,Rp,Beban tenaga menganggur
+L2.E8.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E8.OVH_PRODUK,p,Rp,Overhead per lini jasa
+L2.E8.HPP,p,Rp,Beban pokok jasa per lini jasa
+L2.IF.PDPT_INTERNAL,-,Rp,Antarmuka: penjualan ke engine lain dalam paket
+L3.OPS68.HC_PITCH,-,orang,Tenaga pitch sebagai headcount kelompok penjualan
+L3.OPS68.SELISIH_MODAL_KERJA_MEDIA,-,Rp,Selisih modal kerja media: piutang pengiklan dikurangi utang media

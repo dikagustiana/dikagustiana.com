@@ -1,0 +1,1105 @@
+id,indeks,periode,nilai
+L2.E5.KAP_BULAN,t=jalur sewa dan hak guna,2027-01,400.000000
+L2.E5.KAP_BULAN,t=slot menara dan serat,2027-01,1800.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=langganan pascabayar,2027-01,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=layanan fixed broadband,2027-01,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=grosir dan korporasi kapasitas,2027-01,330.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=penyewa menara dan serat,2027-01,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=langganan pascabayar,2027-01,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=layanan fixed broadband,2027-01,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=penyewa menara dan serat,2027-01,1050.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=langganan pascabayar,2027-01,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=layanan fixed broadband,2027-01,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=grosir dan korporasi kapasitas,2027-01,2970000000.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=penyewa menara dan serat,2027-01,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=langganan pascabayar,2027-01,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=layanan fixed broadband,2027-01,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=penyewa menara dan serat,2027-01,11054736000.000000
+L2.E5.INSENTIF_AMORT,c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.INSENTIF_AMORT,c=langganan pascabayar,2027-01,0.000000
+L2.E5.INSENTIF_AMORT,c=layanan fixed broadband,2027-01,0.000000
+L2.E5.INSENTIF_AMORT,c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.INSENTIF_AMORT,c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E5.INSENTIF_AMORT,c=penyewa menara dan serat,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=langganan pascabayar,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=layanan fixed broadband,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=grosir dan korporasi kapasitas,2027-01,2970000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa menara dan serat,2027-01,11054736000.000000
+L2.E5.SELISIH_SEWA,c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.SELISIH_SEWA,c=langganan pascabayar,2027-01,0.000000
+L2.E5.SELISIH_SEWA,c=layanan fixed broadband,2027-01,0.000000
+L2.E5.SELISIH_SEWA,c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.SELISIH_SEWA,c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E5.SELISIH_SEWA,c=penyewa menara dan serat,2027-01,367500000.000000
+L2.E5.PUNGUT,c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.PUNGUT,c=langganan pascabayar,2027-01,0.000000
+L2.E5.PUNGUT,c=layanan fixed broadband,2027-01,0.000000
+L2.E5.PUNGUT,c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.PUNGUT,c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E5.PUNGUT,c=penyewa menara dan serat,2027-01,110880000.000000
+L2.E5.DIAKUI_MUKA,c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.DIAKUI_MUKA,c=langganan pascabayar,2027-01,0.000000
+L2.E5.DIAKUI_MUKA,c=layanan fixed broadband,2027-01,0.000000
+L2.E5.DIAKUI_MUKA,c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.DIAKUI_MUKA,c=grosir dan korporasi kapasitas,2027-01,50000000.000000
+L2.E5.DIAKUI_MUKA,c=penyewa menara dan serat,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=langganan pascabayar,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=layanan fixed broadband,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=grosir dan korporasi kapasitas,2027-01,7150000000.000000
+L2.E5.SALDO_MUKA,c=penyewa menara dan serat,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=langganan pascabayar,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=layanan fixed broadband,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=interkoneksi dan roaming,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=grosir dan korporasi kapasitas,2027-01,479032258.064516
+L2.E5.ASET_KONTRAK,c=penyewa menara dan serat,2027-01,3566043870.967742
+L2.E5.HARGA_RATA,m=suku cadang situs,2027-01,1849432.995886
+L2.E5.BELI_RP,m=suku cadang situs,2027-01,182802967.741935
+L2.E5.UPAH_VARIABEL,,2027-01,157500000.000000
+L2.E5.UPAH_T,t=jalur sewa dan hak guna,2027-01,372531883.146067
+L2.E5.UPAH_T,t=slot menara dan serat,2027-01,632175316.853933
+L2.E5.FAKTOR_SERAP,,2027-01,1.000000
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.OVH_T,t=jalur sewa dan hak guna,2027-01,610698487.265915
+L2.E5.OVH_T,t=slot menara dan serat,2027-01,1419429186.067419
+L2.E5.HPP_T,t=jalur sewa dan hak guna,2027-01,1071395694.844100
+L2.E5.HPP_T,t=slot menara dan serat,2027-01,3041188867.489372
+L2.E5.AMORT_HAK,o=hak penggunaan frekuensi,2027-01,220000000.000000
+L2.E5.AMORT_HAK,o=pungutan regulator pendapatan grosir,2027-01,0.000000
+L2.E5.SALDO_LIAB_KONS,o=hak penggunaan frekuensi,2027-01,2400000000.000000
+L2.E5.SALDO_LIAB_KONS,o=pungutan regulator pendapatan grosir,2027-01,0.000000
+L2.E5.BAGI_HASIL,o=hak penggunaan frekuensi,2027-01,0.000000
+L2.E5.BAGI_HASIL,o=pungutan regulator pendapatan grosir,2027-01,245432880.000000
+L2.E5.IF_PDPT_INTERNAL,,2027-01,891000000.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,176200.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,25075.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-01,30060.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,14.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,1409600000.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,376125000.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,588000000.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,719037433.155080
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=layanan fixed broadband,2027-01,131368421.052632
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,1874037433.155080
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=layanan fixed broadband,2027-01,279201754.385965
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,7198319483.870968
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=layanan fixed broadband,2027-01,2233856801.075269
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,6013535483.870968
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=layanan fixed broadband,2027-01,2278945967.741935
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,1490957419.354839
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-01,2278945967.741935
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,772258064.516129
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,7584784000.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,4572677433.155080
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=layanan fixed broadband,2027-01,9561428421.052631
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,798000000.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,4250682580.645161
+L2.E10.TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-01,7537953198.924731
+L2.E10.TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,875741935.483871
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,538750000.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,4612500000.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=layanan fixed broadband,2027-01,5255833333.333333
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,144081000.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,82828155.080214
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=layanan fixed broadband,2027-01,176077739.035088
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=interkoneksi dan roaming,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-01,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-01,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-01,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,13965000.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-01,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-01,0.000000
+L2.E10.HPP_PERANGKAT,v=perangkat genggam bundel,2027-01,931500000.000000
+L2.E10.HPP_PERANGKAT,v=modem dan router pelanggan,2027-01,102000000.000000
+L2.E10.ASET_PERANGKAT,v=perangkat genggam bundel,2027-01,0.000000
+L2.E10.ASET_PERANGKAT,v=modem dan router pelanggan,2027-01,14207533333.333334
+L2.E10.BIAYA_PAKAI_O,o=paket seluler prabayar,2027-01,4653600000.000000
+L2.E10.BIAYA_PAKAI_O,o=paket seluler pascabayar,2027-01,1469256250.000000
+L2.E10.BIAYA_PAKAI_O,o=paket fixed broadband,2027-01,1075000000.000000
+L2.E10.BIAYA_PAKAI_O,o=mitra interkoneksi dan roaming,2027-01,735000000.000000
+L2.E10.FAKTOR_SERAP,,2027-01,1.000000
+L2.E10.IDLE,,2027-01,0.000000
+L2.E10.OVH_PLAN,o=paket seluler prabayar,2027-01,3275677851.370799
+L2.E10.OVH_PLAN,o=paket seluler pascabayar,2027-01,1108219808.712366
+L2.E10.OVH_PLAN,o=paket fixed broadband,2027-01,1972916166.302141
+L2.E10.OVH_PLAN,o=mitra interkoneksi dan roaming,2027-01,120597402.948027
+L2.E10.HPP_O,o=paket seluler prabayar,2027-01,8099894571.370799
+L2.E10.HPP_O,o=paket seluler pascabayar,2027-01,2705257538.124131
+L2.E10.HPP_O,o=paket fixed broadband,2027-01,3441291633.337228
+L2.E10.HPP_O,o=mitra interkoneksi dan roaming,2027-01,869562402.948027
+L2.E5.KAP_BULAN,t=jalur sewa dan hak guna,2027-02,400.000000
+L2.E5.KAP_BULAN,t=slot menara dan serat,2027-02,1800.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=langganan pascabayar,2027-02,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=layanan fixed broadband,2027-02,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=grosir dan korporasi kapasitas,2027-02,280.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=penyewa menara dan serat,2027-02,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=langganan pascabayar,2027-02,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=layanan fixed broadband,2027-02,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=penyewa menara dan serat,2027-02,1050.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=langganan pascabayar,2027-02,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=layanan fixed broadband,2027-02,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=grosir dan korporasi kapasitas,2027-02,2520000000.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=penyewa menara dan serat,2027-02,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=langganan pascabayar,2027-02,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=layanan fixed broadband,2027-02,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=penyewa menara dan serat,2027-02,11054736000.000000
+L2.E5.INSENTIF_AMORT,c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.INSENTIF_AMORT,c=langganan pascabayar,2027-02,0.000000
+L2.E5.INSENTIF_AMORT,c=layanan fixed broadband,2027-02,0.000000
+L2.E5.INSENTIF_AMORT,c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.INSENTIF_AMORT,c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E5.INSENTIF_AMORT,c=penyewa menara dan serat,2027-02,10000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=langganan pascabayar,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=layanan fixed broadband,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=grosir dan korporasi kapasitas,2027-02,2520000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa menara dan serat,2027-02,11044736000.000000
+L2.E5.SELISIH_SEWA,c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.SELISIH_SEWA,c=langganan pascabayar,2027-02,0.000000
+L2.E5.SELISIH_SEWA,c=layanan fixed broadband,2027-02,0.000000
+L2.E5.SELISIH_SEWA,c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.SELISIH_SEWA,c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E5.SELISIH_SEWA,c=penyewa menara dan serat,2027-02,367500000.000000
+L2.E5.PUNGUT,c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.PUNGUT,c=langganan pascabayar,2027-02,0.000000
+L2.E5.PUNGUT,c=layanan fixed broadband,2027-02,0.000000
+L2.E5.PUNGUT,c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.PUNGUT,c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E5.PUNGUT,c=penyewa menara dan serat,2027-02,110880000.000000
+L2.E5.DIAKUI_MUKA,c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.DIAKUI_MUKA,c=langganan pascabayar,2027-02,0.000000
+L2.E5.DIAKUI_MUKA,c=layanan fixed broadband,2027-02,0.000000
+L2.E5.DIAKUI_MUKA,c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.DIAKUI_MUKA,c=grosir dan korporasi kapasitas,2027-02,50000000.000000
+L2.E5.DIAKUI_MUKA,c=penyewa menara dan serat,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=langganan pascabayar,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=layanan fixed broadband,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=grosir dan korporasi kapasitas,2027-02,7100000000.000000
+L2.E5.SALDO_MUKA,c=penyewa menara dan serat,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=langganan pascabayar,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=layanan fixed broadband,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=interkoneksi dan roaming,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=grosir dan korporasi kapasitas,2027-02,450000000.000000
+L2.E5.ASET_KONTRAK,c=penyewa menara dan serat,2027-02,3948120000.000000
+L2.E5.HARGA_RATA,m=suku cadang situs,2027-02,1848847.523638
+L2.E5.BELI_RP,m=suku cadang situs,2027-02,290324632.258065
+L2.E5.UPAH_VARIABEL,,2027-02,163800000.000000
+L2.E5.UPAH_T,t=jalur sewa dan hak guna,2027-02,322343051.851852
+L2.E5.UPAH_T,t=slot menara dan serat,2027-02,722048436.148148
+L2.E5.FAKTOR_SERAP,,2027-02,0.968703
+L2.E5.IDLE,,2027-02,58284722.506136
+L2.E5.OVH_T,t=jalur sewa dan hak guna,2027-02,507406568.081200
+L2.E5.OVH_T,t=slot menara dan serat,2027-02,1515137723.432531
+L2.E5.HPP_T,t=jalur sewa dan hak guna,2027-02,896665235.978521
+L2.E5.HPP_T,t=slot menara dan serat,2027-02,3229095231.262622
+L2.E5.AMORT_HAK,o=hak penggunaan frekuensi,2027-02,220000000.000000
+L2.E5.AMORT_HAK,o=pungutan regulator pendapatan grosir,2027-02,0.000000
+L2.E5.SALDO_LIAB_KONS,o=hak penggunaan frekuensi,2027-02,2416000000.000000
+L2.E5.SALDO_LIAB_KONS,o=pungutan regulator pendapatan grosir,2027-02,0.000000
+L2.E5.BAGI_HASIL,o=hak penggunaan frekuensi,2027-02,0.000000
+L2.E5.BAGI_HASIL,o=pungutan regulator pendapatan grosir,2027-02,237382880.000000
+L2.E5.IF_PDPT_INTERNAL,,2027-02,756000000.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,178208.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,25542.125000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-02,30546.800000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,14.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,1425664000.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,383131875.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,550200000.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,639144385.026738
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=layanan fixed broadband,2027-02,109473684.210526
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,2106330882.352941
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=layanan fixed broadband,2027-02,342858735.380117
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,8382214357.235023
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=layanan fixed broadband,2027-02,2601329625.949585
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,6733716571.428572
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=layanan fixed broadband,2027-02,2524280479.495614
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,1678837227.501910
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-02,2524280479.495614
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,814500000.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,7662033269.677420
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,4559506249.197861
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=layanan fixed broadband,2027-02,9549903793.771931
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,760200000.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,4176257991.852929
+L2.E10.TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-02,7118467534.050415
+L2.E10.TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,717958064.516129
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,565078125.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,4697187500.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=layanan fixed broadband,2027-02,5446336805.555555
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,145562177.419355
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,82756789.237968
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=layanan fixed broadband,2027-02,178611428.397295
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=interkoneksi dan roaming,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-02,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-02,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-02,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,13303500.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-02,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-02,0.000000
+L2.E10.HPP_PERANGKAT,v=perangkat genggam bundel,2027-02,828197862.595420
+L2.E10.HPP_PERANGKAT,v=modem dan router pelanggan,2027-02,85000000.000000
+L2.E10.ASET_PERANGKAT,v=perangkat genggam bundel,2027-02,0.000000
+L2.E10.ASET_PERANGKAT,v=modem dan router pelanggan,2027-02,14327543055.555555
+L2.E10.BIAYA_PAKAI_O,o=paket seluler prabayar,2027-02,4555224000.000000
+L2.E10.BIAYA_PAKAI_O,o=paket seluler pascabayar,2027-02,1437609343.750000
+L2.E10.BIAYA_PAKAI_O,o=paket fixed broadband,2027-02,1040200000.000000
+L2.E10.BIAYA_PAKAI_O,o=mitra interkoneksi dan roaming,2027-02,735000000.000000
+L2.E10.FAKTOR_SERAP,,2027-02,1.000000
+L2.E10.IDLE,,2027-02,0.000000
+L2.E10.OVH_PLAN,o=paket seluler prabayar,2027-02,3336121366.249320
+L2.E10.OVH_PLAN,o=paket seluler pascabayar,2027-02,1140337214.818299
+L2.E10.OVH_PLAN,o=paket fixed broadband,2027-02,2033400348.598743
+L2.E10.OVH_PLAN,o=mitra interkoneksi dan roaming,2027-02,123436158.033776
+L2.E10.HPP_O,o=paket seluler prabayar,2027-02,8063826182.843075
+L2.E10.HPP_O,o=paket seluler pascabayar,2027-02,2705676631.227284
+L2.E10.HPP_O,o=paket fixed broadband,2027-02,3473690934.959558
+L2.E10.HPP_O,o=mitra interkoneksi dan roaming,2027-02,871739658.033777
+L2.E5.KAP_BULAN,t=jalur sewa dan hak guna,2027-03,400.000000
+L2.E5.KAP_BULAN,t=slot menara dan serat,2027-03,1800.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=langganan pascabayar,2027-03,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=layanan fixed broadband,2027-03,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=grosir dan korporasi kapasitas,2027-03,345.000000
+L2.E5.TAGIH,t=jalur sewa dan hak guna|c=penyewa menara dan serat,2027-03,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=langganan pascabayar,2027-03,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=layanan fixed broadband,2027-03,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E5.TAGIH,t=slot menara dan serat|c=penyewa menara dan serat,2027-03,1073.600000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=langganan pascabayar,2027-03,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=layanan fixed broadband,2027-03,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=grosir dan korporasi kapasitas,2027-03,3105000000.000000
+L2.E5.PDPT_NETO,t=jalur sewa dan hak guna|c=penyewa menara dan serat,2027-03,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=langganan pascabayar,2027-03,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=layanan fixed broadband,2027-03,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E5.PDPT_NETO,t=slot menara dan serat|c=penyewa menara dan serat,2027-03,11303204352.000000
+L2.E5.INSENTIF_AMORT,c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.INSENTIF_AMORT,c=langganan pascabayar,2027-03,0.000000
+L2.E5.INSENTIF_AMORT,c=layanan fixed broadband,2027-03,0.000000
+L2.E5.INSENTIF_AMORT,c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.INSENTIF_AMORT,c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E5.INSENTIF_AMORT,c=penyewa menara dan serat,2027-03,10000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=langganan pascabayar,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=layanan fixed broadband,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=grosir dan korporasi kapasitas,2027-03,3105000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa menara dan serat,2027-03,11293204352.000000
+L2.E5.SELISIH_SEWA,c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.SELISIH_SEWA,c=langganan pascabayar,2027-03,0.000000
+L2.E5.SELISIH_SEWA,c=layanan fixed broadband,2027-03,0.000000
+L2.E5.SELISIH_SEWA,c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.SELISIH_SEWA,c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E5.SELISIH_SEWA,c=penyewa menara dan serat,2027-03,375760000.000000
+L2.E5.PUNGUT,c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.PUNGUT,c=langganan pascabayar,2027-03,0.000000
+L2.E5.PUNGUT,c=layanan fixed broadband,2027-03,0.000000
+L2.E5.PUNGUT,c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.PUNGUT,c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E5.PUNGUT,c=penyewa menara dan serat,2027-03,113372160.000000
+L2.E5.DIAKUI_MUKA,c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.DIAKUI_MUKA,c=langganan pascabayar,2027-03,0.000000
+L2.E5.DIAKUI_MUKA,c=layanan fixed broadband,2027-03,0.000000
+L2.E5.DIAKUI_MUKA,c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.DIAKUI_MUKA,c=grosir dan korporasi kapasitas,2027-03,75000000.000000
+L2.E5.DIAKUI_MUKA,c=penyewa menara dan serat,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=langganan pascabayar,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=layanan fixed broadband,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=grosir dan korporasi kapasitas,2027-03,7925000000.000000
+L2.E5.SALDO_MUKA,c=penyewa menara dan serat,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=langganan pascabayar,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=layanan fixed broadband,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=interkoneksi dan roaming,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=grosir dan korporasi kapasitas,2027-03,500806451.612903
+L2.E5.ASET_KONTRAK,c=penyewa menara dan serat,2027-03,3646194952.258065
+L2.E5.HARGA_RATA,m=suku cadang situs,2027-03,1857367.187585
+L2.E5.BELI_RP,m=suku cadang situs,2027-03,185725634.875576
+L2.E5.UPAH_VARIABEL,,2027-03,167481600.000000
+L2.E5.UPAH_T,t=jalur sewa dan hak guna,2027-03,393161354.306224
+L2.E5.UPAH_T,t=slot menara dan serat,2027-03,652518693.693776
+L2.E5.FAKTOR_SERAP,,2027-03,1.000000
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.OVH_T,t=jalur sewa dan hak guna,2027-03,647433918.428711
+L2.E5.OVH_T,t=slot menara dan serat,2027-03,1463681405.216675
+L2.E5.HPP_T,t=jalur sewa dan hak guna,2027-03,1133388041.732571
+L2.E5.HPP_T,t=slot menara dan serat,2027-03,3135396734.637818
+L2.E5.AMORT_HAK,o=hak penggunaan frekuensi,2027-03,220000000.000000
+L2.E5.AMORT_HAK,o=pungutan regulator pendapatan grosir,2027-03,0.000000
+L2.E5.SALDO_LIAB_KONS,o=hak penggunaan frekuensi,2027-03,32106666.666667
+L2.E5.SALDO_LIAB_KONS,o=pungutan regulator pendapatan grosir,2027-03,0.000000
+L2.E5.BAGI_HASIL,o=hak penggunaan frekuensi,2027-03,0.000000
+L2.E5.BAGI_HASIL,o=pungutan regulator pendapatan grosir,2027-03,251968576.160000
+L2.E5.IF_PDPT_INTERNAL,,2027-03,931500000.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,180655.520000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,26052.993125
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-03,31187.957600
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,14.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PEL_TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,1445244160.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,390794896.875000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,600600000.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_PAKAI,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,798930481.283422
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=layanan fixed broadband,2027-03,153263157.894737
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_PERANGKAT,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,2402603091.577540
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=layanan fixed broadband,2027-03,432979002.954435
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_BUNDEL,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,7512135255.122581
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=layanan fixed broadband,2027-03,2180807577.958374
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.TERIMA_MUKA,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,6299632810.322580
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=layanan fixed broadband,2027-03,2313977733.174092
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.SALDO_MUKA,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,1544812746.170778
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-03,2313977733.174092
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,784451612.903226
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,7946219016.228572
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,4793694867.224599
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=layanan fixed broadband,2027-03,9739019740.025892
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_NETO,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,810600000.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PDPT_NETO,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,4677449014.331132
+L2.E10.TAGIH,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.TAGIH,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2027-03,7796776609.481627
+L2.E10.TAGIH,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.TAGIH,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,840648387.096774
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.TAGIH,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,604760742.187500
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,4829757812.500000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=layanan fixed broadband,2027-03,5752871455.439815
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.ASET_KOMISI,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,150945966.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler prabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,86999631.359960
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket seluler pascabayar|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=layanan fixed broadband,2027-03,183165577.890860
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=interkoneksi dan roaming,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PUNGUTAN,o=paket fixed broadband|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=penjualan prabayar lewat distributor,2027-03,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=langganan pascabayar,2027-03,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=layanan fixed broadband,2027-03,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,14185500.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=grosir dan korporasi kapasitas,2027-03,0.000000
+L2.E10.PUNGUTAN,o=mitra interkoneksi dan roaming|c=penyewa menara dan serat,2027-03,0.000000
+L2.E10.HPP_PERANGKAT,v=perangkat genggam bundel,2027-03,1024339236.104904
+L2.E10.HPP_PERANGKAT,v=modem dan router pelanggan,2027-03,119000000.000000
+L2.E10.ASET_PERANGKAT,v=perangkat genggam bundel,2027-03,0.000000
+L2.E10.ASET_PERANGKAT,v=modem dan router pelanggan,2027-03,14611452575.231482
+L2.E10.BIAYA_PAKAI_O,o=paket seluler prabayar,2027-03,4684366560.000000
+L2.E10.BIAYA_PAKAI_O,o=paket seluler pascabayar,2027-03,1481657703.593750
+L2.E10.BIAYA_PAKAI_O,o=paket fixed broadband,2027-03,1080800000.000000
+L2.E10.BIAYA_PAKAI_O,o=mitra interkoneksi dan roaming,2027-03,735000000.000000
+L2.E10.FAKTOR_SERAP,,2027-03,0.965019
+L2.E10.IDLE,,2027-03,188915283.454582
+L2.E10.OVH_PLAN,o=paket seluler prabayar,2027-03,3295298549.732699
+L2.E10.OVH_PLAN,o=paket seluler pascabayar,2027-03,1124812284.549026
+L2.E10.OVH_PLAN,o=paket fixed broadband,2027-03,2004111914.489783
+L2.E10.OVH_PLAN,o=mitra interkoneksi dan roaming,2027-03,120140057.615066
+L2.E10.HPP_O,o=paket seluler prabayar,2027-03,8158035858.916016
+L2.E10.HPP_O,o=paket seluler pascabayar,2027-03,2741009206.960105
+L2.E10.HPP_O,o=paket fixed broadband,2027-03,3495335994.115333
+L2.E10.HPP_O,o=mitra interkoneksi dan roaming,2027-03,869325557.615066

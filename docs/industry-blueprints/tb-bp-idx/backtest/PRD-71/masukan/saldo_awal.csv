@@ -1,0 +1,94 @@
+id,indeks,nilai
+L1.15.KAS,,14000000000
+L1.14.PIUTANG,c=distributor,15000000000
+L1.14.CKPN_SALDO,c=distributor,75000000
+L1.14.PIUTANG,c=rumah sakit dan program jaminan,13000000000
+L1.14.CKPN_SALDO,c=rumah sakit dan program jaminan,260000000
+L1.14.PIUTANG,c=apotek dan klinik,3300000000
+L1.14.CKPN_SALDO,c=apotek dan klinik,33000000
+L1.14.PIUTANG,c=pemberi maklon,1250000000
+L1.14.CKPN_SALDO,c=pemberi maklon,6250000
+L2.E2.STOK_UNIT,m=bahan aktif impor,6000
+L2.E2.SALDO_BAHAN,m=bahan aktif impor,8100000000
+L2.E2.CAD_USANG_BAHAN,m=bahan aktif impor,81000000
+L2.E2.STOK_UNIT,m=eksipien dan bahan pembantu,3000
+L2.E2.SALDO_BAHAN,m=eksipien dan bahan pembantu,270000000
+L2.E2.CAD_USANG_BAHAN,m=eksipien dan bahan pembantu,1350000
+L2.E2.STOK_UNIT,m=kemasan primer dan sekunder,650000
+L2.E2.SALDO_BAHAN,m=kemasan primer dan sekunder,1397500000
+L2.E2.CAD_USANG_BAHAN,m=kemasan primer dan sekunder,27950000
+L2.E2.SALDO_WIP,p=obat produksi sendiri,1000000000
+L2.E2.STOK_JADI_UNIT,p=obat produksi sendiri,400000
+L2.E2.SALDO_JADI,p=obat produksi sendiri,4800000000
+L2.E2.CAD_USANG_JADI,p=obat produksi sendiri,48000000
+L2.E2.SALDO_WIP,p=obat lisensi prinsipal,500000000
+L2.E2.STOK_JADI_UNIT,p=obat lisensi prinsipal,160000
+L2.E2.SALDO_JADI,p=obat lisensi prinsipal,3440000000
+L2.E2.CAD_USANG_JADI,p=obat lisensi prinsipal,51600000
+L2.E2.SALDO_WIP,p=jasa produksi maklon,90000000
+L2.E2.STOK_JADI_UNIT,p=jasa produksi maklon,30000
+L2.E2.SALDO_JADI,p=jasa produksi maklon,165000000
+L2.E2.LIAB_DISKON,p=obat produksi sendiri,1300000000
+L2.E2.LIAB_RETUR,p=obat produksi sendiri,110000000
+L2.E2.PIUTANG_BRUTO,p=obat produksi sendiri,1410000000
+L2.E2.ASET_HAK,p=obat produksi sendiri,9000000
+L2.E2.LIAB_DISKON,p=obat lisensi prinsipal,950000000
+L2.E2.LIAB_RETUR,p=obat lisensi prinsipal,80000000
+L2.E2.PIUTANG_BRUTO,p=obat lisensi prinsipal,1030000000
+L2.E2.ASET_HAK,p=obat lisensi prinsipal,12000000
+L2.E2.SALDO_UTANG_ROYALTI,p=obat lisensi prinsipal,700000000
+L2.E2.SALDO_PENGEMBANGAN,,6000000000
+L1.11.HARGA,a=bangunan pabrik dan ruang bersih,60000000000
+L1.11.AKUM,a=bangunan pabrik dan ruang bersih,21000000000
+L1.11.ADP,a=bangunan pabrik dan ruang bersih,0
+L1.11.HARGA,"a=mesin granulasi, cetak, dan kemas",36000000000
+L1.11.AKUM,"a=mesin granulasi, cetak, dan kemas",19800000000
+L1.11.ADP,"a=mesin granulasi, cetak, dan kemas",0
+L1.11.HARGA,a=peralatan laboratorium mutu,8000000000
+L1.11.AKUM,a=peralatan laboratorium mutu,4000000000
+L1.11.ADP,a=peralatan laboratorium mutu,0
+L1.11.HARGA,a=mesin kemas tambahan,0
+L1.11.AKUM,a=mesin kemas tambahan,0
+L1.11.ADP,a=mesin kemas tambahan,0
+L1.11.HARGA,a=kendaraan operasional,2400000000
+L1.11.AKUM,a=kendaraan operasional,960000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,1200000000
+L1.11.AKUM,a=peralatan kantor,600000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,22000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=gudang karantina bahan,0
+L1.12.LIAB_SEWA,l=gudang karantina bahan,0
+L1.12.PREPAID_SALDO,,300000000
+L1.12.AKRUAL,,280000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,11000000000
+L1.14.UTANG_LAIN,,2000000000
+L1.9.UTANG_GAJI,k=LANGSUNG,62100000
+L1.9.UTANG_BPJS,k=LANGSUNG,38500000
+L1.9.UTANG_THR,k=LANGSUNG,288800000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,43500000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,27000000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,202500000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,65300000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,40500000
+L1.9.UTANG_THR,k=STAF_PABRIK,303800000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,135500000
+L1.9.UTANG_BPJS,k=JUAL,84000000
+L1.9.UTANG_THR,k=JUAL,630000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,81900000
+L1.9.UTANG_BPJS,k=UMUM,50800000
+L1.9.UTANG_THR,k=UMUM,380600000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,3200000000
+L1.13.SALDO_PPN,,900000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,60000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,30774550000

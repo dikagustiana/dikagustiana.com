@@ -1,0 +1,26 @@
+nama,id,lama,baru
+unit-hari out of order dibaca sebagai jumlah kamar,L3.OPS48.KAMAR_TUTUP, / L1.1.HARI_KAL,
+kapasitas memakai hari kalender tanpa hari tutup,L2.E5.KAP_BULAN,L2.E5.HARI_JUAL[t],L1.1.HARI_KAL
+terjual tidak dibatasi kapasitas,L2.E5.TERJUAL," * MIN(L1.0.SATU, JIKA(JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L2.E5.KAP_BULAN[t] / JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L1.0.NOL))",
+uang muka hanya dari tagihan kamar,L3.OPS48.MUKA_TERIMA,"L2.E5.PDPT_KOTOR[t,c]","L2.E5.PDPT_KOTOR[t=kamar hotel,c]"
+seluruh no-show ditagih,L3.OPS48.NOSHOW_TAGIH, * L3.OPS48.NOSHOW_TAGIH_PCT[c],
+pungutan lupa service charge,L3.OPS48.PUNGUT_TOTAL, + L3.OPS48.TARIF_SC,
+pungutan dari pendapatan kotor sebelum diskon,L2.E5.PUNGUT," - L2.E5.DISKON[t,c]",
+pungutan disetor bulan itu juga,L2.E5.SETOR_PUNGUT,AWAL(L2.E5.SALDO_PUNGUT[c]),L2.E5.PUNGUT[c]
+utang pungutan tidak masuk liabilitas modal kerja,L2.E5.IF_LIAB_OPS_LAIN, + JUMLAH_c(L2.E5.SALDO_PUNGUT[c]),
+dasar tagihan tidak dikurangi pembayaran di muka yang diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+aset kontrak termasuk layanan,L2.E5.ASET_KONTRAK,"JUMLAH_t(L2.E5.PDPT_NETO[t,c])",L2.E5.PDPT_NETO_KANAL[c]
+no-show ditagih tidak masuk pendapatan lain,L2.E5.IF_PL_LAIN,JUMLAH_c(L2.E5.PDPT_DEPOSIT[c]),L1.0.NOL
+upah harian untuk semua tipe,L2.E5.UPAH_VARIABEL,L2.E5.JAM_ORANG_T[t: L2.E5.BASIS_UPAH=JAM],L2.E5.JAM_ORANG_T[t]
+upah harian tanpa indeks upah,L2.E5.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+upah langsung dibagi menurut jam alat,L2.E5.UPAH_T,L2.E5.JAM_ORANG_T[t] / JUMLAH_t(L2.E5.JAM_ORANG_T[t]),L2.E5.JAM_MESIN_T[t] / JUMLAH_t(L2.E5.JAM_MESIN_T[t])
+target stok bahan memakai bulan berjalan,L2.E5.STOK_TARGET,BERIKUT(L2.E5.PAKAI_M[m]),L2.E5.PAKAI_M[m]
+energi kamar tanpa indeks inflasi,L2.E5.ENERGI_T, * L1.1.IDX_INFL,
+gas dapur tanpa indeks inflasi,L2.E5.ENERGI_Q, * L1.1.IDX_INFL,
+gas dapur tidak masuk beban pokok layanan,L2.E5.HPP_Q, + L2.E5.ENERGI_Q[q],
+tarif air memakai jam alat,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+bagian listrik mengikuti kegiatan ikut nilai pool,L2.E5.POOL_NILAI,L2.E5.POOL_LISTRIK_POKOK,L2.E5.POOL_LISTRIK
+bagian mengikuti kegiatan tidak masuk overhead per tipe,L2.E5.OVH_T, + L2.E5.OVH_GERAK[t],
+faktor serap tanpa okupansi normal,L2.E5.FAKTOR_SERAP,L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL,L2.E5.OKUPANSI_TOTAL
+beban kapasitas menganggur tidak masuk beban pokok,L2.E5.IF_HPP, + L2.E5.IDLE,
+bahan layanan dinilai dengan harga beli,L2.E5.BIAYA_BAHAN_Q,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]

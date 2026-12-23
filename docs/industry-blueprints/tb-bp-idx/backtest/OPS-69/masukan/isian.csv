@@ -1,0 +1,343 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.12.HARI_AKRUAL,,*,6
+L1.12.TUJUAN_SEWA,l=gedung studio sewa,*,PABRIK
+L1.12.DISKONTO,l=gedung studio sewa,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.1.KURS,,*,16200
+L1.9.HC_DASAR,k=LANGSUNG,*,110
+L1.9.GAJI_POKOK,k=LANGSUNG,*,9000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1500000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,35
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,7500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1000000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,24
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,15000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,3000000
+L1.9.HC_DASAR,k=JUAL,*,30
+L1.9.GAJI_POKOK,k=JUAL,*,12000000
+L1.9.TUNJANGAN,k=JUAL,*,3000000
+L1.9.HC_DASAR,k=UMUM,*,40
+L1.9.GAJI_POKOK,k=UMUM,*,15000000
+L1.9.TUNJANGAN,k=UMUM,*,4000000
+L1.9.TARIF_JAM_HARIAN,,*,30000
+L1.9.IMBALAN_KERJA,,2027-01,40000000
+L1.9.IMBALAN_KERJA,,2027-02,40000000
+L1.9.IMBALAN_KERJA,,2027-03,40000000
+L1.9.BAYAR_PESANGON,,2027-02,60000000
+L1.9.UKUR_ULANG,,2027-03,20000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,45000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,18000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,120000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,8000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,60000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,30000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,35000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,12000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,6000000
+L1.18.BIAYA_BERSAMA,,2027-01,300000000
+L1.18.BIAYA_BERSAMA,,2027-02,300000000
+L1.18.BIAYA_BERSAMA,,2027-03,300000000
+L1.12.PROVISI_BEBAN,,2027-02,150000000
+L1.12.PROVISI_PAKAI,,2027-03,50000000
+L1.15.LAIN_LAIN,,2027-03,25000000
+L1.15.PDPT_BUNGA,,2027-01,15000000
+L1.15.PDPT_BUNGA,,2027-02,15000000
+L1.15.PDPT_BUNGA,,2027-03,15000000
+L1.8.PROMOSI_DASAR,,2027-01,1100000000
+L1.8.PROMOSI_DASAR,,2027-02,900000000
+L1.8.PROMOSI_DASAR,,2027-03,1300000000
+L1.14.CKPN_PCT,c=agensi iklan dan sponsor,*,0.02
+L1.14.DSO,c=agensi iklan dan sponsor,*,60
+L1.13.PORSI_KENA_PPN,c=agensi iklan dan sponsor,*,1
+L1.14.CKPN_PCT,c=mitra lisensi dan distributor hak,*,0.01
+L1.14.DSO,c=mitra lisensi dan distributor hak,*,45
+L1.13.PORSI_KENA_PPN,c=mitra lisensi dan distributor hak,*,1
+L1.14.CKPN_PCT,c=langganan TV berbayar,*,0.03
+L1.14.DSO,c=langganan TV berbayar,*,20
+L1.13.PORSI_KENA_PPN,c=langganan TV berbayar,*,1
+L1.14.CKPN_PCT,c=langganan layanan streaming,*,0.005
+L1.14.DSO,c=langganan layanan streaming,*,7
+L1.13.PORSI_KENA_PPN,c=langganan layanan streaming,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=menara dan pemancar,*,PABRIK
+L1.11.UMUR,a=menara dan pemancar,*,180
+L1.11.NILAI_SISA,a=menara dan pemancar,*,1500000000
+L1.11.TGL,a=menara dan pemancar,*,2021-01
+L1.11.HARGA_AWAL,a=menara dan pemancar,*,36000000000
+L1.11.AKUM_AWAL,a=menara dan pemancar,*,13000000000
+L1.11.TUJUAN,a=peralatan studio dan master control,*,PABRIK
+L1.11.UMUR,a=peralatan studio dan master control,*,84
+L1.11.NILAI_SISA,a=peralatan studio dan master control,*,600000000
+L1.11.TGL,a=peralatan studio dan master control,*,2023-07
+L1.11.HARGA_AWAL,a=peralatan studio dan master control,*,18000000000
+L1.11.AKUM_AWAL,a=peralatan studio dan master control,*,7000000000
+L1.11.TUJUAN,a=peralatan siaran baru,*,PABRIK
+L1.11.UMUR,a=peralatan siaran baru,*,84
+L1.11.NILAI_SISA,a=peralatan siaran baru,*,200000000
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,150000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,1200000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,600000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,900000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,450000000
+L1.11.CAPEX,a=peralatan siaran baru,2027-01,1800000000
+L1.11.CAPEX,a=peralatan siaran baru,2027-02,900000000
+L1.11.BULAN_SIAP,a=peralatan siaran baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,700000000
+L1.12.PREPAID_BAYAR,,2027-01,600000000
+L1.12.MULAI_SEWA,l=gedung studio sewa,*,2027-02
+L1.12.MASA_SEWA,l=gedung studio sewa,*,36
+L1.12.BAYAR_SEWA,l=gedung studio sewa,2027-02,90000000
+L1.12.BAYAR_SEWA,l=gedung studio sewa,2027-03,90000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.ANGSURAN,f=kredit investasi,2027-01,500000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,500000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,500000000
+L1.12.PLAFON,f=rekening koran,*,15000000000
+L1.12.KAS_MIN,,*,4000000000
+L1.13.PPH25,,2027-01,900000000
+L1.13.KOREKSI,,2027-01,40000000
+L1.13.PPH25,,2027-02,900000000
+L1.13.KOREKSI,,2027-02,40000000
+L1.13.PPH25,,2027-03,900000000
+L1.13.KOREKSI,,2027-03,40000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,420000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,440000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,455000000
+L1.13.BAYAR_PPH29,,2027-03,900000000
+L1.13.DIVIDEN,,2027-03,4000000000
+L3.OPS69.DETIK_IKLAN_TERSEDIA,,*,9000
+L3.OPS69.PUTARAN_IKLAN,,*,1
+L3.OPS69.PAKET_LISENSI_TERSEDIA,,*,24
+L3.OPS69.DETIK_DIPESAN,,2027-01,205000
+L3.OPS69.DETIK_DIPESAN,,2027-02,150000
+L3.OPS69.DETIK_DIPESAN,,2027-03,228000
+L3.OPS69.PAKET_DIPESAN,,2027-01,18
+L3.OPS69.PAKET_DIPESAN,,2027-02,16
+L3.OPS69.PAKET_DIPESAN,,2027-03,20
+L3.OPS69.TARIF_DETIK,,2027-01,46000
+L3.OPS69.TARIF_DETIK,,2027-02,46000
+L3.OPS69.TARIF_DETIK,,2027-03,48000
+L3.OPS69.TARIF_PAKET,,*,90000000
+L3.OPS69.HARI_TUTUP_E5,t=detik slot iklan,2027-01,0
+L3.OPS69.HARI_TUTUP_E5,t=detik slot iklan,2027-02,1
+L3.OPS69.HARI_TUTUP_E5,t=detik slot iklan,2027-03,0
+L3.OPS69.UNIT_TUTUP_E5,t=paket lisensi dan hak siar,2027-03,2
+L3.OPS69.LUAS_UNIT_E5,t=detik slot iklan,*,0.2
+L3.OPS69.LUAS_UNIT_E5,t=paket lisensi dan hak siar,*,25
+L3.OPS69.MIN_TAGIH_E5,t=paket lisensi dan hak siar|c=mitra lisensi dan distributor hak,*,17
+L3.OPS69.DISKON_PCT_E5,t=detik slot iklan|c=agensi iklan dan sponsor,*,0.15
+L3.OPS69.KLAIM_PCT_E5,t=detik slot iklan|c=agensi iklan dan sponsor,*,0.005
+L3.OPS69.TERIMA_MUKA_E5,c=agensi iklan dan sponsor,2027-01,600000000
+L3.OPS69.TERIMA_MUKA_E5,c=agensi iklan dan sponsor,2027-02,0
+L3.OPS69.TERIMA_MUKA_E5,c=agensi iklan dan sponsor,2027-03,450000000
+L3.OPS69.MASA_MUKA_E5,c=agensi iklan dan sponsor,*,3
+L3.OPS69.DEPOSIT_TERIMA_E5,c=agensi iklan dan sponsor,2027-01,150000000
+L3.OPS69.DEPOSIT_KEMBALI_E5,c=agensi iklan dan sponsor,2027-03,50000000
+L3.OPS69.DEPOSIT_POTONG_E5,c=agensi iklan dan sponsor,2027-02,10000000
+L3.OPS69.HARI_BELUM_TAGIH_E5,c=agensi iklan dan sponsor,*,6
+L3.OPS69.POOL_LISTRIK_DASAR_E5,,*,380000000
+L3.OPS69.POOL_AIR_DASAR_E5,,*,25000000
+L3.OPS69.POOL_PEML_ALAT_DASAR_E5,,*,300000000
+L3.OPS69.POOL_PEML_BANG_DASAR_E5,,*,110000000
+L3.OPS69.POOL_KEBERSIHAN_DASAR_E5,,*,85000000
+L3.OPS69.POOL_MUTU_DASAR_E5,,*,70000000
+L3.OPS69.POOL_ASURANSI_DASAR_E5,,*,90000000
+L3.OPS69.POOL_VAR_PCT_E5,g=upah tidak langsung siaran,*,0.1
+L3.OPS69.POOL_VAR_PCT_E5,g=listrik pemancar,*,0.3
+L3.OPS69.POOL_VAR_PCT_E5,g=air fasilitas siaran,*,0.4
+L3.OPS69.POOL_VAR_PCT_E5,g=pemeliharaan peralatan siaran,*,0.3
+L3.OPS69.OKUPANSI_NORMAL_E5,,*,0.7
+L3.OPS69.PORSI_BERSAMA_E5,,*,0.6
+L3.OPS69.MODE_KONSESI_E5,o=hak penggunaan frekuensi siaran,*,ASET_TAKBERWUJUD
+L3.OPS69.KEWAJIBAN_KONSESI_E5,o=hak penggunaan frekuensi siaran,2027-01,1200000000
+L3.OPS69.BAYAR_KONSESI_E5,o=hak penggunaan frekuensi siaran,2027-03,1200000000
+L3.OPS69.TARIF_AKRESI_LIAB_E5,o=hak penggunaan frekuensi siaran,*,0.08
+L3.OPS69.SISA_MASA_HAK,,2027-01,96
+L3.OPS69.SISA_MASA_HAK,,2027-02,95
+L3.OPS69.SISA_MASA_HAK,,2027-03,94
+L3.OPS69.PCT_BAGI_E5,o=royalti hak cipta musik,*,0.0175
+L3.OPS69.PCT_BAGI_E5,o=bagi hasil pemilik hak lisensi,*,0.04
+L3.OPS69.KAP_KONTEN_E5,w=judul produksi sendiri,2027-01,1500000000
+L3.OPS69.KAP_KONTEN_E5,w=judul produksi sendiri,2027-02,1300000000
+L3.OPS69.KAP_KONTEN_E5,w=judul produksi sendiri,2027-03,1600000000
+L3.OPS69.KAP_KONTEN_E5,w=judul lisensi pihak ketiga,2027-01,4000000000
+L3.OPS69.KAP_KONTEN_E5,w=judul lisensi pihak ketiga,2027-02,1200000000
+L3.OPS69.KAP_KONTEN_E5,w=judul lisensi pihak ketiga,2027-03,3000000000
+L3.OPS69.TAYANG_E5,w=judul produksi sendiri,2027-01,40
+L3.OPS69.TAYANG_E5,w=judul produksi sendiri,2027-02,38
+L3.OPS69.TAYANG_E5,w=judul produksi sendiri,2027-03,42
+L3.OPS69.TAYANG_E5,w=judul lisensi pihak ketiga,2027-01,120
+L3.OPS69.TAYANG_E5,w=judul lisensi pihak ketiga,2027-02,110
+L3.OPS69.TAYANG_E5,w=judul lisensi pihak ketiga,2027-03,125
+L3.OPS69.SISA_TAYANG_E5,w=judul produksi sendiri,2027-01,160
+L3.OPS69.SISA_TAYANG_E5,w=judul produksi sendiri,2027-02,150
+L3.OPS69.SISA_TAYANG_E5,w=judul produksi sendiri,2027-03,170
+L3.OPS69.SISA_TAYANG_E5,w=judul lisensi pihak ketiga,2027-01,600
+L3.OPS69.SISA_TAYANG_E5,w=judul lisensi pihak ketiga,2027-02,560
+L3.OPS69.SISA_TAYANG_E5,w=judul lisensi pihak ketiga,2027-03,640
+L3.OPS69.NILAI_PULIH_E5,w=judul lisensi pihak ketiga,2027-03,14250000000
+L2.E5.PORSI_INTERNAL,c=mitra lisensi dan distributor hak,*,0.25
+L2.E5.JAM_ORANG_UNIT,t=detik slot iklan,*,0.02
+L2.E5.JAM_ORANG_UNIT,t=paket lisensi dan hak siar,*,6
+L2.E5.JAM_ALAT_UNIT,t=detik slot iklan,*,0.004
+L2.E5.JAM_ALAT_UNIT,t=paket lisensi dan hak siar,*,2
+L2.E5.JAM_ORANG_HARI,,*,8
+L2.E5.ENERGI_UNIT,t=detik slot iklan|j=listrik pemancar,*,0.3
+L2.E5.HARGA_ENERGI,j=listrik pemancar,*,1450
+L2.E5.POOL_LISTRIK_TARIF,,*,120000
+L2.E5.POOL_AIR_TARIF,,*,50
+L2.E5.POOL_PEML_ALAT_TARIF,,*,60000
+L2.E5.BEBAN_JUAL_LAIN,c=agensi iklan dan sponsor,2027-01,60000000
+L2.E5.BEBAN_JUAL_LAIN,c=agensi iklan dan sponsor,2027-02,45000000
+L2.E5.BEBAN_JUAL_LAIN,c=agensi iklan dan sponsor,2027-03,65000000
+L3.OPS69.PEL_BARU_E10,o=paket TV berbayar|c=langganan TV berbayar,2027-01,2400
+L3.OPS69.PEL_BARU_E10,o=paket TV berbayar|c=langganan TV berbayar,2027-02,1900
+L3.OPS69.PEL_BARU_E10,o=paket TV berbayar|c=langganan TV berbayar,2027-03,2600
+L3.OPS69.PEL_BARU_E10,o=paket layanan streaming|c=langganan layanan streaming,2027-01,9000
+L3.OPS69.PEL_BARU_E10,o=paket layanan streaming|c=langganan layanan streaming,2027-02,7500
+L3.OPS69.PEL_BARU_E10,o=paket layanan streaming|c=langganan layanan streaming,2027-03,11000
+L3.OPS69.CHURN_PCT_E10,o=paket TV berbayar,*,0.018
+L3.OPS69.CHURN_PCT_E10,o=paket layanan streaming,2027-01,0.045
+L3.OPS69.CHURN_PCT_E10,o=paket layanan streaming,2027-02,0.05
+L3.OPS69.CHURN_PCT_E10,o=paket layanan streaming,2027-03,0.042
+L3.OPS69.PORSI_AKTIF_BARU_E10,o=paket TV berbayar,*,0.5
+L3.OPS69.PORSI_AKTIF_BARU_E10,o=paket layanan streaming,*,0.5
+L3.OPS69.ARPU_E10,o=paket TV berbayar|c=langganan TV berbayar,2027-01,145000
+L3.OPS69.ARPU_E10,o=paket TV berbayar|c=langganan TV berbayar,2027-02,145000
+L3.OPS69.ARPU_E10,o=paket TV berbayar|c=langganan TV berbayar,2027-03,149000
+L3.OPS69.ARPU_E10,o=paket layanan streaming|c=langganan layanan streaming,*,49000
+L3.OPS69.DISKON_PCT_E10,o=paket TV berbayar|c=langganan TV berbayar,*,0.03
+L3.OPS69.DISKON_PCT_E10,o=paket layanan streaming|c=langganan layanan streaming,2027-01,0.08
+L3.OPS69.DISKON_PCT_E10,o=paket layanan streaming|c=langganan layanan streaming,2027-02,0.06
+L3.OPS69.DISKON_PCT_E10,o=paket layanan streaming|c=langganan layanan streaming,2027-03,0.1
+L3.OPS69.PERANGKAT_BARU_E10,o=paket TV berbayar|v=perangkat penerima dan dekoder,*,1
+L3.OPS69.PORSI_DIJUAL_E10,v=perangkat penerima dan dekoder,*,0.4
+L3.OPS69.BAYAR_PERANGKAT_E10,o=paket TV berbayar|v=perangkat penerima dan dekoder,*,300000
+L3.OPS69.SSP_PERANGKAT_E10,v=perangkat penerima dan dekoder,*,850000
+L3.OPS69.SSP_BERULANG_E10,o=paket TV berbayar,*,1740000
+L3.OPS69.SSP_BERULANG_E10,o=paket layanan streaming,*,588000
+L3.OPS69.KOMITMEN_KONTRAK_E10,o=paket TV berbayar,*,1690000
+L3.OPS69.UMUR_PELANGGAN_E10,o=paket TV berbayar,*,48
+L3.OPS69.UMUR_PELANGGAN_E10,o=paket layanan streaming,*,20
+L3.OPS69.BIAYA_AKTIVASI_E10,o=paket TV berbayar|c=langganan TV berbayar,*,150000
+L3.OPS69.PORSI_PRABAYAR_E10,o=paket TV berbayar,*,0.35
+L3.OPS69.PORSI_PRABAYAR_E10,o=paket layanan streaming,*,0.9
+L3.OPS69.HARI_MUKA_E10,o=paket TV berbayar,*,30
+L3.OPS69.HARI_MUKA_E10,o=paket layanan streaming,*,20
+L3.OPS69.PORSI_KEDALUWARSA_E10,o=paket TV berbayar,*,0.01
+L3.OPS69.HARI_BELUM_TAGIH_E10,o=paket TV berbayar,*,10
+L3.OPS69.HARGA_LOKAL_E10,v=perangkat penerima dan dekoder,*,40000
+L3.OPS69.HARGA_USD_E10,v=perangkat penerima dan dekoder,2027-01,36
+L3.OPS69.HARGA_USD_E10,v=perangkat penerima dan dekoder,2027-02,36
+L3.OPS69.HARGA_USD_E10,v=perangkat penerima dan dekoder,2027-03,35
+L3.OPS69.DIO_PERANGKAT_E10,v=perangkat penerima dan dekoder,*,45
+L3.OPS69.HARGA_PASANG_E10,v=perangkat penerima dan dekoder,*,620000
+L3.OPS69.UMUR_PERANGKAT_E10,v=perangkat penerima dan dekoder,*,60
+L3.OPS69.KOMISI_UNIT_E10,o=paket TV berbayar|c=langganan TV berbayar,*,120000
+L3.OPS69.KOMISI_UNIT_E10,o=paket layanan streaming|c=langganan layanan streaming,*,15000
+L3.OPS69.HARGA_BIAYA_E10,y=sewa transponder dan menara,*,420000000
+L3.OPS69.TRANSPONDER_DISEWA,,*,10
+L3.OPS69.PORSI_TRANSPONDER,o=paket TV berbayar,*,0.85
+L3.OPS69.PORSI_TRANSPONDER,o=paket layanan streaming,*,0.15
+L3.OPS69.JAM_SIAR,,2027-01,744
+L3.OPS69.JAM_SIAR,,2027-02,648
+L3.OPS69.JAM_SIAR,,2027-03,744
+L3.OPS69.POOL_PUSAT_DATA_DASAR_E10,,*,420000000
+L3.OPS69.POOL_KEAMANAN_DASAR_E10,,*,150000000
+L3.OPS69.POOL_PEML_PLATFORM_DASAR_E10,,*,200000000
+L3.OPS69.POOL_ASURANSI_DASAR_E10,,*,60000000
+L3.OPS69.POOL_VAR_PCT_E10,g=pusat data dan distribusi digital,*,0.4
+L3.OPS69.POOL_VAR_PCT_E10,g=pemeliharaan platform,*,0.3
+L3.OPS69.POOL_VAR_PCT_E10,g=upah tidak langsung platform,*,0.1
+L3.OPS69.KAP_NORMAL_E10,,*,0.8
+L3.OPS69.JAM_ORANG_PLAN_E10,o=paket TV berbayar,*,2200
+L3.OPS69.JAM_ORANG_PLAN_E10,o=paket layanan streaming,*,1800
+L3.OPS69.JAM_MESIN_PLAN_E10,o=paket TV berbayar,2027-01,3000
+L3.OPS69.JAM_MESIN_PLAN_E10,o=paket TV berbayar,2027-02,2800
+L3.OPS69.JAM_MESIN_PLAN_E10,o=paket TV berbayar,2027-03,3100
+L3.OPS69.JAM_MESIN_PLAN_E10,o=paket layanan streaming,2027-01,21000
+L3.OPS69.JAM_MESIN_PLAN_E10,o=paket layanan streaming,2027-02,19500
+L3.OPS69.JAM_MESIN_PLAN_E10,o=paket layanan streaming,2027-03,23000
+L3.OPS69.LUAS_PLAN_E10,o=paket TV berbayar,*,900
+L3.OPS69.LUAS_PLAN_E10,o=paket layanan streaming,*,300
+L3.OPS69.PORSI_BERSAMA_E10,,*,0.4
+L2.E10.VOL_PEL,o=paket TV berbayar|c=langganan TV berbayar,*,0.25
+L2.E10.TARIF_JENJANG,o=paket TV berbayar|t=jenjang dasar,*,30000
+L2.E10.MENIT_HENTI,o=paket layanan streaming,2027-02,180
+L2.E10.MENIT_TARGET,o=paket layanan streaming,*,45
+L2.E10.TARIF_KREDIT,o=paket layanan streaming,*,5
+L2.E10.PUNGUTAN_PCT,c=langganan TV berbayar,*,0.005
+L2.E10.HARI_BAYAR_PUNGUTAN,,*,30
+L2.E10.GARANSI_PCT,o=paket TV berbayar,*,0.02
+L2.E10.PORSI_SELESAI_GARANSI,,*,0.15
+L2.E10.BEBAN_RUGI_KONTRAK,,2027-02,120000000
+L2.E10.PAKAI_RUGI_KONTRAK,,2027-03,40000000
+L2.E10.PORSI_PERPANJANG,o=paket TV berbayar,*,0.02
+L2.E10.KOMISI_PERP_UNIT,o=paket TV berbayar,*,40000
+L2.E10.TIKET_PER_PEL,o=paket TV berbayar,*,0.06
+L2.E10.TIKET_PER_PEL,o=paket layanan streaming,*,0.02
+L2.E10.BIAYA_TIKET,o=paket TV berbayar,*,35000
+L2.E10.BIAYA_TIKET,o=paket layanan streaming,*,20000
+L2.E10.MUATAN_PEL,o=paket TV berbayar,*,1
+L2.E10.MUATAN_PEL,o=paket layanan streaming,*,2.5
+L2.E10.PORSI_SEGMEN,o=paket TV berbayar|w=platform siaran dan streaming,*,1
+L2.E10.PORSI_SEGMEN,o=paket layanan streaming|w=platform siaran dan streaming,*,1
+L2.E10.KAP_JARINGAN,w=platform siaran dan streaming,2027-01,420000
+L2.E10.KAP_JARINGAN,w=platform siaran dan streaming,2027-02,420000
+L2.E10.KAP_JARINGAN,w=platform siaran dan streaming,2027-03,520000
+L2.E10.JAM_OPERASI,,*,4000
+L2.E10.JAM_PRODUKTIF,,*,160
+L2.E10.UMUR_MANFAAT,,*,36
+L2.E10.POOL_PUSAT_DATA_TARIF,,*,9000
+L2.E10.POOL_PEML_PLATFORM_TARIF,,*,800
+L2.E10.VOL_DISTRIBUSI,,2027-01,4.5
+L2.E10.VOL_DISTRIBUSI,,2027-02,4.25
+L2.E10.VOL_DISTRIBUSI,,2027-03,5
+L2.E10.BIAYA_PASOKAN_UNIT,,*,90000000

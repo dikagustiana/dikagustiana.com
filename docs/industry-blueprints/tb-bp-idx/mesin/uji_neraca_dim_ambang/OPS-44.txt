@@ -1,0 +1,11 @@
+# OPS-44 benih 1
+ASUMSI saldo pembuka (dikosongkan di fase A): 0: 
+Isian pembuka (ASUMSI/AKTUAL register cabang BULAN_PERTAMA) diisi dari akhir fase A di fase B: L1.11.AKUM_AWAL, L1.11.HARGA_AWAL
+FASE A (saldo awal nol, 2027-01..2027-06) CEK_NERACA: 2027-01=0 ; 2027-02=0 ; 2027-03=0 ; 2027-04=0.000000000000001 ; 2027-05=0.000000000000001 ; 2027-06=0
+galat mode ketat (bagi nol = galat) di jalur CEK_NERACA: 1
+  galat | L3.OPS44.JAM_OP_PLAN | ve61|ce61 | 2027-01 | pembagian dengan nol
+peringatan: 2
+  L2.E7.STOK_TARGET: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+  L2.E6.STOK_TARGET: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+FASE B (saldo awal = akhir fase A: 132 sel saldo, 4 sel ASUMSI pembuka; 2028-01..2028-06) CEK_NERACA: 2028-01=0.00000000000001 ; 2028-02=0.00000000000002 ; 2028-03=0.00000000000002 ; 2028-04=0.00000000000001 ; 2028-05=0.00000000000002 ; 2028-06=0.00000000000003
+waktu 2.1 dtk

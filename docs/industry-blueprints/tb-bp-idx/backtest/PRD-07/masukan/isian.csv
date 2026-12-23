@@ -1,0 +1,342 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L3.PRD07.PEN_KELOMPOK,h=kelompok penggemukan sapi,2027-01,pen penggemukan
+L3.PRD07.PEN_KELOMPOK,h=kelompok penggemukan sapi,2027-02,pen penggemukan
+L3.PRD07.PEN_KELOMPOK,h=kelompok penggemukan sapi,2027-03,pen penggemukan
+L3.PRD07.PEN_KELOMPOK,h=kelompok induk perah,2027-01,kandang induk perah
+L3.PRD07.PEN_KELOMPOK,h=kelompok induk perah,2027-02,kandang induk perah
+L3.PRD07.PEN_KELOMPOK,h=kelompok induk perah,2027-03,kandang induk perah
+L3.PRD07.PEN_KELOMPOK,h=kelompok kambing dan domba,2027-01,kandang kambing dan domba
+L3.PRD07.PEN_KELOMPOK,h=kelompok kambing dan domba,2027-02,kandang kambing dan domba
+L3.PRD07.PEN_KELOMPOK,h=kelompok kambing dan domba,2027-03,pen penggemukan
+L3.PRD07.EKOR_MASUK,h=kelompok penggemukan sapi,2027-02,100
+L2.E4.MATI_TIBA_PCT,h=kelompok penggemukan sapi,*,0.01
+L3.PRD07.MORT_BULANAN,h=kelompok penggemukan sapi,*,0.005
+L3.PRD07.MORT_BULANAN,h=kelompok induk perah,*,0.003
+L3.PRD07.MORT_BULANAN,h=kelompok kambing dan domba,*,0.01
+L3.PRD07.CULL_SAKIT,h=kelompok penggemukan sapi,*,0.01
+L3.PRD07.CULL_SAKIT,h=kelompok induk perah,*,0.005
+L3.PRD07.CULL_SAKIT,h=kelompok kambing dan domba,*,0.015
+L3.PRD07.PORSI_JUAL,h=kelompok penggemukan sapi,2027-01,0.2
+L3.PRD07.PORSI_JUAL,h=kelompok penggemukan sapi,2027-02,0.1
+L3.PRD07.PORSI_JUAL,h=kelompok penggemukan sapi,2027-03,0.25
+L2.E4.PORSI_BULAN,h=kelompok penggemukan sapi,2027-01,0.5
+L2.E4.PORSI_BULAN,h=kelompok penggemukan sapi,2027-02,0.4
+L2.E4.PORSI_BULAN,h=kelompok penggemukan sapi,2027-03,0.5
+L3.PRD07.PORSI_JUAL,h=kelompok induk perah,2027-02,0.02
+L2.E4.PORSI_BULAN,h=kelompok induk perah,*,0.5
+L3.PRD07.PORSI_JUAL,h=kelompok kambing dan domba,2027-01,0.1
+L3.PRD07.PORSI_JUAL,h=kelompok kambing dan domba,2027-02,0.15
+L3.PRD07.PORSI_JUAL,h=kelompok kambing dan domba,2027-03,0.12
+L2.E4.PORSI_BULAN,h=kelompok kambing dan domba,*,0.5
+L3.PRD07.PORSI_LAKTASI,h=kelompok induk perah,*,0.75
+L3.PRD07.PORSI_LAKTASI,h=kelompok kambing dan domba,*,0.3
+L3.PRD07.UMUR_MASUK_HARI,h=kelompok penggemukan sapi,*,430
+L3.PRD07.BOBOT_KIRIM,h=kelompok penggemukan sapi,*,400
+L3.PRD07.SUSUT_PERJALANAN,h=kelompok penggemukan sapi,*,0.04
+L3.PRD07.ADG_KG,h=kelompok penggemukan sapi,*,1.2
+L3.PRD07.ADG_KG,h=kelompok induk perah,*,0.05
+L3.PRD07.ADG_KG,h=kelompok kambing dan domba,*,0.08
+L3.PRD07.LITER_EKOR_LAKTASI,h=kelompok induk perah,*,18
+L3.PRD07.LITER_EKOR_LAKTASI,h=kelompok kambing dan domba,*,1.2
+L3.PRD07.BERAT_LITER,h=kelompok induk perah,*,1.03
+L3.PRD07.BERAT_LITER,h=kelompok kambing dan domba,*,1.04
+L3.PRD07.JML_PEN,s=pen penggemukan,*,4
+L3.PRD07.JML_PEN,s=kandang induk perah,*,2
+L3.PRD07.JML_PEN,s=kandang kambing dan domba,*,5
+L3.PRD07.KAP_PEN,s=pen penggemukan,*,80
+L3.PRD07.KAP_PEN,s=kandang induk perah,*,75
+L3.PRD07.KAP_PEN,s=kandang kambing dan domba,*,100
+L3.PRD07.HARI_KOSONG_PEN,s=pen penggemukan,*,2
+L3.PRD07.HARI_KOSONG_PEN,s=kandang induk perah,*,1
+L3.PRD07.HARI_KOSONG_PEN,s=kandang kambing dan domba,*,3
+L2.E4.ORANG_PER_KANDANG,s=pen penggemukan,*,0.5
+L2.E4.ORANG_PER_KANDANG,s=kandang induk perah,*,2
+L2.E4.ORANG_PER_KANDANG,s=kandang kambing dan domba,*,0.4
+L2.E4.JAM_ORANG_HARI,s=pen penggemukan,*,7
+L2.E4.JAM_ORANG_HARI,s=kandang induk perah,*,7
+L2.E4.JAM_ORANG_HARI,s=kandang kambing dan domba,*,7
+L2.E4.HC_HARIAN,,*,3
+L3.PRD07.JAM_ORANG_EKOR_HARI_L3,h=kelompok penggemukan sapi,*,0.05
+L3.PRD07.JAM_ORANG_EKOR_HARI_L3,h=kelompok induk perah,*,0.25
+L3.PRD07.JAM_ORANG_EKOR_HARI_L3,h=kelompok kambing dan domba,*,0.03
+L2.E4.KAP_NORMAL,,2027-01,0.85
+L2.E4.KAP_NORMAL,,2027-02,0.65
+L2.E4.KAP_NORMAL,,2027-03,0.8
+L1.9.TARIF_JAM_HARIAN,,*,15000
+L3.PRD07.UPAH_EKOR_HARI_TARIF,s=pen penggemukan,*,400
+L3.PRD07.UPAH_EKOR_HARI_TARIF,s=kandang kambing dan domba,*,150
+L3.PRD07.LUAS_PEN_KELOMPOK,h=kelompok penggemukan sapi,*,2000
+L3.PRD07.LUAS_PEN_KELOMPOK,h=kelompok induk perah,*,1500
+L3.PRD07.LUAS_PEN_KELOMPOK,h=kelompok kambing dan domba,*,1200
+L3.PRD07.BK_EKOR_HARI,h=kelompok penggemukan sapi,*,9
+L3.PRD07.BK_EKOR_HARI,h=kelompok induk perah,*,16
+L3.PRD07.BK_EKOR_HARI,h=kelompok kambing dan domba,*,1.2
+L3.PRD07.PORSI_RANSUM,h=kelompok penggemukan sapi|m=hijauan,*,0.3
+L3.PRD07.PORSI_RANSUM,h=kelompok penggemukan sapi|m=konsentrat,*,0.5
+L3.PRD07.PORSI_RANSUM,h=kelompok penggemukan sapi|m=silase,*,0.18
+L3.PRD07.PORSI_RANSUM,h=kelompok penggemukan sapi|m=mineral dan premiks,*,0.02
+L3.PRD07.PORSI_RANSUM,h=kelompok induk perah|m=hijauan,*,0.4
+L3.PRD07.PORSI_RANSUM,h=kelompok induk perah|m=konsentrat,*,0.35
+L3.PRD07.PORSI_RANSUM,h=kelompok induk perah|m=silase,*,0.23
+L3.PRD07.PORSI_RANSUM,h=kelompok induk perah|m=mineral dan premiks,*,0.02
+L3.PRD07.PORSI_RANSUM,h=kelompok kambing dan domba|m=hijauan,*,0.6
+L3.PRD07.PORSI_RANSUM,h=kelompok kambing dan domba|m=konsentrat,*,0.3
+L3.PRD07.PORSI_RANSUM,h=kelompok kambing dan domba|m=silase,*,0.08
+L3.PRD07.PORSI_RANSUM,h=kelompok kambing dan domba|m=mineral dan premiks,*,0.02
+L3.PRD07.FAKTOR_SEGAR,m=hijauan,*,5
+L3.PRD07.FAKTOR_SEGAR,m=konsentrat,*,1.15
+L3.PRD07.FAKTOR_SEGAR,m=silase,*,3
+L3.PRD07.FAKTOR_SEGAR,m=mineral dan premiks,*,1
+L3.PRD07.OBAT_EKOR_HARI,h=kelompok penggemukan sapi|m=obat dan vitamin,*,0.02
+L3.PRD07.OBAT_EKOR_HARI,h=kelompok induk perah|m=obat dan vitamin,*,0.03
+L3.PRD07.OBAT_EKOR_HARI,h=kelompok kambing dan domba|m=obat dan vitamin,*,0.01
+L3.PRD07.OBAT_EKOR_HARI,h=kelompok induk perah|m=vaksin,*,0.002
+L3.PRD07.OBAT_EKOR_HARI,h=kelompok kambing dan domba|m=vaksin,*,0.001
+L3.PRD07.OBAT_EKOR_HARI,h=kelompok penggemukan sapi|m=alas kandang,*,0.5
+L3.PRD07.OBAT_EKOR_HARI,h=kelompok induk perah|m=alas kandang,*,1
+L3.PRD07.OBAT_EKOR_HARI,h=kelompok kambing dan domba|m=alas kandang,*,0.1
+L3.PRD07.DOSIS_KARANTINA,h=kelompok penggemukan sapi|m=obat dan vitamin,*,2
+L3.PRD07.DOSIS_KARANTINA,h=kelompok penggemukan sapi|m=vaksin,*,1
+L2.E4.SELISIH_PAKAI,m=hijauan,*,0.05
+L2.E4.SELISIH_PAKAI,m=konsentrat,*,0.02
+L2.E4.SELISIH_PAKAI,m=silase,*,0.04
+L2.E4.TANDA_PAKAN,m=hijauan,*,1
+L2.E4.TANDA_PAKAN,m=konsentrat,*,1
+L2.E4.TANDA_PAKAN,m=silase,*,1
+L2.E4.TANDA_PAKAN,m=mineral dan premiks,*,1
+L2.E4.HARGA_LOKAL,m=hijauan,*,600
+L2.E4.HARGA_LOKAL,m=konsentrat,2027-01,5000
+L2.E4.HARGA_LOKAL,m=konsentrat,2027-02,5100
+L2.E4.HARGA_LOKAL,m=konsentrat,2027-03,5100
+L2.E4.HARGA_LOKAL,m=silase,*,1200
+L2.E4.HARGA_LOKAL,m=mineral dan premiks,*,12000
+L2.E4.HARGA_LOKAL,m=obat dan vitamin,*,8000
+L2.E4.HARGA_LOKAL,m=vaksin,*,25000
+L2.E4.HARGA_LOKAL,m=alas kandang,*,1500
+L2.E4.DIO_BAHAN,m=hijauan,*,3
+L2.E4.DIO_BAHAN,m=konsentrat,*,14
+L2.E4.DIO_BAHAN,m=silase,*,30
+L2.E4.DIO_BAHAN,m=mineral dan premiks,*,30
+L2.E4.DIO_BAHAN,m=obat dan vitamin,*,30
+L2.E4.DIO_BAHAN,m=vaksin,*,30
+L2.E4.DIO_BAHAN,m=alas kandang,*,10
+L3.PRD07.HARGA_BAKALAN_KG,h=kelompok penggemukan sapi,*,50000
+L2.E4.PORSI_BERSAMA,,*,1
+L2.E4.POOL_LISTRIK_DASAR,,*,15000000
+L2.E4.POOL_PEML_KDG_DASAR,,*,8000000
+L2.E4.POOL_SANITASI_DASAR,,*,6000000
+L2.E4.POOL_RT_FARM_DASAR,,*,5000000
+L2.E4.POOL_LAB_KESEHATAN_DASAR,,*,4000000
+L2.E4.POOL_ASURANSI_TERNAK_DASAR,,*,7000000
+L2.E4.POOL_LISTRIK_TARIF,,*,300
+L2.E4.POOL_SANITASI_TARIF,,2027-01,100
+L2.E4.POOL_SANITASI_TARIF,,2027-03,100
+L2.E4.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E4.POOL_VAR_PCT,g=listrik dan air kandang,*,0.5
+L2.E4.POOL_VAR_PCT,g=sanitasi dan biosekuriti,*,0.4
+L3.PRD07.PORSI_KAPITAL_FASE,h=kelompok penggemukan sapi,*,1
+L3.PRD07.PORSI_KAPITAL_FASE,h=kelompok kambing dan domba,*,0.6
+L3.PRD07.UMUR_AFKIR_INDUK,h=kelompok induk perah,*,2800
+L3.PRD07.UMUR_AFKIR_INDUK,h=kelompok kambing dan domba,*,1500
+L2.E4.HARGA_WAJAR,h=kelompok penggemukan sapi,*,56000
+L2.E4.BIAYA_JUAL_NW,h=kelompok penggemukan sapi,*,0.03
+L2.E4.PORSI_NW,h=kelompok penggemukan sapi,*,0.4
+L2.E4.TARIF_PLASMA,h=kelompok kambing dan domba,*,3000
+L2.E4.HARI_BAYAR_PLASMA,,*,10
+L3.PRD07.BAURAN_MUTU,h=kelompok induk perah|p=susu segar mutu baik,*,0.8
+L3.PRD07.BAURAN_MUTU,h=kelompok induk perah|p=susu segar mutu standar,*,0.2
+L3.PRD07.BAURAN_MUTU,h=kelompok kambing dan domba|p=susu segar mutu baik,*,0.5
+L3.PRD07.BAURAN_MUTU,h=kelompok kambing dan domba|p=susu segar mutu standar,*,0.5
+L3.PRD07.BAURAN_JUAL,h=kelompok penggemukan sapi|p=ternak hidup jual,*,0.6
+L3.PRD07.BAURAN_JUAL,h=kelompok penggemukan sapi|p=karkas dan daging,*,0.4
+L3.PRD07.BAURAN_JUAL,h=kelompok induk perah|p=karkas dan daging,*,1
+L3.PRD07.BAURAN_JUAL,h=kelompok kambing dan domba|p=ternak hidup jual,*,0.7
+L3.PRD07.BAURAN_JUAL,h=kelompok kambing dan domba|p=karkas dan daging,*,0.3
+L3.PRD07.PERSEN_KARKAS,,*,0.5
+L2.E4.DIO_STOK,p=ternak hidup jual,*,2
+L2.E4.DIO_STOK,p=karkas dan daging,*,5
+L2.E4.DIO_STOK,p=susu segar mutu baik,*,1
+L2.E4.DIO_STOK,p=susu segar mutu standar,*,1
+L2.E4.SUSUT_PCT,p=karkas dan daging,*,0.01
+L2.E4.SUSUT_PCT,p=susu segar mutu baik,*,0.005
+L2.E4.PORSI_AFKIR_JUAL,h=kelompok penggemukan sapi,*,0.8
+L2.E4.PORSI_AFKIR_JUAL,h=kelompok kambing dan domba,*,0.5
+L2.E4.HARGA_AFKIR,h=kelompok penggemukan sapi,*,30000
+L2.E4.HARGA_AFKIR,h=kelompok kambing dan domba,*,25000
+L2.E4.PORSI_KANAL,p=ternak hidup jual|c=pedagang ternak dan jagal,*,0.8
+L2.E4.PORSI_KANAL,p=ternak hidup jual|c=rumah potong dan pengolah daging,*,0.2
+L2.E4.PORSI_KANAL,p=karkas dan daging|c=rumah potong dan pengolah daging,*,0.6
+L2.E4.PORSI_KANAL,p=karkas dan daging|c=ritel dan horeka,*,0.4
+L2.E4.PORSI_KANAL,p=susu segar mutu baik|c=pengolah susu dan koperasi,*,0.7
+L2.E4.PORSI_KANAL,p=susu segar mutu baik|c=ritel dan horeka,*,0.3
+L2.E4.PORSI_KANAL,p=susu segar mutu standar|c=pengolah susu dan koperasi,*,1
+L3.PRD07.HARGA_KG_TERNAK,p=ternak hidup jual|c=pedagang ternak dan jagal,*,60000
+L3.PRD07.HARGA_KG_TERNAK,p=ternak hidup jual|c=rumah potong dan pengolah daging,*,61000
+L3.PRD07.HARGA_KG_TERNAK,p=karkas dan daging|c=rumah potong dan pengolah daging,*,124000
+L3.PRD07.HARGA_KG_TERNAK,p=karkas dan daging|c=ritel dan horeka,*,132000
+L3.PRD07.HARGA_LITER_MUTU,p=susu segar mutu baik|c=pengolah susu dan koperasi,*,9600
+L3.PRD07.HARGA_LITER_MUTU,p=susu segar mutu baik|c=ritel dan horeka,*,11000
+L3.PRD07.HARGA_LITER_MUTU,p=susu segar mutu standar|c=pengolah susu dan koperasi,*,8600
+L2.E4.DISKON_PCT,p=susu segar mutu baik|c=ritel dan horeka,*,0.03
+L2.E4.DISKON_PCT,p=karkas dan daging|c=ritel dan horeka,*,0.02
+L2.E4.DISKON_PCT,p=ternak hidup jual|c=pedagang ternak dan jagal,*,0.01
+L2.E4.KLAIM_PCT,p=susu segar mutu baik|c=ritel dan horeka,*,0.01
+L2.E4.KLAIM_PCT,p=susu segar mutu baik|c=pengolah susu dan koperasi,*,0.005
+L2.E4.RETUR_PCT,p=susu segar mutu baik|c=ritel dan horeka,*,0.02
+L2.E4.RETUR_PCT,p=karkas dan daging|c=ritel dan horeka,*,0.01
+L2.E4.BEBAN_JUAL_LAIN,c=ritel dan horeka,2027-01,3000000
+L2.E4.BEBAN_JUAL_LAIN,c=ritel dan horeka,2027-02,3000000
+L2.E4.BEBAN_JUAL_LAIN,c=ritel dan horeka,2027-03,3000000
+L2.E4.BEBAN_JUAL_LAIN,c=pengolah susu dan koperasi,2027-01,1500000
+L1.8.KIRIM_UNIT,c=rumah potong dan pengolah daging,*,300
+L1.8.KIRIM_UNIT,c=pengolah susu dan koperasi,*,150
+L1.8.KIRIM_UNIT,c=ritel dan horeka,*,800
+L1.8.KOMISI_PCT,c=pedagang ternak dan jagal,*,0.01
+L1.8.KOMISI_PCT,c=ritel dan horeka,*,0.02
+L1.9.HC_DASAR,k=LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3600000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,2
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,3
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,3
+L1.9.GAJI_POKOK,k=JUAL,*,4500000
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,5
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,6000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,6000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,1500000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,2000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,8000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,3000000
+L1.18.BIAYA_BERSAMA,,2027-01,10000000
+L1.18.BIAYA_BERSAMA,,2027-02,10000000
+L1.18.BIAYA_BERSAMA,,2027-03,10000000
+L1.18.PORSI_ENTITAS,,*,0.3
+L1.8.PROMOSI_DASAR,,*,4000000
+L1.8.LISTING,c=ritel dan horeka,2027-01,2000000
+L1.8.LISTING,c=ritel dan horeka,2027-02,2000000
+L1.8.LISTING,c=ritel dan horeka,2027-03,2000000
+L1.14.CKPN_PCT,c=pedagang ternak dan jagal,*,0.005
+L1.14.DSO,c=pedagang ternak dan jagal,*,7
+L1.14.DSO,c=rumah potong dan pengolah daging,*,14
+L1.14.DSO,c=pengolah susu dan koperasi,*,15
+L1.14.CKPN_PCT,c=ritel dan horeka,*,0.01
+L1.14.DSO,c=ritel dan horeka,*,30
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PELANGGAN,c=ritel dan horeka,2027-01,6000000
+L1.14.UM_PELANGGAN,c=ritel dan horeka,2027-02,8000000
+L1.14.UM_PELANGGAN,c=ritel dan horeka,2027-03,4000000
+L1.14.UM_PEMASOK,,2027-01,12000000
+L1.14.UM_PEMASOK,,2027-02,12000000
+L1.14.UM_PEMASOK,,2027-03,8000000
+L1.11.TUJUAN,a=kandang dan instalasi farm,*,PABRIK
+L1.11.UMUR,a=kandang dan instalasi farm,*,240
+L1.11.TGL,a=kandang dan instalasi farm,*,2022-01
+L1.11.HARGA_AWAL,a=kandang dan instalasi farm,*,3600000000
+L1.11.AKUM_AWAL,a=kandang dan instalasi farm,*,900000000
+L1.11.TUJUAN,a=mesin perah baru,*,PABRIK
+L1.11.UMUR,a=mesin perah baru,*,96
+L1.11.NILAI_SISA,a=mesin perah baru,*,16000000
+L1.11.TUJUAN,a=kendaraan angkut lama,*,JUAL
+L1.11.UMUR,a=kendaraan angkut lama,*,96
+L1.11.NILAI_SISA,a=kendaraan angkut lama,*,48000000
+L1.11.TGL,a=kendaraan angkut lama,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan angkut lama,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan angkut lama,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=mesin perah baru,2027-01,150000000
+L1.11.CAPEX,a=mesin perah baru,2027-02,250000000
+L1.11.BULAN_SIAP,a=mesin perah baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan angkut lama,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan angkut lama,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=lahan hijauan,*,PABRIK
+L1.12.MULAI_SEWA,l=lahan hijauan,*,2027-02
+L1.12.MASA_SEWA,l=lahan hijauan,*,24
+L1.12.DISKONTO,l=lahan hijauan,*,0.12
+L1.12.BAYAR_SEWA,l=lahan hijauan,2027-02,12000000
+L1.12.BAYAR_SEWA,l=lahan hijauan,2027-03,12000000
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,2000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,20000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,20000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,20000000
+L1.12.PLAFON,f=rekening koran,*,3000000000
+L1.12.KAS_MIN,,*,300000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_KENA_PPN,c=pedagang ternak dan jagal,*,1
+L1.13.PORSI_KENA_PPN,c=rumah potong dan pengolah daging,*,1
+L1.13.PORSI_KENA_PPN,c=pengolah susu dan koperasi,*,0.6
+L1.13.PORSI_KENA_PPN,c=ritel dan horeka,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.8
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.13.PPH25,,2027-01,5000000
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,10000000
+L1.13.KOREKSI,,2027-02,2000000
+L1.13.PPH25,,2027-02,5000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,2000000
+L1.13.PPH25,,2027-03,5000000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,9000000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.13.SETOR_MODAL,,2027-02,500000000
+L1.13.DIVIDEN,,2027-03,100000000

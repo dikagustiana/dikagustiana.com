@@ -1,0 +1,82 @@
+uji.sh | total_errors: 0 total_errors: 0 | mesin: cocok 7800 dari 7800;mesin: cocok 1968 dari 1968; | kunci: cocok 87 dari 87;
+uji_borong_workbook.sh | total_errors: 0 total_errors: 0 total_errors: 0 total_errors: 0 | mesin: cocok 1971 dari 1971;mesin: cocok 2094 dari 2094;mesin: cocok 1971 dari 1971;mesin: cocok 2094 dari 2094; | 
+uji_ops27.sh | total_errors: 0 | mesin: cocok 3336 dari 3336; | 
+uji_ops28.sh | total_errors: 0 | mesin: cocok 3453 dari 3453; | 
+uji_ops29.sh | total_errors: 0 | mesin: cocok 3312 dari 3312; | 
+uji_ops30.sh | total_errors: 0 | mesin: cocok 3312 dari 3312; | 
+uji_ops31.sh | total_errors: 0 | mesin: cocok 2307 dari 2307; | kunci: cocok 111 dari 111;
+uji_ops32.sh | total_errors: 0 | mesin: cocok 3330 dari 3330; | 
+uji_ops33.sh | total_errors: 0 | mesin: cocok 3537 dari 3537; | 
+uji_ops34.sh | total_errors: 0 | mesin: cocok 2688 dari 2688; | 
+uji_ops35.sh | total_errors: 0 | mesin: cocok 3228 dari 3228; | 
+uji_ops36.sh | total_errors: 0 | mesin: cocok 3339 dari 3339; | 
+uji_ops37.sh | total_errors: 0 | mesin: cocok 3294 dari 3294; | 
+uji_ops38.sh | total_errors: 0 | mesin: cocok 2742 dari 2742; | 
+uji_ops39.sh | total_errors: 0 | mesin: cocok 2733 dari 2733; | 
+uji_ops40.sh | total_errors: 0 | mesin: cocok 2187 dari 2187; | kunci: cocok 114 dari 114;
+uji_ops41.sh | total_errors: 0 | mesin: cocok 2853 dari 2853; | kunci: cocok 111 dari 111;
+uji_ops42.sh | total_errors: 0 | mesin: cocok 3039 dari 3039; | 
+uji_ops43.sh | total_errors: 0 | mesin: cocok 1962 dari 1962; | 
+uji_ops44.sh | total_errors: 0 | mesin: cocok 3114 dari 3114; | 
+uji_ops46.sh | total_errors: 0 | mesin: cocok 4002 dari 4002; | kunci: cocok 111 dari 111;
+uji_ops48.sh | total_errors: 0 | mesin: cocok 1980 dari 1980; | 
+uji_ops49.sh | total_errors: 0 | mesin: cocok 4350 dari 4350; | 
+uji_ops50.sh | total_errors: 0 | mesin: cocok 3468 dari 3468; | 
+uji_ops51.sh | total_errors: 0 | mesin: cocok 1776 dari 1776; | 
+uji_ops52.sh | total_errors: 0 | mesin: cocok 3483 dari 3483; | 
+uji_ops53.sh | total_errors: 0 | mesin: cocok 3252 dari 3252; | 
+uji_ops54.sh | total_errors: 0 | mesin: cocok 2391 dari 2391; | kunci: cocok 111 dari 111;
+uji_ops55.sh | total_errors: 0 | mesin: cocok 1956 dari 1956; | 
+uji_ops56.sh | total_errors: 0 | mesin: cocok 2145 dari 2145; | 
+uji_ops58.sh | total_errors: 0 | mesin: cocok 2061 dari 2061; | 
+uji_ops62.sh | total_errors: 0 | mesin: cocok 2757 dari 2757; | 
+uji_ops63.sh | total_errors: 0 | mesin: cocok 3120 dari 3120; | 
+uji_ops64.sh | total_errors: 0 | mesin: cocok 1713 dari 1713; | kunci: cocok 117 dari 117;
+uji_ops67.sh | total_errors: 0 | mesin: cocok 2832 dari 2832; | kunci: cocok 111 dari 111;
+uji_ops68.sh | total_errors: 0 | mesin: cocok 3057 dari 3057; | 
+uji_ops69.sh | total_errors: 0 | mesin: cocok 2523 dari 2523; | 
+uji_ops70.sh | total_errors: 0 | mesin: cocok 3630 dari 3630; | 
+uji_ops73.sh | total_errors: 0 | mesin: cocok 2451 dari 2451; | 
+uji_ops74.sh | total_errors: 0 | mesin: cocok 3183 dari 3183; | 
+uji_ops75.sh | total_errors: 0 | mesin: cocok 2175 dari 2175; | 
+uji_ops76.sh | total_errors: 0 | mesin: cocok 3315 dari 3315; | 
+uji_ops78.sh | total_errors: 0 | mesin: cocok 4191 dari 4191; | 
+uji_ops79.sh | total_errors: 0 | mesin: cocok 2871 dari 2871; | 
+uji_prd01.sh | total_errors: 0 | mesin: cocok 2091 dari 2091; | kunci: cocok 87 dari 87;
+uji_prd02.sh | total_errors: 0 | mesin: cocok 2946 dari 2946; | 
+uji_prd04.sh | total_errors: 0 | mesin: cocok 3915 dari 3915; | 
+uji_prd05.sh | total_errors: 0 | mesin: cocok 2511 dari 2511; | 
+uji_prd06.sh | total_errors: 0 | mesin: cocok 3492 dari 3492; | 
+uji_prd07.sh | total_errors: 0 | mesin: cocok 3147 dari 3147; | kunci: cocok 107 dari 111;
+uji_prd08.sh | total_errors: 0 | mesin: cocok 4338 dari 4338; | 
+uji_prd09.sh | total_errors: 0 | mesin: cocok 3249 dari 3249; | 
+uji_prd10.sh | total_errors: 0 | mesin: cocok 4551 dari 4551; | 
+uji_prd11.sh | total_errors: 0 | mesin: cocok 2355 dari 2355; | 
+uji_prd12.sh | total_errors: 0 | mesin: cocok 2808 dari 2808; | 
+uji_prd13.sh | total_errors: 0 | mesin: cocok 2988 dari 2988; | 
+uji_prd14.sh | total_errors: 0 | mesin: cocok 3096 dari 3096; | 
+uji_prd15.sh | total_errors: 0 | mesin: cocok 4227 dari 4227; | 
+uji_prd16.sh | total_errors: 0 | mesin: cocok 2325 dari 2325; | 
+uji_prd17.sh | total_errors: 0 | mesin: cocok 2805 dari 2805; | 
+uji_prd18.sh | total_errors: 0 | mesin: cocok 3501 dari 3501; | 
+uji_prd19.sh | total_errors: 0 | mesin: cocok 2109 dari 2109; | 
+uji_prd20.sh | total_errors: 0 | mesin: cocok 3336 dari 3336; | 
+uji_prd21.sh | total_errors: 0 | mesin: cocok 3132 dari 3132; | 
+uji_prd22.sh | total_errors: 0 | mesin: cocok 2862 dari 2862; | 
+uji_prd23.sh | total_errors: 0 | mesin: cocok 3198 dari 3198; | 
+uji_prd24.sh | total_errors: 0 | mesin: cocok 3246 dari 3246; | 
+uji_prd25.sh | total_errors: 0 | mesin: cocok 3099 dari 3099; | 
+uji_prd26.sh | total_errors: 0 | mesin: cocok 2937 dari 2937; | 
+uji_prd45.sh | total_errors: 0 | mesin: cocok 1992 dari 1992; | 
+uji_prd47.sh | total_errors: 0 | mesin: cocok 3738 dari 3738; | 
+uji_prd57.sh | total_errors: 0 | mesin: cocok 2091 dari 2091; | 
+uji_prd59.sh | total_errors: 0 | mesin: cocok 2955 dari 2955; | 
+uji_prd60.sh | total_errors: 0 | mesin: cocok 2676 dari 2676; | 
+uji_prd61.sh | total_errors: 0 | mesin: cocok 1950 dari 1950; | 
+uji_prd65.sh | total_errors: 0 | mesin: cocok 2865 dari 2865; | 
+uji_prd66.sh | total_errors: 0 | mesin: cocok 2640 dari 2640; | 
+uji_prd71.sh | total_errors: 0 | mesin: cocok 2349 dari 2349; | 
+uji_prd72.sh | total_errors: 0 | mesin: cocok 3783 dari 3783; | 
+uji_prd77.sh | total_errors: 0 | mesin: cocok 2196 dari 2196; | 
+uji_prd80.sh | total_errors: 0 | mesin: cocok 2967 dari 2967; | 
+uji_rute_workbook.sh | total_errors: 0 total_errors: 0 total_errors: 0 total_errors: 0 | mesin: cocok 1974 dari 1974;mesin: cocok 2091 dari 2091;mesin: cocok 1974 dari 1974;mesin: cocok 2091 dari 2091; | 

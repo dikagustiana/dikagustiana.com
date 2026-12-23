@@ -1,0 +1,526 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.9.HC_DASAR,k=LANGSUNG,*,142
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,14
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3600000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,10
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,8
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,12000000
+L1.9.IMBALAN_KERJA,,2027-02,12000000
+L1.9.IMBALAN_KERJA,,2027-03,12000000
+L1.9.BAYAR_PESANGON,,2027-02,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,15000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,25000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,3000000
+L1.8.PROMOSI_DASAR,,*,20000000
+L1.14.DPO_BAHAN,,*,7
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini pembekuan dan cold storage,*,PABRIK
+L1.11.UMUR,a=lini pembekuan dan cold storage,*,120
+L1.11.TGL,a=lini pembekuan dan cold storage,*,2022-01
+L1.11.HARGA_AWAL,a=lini pembekuan dan cold storage,*,9000000000
+L1.11.AKUM_AWAL,a=lini pembekuan dan cold storage,*,3600000000
+L1.11.TUJUAN,a=kincir dan pompa tambak baru,*,PABRIK
+L1.11.UMUR,a=kincir dan pompa tambak baru,*,60
+L1.11.NILAI_SISA,a=kincir dan pompa tambak baru,*,20000000
+L1.11.TUJUAN,a=truk berpendingin,*,JUAL
+L1.11.UMUR,a=truk berpendingin,*,96
+L1.11.NILAI_SISA,a=truk berpendingin,*,90000000
+L1.11.TGL,a=truk berpendingin,*,2023-01
+L1.11.HARGA_AWAL,a=truk berpendingin,*,900000000
+L1.11.AKUM_AWAL,a=truk berpendingin,*,360000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,120000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,60000000
+L1.11.BULAN_SIAP,a=kincir dan pompa tambak baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk berpendingin,*,2027-03
+L1.11.HASIL_JUAL,a=truk berpendingin,2027-03,480000000
+L1.12.TUJUAN_SEWA,l=cold storage sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=cold storage sewaan,*,2027-02
+L1.12.MASA_SEWA,l=cold storage sewaan,*,24
+L1.12.DISKONTO,l=cold storage sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=cold storage sewaan,2027-02,60000000
+L1.12.BAYAR_SEWA,l=cold storage sewaan,2027-03,60000000
+L1.12.PREPAID_BAYAR,,2027-01,60000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.13
+L1.12.ANGSURAN,f=kredit investasi,2027-01,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,100000000
+L1.12.PLAFON,f=rekening koran,*,6000000000
+L1.12.KAS_MIN,,*,2500000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.15
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,60000000
+L1.15.PDPT_BUNGA,,2027-01,1500000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,60000000
+L1.15.PDPT_BUNGA,,2027-02,1500000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,60000000
+L1.15.PDPT_BUNGA,,2027-03,1500000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,1000000000
+L1.11.CAPEX,a=kincir dan pompa tambak baru,2027-01,300000000
+L1.11.CAPEX,a=kincir dan pompa tambak baru,2027-02,200000000
+L1.11.TUJUAN,a=kolam dan saluran tambak,*,PABRIK
+L1.11.UMUR,a=kolam dan saluran tambak,*,180
+L1.11.TGL,a=kolam dan saluran tambak,*,2021-07
+L1.11.HARGA_AWAL,a=kolam dan saluran tambak,*,6000000000
+L1.11.AKUM_AWAL,a=kolam dan saluran tambak,*,1800000000
+L1.8.KIRIM_UNIT,c=pembeli ekspor,*,1800
+L1.8.KOMISI_PCT,c=pembeli ekspor,*,0.01
+L1.14.CKPN_PCT,c=pembeli ekspor,*,0.005
+L1.14.DSO,c=pembeli ekspor,*,45
+L1.13.PORSI_KENA_PPN,c=pembeli ekspor,*,0
+L1.8.KIRIM_UNIT,c=distributor dalam negeri,*,900
+L1.8.LISTING,c=distributor dalam negeri,2027-01,15000000
+L1.8.LISTING,c=distributor dalam negeri,2027-02,15000000
+L1.8.LISTING,c=distributor dalam negeri,2027-03,15000000
+L1.14.CKPN_PCT,c=distributor dalam negeri,*,0.01
+L1.14.DSO,c=distributor dalam negeri,*,21
+L1.13.PORSI_KENA_PPN,c=distributor dalam negeri,*,1
+L1.8.KIRIM_UNIT,c=pasar segar dan pengepul,*,250
+L1.14.CKPN_PCT,c=pasar segar dan pengepul,*,0.005
+L1.14.DSO,c=pasar segar dan pengepul,*,3
+L1.13.PORSI_KENA_PPN,c=pasar segar dan pengepul,*,0
+L3.PRD08.LUAS_KOLAM,h=kohort kolam udang intensif,2027-01,0
+L3.PRD08.LUAS_KOLAM,h=kohort kolam udang intensif,2027-02,30000
+L3.PRD08.LUAS_KOLAM,h=kohort kolam udang intensif,2027-03,0
+L3.PRD08.KEPADATAN,h=kohort kolam udang intensif,*,120
+L3.PRD08.KOLAM_KOHORT,h=kohort kolam udang intensif,*,kolam udang intensif
+L3.PRD08.PERSIAPAN_M2,h=kohort kolam udang intensif|m=kapur dan probiotik persiapan,*,0.25
+L3.PRD08.ABW_BENUR_G,h=kohort kolam udang intensif,*,0.008
+L3.PRD08.UMUR_PL,h=kohort kolam udang intensif,*,12
+L3.PRD08.HARGA_BENUR,h=kohort kolam udang intensif,*,55
+L3.PRD08.BENUR_DITOLAK_PCT,h=kohort kolam udang intensif,*,0.03
+L3.PRD08.PORSI_KAPITAL_KOLAM,h=kohort kolam udang intensif,*,1
+L3.PRD08.FCR_RENCANA,h=kohort kolam udang intensif,2027-01,1.45
+L3.PRD08.FCR_RENCANA,h=kohort kolam udang intensif,2027-02,1
+L3.PRD08.FCR_RENCANA,h=kohort kolam udang intensif,2027-03,1.1
+L3.PRD08.ADG_G,h=kohort kolam udang intensif,2027-01,0.22
+L3.PRD08.ADG_G,h=kohort kolam udang intensif,2027-02,0.07
+L3.PRD08.ADG_G,h=kohort kolam udang intensif,2027-03,0.16
+L3.PRD08.OBAT_EKOR_HARI,h=kohort kolam udang intensif,*,0.0000015
+L3.PRD08.JAM_ORANG_KOLAM,h=kohort kolam udang intensif,*,0.0000105
+L3.PRD08.MORT_BULANAN,h=kohort kolam udang intensif,2027-01,0.035
+L3.PRD08.MORT_BULANAN,h=kohort kolam udang intensif,2027-02,0.06
+L3.PRD08.MORT_BULANAN,h=kohort kolam udang intensif,2027-03,0.04
+L3.PRD08.CULL_PANEN_DINI,h=kohort kolam udang intensif,2027-01,0.005
+L3.PRD08.CULL_PANEN_DINI,h=kohort kolam udang intensif,2027-02,0
+L3.PRD08.CULL_PANEN_DINI,h=kohort kolam udang intensif,2027-03,0.005
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam udang intensif,2027-01,1
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam udang intensif,2027-02,0
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam udang intensif,2027-03,0
+L3.PRD08.BAURAN_PANEN_PRODUK,h=kohort kolam udang intensif|p=udang panen segar,*,1
+L2.E4.PORSI_BULAN,h=kohort kolam udang intensif,*,0.5
+L2.E4.PORSI_AFKIR_JUAL,h=kohort kolam udang intensif,*,0.8
+L2.E4.HARGA_AFKIR,h=kohort kolam udang intensif,*,38000
+L3.PRD08.LUAS_KOLAM,h=kohort kolam udang tradisional,2027-01,150000
+L3.PRD08.LUAS_KOLAM,h=kohort kolam udang tradisional,2027-02,0
+L3.PRD08.LUAS_KOLAM,h=kohort kolam udang tradisional,2027-03,0
+L3.PRD08.KEPADATAN,h=kohort kolam udang tradisional,*,12
+L3.PRD08.KOLAM_KOHORT,h=kohort kolam udang tradisional,*,kolam udang tradisional
+L3.PRD08.PERSIAPAN_M2,h=kohort kolam udang tradisional|m=kapur dan probiotik persiapan,*,0.1
+L3.PRD08.ABW_BENUR_G,h=kohort kolam udang tradisional,*,0.01
+L3.PRD08.UMUR_PL,h=kohort kolam udang tradisional,*,12
+L3.PRD08.HARGA_BENUR,h=kohort kolam udang tradisional,*,40
+L3.PRD08.BENUR_DITOLAK_PCT,h=kohort kolam udang tradisional,*,0.05
+L3.PRD08.PORSI_KAPITAL_KOLAM,h=kohort kolam udang tradisional,*,1
+L3.PRD08.FCR_RENCANA,h=kohort kolam udang tradisional,2027-01,0.7
+L3.PRD08.FCR_RENCANA,h=kohort kolam udang tradisional,2027-02,0.8
+L3.PRD08.FCR_RENCANA,h=kohort kolam udang tradisional,2027-03,0.9
+L3.PRD08.ADG_G,h=kohort kolam udang tradisional,*,0.12
+L3.PRD08.OBAT_EKOR_HARI,h=kohort kolam udang tradisional,*,0.0000005
+L3.PRD08.JAM_ORANG_KOLAM,h=kohort kolam udang tradisional,*,0.000018
+L3.PRD08.MORT_BULANAN,h=kohort kolam udang tradisional,2027-01,0.15
+L3.PRD08.MORT_BULANAN,h=kohort kolam udang tradisional,2027-02,0.06
+L3.PRD08.MORT_BULANAN,h=kohort kolam udang tradisional,2027-03,0.05
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam udang tradisional,2027-01,0
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam udang tradisional,2027-02,0
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam udang tradisional,2027-03,0.15
+L3.PRD08.BAURAN_PANEN_PRODUK,h=kohort kolam udang tradisional|p=udang panen segar,*,1
+L2.E4.PORSI_BULAN,h=kohort kolam udang tradisional,*,0.5
+L3.PRD08.LUAS_KOLAM,h=kohort kolam ikan,2027-01,0
+L3.PRD08.LUAS_KOLAM,h=kohort kolam ikan,2027-02,0
+L3.PRD08.LUAS_KOLAM,h=kohort kolam ikan,2027-03,20000
+L3.PRD08.KEPADATAN,h=kohort kolam ikan,*,5
+L3.PRD08.KOLAM_KOHORT,h=kohort kolam ikan,*,kolam ikan
+L3.PRD08.PERSIAPAN_M2,h=kohort kolam ikan|m=kapur dan probiotik persiapan,*,0.15
+L3.PRD08.ABW_BENUR_G,h=kohort kolam ikan,*,10
+L3.PRD08.UMUR_PL,h=kohort kolam ikan,*,30
+L3.PRD08.HARGA_BENUR,h=kohort kolam ikan,*,450
+L3.PRD08.BENUR_DITOLAK_PCT,h=kohort kolam ikan,*,0.02
+L3.PRD08.PORSI_KAPITAL_KOLAM,h=kohort kolam ikan,*,1
+L3.PRD08.FCR_RENCANA,h=kohort kolam ikan,2027-01,1.5
+L3.PRD08.FCR_RENCANA,h=kohort kolam ikan,2027-02,1.5
+L3.PRD08.FCR_RENCANA,h=kohort kolam ikan,2027-03,1.2
+L3.PRD08.ADG_G,h=kohort kolam ikan,2027-01,2
+L3.PRD08.ADG_G,h=kohort kolam ikan,2027-02,2.5
+L3.PRD08.ADG_G,h=kohort kolam ikan,2027-03,2.5
+L3.PRD08.OBAT_EKOR_HARI,h=kohort kolam ikan,*,0.00002
+L3.PRD08.JAM_ORANG_KOLAM,h=kohort kolam ikan,*,0.00035
+L3.PRD08.MORT_BULANAN,h=kohort kolam ikan,2027-01,0.02
+L3.PRD08.MORT_BULANAN,h=kohort kolam ikan,2027-02,0.03
+L3.PRD08.MORT_BULANAN,h=kohort kolam ikan,2027-03,0.05
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam ikan,2027-01,0.4
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam ikan,2027-02,1
+L3.PRD08.PORSI_PANEN_KOLAM,h=kohort kolam ikan,2027-03,0
+L3.PRD08.BAURAN_PANEN_PRODUK,h=kohort kolam ikan|p=ikan panen segar,*,1
+L2.E4.PORSI_BULAN,h=kohort kolam ikan,*,0.5
+L3.PRD08.KOSONG_KOLAM,s=kolam udang intensif,2027-01,12
+L3.PRD08.KOSONG_KOLAM,s=kolam udang intensif,2027-02,10
+L3.PRD08.KOSONG_KOLAM,s=kolam udang intensif,2027-03,0
+L3.PRD08.JML_KOLAM,s=kolam udang intensif,*,6
+L3.PRD08.KAP_EKOR_KOLAM,s=kolam udang intensif,*,650000
+L3.PRD08.ORANG_PER_KOLAM,s=kolam udang intensif,*,1.5
+L2.E4.JAM_ORANG_HARI,s=kolam udang intensif,*,7
+L3.PRD08.KOSONG_KOLAM,s=kolam udang tradisional,2027-01,8
+L3.PRD08.KOSONG_KOLAM,s=kolam udang tradisional,2027-02,0
+L3.PRD08.KOSONG_KOLAM,s=kolam udang tradisional,2027-03,0
+L3.PRD08.JML_KOLAM,s=kolam udang tradisional,*,10
+L3.PRD08.KAP_EKOR_KOLAM,s=kolam udang tradisional,*,200000
+L3.PRD08.ORANG_PER_KOLAM,s=kolam udang tradisional,*,0.5
+L2.E4.JAM_ORANG_HARI,s=kolam udang tradisional,*,7
+L3.PRD08.KOSONG_KOLAM,s=kolam ikan,2027-01,0
+L3.PRD08.KOSONG_KOLAM,s=kolam ikan,2027-02,8
+L3.PRD08.KOSONG_KOLAM,s=kolam ikan,2027-03,10
+L3.PRD08.JML_KOLAM,s=kolam ikan,*,4
+L3.PRD08.KAP_EKOR_KOLAM,s=kolam ikan,*,30000
+L3.PRD08.ORANG_PER_KOLAM,s=kolam ikan,*,0.5
+L2.E4.JAM_ORANG_HARI,s=kolam ikan,*,7
+L2.E4.HC_HARIAN,,*,4
+L3.PRD08.UNIT_AERATOR,,*,48
+L3.PRD08.DAYA_AERATOR,,*,0.75
+L3.PRD08.JAM_AERATOR,,*,620
+L3.PRD08.TARIF_LISTRIK_TAMBAK,,*,1450
+L3.PRD08.HARGA_PAKAN,,2027-01,15000
+L3.PRD08.HARGA_PAKAN,,2027-02,15000
+L3.PRD08.HARGA_PAKAN,,2027-03,15500
+L3.PRD08.HARGA_OBAT,,*,60000
+L3.PRD08.HARGA_KAPUR,,*,2500
+L3.PRD08.DIO_BAHAN_TAMBAK,m=pakan pelet,*,10
+L3.PRD08.DIO_BAHAN_TAMBAK,m=kapur dan probiotik persiapan,*,15
+L3.PRD08.DIO_BAHAN_TAMBAK,m=obat dan kimia tambak,*,20
+L2.E4.SELISIH_PAKAI,m=pakan pelet,*,0.03
+L2.E4.TANDA_PAKAN,m=pakan pelet,*,1
+L3.PRD08.HARGA_PASAR_SEGAR,p=udang panen segar,2027-01,74000
+L3.PRD08.HARGA_PASAR_SEGAR,p=udang panen segar,2027-02,74000
+L3.PRD08.HARGA_PASAR_SEGAR,p=udang panen segar,2027-03,70000
+L3.PRD08.DIO_HASIL_SEGAR,p=udang panen segar,*,1
+L3.PRD08.SUSUT_HASIL_SEGAR,p=udang panen segar,*,0.02
+L2.E4.SUSUT_PROSES,p=udang panen segar,*,0.01
+L3.PRD08.HARGA_PASAR_SEGAR,p=ikan panen segar,*,26000
+L3.PRD08.DIO_HASIL_SEGAR,p=ikan panen segar,*,1
+L3.PRD08.SUSUT_HASIL_SEGAR,p=ikan panen segar,*,0.02
+L2.E4.DISKON_PCT,p=udang panen segar|c=pasar segar dan pengepul,*,0.01
+L2.E4.DISKON_PCT,p=ikan panen segar|c=pasar segar dan pengepul,*,0.01
+L2.E4.KAP_NORMAL,,*,0.65
+L3.PRD08.PORSI_BERSAMA_E4,,*,0.25
+L2.E4.POOL_PEML_KDG_DASAR,,*,15000000
+L2.E4.POOL_SANITASI_DASAR,,*,8000000
+L2.E4.POOL_RT_FARM_DASAR,,*,6000000
+L2.E4.POOL_LAB_KESEHATAN_DASAR,,*,5000000
+L2.E4.POOL_ASURANSI_TERNAK_DASAR,,*,3000000
+L2.E4.POOL_LISTRIK_TARIF,,*,0.06
+L2.E4.POOL_SANITASI_TARIF,,*,0.03
+L2.E4.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E4.POOL_VAR_PCT,g=listrik dan aerasi,*,0.6
+L2.E4.POOL_VAR_PCT,g=sanitasi dan biosekuriti,*,0.4
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran besar|c=pembeli ekspor,2027-01,28000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran besar|c=pembeli ekspor,2027-02,24000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran besar|c=pembeli ekspor,2027-03,33000
+L3.PRD08.HARGA_JUAL_BEKU,p=udang beku headless ukuran besar|c=pembeli ekspor,*,168000
+L3.PRD08.POTONGAN_MUTU,p=udang beku headless ukuran besar|c=pembeli ekspor,*,0.015
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran besar|c=distributor dalam negeri,2027-01,4000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran besar|c=distributor dalam negeri,2027-02,3500
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran besar|c=distributor dalam negeri,2027-03,5000
+L3.PRD08.HARGA_JUAL_BEKU,p=udang beku headless ukuran besar|c=distributor dalam negeri,*,155000
+L3.PRD08.POTONGAN_MUTU,p=udang beku headless ukuran besar|c=distributor dalam negeri,*,0.03
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran kecil|c=pembeli ekspor,2027-01,14000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran kecil|c=pembeli ekspor,2027-02,12000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran kecil|c=pembeli ekspor,2027-03,16500
+L3.PRD08.HARGA_JUAL_BEKU,p=udang beku headless ukuran kecil|c=pembeli ekspor,*,146000
+L3.PRD08.POTONGAN_MUTU,p=udang beku headless ukuran kecil|c=pembeli ekspor,*,0.015
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran kecil|c=distributor dalam negeri,2027-01,6000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran kecil|c=distributor dalam negeri,2027-02,5000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku headless ukuran kecil|c=distributor dalam negeri,2027-03,7000
+L3.PRD08.HARGA_JUAL_BEKU,p=udang beku headless ukuran kecil|c=distributor dalam negeri,*,138000
+L3.PRD08.POTONGAN_MUTU,p=udang beku headless ukuran kecil|c=distributor dalam negeri,*,0.03
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku kupas|c=pembeli ekspor,2027-01,9000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku kupas|c=pembeli ekspor,2027-02,8000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku kupas|c=pembeli ekspor,2027-03,11500
+L3.PRD08.HARGA_JUAL_BEKU,p=udang beku kupas|c=pembeli ekspor,*,190000
+L3.PRD08.POTONGAN_MUTU,p=udang beku kupas|c=pembeli ekspor,*,0.015
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku kupas|c=distributor dalam negeri,2027-01,2000
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku kupas|c=distributor dalam negeri,2027-02,1800
+L3.PRD08.VOL_JUAL_BEKU,p=udang beku kupas|c=distributor dalam negeri,2027-03,2500
+L3.PRD08.HARGA_JUAL_BEKU,p=udang beku kupas|c=distributor dalam negeri,*,178000
+L3.PRD08.POTONGAN_MUTU,p=udang beku kupas|c=distributor dalam negeri,*,0.03
+L3.PRD08.VOL_JUAL_BEKU,p=fillet ikan beku|c=pembeli ekspor,2027-01,4000
+L3.PRD08.VOL_JUAL_BEKU,p=fillet ikan beku|c=pembeli ekspor,2027-02,4500
+L3.PRD08.VOL_JUAL_BEKU,p=fillet ikan beku|c=pembeli ekspor,2027-03,4500
+L3.PRD08.HARGA_JUAL_BEKU,p=fillet ikan beku|c=pembeli ekspor,*,82000
+L3.PRD08.POTONGAN_MUTU,p=fillet ikan beku|c=pembeli ekspor,*,0.015
+L3.PRD08.VOL_JUAL_BEKU,p=fillet ikan beku|c=distributor dalam negeri,2027-01,3000
+L3.PRD08.VOL_JUAL_BEKU,p=fillet ikan beku|c=distributor dalam negeri,2027-02,3500
+L3.PRD08.VOL_JUAL_BEKU,p=fillet ikan beku|c=distributor dalam negeri,2027-03,3000
+L3.PRD08.HARGA_JUAL_BEKU,p=fillet ikan beku|c=distributor dalam negeri,*,76000
+L3.PRD08.POTONGAN_MUTU,p=fillet ikan beku|c=distributor dalam negeri,*,0.03
+L2.E3.KLAIM_PCT,p=udang beku headless ukuran besar|c=pembeli ekspor,*,0.005
+L2.E3.KLAIM_PCT,p=udang beku headless ukuran kecil|c=pembeli ekspor,*,0.005
+L2.E3.RETUR_PCT,p=udang beku headless ukuran besar|c=distributor dalam negeri,*,0.005
+L2.E3.RETUR_PCT,p=udang beku headless ukuran kecil|c=distributor dalam negeri,*,0.005
+L2.E3.RETUR_PCT,p=udang beku kupas|c=distributor dalam negeri,*,0.005
+L2.E3.RETUR_PCT,p=fillet ikan beku|c=distributor dalam negeri,*,0.005
+L3.PRD08.REND_TAHAP,p=udang beku headless ukuran besar|s=cuci dan potong kepala atau kupas,*,0.65
+L3.PRD08.REND_TAHAP,p=udang beku headless ukuran besar|s=sortir ukuran,*,0.995
+L3.PRD08.REND_TAHAP,p=udang beku headless ukuran besar|s=pembekuan,*,0.985
+L3.PRD08.REND_TAHAP,p=udang beku headless ukuran besar|s=glazing dan kemas,*,0.998
+L3.PRD08.JAM_ORANG_KG,p=udang beku headless ukuran besar|s=cuci dan potong kepala atau kupas,*,0.09
+L3.PRD08.JAM_ORANG_KG,p=udang beku headless ukuran besar|s=sortir ukuran,*,0.01
+L3.PRD08.JAM_ORANG_KG,p=udang beku headless ukuran besar|s=pembekuan,*,0.004
+L3.PRD08.JAM_ORANG_KG,p=udang beku headless ukuran besar|s=glazing dan kemas,*,0.012
+L3.PRD08.JAM_MESIN_KG,p=udang beku headless ukuran besar|s=sortir ukuran,*,0.0004
+L3.PRD08.JAM_MESIN_KG,p=udang beku headless ukuran besar|s=pembekuan,*,0.0042
+L3.PRD08.JAM_MESIN_KG,p=udang beku headless ukuran besar|s=glazing dan kemas,*,0.0012
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran besar|s=cuci dan potong kepala atau kupas|j=listrik jaringan,*,0.02
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran besar|s=sortir ukuran|j=listrik jaringan,*,0.01
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran besar|s=pembekuan|j=listrik jaringan,*,0.45
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran besar|s=pembekuan|j=bahan bakar genset,*,0.04
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran besar|s=glazing dan kemas|j=listrik jaringan,*,0.03
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran besar|m=udang segar tambak sendiri,2027-01,0.55
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran besar|m=udang segar tambak sendiri,2027-02,0.015
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran besar|m=udang segar tambak sendiri,2027-03,0.012
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran besar|m=udang segar pemasok,2027-01,0.45
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran besar|m=udang segar pemasok,2027-02,0.985
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran besar|m=udang segar pemasok,2027-03,0.988
+L3.PRD08.HARI_BDP,p=udang beku headless ukuran besar,*,1
+L3.PRD08.DIO_JADI_L3,p=udang beku headless ukuran besar,*,20
+L3.PRD08.SUSUT_COLD,p=udang beku headless ukuran besar,*,0.002
+L3.PRD08.GLAZING_PCT,p=udang beku headless ukuran besar,*,0.1
+L3.PRD08.KARTON_PER_KG,p=udang beku headless ukuran besar,*,0.1
+L2.E3.LUAS_PRODUK,p=udang beku headless ukuran besar,*,400
+L3.PRD08.REND_TAHAP,p=udang beku headless ukuran kecil|s=cuci dan potong kepala atau kupas,*,0.63
+L3.PRD08.REND_TAHAP,p=udang beku headless ukuran kecil|s=sortir ukuran,*,0.995
+L3.PRD08.REND_TAHAP,p=udang beku headless ukuran kecil|s=pembekuan,*,0.985
+L3.PRD08.REND_TAHAP,p=udang beku headless ukuran kecil|s=glazing dan kemas,*,0.998
+L3.PRD08.JAM_ORANG_KG,p=udang beku headless ukuran kecil|s=cuci dan potong kepala atau kupas,*,0.11
+L3.PRD08.JAM_ORANG_KG,p=udang beku headless ukuran kecil|s=sortir ukuran,*,0.012
+L3.PRD08.JAM_ORANG_KG,p=udang beku headless ukuran kecil|s=pembekuan,*,0.004
+L3.PRD08.JAM_ORANG_KG,p=udang beku headless ukuran kecil|s=glazing dan kemas,*,0.012
+L3.PRD08.JAM_MESIN_KG,p=udang beku headless ukuran kecil|s=sortir ukuran,*,0.0004
+L3.PRD08.JAM_MESIN_KG,p=udang beku headless ukuran kecil|s=pembekuan,*,0.0042
+L3.PRD08.JAM_MESIN_KG,p=udang beku headless ukuran kecil|s=glazing dan kemas,*,0.0012
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran kecil|s=cuci dan potong kepala atau kupas|j=listrik jaringan,*,0.02
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran kecil|s=sortir ukuran|j=listrik jaringan,*,0.01
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran kecil|s=pembekuan|j=listrik jaringan,*,0.45
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran kecil|s=pembekuan|j=bahan bakar genset,*,0.04
+L3.PRD08.ENERGI_KG,p=udang beku headless ukuran kecil|s=glazing dan kemas|j=listrik jaringan,*,0.03
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran kecil|m=udang segar tambak sendiri,2027-01,0.55
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran kecil|m=udang segar tambak sendiri,2027-02,0.015
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran kecil|m=udang segar tambak sendiri,2027-03,0.012
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran kecil|m=udang segar pemasok,2027-01,0.45
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran kecil|m=udang segar pemasok,2027-02,0.985
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku headless ukuran kecil|m=udang segar pemasok,2027-03,0.988
+L3.PRD08.HARI_BDP,p=udang beku headless ukuran kecil,*,1
+L3.PRD08.DIO_JADI_L3,p=udang beku headless ukuran kecil,*,20
+L3.PRD08.SUSUT_COLD,p=udang beku headless ukuran kecil,*,0.002
+L3.PRD08.GLAZING_PCT,p=udang beku headless ukuran kecil,*,0.12
+L3.PRD08.KARTON_PER_KG,p=udang beku headless ukuran kecil,*,0.1
+L2.E3.LUAS_PRODUK,p=udang beku headless ukuran kecil,*,300
+L3.PRD08.REND_TAHAP,p=udang beku kupas|s=cuci dan potong kepala atau kupas,*,0.55
+L3.PRD08.REND_TAHAP,p=udang beku kupas|s=sortir ukuran,*,0.995
+L3.PRD08.REND_TAHAP,p=udang beku kupas|s=pembekuan,*,0.985
+L3.PRD08.REND_TAHAP,p=udang beku kupas|s=glazing dan kemas,*,0.998
+L3.PRD08.JAM_ORANG_KG,p=udang beku kupas|s=cuci dan potong kepala atau kupas,*,0.16
+L3.PRD08.JAM_ORANG_KG,p=udang beku kupas|s=sortir ukuran,*,0.01
+L3.PRD08.JAM_ORANG_KG,p=udang beku kupas|s=pembekuan,*,0.004
+L3.PRD08.JAM_ORANG_KG,p=udang beku kupas|s=glazing dan kemas,*,0.012
+L3.PRD08.JAM_MESIN_KG,p=udang beku kupas|s=sortir ukuran,*,0.0004
+L3.PRD08.JAM_MESIN_KG,p=udang beku kupas|s=pembekuan,*,0.0042
+L3.PRD08.JAM_MESIN_KG,p=udang beku kupas|s=glazing dan kemas,*,0.0012
+L3.PRD08.ENERGI_KG,p=udang beku kupas|s=cuci dan potong kepala atau kupas|j=listrik jaringan,*,0.02
+L3.PRD08.ENERGI_KG,p=udang beku kupas|s=sortir ukuran|j=listrik jaringan,*,0.01
+L3.PRD08.ENERGI_KG,p=udang beku kupas|s=pembekuan|j=listrik jaringan,*,0.45
+L3.PRD08.ENERGI_KG,p=udang beku kupas|s=pembekuan|j=bahan bakar genset,*,0.04
+L3.PRD08.ENERGI_KG,p=udang beku kupas|s=glazing dan kemas|j=listrik jaringan,*,0.03
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku kupas|m=udang segar tambak sendiri,2027-01,0.55
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku kupas|m=udang segar tambak sendiri,2027-02,0.015
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku kupas|m=udang segar tambak sendiri,2027-03,0.012
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku kupas|m=udang segar pemasok,2027-01,0.45
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku kupas|m=udang segar pemasok,2027-02,0.985
+L3.PRD08.PORSI_BAHAN_MASUK,p=udang beku kupas|m=udang segar pemasok,2027-03,0.988
+L3.PRD08.HARI_BDP,p=udang beku kupas,*,1
+L3.PRD08.DIO_JADI_L3,p=udang beku kupas,*,20
+L3.PRD08.SUSUT_COLD,p=udang beku kupas,*,0.002
+L3.PRD08.GLAZING_PCT,p=udang beku kupas,*,0.15
+L3.PRD08.KARTON_PER_KG,p=udang beku kupas,*,0.1
+L2.E3.LUAS_PRODUK,p=udang beku kupas,*,300
+L3.PRD08.REND_TAHAP,p=fillet ikan beku|s=cuci dan potong kepala atau kupas,*,0.42
+L3.PRD08.REND_TAHAP,p=fillet ikan beku|s=sortir ukuran,*,0.995
+L3.PRD08.REND_TAHAP,p=fillet ikan beku|s=pembekuan,*,0.985
+L3.PRD08.REND_TAHAP,p=fillet ikan beku|s=glazing dan kemas,*,0.998
+L3.PRD08.JAM_ORANG_KG,p=fillet ikan beku|s=cuci dan potong kepala atau kupas,*,0.12
+L3.PRD08.JAM_ORANG_KG,p=fillet ikan beku|s=sortir ukuran,*,0.008
+L3.PRD08.JAM_ORANG_KG,p=fillet ikan beku|s=pembekuan,*,0.004
+L3.PRD08.JAM_ORANG_KG,p=fillet ikan beku|s=glazing dan kemas,*,0.012
+L3.PRD08.JAM_MESIN_KG,p=fillet ikan beku|s=sortir ukuran,*,0.0004
+L3.PRD08.JAM_MESIN_KG,p=fillet ikan beku|s=pembekuan,*,0.0042
+L3.PRD08.JAM_MESIN_KG,p=fillet ikan beku|s=glazing dan kemas,*,0.0012
+L3.PRD08.ENERGI_KG,p=fillet ikan beku|s=cuci dan potong kepala atau kupas|j=listrik jaringan,*,0.02
+L3.PRD08.ENERGI_KG,p=fillet ikan beku|s=sortir ukuran|j=listrik jaringan,*,0.01
+L3.PRD08.ENERGI_KG,p=fillet ikan beku|s=pembekuan|j=listrik jaringan,*,0.45
+L3.PRD08.ENERGI_KG,p=fillet ikan beku|s=pembekuan|j=bahan bakar genset,*,0.04
+L3.PRD08.ENERGI_KG,p=fillet ikan beku|s=glazing dan kemas|j=listrik jaringan,*,0.03
+L3.PRD08.PORSI_BAHAN_MASUK,p=fillet ikan beku|m=ikan segar tambak sendiri,2027-01,0.8
+L3.PRD08.PORSI_BAHAN_MASUK,p=fillet ikan beku|m=ikan segar tambak sendiri,2027-02,0.9
+L3.PRD08.PORSI_BAHAN_MASUK,p=fillet ikan beku|m=ikan segar tambak sendiri,2027-03,0.05
+L3.PRD08.PORSI_BAHAN_MASUK,p=fillet ikan beku|m=ikan segar pemasok,2027-01,0.2
+L3.PRD08.PORSI_BAHAN_MASUK,p=fillet ikan beku|m=ikan segar pemasok,2027-02,0.1
+L3.PRD08.PORSI_BAHAN_MASUK,p=fillet ikan beku|m=ikan segar pemasok,2027-03,0.95
+L3.PRD08.HARI_BDP,p=fillet ikan beku,*,1
+L3.PRD08.DIO_JADI_L3,p=fillet ikan beku,*,15
+L3.PRD08.SUSUT_COLD,p=fillet ikan beku,*,0.002
+L3.PRD08.GLAZING_PCT,p=fillet ikan beku,*,0.08
+L3.PRD08.KARTON_PER_KG,p=fillet ikan beku,*,0.1
+L2.E3.LUAS_PRODUK,p=fillet ikan beku,*,200
+L3.PRD08.KOEF_IKUTAN_TAHAP,p=udang beku headless ukuran besar|b=kepala dan kulit udang|s=cuci dan potong kepala atau kupas,*,0.33
+L3.PRD08.KOEF_IKUTAN_TAHAP,p=udang beku headless ukuran kecil|b=kepala dan kulit udang|s=cuci dan potong kepala atau kupas,*,0.35
+L3.PRD08.KOEF_IKUTAN_TAHAP,p=udang beku kupas|b=kepala dan kulit udang|s=cuci dan potong kepala atau kupas,*,0.43
+L3.PRD08.KOEF_IKUTAN_TAHAP,p=fillet ikan beku|b=tulang dan kepala ikan|s=cuci dan potong kepala atau kupas,*,0.55
+L3.PRD08.HARGA_IKUTAN_L3,b=kepala dan kulit udang,*,4500
+L3.PRD08.BIAYA_JUAL_IKUTAN,b=kepala dan kulit udang,*,0.1
+L3.PRD08.DIO_IKUTAN_L3,b=kepala dan kulit udang,*,3
+L3.PRD08.HARGA_IKUTAN_L3,b=tulang dan kepala ikan,*,2500
+L3.PRD08.BIAYA_JUAL_IKUTAN,b=tulang dan kepala ikan,*,0.1
+L3.PRD08.DIO_IKUTAN_L3,b=tulang dan kepala ikan,*,3
+L3.PRD08.LINI_TAHAP,s=cuci dan potong kepala atau kupas,*,1
+L3.PRD08.SHIFT_TAHAP,s=cuci dan potong kepala atau kupas,*,2
+L3.PRD08.JAM_SHIFT_TAHAP,s=cuci dan potong kepala atau kupas,*,7.5
+L3.PRD08.HENTI_TAHAP,s=cuci dan potong kepala atau kupas,*,0.03
+L3.PRD08.KAP_JAM_TAHAP,s=cuci dan potong kepala atau kupas,*,700
+L3.PRD08.ORANG_PER_LINI_TAHAP,s=cuci dan potong kepala atau kupas,*,48
+L3.PRD08.BASIS_UPAH_TAHAP,s=cuci dan potong kepala atau kupas,*,BORONG
+L3.PRD08.TARIF_BORONG_TAHAP,s=cuci dan potong kepala atau kupas,*,800
+L3.PRD08.LINI_TAHAP,s=sortir ukuran,*,1
+L3.PRD08.SHIFT_TAHAP,s=sortir ukuran,*,2
+L3.PRD08.JAM_SHIFT_TAHAP,s=sortir ukuran,*,7.5
+L3.PRD08.HENTI_TAHAP,s=sortir ukuran,*,0.04
+L3.PRD08.KAP_JAM_TAHAP,s=sortir ukuran,*,2500
+L3.PRD08.ORANG_PER_LINI_TAHAP,s=sortir ukuran,*,8
+L3.PRD08.BASIS_UPAH_TAHAP,s=sortir ukuran,*,JAM
+L3.PRD08.LINI_TAHAP,s=pembekuan,*,1
+L3.PRD08.SHIFT_TAHAP,s=pembekuan,*,2
+L3.PRD08.JAM_SHIFT_TAHAP,s=pembekuan,*,7.5
+L3.PRD08.HENTI_TAHAP,s=pembekuan,*,0.06
+L3.PRD08.KAP_JAM_TAHAP,s=pembekuan,*,240
+L3.PRD08.ORANG_PER_LINI_TAHAP,s=pembekuan,*,4
+L3.PRD08.BASIS_UPAH_TAHAP,s=pembekuan,*,BULANAN
+L3.PRD08.LINI_TAHAP,s=glazing dan kemas,*,1
+L3.PRD08.SHIFT_TAHAP,s=glazing dan kemas,*,2
+L3.PRD08.JAM_SHIFT_TAHAP,s=glazing dan kemas,*,7.5
+L3.PRD08.HENTI_TAHAP,s=glazing dan kemas,*,0.04
+L3.PRD08.KAP_JAM_TAHAP,s=glazing dan kemas,*,830
+L3.PRD08.ORANG_PER_LINI_TAHAP,s=glazing dan kemas,*,12
+L3.PRD08.BASIS_UPAH_TAHAP,s=glazing dan kemas,*,BORONG
+L3.PRD08.TARIF_BORONG_TAHAP,s=glazing dan kemas,*,150
+L2.E3.SHIFT_CADANGAN,s=pembekuan,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=pembekuan,*,30000000
+L2.E3.HC_HARIAN,,*,15
+L2.E3.KAP_NORMAL,,*,0.85
+L3.PRD08.HARGA_ENERGI_L3,j=listrik jaringan,*,1450
+L3.PRD08.HARGA_ENERGI_L3,j=bahan bakar genset,*,4800
+L3.PRD08.HARGA_KARTON,,*,12000
+L3.PRD08.HARGA_ES,,*,400
+L3.PRD08.HARGA_PEMASOK_UDANG,,2027-01,78000
+L3.PRD08.HARGA_PEMASOK_UDANG,,2027-02,78000
+L3.PRD08.HARGA_PEMASOK_UDANG,,2027-03,80000
+L3.PRD08.HARGA_PEMASOK_IKAN,,*,23000
+L3.PRD08.REJECT_PEMASOK_PCT,m=udang segar pemasok,*,0.02
+L3.PRD08.REJECT_PEMASOK_PCT,m=ikan segar pemasok,*,0.03
+L2.E3.SELISIH_PAKAI,m=karton dan kemasan,*,0.01
+L2.E3.SELISIH_PAKAI,m=air dan es glazing,*,0.02
+L3.PRD08.DIO_BAHAN_PABRIK,m=udang segar tambak sendiri,*,0
+L3.PRD08.DIO_BAHAN_PABRIK,m=udang segar pemasok,*,1
+L3.PRD08.DIO_BAHAN_PABRIK,m=ikan segar tambak sendiri,*,0
+L3.PRD08.DIO_BAHAN_PABRIK,m=ikan segar pemasok,*,1
+L3.PRD08.DIO_BAHAN_PABRIK,m=karton dan kemasan,*,25
+L3.PRD08.DIO_BAHAN_PABRIK,m=air dan es glazing,*,2
+L3.PRD08.PORSI_BERSAMA_E3,,*,0.75
+L2.E3.POOL_LISTRIK_DASAR,,*,35000000
+L2.E3.POOL_AIR_DASAR,,*,12000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,15000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,5000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,6000000
+L2.E3.POOL_MUTU_DASAR,,*,18000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,4000000
+L2.E3.POOL_LISTRIK_TARIF,,*,40000
+L2.E3.POOL_AIR_TARIF,,*,10000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,15000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3
+L3.PRD08.PORSI_KANAL_PANEN,p=udang panen segar|c=pabrik pengolahan sendiri,2027-01,0.7451622985989930804915602201931062
+L3.PRD08.PORSI_KANAL_PANEN,p=udang panen segar|c=pasar segar dan pengepul,2027-01,0.2548377014010069195084397798068938
+L3.PRD08.PORSI_KANAL_PANEN,p=udang panen segar|c=pabrik pengolahan sendiri,2027-02,0.8157566908631651587283300695514567
+L3.PRD08.PORSI_KANAL_PANEN,p=udang panen segar|c=pasar segar dan pengepul,2027-02,0.1842433091368348412716699304485433
+L3.PRD08.PORSI_KANAL_PANEN,p=udang panen segar|c=pabrik pengolahan sendiri,2027-03,0.8304995494417058035482137856122034
+L3.PRD08.PORSI_KANAL_PANEN,p=udang panen segar|c=pasar segar dan pengepul,2027-03,0.1695004505582941964517862143877966
+L3.PRD08.PORSI_KANAL_PANEN,p=ikan panen segar|c=pabrik pengolahan sendiri,2027-01,0.8478320155885567424815137875858053
+L3.PRD08.PORSI_KANAL_PANEN,p=ikan panen segar|c=pasar segar dan pengepul,2027-01,0.1521679844114432575184862124141947
+L3.PRD08.PORSI_KANAL_PANEN,p=ikan panen segar|c=pabrik pengolahan sendiri,2027-02,0.6412239883099323116720499599986904
+L3.PRD08.PORSI_KANAL_PANEN,p=ikan panen segar|c=pasar segar dan pengepul,2027-02,0.3587760116900676883279500400013096
+L3.PRD08.PORSI_KANAL_PANEN,p=ikan panen segar|c=pabrik pengolahan sendiri,2027-03,0.8737033963365055240162486863910284
+L3.PRD08.PORSI_KANAL_PANEN,p=ikan panen segar|c=pasar segar dan pengepul,2027-03,0.1262966036634944759837513136089716

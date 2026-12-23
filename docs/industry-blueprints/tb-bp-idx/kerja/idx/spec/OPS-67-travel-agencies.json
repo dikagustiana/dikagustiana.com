@@ -1,0 +1,846 @@
+{
+ "slug": "ops67",
+ "file_code": "OPS-67-travel-agencies",
+ "title": "Agen perjalanan (Travel agencies)",
+ "summary": {
+  "ringkasan": "Agen perjalanan yang menjual tiket pesawat, hotel, paket tur, dan visa: kontrak dengan pemasok dan penetapan harga, penawaran dan pemesanan pelanggan, penerbitan tiket dan voucher, penerimaan pembayaran (sering di muka), pelaksanaan tur grup, penyelesaian ke pemasok melalui sistem settlement, penanganan pembatalan dan refund, sampai pengakuan pendapatan. Uang digerakkan oleh volume penjualan, komisi atau selisih harga (markup), dan perputaran dana pelanggan yang belum diteruskan ke pemasok.",
+  "batas": "Mulai dari kontrak pemasok dan permintaan pelanggan; berhenti saat perjalanan dilaksanakan dan pendapatan (bruto atau neto) diakui. Bukan bagian siklus ini: penagihan korporat dan piutang (R2C), pembelian perlengkapan kantor (P2P), gaji (PAY). Batas HPP untuk pohon UE: HPP = biaya tur dan akomodasi, biaya pembayaran, biaya pihak ketiga (visa, asuransi), blok tidak terjual, kompensasi pelanggan, selisih tarif pemasok; di luar HPP = pemasaran, gaji kantor, bunga, pajak, dan arus dana pelanggan. Di luar paket: agen yang memiliki armada atau hotel sendiri.",
+  "varian": "agen tiket dan hotel (komisi, pendapatan neto) · operator tur paket (pendapatan bruto, risiko inventori) · agen korporat (biaya manajemen per transaksi) · agen perjalanan daring (komisi dan iklan) · perjalanan ibadah (umrah dan haji: dana jamaah dititipkan jangka panjang sebelum keberangkatan)",
+  "sumber": "Engine final: E12 (perantara dan komisi): agen menjual produk pemasok, memegang dana pelanggan sebagai kas dibatasi dan utang pemasok, dan mengakui komisi neto sebagai pendapatan; E12 pemilik pendapatan seluruh kanal (komisi, biaya layanan, paket tur prinsipal). Tidak ada modul IDX yang sudah jadi untuk sub-industri ini; angka contoh dikosongkan. Standar: PSAK 115 (prinsipal atau agen), PSAK 109 (piutang dan deposit).",
+  "cara_baca": "Tiap halaman OP-E adalah satu tahap operasi. Engine final: E12 menggerakkan uangnya (bukan E1): nilai penjualan bruto (gross bookings) × tingkat komisi, dikurangi biaya langsung; dana pelanggan dan utang pemasok dikelola engine sendiri (IF_BELI nol, dasar PPN masukan lewat DASAR_PPN_MASUKAN, utang di IF_LIAB_OPS_LAIN). Penanda agen atau prinsipal per produk (OP-E7.1): agen mengakui komisi neto; prinsipal (paket tur) mengakui pendapatan bruto dengan beban pokok. Refund tiket pada peran agen mengurangi dana titipan dan utang pemasok, bukan pendapatan; yang mengurangi pendapatan hanya komisi yang batal (OP-E6.6). Usul tambahan lapis 1: dana pelanggan sebagai kas dibatasi (KAS_DIBATASI), utang pemasok dan utang pungutan tiket yang belum disetel, uang muka pelanggan dan dana jamaah ibadah sebagai titipan, deposit ke pemasok, piutang usaha pelanggan korporat berkredit. Akar pohon UE adalah laba kotor dengan batas HPP tertulis di batas; FSLI map memuat pembanding model lawan sistem reservasi, bank, dan konfirmasi pemasok."
+ },
+ "connections": [
+  "OP-E5 settlement pemasok -> P2P (utang pemasok)",
+  "OP-E3 pembayaran pelanggan -> R2C dan TRS (uang muka dan pelunasan)",
+  "OP-E6 refund -> TRS (kas keluar ke pelanggan)",
+  "OP-E1 deposit pemasok -> TRS (uang muka ke pemasok)",
+  "OP-E7 pengakuan pendapatan -> UE (margin per transaksi)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Kontrak pemasok dan inventori blok",
+   "varian": "semua varian",
+   "tujuan": "Mengamankan harga dan inventori dari maskapai, hotel, dan penyedia darat",
+   "pemicu": "Musim jual atau kebutuhan paket",
+   "frek": "Per musim; per kontrak",
+   "ue_ringkas": "Harga beli dan kuota blok menentukan margin; blok yang tak terjual menjadi kerugian tetap (pembayaran tanpa pendapatan).",
+   "start": "Perencanaan musim jual",
+   "end": "Kontrak dan inventori tersedia untuk dijual",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pembelian produk",
+     "text": "Menegosiasikan tarif, kuota kursi atau kamar, dan syarat pembatalan dengan pemasok.",
+     "doc": "Kontrak pemasok",
+     "data": "tarif net, kuota, syarat batal",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf pembelian produk",
+     "text": "Membayar deposit atau uang muka blok ke pemasok bila disyaratkan.",
+     "doc": "Bukti pembayaran deposit",
+     "data": "deposit (Rp)",
+     "fsli": "Uang muka dan deposit ke pemasok",
+     "ue": "kas terikat deposit",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Kepala produk",
+     "text": "Menetapkan harga jual: tarif net ditambah markup atau komisi yang disepakati.",
+     "doc": "Daftar harga jual",
+     "data": "markup (%), harga jual",
+     "ue": "margin per transaksi = harga jual − harga beli",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf inventori",
+     "text": "Mencatat inventori blok: kuota awal, terjual, dan sisa; menjadwalkan pelepasan blok sebelum batas (release date).",
+     "doc": "Papan inventori blok",
+     "data": "kuota, terjual, sisa",
+     "ue": "sell-through = terjual ÷ kuota",
+     "sistem": "Sistem reservasi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Kepala produk",
+     "text": "Meninjau blok yang berisiko hangus dan menetapkan promosi untuk menjual sisa.",
+     "doc": "Laporan blok berisiko",
+     "data": "sisa blok (unit), nilai risiko (Rp)",
+     "fsli": "Beban pokok – blok tidak terjual",
+     "ue": "kerugian blok hangus",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Penawaran dan pemesanan",
+   "varian": "semua varian",
+   "tujuan": "Menerima permintaan pelanggan dan menyusun penawaran harga perjalanan",
+   "pemicu": "Permintaan pelanggan",
+   "frek": "Per permintaan",
+   "ue_ringkas": "Konversi penawaran ke pemesanan dan nilai transaksi rata-rata menentukan volume penjualan.",
+   "start": "Permintaan pelanggan masuk",
+   "end": "Pemesanan terkonfirmasi",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf penjualan",
+     "text": "Mencatat kebutuhan: tujuan, tanggal, jumlah orang, anggaran.",
+     "doc": "Formulir permintaan",
+     "data": "tujuan, orang, tanggal",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf penjualan",
+     "text": "Mencari ketersediaan dan harga di sistem reservasi dan memasukkan markup atau biaya layanan.",
+     "doc": "Penawaran harga",
+     "data": "harga beli, markup, harga jual",
+     "ue": "margin kotor per penawaran = jual − beli",
+     "sistem": "Sistem reservasi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf penjualan",
+     "text": "Membuat penawaran paket (tiket + hotel + transfer) untuk grup atau korporat dengan harga per orang.",
+     "doc": "Penawaran paket",
+     "data": "harga per orang, jumlah orang",
+     "ue": "nilai transaksi = harga × orang",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf penjualan",
+     "text": "Mencatat pemesanan terkonfirmasi dan jadwal pembayaran pelanggan (uang muka, pelunasan).",
+     "doc": "Konfirmasi pemesanan",
+     "data": "nilai pesanan, uang muka, tanggal lunas",
+     "ue": "konversi = pesanan ÷ penawaran",
+     "sistem": "CRM dan sistem reservasi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer penjualan",
+     "text": "Merekap pipeline dan pesanan per bulan keberangkatan.",
+     "doc": "Laporan pesanan",
+     "data": "nilai pesanan per bulan berangkat",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Pembayaran pelanggan dan penerbitan dokumen",
+   "varian": "semua varian",
+   "tujuan": "Menerima pembayaran pelanggan dan menerbitkan tiket, voucher, atau visa",
+   "pemicu": "Pelanggan membayar",
+   "frek": "Per pesanan",
+   "ue_ringkas": "Dana yang diterima dari pelanggan sebelum diteruskan ke pemasok adalah kewajiban, bukan pendapatan; jarak waktu terima-bayar memberi dana mengambang.",
+   "start": "Pelanggan membayar uang muka atau lunas",
+   "end": "Dokumen perjalanan diterbitkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kasir",
+     "text": "Menerima uang muka atau pelunasan pelanggan (tunai, transfer, kartu) dan mencatat per pesanan; setoran tabungan perjalanan ibadah dicatat sebagai titipan jangka panjang sampai keberangkatan.",
+     "doc": "Kuitansi",
+     "data": "pembayaran (Rp), metode",
+     "fsli": "Uang muka pelanggan (Pendapatan diterima di muka); Dana jamaah ibadah (titipan jangka panjang)",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Kasir",
+     "text": "Mencatat biaya kartu atau payment gateway yang dipotong dari penerimaan.",
+     "doc": "Laporan settlement kartu",
+     "data": "biaya kartu (Rp)",
+     "fsli": "Beban pokok – biaya pembayaran",
+     "ue": "biaya pembayaran % = biaya ÷ penerimaan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf tiketing",
+     "text": "Menerbitkan tiket pesawat melalui sistem reservasi setelah pembayaran; tiket bernomor dilaporkan ke sistem settlement.",
+     "doc": "Tiket elektronik",
+     "data": "nomor tiket, tarif, pajak",
+     "sistem": "Sistem reservasi dan settlement",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf operasi",
+     "text": "Menerbitkan voucher hotel dan transfer; mengurus visa atau asuransi dengan pihak ketiga.",
+     "doc": "Voucher, dokumen visa",
+     "data": "voucher, biaya visa",
+     "fsli": "Beban pokok – biaya pihak ketiga (visa, asuransi)",
+     "_t": "S"
+    },
+    {
+     "lane": "Pencatatan",
+     "actor": "Staf penagihan",
+     "text": "Menerbitkan faktur kepada pelanggan korporat berkredit sesuai perjanjian dan mengakui piutang usaha sampai ditagih; piutang dipantau umurnya dan diuji kerugian kredit.",
+     "doc": "Faktur korporat dan aging piutang",
+     "data": "nilai faktur (Rp), syarat bayar (hari)",
+     "fsli": "Piutang usaha",
+     "ue": "hari piutang = piutang ÷ penjualan × hari",
+     "sistem": "Modul R2C",
+     "n": 5,
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Staf keuangan",
+     "text": "Merekap dana pelanggan diterima vs dokumen diterbitkan; dokumen tidak terbayar dibatalkan.",
+     "doc": "Rekap dana pelanggan",
+     "data": "dana pelanggan (Rp), tiket belum bayar",
+     "fsli": "Dana pelanggan dan kas dibatasi",
+     "ue": "dana mengambang = penerimaan − dibayar ke pemasok",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Pelaksanaan tur grup",
+   "varian": "operator tur paket",
+   "tujuan": "Menjalankan paket tur: pemandu, transportasi, akomodasi, dan biaya lapangan",
+   "pemicu": "Keberangkatan",
+   "frek": "Per keberangkatan",
+   "ue_ringkas": "Margin tur grup ditentukan oleh jumlah peserta (break-even), biaya tetap tur, dan biaya lapangan; kuota minimum tidak tercapai berarti tur merugi atau dibatalkan.",
+   "start": "Hari keberangkatan",
+   "end": "Tur selesai dan biaya ditutup",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Koordinator tur",
+     "text": "Memverifikasi daftar peserta dan dokumen; menetapkan pemandu dan transportasi.",
+     "doc": "Manifes peserta",
+     "data": "peserta, pemandu",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Koordinator tur",
+     "text": "Memberi uang muka lapangan ke pemandu dan mencatat pertanggungjawaban.",
+     "doc": "Kasbon pemandu",
+     "data": "kasbon (Rp)",
+     "fsli": "Uang muka operasional – pemandu",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Koordinator tur",
+     "text": "Mencatat biaya aktual: akomodasi, makan, tiket masuk, transportasi darat, dan tip.",
+     "doc": "Laporan biaya tur",
+     "data": "biaya aktual (Rp)",
+     "fsli": "Beban pokok – biaya tur dan akomodasi",
+     "ue": "biaya per peserta = biaya tur ÷ peserta",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Koordinator tur",
+     "text": "Menghitung margin tur: pendapatan peserta − biaya aktual; peserta di bawah titik impas ditandai.",
+     "doc": "Lembar margin tur",
+     "data": "peserta vs titik impas",
+     "ue": "titik impas = biaya tetap tur ÷ margin per peserta",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Koordinator tur",
+     "text": "Menutup tur, mengumpulkan umpan balik dan keluhan, serta pertanggungjawaban kasbon.",
+     "doc": "Laporan akhir tur",
+     "data": "keluhan, kompensasi (Rp)",
+     "fsli": "Beban pokok – kompensasi pelanggan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Penyelesaian ke pemasok dan komisi",
+   "varian": "semua varian",
+   "tujuan": "Menyetor hasil penjualan ke pemasok dan menerima komisi atau diskon",
+   "pemicu": "Siklus settlement pemasok",
+   "frek": "Mingguan; bulanan",
+   "ue_ringkas": "Penyelesaian ke pemasok menetapkan sisa utang; komisi yang diterima adalah pendapatan agen; selisih settlement adalah kebocoran.",
+   "start": "Siklus settlement",
+   "end": "Utang pemasok disetel",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf keuangan",
+     "text": "Menarik laporan penjualan tiket per siklus dari sistem settlement dan laporan voucher hotel dari pemasok.",
+     "doc": "Laporan penjualan settlement",
+     "data": "penjualan, komisi, pajak",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf keuangan",
+     "text": "Menghitung jumlah bersih yang harus disetor: tarif tiket − komisi + pajak dan pungutan tiket (liabilitas pungutan yang diteruskan, bukan pendapatan); menyetor melalui sistem settlement.",
+     "doc": "Faktur settlement",
+     "data": "setoran bersih (Rp)",
+     "fsli": "Utang pemasok (maskapai, hotel); Utang pungutan dan pajak tiket",
+     "sistem": "Sistem settlement",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan",
+     "text": "Mencatat komisi dan insentif volume dari maskapai atau hotel.",
+     "doc": "Nota komisi",
+     "data": "komisi (Rp), insentif (Rp)",
+     "fsli": "Pendapatan usaha – komisi dan insentif",
+     "ue": "komisi % = komisi ÷ penjualan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf keuangan",
+     "text": "Mencocokkan faktur pemasok dengan pemesanan; selisih tarif ditagih ke pemasok atau dibebankan.",
+     "doc": "Rekonsiliasi pemasok",
+     "data": "selisih (Rp)",
+     "fsli": "Beban pokok – selisih tarif pemasok",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Staf keuangan",
+     "text": "Merekap utang pemasok dan dana pelanggan per jatuh tempo.",
+     "doc": "Aging utang pemasok",
+     "data": "utang per jatuh tempo (Rp)",
+     "ue": "hari utang pemasok",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Perubahan, pembatalan, dan refund",
+   "varian": "semua varian",
+   "tujuan": "Menangani perubahan jadwal, pembatalan, dan pengembalian dana ke pelanggan",
+   "pemicu": "Permintaan perubahan atau pembatalan",
+   "frek": "Per kejadian",
+   "ue_ringkas": "Biaya pembatalan dan refund memotong pendapatan; selisih waktu refund dari pemasok vs kepada pelanggan menahan kas.",
+   "start": "Pelanggan meminta ubah atau batal",
+   "end": "Refund dibayar atau perubahan diselesaikan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf layanan pelanggan",
+     "text": "Menerima permintaan dan memeriksa syarat tarif dan pemasok (nilai penalti).",
+     "doc": "Formulir perubahan",
+     "data": "penalti pemasok (Rp)",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf layanan pelanggan",
+     "text": "Menghitung refund ke pelanggan: pembayaran − penalti pemasok − biaya layanan agen.",
+     "doc": "Nota refund",
+     "data": "refund (Rp), biaya layanan (Rp)",
+     "fsli": "Pendapatan usaha – biaya layanan dan perubahan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan",
+     "text": "Mencatat refund yang diterima dari pemasok dan meneruskannya ke pelanggan; refund belum diterima dicatat piutang.",
+     "doc": "Dokumen refund",
+     "data": "refund diterima, refund menunggu (Rp)",
+     "fsli": "Piutang refund dari pemasok",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan",
+     "text": "Membayar refund ke pelanggan: untuk peran agen, refund harga tiket mengurangi dana pelanggan dan utang pemasok (atau piutang refund), bukan pendapatan.",
+     "doc": "Bukti pembayaran refund",
+     "data": "refund dibayar (Rp)",
+     "fsli": "Dana pelanggan dan kas dibatasi; Utang pemasok (maskapai, hotel)",
+     "ue": "refund % = refund ÷ penjualan (memo, bukan pengurang pendapatan)",
+     "_t": "S"
+    },
+    {
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Membalik komisi dan insentif atas tiket atau pemesanan yang dibatalkan (komisi dipotong pemasok); pada peran prinsipal, refund atas paket tur mengurangi pendapatan paket.",
+     "doc": "Nota pembalikan komisi",
+     "data": "komisi dibalik (Rp)",
+     "fsli": "Pengurang pendapatan – komisi batal dan refund paket prinsipal",
+     "ue": "pembalikan komisi % = komisi dibalik ÷ komisi",
+     "n": 5,
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Staf layanan pelanggan",
+     "text": "Merekap alasan pembatalan dan tingkat pembatalan.",
+     "doc": "Laporan pembatalan",
+     "data": "tingkat batal (%)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Pengakuan pendapatan",
+   "varian": "semua varian",
+   "tujuan": "Mengakui pendapatan neto (agen) atau bruto (prinsipal) pada waktu yang benar",
+   "pemicu": "Akhir periode atau tanggal keberangkatan",
+   "frek": "Bulanan",
+   "ue_ringkas": "Pengakuan neto vs bruto mengubah ukuran pendapatan tetapi bukan laba; waktu pengakuan mengikuti penyerahan layanan (keberangkatan), bukan penerimaan kas.",
+   "start": "Akhir periode",
+   "end": "Pendapatan periode diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Akuntan",
+     "text": "Menentukan peran per produk: agen (menyediakan akses, tidak menanggung risiko inventori) atau prinsipal (menanggung risiko dan menetapkan harga).",
+     "doc": "Kertas kerja agen-prinsipal",
+     "data": "peran per produk",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Untuk peran agen: mengakui komisi atau selisih sebagai pendapatan neto pada tanggal keberangkatan atau penerbitan sesuai kebijakan.",
+     "doc": "Jurnal pendapatan neto",
+     "data": "komisi (Rp)",
+     "fsli": "Pendapatan usaha – komisi dan insentif",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Untuk peran prinsipal: mengakui pendapatan paket bruto saat tur berlangsung dan beban pokok sebesar biaya paket.",
+     "doc": "Jurnal pendapatan bruto",
+     "data": "harga jual paket, biaya paket",
+     "fsli": "Pendapatan usaha – penjualan paket tur",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Memindahkan uang muka pelanggan ke pendapatan untuk keberangkatan yang sudah terjadi.",
+     "doc": "Jurnal pelepasan uang muka",
+     "data": "uang muka dilepas (Rp)",
+     "fsli": "Uang muka pelanggan (Pendapatan diterima di muka)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Direktur keuangan",
+     "text": "Meninjau margin per jenis produk dan pendapatan bruto vs neto.",
+     "doc": "Laporan margin produk",
+     "data": "margin per produk (%)",
+     "ue": "margin = pendapatan neto ÷ nilai penjualan bruto (gross bookings)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan neto (komisi + markup + biaya layanan + selisih paket − komisi batal) − HPP (biaya tur + biaya pembayaran + pihak ketiga + blok tidak terjual + kompensasi); nilai penjualan bruto adalah ukuran skala; refund harga tiket peran agen bukan pengurang pendapatan",
+  "nodes": [
+   {
+    "id": "m",
+    "label": "Margin per transaksi",
+    "formula": "pendapatan neto − biaya langsung",
+    "unit": "Rp/transaksi",
+    "lever": "hasil",
+    "fsli": "Laba kotor",
+    "_t": "N",
+    "i": "m"
+   },
+   {
+    "id": "gb",
+    "parent": "m",
+    "label": "Memo: nilai penjualan bruto",
+    "formula": "jumlah transaksi × nilai rata-rata",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E2.3, OP-E2.4",
+    "_t": "N",
+    "i": "gb"
+   },
+   {
+    "id": "rev",
+    "parent": "m",
+    "label": "Pendapatan neto",
+    "formula": "komisi + markup + biaya layanan + paket − komisi batal",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E5.3, OP-E7.2",
+    "fsli": "Pendapatan usaha",
+    "_t": "N",
+    "i": "rev"
+   },
+   {
+    "id": "com",
+    "parent": "rev",
+    "label": "Komisi dan insentif",
+    "formula": "komisi % × penjualan pemasok + insentif volume",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E5.3",
+    "fsli": "Pendapatan usaha – komisi dan insentif",
+    "_t": "N",
+    "i": "com"
+   },
+   {
+    "id": "pkg",
+    "parent": "rev",
+    "label": "Pendapatan paket tur",
+    "formula": "harga jual × peserta",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E7.3, OP-E4.4",
+    "fsli": "Pendapatan usaha – penjualan paket tur",
+    "_t": "N",
+    "i": "pkg"
+   },
+   {
+    "id": "svc",
+    "parent": "rev",
+    "label": "Biaya layanan",
+    "formula": "biaya layanan per transaksi × transaksi",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E6.2",
+    "fsli": "Pendapatan usaha – biaya layanan dan perubahan",
+    "_t": "N",
+    "i": "svc"
+   },
+   {
+    "id": "cost",
+    "parent": "m",
+    "label": "Biaya langsung",
+    "formula": "biaya tur + biaya pembayaran + pihak ketiga + blok hangus",
+    "unit": "Rp",
+    "lever": "biaya",
+    "fsli": "Beban pokok pendapatan",
+    "_t": "N",
+    "i": "cost"
+   },
+   {
+    "id": "tour",
+    "parent": "cost",
+    "label": "Biaya tur per peserta",
+    "formula": "biaya tur ÷ peserta",
+    "unit": "Rp/peserta",
+    "lever": "biaya",
+    "steps": "OP-E4.3, OP-E4.4",
+    "fsli": "Beban pokok – biaya tur dan akomodasi",
+    "_t": "N",
+    "i": "tour"
+   },
+   {
+    "id": "pay",
+    "parent": "cost",
+    "label": "Biaya pembayaran",
+    "formula": "biaya kartu % × penerimaan",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.2",
+    "fsli": "Beban pokok – biaya pembayaran",
+    "_t": "N",
+    "i": "pay"
+   },
+   {
+    "id": "blk",
+    "parent": "cost",
+    "label": "Blok tidak terjual",
+    "formula": "kuota − terjual × harga beli",
+    "unit": "Rp",
+    "lever": "kapasitas",
+    "steps": "OP-E1.4, OP-E1.5",
+    "fsli": "Beban pokok – blok tidak terjual",
+    "_t": "N",
+    "i": "blk"
+   },
+   {
+    "id": "ref",
+    "parent": "rev",
+    "label": "Pembalikan komisi batal",
+    "formula": "komisi dibalik ÷ komisi",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E6.5",
+    "fsli": "Pengurang pendapatan – komisi batal dan refund paket prinsipal",
+    "_t": "N",
+    "i": "ref"
+   },
+   {
+    "id": "float",
+    "parent": "m",
+    "label": "Memo: dana mengambang",
+    "formula": "penerimaan pelanggan − setoran pemasok",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E3.6, OP-E5.5",
+    "fsli": "Dana pelanggan dan kas dibatasi",
+    "_t": "N",
+    "i": "float"
+   },
+   {
+    "id": "be",
+    "parent": "tour",
+    "label": "Titik impas tur",
+    "formula": "biaya tetap tur ÷ margin per peserta",
+    "unit": "peserta",
+    "lever": "volume",
+    "steps": "OP-E4.4",
+    "_t": "N",
+    "i": "be"
+   },
+   {
+    "id": "dep",
+    "parent": "float",
+    "label": "Memo: deposit pemasok",
+    "formula": "deposit dibayar − dipakai",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E1.2",
+    "fsli": "Uang muka dan deposit ke pemasok",
+    "_t": "N",
+    "i": "dep"
+   }
+  ],
+  "catatan": "Agen mengelola uang pelanggan yang belum menjadi pendapatan; bila dana mengambang dipakai untuk kas operasional, risiko likuiditas muncul. Pendapatan neto jauh lebih kecil dari penjualan bruto, sehingga biaya tetap (sewa kantor, gaji) menjadi penentu laba."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan usaha – komisi dan insentif",
+    "lk": "P&L",
+    "steps": "OP-E5.3, OP-E7.2",
+    "driver": "komisi % × penjualan pemasok + insentif volume",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – penjualan paket tur",
+    "lk": "P&L",
+    "steps": "OP-E7.3",
+    "driver": "harga paket × peserta",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – biaya layanan dan perubahan",
+    "lk": "P&L",
+    "steps": "OP-E6.2",
+    "driver": "biaya layanan × transaksi",
+    "var": "—"
+   },
+   {
+    "fsli": "Pengurang pendapatan – komisi batal dan refund paket prinsipal",
+    "lk": "P&L",
+    "steps": "OP-E6.5",
+    "driver": "komisi dibalik atas pembatalan; refund paket tur bila prinsipal; bukan refund harga tiket peran agen",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – biaya tur dan akomodasi",
+    "lk": "P&L",
+    "steps": "OP-E4.3",
+    "driver": "biaya aktual per tur",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – biaya pembayaran",
+    "lk": "P&L",
+    "steps": "OP-E3.2",
+    "driver": "biaya kartu % × penerimaan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – biaya pihak ketiga (visa, asuransi)",
+    "lk": "P&L",
+    "steps": "OP-E3.4",
+    "driver": "jumlah dokumen × biaya",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – blok tidak terjual",
+    "lk": "P&L",
+    "steps": "OP-E1.5",
+    "driver": "unit hangus × harga beli",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – kompensasi pelanggan",
+    "lk": "P&L",
+    "steps": "OP-E4.5",
+    "driver": "kompensasi keluhan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – selisih tarif pemasok",
+    "lk": "P&L",
+    "steps": "OP-E5.4",
+    "driver": "selisih rekonsiliasi",
+    "var": "—"
+   },
+   {
+    "fsli": "Uang muka pelanggan (Pendapatan diterima di muka)",
+    "lk": "BS",
+    "steps": "OP-E3.1, OP-E7.4",
+    "driver": "uang muka diterima − dipakai",
+    "var": "—"
+   },
+   {
+    "fsli": "Dana pelanggan dan kas dibatasi",
+    "lk": "BS",
+    "steps": "OP-E3.1, OP-E3.6, OP-E6.4",
+    "driver": "penerimaan pelanggan − disetor ke pemasok − refund dibayar",
+    "var": "—"
+   },
+   {
+    "fsli": "Utang pemasok (maskapai, hotel)",
+    "lk": "BS",
+    "steps": "OP-E5.2, OP-E5.5, OP-E6.4",
+    "driver": "penjualan − komisi − setoran",
+    "var": "—"
+   },
+   {
+    "fsli": "Uang muka dan deposit ke pemasok",
+    "lk": "BS",
+    "steps": "OP-E1.2",
+    "driver": "deposit dibayar − dipakai",
+    "var": "—"
+   },
+   {
+    "fsli": "Uang muka operasional – pemandu",
+    "lk": "BS",
+    "steps": "OP-E4.2",
+    "driver": "kasbon keluar − pertanggungjawaban",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang refund dari pemasok",
+    "lk": "BS",
+    "steps": "OP-E6.3",
+    "driver": "refund diajukan − diterima",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "OP-E3.5",
+    "driver": "faktur korporat belum tertagih",
+    "var": "—"
+   },
+   {
+    "fsli": "Dana jamaah ibadah (titipan jangka panjang)",
+    "lk": "BS",
+    "steps": "OP-E3.1",
+    "driver": "setoran jamaah − dipakai saat keberangkatan",
+    "var": "—"
+   },
+   {
+    "fsli": "Utang pungutan dan pajak tiket",
+    "lk": "BS",
+    "steps": "OP-E5.2",
+    "driver": "pajak dan pungutan tiket dipungut − disetor",
+    "var": "—"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Dana pelanggan lawan rekening bank",
+    "model": "Σ penerimaan pelanggan − Σ setoran ke pemasok − refund dibayar (OP-E3.6, OP-E6.4)",
+    "lapor": "saldo rekening dana pelanggan di bank",
+    "selisih": "harus 0; selisih = dana tersangkut atau belum disetel",
+    "status": "Pembanding model lawan rekening koran, harian"
+   },
+   {
+    "cek": "Tiket terbit = tiket disetel",
+    "model": "Σ tiket di laporan sistem reservasi (OP-E3.3)",
+    "lapor": "Σ tiket di faktur settlement (OP-E5.2)",
+    "selisih": "selisih = tiket belum dilaporkan, diselidiki",
+    "status": "Cek struktural per siklus"
+   },
+   {
+    "cek": "Utang pemasok vs konfirmasi pemasok",
+    "model": "Σ faktur pemesanan − setoran (OP-E5.5)",
+    "lapor": "konfirmasi saldo dari pemasok dan saldo utang di buku besar",
+    "selisih": "harus 0 setelah rekonsiliasi",
+    "status": "Pembanding model lawan dokumen pihak luar, bulanan"
+   },
+   {
+    "cek": "Uang muka pelanggan vs pesanan belum berangkat",
+    "model": "Σ uang muka pesanan belum berangkat (OP-E7.4)",
+    "lapor": "saldo pendapatan diterima di muka",
+    "selisih": "harus 0",
+    "status": "Cek struktural bulanan"
+   },
+   {
+    "cek": "Refund menunggu pemasok",
+    "model": "Σ refund diajukan − diterima (OP-E6.3)",
+    "lapor": "saldo piutang refund",
+    "selisih": "harus 0",
+    "status": "Cek struktural bulanan"
+   },
+   {
+    "cek": "Komisi model lawan nota komisi pemasok",
+    "model": "penjualan tiket × komisi % per kontrak (OP-E5.3)",
+    "lapor": "nota komisi dan insentif dari maskapai atau hotel; saldo pendapatan komisi di buku besar",
+    "selisih": "selisih = komisi tidak ditagih atau tarif salah, diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar dan GL, per siklus"
+   }
+  ],
+  "catatan": "Belum ada angka klien dan tidak ada modul IDX untuk sub-industri ini. Penilaian agen vs prinsipal wajib per produk; kebijakan akuntansi pemilik menentukan apakah pendapatan bruto atau neto. Refund harga tiket peran agen tidak melewati laba rugi."
+ }
+}

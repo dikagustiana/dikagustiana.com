@@ -1,0 +1,58 @@
+id,lapis,bagian,label_id,label_en,satuan,tipe,arus_saldo,rumus,dimensi,sifat,basis_alokasi,masuk_ke,ue_node,fsli_ref,tie_ref,langkah,fsli,akun_penampung,sumber_aktual,catatan,pemilik,jenis_link
+L3.OPS41.ARMADA,3,2,Anggota kelas unit,Unit class members,daftar,DIMENSI,TEKS,,v,,,L2.E6.ARMADA,,,,OP-E1.1,,,,mobil penumpang; minibus dan van; bus pariwisata,Manajer armada,
+L3.OPS41.KANAL,3,3,Anggota jenis sewa,Rental type members,daftar,DIMENSI,TEKS,,c,,,L2.E6.KANAL,,,,OP-E2.1,,,,kontrak korporat; sewa harian; sewa dengan sopir; shuttle karyawan,Sales,
+L3.OPS41.BAHAN,3,5,Anggota input operasi,Operating input members,daftar,DIMENSI,TEKS,,m,,,L2.E6.BAHAN_OPS,,,,OP-E3.1,,,,bahan bakar; ban; pelumas,Petugas serah terima,
+L3.OPS41.KELOMPOK_INPUT,3,5,Kelompok input,Input group,teks,ASUMSI,TEKS,,m,,,L2.E6.JENIS_INPUT,,,,OP-E3.1,,,,Bahan bakar masuk BBM; ban dan pelumas masuk PERAWATAN,Petugas serah terima,
+L3.OPS41.PEMBELIAN_UNIT,3,2,Unit baru dibeli,Units purchased,unit,ASUMSI,KUANTITAS,,v,,,L2.E6.UNIT_BELI,,,,OP-E1.1,,,,,Manajer armada,
+L3.OPS41.HARGA_BELI_UNIT,3,11,Harga beli per unit dari diler,Dealer purchase price per unit,Rp/unit,ASUMSI,TARIF,,v,,,L2.E6.HARGA_UNIT,,,,OP-E1.2,,,,,Staf pembelian,
+L3.OPS41.UMUR_EKONOMIS,3,11,Umur ekonomis unit baru,Economic life of new units,bulan,ASUMSI,KUANTITAS,,v,,,L2.E6.UMUR_UNIT,,,,OP-E1.4,,,,,Admin armada,
+L3.OPS41.HARGA_JUAL_LEPAS,3,11,Harga jual unit saat dilepas,Resale price per unit,Rp/unit,ASUMSI,TARIF,,v,,,L2.E6.HASIL_LEPAS_UNIT,,,,OP-E7.2,,,,,Staf penjualan aset,
+L3.OPS41.UMUR_LEPAS,3,2,Umur unit saat dilepas,Unit age at disposal,bulan,ASUMSI,KUANTITAS,,v,,,,,,,OP-E7.1,,,,,Manajer armada,
+L3.OPS41.KM_LEPAS,3,2,Km odometer saat dilepas,Odometer at disposal,km,ASUMSI,KUANTITAS,,v,,,,,,,OP-E7.1,,,,,Manajer armada,
+L3.OPS41.KM_ODO_BULAN,3,2,Km odometer per unit per bulan,Odometer km per unit-month,km,ASUMSI,KUANTITAS,,v,,,,,,,OP-E3.1,,,,,Petugas serah terima,
+L3.OPS41.UMUR_EFEKTIF,3,2,Umur sampai dilepas,Months to disposal,bulan,RUMUS,KUANTITAS,"MIN(L3.OPS41.UMUR_LEPAS[v], L3.OPS41.KM_LEPAS[v] / L3.OPS41.KM_ODO_BULAN[v])",v,,,,,,,OP-E7.1,,,,,Manajer armada,DEFINISI
+L3.OPS41.PELEPASAN_UNIT,3,2,Unit dilepas per bulan,Units disposed per month,unit,RUMUS,KUANTITAS,L2.E6.UNIT_TERSEDIA[v] / L3.OPS41.UMUR_EFEKTIF[v],v,,,L2.E6.UNIT_LEPAS,,,,OP-E7.1,,,,,Manajer armada,DEFINISI
+L3.OPS41.CADANGAN_PCT,3,2,Porsi unit cadangan,Reserve unit share,%,ASUMSI,TARIF,,v,,,,,,,OP-E5.3,,,,,Dispatcher,
+L3.OPS41.PORSI_UNIT,3,3,Porsi unit yang dijual ke tiap jenis sewa,Fleet share by rental type,%,ASUMSI,TARIF,,"v,c",,,,,,,OP-E2.1,,,,,Sales,
+L3.OPS41.UNIT_JUAL,3,2,Unit yang dapat disewakan,Rentable units,unit,RUMUS,KUANTITAS,L2.E6.UNIT_TERSEDIA[v] * (L1.0.SATU - L3.OPS41.CADANGAN_PCT[v]),v,,,,,,,OP-E5.3,,,,,Dispatcher,DEFINISI
+L3.OPS41.UNIT_TERSEWA,3,3,Unit tersewa per jenis sewa,Rented units by type,unit,RUMUS,KUANTITAS,"L3.OPS41.UNIT_JUAL[v] * L3.OPS41.PORSI_UNIT[v,c]","v,c",,,,,,,OP-E2.1,,,,,Sales,DEFINISI
+L3.OPS41.DURASI_KONTRAK,3,3,Durasi kontrak,Contract duration,bulan,ASUMSI,KUANTITAS,,c,,,,,,,OP-E2.1,,,,,Sales,
+L3.OPS41.HARI_JEDA,3,3,Hari menganggur antar sewa,Idle days between rentals,hari,ASUMSI,KUANTITAS,,c,,,,,,,OP-E6.4,,,,,Admin klaim,
+L3.OPS41.UTIL_KONTRAK,3,3,Porsi hari tersewa dalam kontrak,Rented share within contract,%,RUMUS,TARIF,"L1.0.SATU - JIKA(L3.OPS41.DURASI_KONTRAK[c] * L1.1.HARI_KAL, L3.OPS41.HARI_JEDA[c] / (L3.OPS41.DURASI_KONTRAK[c] * L1.1.HARI_KAL), L1.0.NOL)",c,,,,,,,OP-E2.1; OP-E6.4,,,,,Sales,DEFINISI
+L3.OPS41.VOL_HARI_SEWA,3,3,Hari unit tersewa,Rented unit-days,layanan,RUMUS,KUANTITAS,"L3.OPS41.UNIT_TERSEWA[v,c] * L1.1.HARI_KAL * L3.OPS41.UTIL_KONTRAK[c]","v,c",,,L2.E6.VOL_LAYANAN,util,,,OP-E2.1; OP-E6.4,,,,,Sales,DEFINISI
+L3.OPS41.HARI_SERVIS,3,2,Hari unit tidak siap karena servis,Service-off days,hari,ASUMSI,KUANTITAS,,v,,,L2.E6.HARI_OFF,,,,OP-E5.4,,,,,Bengkel,
+L3.OPS41.HARI_LIBUR_OPERASI,3,2,Hari libur yang tetap disewakan,Holidays rented,hari,ASUMSI,KUANTITAS,,v,,,L2.E6.HARI_LIBUR_JALAN,,,,OP-E2.1,,,,,Sales,
+L3.OPS41.TARIF_BULAN,3,3,Tarif sewa per unit per bulan,Monthly rate per unit,Rp/unit,ASUMSI,TARIF,,"v,c",,,,,,,OP-E2.3,,,,,Sales,
+L3.OPS41.TARIF_HARI,3,3,Tarif sewa per hari,Daily rate,Rp/hari,ASUMSI,TARIF,,"v,c",,,,,,,OP-E2.4,,,,,Sales,
+L3.OPS41.HARGA_HARI,3,3,Tarif per hari unit tersewa,Rate per rented unit-day,Rp/hari,RUMUS,TARIF,"JIKA(KOSONG(L3.OPS41.TARIF_HARI[v,c]), L3.OPS41.TARIF_BULAN[v,c] / L1.1.HARI_KAL, L3.OPS41.TARIF_HARI[v,c])","v,c",,,L2.E6.HARGA,rev,F1,,OP-E2.3; OP-E2.4,,,,,Sales,DEFINISI
+L3.OPS41.SOPIR_PER_UNIT,3,2,Sopir per unit,Drivers per unit,orang/unit,ASUMSI,TARIF,,v,,,L2.E6.AWAK_UNIT,,,,OP-E4.1,,,,,Dispatcher,
+L3.OPS41.KURSI_UNIT,3,2,Kursi per unit,Seats per unit,kursi,ASUMSI,KUANTITAS,,v,,,L2.E6.KAP_MUATAN,,,,OP-E4.2,,,,,Sopir,
+L3.OPS41.PENUMPANG_RATA,3,3,Penumpang rata-rata per hari sewa,Average passengers per rental day,orang,ASUMSI,TARIF,,"v,c",,,L2.E6.MUATAN_LAYANAN,,,,OP-E4.2,,,,,Sopir,
+L3.OPS41.OKUPANSI,3,3,Okupansi kursi,Seat occupancy,%,RUMUS,TARIF,"JIKA(L2.E6.KAP_MUATAN[v], L2.E6.MUATAN_EFEKTIF[v,c] / L2.E6.KAP_MUATAN[v], L1.0.NOL)","v,c",,,,,,,OP-E4.2,,,,,Sopir,DEFINISI
+L3.OPS41.KM_PER_HARI,3,5,Km per hari sewa,Km per rental day,km/hari,ASUMSI,TARIF,,"v,c",,,,,,,OP-E4.2; OP-E6.1,,,,,Sopir,
+L3.OPS41.PORSI_BBM_DITANGGUNG,3,5,Porsi km yang BBM-nya ditanggung perusahaan,Share of km with fuel borne by operator,%,ASUMSI,TARIF,,c,,,,,,,OP-E4.2,,,,,Sopir,
+L3.OPS41.KM_DITANGGUNG,3,5,Km dengan biaya operasi ditanggung,Km with operating cost borne,km/hari,RUMUS,TARIF,"L3.OPS41.KM_PER_HARI[v,c] * L3.OPS41.PORSI_BBM_DITANGGUNG[c]","v,c",,,L2.E6.JARAK_LAYANAN,,,,OP-E4.2,,,,,Sopir,DEFINISI
+L3.OPS41.LITER_PER_KM,3,6,Bahan bakar per km,Fuel per km,liter/km,ASUMSI,TARIF,,v,,,"L2.E6.STANDAR[v,m=bahan bakar]",,,,OP-E4.2,,,,,Sopir,
+L3.OPS41.HARGA_BBM,3,6,Harga bahan bakar,Fuel price,Rp/liter,ASUMSI,TARIF,,-,,,L2.E6.HARGA_LOKAL[m=bahan bakar],,,,OP-E3.1,,,,,Petugas serah terima,
+L3.OPS41.UJ_HARI,3,5,Tol dan uang jalan per hari sewa,Toll and allowance per rental day,Rp/hari,ASUMSI,TARIF,,"v,c",,,L2.E6.UJ_LAYANAN,,,,OP-E4.2,,,,,Sopir,
+L3.OPS41.BIAYA_OPERASI_KM,3,5,"Operasi (sopir, BBM, tol) per km",Operating cost per km,Rp/km,RUMUS,TARIF,"JIKA(L2.E6.JARAK_TOTAL[v], (L2.E6.BEBAN_BBM[v] + L2.E6.UPAH_ARMADA[v] + L2.E6.BEBAN_UJ[v]) / L2.E6.JARAK_TOTAL[v], L1.0.NOL)",v,,,,op,F4,,OP-E4.2; OP-E4.3,,,,,Sopir,DEFINISI
+L3.OPS41.PREMI_UNIT,3,5,Premi asuransi per unit per tahun,Insurance premium per unit-year,Rp/unit,ASUMSI,TARIF,,v,,,L2.E6.PREMI_UNIT_TAHUN,,,,OP-E1.3,,,,,Admin armada,
+L3.OPS41.PREMI_BULAN,3,5,Premi per unit per bulan,Premium per unit-month,Rp/unit,RUMUS,TARIF,L2.E6.PREMI_UNIT_TAHUN[v] / L1.0.BULAN_PER_TAHUN,v,,,,,F5,,OP-E1.3,,,,,Admin armada,DEFINISI
+L3.OPS41.SERVIS_UNIT_BULAN,3,5,Servis per unit per bulan,Service per unit-month,Rp/unit,ASUMSI,TARIF,,v,,,L2.E6.SERVIS_BULAN_UNIT,,F3,,OP-E5.4,,,,,Bengkel,
+L3.OPS41.SERVIS_ASURANSI_BULAN,3,5,Servis dan asuransi per unit per bulan,Service and insurance per unit-month,Rp/unit,RUMUS,TARIF,"JIKA(L2.E6.UNIT_TERSEDIA[v], L2.E6.BEBAN_SERVIS[v] / L2.E6.UNIT_TERSEDIA[v], L1.0.NOL) + L3.OPS41.PREMI_BULAN[v]",v,,,,svc,,,OP-E1.3; OP-E5.4,,,,,Admin armada,DEFINISI
+L3.OPS41.KERUSAKAN,3,5,Biaya perbaikan kerusakan,Damage repair cost,Rp,ASUMSI,ARUS,,v,,,L2.E6.DARURAT,,,,OP-E6.1,Beban pokok – perbaikan darurat,TB:Beban pokok – perbaikan darurat dan kerusakan,,,Petugas serah terima,
+L3.OPS41.KLAIM_PULIH_L3,3,14,Porsi kerusakan yang diklaim ke penyewa atau asuransi,Damage claimed share,%,ASUMSI,TARIF,,v,,,L2.E6.KLAIM_PULIH_PCT,,,,OP-E6.3,,,,,Admin klaim,
+L3.OPS41.HARI_KLAIM_L3,3,14,Hari klaim sampai diterima,Claim settlement days,hari,ASUMSI,KUANTITAS,,-,,,L2.E6.HARI_KLAIM,,,,OP-E6.3,,,,,Admin klaim,
+L3.OPS41.PENY_UNIT,3,11,Penyusutan per unit per bulan,Depreciation per unit-month,Rp/unit,RUMUS,TARIF,"JIKA(L2.E6.UNIT_TERSEDIA[v], L2.E6.ALOKASI[g=penyusutan armada,v] / L2.E6.UNIT_TERSEDIA[v], L1.0.NOL)",v,,,,dep,F2,,OP-E1.4,,,,,Admin armada,DEFINISI
+L3.OPS41.NILAI_BUKU_ARMADA,3,11,Nilai buku kendaraan sewa,Net book value of rental fleet,Rp,RUMUS,MEMO,JUMLAH_a(L1.11.NILAI_BUKU[a]),-,,,,,F7,,OP-E1.2,Aset tetap – kendaraan sewa,,,,Staf pembelian,DEFINISI
+L3.OPS41.LABA_LEPAS_ARMADA,3,11,Laba pelepasan kendaraan,Fleet disposal gain,Rp,RUMUS,MEMO,JUMLAH_a(L1.11.LABA_JUAL[a]),-,,,,disp,F6,,OP-E7.2; OP-E7.3,Laba (rugi) pelepasan aset tetap,,,,Staf penjualan aset,DEFINISI
+L3.OPS41.BIAYA_UNIT_HARI,3,6,Biaya per unit-hari siap,Cost per available unit-day,Rp/unit-hari,RUMUS,TARIF,L2.E6.HPP_HARI[v],v,,,,cost,,,OP-E2.4,,,,,Sales,DEFINISI
+L3.OPS41.MARGIN_UNIT_HARI,3,6,Margin per unit-hari siap,Margin per available unit-day,Rp/unit-hari,RUMUS,TARIF,L2.E6.MARGIN_HARI[v],v,,,,m,,,OP-E2.4,,,,,Sales,DEFINISI
+L3.OPS41.UTIL_SEWA,3,2,Utilisasi hari tersewa,Rental utilisation,%,RUMUS,TARIF,L2.E6.UTILISASI[v],v,,,,util,,,OP-E3.2,,,,,Petugas serah terima,DEFINISI
+L3.OPS41.HARI_CADANGAN,3,2,Unit-hari cadangan,Reserve unit-days,unit-hari,RUMUS,KUANTITAS,L2.E6.UNIT_HARI_SIAP[v] * L3.OPS41.CADANGAN_PCT[v],v,,,,,,,OP-E5.3,,,,,Dispatcher,DEFINISI
+L3.OPS41.HARI_MENGANGGUR_NETO,3,2,Unit-hari menganggur di luar cadangan,Idle unit-days excluding reserve,unit-hari,RUMUS,KUANTITAS,L2.E6.HARI_MENGANGGUR[v] - L3.OPS41.HARI_CADANGAN[v],v,,,,,,,OP-E6.4,,,,,Admin klaim,DEFINISI
+L3.OPS41.HARI_SEWA_AKTUAL,3,2,Unit-hari tersewa menurut sistem rental,Rented unit-days per rental system,unit-hari,AKTUAL,KUANTITAS,,v,,,,,,,OP-E6.4,,,Sistem rental dan register status unit,,Admin klaim,
+L3.OPS41.CEK_HARI_UNIT_SEWA,3,2,Cek unit-hari tersewa model vs sistem rental,Rented unit-days vs rental system check,unit-hari,CEK,MEMO,L2.E6.HARI_JALAN[v] - L3.OPS41.HARI_SEWA_AKTUAL[v],v,,,,,,T1,OP-E6.4,,,,,Admin klaim,
+L3.OPS41.UNIT_STATUS_SEWA,3,3,Unit berstatus tersewa menurut register,Units in rented status,unit,AKTUAL,KUANTITAS,,v,,,,,,,OP-E2.1,,,Register unit dan status,,Sales,
+L3.OPS41.CEK_KONTRAK_UNIT,3,3,Cek unit di kontrak aktif vs unit tersewa,Active contract units check,unit,CEK,MEMO,"JUMLAH_c(L3.OPS41.UNIT_TERSEWA[v,c]) - L3.OPS41.UNIT_STATUS_SEWA[v]",v,,,,,,T2,OP-E2.1,,,,,Sales,
+L3.OPS41.CEK_MUTASI_ARMADA,3,2,Cek mutasi armada vs register,Fleet roll-forward check,unit,CEK,MEMO,L2.E6.UNIT_AKHIR[v] - L2.E6.UNIT_REGISTER[v],v,,,,,,T3,OP-E1.1; OP-E7.1,,,,,Manajer armada,

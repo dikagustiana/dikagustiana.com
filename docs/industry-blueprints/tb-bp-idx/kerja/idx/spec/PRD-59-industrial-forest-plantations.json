@@ -1,0 +1,996 @@
+{
+  "slug": "prd59",
+  "file_code": "PRD-59-industrial-forest-plantations",
+  "title": "Hutan tanaman industri (Industrial forest plantations)",
+  "summary": {
+    "ringkasan": "Pemegang izin hutan tanaman industri dengan atau tanpa pabrik serpih kayu: dari perencanaan blok dan daur, pembibitan dan penanaman, pemeliharaan dan perlindungan, inventarisasi dan penilaian aset biologis, pemanenan dan pengangkutan, pengolahan serpih dan pungutan hasil hutan, sampai penjualan dan pengakuan pendapatan. Daur tanam enam sampai sepuluh tahun; kapasitas adalah luas tanaman masak tebang × riap.",
+    "batas": "Mulai dari rencana kerja dan blok; berhenti saat pendapatan diakui dan nota terbit. Bukan bagian siklus ini: pembelian pupuk, bibit luar, dan jasa (P2P), penagihan dan kas (R2C), aset tetap dan jalan (FA), pajak (TAX), pabrik pulp atau kertas yang membeli kayu (lihat PRD-19).",
+    "varian": "hutan tanaman saja (jual log) · hutan tanaman + pabrik chip · hutan tanaman terintegrasi dengan pabrik pulp (kayu dipasok ke pabrik sendiri) · kemitraan dengan petani hutan rakyat (di luar inti paket: dicatat sebagai pembelian kayu pihak ketiga)",
+    "sumber": "Engine final: E4 kohort biologis (blok × umur tanaman: luas, riap, daur) sebagai pemilik pendapatan kayu, dan E3 konversi yield (log menjadi chip) sebagai pemilik pendapatan produk olahan. Rujukan standar: PSAK 241 (agrikultur), PSAK 115 (pendapatan dari kontrak dengan pelanggan), PSAK 202 (persediaan), PSAK 216 (aset tetap untuk jalan dan prasarana hutan). Tidak ada angka benchmark.",
+    "cara_baca": "PR-E1 sampai E3 adalah kebun kayu (kohort petak × umur); PR-E4 penilaian aset biologis; PR-E5 panen; PR-E6 chip dan pungutan; PR-E7 penjualan. Engine final: E4 untuk kohort tanam dan nilai wajar, E3 untuk rendemen chip. Pemilik pendapatan per kanal: E4 menjual kayu bulat (kanal log) dan menjual kayu ke E3 lewat PORSI_INTERNAL bila ada pabrik chip atau pulp sendiri; E3 pemilik pendapatan produk olahan (chip). Kebijakan biaya (satu pilihan, berlaku seluruh paket): bibit dikapitalisasi ke persediaan bibit lalu ke aset biologis saat ditanam; biaya pemeliharaan dan perlindungan dibebankan pada periode terjadi (nilai wajar sudah dikurangi biaya penjualan, bukan biaya masa depan); keuntungan atau kerugian perubahan nilai wajar adalah pos non-tunai di luar laba kotor. Batas tertulis laba kotor (akar ue_tree): HPP memuat nilai wajar saat panen (nilai persediaan kayu), tebang dan angkut, pengolahan chip, pungutan hasil hutan, biaya pemeliharaan dibebankan, iuran izin pemanfaatan, dan penyusutan jalan hutan; di luar HPP (memo): perubahan nilai wajar aset biologis, beban keuangan. Usul penambahan lapis 1: aset biologis (nilai wajar) dan keuntungan perubahan nilai wajar sebagai pos non-tunai terpisah dari margin, utang pungutan hasil hutan, klaim asuransi tanaman; sebaiknya satu pos aset biologis dipakai bersama PRD-09 bila kebijakan sama. Kompensasi berbasis saham tidak dimodelkan."
+  },
+  "connections": [
+    "P2P bibit, pupuk, herbisida, jasa tebang dan angkut -> PR-E2, PR-E3, PR-E5",
+    "FA jalan hutan, alat berat, dan bangunan -> UE (biaya tetap per ha)",
+    "R2C tagihan penjualan kayu dan chip -> PR-E7",
+    "TAX pungutan hasil hutan dan pajak -> PR-E6",
+    "PRD-19 pabrik pulp yang membeli kayu -> PR-E7"
+  ],
+  "pages": [
+    {
+      "pid": "PR-E1",
+      "name": "Perencanaan lahan, izin, dan rencana tanam",
+      "varian": "semua varian",
+      "tujuan": "Menetapkan blok, daur, dan rencana tanam dan tebang sesuai izin pemanfaatan hutan",
+      "pemicu": "Penetapan rencana kerja umum dan tahunan",
+      "frek": "Tahunan; per perubahan izin",
+      "ue_ringkas": "Luas efektif dan daur menentukan kapasitas panen jangka panjang; izin dan peta menetapkan batas yang boleh ditanam dan ditebang.",
+      "start": "Rencana kerja tahunan",
+      "end": "Blok tanam dan tebang disahkan",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Perencana hutan",
+          "text": "Menyusun rencana kerja umum dan tahunan: luas areal izin, daur, blok tanam, blok tebang, dan target produksi per tahun.",
+          "doc": "Rencana kerja umum dan tahunan",
+          "data": "luas areal (ha), daur (tahun), target produksi (m³)",
+          "ue": "kapasitas panen tahunan = luas tanaman masak tebang × riap",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Staf GIS",
+          "text": "Memetakan blok dan petak, memperbarui luas berhutan, luas tanam, dan luas lindung dari citra dan ukur lapangan.",
+          "doc": "Peta petak, register petak",
+          "data": "luas per petak (ha), status",
+          "ue": "luas tertanam = Σ luas petak ditanami [ha]",
+          "sistem": "Sistem informasi geografis",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Luas rencana tanam melampaui luas efektif yang diizinkan?",
+          "yes": 4,
+          "no": 5,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Manajer perencanaan",
+          "text": "Mengurangi luas atau mengajukan perubahan rencana kepada regulator kehutanan.",
+          "doc": "Usulan revisi rencana",
+          "data": "selisih luas (ha), sebab",
+          "ue": "luas efektif ÷ luas izin [%]",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer perencanaan",
+          "text": "Menetapkan jenis tanaman, jarak tanam, dan sumber bibit per blok, serta jadwal daur.",
+          "doc": "Keputusan silvikultur",
+          "data": "jenis, jarak tanam, daur",
+          "ue": "riap rencana (MAI) = volume ÷ umur [m³/ha/tahun]",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer keuangan",
+          "text": "Menyusun anggaran tanam, pemeliharaan, panen, dan pungutan; menyetujui belanja modal tanam.",
+          "doc": "Anggaran tahunan",
+          "data": "biaya tanam per ha, biaya pemeliharaan per ha",
+          "ue": "biaya budidaya per ha rencana",
+          "_t": "S"
+        },
+        {
+          "n": 7,
+          "lane": "Pencatatan",
+          "actor": "Akuntan aset tetap",
+          "text": "Membayar iuran izin pemanfaatan hutan tahunan dan membangun serta merawat jalan hutan: iuran dibebankan, jalan dan prasarana dikapitalisasi dan disusutkan sepanjang umur manfaat atau volume angkut.",
+          "doc": "Bukti setor iuran, rekap biaya jalan",
+          "data": "iuran (Rp), biaya jalan (Rp), umur manfaat (tahun)",
+          "ue": "iuran izin per m³ = iuran ÷ volume terjual; penyusutan jalan per m³ = penyusutan ÷ volume terjual",
+          "sistem": "ERP aset tetap",
+          "fsli": "Beban pokok – iuran izin pemanfaatan hutan; Aset tetap – jalan dan prasarana hutan; Beban pokok – penyusutan jalan hutan",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E2",
+      "name": "Pembibitan dan penanaman",
+      "varian": "semua varian",
+      "tujuan": "Menyediakan bibit dan menanam sesuai jadwal dan jarak tanam, dengan biaya terkapitalisasi per petak",
+      "pemicu": "Jadwal tanam musim hujan",
+      "frek": "Musiman; harian saat tanam",
+      "ue_ringkas": "Bibit hidup dan kerapatan awal menentukan volume panen enam sampai delapan tahun kemudian; biaya tanam masuk aset biologis.",
+      "start": "Perintah tanam",
+      "end": "Petak tertanam dan tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer pembibitan",
+          "text": "Menyusun rencana produksi bibit dari jumlah tanam dan cadangan untuk penyulaman.",
+          "doc": "Rencana produksi bibit",
+          "data": "bibit rencana, kebutuhan sulam",
+          "ue": "bibit per ha = jarak tanam × cadangan sulam",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Mandor pembibitan",
+          "text": "Mencatat bibit diproduksi, mati, dan dikeluarkan; bahan (media, pupuk, polybag) dan HK dikapitalisasi ke persediaan bibit; bibit afkir dibebankan.",
+          "doc": "Laporan harian pembibitan",
+          "data": "bibit diproduksi dan afkir, HK, pupuk (kg)",
+          "ue": "biaya per bibit = biaya pembibitan ÷ bibit layak tanam",
+          "sistem": "Aplikasi pembibitan",
+          "fsli": "Persediaan bibit; Beban pokok – bibit afkir",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Mandor tanam",
+          "text": "Mencatat penyiapan lahan, lubang tanam, pupuk dasar, dan penanaman per petak; bibit ditanam dipindah dari persediaan bibit ke aset biologis pada nilai wajar saat penanaman.",
+          "doc": "Laporan harian tanam",
+          "data": "ha tanam, bibit tertanam, HK",
+          "ue": "biaya tanam per ha",
+          "sistem": "Aplikasi lapangan",
+          "fsli": "Aset biologis – tanaman bertambah; Persediaan bibit berkurang",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Persen hidup pada uji sensus awal di bawah standar?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Asisten kebun",
+          "text": "Menjadwalkan penyulaman dan mencatat sebab kematian (kekeringan, hama, bibit); biaya sulam ditambahkan ke petak.",
+          "doc": "Catatan penyulaman",
+          "data": "pohon disulam, sebab",
+          "ue": "persen hidup = pohon hidup ÷ pohon ditanam [%]",
+          "fsli": "Aset biologis – tanaman bertambah",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan aset biologis",
+          "text": "Mencatat biaya sampai tanaman terdaftar di register petak; biaya langsung dan overhead alokasi tertanam sebagai aset biologis atau diukur pada nilai wajar.",
+          "doc": "Rekap biaya tanam per petak",
+          "data": "biaya tanam kumulatif per petak",
+          "ue": "biaya budidaya per ha kumulatif",
+          "sistem": "ERP aset biologis",
+          "fsli": "Aset biologis – tanaman",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E3",
+      "name": "Pemeliharaan, perlindungan, dan pertumbuhan",
+      "varian": "semua varian",
+      "tujuan": "Merawat tanaman sampai masak tebang dan melindungi dari api, hama, dan perambahan",
+      "pemicu": "Jadwal pemeliharaan berdasar umur tanaman",
+      "frek": "Harian; per rotasi",
+      "ue_ringkas": "Pemeliharaan menentukan riap; kebakaran dan hama mengurangi volume dan nilai wajar.",
+      "start": "Jadwal pemeliharaan",
+      "end": "Pemeliharaan tercatat per petak",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Asisten kebun",
+          "text": "Menetapkan kegiatan per umur: pembersihan gulma, pemupukan, penjarangan, dan pemangkasan.",
+          "doc": "Rencana pemeliharaan",
+          "data": "kegiatan, dosis, ha",
+          "ue": "biaya pemeliharaan per ha per tahun",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Mandor rawat",
+          "text": "Mencatat ha dirawat, pupuk dan herbisida terpakai, dan HK per petak; biaya pemeliharaan dibebankan pada periode terjadi (tidak dikapitalisasi ke aset biologis).",
+          "doc": "Laporan harian mandor",
+          "data": "ha, pupuk (kg), herbisida (l), HK",
+          "ue": "pemeliharaan per ha = (bahan + upah) ÷ ha",
+          "sistem": "Aplikasi lapangan",
+          "fsli": "Beban pokok – pemeliharaan tanaman; Persediaan pupuk berkurang",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Petugas perlindungan hutan",
+          "text": "Mencatat kejadian api, hama, penyakit, dan perambahan dengan luas terdampak.",
+          "doc": "Laporan kejadian perlindungan",
+          "data": "luas terdampak (ha), jenis kejadian",
+          "ue": "luas rusak ÷ luas tertanam [%]",
+          "sistem": "Aplikasi patroli",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Ada kerusakan tanaman yang mengurangi volume atau nilai wajar?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset biologis",
+          "text": "Mengurangi aset biologis pada petak terdampak dan mencatat kerugian atau klaim asuransi; menyesuaikan riap.",
+          "doc": "Berita acara kerusakan",
+          "data": "luas dan nilai terdampak (Rp)",
+          "ue": "kerugian karena kerusakan per ha",
+          "fsli": "Kerugian perubahan nilai wajar aset biologis; Klaim asuransi",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer kebun",
+          "text": "Memperbarui riap (MAI) aktual dari plot ukur permanen untuk estimasi volume tegakan.",
+          "doc": "Laporan plot ukur permanen",
+          "data": "diameter, tinggi, kerapatan, riap",
+          "ue": "riap aktual vs rencana [%]",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E4",
+      "name": "Inventarisasi tegakan dan penilaian aset biologis",
+      "varian": "semua varian",
+      "tujuan": "Mengukur volume tegakan dan menilai aset biologis pada nilai wajar dikurangi biaya penjualan",
+      "pemicu": "Akhir periode pelaporan; inventarisasi menjelang tebang",
+      "frek": "Tahunan atau semesteran",
+      "ue_ringkas": "Volume tegakan, harga kayu, dan tingkat diskonto menggerakkan nilai wajar dan laba rugi non-tunai, terpisah dari margin kas.",
+      "start": "Akhir periode",
+      "end": "Nilai wajar aset biologis dijurnal",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Rimbawan inventarisasi",
+          "text": "Mengukur tegakan menurut plot sampel (inventarisasi) dan memperkirakan volume per petak dan umur; hasil dibandingkan dengan volume model (luas × riap × umur).",
+          "doc": "Laporan cruising",
+          "data": "volume tegakan (m³), umur, jumlah pohon",
+          "ue": "stok tegakan = Σ volume petak [m³]",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan aset biologis",
+          "text": "Menyusun model nilai wajar: arus kas dari volume panen, harga kayu, biaya panen dan angkut, dan tingkat diskonto.",
+          "doc": "Model nilai wajar aset biologis",
+          "data": "harga kayu (Rp/m³), biaya panen (Rp/m³), diskonto (%)",
+          "ue": "nilai wajar per ha = (volume × (harga − biaya)) diskonto",
+          "sistem": "Lembar model nilai wajar",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset biologis",
+          "text": "Menjurnal selisih nilai wajar periode ini terhadap nilai tercatat setelah tambahan biaya tanam dan pengurangan karena panen.",
+          "doc": "Rekonsiliasi nilai wajar",
+          "data": "nilai awal, tambahan, panen, nilai akhir (Rp)",
+          "ue": "perubahan nilai wajar = akhir − awal − tambahan + panen",
+          "sistem": "ERP aset biologis",
+          "fsli": "Keuntungan (kerugian) perubahan nilai wajar aset biologis; Aset biologis – tanaman (nilai wajar)",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Perubahan nilai wajar di luar rentang yang dapat dijelaskan oleh volume dan harga?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer keuangan",
+          "text": "Meninjau asumsi dan membuat catatan pembenaran sebelum jurnal disahkan.",
+          "doc": "Memo peninjauan asumsi",
+          "data": "selisih (Rp), asumsi",
+          "ue": "nilai wajar vs biaya perolehan [%]",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer keuangan",
+          "text": "Menyajikan aset biologis, rekonsiliasi saldo, dan pengungkapan asumsi.",
+          "doc": "Laporan aset biologis",
+          "data": "saldo aset, perubahan",
+          "ue": "aset biologis per ha",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E5",
+      "name": "Pemanenan dan pengangkutan",
+      "varian": "semua varian",
+      "tujuan": "Menebang blok masak tebang, menyaradkan, mengangkut ke tempat penimbunan, dan mengukur volume",
+      "pemicu": "Rencana tebang tahunan",
+      "frek": "Harian saat musim tebang",
+      "ue_ringkas": "Volume per hektar dan biaya tebang-angkut per m³ menentukan margin kayu; produktivitas lapangan dan jarak angkut menggeser biaya.",
+      "start": "Rencana tebang",
+      "end": "Kayu bulat di tempat penimbunan terukur",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Perencana panen",
+          "text": "Menetapkan blok tebang dan urutan, kontraktor, alat, dan jalan angkut.",
+          "doc": "Rencana tebang dan angkut",
+          "data": "ha tebang, volume rencana (m³), jarak angkut (km)",
+          "ue": "biaya angkut per m³ = jarak × tarif",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Pengawas tebang",
+          "text": "Mencatat penebangan, penyaradan, dan pembagian batang: ha tebang, jumlah batang, volume dan sortimen.",
+          "doc": "Laporan harian tebang, daftar batang",
+          "data": "volume tebang (m³), sortimen",
+          "ue": "volume per ha = volume tebang ÷ ha tebang; produktivitas tebang (m³/HOK)",
+          "sistem": "Aplikasi lapangan",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Petugas pengukuran kayu",
+          "text": "Mengukur dan mencatat kayu di tempat penimbunan sesuai standar tata usaha kayu: volume dan sortimen.",
+          "doc": "Daftar hasil hutan, berita acara ukur",
+          "data": "volume ukur (m³), kelas diameter",
+          "ue": "rendemen log layak jual = volume jual ÷ volume tebang",
+          "sistem": "Sistem informasi penatausahaan kayu",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Volume ukur di tempat penimbunan berbeda dari volume tebang melebihi batas kebijakan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer panen",
+          "text": "Menyelidiki kehilangan (limbah, tertinggal, tercecer) dan mencatat sebab.",
+          "doc": "Laporan selisih volume",
+          "data": "selisih (m³), sebab",
+          "ue": "porsi limbah tebang [%]",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan biaya",
+          "text": "Memindahkan nilai wajar petak yang ditebang dari aset biologis ke persediaan kayu bulat pada nilai wajar dikurangi biaya penjualan saat panen; menghimpun biaya tebang dan angkut.",
+          "doc": "Jurnal panen, rekap biaya tebang-angkut",
+          "data": "nilai wajar saat panen (Rp), biaya tebang-angkut (Rp)",
+          "ue": "biaya panen per m³ = biaya ÷ volume ukur",
+          "sistem": "ERP persediaan",
+          "fsli": "Persediaan kayu bulat; Aset biologis – tanaman berkurang; Beban pokok – tebang dan angkut",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E6",
+      "name": "Pengolahan, persediaan kayu, dan pungutan",
+      "varian": "hutan tanaman + chip, hutan tanaman saja",
+      "tujuan": "Mengolah kayu menjadi serpih atau menyimpan sebagai kayu bulat, dan menghitung pungutan negara",
+      "pemicu": "Kayu tiba di tempat penimbunan atau pabrik chip",
+      "frek": "Harian; bulanan",
+      "ue_ringkas": "Rendemen chip dan penyusutan stok menentukan volume jual; pungutan menjadi biaya wajib per m³.",
+      "start": "Kayu tiba di penimbunan",
+      "end": "Persediaan dan pungutan tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Supervisor penimbunan",
+          "text": "Menetapkan alokasi kayu ke penjualan log atau pengolahan chip berdasar permintaan.",
+          "doc": "Rencana alokasi kayu",
+          "data": "volume alokasi (m³)",
+          "ue": "porsi log dan chip [%]",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Operator pabrik chip",
+          "text": "Mencatat log masuk, chip dihasilkan, dan limbah kulit.",
+          "doc": "Laporan produksi chip",
+          "data": "log diolah (m³), chip (ton kering), limbah (ton)",
+          "ue": "rendemen chip = ton chip kering ÷ m³ log",
+          "sistem": "Sistem produksi",
+          "fsli": "Persediaan chip; Persediaan kayu bulat berkurang",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Petugas pungutan",
+          "text": "Menghitung pungutan negara atas hasil hutan (provisi sumber daya hutan dan dana reboisasi bila berlaku) per volume dan sortimen, dan menyetor.",
+          "doc": "Perhitungan pungutan, bukti setor",
+          "data": "volume (m³), tarif pungutan",
+          "ue": "pungutan per m³ = tarif per sortimen",
+          "sistem": "Sistem penatausahaan",
+          "fsli": "Beban pungutan hasil hutan; Utang pungutan",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Selisih opname stok kayu terhadap buku melebihi batas kebijakan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan persediaan",
+          "text": "Mencatat susut (penyusutan kadar air, hilang, tercecer) dan memperbarui stok buku.",
+          "doc": "Berita acara opname",
+          "data": "selisih (m³), sebab",
+          "ue": "susut = selisih ÷ stok buku [%]",
+          "fsli": "Beban pokok – susut dan selisih opname",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan persediaan",
+          "text": "Menilai persediaan pada biaya (nilai wajar saat panen ditambah biaya olah) atau nilai realisasi neto bila lebih rendah.",
+          "doc": "Laporan persediaan kayu",
+          "data": "saldo (m³, Rp)",
+          "ue": "nilai persediaan per m³",
+          "sistem": "ERP persediaan",
+          "fsli": "Persediaan kayu bulat dan chip",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E7",
+      "name": "Penjualan, legalitas, dan pengakuan pendapatan",
+      "varian": "semua varian",
+      "tujuan": "Menjual kayu dan chip ke pabrik pulp atau pembeli lain, menyerahkan dokumen legalitas, dan mengakui pendapatan",
+      "pemicu": "Pesanan atau kontrak pasok",
+      "frek": "Per pengiriman; bulanan",
+      "ue_ringkas": "Harga per ton atau m³ dan volume kirim ditentukan kontrak; legalitas kayu menentukan boleh tidaknya diekspor atau dijual.",
+      "start": "Pesanan pasok",
+      "end": "Pendapatan diakui dan nota terbit",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer penjualan",
+          "text": "Menandatangani kontrak pasok (volume, mutu, rumus harga, kadar air) dengan pabrik pulp dan pembeli lain.",
+          "doc": "Kontrak pasok",
+          "data": "volume kontrak, rumus harga",
+          "ue": "harga kontrak rata-rata (Rp/ton atau Rp/m³)",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Petugas pengiriman",
+          "text": "Mencatat muatan, menimbang di tempat muat, dan menerbitkan dokumen angkut hasil hutan dan sertifikat legalitas.",
+          "doc": "Surat jalan, dokumen legalitas kayu",
+          "data": "berat atau volume kirim, nomor dokumen",
+          "ue": "volume kirim = Σ surat jalan",
+          "sistem": "Sistem penatausahaan",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Petugas penerimaan pembeli",
+          "text": "Pembeli menimbang dan menguji kadar air, mutu; hasil terima menjadi dasar tagihan.",
+          "doc": "Tiket timbang terima, hasil uji mutu",
+          "data": "berat terima, kadar air",
+          "ue": "selisih kirim-terima [%]; potongan mutu (Rp/ton)",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Selisih kirim dan terima atau potongan mutu melebihi batas kontrak?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer penjualan",
+          "text": "Menegosiasikan dan mencatat potongan harga atau retur.",
+          "doc": "Nota potongan",
+          "data": "nilai potongan (Rp)",
+          "ue": "potongan ÷ pendapatan kotor [%]",
+          "fsli": "Pendapatan usaha – potongan harga dan retur",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan pendapatan",
+          "text": "Mengakui pendapatan saat kayu atau chip diserahkan; memindahkan persediaan (nilai wajar saat panen ditambah biaya olah) ke beban pokok; menyerahkan tagihan ke piutang. Kayu yang dipasok ke pabrik chip atau pulp sendiri diperlakukan sebagai porsi internal, bukan pendapatan.",
+          "doc": "Nota penjualan, jurnal pendapatan",
+          "data": "volume terima × harga (Rp)",
+          "ue": "pendapatan = volume terima × harga kontrak",
+          "sistem": "ERP pendapatan",
+          "fsli": "Pendapatan usaha – penjualan kayu dan chip; Beban pokok penjualan; Piutang usaha",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    }
+  ],
+  "ue_tree": {
+    "inti": "Laba kotor per m³ = harga kontrak − (nilai wajar saat panen + tebang-angkut + olah + pungutan + pemeliharaan dibebankan + iuran izin + penyusutan jalan) per m³; volume per ha tebang = riap × daur × persen hidup. Perubahan nilai wajar aset biologis adalah memo non-tunai di luar laba kotor.",
+    "nodes": [
+      {
+        "id": "m",
+        "parent": null,
+        "label": "Laba kotor per m³ terjual",
+        "formula": "harga per m³ − biaya per m³ dalam batas HPP",
+        "unit": "Rp/m³",
+        "lever": "hasil",
+        "steps": "PR-E7.6",
+        "fsli": "Laba kotor",
+        "_t": "N",
+        "i": "m"
+      },
+      {
+        "id": "p",
+        "parent": "m",
+        "label": "Harga per m³ terjual",
+        "formula": "harga kontrak − potongan",
+        "unit": "Rp/m³",
+        "lever": "harga",
+        "steps": "PR-E7.6",
+        "fsli": "Pendapatan usaha",
+        "_t": "N",
+        "i": "p"
+      },
+      {
+        "id": "pc",
+        "parent": "p",
+        "label": "Potongan mutu dan retur",
+        "formula": "potongan ÷ pendapatan kotor",
+        "unit": "%",
+        "lever": "harga",
+        "steps": "PR-E7.3, PR-E7.5",
+        "_t": "N",
+        "i": "pc"
+      },
+      {
+        "id": "v",
+        "parent": "m",
+        "label": "Volume terjual",
+        "formula": "Σ volume terima",
+        "unit": "m³",
+        "lever": "volume",
+        "steps": "PR-E7.3",
+        "_t": "N",
+        "i": "v"
+      },
+      {
+        "id": "hv",
+        "parent": "v",
+        "label": "Volume panen",
+        "formula": "luas tebang × volume per ha",
+        "unit": "m³",
+        "lever": "volume",
+        "steps": "PR-E5.3",
+        "_t": "N",
+        "i": "hv"
+      },
+      {
+        "id": "vh",
+        "parent": "hv",
+        "label": "Volume per ha tebang",
+        "formula": "riap × umur daur × persen hidup",
+        "unit": "m³/ha",
+        "lever": "volume",
+        "steps": "PR-E5.2, PR-E3.6",
+        "_t": "N",
+        "i": "vh"
+      },
+      {
+        "id": "mai",
+        "parent": "vh",
+        "label": "Riap rata-rata (MAI)",
+        "formula": "volume tegakan ÷ umur",
+        "unit": "m³/ha/tahun",
+        "lever": "volume",
+        "steps": "PR-E3.6, PR-E4.1",
+        "_t": "N",
+        "i": "mai"
+      },
+      {
+        "id": "sv",
+        "parent": "vh",
+        "label": "Persen hidup tanaman",
+        "formula": "pohon hidup ÷ pohon ditanam",
+        "unit": "%",
+        "lever": "volume",
+        "steps": "PR-E2.5",
+        "_t": "N",
+        "i": "sv"
+      },
+      {
+        "id": "lo",
+        "parent": "hv",
+        "label": "Porsi limbah tebang dan susut",
+        "formula": "selisih volume ÷ volume tebang",
+        "unit": "%",
+        "lever": "volume",
+        "steps": "PR-E5.5, PR-E6.5",
+        "_t": "N",
+        "i": "lo"
+      },
+      {
+        "id": "rc",
+        "parent": "v",
+        "label": "Rendemen chip",
+        "formula": "ton chip kering ÷ m³ log",
+        "unit": "t/m³",
+        "lever": "volume",
+        "steps": "PR-E6.2",
+        "_t": "N",
+        "i": "rc"
+      },
+      {
+        "id": "c",
+        "parent": "m",
+        "label": "Biaya per m³ terjual (dalam batas HPP)",
+        "formula": "nilai wajar saat panen + tebang-angkut + olah + pungutan + pemeliharaan dibebankan + iuran izin + penyusutan jalan",
+        "unit": "Rp/m³",
+        "lever": "biaya",
+        "steps": "PR-E5.6",
+        "fsli": "Beban pokok pendapatan",
+        "_t": "N",
+        "i": "c"
+      },
+      {
+        "id": "bd",
+        "parent": "c",
+        "label": "Nilai wajar saat panen per m³ (biaya persediaan kayu)",
+        "formula": "nilai wajar saat panen ÷ volume",
+        "unit": "Rp/m³",
+        "lever": "biaya",
+        "steps": "PR-E5.6",
+        "_t": "N",
+        "i": "bd"
+      },
+      {
+        "id": "pl",
+        "parent": "bd",
+        "label": "Biaya tanam per ha (kapitalisasi awal)",
+        "formula": "(bibit + biaya tanam) ÷ ha tanam",
+        "unit": "Rp/ha",
+        "lever": "biaya",
+        "steps": "PR-E2.2; PR-E2.3",
+        "_t": "N",
+        "i": "pl"
+      },
+      {
+        "id": "mt",
+        "parent": "c",
+        "label": "Biaya pemeliharaan dibebankan per m³ terjual",
+        "formula": "Σ beban pemeliharaan periode ÷ volume terjual",
+        "unit": "Rp/m³",
+        "lever": "biaya",
+        "steps": "PR-E3.2",
+        "_t": "N",
+        "i": "mt"
+      },
+      {
+        "id": "hc",
+        "parent": "c",
+        "label": "Biaya tebang-angkut per m³",
+        "formula": "tarif tebang + jarak × tarif angkut",
+        "unit": "Rp/m³",
+        "lever": "biaya",
+        "steps": "PR-E5.1, PR-E5.6",
+        "_t": "N",
+        "i": "hc"
+      },
+      {
+        "id": "lv",
+        "parent": "c",
+        "label": "Pungutan hasil hutan per m³",
+        "formula": "tarif per sortimen",
+        "unit": "Rp/m³",
+        "lever": "biaya",
+        "steps": "PR-E6.3",
+        "_t": "N",
+        "i": "lv"
+      },
+      {
+        "id": "ar",
+        "parent": "m",
+        "label": "Memo: perubahan nilai wajar aset biologis per ha (non-tunai, di luar laba kotor)",
+        "formula": "nilai akhir − awal − tambahan + panen",
+        "unit": "Rp/ha",
+        "lever": "memo",
+        "steps": "PR-E4.3",
+        "fsli": "Keuntungan (kerugian) perubahan nilai wajar aset biologis",
+        "_t": "N",
+        "i": "ar"
+      },
+      {
+        "id": "iz",
+        "parent": "c",
+        "label": "Iuran izin pemanfaatan per m³",
+        "formula": "iuran tahunan ÷ volume terjual",
+        "unit": "Rp/m³",
+        "lever": "biaya",
+        "steps": "PR-E1.7",
+        "fsli": "Beban pokok pendapatan",
+        "_t": "N",
+        "i": "iz"
+      },
+      {
+        "id": "jl",
+        "parent": "c",
+        "label": "Penyusutan jalan hutan per m³",
+        "formula": "penyusutan jalan ÷ volume terjual",
+        "unit": "Rp/m³",
+        "lever": "biaya",
+        "steps": "PR-E1.7",
+        "_t": "N",
+        "i": "jl"
+      }
+    ]
+  },
+  "fsli_map": {
+    "rows": [
+      {
+        "fsli": "Persediaan bibit",
+        "lk": "BS",
+        "steps": "PR-E2.2, PR-E2.3",
+        "driver": "bibit diproduksi − ditanam − afkir",
+        "var": "biaya per bibit"
+      },
+      {
+        "fsli": "Beban pokok – bibit afkir",
+        "lk": "P&L",
+        "steps": "PR-E2.2",
+        "driver": "bibit afkir × biaya per bibit",
+        "var": "persen afkir"
+      },
+      {
+        "fsli": "Aset biologis – tanaman (tanam dan sulam)",
+        "lk": "BS",
+        "steps": "PR-E2.3, PR-E2.5, PR-E2.6",
+        "driver": "bibit dari persediaan + biaya tanam + sulam per petak",
+        "var": "biaya tanam per ha"
+      },
+      {
+        "fsli": "Beban pokok – pemeliharaan tanaman",
+        "lk": "P&L",
+        "steps": "PR-E3.2",
+        "driver": "ha rawat × (bahan + upah)",
+        "var": "biaya pemeliharaan per ha"
+      },
+      {
+        "fsli": "Kerugian perubahan nilai wajar aset biologis – kerusakan",
+        "lk": "P&L",
+        "steps": "PR-E3.5",
+        "driver": "luas rusak × nilai wajar per ha",
+        "var": "luas rusak"
+      },
+      {
+        "fsli": "Klaim asuransi tanaman",
+        "lk": "BS",
+        "steps": "PR-E3.5",
+        "driver": "nilai kerusakan yang diklaim",
+        "var": "—"
+      },
+      {
+        "fsli": "Keuntungan (kerugian) perubahan nilai wajar aset biologis",
+        "lk": "P&L",
+        "steps": "PR-E4.3",
+        "driver": "volume tegakan × (harga − biaya) didiskonto, selisih periode",
+        "var": "volume tegakan, harga kayu"
+      },
+      {
+        "fsli": "Aset biologis – tanaman (nilai wajar)",
+        "lk": "BS",
+        "steps": "PR-E4.3, PR-E5.6",
+        "driver": "nilai wajar tegakan",
+        "var": "nilai wajar per ha"
+      },
+      {
+        "fsli": "Beban pokok – tebang dan angkut",
+        "lk": "P&L",
+        "steps": "PR-E5.6",
+        "driver": "volume × tarif tebang dan angkut",
+        "var": "biaya tebang-angkut per m³"
+      },
+      {
+        "fsli": "Persediaan kayu bulat",
+        "lk": "BS",
+        "steps": "PR-E5.6, PR-E6.2, PR-E6.6",
+        "driver": "nilai wajar saat panen + biaya olah",
+        "var": "volume stok"
+      },
+      {
+        "fsli": "Persediaan chip",
+        "lk": "BS",
+        "steps": "PR-E6.2, PR-E6.6",
+        "driver": "log diolah × rendemen",
+        "var": "rendemen chip"
+      },
+      {
+        "fsli": "Beban pungutan hasil hutan",
+        "lk": "P&L",
+        "steps": "PR-E6.3",
+        "driver": "volume × tarif pungutan per sortimen",
+        "var": "pungutan per m³"
+      },
+      {
+        "fsli": "Utang pungutan hasil hutan",
+        "lk": "BS",
+        "steps": "PR-E6.3",
+        "driver": "pungutan terutang − disetor",
+        "var": "—"
+      },
+      {
+        "fsli": "Beban pokok – susut dan selisih opname kayu",
+        "lk": "P&L",
+        "steps": "PR-E6.5",
+        "driver": "selisih fisik terhadap buku",
+        "var": "porsi limbah"
+      },
+      {
+        "fsli": "Pendapatan usaha – penjualan kayu dan chip",
+        "lk": "P&L",
+        "steps": "PR-E7.6",
+        "driver": "volume terima × harga kontrak",
+        "var": "harga kontrak"
+      },
+      {
+        "fsli": "Pendapatan usaha – potongan harga dan retur",
+        "lk": "P&L",
+        "steps": "PR-E7.5",
+        "driver": "nilai potongan",
+        "var": "potongan mutu"
+      },
+      {
+        "fsli": "Beban pokok penjualan",
+        "lk": "P&L",
+        "steps": "PR-E7.6",
+        "driver": "volume terjual × biaya per m³",
+        "var": "biaya per m³"
+      },
+      {
+        "fsli": "Piutang usaha",
+        "lk": "BS",
+        "steps": "PR-E7.6",
+        "driver": "tagihan terbit − diterima",
+        "var": "umur piutang"
+      },
+      {
+        "fsli": "Aset tetap – jalan dan prasarana hutan",
+        "lk": "BS",
+        "steps": "PR-E1.7",
+        "driver": "biaya jalan dikapitalisasi − penyusutan",
+        "var": "biaya jalan per km"
+      },
+      {
+        "fsli": "Beban pokok – penyusutan jalan hutan",
+        "lk": "P&L",
+        "steps": "PR-E1.7",
+        "driver": "nilai tercatat ÷ umur manfaat atau volume angkut",
+        "var": "penyusutan per m³"
+      },
+      {
+        "fsli": "Beban pokok – iuran izin pemanfaatan hutan",
+        "lk": "P&L",
+        "steps": "PR-E1.7",
+        "driver": "iuran tahunan menurut izin",
+        "var": "iuran per m³"
+      }
+    ],
+    "tie": [
+      {
+        "cek": "Luas tertanam model lawan peta resmi",
+        "model": "Register petak (PR-E1.2) dan tanam (PR-E2.3)",
+        "lapor": "Hasil ukur peta GIS, citra, dan peta izin dari regulator kehutanan",
+        "selisih": "Dijelaskan oleh petak baru dan perubahan batas bertanggal",
+        "status": "Pembanding eksternal: peta dan citra"
+      },
+      {
+        "cek": "Volume ukur di penimbunan lawan daftar hasil hutan",
+        "model": "Volume tebang (PR-E5.2) − limbah tercatat (PR-E5.5)",
+        "lapor": "Daftar hasil hutan resmi dan tiket timbang di penimbunan",
+        "selisih": "Dijelaskan penuh oleh limbah yang tercatat",
+        "status": "Pembanding eksternal: dokumen penatausahaan"
+      },
+      {
+        "cek": "Stok kayu model lawan opname fisik",
+        "model": "Kartu stok: awal + panen − jual − olah − susut (PR-E5.3, PR-E6.2, PR-E7.2)",
+        "lapor": "Opname fisik dan saldo persediaan buku besar",
+        "selisih": "Dijelaskan oleh susut PR-E6.5",
+        "status": "Pembanding: opname lawan model"
+      },
+      {
+        "cek": "Pendapatan model lawan tiket timbang pembeli dan buku besar",
+        "model": "Tiket timbang terima (PR-E7.3) × harga kontrak − potongan",
+        "lapor": "Tiket timbang dan hasil uji pembeli serta saldo pendapatan di buku besar",
+        "selisih": "Dijelaskan oleh potongan dan retur tercatat",
+        "status": "Pembanding eksternal: dokumen pembeli dan GL"
+      },
+      {
+        "cek": "Volume tegakan model lawan inventarisasi lapangan",
+        "model": "Luas × riap × umur per petak (PR-E3.6, PR-E4.1)",
+        "lapor": "Hasil cruising plot sampel dan laporan plot ukur permanen",
+        "selisih": "Selisih memicu pembaruan riap; di luar toleransi ditinjau oleh PR-E4.5",
+        "status": "Pembanding terukur: inventarisasi lapangan"
+      },
+      {
+        "cek": "Nilai wajar aset biologis lawan laporan penilai",
+        "model": "Model nilai wajar (PR-E4.2): volume × (harga − biaya) didiskontokan",
+        "lapor": "Laporan penilai independen dan harga kayu pasar yang dapat diamati",
+        "selisih": "Dijelaskan oleh perbedaan asumsi harga dan diskonto yang dicatat di memo PR-E4.5",
+        "status": "Pembanding eksternal: laporan penilai"
+      },
+      {
+        "cek": "Pungutan model lawan bukti setor",
+        "model": "Volume per sortimen × tarif (PR-E6.3)",
+        "lapor": "Bukti setor ke negara dan tagihan regulator",
+        "selisih": "Dijelaskan oleh pungutan terutang belum disetor",
+        "status": "Pembanding eksternal: bukti setor"
+      }
+    ],
+    "catatan": "Perubahan nilai wajar aset biologis tidak sama dengan margin kas; bacalah terpisah dan di luar laba kotor. Biaya pemeliharaan dibebankan (bukan dikapitalisasi) dan bibit dikapitalisasi lewat persediaan bibit; kebijakan ini berlaku untuk seluruh paket. Bila entitas memakai model biaya karena nilai wajar tidak dapat diukur andal, pos keuntungan nilai wajar tidak berlaku dan biaya tanam menjadi persediaan tanaman."
+  }
+}

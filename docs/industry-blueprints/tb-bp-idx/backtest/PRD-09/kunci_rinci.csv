@@ -1,0 +1,280 @@
+id,indeks,periode,nilai
+L2.E4.POP,h=blok tanaman belum menghasilkan,2027-01,52957.600000
+L2.E4.EKOR_HARI,h=blok tanaman belum menghasilkan,2027-01,1642342.800000
+L2.E4.UMUR,h=blok tanaman belum menghasilkan,2027-01,571.000000
+L2.E4.HASIL_KG,h=blok tanaman belum menghasilkan,2027-01,0.000000
+L2.E4.JAM_ORANG_H,h=blok tanaman belum menghasilkan,2027-01,13634.250000
+L2.E4.POP,h=blok tanaman menghasilkan muda,2027-01,94471.650000
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan muda,2027-01,2929060.575000
+L2.E4.UMUR,h=blok tanaman menghasilkan muda,2027-01,2031.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan muda,2027-01,902150.657100
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan muda,2027-01,18237.153722
+L2.E4.POP,h=blok tanaman menghasilkan prima,2027-01,164950.500000
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan prima,2027-01,5114232.750000
+L2.E4.UMUR,h=blok tanaman menghasilkan prima,2027-01,4031.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan prima,2027-01,2454831.720000
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan prima,2027-01,37013.677885
+L2.E4.POP,h=blok tanaman menghasilkan tua,2027-01,69958.000000
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan tua,2027-01,2169349.000000
+L2.E4.UMUR,h=blok tanaman menghasilkan tua,2027-01,7331.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan tua,2027-01,902449.184000
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan tua,2027-01,15307.906250
+L2.E4.JAM_KURANG,s=hamparan tanaman belum menghasilkan,2027-01,4884.250000
+L2.E4.JAM_KURANG,s=hamparan tanaman menghasilkan,2027-01,558.737857
+L2.E4.SALDO_HASIL,p=TBS panen kebun,2027-01,76712767.679519
+L2.E4.UPAH_VARIABEL,,2027-01,231792102.902591
+L2.E4.PAKAI_M,m=pupuk,2027-01,209569.824750
+L2.E4.BELI_RP,m=pupuk,2027-01,1405918627.149252
+L2.E4.PAKAI_M,m=herbisida dan pestisida,2027-01,5235.308250
+L2.E4.BELI_RP,m=herbisida dan pestisida,2027-01,629459781.556492
+L2.E4.UTIL_RATA,,2027-01,0.932729
+L2.E4.UPAH_H,h=blok tanaman belum menghasilkan,2027-01,274678931.762649
+L2.E4.OVH_H,h=blok tanaman belum menghasilkan,2027-01,171886952.473073
+L2.E4.KAPITAL,h=blok tanaman belum menghasilkan,2027-01,693941561.035722
+L2.E4.KEMATIAN_RP,h=blok tanaman belum menghasilkan,2027-01,22955153.248829
+L2.E4.AMORT,h=blok tanaman belum menghasilkan,2027-01,0.000000
+L2.E4.BIO_BIAYA,h=blok tanaman belum menghasilkan,2027-01,28670986407.786893
+L2.E4.UPAH_H,h=blok tanaman menghasilkan muda,2027-01,367410154.784262
+L2.E4.OVH_H,h=blok tanaman menghasilkan muda,2027-01,271131180.514726
+L2.E4.KAPITAL,h=blok tanaman menghasilkan muda,2027-01,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan muda,2027-01,11550000.000000
+L2.E4.AMORT,h=blok tanaman menghasilkan muda,2027-01,167458519.298246
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan muda,2027-01,38320991480.701754
+L2.E4.UPAH_H,h=blok tanaman menghasilkan prima,2027-01,745686598.232610
+L2.E4.OVH_H,h=blok tanaman menghasilkan prima,2027-01,524147158.758618
+L2.E4.KAPITAL,h=blok tanaman menghasilkan prima,2027-01,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan prima,2027-01,15600000.000000
+L2.E4.AMORT,h=blok tanaman menghasilkan prima,2027-01,314442224.390244
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan prima,2027-01,51669957775.609756
+L2.E4.UPAH_H,h=blok tanaman menghasilkan tua,2027-01,308396819.500360
+L2.E4.OVH_H,h=blok tanaman menghasilkan tua,2027-01,226995084.838555
+L2.E4.KAPITAL,h=blok tanaman menghasilkan tua,2027-01,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan tua,2027-01,4320000.000000
+L2.E4.AMORT,h=blok tanaman menghasilkan tua,2027-01,122227989.041096
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan tua,2027-01,7073452010.958904
+L2.E4.HPP_KG,p=TBS panen kebun,2027-01,1127.904948
+L2.E4.JUAL_P,p=TBS panen kebun,2027-01,4228023.741530
+L2.E4.IF_HPP,,2027-01,4824136377.578026
+L2.E3.VOL_PROD,p=CPO,2027-01,1598664.516129
+L2.E3.INPUT_UNIT,p=CPO,2027-01,7613268.230575
+L2.E3.UTIL_PENENTU,,2027-01,0.788123
+L2.E3.FAKTOR_SERAP,,2027-01,1.000000
+L2.E3.UPAH_VARIABEL,,2027-01,100672377.527996
+L2.E3.PAKAI_M,m=TBS kebun sendiri,2027-01,3958899.479899
+L2.E3.HARGA_BAHAN,m=TBS kebun sendiri,2027-01,1127.904948
+L2.E3.BELI_RP,m=TBS kebun sendiri,2027-01,4384528794.176981
+L2.E3.PAKAI_M,m=TBS plasma,2027-01,1903317.057644
+L2.E3.HARGA_BAHAN,m=TBS plasma,2027-01,2626.804124
+L2.E3.BELI_RP,m=TBS plasma,2027-01,4905630007.815201
+L2.E3.PAKAI_M,m=TBS pihak ketiga,2027-01,1751051.693032
+L2.E3.HARGA_BAHAN,m=TBS pihak ketiga,2027-01,2576.842105
+L2.E3.BELI_RP,m=TBS pihak ketiga,2027-01,4445729162.410969
+L2.E3.PAKAI_M,m=jasa angkut TBS,2027-01,5862216.537543
+L2.E3.HARGA_BAHAN,m=jasa angkut TBS,2027-01,120.000000
+L2.E3.BELI_RP,m=jasa angkut TBS,2027-01,703465984.505117
+L2.E3.PAKAI_M,m=bahan kimia dan penolong PKS,2027-01,2329.660079
+L2.E3.HARGA_BAHAN,m=bahan kimia dan penolong PKS,2027-01,25000.000000
+L2.E3.BELI_RP,m=bahan kimia dan penolong PKS,2027-01,52692621.774559
+L2.E3.VOL_IKUTAN,b=tandan kosong,2027-01,1674919.010726
+L2.E3.PDPT_IKUTAN,b=tandan kosong,2027-01,70474541.380392
+L2.E3.SALDO_IKUTAN,b=tandan kosong,2027-01,5965553.334067
+L2.E3.VOL_IKUTAN,b=inti sawit,2027-01,383099.657363
+L2.E3.PDPT_IKUTAN,b=inti sawit,2027-01,3163964398.399151
+L2.E3.SALDO_IKUTAN,b=inti sawit,2027-01,731222825.522586
+L2.E3.VOL_IKUTAN,b=cangkang,2027-01,455577.970918
+L2.E3.PDPT_IKUTAN,b=cangkang,2027-01,593643371.041299
+L2.E3.SALDO_IKUTAN,b=cangkang,2027-01,119526632.118100
+L2.E3.KREDIT_IKUTAN,p=CPO,2027-01,3421508719.514114
+L2.E3.OVH_PRODUK,p=CPO,2027-01,1291231820.368502
+L2.E3.BIAYA_PROD,p=CPO,2027-01,13708139690.730391
+L2.E3.HPP_UNIT,p=CPO,2027-01,8294.599076
+L2.E3.IDLE,,2027-01,0.000000
+L2.E3.IF_HPP,,2027-01,19413908711.989644
+L2.IF.PDPT_INTERNAL,,2027-01,4384528794.176981
+L2.IF.UPAH_VARIABEL,,2027-01,332464480.430587
+L2.E4.POP,h=blok tanaman belum menghasilkan,2027-02,59505.957120
+L2.E4.EKOR_HARI,h=blok tanaman belum menghasilkan,2027-02,1574489.799680
+L2.E4.UMUR,h=blok tanaman belum menghasilkan,2027-02,379.000000
+L2.E4.HASIL_KG,h=blok tanaman belum menghasilkan,2027-02,0.000000
+L2.E4.JAM_ORANG_H,h=blok tanaman belum menghasilkan,2027-02,14471.413600
+L2.E4.POP,h=blok tanaman menghasilkan muda,2027-02,94443.308505
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan muda,2027-02,2644809.419070
+L2.E4.UMUR,h=blok tanaman menghasilkan muda,2027-02,2059.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan muda,2027-02,698229.686634
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan muda,2027-02,18231.682576
+L2.E4.POP,h=blok tanaman menghasilkan prima,2027-02,164901.014850
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan prima,2027-02,4617921.207900
+L2.E4.UMUR,h=blok tanaman menghasilkan prima,2027-02,4059.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan prima,2027-02,1847168.483160
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan prima,2027-02,37002.573781
+L2.E4.POP,h=blok tanaman menghasilkan tua,2027-02,69916.025200
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan tua,2027-02,1958236.352800
+L2.E4.UMUR,h=blok tanaman menghasilkan tua,2027-02,7359.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan tua,2027-02,661883.887246
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan tua,2027-02,15298.721506
+L2.E4.JAM_KURANG,s=hamparan tanaman belum menghasilkan,2027-02,6421.413600
+L2.E4.JAM_KURANG,s=hamparan tanaman menghasilkan,2027-02,6132.977864
+L2.E4.SALDO_HASIL,p=TBS panen kebun,2027-02,85286211.366193
+L2.E4.UPAH_VARIABEL,,2027-02,339397074.059051
+L2.E4.PAKAI_M,m=pupuk,2027-02,210329.809427
+L2.E4.BELI_RP,m=pupuk,2027-02,1622960121.775503
+L2.E4.PAKAI_M,m=herbisida dan pestisida,2027-02,5342.437643
+L2.E4.BELI_RP,m=herbisida dan pestisida,2027-02,510940624.251857
+L2.E4.UTIL_RATA,,2027-02,0.940371
+L2.E4.UPAH_H,h=blok tanaman belum menghasilkan,2027-02,298314713.417693
+L2.E4.OVH_H,h=blok tanaman belum menghasilkan,2027-02,199318263.978318
+L2.E4.KAPITAL,h=blok tanaman belum menghasilkan,2027-02,760197895.418839
+L2.E4.KEMATIAN_RP,h=blok tanaman belum menghasilkan,2027-02,125225087.706827
+L2.E4.AMORT,h=blok tanaman belum menghasilkan,2027-02,0.000000
+L2.E4.BIO_BIAYA,h=blok tanaman belum menghasilkan,2027-02,29611959215.498905
+L2.E4.UPAH_H,h=blok tanaman menghasilkan muda,2027-02,375829156.239042
+L2.E4.OVH_H,h=blok tanaman menghasilkan muda,2027-02,291220945.425455
+L2.E4.KAPITAL,h=blok tanaman menghasilkan muda,2027-02,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan muda,2027-02,11496297.444211
+L2.E4.AMORT,h=blok tanaman menghasilkan muda,2027-02,151207480.283509
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan muda,2027-02,38158287702.974035
+L2.E4.UPAH_H,h=blok tanaman menghasilkan prima,2027-02,762773596.165523
+L2.E4.OVH_H,h=blok tanaman menghasilkan prima,2027-02,561062266.302489
+L2.E4.KAPITAL,h=blok tanaman menghasilkan prima,2027-02,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan prima,2027-02,15500987.332683
+L2.E4.AMORT,h=blok tanaman menghasilkan prima,2027-02,283927128.007805
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan prima,2027-02,51370529660.269268
+L2.E4.UPAH_H,h=blok tanaman menghasilkan tua,2027-02,315368895.392090
+L2.E4.OVH_H,h=blok tanaman menghasilkan tua,2027-02,243978758.826863
+L2.E4.KAPITAL,h=blok tanaman menghasilkan tua,2027-02,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan tua,2027-02,4244071.206575
+L2.E4.AMORT,h=blok tanaman menghasilkan tua,2027-02,110333234.288219
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan tua,2027-02,6958874705.464110
+L2.E4.HPP_KG,p=TBS panen kebun,2027-02,1504.161610
+L2.E4.JUAL_P,p=TBS panen kebun,2027-02,3185842.440453
+L2.E4.IF_HPP,,2027-02,4949511370.433171
+L2.E3.VOL_PROD,p=CPO,2027-02,1260804.976959
+L2.E3.INPUT_UNIT,p=CPO,2027-02,6004290.693379
+L2.E3.UTIL_PENENTU,,2027-02,0.675611
+L2.E3.FAKTOR_SERAP,,2027-02,0.900815
+L2.E3.UPAH_VARIABEL,,2027-02,79396417.039947
+L2.E3.PAKAI_M,m=TBS kebun sendiri,2027-02,3002145.346690
+L2.E3.HARGA_BAHAN,m=TBS kebun sendiri,2027-02,1504.161610
+L2.E3.BELI_RP,m=TBS kebun sendiri,2027-02,4562499892.696821
+L2.E3.PAKAI_M,m=TBS plasma,2027-02,1501072.673345
+L2.E3.HARGA_BAHAN,m=TBS plasma,2027-02,2586.391753
+L2.E3.BELI_RP,m=TBS plasma,2027-02,3916766451.913971
+L2.E3.PAKAI_M,m=TBS pihak ketiga,2027-02,1501072.673345
+L2.E3.HARGA_BAHAN,m=TBS pihak ketiga,2027-02,2546.526316
+L2.E3.BELI_RP,m=TBS pihak ketiga,2027-02,3844931910.806251
+L2.E3.PAKAI_M,m=jasa angkut TBS,2027-02,4503218.020034
+L2.E3.HARGA_BAHAN,m=jasa angkut TBS,2027-02,120.000000
+L2.E3.BELI_RP,m=jasa angkut TBS,2027-02,540386162.404123
+L2.E3.PAKAI_M,m=bahan kimia dan penolong PKS,2027-02,1837.312952
+L2.E3.HARGA_BAHAN,m=bahan kimia dan penolong PKS,2027-02,25000.000000
+L2.E3.BELI_RP,m=bahan kimia dan penolong PKS,2027-02,70355499.155661
+L2.E3.VOL_IKUTAN,b=tandan kosong,2027-02,1320943.952543
+L2.E3.PDPT_IKUTAN,b=tandan kosong,2027-02,48155415.114993
+L2.E3.SALDO_IKUTAN,b=tandan kosong,2027-02,9243193.424788
+L2.E3.VOL_IKUTAN,b=inti sawit,2027-02,302135.907691
+L2.E3.PDPT_IKUTAN,b=inti sawit,2027-02,1938978058.869232
+L2.E3.SALDO_IKUTAN,b=inti sawit,2027-02,1140221218.684555
+L2.E3.VOL_IKUTAN,b=cangkang,2027-02,359296.755092
+L2.E3.PDPT_IKUTAN,b=cangkang,2027-02,325178579.519303
+L2.E3.SALDO_IKUTAN,b=cangkang,2027-02,187061927.330601
+L2.E3.KREDIT_IKUTAN,p=CPO,2027-02,2698411817.331037
+L2.E3.OVH_PRODUK,p=CPO,2027-02,1206934694.071765
+L2.E3.BIAYA_PROD,p=CPO,2027-02,12389399036.315544
+L2.E3.HPP_UNIT,p=CPO,2027-02,9533.565524
+L2.E3.IDLE,,2027-02,84781219.344393
+L2.E3.IF_HPP,,2027-02,9647068778.976358
+L2.IF.PDPT_INTERNAL,,2027-02,4562499892.696821
+L2.IF.UPAH_VARIABEL,,2027-02,418793491.098997
+L2.E4.POP,h=blok tanaman belum menghasilkan,2027-03,59458.352354
+L2.E4.EKOR_HARI,h=blok tanaman belum menghasilkan,2027-03,1843946.796852
+L2.E4.UMUR,h=blok tanaman belum menghasilkan,2027-03,410.000000
+L2.E4.HASIL_KG,h=blok tanaman belum menghasilkan,2027-03,0.000000
+L2.E4.JAM_ORANG_H,h=blok tanaman belum menghasilkan,2027-03,15307.907469
+L2.E4.POP,h=blok tanaman menghasilkan muda,2027-03,94414.975512
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan muda,2027-03,2927303.402270
+L2.E4.UMUR,h=blok tanaman menghasilkan muda,2027-03,2090.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan muda,2027-03,966010.122749
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan muda,2027-03,18226.213072
+L2.E4.POP,h=blok tanaman menghasilkan prima,2027-03,164851.544546
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan prima,2027-03,5111164.670631
+L2.E4.UMUR,h=blok tanaman menghasilkan prima,2027-03,4090.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan prima,2027-03,2657805.628728
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan prima,2027-03,36991.473009
+L2.E4.POP,h=blok tanaman menghasilkan tua,2027-03,69874.075585
+L2.E4.EKOR_HARI,h=blok tanaman menghasilkan tua,2027-03,2166746.562166
+L2.E4.UMUR,h=blok tanaman menghasilkan tua,2027-03,7390.000000
+L2.E4.HASIL_KG,h=blok tanaman menghasilkan tua,2027-03,957701.980477
+L2.E4.JAM_ORANG_H,h=blok tanaman menghasilkan tua,2027-03,15289.542273
+L2.E4.JAM_KURANG,s=hamparan tanaman belum menghasilkan,2027-03,6207.907469
+L2.E4.JAM_KURANG,s=hamparan tanaman menghasilkan,2027-03,0.000000
+L2.E4.SALDO_HASIL,p=TBS panen kebun,2027-03,78581108.460829
+L2.E4.UPAH_VARIABEL,,2027-03,254673489.972546
+L2.E4.PAKAI_M,m=pupuk,2027-03,211089.157777
+L2.E4.BELI_RP,m=pupuk,2027-03,1473733060.056383
+L2.E4.PAKAI_M,m=herbisida dan pestisida,2027-03,5449.480838
+L2.E4.BELI_RP,m=herbisida dan pestisida,2027-03,415177612.708240
+L2.E4.UTIL_RATA,,2027-03,0.948006
+L2.E4.UPAH_H,h=blok tanaman belum menghasilkan,2027-03,306431021.871135
+L2.E4.OVH_H,h=blok tanaman belum menghasilkan,2027-03,205242082.509727
+L2.E4.KAPITAL,h=blok tanaman belum menghasilkan,2027-03,791989839.788588
+L2.E4.KEMATIAN_RP,h=blok tanaman belum menghasilkan,2027-03,24323159.244230
+L2.E4.AMORT,h=blok tanaman belum menghasilkan,2027-03,0.000000
+L2.E4.BIO_BIAYA,h=blok tanaman belum menghasilkan,2027-03,30379625896.043263
+L2.E4.UPAH_H,h=blok tanaman menghasilkan muda,2027-03,364849154.439861
+L2.E4.OVH_H,h=blok tanaman menghasilkan muda,2027-03,290491747.229044
+L2.E4.KAPITAL,h=blok tanaman menghasilkan muda,2027-03,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan muda,2027-03,11447486.310892
+L2.E4.AMORT,h=blok tanaman menghasilkan muda,2027-03,167358059.257933
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan muda,2027-03,37979482157.405209
+L2.E4.UPAH_H,h=blok tanaman menghasilkan prima,2027-03,740488855.029213
+L2.E4.OVH_H,h=blok tanaman menghasilkan prima,2027-03,559966529.738487
+L2.E4.KAPITAL,h=blok tanaman menghasilkan prima,2027-03,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan prima,2027-03,15411158.898081
+L2.E4.AMORT,h=blok tanaman menghasilkan prima,2027-03,314253587.355410
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan prima,2027-03,51040864914.015778
+L2.E4.UPAH_H,h=blok tanaman menghasilkan tua,2027-03,306063390.585202
+L2.E4.OVH_H,h=blok tanaman menghasilkan tua,2027-03,243531347.200113
+L2.E4.KAPITAL,h=blok tanaman menghasilkan tua,2027-03,0.000000
+L2.E4.KEMATIAN_RP,h=blok tanaman menghasilkan tua,2027-03,4175324.823278
+L2.E4.AMORT,h=blok tanaman menghasilkan tua,2027-03,122081359.456323
+L2.E4.BIO_BIAYA,h=blok tanaman menghasilkan tua,2027-03,6832618021.184508
+L2.E4.HPP_KG,p=TBS panen kebun,2027-03,1074.150843
+L2.E4.JUAL_P,p=TBS panen kebun,2027-03,4518679.225106
+L2.E4.IF_HPP,,2027-03,4909709275.376276
+L2.E3.VOL_PROD,p=CPO,2027-03,1764475.207373
+L2.E3.INPUT_UNIT,p=CPO,2027-03,8402903.113443
+L2.E3.UTIL_PENENTU,,2027-03,0.836409
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.UPAH_VARIABEL,,2027-03,111113940.681932
+L2.E3.PAKAI_M,m=TBS kebun sendiri,2027-03,4453538.650125
+L2.E3.HARGA_BAHAN,m=TBS kebun sendiri,2027-03,1074.150843
+L2.E3.BELI_RP,m=TBS kebun sendiri,2027-03,4775505409.632657
+L2.E3.PAKAI_M,m=TBS plasma,2027-03,2100725.778361
+L2.E3.HARGA_BAHAN,m=TBS plasma,2027-03,2677.319588
+L2.E3.BELI_RP,m=TBS plasma,2027-03,5614594837.531756
+L2.E3.PAKAI_M,m=TBS pihak ketiga,2027-03,1848638.684958
+L2.E3.HARGA_BAHAN,m=TBS pihak ketiga,2027-03,2627.368421
+L2.E3.BELI_RP,m=TBS pihak ketiga,2027-03,4848661374.735829
+L2.E3.PAKAI_M,m=jasa angkut TBS,2027-03,6554264.428486
+L2.E3.HARGA_BAHAN,m=jasa angkut TBS,2027-03,120.000000
+L2.E3.BELI_RP,m=jasa angkut TBS,2027-03,786511731.418290
+L2.E3.PAKAI_M,m=bahan kimia dan penolong PKS,2027-03,2571.288353
+L2.E3.HARGA_BAHAN,m=bahan kimia dan penolong PKS,2027-03,25000.000000
+L2.E3.BELI_RP,m=bahan kimia dan penolong PKS,2027-03,57617002.834424
+L2.E3.VOL_IKUTAN,b=tandan kosong,2027-03,1848638.684958
+L2.E3.PDPT_IKUTAN,b=tandan kosong,2027-03,75223408.240437
+L2.E3.SALDO_IKUTAN,b=tandan kosong,2027-03,8348690.835292
+L2.E3.VOL_IKUTAN,b=inti sawit,2027-03,422834.084668
+L2.E3.PDPT_IKUTAN,b=inti sawit,2027-03,3412095694.299308
+L2.E3.SALDO_IKUTAN,b=inti sawit,2027-03,1031432506.723367
+L2.E3.VOL_IKUTAN,b=cangkang,2027-03,502829.722308
+L2.E3.PDPT_IKUTAN,b=cangkang,2027-03,572229492.737652
+L2.E3.SALDO_IKUTAN,b=cangkang,2027-03,169359351.782699
+L2.E3.KREDIT_IKUTAN,p=CPO,2027-03,3776381627.592745
+L2.E3.OVH_PRODUK,p=CPO,2027-03,1382783775.617602
+L2.E3.BIAYA_PROD,p=CPO,2027-03,14880599555.461028
+L2.E3.HPP_UNIT,p=CPO,2027-03,8765.890220
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.IF_HPP,,2027-03,20039917953.648580
+L2.IF.PDPT_INTERNAL,,2027-03,4775505409.632657
+L2.IF.UPAH_VARIABEL,,2027-03,365787430.654478

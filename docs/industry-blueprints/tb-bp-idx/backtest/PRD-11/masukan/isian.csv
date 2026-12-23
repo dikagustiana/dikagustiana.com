@@ -1,0 +1,325 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,21000
+L1.9.HC_DASAR,k=LANGSUNG,*,20
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3600000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,6
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,4
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,5
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,5
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,5000000
+L1.9.IMBALAN_KERJA,,2027-02,5000000
+L1.9.IMBALAN_KERJA,,2027-03,5000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,7000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,12000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1500000
+L1.8.PROMOSI_DASAR,,*,12000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini penggilingan,*,PABRIK
+L1.11.UMUR,a=lini penggilingan,*,120
+L1.11.TGL,a=lini penggilingan,*,2021-06
+L1.11.HARGA_AWAL,a=lini penggilingan,*,4500000000
+L1.11.AKUM_AWAL,a=lini penggilingan,*,1500000000
+L1.11.TUJUAN,a=pengering gabah baru,*,PABRIK
+L1.11.UMUR,a=pengering gabah baru,*,96
+L1.11.NILAI_SISA,a=pengering gabah baru,*,50000000
+L1.11.TUJUAN,a=truk distribusi,*,JUAL
+L1.11.UMUR,a=truk distribusi,*,96
+L1.11.NILAI_SISA,a=truk distribusi,*,80000000
+L1.11.TGL,a=truk distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=truk distribusi,*,600000000
+L1.11.AKUM_AWAL,a=truk distribusi,*,250000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,80000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,40000000
+L1.11.BULAN_SIAP,a=pengering gabah baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=truk distribusi,2027-03,300000000
+L1.12.TUJUAN_SEWA,l=gudang gabah sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang gabah sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang gabah sewaan,*,24
+L1.12.DISKONTO,l=gudang gabah sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang gabah sewaan,2027-02,30000000
+L1.12.BAYAR_SEWA,l=gudang gabah sewaan,2027-03,30000000
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,40000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,40000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,40000000
+L1.12.PLAFON,f=rekening koran,*,2000000000
+L1.12.KAS_MIN,,*,600000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.45
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,40000000
+L1.15.PDPT_BUNGA,,2027-01,500000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,40000000
+L1.15.PDPT_BUNGA,,2027-02,500000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,40000000
+L1.15.PDPT_BUNGA,,2027-03,500000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,300000000
+L1.11.CAPEX,a=pengering gabah baru,2027-01,300000000
+L1.11.CAPEX,a=pengering gabah baru,2027-02,200000000
+L1.8.KIRIM_UNIT,c=distributor dan grosir,*,180
+L1.8.KOMISI_PCT,c=distributor dan grosir,*,0.01
+L1.14.CKPN_PCT,c=distributor dan grosir,*,0.015
+L1.14.DSO,c=distributor dan grosir,*,21
+L1.13.PORSI_KENA_PPN,c=distributor dan grosir,*,0.4
+L1.8.KIRIM_UNIT,c=industri pengguna,*,120
+L1.14.CKPN_PCT,c=industri pengguna,*,0.01
+L1.14.DSO,c=industri pengguna,*,30
+L1.13.PORSI_KENA_PPN,c=industri pengguna,*,0.65
+L1.8.KIRIM_UNIT,c=ritel modern,*,350
+L1.8.LISTING,c=ritel modern,2027-01,12000000
+L1.8.LISTING,c=ritel modern,2027-02,12000000
+L1.8.LISTING,c=ritel modern,2027-03,12000000
+L1.14.CKPN_PCT,c=ritel modern,*,0.005
+L1.14.DSO,c=ritel modern,*,45
+L1.13.PORSI_KENA_PPN,c=ritel modern,*,0.3
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=distributor dan grosir,2027-01,120000
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=distributor dan grosir,2027-02,84000
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=distributor dan grosir,2027-03,132000
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=industri pengguna,2027-01,40000
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=industri pengguna,2027-02,29000
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=industri pengguna,2027-03,44000
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=ritel modern,2027-01,30000
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=ritel modern,2027-02,21000
+L2.E3.VOL_JUAL,p=beras sosoh kemasan|c=ritel modern,2027-03,34000
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=distributor dan grosir,2027-01,110000
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=distributor dan grosir,2027-02,78000
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=distributor dan grosir,2027-03,121000
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=industri pengguna,2027-01,130000
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=industri pengguna,2027-02,95000
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=industri pengguna,2027-03,140000
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=ritel modern,2027-01,15000
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=ritel modern,2027-02,10500
+L2.E3.VOL_JUAL,p=tepung terigu kemasan|c=ritel modern,2027-03,17000
+L2.E3.HARGA,p=beras sosoh kemasan|c=distributor dan grosir,*,13900
+L2.E3.HARGA,p=beras sosoh kemasan|c=industri pengguna,*,14200
+L2.E3.HARGA,p=beras sosoh kemasan|c=ritel modern,*,15800
+L2.E3.HARGA,p=tepung terigu kemasan|c=distributor dan grosir,*,9300
+L2.E3.HARGA,p=tepung terigu kemasan|c=industri pengguna,*,9000
+L2.E3.HARGA,p=tepung terigu kemasan|c=ritel modern,*,11200
+L2.E3.DISKON_PCT,p=beras sosoh kemasan|c=distributor dan grosir,*,0.03
+L2.E3.RETUR_PCT,p=beras sosoh kemasan|c=distributor dan grosir,*,0.005
+L2.E3.DISKON_PCT,p=beras sosoh kemasan|c=industri pengguna,*,0.01
+L2.E3.DISKON_PCT,p=beras sosoh kemasan|c=ritel modern,*,0.08
+L2.E3.KLAIM_PCT,p=beras sosoh kemasan|c=ritel modern,*,0.005
+L2.E3.RETUR_PCT,p=beras sosoh kemasan|c=ritel modern,*,0.01
+L2.E3.DISKON_PCT,p=tepung terigu kemasan|c=distributor dan grosir,*,0.03
+L2.E3.RETUR_PCT,p=tepung terigu kemasan|c=distributor dan grosir,*,0.005
+L2.E3.DISKON_PCT,p=tepung terigu kemasan|c=industri pengguna,*,0.01
+L2.E3.DISKON_PCT,p=tepung terigu kemasan|c=ritel modern,*,0.08
+L2.E3.KLAIM_PCT,p=tepung terigu kemasan|c=ritel modern,*,0.005
+L2.E3.RETUR_PCT,p=tepung terigu kemasan|c=ritel modern,*,0.01
+L3.PRD11.HARGA_IKUTAN_L3,b=menir,2027-01,7000
+L3.PRD11.HARGA_IKUTAN_L3,b=menir,2027-02,7000
+L3.PRD11.HARGA_IKUTAN_L3,b=menir,2027-03,6800
+L3.PRD11.BIAYA_OLAH_IKUTAN,b=menir,*,0.05
+L2.E3.DIO_IKUTAN,b=menir,*,5
+L3.PRD11.HARGA_IKUTAN_L3,b=dedak,2027-01,3600
+L3.PRD11.HARGA_IKUTAN_L3,b=dedak,2027-02,3600
+L3.PRD11.HARGA_IKUTAN_L3,b=dedak,2027-03,3200
+L3.PRD11.BIAYA_OLAH_IKUTAN,b=dedak,*,0.08
+L2.E3.DIO_IKUTAN,b=dedak,*,7
+L3.PRD11.HARGA_IKUTAN_L3,b=sekam,*,300
+L3.PRD11.BIAYA_OLAH_IKUTAN,b=sekam,*,0.2
+L2.E3.DIO_IKUTAN,b=sekam,*,3
+L3.PRD11.HARGA_IKUTAN_L3,b=beras patah,2027-01,9800
+L3.PRD11.HARGA_IKUTAN_L3,b=beras patah,2027-02,9800
+L3.PRD11.HARGA_IKUTAN_L3,b=beras patah,2027-03,9500
+L3.PRD11.BIAYA_OLAH_IKUTAN,b=beras patah,*,0.05
+L2.E3.DIO_IKUTAN,b=beras patah,*,5
+L3.PRD11.HARGA_IKUTAN_L3,b=bran dan pollard,*,3300
+L3.PRD11.BIAYA_OLAH_IKUTAN,b=bran dan pollard,*,0.06
+L2.E3.DIO_IKUTAN,b=bran dan pollard,*,7
+L2.E3.LINI,s=pembersihan dan pengeringan,*,1
+L2.E3.SHIFT,s=pembersihan dan pengeringan,*,2
+L2.E3.JAM_SHIFT,s=pembersihan dan pengeringan,*,8
+L2.E3.BASIS_UPAH,s=pembersihan dan pengeringan,*,JAM
+L3.PRD11.HENTI_TAHAP,s=pembersihan dan pengeringan,*,0.08
+L2.E3.KAP_JAM,s=pembersihan dan pengeringan,*,2000
+L2.E3.LINI,s=pecah kulit atau tempering,*,1
+L2.E3.SHIFT,s=pecah kulit atau tempering,*,2
+L2.E3.JAM_SHIFT,s=pecah kulit atau tempering,*,8
+L2.E3.BASIS_UPAH,s=pecah kulit atau tempering,*,BULANAN
+L3.PRD11.HENTI_TAHAP,s=pecah kulit atau tempering,*,0.05
+L2.E3.KAP_JAM,s=pecah kulit atau tempering,*,2353
+L2.E3.LINI,s=penyosohan atau penggilingan roller,*,2
+L2.E3.SHIFT,s=penyosohan atau penggilingan roller,*,2
+L2.E3.JAM_SHIFT,s=penyosohan atau penggilingan roller,*,8
+L2.E3.BASIS_UPAH,s=penyosohan atau penggilingan roller,*,BULANAN
+L3.PRD11.HENTI_TAHAP,s=penyosohan atau penggilingan roller,*,0.06
+L2.E3.KAP_JAM,s=penyosohan atau penggilingan roller,*,1176
+L2.E3.LINI,s=sortasi dan grading,*,1
+L2.E3.SHIFT,s=sortasi dan grading,*,2
+L2.E3.JAM_SHIFT,s=sortasi dan grading,*,8
+L2.E3.BASIS_UPAH,s=sortasi dan grading,*,JAM
+L3.PRD11.HENTI_TAHAP,s=sortasi dan grading,*,0.04
+L2.E3.KAP_JAM,s=sortasi dan grading,*,3333
+L2.E3.LINI,s=pengemasan,*,2
+L2.E3.SHIFT,s=pengemasan,*,2
+L2.E3.JAM_SHIFT,s=pengemasan,*,8
+L2.E3.BASIS_UPAH,s=pengemasan,*,BORONG
+L3.PRD11.HENTI_TAHAP,s=pengemasan,*,0.03
+L2.E3.KAP_JAM,s=pengemasan,*,2500
+L2.E3.ORANG_PER_LINI,s=pembersihan dan pengeringan,*,2
+L2.E3.ORANG_PER_LINI,s=pecah kulit atau tempering,*,2
+L2.E3.ORANG_PER_LINI,s=penyosohan atau penggilingan roller,*,2
+L2.E3.ORANG_PER_LINI,s=sortasi dan grading,*,2
+L2.E3.ORANG_PER_LINI,s=pengemasan,*,3
+L2.E3.HC_HARIAN,,*,12
+L2.E3.SHIFT_CADANGAN,s=pembersihan dan pengeringan,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=pembersihan dan pengeringan,*,18000000
+L3.PRD11.JAM_KERING,p=beras sosoh kemasan,2027-01,0.0007
+L3.PRD11.JAM_KERING,p=beras sosoh kemasan,2027-02,0.0007
+L3.PRD11.JAM_KERING,p=beras sosoh kemasan,2027-03,0.00095
+L3.PRD11.JAM_PECAH,p=beras sosoh kemasan,*,0.00045
+L3.PRD11.JAM_GILING,p=beras sosoh kemasan,*,0.0008
+L3.PRD11.JAM_SORTASI,p=beras sosoh kemasan,*,0.0004
+L2.E3.JAM_MESIN_UNIT,p=beras sosoh kemasan|s=pengemasan,*,0.0005
+L3.PRD11.JAM_ORANG_TAHAP,p=beras sosoh kemasan|s=pembersihan dan pengeringan,*,0.0015
+L3.PRD11.JAM_ORANG_TAHAP,p=beras sosoh kemasan|s=pecah kulit atau tempering,*,0.001
+L3.PRD11.JAM_ORANG_TAHAP,p=beras sosoh kemasan|s=penyosohan atau penggilingan roller,*,0.0012
+L3.PRD11.JAM_ORANG_TAHAP,p=beras sosoh kemasan|s=sortasi dan grading,*,0.0012
+L3.PRD11.JAM_ORANG_TAHAP,p=beras sosoh kemasan|s=pengemasan,*,0.002
+L3.PRD11.JAM_KERING,p=tepung terigu kemasan,*,0.0003
+L3.PRD11.JAM_PECAH,p=tepung terigu kemasan,*,0.0004
+L3.PRD11.JAM_GILING,p=tepung terigu kemasan,*,0.0009
+L3.PRD11.JAM_SORTASI,p=tepung terigu kemasan,*,0.0002
+L2.E3.JAM_MESIN_UNIT,p=tepung terigu kemasan|s=pengemasan,*,0.0003
+L3.PRD11.JAM_ORANG_TAHAP,p=tepung terigu kemasan|s=pembersihan dan pengeringan,*,0.0006
+L3.PRD11.JAM_ORANG_TAHAP,p=tepung terigu kemasan|s=pecah kulit atau tempering,*,0.0008
+L3.PRD11.JAM_ORANG_TAHAP,p=tepung terigu kemasan|s=penyosohan atau penggilingan roller,*,0.0012
+L3.PRD11.JAM_ORANG_TAHAP,p=tepung terigu kemasan|s=sortasi dan grading,*,0.0004
+L3.PRD11.JAM_ORANG_TAHAP,p=tepung terigu kemasan|s=pengemasan,*,0.0015
+L3.PRD11.KAP_NORMAL_L3,,*,0.8
+L2.E3.TARIF_BORONG,s=pengemasan,*,45
+L3.PRD11.SUSUT_KERING,p=beras sosoh kemasan,2027-01,0.03
+L3.PRD11.SUSUT_KERING,p=beras sosoh kemasan,2027-02,0.03
+L3.PRD11.SUSUT_KERING,p=beras sosoh kemasan,2027-03,0.045
+L3.PRD11.REND_PECAH,p=beras sosoh kemasan,*,0.78
+L3.PRD11.REND_GILING,p=beras sosoh kemasan,*,0.88
+L3.PRD11.PORSI_KEPALA,p=beras sosoh kemasan,*,0.86
+L3.PRD11.KOEF_SEKAM,p=beras sosoh kemasan,*,0.2
+L3.PRD11.KOEF_MENIR,p=beras sosoh kemasan,*,0.02
+L3.PRD11.KOEF_DEDAK,p=beras sosoh kemasan,*,0.09
+L3.PRD11.KOEF_PATAH,p=beras sosoh kemasan,*,0.13
+L3.PRD11.BBM_KERING,p=beras sosoh kemasan,*,0.04
+L3.PRD11.LISTRIK_GILING,p=beras sosoh kemasan,*,0.03
+L2.E3.ENERGI_UNIT,p=beras sosoh kemasan|s=pembersihan dan pengeringan|j=listrik,*,0.008
+L2.E3.ENERGI_UNIT,p=beras sosoh kemasan|s=pecah kulit atau tempering|j=listrik,*,0.015
+L2.E3.ENERGI_UNIT,p=beras sosoh kemasan|s=sortasi dan grading|j=listrik,*,0.006
+L2.E3.ENERGI_UNIT,p=beras sosoh kemasan|s=pengemasan|j=listrik,*,0.004
+L3.PRD11.ISI_SAK,p=beras sosoh kemasan,*,5
+L3.PRD11.SAK_RUSAK,p=beras sosoh kemasan,*,0.01
+L3.PRD11.SELISIH_ISI,p=beras sosoh kemasan,*,0.004
+L3.PRD11.REJECT_KEMAS,p=beras sosoh kemasan,*,0.005
+L2.E3.HARI_WIP,p=beras sosoh kemasan,*,1
+L3.PRD11.HARI_STOK_JADI,p=beras sosoh kemasan,*,10
+L3.PRD11.SUSUT_OPNAME,p=beras sosoh kemasan,*,0.003
+L2.E3.LUAS_PRODUK,p=beras sosoh kemasan,*,600
+L3.PRD11.SUSUT_KERING,p=tepung terigu kemasan,*,0.012
+L3.PRD11.REND_PECAH,p=tepung terigu kemasan,*,1
+L3.PRD11.REND_GILING,p=tepung terigu kemasan,*,0.76
+L3.PRD11.PORSI_KEPALA,p=tepung terigu kemasan,*,0.995
+L3.PRD11.KOEF_BRAN,p=tepung terigu kemasan,*,0.235
+L3.PRD11.LISTRIK_GILING,p=tepung terigu kemasan,*,0.05
+L2.E3.ENERGI_UNIT,p=tepung terigu kemasan|s=pembersihan dan pengeringan|j=listrik,*,0.006
+L2.E3.ENERGI_UNIT,p=tepung terigu kemasan|s=pecah kulit atau tempering|j=listrik,*,0.01
+L2.E3.ENERGI_UNIT,p=tepung terigu kemasan|s=sortasi dan grading|j=listrik,*,0.004
+L2.E3.ENERGI_UNIT,p=tepung terigu kemasan|s=pengemasan|j=listrik,*,0.003
+L3.PRD11.ISI_SAK,p=tepung terigu kemasan,*,25
+L3.PRD11.SAK_RUSAK,p=tepung terigu kemasan,*,0.005
+L3.PRD11.SELISIH_ISI,p=tepung terigu kemasan,*,0.003
+L3.PRD11.REJECT_KEMAS,p=tepung terigu kemasan,*,0.004
+L2.E3.HARI_WIP,p=tepung terigu kemasan,*,1
+L3.PRD11.HARI_STOK_JADI,p=tepung terigu kemasan,*,8
+L3.PRD11.SUSUT_OPNAME,p=tepung terigu kemasan,*,0.002
+L2.E3.LUAS_PRODUK,p=tepung terigu kemasan,*,500
+L3.PRD11.RESEP_GABAH,,*,1
+L3.PRD11.RESEP_GANDUM,,*,1
+L3.PRD11.REFRAKSI_GABAH,,2027-01,0.03
+L3.PRD11.REFRAKSI_GABAH,,2027-02,0.03
+L3.PRD11.REFRAKSI_GABAH,,2027-03,0.06
+L3.PRD11.REFRAKSI_GANDUM,,*,0.005
+L3.PRD11.HARGA_GABAH,,2027-01,7300
+L3.PRD11.HARGA_GABAH,,2027-02,7500
+L3.PRD11.HARGA_GABAH,,2027-03,6600
+L3.PRD11.HARGA_GANDUM,,*,5350
+L3.PRD11.HARGA_KARUNG,,*,1800
+L2.E3.DIO_BAHAN,m=gabah,2027-01,20
+L2.E3.DIO_BAHAN,m=gabah,2027-02,20
+L2.E3.DIO_BAHAN,m=gabah,2027-03,35
+L2.E3.DIO_BAHAN,m=gandum,*,25
+L2.E3.DIO_BAHAN,m=kemasan,*,30
+L3.PRD11.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD11.HARGA_ENERGI_L3,j=bahan bakar pengering,*,2500
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,15000000
+L2.E3.POOL_AIR_DASAR,,*,3000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,12000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,4000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,3000000
+L2.E3.POOL_MUTU_DASAR,,*,6000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,2500000
+L2.E3.POOL_LISTRIK_TARIF,,*,25000
+L2.E3.POOL_AIR_TARIF,,*,2000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,15000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

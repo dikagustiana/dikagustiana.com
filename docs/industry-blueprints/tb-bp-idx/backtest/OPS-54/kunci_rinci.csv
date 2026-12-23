@@ -1,0 +1,343 @@
+id,indeks,periode,nilai
+L3.OPS54.JAM_UNIT_INSPEKSI,p=survei kargo|r=inspektur lapangan,2027-01,9.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=survei kargo|r=penyusun laporan dan reviewer,2027-01,2.500000
+L3.OPS54.REVISI_PCT,p=survei kargo,2027-01,0.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=inspeksi teknis dan riksa uji keselamatan kerja|r=inspektur lapangan,2027-01,11.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=inspeksi teknis dan riksa uji keselamatan kerja|r=penyusun laporan dan reviewer,2027-01,8.000000
+L3.OPS54.REVISI_PCT,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,0.090909
+L3.OPS54.JAM_UNIT_INSPEKSI,p=pengujian tanpa rusak|r=inspektur lapangan,2027-01,9.666667
+L3.OPS54.JAM_UNIT_INSPEKSI,p=pengujian tanpa rusak|r=penyusun laporan dan reviewer,2027-01,3.666667
+L3.OPS54.REVISI_PCT,p=pengujian tanpa rusak,2027-01,0.125000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=sertifikasi sistem|r=inspektur lapangan,2027-01,8.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=sertifikasi sistem|r=penyusun laporan dan reviewer,2027-01,4.000000
+L3.OPS54.REVISI_PCT,p=sertifikasi sistem,2027-01,0.100000
+L2.E8.JAM_TERSEDIA,r=inspektur lapangan,2027-01,7296.000000
+L2.E8.JAM_DIBUTUHKAN,r=inspektur lapangan,2027-01,6459.590000
+L2.E8.JAM_TERSEDIA,r=penyusun laporan dan reviewer,2027-01,4800.000000
+L2.E8.JAM_DIBUTUHKAN,r=penyusun laporan dan reviewer,2027-01,3066.726364
+L2.E8.VOL_KERJA_P,p=survei kargo,2027-01,220.000000
+L2.E8.PDPT_KOTOR,p=survei kargo|c=kontrak kerangka,2027-01,521500000.000000
+L2.E8.POTONGAN_SLA,p=survei kargo|c=kontrak kerangka,2027-01,0.000000
+L2.E8.PDPT_NETO,p=survei kargo|c=kontrak kerangka,2027-01,521500000.000000
+L2.E8.PDPT_KOTOR,p=survei kargo|c=penugasan sekali jalan,2027-01,344000000.000000
+L2.E8.POTONGAN_SLA,p=survei kargo|c=penugasan sekali jalan,2027-01,0.000000
+L2.E8.PDPT_NETO,p=survei kargo|c=penugasan sekali jalan,2027-01,344000000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=survei kargo,2027-01,46384800.000000
+L2.E8.JAM_ORANG_P,p=survei kargo,2027-01,2732.400000
+L2.E8.JAM_ALAT_P,p=survei kargo,2027-01,440.000000
+L2.E8.PAKAI,p=survei kargo|m=bahan habis pakai pengujian,2027-01,0.000000
+L2.E8.BIAYA_BAHAN,p=survei kargo|m=bahan habis pakai pengujian,2027-01,0.000000
+L2.E8.BIAYA_DINAS,p=survei kargo,2027-01,77308000.000000
+L2.E8.BIAYA_SUBKON,p=survei kargo,2027-01,0.000000
+L2.E8.OVH_GERAK,p=survei kargo,2027-01,18576008.000000
+L2.E8.OVH_PRODUK,p=survei kargo,2027-01,106923884.120249
+L2.E8.UPAH_PRODUK,p=survei kargo,2027-01,154995996.407311
+L2.E8.HPP,p=survei kargo,2027-01,339227880.527559
+L2.E8.VOL_KERJA_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,170.000000
+L2.E8.PDPT_KOTOR,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-01,330000000.000000
+L2.E8.POTONGAN_SLA,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-01,6270000.000000
+L2.E8.PDPT_NETO,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-01,307230000.000000
+L2.E8.PDPT_KOTOR,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-01,210000000.000000
+L2.E8.POTONGAN_SLA,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-01,0.000000
+L2.E8.PDPT_NETO,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-01,210000000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,0.000000
+L2.E8.JAM_ORANG_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,3846.636364
+L2.E8.JAM_ALAT_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,927.272727
+L2.E8.PAKAI,p=inspeksi teknis dan riksa uji keselamatan kerja|m=bahan habis pakai pengujian,2027-01,97.363636
+L2.E8.BIAYA_BAHAN,p=inspeksi teknis dan riksa uji keselamatan kerja|m=bahan habis pakai pengujian,2027-01,14441855.984598
+L2.E8.BIAYA_DINAS,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,25602000.000000
+L2.E8.BIAYA_SUBKON,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,0.000000
+L2.E8.OVH_GERAK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,29550914.545455
+L2.E8.OVH_PRODUK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,164245080.969109
+L2.E8.UPAH_PRODUK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,218201301.419416
+L2.E8.HPP,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-01,422490238.373124
+L2.E8.VOL_KERJA_P,p=pengujian tanpa rusak,2027-01,138.000000
+L2.E8.PDPT_KOTOR,p=pengujian tanpa rusak|c=kontrak kerangka,2027-01,405000000.000000
+L2.E8.POTONGAN_SLA,p=pengujian tanpa rusak|c=kontrak kerangka,2027-01,0.000000
+L2.E8.PDPT_NETO,p=pengujian tanpa rusak|c=kontrak kerangka,2027-01,405000000.000000
+L2.E8.PDPT_KOTOR,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-01,210000000.000000
+L2.E8.POTONGAN_SLA,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-01,3150000.000000
+L2.E8.PDPT_NETO,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-01,206850000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=pengujian tanpa rusak,2027-01,26505600.000000
+L2.E8.JAM_ORANG_P,p=pengujian tanpa rusak,2027-01,2217.200000
+L2.E8.JAM_ALAT_P,p=pengujian tanpa rusak,2027-01,853.875000
+L2.E8.PAKAI,p=pengujian tanpa rusak|m=bahan habis pakai pengujian,2027-01,326.025000
+L2.E8.BIAYA_BAHAN,p=pengujian tanpa rusak|m=bahan habis pakai pengujian,2027-01,48358979.524897
+L2.E8.BIAYA_DINAS,p=pengujian tanpa rusak,2027-01,55420800.000000
+L2.E8.BIAYA_SUBKON,p=pengujian tanpa rusak,2027-01,34638000.000000
+L2.E8.OVH_GERAK,p=pengujian tanpa rusak,2027-01,20560539.500000
+L2.E8.OVH_PRODUK,p=pengujian tanpa rusak,2027-01,120883972.542499
+L2.E8.UPAH_PRODUK,p=pengujian tanpa rusak,2027-01,125771162.067885
+L2.E8.HPP,p=pengujian tanpa rusak,2027-01,385072914.135281
+L2.E8.VOL_KERJA_P,p=sertifikasi sistem,2027-01,52.000000
+L2.E8.PDPT_KOTOR,p=sertifikasi sistem|c=kontrak kerangka,2027-01,192000000.000000
+L2.E8.POTONGAN_SLA,p=sertifikasi sistem|c=kontrak kerangka,2027-01,0.000000
+L2.E8.PDPT_NETO,p=sertifikasi sistem|c=kontrak kerangka,2027-01,186240000.000000
+L2.E8.PDPT_KOTOR,p=sertifikasi sistem|c=penugasan sekali jalan,2027-01,140000000.000000
+L2.E8.POTONGAN_SLA,p=sertifikasi sistem|c=penugasan sekali jalan,2027-01,0.000000
+L2.E8.PDPT_NETO,p=sertifikasi sistem|c=penugasan sekali jalan,2027-01,140000000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=sertifikasi sistem,2027-01,0.000000
+L2.E8.JAM_ORANG_P,p=sertifikasi sistem,2027-01,730.080000
+L2.E8.JAM_ALAT_P,p=sertifikasi sistem,2027-01,0.000000
+L2.E8.PAKAI,p=sertifikasi sistem|m=bahan habis pakai pengujian,2027-01,0.000000
+L2.E8.BIAYA_BAHAN,p=sertifikasi sistem|m=bahan habis pakai pengujian,2027-01,0.000000
+L2.E8.BIAYA_DINAS,p=sertifikasi sistem,2027-01,13052000.000000
+L2.E8.BIAYA_SUBKON,p=sertifikasi sistem,2027-01,0.000000
+L2.E8.OVH_GERAK,p=sertifikasi sistem,2027-01,3665001.600000
+L2.E8.OVH_PRODUK,p=sertifikasi sistem,2027-01,22742079.613598
+L2.E8.UPAH_PRODUK,p=sertifikasi sistem,2027-01,41413950.028198
+L2.E8.HPP,p=sertifikasi sistem,2027-01,77208029.641796
+L2.E8.ASET_BELUM_TAGIH,c=kontrak kerangka,2027-01,458054838.709677
+L2.E8.DIAKUI_DARI_MUKA,c=kontrak kerangka,2027-01,1419970000.000000
+L2.E8.PDPT_MUKA,c=kontrak kerangka,2027-01,180030000.000000
+L2.E8.TAGIHAN,c=kontrak kerangka,2027-01,41945161.290323
+L2.E8.IF_DASAR_PPN,c=kontrak kerangka,2027-01,1241945161.290323
+L2.E8.ASET_BELUM_TAGIH,c=penugasan sekali jalan,2027-01,145298387.096774
+L2.E8.DIAKUI_DARI_MUKA,c=penugasan sekali jalan,2027-01,0.000000
+L2.E8.PDPT_MUKA,c=penugasan sekali jalan,2027-01,0.000000
+L2.E8.TAGIHAN,c=penugasan sekali jalan,2027-01,895551612.903226
+L2.E8.IF_DASAR_PPN,c=penugasan sekali jalan,2027-01,895551612.903226
+L2.E8.BELI_RP,m=bahan habis pakai pengujian,2027-01,74769457.478006
+L2.E8.HARGA_RATA,m=bahan habis pakai pengujian,2027-01,148329.053063
+L2.E8.SALDO_BAHAN,m=bahan habis pakai pengujian,2027-01,25968621.968510
+L2.E8.UTIL_PENENTU,,2027-01,0.885360
+L2.E8.TERSERAP_PCT,,2027-01,0.777278
+L2.E8.UM_DINAS,,2027-01,38699341.935484
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-01,29195638.400000
+L2.E8.AMORT_PENGEMBANGAN,,2027-01,810989.955556
+L2.E8.SALDO_PENGEMBANGAN,,2027-01,208384648.444444
+L2.E8.UPAH_VARIABEL,,2027-01,18316800.000000
+L2.E8.POOL_SDM_TL,,2027-01,52117401.600000
+L2.E8.POOL_PEML_ALAT_GERAK,,2027-01,17840258.545455
+L2.E8.POOL_KENDARAAN_GERAK,,2027-01,47822108.145455
+L2.E8.FAKTOR_SERAP,,2027-01,1.000000
+L2.E8.IDLE,,2027-01,0.000000
+L2.E8.BENCH,,2027-01,154841910.077190
+L3.OPS54.JAM_UNIT_INSPEKSI,p=survei kargo|r=inspektur lapangan,2027-02,9.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=survei kargo|r=penyusun laporan dan reviewer,2027-02,2.500000
+L3.OPS54.REVISI_PCT,p=survei kargo,2027-02,0.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=inspeksi teknis dan riksa uji keselamatan kerja|r=inspektur lapangan,2027-02,11.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=inspeksi teknis dan riksa uji keselamatan kerja|r=penyusun laporan dan reviewer,2027-02,8.000000
+L3.OPS54.REVISI_PCT,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,0.090909
+L3.OPS54.JAM_UNIT_INSPEKSI,p=pengujian tanpa rusak|r=inspektur lapangan,2027-02,9.666667
+L3.OPS54.JAM_UNIT_INSPEKSI,p=pengujian tanpa rusak|r=penyusun laporan dan reviewer,2027-02,3.666667
+L3.OPS54.REVISI_PCT,p=pengujian tanpa rusak,2027-02,0.125000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=sertifikasi sistem|r=inspektur lapangan,2027-02,8.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=sertifikasi sistem|r=penyusun laporan dan reviewer,2027-02,4.000000
+L3.OPS54.REVISI_PCT,p=sertifikasi sistem,2027-02,0.100000
+L2.E8.JAM_TERSEDIA,r=inspektur lapangan,2027-02,6688.000000
+L2.E8.JAM_DIBUTUHKAN,r=inspektur lapangan,2027-02,5532.643333
+L2.E8.JAM_TERSEDIA,r=penyusun laporan dan reviewer,2027-02,4416.000000
+L2.E8.JAM_DIBUTUHKAN,r=penyusun laporan dan reviewer,2027-02,2621.737879
+L2.E8.VOL_KERJA_P,p=survei kargo,2027-02,190.000000
+L2.E8.PDPT_KOTOR,p=survei kargo|c=kontrak kerangka,2027-02,447000000.000000
+L2.E8.POTONGAN_SLA,p=survei kargo|c=kontrak kerangka,2027-02,0.000000
+L2.E8.PDPT_NETO,p=survei kargo|c=kontrak kerangka,2027-02,447000000.000000
+L2.E8.PDPT_KOTOR,p=survei kargo|c=penugasan sekali jalan,2027-02,301000000.000000
+L2.E8.POTONGAN_SLA,p=survei kargo|c=penugasan sekali jalan,2027-02,0.000000
+L2.E8.PDPT_NETO,p=survei kargo|c=penugasan sekali jalan,2027-02,301000000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=survei kargo,2027-02,40299957.600000
+L2.E8.JAM_ORANG_P,p=survei kargo,2027-02,2359.800000
+L2.E8.JAM_ALAT_P,p=survei kargo,2027-02,380.000000
+L2.E8.PAKAI,p=survei kargo|m=bahan habis pakai pengujian,2027-02,0.000000
+L2.E8.BIAYA_BAHAN,p=survei kargo|m=bahan habis pakai pengujian,2027-02,0.000000
+L2.E8.BIAYA_DINAS,p=survei kargo,2027-02,67166596.000000
+L2.E8.BIAYA_SUBKON,p=survei kargo,2027-02,0.000000
+L2.E8.OVH_GERAK,p=survei kargo,2027-02,16139173.496000
+L2.E8.OVH_PRODUK,p=survei kargo,2027-02,107875065.956776
+L2.E8.UPAH_PRODUK,p=survei kargo,2027-02,145329221.556818
+L2.E8.HPP,p=survei kargo,2027-02,320370883.513594
+L2.E8.VOL_KERJA_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,145.000000
+L2.E8.PDPT_KOTOR,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-02,285000000.000000
+L2.E8.POTONGAN_SLA,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-02,5415000.000000
+L2.E8.PDPT_NETO,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-02,265335000.000000
+L2.E8.PDPT_KOTOR,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-02,175000000.000000
+L2.E8.POTONGAN_SLA,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-02,0.000000
+L2.E8.PDPT_NETO,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-02,175000000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,0.000000
+L2.E8.JAM_ORANG_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,3280.954545
+L2.E8.JAM_ALAT_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,790.909091
+L2.E8.PAKAI,p=inspeksi teknis dan riksa uji keselamatan kerja|m=bahan habis pakai pengujian,2027-02,83.045455
+L2.E8.BIAYA_BAHAN,p=inspeksi teknis dan riksa uji keselamatan kerja|m=bahan habis pakai pengujian,2027-02,12416218.174192
+L2.E8.BIAYA_DINAS,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,21968022.000000
+L2.E8.BIAYA_SUBKON,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,0.000000
+L2.E8.OVH_GERAK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,25356422.969091
+L2.E8.OVH_PRODUK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,167447889.109231
+L2.E8.UPAH_PRODUK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,202058890.606921
+L2.E8.HPP,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-02,403891019.890345
+L2.E8.VOL_KERJA_P,p=pengujian tanpa rusak,2027-02,118.000000
+L2.E8.PDPT_KOTOR,p=pengujian tanpa rusak|c=kontrak kerangka,2027-02,351000000.000000
+L2.E8.POTONGAN_SLA,p=pengujian tanpa rusak|c=kontrak kerangka,2027-02,0.000000
+L2.E8.PDPT_NETO,p=pengujian tanpa rusak|c=kontrak kerangka,2027-02,351000000.000000
+L2.E8.PDPT_KOTOR,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-02,180000000.000000
+L2.E8.POTONGAN_SLA,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-02,2700000.000000
+L2.E8.PDPT_NETO,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-02,177300000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=pengujian tanpa rusak,2027-02,23028547.200000
+L2.E8.JAM_ORANG_P,p=pengujian tanpa rusak,2027-02,1895.866667
+L2.E8.JAM_ALAT_P,p=pengujian tanpa rusak,2027-02,730.125000
+L2.E8.PAKAI,p=pengujian tanpa rusak|m=bahan habis pakai pengujian,2027-02,278.775000
+L2.E8.BIAYA_BAHAN,p=pengujian tanpa rusak|m=bahan habis pakai pengujian,2027-02,41679959.974400
+L2.E8.BIAYA_DINAS,p=pengujian tanpa rusak,2027-02,47673132.800000
+L2.E8.BIAYA_SUBKON,p=pengujian tanpa rusak,2027-02,29795708.000000
+L2.E8.OVH_GERAK,p=pengujian tanpa rusak,2027-02,17686235.673667
+L2.E8.OVH_PRODUK,p=pengujian tanpa rusak,2027-02,126611652.454978
+L2.E8.UPAH_PRODUK,p=pengujian tanpa rusak,2027-02,116757702.704545
+L2.E8.HPP,p=pengujian tanpa rusak,2027-02,362518155.933923
+L2.E8.VOL_KERJA_P,p=sertifikasi sistem,2027-02,44.000000
+L2.E8.PDPT_KOTOR,p=sertifikasi sistem|c=kontrak kerangka,2027-02,168000000.000000
+L2.E8.POTONGAN_SLA,p=sertifikasi sistem|c=kontrak kerangka,2027-02,0.000000
+L2.E8.PDPT_NETO,p=sertifikasi sistem|c=kontrak kerangka,2027-02,162960000.000000
+L2.E8.PDPT_KOTOR,p=sertifikasi sistem|c=penugasan sekali jalan,2027-02,112000000.000000
+L2.E8.POTONGAN_SLA,p=sertifikasi sistem|c=penugasan sekali jalan,2027-02,0.000000
+L2.E8.PDPT_NETO,p=sertifikasi sistem|c=penugasan sekali jalan,2027-02,112000000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=sertifikasi sistem,2027-02,0.000000
+L2.E8.JAM_ORANG_P,p=sertifikasi sistem,2027-02,617.760000
+L2.E8.JAM_ALAT_P,p=sertifikasi sistem,2027-02,0.000000
+L2.E8.PAKAI,p=sertifikasi sistem|m=bahan habis pakai pengujian,2027-02,0.000000
+L2.E8.BIAYA_BAHAN,p=sertifikasi sistem|m=bahan habis pakai pengujian,2027-02,0.000000
+L2.E8.BIAYA_DINAS,p=sertifikasi sistem,2027-02,11110264.000000
+L2.E8.BIAYA_SUBKON,p=sertifikasi sistem,2027-02,0.000000
+L2.E8.OVH_GERAK,p=sertifikasi sistem,2027-02,3119762.131200
+L2.E8.OVH_PRODUK,p=sertifikasi sistem,2027-02,21086143.125817
+L2.E8.UPAH_PRODUK,p=sertifikasi sistem,2027-02,38044995.300000
+L2.E8.HPP,p=sertifikasi sistem,2027-02,85241402.425817
+L2.E8.ASET_BELUM_TAGIH,c=kontrak kerangka,2027-02,437962500.000000
+L2.E8.DIAKUI_DARI_MUKA,c=kontrak kerangka,2027-02,180030000.000000
+L2.E8.PDPT_MUKA,c=kontrak kerangka,2027-02,0.000000
+L2.E8.TAGIHAN,c=kontrak kerangka,2027-02,1066357338.709677
+L2.E8.IF_DASAR_PPN,c=kontrak kerangka,2027-02,1066357338.709677
+L2.E8.ASET_BELUM_TAGIH,c=penugasan sekali jalan,2027-02,136660714.285714
+L2.E8.DIAKUI_DARI_MUKA,c=penugasan sekali jalan,2027-02,0.000000
+L2.E8.PDPT_MUKA,c=penugasan sekali jalan,2027-02,0.000000
+L2.E8.TAGIHAN,c=penugasan sekali jalan,2027-02,773937672.811060
+L2.E8.IF_DASAR_PPN,c=penugasan sekali jalan,2027-02,773937672.811060
+L2.E8.BELI_RP,m=bahan habis pakai pengujian,2027-02,63495428.885630
+L2.E8.HARGA_RATA,m=bahan habis pakai pengujian,2027-02,149511.111019
+L2.E8.SALDO_BAHAN,m=bahan habis pakai pengujian,2027-02,35367872.705549
+L2.E8.UTIL_PENENTU,,2027-02,0.827249
+L2.E8.TERSERAP_PCT,,2027-02,0.723933
+L2.E8.UM_DINAS,,2027-02,36979503.700000
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-02,36494548.000000
+L2.E8.AMORT_PENGEMBANGAN,,2027-02,1824727.400000
+L2.E8.SALDO_PENGEMBANGAN,,2027-02,243054469.044444
+L2.E8.UPAH_VARIABEL,,2027-02,16790400.000000
+L2.E8.POOL_SDM_TL,,2027-02,48860064.000000
+L2.E8.POOL_PEML_ALAT_GERAK,,2027-02,15360720.453091
+L2.E8.POOL_KENDARAAN_GERAK,,2027-02,41180603.646958
+L2.E8.FAKTOR_SERAP,,2027-02,0.973234
+L2.E8.IDLE,,2027-02,8258931.029528
+L2.E8.BENCH,,2027-02,191507109.831715
+L3.OPS54.JAM_UNIT_INSPEKSI,p=survei kargo|r=inspektur lapangan,2027-03,9.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=survei kargo|r=penyusun laporan dan reviewer,2027-03,2.500000
+L3.OPS54.REVISI_PCT,p=survei kargo,2027-03,0.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=inspeksi teknis dan riksa uji keselamatan kerja|r=inspektur lapangan,2027-03,11.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=inspeksi teknis dan riksa uji keselamatan kerja|r=penyusun laporan dan reviewer,2027-03,8.000000
+L3.OPS54.REVISI_PCT,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,0.090909
+L3.OPS54.JAM_UNIT_INSPEKSI,p=pengujian tanpa rusak|r=inspektur lapangan,2027-03,9.666667
+L3.OPS54.JAM_UNIT_INSPEKSI,p=pengujian tanpa rusak|r=penyusun laporan dan reviewer,2027-03,3.666667
+L3.OPS54.REVISI_PCT,p=pengujian tanpa rusak,2027-03,0.125000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=sertifikasi sistem|r=inspektur lapangan,2027-03,8.000000
+L3.OPS54.JAM_UNIT_INSPEKSI,p=sertifikasi sistem|r=penyusun laporan dan reviewer,2027-03,4.000000
+L3.OPS54.REVISI_PCT,p=sertifikasi sistem,2027-03,0.100000
+L2.E8.JAM_TERSEDIA,r=inspektur lapangan,2027-03,7296.000000
+L2.E8.JAM_DIBUTUHKAN,r=inspektur lapangan,2027-03,6775.260000
+L2.E8.JAM_TERSEDIA,r=penyusun laporan dan reviewer,2027-03,4800.000000
+L2.E8.JAM_DIBUTUHKAN,r=penyusun laporan dan reviewer,2027-03,3211.047273
+L2.E8.VOL_KERJA_P,p=survei kargo,2027-03,232.000000
+L2.E8.PDPT_KOTOR,p=survei kargo|c=kontrak kerangka,2027-03,536400000.000000
+L2.E8.POTONGAN_SLA,p=survei kargo|c=kontrak kerangka,2027-03,0.000000
+L2.E8.PDPT_NETO,p=survei kargo|c=kontrak kerangka,2027-03,536400000.000000
+L2.E8.PDPT_KOTOR,p=survei kargo|c=penugasan sekali jalan,2027-03,378400000.000000
+L2.E8.POTONGAN_SLA,p=survei kargo|c=penugasan sekali jalan,2027-03,0.000000
+L2.E8.PDPT_NETO,p=survei kargo|c=penugasan sekali jalan,2027-03,378400000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=survei kargo,2027-03,49454411.126400
+L2.E8.JAM_ORANG_P,p=survei kargo,2027-03,2881.440000
+L2.E8.JAM_ALAT_P,p=survei kargo,2027-03,464.000000
+L2.E8.PAKAI,p=survei kargo|m=bahan habis pakai pengujian,2027-03,0.000000
+L2.E8.BIAYA_BAHAN,p=survei kargo|m=bahan habis pakai pengujian,2027-03,0.000000
+L2.E8.BIAYA_DINAS,p=survei kargo,2027-03,82424018.544000
+L2.E8.BIAYA_SUBKON,p=survei kargo,2027-03,0.000000
+L2.E8.OVH_GERAK,p=survei kargo,2027-03,18392330.995104
+L2.E8.OVH_PRODUK,p=survei kargo,2027-03,114364445.754153
+L2.E8.UPAH_PRODUK,p=survei kargo,2027-03,163450323.484073
+L2.E8.HPP,p=survei kargo,2027-03,360238787.782226
+L2.E8.VOL_KERJA_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,177.000000
+L2.E8.PDPT_KOTOR,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-03,345000000.000000
+L2.E8.POTONGAN_SLA,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-03,6555000.000000
+L2.E8.PDPT_NETO,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-03,321195000.000000
+L2.E8.PDPT_KOTOR,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-03,217000000.000000
+L2.E8.POTONGAN_SLA,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-03,0.000000
+L2.E8.PDPT_NETO,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-03,217000000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,0.000000
+L2.E8.JAM_ORANG_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,4005.027273
+L2.E8.JAM_ALAT_P,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,965.454545
+L2.E8.PAKAI,p=inspeksi teknis dan riksa uji keselamatan kerja|m=bahan habis pakai pengujian,2027-03,101.372727
+L2.E8.BIAYA_BAHAN,p=inspeksi teknis dan riksa uji keselamatan kerja|m=bahan habis pakai pengujian,2027-03,15511889.966995
+L2.E8.BIAYA_DINAS,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,26950217.886000
+L2.E8.BIAYA_SUBKON,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,0.000000
+L2.E8.OVH_GERAK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,28167061.057216
+L2.E8.OVH_PRODUK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,176455957.829592
+L2.E8.UPAH_PRODUK,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,227186060.889627
+L2.E8.HPP,p=inspeksi teknis dan riksa uji keselamatan kerja,2027-03,446104126.572214
+L2.E8.VOL_KERJA_P,p=pengujian tanpa rusak,2027-03,144.000000
+L2.E8.PDPT_KOTOR,p=pengujian tanpa rusak|c=kontrak kerangka,2027-03,432000000.000000
+L2.E8.POTONGAN_SLA,p=pengujian tanpa rusak|c=kontrak kerangka,2027-03,0.000000
+L2.E8.PDPT_NETO,p=pengujian tanpa rusak|c=kontrak kerangka,2027-03,432000000.000000
+L2.E8.PDPT_KOTOR,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-03,210000000.000000
+L2.E8.POTONGAN_SLA,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-03,3150000.000000
+L2.E8.PDPT_NETO,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-03,206850000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=pengujian tanpa rusak,2027-03,28016045.712000
+L2.E8.JAM_ORANG_P,p=pengujian tanpa rusak,2027-03,2313.600000
+L2.E8.JAM_ALAT_P,p=pengujian tanpa rusak,2027-03,891.000000
+L2.E8.PAKAI,p=pengujian tanpa rusak|m=bahan habis pakai pengujian,2027-03,340.200000
+L2.E8.BIAYA_BAHAN,p=pengujian tanpa rusak|m=bahan habis pakai pengujian,2027-03,52056851.075678
+L2.E8.BIAYA_DINAS,p=pengujian tanpa rusak,2027-03,58468269.312000
+L2.E8.BIAYA_SUBKON,p=pengujian tanpa rusak,2027-03,36542668.320000
+L2.E8.OVH_GERAK,p=pengujian tanpa rusak,2027-03,18977825.747520
+L2.E8.OVH_PRODUK,p=pengujian tanpa rusak,2027-03,132165459.521799
+L2.E8.UPAH_PRODUK,p=pengujian tanpa rusak,2027-03,131239473.462141
+L2.E8.HPP,p=pengujian tanpa rusak,2027-03,410472721.691617
+L2.E8.VOL_KERJA_P,p=sertifikasi sistem,2027-03,56.000000
+L2.E8.PDPT_KOTOR,p=sertifikasi sistem|c=kontrak kerangka,2027-03,216000000.000000
+L2.E8.POTONGAN_SLA,p=sertifikasi sistem|c=kontrak kerangka,2027-03,0.000000
+L2.E8.PDPT_NETO,p=sertifikasi sistem|c=kontrak kerangka,2027-03,209520000.000000
+L2.E8.PDPT_KOTOR,p=sertifikasi sistem|c=penugasan sekali jalan,2027-03,140000000.000000
+L2.E8.POTONGAN_SLA,p=sertifikasi sistem|c=penugasan sekali jalan,2027-03,0.000000
+L2.E8.PDPT_NETO,p=sertifikasi sistem|c=penugasan sekali jalan,2027-03,140000000.000000
+L2.E8.PDPT_TAGIH_DINAS,p=sertifikasi sistem,2027-03,0.000000
+L2.E8.JAM_ORANG_P,p=sertifikasi sistem,2027-03,786.240000
+L2.E8.JAM_ALAT_P,p=sertifikasi sistem,2027-03,0.000000
+L2.E8.PAKAI,p=sertifikasi sistem|m=bahan habis pakai pengujian,2027-03,0.000000
+L2.E8.BIAYA_BAHAN,p=sertifikasi sistem|m=bahan habis pakai pengujian,2027-03,0.000000
+L2.E8.BIAYA_DINAS,p=sertifikasi sistem,2027-03,14211037.680000
+L2.E8.BIAYA_SUBKON,p=sertifikasi sistem,2027-03,0.000000
+L2.E8.OVH_GERAK,p=sertifikasi sistem,2027-03,3990459.380544
+L2.E8.OVH_PRODUK,p=sertifikasi sistem,2027-03,23652080.881213
+L2.E8.UPAH_PRODUK,p=sertifikasi sistem,2027-03,44599638.491906
+L2.E8.HPP,p=sertifikasi sistem,2027-03,82462757.053119
+L2.E8.ASET_BELUM_TAGIH,c=kontrak kerangka,2027-03,483585483.870968
+L2.E8.DIAKUI_DARI_MUKA,c=kontrak kerangka,2027-03,300000000.000000
+L2.E8.PDPT_MUKA,c=kontrak kerangka,2027-03,0.000000
+L2.E8.TAGIHAN,c=kontrak kerangka,2027-03,1153492016.129032
+L2.E8.IF_DASAR_PPN,c=kontrak kerangka,2027-03,1453492016.129032
+L2.E8.ASET_BELUM_TAGIH,c=penugasan sekali jalan,2027-03,151975806.451613
+L2.E8.DIAKUI_DARI_MUKA,c=penugasan sekali jalan,2027-03,0.000000
+L2.E8.PDPT_MUKA,c=penugasan sekali jalan,2027-03,0.000000
+L2.E8.TAGIHAN,c=penugasan sekali jalan,2027-03,926934907.834101
+L2.E8.IF_DASAR_PPN,c=penugasan sekali jalan,2027-03,926934907.834101
+L2.E8.BELI_RP,m=bahan habis pakai pengujian,2027-03,64895420.454545
+L2.E8.HARGA_RATA,m=bahan habis pakai pengujian,2027-03,153018.374708
+L2.E8.SALDO_BAHAN,m=bahan habis pakai pengujian,2027-03,32694552.117422
+L2.E8.UTIL_PENENTU,,2027-03,0.928627
+L2.E8.TERSERAP_PCT,,2027-03,0.814810
+L2.E8.UM_DINAS,,2027-03,41108864.643677
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-03,29195638.400000
+L2.E8.AMORT_PENGEMBANGAN,,2027-03,2635717.355556
+L2.E8.SALDO_PENGEMBANGAN,,2027-03,269614390.088889
+L2.E8.UPAH_VARIABEL,,2027-03,18316800.000000
+L2.E8.POOL_SDM_TL,,2027-03,52117401.600000
+L2.E8.POOL_PEML_ALAT_GERAK,,2027-03,18843466.845818
+L2.E8.POOL_KENDARAAN_GERAK,,2027-03,50684210.334566
+L2.E8.FAKTOR_SERAP,,2027-03,1.000000
+L2.E8.IDLE,,2027-03,0.000000
+L2.E8.BENCH,,2027-03,128748823.672253

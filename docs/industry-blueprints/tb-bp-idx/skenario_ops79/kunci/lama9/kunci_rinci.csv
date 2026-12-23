@@ -1,0 +1,286 @@
+id,indeks,periode,nilai
+L3.OPS79.TIKET_DIMUKA_NETO,c=penumpang berjadwal,2027-01,4796165000.000000
+L3.OPS79.TIKET_DIMUKA_NETO,c=barang kendaraan dan pos,2027-01,1033560000.000000
+L3.OPS79.TIKET_DIMUKA_NETO,c=layanan publik bersubsidi,2027-01,83496000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=penumpang berjadwal,2027-01,467480000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=barang kendaraan dan pos,2027-01,139200000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=layanan publik bersubsidi,2027-01,0.000000
+L3.OPS79.PENYISIHAN_KEMBALI,,2027-01,87500000.000000
+L2.E5.KAP_BULAN,t=kapasitas penumpang,2027-01,9300000.000000
+L2.E5.KAP_BULAN,t=kapasitas barang dan kendaraan,2027-01,1116000.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=penumpang berjadwal,2027-01,5800000.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=barang kendaraan dan pos,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-01,600000.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=penumpang berjadwal,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-01,696000.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-01,36000.000000
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.684716
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=penumpang berjadwal,2027-01,8630400000.000000
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=barang kendaraan dan pos,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-01,300000000.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=penumpang berjadwal,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-01,6820800000.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-01,126000000.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=penumpang berjadwal,2027-01,812000000.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=barang kendaraan dan pos,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=layanan publik bersubsidi,2027-01,24000000.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=penumpang berjadwal,2027-01,43500000.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=barang kendaraan dan pos,2027-01,6960000.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=layanan publik bersubsidi,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=penumpang berjadwal,2027-01,84100000.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=barang kendaraan dan pos,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=layanan publik bersubsidi,2027-01,3000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penumpang berjadwal,2027-01,9570000000.000000
+L2.E5.PDPT_NETO_KANAL,c=barang kendaraan dan pos,2027-01,6827760000.000000
+L2.E5.PDPT_NETO_KANAL,c=layanan publik bersubsidi,2027-01,453000000.000000
+L2.E5.SALDO_MUKA,c=penumpang berjadwal,2027-01,2398082500.000000
+L2.E5.SALDO_MUKA,c=barang kendaraan dan pos,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=layanan publik bersubsidi,2027-01,41748000.000000
+L2.E5.SALDO_PUNGUT,c=penumpang berjadwal,2027-01,517824000.000000
+L2.E5.SALDO_PUNGUT,c=barang kendaraan dan pos,2027-01,0.000000
+L2.E5.SALDO_PUNGUT,c=layanan publik bersubsidi,2027-01,12780000.000000
+L2.E5.ASET_KONTRAK,c=penumpang berjadwal,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=barang kendaraan dan pos,2027-01,1320154838.709677
+L2.E5.ASET_KONTRAK,c=layanan publik bersubsidi,2027-01,0.000000
+L2.E5.SALDO_PIUT_KOMP,o=kompensasi layanan publik,2027-01,3240000000.000000
+L2.E5.SALDO_PIUT_KOMP,o=kondisi pengembalian armada,2027-01,0.000000
+L2.E5.SALDO_PIUT_KOMP,o=kompensasi penumpang,2027-01,0.000000
+L2.E5.SALDO_PROVISI,o=kompensasi layanan publik,2027-01,0.000000
+L2.E5.SALDO_PROVISI,o=kondisi pengembalian armada,2027-01,610533333.333333
+L2.E5.SALDO_PROVISI,o=kompensasi penumpang,2027-01,0.000000
+L2.E5.SALDO_BAHAN,m=makanan dan minuman penumpang,2027-01,30797974.155337
+L2.E5.ENERGI_T,t=kapasitas penumpang,2027-01,46585600.000000
+L2.E5.ENERGI_T,t=kapasitas barang dan kendaraan,2027-01,21312912.000000
+L2.E5.UPAH_T,t=kapasitas penumpang,2027-01,667253993.485342
+L2.E5.UPAH_T,t=kapasitas barang dan kendaraan,2027-01,228951526.514658
+L2.E5.OVH_GERAK,t=kapasitas penumpang,2027-01,147788800.000000
+L2.E5.OVH_GERAK,t=kapasitas barang dan kendaraan,2027-01,78637296.000000
+L2.E5.OVH_T,t=kapasitas penumpang,2027-01,533361275.325759
+L2.E5.OVH_T,t=kapasitas barang dan kendaraan,2027-01,314604343.495579
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.HPP_T,t=kapasitas penumpang,2027-01,1247200868.811101
+L2.E5.HPP_T,t=kapasitas barang dan kendaraan,2027-01,564868782.010237
+L2.E5.HPP_Q,q=pendapatan tambahan penumpang,2027-01,191552025.844663
+L2.E5.HPP_Q,q=biaya administrasi dan penalti refund,2027-01,0.000000
+L2.E5.HPP_Q,q=tiket kedaluwarsa tidak terpakai,2027-01,0.000000
+L2.E6.UNIT_HARI_SIAP,v=armada penumpang,2027-01,168.000000
+L2.E6.UNIT_HARI_SIAP,v=armada barang dan kendaraan,2027-01,112.000000
+L2.E6.JARAK_TOTAL,v=armada penumpang,2027-01,35106.382979
+L2.E6.JARAK_TOTAL,v=armada barang dan kendaraan,2027-01,20217.391304
+L2.E6.BELI_UNIT,m=bahan bakar,2027-01,336472.412044
+L2.E6.BELI_UNIT,m=komponen perawatan,2027-01,411.996658
+L2.E6.HARGA_RATA,m=bahan bakar,2027-01,12536.149545
+L2.E6.HARGA_RATA,m=komponen perawatan,2027-01,443140.226428
+L2.E6.BEBAN_BBM,v=armada penumpang,2027-01,2244504221.666650
+L2.E6.BEBAN_BBM,v=armada barang dan kendaraan,2027-01,2068137644.881144
+L2.E6.BEBAN_SERVIS,v=armada penumpang,2027-01,387074042.553191
+L2.E6.BEBAN_SERVIS,v=armada barang dan kendaraan,2027-01,342887826.086957
+L2.E6.BEBAN_RUTE,v=armada penumpang,2027-01,476900000.000000
+L2.E6.BEBAN_RUTE,v=armada barang dan kendaraan,2027-01,764044000.000000
+L2.E6.UTIL_ARMADA,,2027-01,0.958333
+L2.E6.UPAH_VARIABEL,,2027-01,111500000.000000
+L2.E6.UPAH_ARMADA,v=armada penumpang,2027-01,1152264240.000000
+L2.E6.UPAH_ARMADA,v=armada barang dan kendaraan,2027-01,938881973.333333
+L2.E6.DOCKING_SALDO,v=armada penumpang,2027-01,2053333333.333333
+L2.E6.DOCKING_SALDO,v=armada barang dan kendaraan,2027-01,3420000000.000000
+L2.E6.ASET_UNIT_SALDO,v=armada penumpang,2027-01,77480000000.000000
+L2.E6.ASET_UNIT_SALDO,v=armada barang dan kendaraan,2027-01,53700000000.000000
+L2.E6.PENY_UNIT,v=armada penumpang,2027-01,520000000.000000
+L2.E6.PENY_UNIT,v=armada barang dan kendaraan,2027-01,300000000.000000
+L2.E6.OVH_ARMADA,v=armada penumpang,2027-01,750391217.011098
+L2.E6.OVH_ARMADA,v=armada barang dan kendaraan,2027-01,532935936.238691
+L2.E6.IDLE,,2027-01,0.000000
+L2.E6.HPP,v=armada penumpang,2027-01,5965898892.920155
+L2.E6.HPP,v=armada barang dan kendaraan,2027-01,5390017052.864799
+L3.OPS79.LABA_KOTOR_PER_PERJALANAN,,2027-01,6630816.214920
+L3.OPS79.PERAWATAN_PER_PERJALANAN,,2027-01,2062044.863522
+L3.OPS79.TIKET_DIMUKA_NETO,c=penumpang berjadwal,2027-02,3328373125.000000
+L3.OPS79.TIKET_DIMUKA_NETO,c=barang kendaraan dan pos,2027-02,779625000.000000
+L3.OPS79.TIKET_DIMUKA_NETO,c=layanan publik bersubsidi,2027-02,70658000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=penumpang berjadwal,2027-02,324415000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=barang kendaraan dan pos,2027-02,105000000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=layanan publik bersubsidi,2027-02,0.000000
+L3.OPS79.PENYISIHAN_KEMBALI,,2027-02,68750000.000000
+L2.E5.KAP_BULAN,t=kapasitas penumpang,2027-02,8400000.000000
+L2.E5.KAP_BULAN,t=kapasitas barang dan kendaraan,2027-02,972000.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=penumpang berjadwal,2027-02,4025000.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=barang kendaraan dan pos,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-02,532000.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=penumpang berjadwal,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-02,525000.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-02,27000.000000
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.545134
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=penumpang berjadwal,2027-02,5989200000.000000
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=barang kendaraan dan pos,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-02,266000000.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=penumpang berjadwal,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-02,5145000000.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-02,94500000.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=penumpang berjadwal,2027-02,563500000.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=barang kendaraan dan pos,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=layanan publik bersubsidi,2027-02,21280000.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=penumpang berjadwal,2027-02,30187500.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=barang kendaraan dan pos,2027-02,5250000.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=layanan publik bersubsidi,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=penumpang berjadwal,2027-02,58362500.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=barang kendaraan dan pos,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=layanan publik bersubsidi,2027-02,2660000.000000
+L2.E5.PDPT_NETO_KANAL,c=penumpang berjadwal,2027-02,6641250000.000000
+L2.E5.PDPT_NETO_KANAL,c=barang kendaraan dan pos,2027-02,5150250000.000000
+L2.E5.PDPT_NETO_KANAL,c=layanan publik bersubsidi,2027-02,384440000.000000
+L2.E5.SALDO_MUKA,c=penumpang berjadwal,2027-02,1664186562.500000
+L2.E5.SALDO_MUKA,c=barang kendaraan dan pos,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=layanan publik bersubsidi,2027-02,35329000.000000
+L2.E5.SALDO_PUNGUT,c=penumpang berjadwal,2027-02,359352000.000000
+L2.E5.SALDO_PUNGUT,c=barang kendaraan dan pos,2027-02,0.000000
+L2.E5.SALDO_PUNGUT,c=layanan publik bersubsidi,2027-02,10815000.000000
+L2.E5.ASET_KONTRAK,c=penumpang berjadwal,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=barang kendaraan dan pos,2027-02,1102500000.000000
+L2.E5.ASET_KONTRAK,c=layanan publik bersubsidi,2027-02,0.000000
+L2.E5.SALDO_PIUT_KOMP,o=kompensasi layanan publik,2027-02,1624000000.000000
+L2.E5.SALDO_PIUT_KOMP,o=kondisi pengembalian armada,2027-02,0.000000
+L2.E5.SALDO_PIUT_KOMP,o=kompensasi penumpang,2027-02,0.000000
+L2.E5.SALDO_PROVISI,o=kompensasi layanan publik,2027-02,0.000000
+L2.E5.SALDO_PROVISI,o=kondisi pengembalian armada,2027-02,682844777.777778
+L2.E5.SALDO_PROVISI,o=kompensasi penumpang,2027-02,0.000000
+L2.E5.SALDO_BAHAN,m=makanan dan minuman penumpang,2027-02,51730222.129570
+L2.E5.ENERGI_T,t=kapasitas penumpang,2027-02,33269914.209000
+L2.E5.ENERGI_T,t=kapasitas barang dan kendaraan,2027-02,16120248.096000
+L2.E5.UPAH_T,t=kapasitas penumpang,2027-02,679575618.867793
+L2.E5.UPAH_T,t=kapasitas barang dan kendaraan,2027-02,246955721.932207
+L2.E5.OVH_GERAK,t=kapasitas penumpang,2027-02,105545934.732000
+L2.E5.OVH_GERAK,t=kapasitas barang dan kendaraan,2027-02,59478156.768000
+L2.E5.OVH_T,t=kapasitas penumpang,2027-02,462474745.847699
+L2.E5.OVH_T,t=kapasitas barang dan kendaraan,2027-02,285515680.450767
+L2.E5.IDLE,,2027-02,50393232.822873
+L2.E5.HPP_T,t=kapasitas penumpang,2027-02,1175320278.924492
+L2.E5.HPP_T,t=kapasitas barang dan kendaraan,2027-02,548591650.478973
+L2.E5.HPP_Q,q=pendapatan tambahan penumpang,2027-02,136657752.025768
+L2.E5.HPP_Q,q=biaya administrasi dan penalti refund,2027-02,0.000000
+L2.E5.HPP_Q,q=tiket kedaluwarsa tidak terpakai,2027-02,0.000000
+L2.E6.UNIT_HARI_SIAP,v=armada penumpang,2027-02,156.000000
+L2.E6.UNIT_HARI_SIAP,v=armada barang dan kendaraan,2027-02,100.000000
+L2.E6.JARAK_TOTAL,v=armada penumpang,2027-02,28510.638298
+L2.E6.JARAK_TOTAL,v=armada barang dan kendaraan,2027-02,17478.260870
+L2.E6.BELI_UNIT,m=bahan bakar,2027-02,304921.585577
+L2.E6.BELI_UNIT,m=komponen perawatan,2027-02,760.312844
+L2.E6.HARGA_RATA,m=bahan bakar,2027-02,13008.097032
+L2.E6.HARGA_RATA,m=komponen perawatan,2027-02,446667.511378
+L2.E6.BEBAN_BBM,v=armada penumpang,2027-02,1891432662.104326
+L2.E6.BEBAN_BBM,v=armada barang dan kendaraan,2027-02,1855248732.916243
+L2.E6.BEBAN_SERVIS,v=armada penumpang,2027-02,355025294.468085
+L2.E6.BEBAN_SERVIS,v=armada barang dan kendaraan,2027-02,324608129.043478
+L2.E6.BEBAN_RUTE,v=armada penumpang,2027-02,385685596.000000
+L2.E6.BEBAN_RUTE,v=armada barang dan kendaraan,2027-02,662009688.800000
+L2.E6.UTIL_ARMADA,,2027-02,0.872396
+L2.E6.UPAH_VARIABEL,,2027-02,97552000.000000
+L2.E6.UPAH_ARMADA,v=armada penumpang,2027-02,1191254581.028571
+L2.E6.UPAH_ARMADA,v=armada barang dan kendaraan,2027-02,970651880.838095
+L2.E6.DOCKING_SALDO,v=armada penumpang,2027-02,1906666666.666667
+L2.E6.DOCKING_SALDO,v=armada barang dan kendaraan,2027-02,3240000000.000000
+L2.E6.ASET_UNIT_SALDO,v=armada penumpang,2027-02,97872500000.000000
+L2.E6.ASET_UNIT_SALDO,v=armada barang dan kendaraan,2027-02,53400000000.000000
+L2.E6.PENY_UNIT,v=armada penumpang,2027-02,607500000.000000
+L2.E6.PENY_UNIT,v=armada barang dan kendaraan,2027-02,300000000.000000
+L2.E6.OVH_ARMADA,v=armada penumpang,2027-02,755695225.677497
+L2.E6.OVH_ARMADA,v=armada barang dan kendaraan,2027-02,516686111.220147
+L2.E6.IDLE,,2027-02,36695869.845478
+L2.E6.HPP,v=armada penumpang,2027-02,5568559470.908284
+L2.E6.HPP,v=armada barang dan kendaraan,2027-02,5157827806.247889
+L3.OPS79.LABA_KOTOR_PER_PERJALANAN,,2027-02,405119.288706
+L3.OPS79.PERAWATAN_PER_PERJALANAN,,2027-02,2289797.582409
+L3.OPS79.TIKET_DIMUKA_NETO,c=penumpang berjadwal,2027-03,5209627500.000000
+L3.OPS79.TIKET_DIMUKA_NETO,c=barang kendaraan dan pos,2027-03,1122660000.000000
+L3.OPS79.TIKET_DIMUKA_NETO,c=layanan publik bersubsidi,2027-03,83496000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=penumpang berjadwal,2027-03,507780000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=barang kendaraan dan pos,2027-03,151200000.000000
+L3.OPS79.BEBAN_PENJUALAN_KANAL,c=layanan publik bersubsidi,2027-03,0.000000
+L3.OPS79.PENYISIHAN_KEMBALI,,2027-03,89583333.333333
+L2.E5.KAP_BULAN,t=kapasitas penumpang,2027-03,9300000.000000
+L2.E5.KAP_BULAN,t=kapasitas barang dan kendaraan,2027-03,1116000.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=penumpang berjadwal,2027-03,6300000.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=barang kendaraan dan pos,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-03,600000.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=penumpang berjadwal,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-03,756000.000000
+L2.E5.TERJUAL,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-03,36000.000000
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.738479
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=penumpang berjadwal,2027-03,9374400000.000000
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=barang kendaraan dan pos,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-03,300000000.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=penumpang berjadwal,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-03,7408800000.000000
+L2.E5.PDPT_NETO,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-03,126000000.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=penumpang berjadwal,2027-03,882000000.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=barang kendaraan dan pos,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=pendapatan tambahan penumpang|c=layanan publik bersubsidi,2027-03,24000000.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=penumpang berjadwal,2027-03,47250000.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=barang kendaraan dan pos,2027-03,7560000.000000
+L2.E5.PDPT_LAYANAN,q=biaya administrasi dan penalti refund|c=layanan publik bersubsidi,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=penumpang berjadwal,2027-03,91350000.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=barang kendaraan dan pos,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=tiket kedaluwarsa tidak terpakai|c=layanan publik bersubsidi,2027-03,3000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penumpang berjadwal,2027-03,10395000000.000000
+L2.E5.PDPT_NETO_KANAL,c=barang kendaraan dan pos,2027-03,7416360000.000000
+L2.E5.PDPT_NETO_KANAL,c=layanan publik bersubsidi,2027-03,453000000.000000
+L2.E5.SALDO_MUKA,c=penumpang berjadwal,2027-03,2604813750.000000
+L2.E5.SALDO_MUKA,c=barang kendaraan dan pos,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=layanan publik bersubsidi,2027-03,41748000.000000
+L2.E5.SALDO_PUNGUT,c=penumpang berjadwal,2027-03,562464000.000000
+L2.E5.SALDO_PUNGUT,c=barang kendaraan dan pos,2027-03,0.000000
+L2.E5.SALDO_PUNGUT,c=layanan publik bersubsidi,2027-03,12780000.000000
+L2.E5.ASET_KONTRAK,c=penumpang berjadwal,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=barang kendaraan dan pos,2027-03,1433961290.322581
+L2.E5.ASET_KONTRAK,c=layanan publik bersubsidi,2027-03,0.000000
+L2.E5.SALDO_PIUT_KOMP,o=kompensasi layanan publik,2027-03,2464000000.000000
+L2.E5.SALDO_PIUT_KOMP,o=kondisi pengembalian armada,2027-03,0.000000
+L2.E5.SALDO_PIUT_KOMP,o=kompensasi penumpang,2027-03,0.000000
+L2.E5.SALDO_PROVISI,o=kompensasi layanan publik,2027-03,0.000000
+L2.E5.SALDO_PROVISI,o=kondisi pengembalian armada,2027-03,716411372.314815
+L2.E5.SALDO_PROVISI,o=kompensasi penumpang,2027-03,0.000000
+L2.E5.SALDO_BAHAN,m=makanan dan minuman penumpang,2027-03,47978593.550184
+L2.E5.ENERGI_T,t=kapasitas penumpang,2027-03,50627654.176500
+L2.E5.ENERGI_T,t=kapasitas barang dan kendaraan,2027-03,23244696.874080
+L2.E5.UPAH_T,t=kapasitas penumpang,2027-03,694125227.632600
+L2.E5.UPAH_T,t=kapasitas barang dan kendaraan,2027-03,239020513.167400
+L2.E5.OVH_GERAK,t=kapasitas penumpang,2027-03,160611868.422000
+L2.E5.OVH_GERAK,t=kapasitas barang dan kendaraan,2027-03,85764916.052640
+L2.E5.OVH_T,t=kapasitas penumpang,2027-03,554842101.998219
+L2.E5.OVH_T,t=kapasitas barang dan kendaraan,2027-03,326505469.297759
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.HPP_T,t=kapasitas penumpang,2027-03,1299594983.807319
+L2.E5.HPP_T,t=kapasitas barang dan kendaraan,2027-03,588770679.339239
+L2.E5.HPP_Q,q=pendapatan tambahan penumpang,2027-03,212476628.579386
+L2.E5.HPP_Q,q=biaya administrasi dan penalti refund,2027-03,0.000000
+L2.E5.HPP_Q,q=tiket kedaluwarsa tidak terpakai,2027-03,0.000000
+L2.E6.UNIT_HARI_SIAP,v=armada penumpang,2027-03,175.000000
+L2.E6.UNIT_HARI_SIAP,v=armada barang dan kendaraan,2027-03,116.000000
+L2.E6.JARAK_TOTAL,v=armada penumpang,2027-03,36170.212766
+L2.E6.JARAK_TOTAL,v=armada barang dan kendaraan,2027-03,20869.565217
+L2.E6.BELI_UNIT,m=bahan bakar,2027-03,348633.027535
+L2.E6.BELI_UNIT,m=komponen perawatan,2027-03,516.931285
+L2.E6.HARGA_RATA,m=bahan bakar,2027-03,13276.269881
+L2.E6.HARGA_RATA,m=komponen perawatan,2027-03,447815.403371
+L2.E6.BEBAN_BBM,v=armada penumpang,2027-03,2449048082.296708
+L2.E6.BEBAN_BBM,v=armada barang dan kendaraan,2027-03,2260891037.815395
+L2.E6.BEBAN_SERVIS,v=armada penumpang,2027-03,430981317.146809
+L2.E6.BEBAN_SERVIS,v=armada barang dan kendaraan,2027-03,350256286.852174
+L2.E6.BEBAN_RUTE,v=armada penumpang,2027-03,495903059.400000
+L2.E6.BEBAN_RUTE,v=armada barang dan kendaraan,2027-03,795468989.160000
+L2.E6.UTIL_ARMADA,,2027-03,0.950745
+L2.E6.UPAH_VARIABEL,,2027-03,119600000.000000
+L2.E6.UPAH_ARMADA,v=armada penumpang,2027-03,1281985270.071028
+L2.E6.UPAH_ARMADA,v=armada barang dan kendaraan,2027-03,895354791.795639
+L2.E6.DOCKING_SALDO,v=armada penumpang,2027-03,4080000000.000000
+L2.E6.DOCKING_SALDO,v=armada barang dan kendaraan,2027-03,3060000000.000000
+L2.E6.ASET_UNIT_SALDO,v=armada penumpang,2027-03,97265000000.000000
+L2.E6.ASET_UNIT_SALDO,v=armada barang dan kendaraan,2027-03,53100000000.000000
+L2.E6.PENY_UNIT,v=armada penumpang,2027-03,607500000.000000
+L2.E6.PENY_UNIT,v=armada barang dan kendaraan,2027-03,300000000.000000
+L2.E6.OVH_ARMADA,v=armada penumpang,2027-03,785052320.919343
+L2.E6.OVH_ARMADA,v=armada barang dan kendaraan,2027-03,554189955.459080
+L2.E6.IDLE,,2027-03,0.000000
+L2.E6.HPP,v=armada penumpang,2027-03,6576750900.858415
+L2.E6.HPP,v=armada barang dan kendaraan,2027-03,5610237143.874218
+L3.OPS79.LABA_KOTOR_PER_PERJALANAN,,2027-03,7162039.894255
+L3.OPS79.PERAWATAN_PER_PERJALANAN,,2027-03,2215194.860690

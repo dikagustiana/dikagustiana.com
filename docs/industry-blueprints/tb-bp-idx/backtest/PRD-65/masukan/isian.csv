@@ -1,0 +1,362 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.9.HC_DASAR,k=LANGSUNG,*,22
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,6
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,8
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,7
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,6000000
+L1.9.IMBALAN_KERJA,,2027-02,6000000
+L1.9.IMBALAN_KERJA,,2027-03,6000000
+L1.9.BAYAR_PESANGON,,2027-02,8000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,12000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,25000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2000000
+L1.8.PROMOSI_DASAR,,*,120000000
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=tangki fermentasi dan distilasi,*,PABRIK
+L1.11.UMUR,a=tangki fermentasi dan distilasi,*,180
+L1.11.TGL,a=tangki fermentasi dan distilasi,*,2020-01
+L1.11.HARGA_AWAL,a=tangki fermentasi dan distilasi,*,15000000000
+L1.11.AKUM_AWAL,a=tangki fermentasi dan distilasi,*,5000000000
+L1.11.TUJUAN,a=lini pembotolan baru,*,PABRIK
+L1.11.UMUR,a=lini pembotolan baru,*,96
+L1.11.NILAI_SISA,a=lini pembotolan baru,*,100000000
+L1.11.TUJUAN,a=truk distribusi,*,JUAL
+L1.11.UMUR,a=truk distribusi,*,96
+L1.11.NILAI_SISA,a=truk distribusi,*,100000000
+L1.11.TGL,a=truk distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=truk distribusi,*,1200000000
+L1.11.AKUM_AWAL,a=truk distribusi,*,450000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,150000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,75000000
+L1.11.BULAN_SIAP,a=lini pembotolan baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=truk distribusi,2027-03,600000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang barang jadi sewaan,*,24
+L1.12.DISKONTO,l=gudang barang jadi sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang barang jadi sewaan,2027-02,40000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi sewaan,2027-03,40000000
+L1.12.PREPAID_BAYAR,,2027-01,60000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,150000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,150000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,150000000
+L1.12.PLAFON,f=rekening koran,*,6000000000
+L1.12.KAS_MIN,,*,1500000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,40000000
+L1.13.PPH25,,2027-01,150000000
+L1.15.PDPT_BUNGA,,2027-01,1000000
+L1.13.KOREKSI,,2027-02,40000000
+L1.13.PPH25,,2027-02,150000000
+L1.15.PDPT_BUNGA,,2027-02,1000000
+L1.13.KOREKSI,,2027-03,40000000
+L1.13.PPH25,,2027-03,150000000
+L1.15.PDPT_BUNGA,,2027-03,1000000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,1000000000
+L1.11.CAPEX,a=lini pembotolan baru,2027-01,600000000
+L1.11.CAPEX,a=lini pembotolan baru,2027-02,400000000
+L1.8.KIRIM_UNIT,c=distributor berizin,*,300
+L1.8.KOMISI_PCT,c=distributor berizin,*,0.01
+L1.14.CKPN_PCT,c=distributor berizin,*,0.01
+L1.14.DSO,c=distributor berizin,*,30
+L1.13.PORSI_KENA_PPN,c=distributor berizin,*,1
+L1.8.KIRIM_UNIT,c=pengecer berizin,*,500
+L1.8.LISTING,c=pengecer berizin,2027-01,15000000
+L1.8.LISTING,c=pengecer berizin,2027-02,15000000
+L1.8.LISTING,c=pengecer berizin,2027-03,15000000
+L1.14.CKPN_PCT,c=pengecer berizin,*,0.02
+L1.14.DSO,c=pengecer berizin,*,21
+L1.13.PORSI_KENA_PPN,c=pengecer berizin,*,1
+L1.1.KURS,,2027-01,16200
+L1.1.KURS,,2027-02,16350
+L1.1.KURS,,2027-03,16100
+L3.PRD65.VOL_BOTOL,p=bir dan malt|c=distributor berizin,2027-01,150000
+L3.PRD65.VOL_BOTOL,p=bir dan malt|c=distributor berizin,2027-02,135000
+L3.PRD65.VOL_BOTOL,p=bir dan malt|c=distributor berizin,2027-03,170000
+L3.PRD65.HARGA_BOTOL,p=bir dan malt|c=distributor berizin,*,20000
+L3.PRD65.RETUR_BOTOL,p=bir dan malt|c=distributor berizin,*,0.004
+L3.PRD65.VOL_BOTOL,p=bir dan malt|c=pengecer berizin,2027-01,40000
+L3.PRD65.VOL_BOTOL,p=bir dan malt|c=pengecer berizin,2027-02,36000
+L3.PRD65.VOL_BOTOL,p=bir dan malt|c=pengecer berizin,2027-03,46000
+L3.PRD65.HARGA_BOTOL,p=bir dan malt|c=pengecer berizin,*,21500
+L3.PRD65.RETUR_BOTOL,p=bir dan malt|c=pengecer berizin,*,0.006
+L3.PRD65.VOL_BOTOL,p=anggur|c=distributor berizin,2027-01,8000
+L3.PRD65.VOL_BOTOL,p=anggur|c=distributor berizin,2027-02,7000
+L3.PRD65.VOL_BOTOL,p=anggur|c=distributor berizin,2027-03,9000
+L3.PRD65.HARGA_BOTOL,p=anggur|c=distributor berizin,2027-01,80000
+L3.PRD65.HARGA_BOTOL,p=anggur|c=distributor berizin,2027-02,56000
+L3.PRD65.HARGA_BOTOL,p=anggur|c=distributor berizin,2027-03,80000
+L3.PRD65.VOL_BOTOL,p=anggur|c=pengecer berizin,2027-01,4000
+L3.PRD65.VOL_BOTOL,p=anggur|c=pengecer berizin,2027-02,3500
+L3.PRD65.VOL_BOTOL,p=anggur|c=pengecer berizin,2027-03,4500
+L3.PRD65.HARGA_BOTOL,p=anggur|c=pengecer berizin,2027-01,86000
+L3.PRD65.HARGA_BOTOL,p=anggur|c=pengecer berizin,2027-02,60000
+L3.PRD65.HARGA_BOTOL,p=anggur|c=pengecer berizin,2027-03,86000
+L3.PRD65.RETUR_BOTOL,p=anggur|c=pengecer berizin,*,0.003
+L3.PRD65.VOL_BOTOL,p=spirit dan minuman campuran|c=distributor berizin,2027-01,15000
+L3.PRD65.VOL_BOTOL,p=spirit dan minuman campuran|c=distributor berizin,2027-02,13500
+L3.PRD65.VOL_BOTOL,p=spirit dan minuman campuran|c=distributor berizin,2027-03,17000
+L3.PRD65.HARGA_BOTOL,p=spirit dan minuman campuran|c=distributor berizin,*,150000
+L3.PRD65.VOL_BOTOL,p=spirit dan minuman campuran|c=pengecer berizin,2027-01,6000
+L3.PRD65.VOL_BOTOL,p=spirit dan minuman campuran|c=pengecer berizin,2027-02,5500
+L3.PRD65.VOL_BOTOL,p=spirit dan minuman campuran|c=pengecer berizin,2027-03,7000
+L3.PRD65.HARGA_BOTOL,p=spirit dan minuman campuran|c=pengecer berizin,*,158000
+L3.PRD65.RETUR_BOTOL,p=spirit dan minuman campuran|c=pengecer berizin,*,0.002
+L3.PRD65.DISKON_KANAL,c=distributor berizin,*,0.03
+L3.PRD65.DISKON_KANAL,c=pengecer berizin,*,0.01
+L3.PRD65.ISI_LITER,p=bir dan malt,*,0.62
+L3.PRD65.YIELD_ALKOHOL,p=bir dan malt,*,6
+L3.PRD65.KOMPOSISI_MOLASE,p=bir dan malt,*,0.15
+L3.PRD65.KOMPOSISI_MALT,p=bir dan malt,*,0.85
+L3.PRD65.RAGI_BOTOL,p=bir dan malt,*,0.002
+L3.PRD65.TUTUP_LABEL,p=bir dan malt,*,1
+L3.PRD65.REND_FERMENTASI,p=bir dan malt,*,0.88
+L3.PRD65.SUSUT_PENGUAPAN,p=bir dan malt,*,0.01
+L3.PRD65.YIELD_BOTOL,p=bir dan malt,*,0.98
+L3.PRD65.KOEF_AMPAS,p=bir dan malt,*,0.06
+L3.PRD65.KOEF_CO2,p=bir dan malt,*,0.03
+L3.PRD65.HARI_PROSES,p=bir dan malt,*,10
+L3.PRD65.HARI_MATANG,p=bir dan malt,*,14
+L3.PRD65.HARI_SIAP_BOTOL,p=bir dan malt,*,2
+L3.PRD65.HARI_JADI,p=bir dan malt,*,12
+L3.PRD65.AFKIR_PCT,p=bir dan malt,*,0.005
+L3.PRD65.TARIF_LITER,p=bir dan malt,*,15000
+L3.PRD65.PORSI_LUNAS_KELUAR,p=bir dan malt,*,1
+L3.PRD65.TUNDA_PCT,p=bir dan malt,*,1
+L3.PRD65.HARI_TUNDA,p=bir dan malt,*,30
+L3.PRD65.REFUND_PCT,p=bir dan malt,*,0.5
+L3.PRD65.NRV_BOTOL,p=bir dan malt,*,9000
+L3.PRD65.JAM_MESIN_BOTOL,p=bir dan malt|s=fermentasi dan distilasi,*,0.0004
+L3.PRD65.JAM_ORANG_BOTOL,p=bir dan malt|s=fermentasi dan distilasi,*,0.001
+L3.PRD65.ENERGI_BOTOL_UAP,p=bir dan malt|s=fermentasi dan distilasi,*,0.8
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=bir dan malt|s=fermentasi dan distilasi,*,0.05
+L3.PRD65.JAM_MESIN_BOTOL,p=bir dan malt|s=pematangan,*,0.0002
+L3.PRD65.JAM_ORANG_BOTOL,p=bir dan malt|s=pematangan,*,0.0005
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=bir dan malt|s=pematangan,*,0.04
+L3.PRD65.JAM_MESIN_BOTOL,p=bir dan malt|s=pembotolan dan pita,*,0.000588235294
+L3.PRD65.JAM_ORANG_BOTOL,p=bir dan malt|s=pembotolan dan pita,*,0.004
+L3.PRD65.ENERGI_BOTOL_UAP,p=bir dan malt|s=pembotolan dan pita,*,0.3
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=bir dan malt|s=pembotolan dan pita,*,0.02
+L3.PRD65.ISI_LITER,p=anggur,*,0.75
+L3.PRD65.YIELD_ALKOHOL,p=anggur,*,0.7
+L3.PRD65.KOMPOSISI_MOLASE,p=anggur,*,0.05
+L3.PRD65.RAGI_BOTOL,p=anggur,*,0.0015
+L3.PRD65.TUTUP_LABEL,p=anggur,*,3
+L3.PRD65.REND_FERMENTASI,p=anggur,*,0.86
+L3.PRD65.SUSUT_PENGUAPAN,p=anggur,*,0.02
+L3.PRD65.YIELD_BOTOL,p=anggur,*,0.985
+L3.PRD65.KOEF_AMPAS,p=anggur,*,0.08
+L3.PRD65.KOEF_CO2,p=anggur,*,0.02
+L3.PRD65.HARI_PROSES,p=anggur,*,14
+L3.PRD65.HARI_MATANG,p=anggur,*,30
+L3.PRD65.HARI_SIAP_BOTOL,p=anggur,*,5
+L3.PRD65.HARI_JADI,p=anggur,*,30
+L3.PRD65.AFKIR_PCT,p=anggur,*,0.002
+L3.PRD65.TARIF_LITER,p=anggur,*,35000
+L3.PRD65.PITA_RUSAK,p=anggur,*,0.005
+L3.PRD65.HARI_PITA,p=anggur,*,30
+L3.PRD65.TUNDA_PCT,p=anggur,*,0.8
+L3.PRD65.HARI_TUNDA,p=anggur,*,60
+L3.PRD65.REFUND_PCT,p=anggur,*,0.5
+L3.PRD65.NRV_BOTOL,p=anggur,2027-01,75000
+L3.PRD65.NRV_BOTOL,p=anggur,2027-02,40000
+L3.PRD65.NRV_BOTOL,p=anggur,2027-03,76000
+L3.PRD65.JAM_MESIN_BOTOL,p=anggur|s=fermentasi dan distilasi,*,0.0008
+L3.PRD65.JAM_ORANG_BOTOL,p=anggur|s=fermentasi dan distilasi,*,0.002
+L3.PRD65.ENERGI_BOTOL_UAP,p=anggur|s=fermentasi dan distilasi,*,0.3
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=anggur|s=fermentasi dan distilasi,*,0.05
+L3.PRD65.JAM_MESIN_BOTOL,p=anggur|s=pematangan,*,0.0004
+L3.PRD65.JAM_ORANG_BOTOL,p=anggur|s=pematangan,*,0.001
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=anggur|s=pematangan,*,0.06
+L3.PRD65.JAM_MESIN_BOTOL,p=anggur|s=pembotolan dan pita,*,0.00125
+L3.PRD65.JAM_ORANG_BOTOL,p=anggur|s=pembotolan dan pita,*,0.0086
+L3.PRD65.ENERGI_BOTOL_UAP,p=anggur|s=pembotolan dan pita,*,0.1
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=anggur|s=pembotolan dan pita,*,0.02
+L3.PRD65.ISI_LITER,p=spirit dan minuman campuran,*,0.7
+L3.PRD65.YIELD_ALKOHOL,p=spirit dan minuman campuran,*,0.55
+L3.PRD65.KOMPOSISI_MOLASE,p=spirit dan minuman campuran,*,0.85
+L3.PRD65.KOMPOSISI_MALT,p=spirit dan minuman campuran,*,0.15
+L3.PRD65.RAGI_BOTOL,p=spirit dan minuman campuran,*,0.003
+L3.PRD65.TUTUP_LABEL,p=spirit dan minuman campuran,*,3
+L3.PRD65.REND_FERMENTASI,p=spirit dan minuman campuran,*,0.85
+L3.PRD65.SUSUT_PENGUAPAN,p=spirit dan minuman campuran,*,0.03
+L3.PRD65.YIELD_BOTOL,p=spirit dan minuman campuran,*,0.99
+L3.PRD65.KOEF_AMPAS,p=spirit dan minuman campuran,*,0.1
+L3.PRD65.KOEF_CO2,p=spirit dan minuman campuran,*,0.02
+L3.PRD65.HARI_PROSES,p=spirit dan minuman campuran,*,5
+L3.PRD65.HARI_MATANG,p=spirit dan minuman campuran,*,30
+L3.PRD65.HARI_SIAP_BOTOL,p=spirit dan minuman campuran,*,5
+L3.PRD65.HARI_JADI,p=spirit dan minuman campuran,*,25
+L3.PRD65.TARIF_LITER,p=spirit dan minuman campuran,*,140000
+L3.PRD65.PITA_RUSAK,p=spirit dan minuman campuran,*,0.003
+L3.PRD65.HARI_PITA,p=spirit dan minuman campuran,*,30
+L3.PRD65.TUNDA_PCT,p=spirit dan minuman campuran,*,0.8
+L3.PRD65.HARI_TUNDA,p=spirit dan minuman campuran,*,60
+L3.PRD65.NRV_BOTOL,p=spirit dan minuman campuran,*,130000
+L3.PRD65.JAM_MESIN_BOTOL,p=spirit dan minuman campuran|s=fermentasi dan distilasi,*,0.0025
+L3.PRD65.JAM_ORANG_BOTOL,p=spirit dan minuman campuran|s=fermentasi dan distilasi,*,0.003
+L3.PRD65.ENERGI_BOTOL_UAP,p=spirit dan minuman campuran|s=fermentasi dan distilasi,*,3
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=spirit dan minuman campuran|s=fermentasi dan distilasi,*,0.1
+L3.PRD65.JAM_MESIN_BOTOL,p=spirit dan minuman campuran|s=pematangan,*,0.0006
+L3.PRD65.JAM_ORANG_BOTOL,p=spirit dan minuman campuran|s=pematangan,*,0.001
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=spirit dan minuman campuran|s=pematangan,*,0.01
+L3.PRD65.JAM_MESIN_BOTOL,p=spirit dan minuman campuran|s=pembotolan dan pita,*,0.00125
+L3.PRD65.JAM_ORANG_BOTOL,p=spirit dan minuman campuran|s=pembotolan dan pita,*,0.0086
+L3.PRD65.ENERGI_BOTOL_UAP,p=spirit dan minuman campuran|s=pembotolan dan pita,*,0.1
+L3.PRD65.ENERGI_BOTOL_LISTRIK,p=spirit dan minuman campuran|s=pembotolan dan pita,*,0.02
+L3.PRD65.HARGA_AMPAS,,*,150
+L3.PRD65.HARGA_CO2,,*,250
+L3.PRD65.SELISIH_BAHAN,m=molase dan gula,*,0.005
+L3.PRD65.HARGA_BAHAN_LOKAL,m=molase dan gula,*,4500
+L3.PRD65.HARI_STOK_BAHAN,m=molase dan gula,*,30
+L3.PRD65.SELISIH_BAHAN,m=malt dan biji-bijian,*,0.01
+L3.PRD65.HARGA_IMPOR,m=malt dan biji-bijian,*,0.8
+L3.PRD65.BEA_ANGKUT,m=malt dan biji-bijian,*,0.1
+L3.PRD65.HARI_STOK_BAHAN,m=malt dan biji-bijian,*,45
+L3.PRD65.SELISIH_BAHAN,m=buah dan anggur,*,0.02
+L3.PRD65.HARGA_BAHAN_LOKAL,m=buah dan anggur,*,12000
+L3.PRD65.HARI_STOK_BAHAN,m=buah dan anggur,*,20
+L3.PRD65.HARGA_IMPOR,m=ragi dan bahan pembantu,*,9
+L3.PRD65.BEA_ANGKUT,m=ragi dan bahan pembantu,*,0.12
+L3.PRD65.HARI_STOK_BAHAN,m=ragi dan bahan pembantu,*,60
+L3.PRD65.SELISIH_BAHAN,m=tutup dan label,*,0.005
+L3.PRD65.HARGA_BAHAN_LOKAL,m=tutup dan label,2027-01,700
+L3.PRD65.HARGA_BAHAN_LOKAL,m=tutup dan label,2027-02,700
+L3.PRD65.HARGA_BAHAN_LOKAL,m=tutup dan label,2027-03,720
+L3.PRD65.HARI_STOK_BAHAN,m=tutup dan label,*,30
+L3.PRD65.KURS_CATAT,,*,16000
+L3.PRD65.JAM_SHIFT_ST,s=fermentasi dan distilasi,*,8
+L3.PRD65.SHIFT_ST,s=fermentasi dan distilasi,*,3
+L3.PRD65.LINI_ST,s=fermentasi dan distilasi,*,2
+L3.PRD65.HENTI_ST,s=fermentasi dan distilasi,*,0.05
+L3.PRD65.ORANG_STASIUN,s=fermentasi dan distilasi,*,2
+L3.PRD65.KAP_JAM_ST,s=fermentasi dan distilasi,*,2500
+L2.E3.BASIS_UPAH,s=fermentasi dan distilasi,*,BULANAN
+L3.PRD65.JAM_SHIFT_ST,s=pematangan,*,8
+L3.PRD65.SHIFT_ST,s=pematangan,*,3
+L3.PRD65.LINI_ST,s=pematangan,*,4
+L3.PRD65.HENTI_ST,s=pematangan,*,0.03
+L3.PRD65.ORANG_STASIUN,s=pematangan,*,1
+L3.PRD65.KAP_JAM_ST,s=pematangan,*,5000
+L2.E3.BASIS_UPAH,s=pematangan,*,BULANAN
+L3.PRD65.JAM_SHIFT_ST,s=pembotolan dan pita,*,8
+L3.PRD65.SHIFT_ST,s=pembotolan dan pita,*,1
+L3.PRD65.LINI_ST,s=pembotolan dan pita,*,1
+L3.PRD65.HENTI_ST,s=pembotolan dan pita,*,0.08
+L3.PRD65.ORANG_STASIUN,s=pembotolan dan pita,*,7
+L3.PRD65.KAP_JAM_ST,s=pembotolan dan pita,*,1700
+L2.E3.BASIS_UPAH,s=pembotolan dan pita,*,JAM
+L3.PRD65.HARGA_UAP,,*,450
+L3.PRD65.HARGA_LISTRIK,,2027-01,1450
+L3.PRD65.HARGA_LISTRIK,,2027-02,1450
+L3.PRD65.HARGA_LISTRIK,,2027-03,1500
+L3.PRD65.PEML_TANGKI,,*,45000000
+L3.PRD65.MUTU_PABRIK,,*,25000000
+L3.PRD65.KAP_NORMAL_PABRIK,,*,0.85
+L3.PRD65.PORSI_BERSAMA_PABRIK,,*,1
+L3.PRD65.JAMINAN_PCT,,*,0.012
+L3.PRD65.HARGA_KEMASAN_BEREDAR,q=botol beredar,*,3000
+L3.PRD65.BELI_KEMASAN,q=botol beredar,2027-01,20000
+L3.PRD65.BELI_KEMASAN,q=botol beredar,2027-02,15000
+L3.PRD65.BELI_KEMASAN,q=botol beredar,2027-03,25000
+L3.PRD65.KEMASAN_PER_BOTOL,q=botol beredar,*,0.85
+L3.PRD65.KEMBALI_PCT,q=botol beredar,*,0.8
+L3.PRD65.HILANG_PCT,q=botol beredar,*,0.04
+L3.PRD65.PUTARAN,q=botol beredar,*,20
+L3.PRD65.JAMINAN_UNIT,q=botol beredar,*,1000
+L3.PRD65.HARGA_KEMASAN_BEREDAR,q=krat,*,45000
+L3.PRD65.BELI_KEMASAN,q=krat,2027-01,1500
+L3.PRD65.BELI_KEMASAN,q=krat,2027-02,0
+L3.PRD65.BELI_KEMASAN,q=krat,2027-03,1000
+L3.PRD65.KEMASAN_PER_BOTOL,q=krat,*,0.070833333333
+L3.PRD65.KEMBALI_PCT,q=krat,*,0.85
+L3.PRD65.HILANG_PCT,q=krat,*,0.02
+L3.PRD65.PUTARAN,q=krat,*,50
+L3.PRD65.JAMINAN_UNIT,q=krat,*,20000
+L3.PRD65.HARGA_KEMASAN_BEREDAR,q=keg,*,1500000
+L3.PRD65.BELI_KEMASAN,q=keg,2027-01,0
+L3.PRD65.BELI_KEMASAN,q=keg,2027-02,0
+L3.PRD65.BELI_KEMASAN,q=keg,2027-03,20
+L3.PRD65.KEMASAN_PER_BOTOL,q=keg,*,0.0005
+L3.PRD65.KEMBALI_PCT,q=keg,*,0.7
+L3.PRD65.HILANG_PCT,q=keg,*,0.01
+L3.PRD65.PUTARAN,q=keg,*,100
+L3.PRD65.JAMINAN_UNIT,q=keg,*,1000000
+L2.E3.HC_HARIAN,,*,10
+L2.E3.LUAS_PRODUK,p=bir dan malt,*,1200
+L2.E3.LUAS_PRODUK,p=anggur,*,500
+L2.E3.LUAS_PRODUK,p=spirit dan minuman campuran,*,800
+L2.E3.BIAYA_IKUTAN_PCT,b=ampas dan ragi bekas,*,0.1
+L2.E3.DIO_IKUTAN,b=ampas dan ragi bekas,*,5
+L2.E3.BIAYA_IKUTAN_PCT,b=karbon dioksida,*,0.1
+L2.E3.DIO_IKUTAN,b=karbon dioksida,*,5
+L2.E3.POOL_LISTRIK_DASAR,,*,30000000
+L2.E3.POOL_AIR_DASAR,,*,15000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,8000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,6000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,10000000
+L2.E3.POOL_LISTRIK_TARIF,,*,40000
+L2.E3.POOL_AIR_TARIF,,*,15000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,25000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

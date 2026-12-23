@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.OPS42.PEMENUHAN_ALOKASI,"p,c",%,Tingkat pemenuhan menurut alokasi
+L2.E1.VOL_JUAL_BP,"p,c",unit,Volume penjualan setelah skenario
+L2.E1.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E1.UNIT_SUSUT,p,unit,Unit susut
+L2.E1.STOK_TARGET,p,unit,Stok target akhir bulan
+L2.E1.BELI_UNIT,p,unit,Unit dibeli
+L2.E1.BELI_RP,p,Rp,Nilai pembelian barang dagang
+L2.E1.RABAT_BELI_RP,p,Rp,Rabat pembelian pengurang persediaan
+L2.E1.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit persediaan
+L2.E1.HPP_BARANG,p,Rp,Beban pokok barang terjual bersih retur
+L2.E1.SALDO_DAGANG,p,Rp,Saldo persediaan barang dagang
+L2.E1.KLAIM_TERHITUNG,r,Rp,Klaim dan rabat terhitung per prinsipal
+L2.E1.PIUTANG_PRINSIPAL,r,Rp,Piutang klaim dan rabat prinsipal
+L2.E1.BUNGA_PEMBIAYAAN,-,Rp,Beban bunga pembiayaan persediaan
+L2.E1.UNIT_AKTIVITAS,"p,s",unit,Unit ditangani per aktivitas
+L2.E1.UTILISASI,s,%,"Utilisasi aktivitas (tertinggi dari jam alat, kapasitas unit, dan jam orang)"
+L2.E1.UTIL_RUANG,-,%,Utilisasi ruang simpan
+L2.E1.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E1.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E1.OVH_PRODUK,p,Rp,Biaya gudang per produk
+L2.E1.BIAYA_LAYAN,p,Rp,Biaya gudang dan layan per produk
+L2.E1.IDLE,-,Rp,Beban kapasitas gudang menganggur
+L3.OPS42.TRIP_BBM,c,unit,Trip truk tangki BBM dari volume terkirim
+L3.OPS42.TRIP_GAS,c,unit,Trip truk dan skid gas dari volume terkirim
+L2.E6.UNIT_HARI_SIAP,v,unit-hari,Unit-hari siap operasi
+L2.E6.JARAK_TOTAL,v,satuan aktivitas,Aktivitas total termasuk kosong
+L2.E6.PAKAI,"v,m",satuan,Pemakaian rencana
+L2.E6.BELI_UNIT,m,satuan,Pembelian input
+L2.E6.SALDO_BAHAN,m,Rp,Saldo persediaan input
+L2.E6.BEBAN_BBM,v,Rp,Beban BBM
+L2.E6.BEBAN_SERVIS,v,Rp,Beban servis dan suku cadang
+L2.E6.BEBAN_UJ,v,Rp,Beban uang jalan dan tol
+L2.E6.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E6.UTIL_ARMADA,-,%,Utilisasi armada keseluruhan
+L2.E6.UPAH_ARMADA,v,Rp,Upah awak per kelas
+L2.E6.OVH_ARMADA,v,Rp,Overhead per kelas
+L2.E6.HPP,v,Rp,Beban pokok per kelas
+L2.E6.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E6.ASET_UNIT_SALDO,v,Rp,Nilai buku unit armada baru
+L2.IF.OVH_TUNAI,-,Rp,Antarmuka: overhead tunai

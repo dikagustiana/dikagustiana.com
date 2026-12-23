@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.OPS38.HARI_TIDAK_SIAP,v,hari,Hari kapal tidak siap
+L2.E6.UNIT_HARI_SIAP,v,unit-hari,Unit-hari siap operasi
+L3.OPS38.HARI_LAYAR,"v,c",hari,Hari layar per voyage
+L3.OPS38.HARI_VOYAGE,"v,c",hari,Hari voyage
+L3.OPS38.HARI_VOYAGE_RATA,v,hari,Hari voyage rata-rata tertimbang
+L3.OPS38.HARGA_VOYAGE,"v,c",Rp/voyage,Freight atau sewa per voyage
+L2.E6.MUATAN_EFEKTIF,"v,c",satuan muatan/layanan,Muatan efektif dibatasi kapasitas
+L2.E6.PDPT_KOTOR,"v,c",Rp,Pendapatan tarif dasar
+L3.OPS38.JAM_LEWAT_LAYTIME,"v,c",jam,Jam melewati laytime
+L2.E6.PDPT_LEWAT,"v,c",Rp,Pendapatan waktu tunggu dan denda
+L2.E6.KLAIM,"v,c",Rp,Klaim pelanggan
+L2.E6.PDPT_NETO,"v,c",Rp,Pendapatan bersih
+L2.E6.JARAK_TOTAL,v,satuan aktivitas,Aktivitas total termasuk kosong
+L2.E6.PAKAI,"v,m",satuan,Pemakaian rencana
+L2.E6.BELI_UNIT,m,satuan,Pembelian input
+L2.E6.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E6.SALDO_BAHAN,m,Rp,Saldo persediaan input
+L2.E6.BEBAN_BBM,v,Rp,Beban BBM
+L2.E6.BEBAN_RUTE,v,Rp,Beban biaya rute
+L2.E6.BEBAN_TANGANI,v,Rp,Beban penanganan muatan
+L2.E6.SEWA_VENDOR,v,Rp,Beban sewa armada pihak ketiga
+L2.E6.BEBAN_SERVIS,v,Rp,Beban servis dan suku cadang
+L2.E6.KASBON_SALDO,-,Rp,Uang muka operasional
+L2.E6.PIUTANG_KLAIM,-,Rp,Piutang klaim asuransi
+L2.E6.DOCKING_AMORT,v,Rp,Penyusutan docking dan perawatan besar
+L2.E6.DOCKING_SALDO,v,Rp,Saldo biaya docking dikapitalisasi
+L2.E6.PENY_UNIT,v,Rp,Penyusutan unit armada baru
+L2.E6.LABA_LEPAS,v,Rp,Laba (rugi) pelepasan unit
+L2.E6.ASET_UNIT_SALDO,v,Rp,Nilai buku unit armada baru
+L2.E6.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E6.UPAH_ARMADA,v,Rp,Upah awak per kelas
+L2.E6.POOL_ASURANSI,-,Rp,Asuransi armada
+L2.E6.POOL_BENGKEL_GERAK,-,Rp,"Pemeliharaan pool dan bengkel, bagian mengikuti kegiatan"
+L2.E6.POOL_UTILITAS_GERAK,-,Rp,"Utilitas pool, bagian mengikuti kegiatan"
+L2.E6.HARI_JALAN,v,unit-hari,Unit-hari terpakai
+L2.E6.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E6.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E6.OVH_ARMADA,v,Rp,Overhead per kelas
+L2.E6.HPP,v,Rp,Beban pokok per kelas
+L3.OPS38.TCE_HARI,v,Rp/hari,TCE per hari voyage

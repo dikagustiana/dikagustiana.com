@@ -1,0 +1,52 @@
+dimensi,lingkup,anggota,atribut
+p,E3,semen kantong,
+p,E3,semen curah,
+p,E3,bata ringan AAC,
+p,E3,mortar instan,
+c,E3,toko bangunan dan distributor,
+c,E3,proyek dan kontraktor,
+c,E3,pabrik beton,
+s,E3,penggilingan bahan baku,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pembakaran klinker,L2.E3.BASIS_UPAH=BULANAN
+s,E3,penggilingan semen,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pengantongan atau curah,L2.E3.BASIS_UPAH=BORONG
+s,E3,pencetakan bata ringan,L2.E3.BASIS_UPAH=JAM
+s,E3,autoklaf,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pencampuran mortar,L2.E3.BASIS_UPAH=JAM
+m,E3,batu kapur dan tanah liat,
+m,E3,klinker beli,
+m,E3,gypsum,
+m,E3,aditif dan fly ash,
+m,E3,pasir dan kapur,
+m,E3,semen untuk bata ringan,
+m,E3,kantong dan kemasan,
+b,E3,reject bata ringan dan sisa produk,
+j,E3,batubara,
+j,E3,listrik,
+j,E3,bahan bakar boiler,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,kiln dan penggilingan,L1.11.TUJUAN=PABRIK
+a,L1,mesin cetak bata ringan baru,L1.11.TUJUAN=PABRIK
+a,L1,truk curah,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang semen sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

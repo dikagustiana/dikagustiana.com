@@ -1,0 +1,402 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,15000
+L1.9.HC_DASAR,k=LANGSUNG,*,20
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3400000
+L1.9.TUNJANGAN,k=LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,3
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,3
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,3
+L1.9.GAJI_POKOK,k=JUAL,*,4500000
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,5
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,6000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,6000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,1500000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,2000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,8000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,3000000
+L1.18.BIAYA_BERSAMA,,2027-01,10000000
+L1.18.BIAYA_BERSAMA,,2027-02,10000000
+L1.18.BIAYA_BERSAMA,,2027-03,10000000
+L1.18.PORSI_ENTITAS,,*,0.3
+L1.8.PROMOSI_DASAR,,*,3000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,12000000
+L1.14.UM_PEMASOK,,2027-02,12000000
+L1.14.UM_PEMASOK,,2027-03,8000000
+L1.11.TUJUAN,a=kandang dan instalasi farm,*,PABRIK
+L1.11.UMUR,a=kandang dan instalasi farm,*,240
+L1.11.TGL,a=kandang dan instalasi farm,*,2022-01
+L1.11.HARGA_AWAL,a=kandang dan instalasi farm,*,4200000000
+L1.11.AKUM_AWAL,a=kandang dan instalasi farm,*,1050000000
+L1.11.TUJUAN,a=mesin grading telur baru,*,PABRIK
+L1.11.UMUR,a=mesin grading telur baru,*,96
+L1.11.NILAI_SISA,a=mesin grading telur baru,*,16000000
+L1.11.TUJUAN,a=kendaraan angkut lama,*,JUAL
+L1.11.UMUR,a=kendaraan angkut lama,*,96
+L1.11.NILAI_SISA,a=kendaraan angkut lama,*,48000000
+L1.11.TGL,a=kendaraan angkut lama,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan angkut lama,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan angkut lama,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=mesin grading telur baru,2027-01,150000000
+L1.11.CAPEX,a=mesin grading telur baru,2027-02,250000000
+L1.11.BULAN_SIAP,a=mesin grading telur baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan angkut lama,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan angkut lama,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=lahan kandang sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=lahan kandang sewaan,*,2027-02
+L1.12.MASA_SEWA,l=lahan kandang sewaan,*,24
+L1.12.DISKONTO,l=lahan kandang sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=lahan kandang sewaan,2027-02,12000000
+L1.12.BAYAR_SEWA,l=lahan kandang sewaan,2027-03,12000000
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,2000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,20000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,20000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,20000000
+L1.12.PLAFON,f=rekening koran,*,3000000000
+L1.12.KAS_MIN,,*,350000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.13.PPH25,,2027-01,5000000
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,10000000
+L1.13.KOREKSI,,2027-02,2000000
+L1.13.PPH25,,2027-02,5000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,2000000
+L1.13.PPH25,,2027-03,5000000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,9000000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.13.SETOR_MODAL,,2027-02,500000000
+L1.13.DIVIDEN,,2027-03,100000000
+L1.8.KIRIM_UNIT,c=agen dan pedagang telur,*,150
+L1.8.KOMISI_PCT,c=agen dan pedagang telur,*,0.01
+L1.14.CKPN_PCT,c=agen dan pedagang telur,*,0.005
+L1.14.DSO,c=agen dan pedagang telur,*,7
+L1.13.PORSI_KENA_PPN,c=agen dan pedagang telur,*,0
+L1.8.KIRIM_UNIT,c=ritel modern,*,450
+L1.8.LISTING,c=ritel modern,*,2000000
+L1.14.CKPN_PCT,c=ritel modern,*,0.01
+L1.14.DSO,c=ritel modern,*,30
+L1.13.PORSI_KENA_PPN,c=ritel modern,*,0
+L1.8.KIRIM_UNIT,c=industri dan horeka,*,250
+L1.14.CKPN_PCT,c=industri dan horeka,*,0.01
+L1.14.DSO,c=industri dan horeka,*,21
+L1.13.PORSI_KENA_PPN,c=industri dan horeka,*,0
+L1.8.KOMISI_PCT,c=pengepul dan rumah potong ayam,*,0.005
+L1.14.CKPN_PCT,c=pengepul dan rumah potong ayam,*,0.005
+L1.14.DSO,c=pengepul dan rumah potong ayam,*,3
+L1.13.PORSI_KENA_PPN,c=pengepul dan rumah potong ayam,*,0
+L1.14.UM_PELANGGAN,c=ritel modern,2027-01,6000000
+L1.14.UM_PELANGGAN,c=ritel modern,2027-02,8000000
+L1.14.UM_PELANGGAN,c=ritel modern,2027-03,4000000
+L3.PRD06.ADG_G,h=flok layer berjalan,*,1
+L3.PRD06.MORT_BULANAN,h=flok layer berjalan,*,0.006
+L3.PRD06.CULL_BULANAN,h=flok layer berjalan,*,0.01
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok layer berjalan,2027-01,0.02
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok layer berjalan,2027-02,0.02
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok layer berjalan,2027-03,0.15
+L2.E4.PORSI_BULAN,h=flok layer berjalan,*,0.5
+L3.PRD06.FASE_PRODUKSI,h=flok layer berjalan,*,0.97
+L3.PRD06.HDP,h=flok layer berjalan,2027-01,0.82
+L3.PRD06.HDP,h=flok layer berjalan,2027-02,0.815
+L3.PRD06.HDP,h=flok layer berjalan,2027-03,0.805
+L3.PRD06.HDP_STD,h=flok layer berjalan,2027-01,0.81
+L3.PRD06.HDP_STD,h=flok layer berjalan,2027-02,0.805
+L3.PRD06.HDP_STD,h=flok layer berjalan,2027-03,0.8
+L3.PRD06.BERAT_TELUR_G,h=flok layer berjalan,*,63
+L3.PRD06.UMUR_AFKIR_HARI,h=flok layer berjalan,*,640
+L3.PRD06.BAURAN_GRADE,h=flok layer berjalan|p=telur grade besar,*,0.38
+L3.PRD06.BAURAN_GRADE,h=flok layer berjalan|p=telur grade sedang,*,0.4
+L3.PRD06.BAURAN_GRADE,h=flok layer berjalan|p=telur grade kecil,*,0.14
+L3.PRD06.BAURAN_GRADE,h=flok layer berjalan|p=telur retak dan reject,*,0.08
+L3.PRD06.BAURAN_PANEN_PRODUK,h=flok layer berjalan|p=ayam afkir layer,*,1
+L3.PRD06.KANDANG_FLOK,h=flok layer berjalan,*,kandang layer
+L3.PRD06.LUAS_KANDANG_FLOK,h=flok layer berjalan,*,4800
+L3.PRD06.JAM_ORANG_EKOR_HARI_L3,h=flok layer berjalan,*,0.0012
+L2.E4.PORSI_AFKIR_JUAL,h=flok layer berjalan,*,0.9
+L2.E4.HARGA_AFKIR,h=flok layer berjalan,*,20000
+L3.PRD06.EKOR_DITERIMA,h=flok layer pengganti,2027-02,1500
+L3.PRD06.MATI_TIBA,h=flok layer pengganti,*,0.002
+L3.PRD06.BOBOT_DOC_G,h=flok layer pengganti,*,1450
+L3.PRD06.UMUR_MASUK_HARI,h=flok layer pengganti,*,129
+L3.PRD06.HARGA_DOC,h=flok layer pengganti,*,78000
+L3.PRD06.ADG_G,h=flok layer pengganti,*,10
+L3.PRD06.MORT_BULANAN,h=flok layer pengganti,*,0.004
+L3.PRD06.CULL_BULANAN,h=flok layer pengganti,*,0.006
+L2.E4.PORSI_BULAN,h=flok layer pengganti,*,0.5
+L3.PRD06.PORSI_KAPITAL_FASE,h=flok layer pengganti,2027-01,1
+L3.PRD06.PORSI_KAPITAL_FASE,h=flok layer pengganti,2027-02,0.9
+L3.PRD06.PORSI_KAPITAL_FASE,h=flok layer pengganti,2027-03,0.6
+L3.PRD06.FASE_PRODUKSI,h=flok layer pengganti,2027-02,0.1
+L3.PRD06.FASE_PRODUKSI,h=flok layer pengganti,2027-03,0.4
+L3.PRD06.HDP,h=flok layer pengganti,2027-02,0.3
+L3.PRD06.HDP,h=flok layer pengganti,2027-03,0.5
+L3.PRD06.HDP_STD,h=flok layer pengganti,2027-02,0.3
+L3.PRD06.HDP_STD,h=flok layer pengganti,2027-03,0.5
+L3.PRD06.BERAT_TELUR_G,h=flok layer pengganti,*,50
+L3.PRD06.UMUR_AFKIR_HARI,h=flok layer pengganti,*,640
+L3.PRD06.BAURAN_GRADE,h=flok layer pengganti|p=telur grade besar,*,0.05
+L3.PRD06.BAURAN_GRADE,h=flok layer pengganti|p=telur grade sedang,*,0.3
+L3.PRD06.BAURAN_GRADE,h=flok layer pengganti|p=telur grade kecil,*,0.55
+L3.PRD06.BAURAN_GRADE,h=flok layer pengganti|p=telur retak dan reject,*,0.1
+L3.PRD06.KANDANG_FLOK,h=flok layer pengganti,2027-01,kandang pullet
+L3.PRD06.KANDANG_FLOK,h=flok layer pengganti,2027-02,kandang pullet
+L3.PRD06.KANDANG_FLOK,h=flok layer pengganti,2027-03,kandang layer
+L3.PRD06.LUAS_KANDANG_FLOK,h=flok layer pengganti,*,900
+L3.PRD06.JAM_ORANG_EKOR_HARI_L3,h=flok layer pengganti,*,0.001
+L2.E4.PORSI_AFKIR_JUAL,h=flok layer pengganti,*,0.9
+L2.E4.HARGA_AFKIR,h=flok layer pengganti,*,20000
+L3.PRD06.EKOR_DITERIMA,h=flok broiler mandiri,2027-01,20000
+L3.PRD06.EKOR_DITERIMA,h=flok broiler mandiri,2027-02,13000
+L3.PRD06.EKOR_DITERIMA,h=flok broiler mandiri,2027-03,24000
+L3.PRD06.MATI_TIBA,h=flok broiler mandiri,*,0.005
+L3.PRD06.BOBOT_DOC_G,h=flok broiler mandiri,*,42
+L3.PRD06.HARGA_DOC,h=flok broiler mandiri,2027-01,6600
+L3.PRD06.HARGA_DOC,h=flok broiler mandiri,2027-02,6300
+L3.PRD06.HARGA_DOC,h=flok broiler mandiri,2027-03,7000
+L3.PRD06.ADG_G,h=flok broiler mandiri,*,60
+L3.PRD06.MORT_BULANAN,h=flok broiler mandiri,*,0.03
+L3.PRD06.CULL_BULANAN,h=flok broiler mandiri,*,0.005
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok broiler mandiri,2027-01,0.47
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok broiler mandiri,2027-02,0.55
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok broiler mandiri,2027-03,0.46
+L2.E4.PORSI_BULAN,h=flok broiler mandiri,2027-01,0.95
+L2.E4.PORSI_BULAN,h=flok broiler mandiri,2027-02,1
+L2.E4.PORSI_BULAN,h=flok broiler mandiri,2027-03,0.95
+L3.PRD06.PORSI_KAPITAL_FASE,h=flok broiler mandiri,*,1
+L3.PRD06.BAURAN_PANEN_PRODUK,h=flok broiler mandiri|p=ayam hidup broiler,*,1
+L3.PRD06.KANDANG_FLOK,h=flok broiler mandiri,*,kandang broiler
+L3.PRD06.LUAS_KANDANG_FLOK,h=flok broiler mandiri,*,2000
+L3.PRD06.JAM_ORANG_EKOR_HARI_L3,h=flok broiler mandiri,*,0.0015
+L2.E4.HARGA_WAJAR,h=flok broiler mandiri,*,21000
+L2.E4.BIAYA_JUAL_NW,h=flok broiler mandiri,*,0.02
+L2.E4.PORSI_NW,h=flok broiler mandiri,*,0.5
+L2.E4.PORSI_AFKIR_JUAL,h=flok broiler mandiri,*,0.5
+L2.E4.HARGA_AFKIR,h=flok broiler mandiri,*,12000
+L3.PRD06.EKOR_DITERIMA,h=flok broiler kemitraan,2027-01,14000
+L3.PRD06.EKOR_DITERIMA,h=flok broiler kemitraan,2027-02,13000
+L3.PRD06.EKOR_DITERIMA,h=flok broiler kemitraan,2027-03,15000
+L3.PRD06.MATI_TIBA,h=flok broiler kemitraan,*,0.006
+L3.PRD06.BOBOT_DOC_G,h=flok broiler kemitraan,*,42
+L3.PRD06.HARGA_DOC,h=flok broiler kemitraan,2027-01,6600
+L3.PRD06.HARGA_DOC,h=flok broiler kemitraan,2027-02,6300
+L3.PRD06.HARGA_DOC,h=flok broiler kemitraan,2027-03,7000
+L3.PRD06.ADG_G,h=flok broiler kemitraan,*,58
+L3.PRD06.MORT_BULANAN,h=flok broiler kemitraan,*,0.035
+L3.PRD06.CULL_BULANAN,h=flok broiler kemitraan,*,0.005
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok broiler kemitraan,2027-01,0.46
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok broiler kemitraan,2027-02,0.52
+L3.PRD06.PORSI_PANEN_AFKIR,h=flok broiler kemitraan,2027-03,0.47
+L2.E4.PORSI_BULAN,h=flok broiler kemitraan,2027-01,0.95
+L2.E4.PORSI_BULAN,h=flok broiler kemitraan,2027-02,1
+L2.E4.PORSI_BULAN,h=flok broiler kemitraan,2027-03,0.95
+L3.PRD06.PORSI_KAPITAL_FASE,h=flok broiler kemitraan,*,1
+L3.PRD06.BAURAN_PANEN_PRODUK,h=flok broiler kemitraan|p=ayam hidup broiler,*,1
+L3.PRD06.JAM_ORANG_EKOR_HARI_L3,h=flok broiler kemitraan,*,0.0002
+L3.PRD06.TARIF_PLASMA_KG,h=flok broiler kemitraan,*,1800
+L2.E4.PORSI_AFKIR_JUAL,h=flok broiler kemitraan,*,0.5
+L2.E4.HARGA_AFKIR,h=flok broiler kemitraan,*,12000
+L3.PRD06.HARI_BAYAR_PLASMA,,*,14
+L3.PRD06.JML_KANDANG,s=kandang pullet,*,2
+L3.PRD06.KAP_KANDANG,s=kandang pullet,*,4000
+L2.E4.ORANG_PER_KANDANG,s=kandang pullet,*,1
+L2.E4.JAM_ORANG_HARI,s=kandang pullet,*,7
+L3.PRD06.UPAH_EKOR_HARI_TARIF,s=kandang pullet,*,15
+L3.PRD06.JML_KANDANG,s=kandang layer,*,10
+L3.PRD06.KAP_KANDANG,s=kandang layer,*,4000
+L2.E4.ORANG_PER_KANDANG,s=kandang layer,*,1.5
+L2.E4.JAM_ORANG_HARI,s=kandang layer,*,7
+L3.PRD06.JML_KANDANG,s=kandang broiler,*,2
+L3.PRD06.KAP_KANDANG,s=kandang broiler,*,12000
+L3.PRD06.HARI_KOSONG_KDG,s=kandang broiler,*,3
+L2.E4.ORANG_PER_KANDANG,s=kandang broiler,*,2
+L2.E4.JAM_ORANG_HARI,s=kandang broiler,*,7
+L3.PRD06.UPAH_EKOR_HARI_TARIF,s=kandang broiler,*,25
+L2.E4.HC_HARIAN,,*,4
+L2.E4.KAP_NORMAL,,*,0.75
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok layer berjalan|m=pakan layer,2027-01,110
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok layer berjalan|m=pakan layer,2027-02,110
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok layer berjalan|m=pakan layer,2027-03,111
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok layer pengganti|m=pakan pullet,2027-01,72
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok layer pengganti|m=pakan pullet,2027-02,74
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok layer pengganti|m=pakan pullet,2027-03,30
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok layer pengganti|m=pakan layer,2027-03,75
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok broiler mandiri|m=pakan broiler,*,85
+L3.PRD06.PAKAN_G_EKOR_HARI,h=flok broiler kemitraan|m=pakan broiler,*,85
+L3.PRD06.OVK_EKOR_HARI,h=flok layer berjalan|m=vaksin,*,0.01
+L3.PRD06.OVK_EKOR_HARI,h=flok layer pengganti|m=vaksin,*,0.012
+L3.PRD06.OVK_EKOR_HARI,h=flok broiler mandiri|m=vaksin,*,0.005
+L3.PRD06.OVK_EKOR_HARI,h=flok broiler kemitraan|m=vaksin,*,0.005
+L3.PRD06.OVK_EKOR_HARI,h=flok layer berjalan|m=obat dan vitamin,*,0.05
+L3.PRD06.OVK_EKOR_HARI,h=flok layer pengganti|m=obat dan vitamin,*,0.06
+L3.PRD06.OVK_EKOR_HARI,h=flok broiler mandiri|m=obat dan vitamin,*,0.08
+L3.PRD06.OVK_EKOR_HARI,h=flok broiler kemitraan|m=obat dan vitamin,*,0.08
+L3.PRD06.OVK_EKOR_HARI,h=flok layer berjalan|m=desinfektan dan sanitasi,*,0.0002
+L3.PRD06.OVK_EKOR_HARI,h=flok layer pengganti|m=desinfektan dan sanitasi,*,0.0002
+L3.PRD06.OVK_EKOR_HARI,h=flok broiler mandiri|m=desinfektan dan sanitasi,*,0.0004
+L3.PRD06.OVK_EKOR_HARI,h=flok broiler kemitraan|m=desinfektan dan sanitasi,*,0.0003
+L3.PRD06.OVK_EKOR_HARI,h=flok layer pengganti|m=sekam dan litter,*,0.004
+L3.PRD06.OVK_EKOR_HARI,h=flok broiler mandiri|m=sekam dan litter,*,0.03
+L3.PRD06.OVK_EKOR_HARI,h=flok broiler kemitraan|m=sekam dan litter,*,0.03
+L3.PRD06.DOSIS_VAKSIN_MASUK,h=flok layer pengganti|m=vaksin,*,1
+L3.PRD06.DOSIS_VAKSIN_MASUK,h=flok broiler mandiri|m=vaksin,*,2
+L3.PRD06.DOSIS_VAKSIN_MASUK,h=flok broiler kemitraan|m=vaksin,*,2
+L3.PRD06.DOSIS_VAKSIN_MASUK,h=flok broiler mandiri|m=obat dan vitamin,*,1
+L3.PRD06.DOSIS_VAKSIN_MASUK,h=flok broiler kemitraan|m=obat dan vitamin,*,1
+L2.E4.SELISIH_PAKAI,m=pakan layer,*,0.02
+L2.E4.SELISIH_PAKAI,m=pakan broiler,*,0.015
+L2.E4.SELISIH_PAKAI,m=pakan pullet,*,0.02
+L2.E4.SELISIH_PAKAI,m=obat dan vitamin,*,0.03
+L2.E4.TANDA_PAKAN,m=pakan pullet,*,1
+L2.E4.TANDA_PAKAN,m=pakan layer,*,1
+L2.E4.TANDA_PAKAN,m=pakan broiler,*,1
+L2.E4.HARGA_LOKAL,m=pakan pullet,*,7400
+L2.E4.DIO_BAHAN,m=pakan pullet,*,7
+L2.E4.HARGA_LOKAL,m=pakan layer,2027-01,7000
+L2.E4.HARGA_LOKAL,m=pakan layer,2027-02,7150
+L2.E4.HARGA_LOKAL,m=pakan layer,2027-03,7250
+L2.E4.DIO_BAHAN,m=pakan layer,*,7
+L2.E4.HARGA_LOKAL,m=pakan broiler,2027-01,8200
+L2.E4.HARGA_LOKAL,m=pakan broiler,2027-02,8200
+L2.E4.HARGA_LOKAL,m=pakan broiler,2027-03,8350
+L2.E4.DIO_BAHAN,m=pakan broiler,*,7
+L2.E4.HARGA_LOKAL,m=vaksin,*,350
+L2.E4.DIO_BAHAN,m=vaksin,*,30
+L2.E4.HARGA_LOKAL,m=obat dan vitamin,*,150
+L2.E4.DIO_BAHAN,m=obat dan vitamin,*,30
+L2.E4.HARGA_LOKAL,m=desinfektan dan sanitasi,*,25000
+L2.E4.DIO_BAHAN,m=desinfektan dan sanitasi,*,30
+L2.E4.HARGA_LOKAL,m=sekam dan litter,*,1000
+L2.E4.DIO_BAHAN,m=sekam dan litter,*,10
+L3.PRD06.HARGA_GRADE,p=telur grade besar|c=agen dan pedagang telur,2027-01,27500
+L3.PRD06.HARGA_GRADE,p=telur grade besar|c=agen dan pedagang telur,2027-02,27500
+L3.PRD06.HARGA_GRADE,p=telur grade besar|c=agen dan pedagang telur,2027-03,28500
+L3.PRD06.HARGA_GRADE,p=telur grade besar|c=ritel modern,2027-01,30000
+L3.PRD06.HARGA_GRADE,p=telur grade besar|c=ritel modern,2027-02,30000
+L3.PRD06.HARGA_GRADE,p=telur grade besar|c=ritel modern,2027-03,31000
+L3.PRD06.HARGA_GRADE,p=telur grade sedang|c=agen dan pedagang telur,2027-01,26500
+L3.PRD06.HARGA_GRADE,p=telur grade sedang|c=agen dan pedagang telur,2027-02,26500
+L3.PRD06.HARGA_GRADE,p=telur grade sedang|c=agen dan pedagang telur,2027-03,27500
+L3.PRD06.HARGA_GRADE,p=telur grade sedang|c=ritel modern,2027-01,29000
+L3.PRD06.HARGA_GRADE,p=telur grade sedang|c=ritel modern,2027-02,29000
+L3.PRD06.HARGA_GRADE,p=telur grade sedang|c=ritel modern,2027-03,30000
+L3.PRD06.HARGA_GRADE,p=telur grade kecil|c=agen dan pedagang telur,2027-01,24500
+L3.PRD06.HARGA_GRADE,p=telur grade kecil|c=agen dan pedagang telur,2027-02,24500
+L3.PRD06.HARGA_GRADE,p=telur grade kecil|c=agen dan pedagang telur,2027-03,25500
+L3.PRD06.HARGA_GRADE,p=telur grade kecil|c=industri dan horeka,2027-01,24000
+L3.PRD06.HARGA_GRADE,p=telur grade kecil|c=industri dan horeka,2027-02,24000
+L3.PRD06.HARGA_GRADE,p=telur grade kecil|c=industri dan horeka,2027-03,25000
+L3.PRD06.HARGA_GRADE,p=telur retak dan reject|c=industri dan horeka,2027-01,16000
+L3.PRD06.HARGA_GRADE,p=telur retak dan reject|c=industri dan horeka,2027-02,16000
+L3.PRD06.HARGA_GRADE,p=telur retak dan reject|c=industri dan horeka,2027-03,16500
+L3.PRD06.HARGA_GRADE,p=ayam hidup broiler|c=pengepul dan rumah potong ayam,2027-01,21500
+L3.PRD06.HARGA_GRADE,p=ayam hidup broiler|c=pengepul dan rumah potong ayam,2027-02,22000
+L3.PRD06.HARGA_GRADE,p=ayam hidup broiler|c=pengepul dan rumah potong ayam,2027-03,23000
+L3.PRD06.HARGA_GRADE,p=ayam hidup broiler|c=industri dan horeka,2027-01,23000
+L3.PRD06.HARGA_GRADE,p=ayam hidup broiler|c=industri dan horeka,2027-02,23500
+L3.PRD06.HARGA_GRADE,p=ayam hidup broiler|c=industri dan horeka,2027-03,24500
+L3.PRD06.HARGA_GRADE,p=ayam afkir layer|c=pengepul dan rumah potong ayam,2027-01,21000
+L3.PRD06.HARGA_GRADE,p=ayam afkir layer|c=pengepul dan rumah potong ayam,2027-02,20500
+L3.PRD06.HARGA_GRADE,p=ayam afkir layer|c=pengepul dan rumah potong ayam,2027-03,22500
+L2.E4.PORSI_KANAL,p=telur grade besar|c=agen dan pedagang telur,*,0.6
+L2.E4.PORSI_KANAL,p=telur grade besar|c=ritel modern,*,0.4
+L2.E4.PORSI_KANAL,p=telur grade sedang|c=agen dan pedagang telur,*,0.7
+L2.E4.PORSI_KANAL,p=telur grade sedang|c=ritel modern,*,0.3
+L2.E4.PORSI_KANAL,p=telur grade kecil|c=agen dan pedagang telur,*,0.6
+L2.E4.PORSI_KANAL,p=telur grade kecil|c=industri dan horeka,*,0.4
+L2.E4.PORSI_KANAL,p=telur retak dan reject|c=industri dan horeka,*,1
+L2.E4.PORSI_KANAL,p=ayam hidup broiler|c=pengepul dan rumah potong ayam,*,0.85
+L2.E4.PORSI_KANAL,p=ayam hidup broiler|c=industri dan horeka,*,0.15
+L2.E4.PORSI_KANAL,p=ayam afkir layer|c=pengepul dan rumah potong ayam,*,1
+L2.E4.DISKON_PCT,p=telur grade besar|c=ritel modern,*,0.05
+L2.E4.DISKON_PCT,p=telur grade sedang|c=ritel modern,*,0.05
+L2.E4.DISKON_PCT,p=ayam hidup broiler|c=industri dan horeka,*,0.02
+L2.E4.KLAIM_PCT,p=telur grade besar|c=ritel modern,*,0.01
+L2.E4.KLAIM_PCT,p=telur grade sedang|c=ritel modern,*,0.01
+L2.E4.RETUR_PCT,p=telur grade besar|c=ritel modern,*,0.01
+L2.E4.RETUR_PCT,p=telur grade sedang|c=ritel modern,*,0.01
+L2.E4.BEBAN_JUAL_LAIN,c=ritel modern,*,2500000
+L3.PRD06.UMUR_STOK_HARI,p=telur grade besar,*,4
+L3.PRD06.SUSUT_STOK_PCT,p=telur grade besar,*,0.01
+L3.PRD06.UMUR_STOK_HARI,p=telur grade sedang,*,4
+L3.PRD06.SUSUT_STOK_PCT,p=telur grade sedang,*,0.01
+L3.PRD06.UMUR_STOK_HARI,p=telur grade kecil,*,4
+L3.PRD06.SUSUT_STOK_PCT,p=telur grade kecil,*,0.01
+L3.PRD06.UMUR_STOK_HARI,p=telur retak dan reject,*,2
+L3.PRD06.SUSUT_STOK_PCT,p=telur retak dan reject,*,0.02
+L2.E4.PORSI_BERSAMA,,*,1
+L2.E4.POOL_LISTRIK_DASAR,,*,10000000
+L2.E4.POOL_PEML_KDG_DASAR,,*,7000000
+L2.E4.POOL_SANITASI_DASAR,,*,5000000
+L2.E4.POOL_RT_FARM_DASAR,,*,4000000
+L2.E4.POOL_LAB_KESEHATAN_DASAR,,*,3500000
+L2.E4.POOL_ASURANSI_TERNAK_DASAR,,*,4500000
+L2.E4.POOL_LISTRIK_TARIF,,*,20
+L2.E4.POOL_SANITASI_TARIF,,2027-01,8
+L2.E4.POOL_SANITASI_TARIF,,2027-03,8
+L2.E4.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E4.POOL_VAR_PCT,g=listrik dan air kandang,*,0.5
+L2.E4.POOL_VAR_PCT,g=sanitasi dan biosekuriti,*,0.4

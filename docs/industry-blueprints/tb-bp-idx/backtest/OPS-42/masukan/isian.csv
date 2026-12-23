@@ -1,0 +1,407 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,12000000
+L1.9.IMBALAN_KERJA,,2027-02,12000000
+L1.9.IMBALAN_KERJA,,2027-03,12000000
+L1.9.BAYAR_PESANGON,,2027-02,30000000
+L1.9.UKUR_ULANG,,2027-03,15000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,6000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,4000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,2500000
+L1.10.BANK_DASAR,d=keuangan,*,1500000
+L1.18.BIAYA_BERSAMA,,2027-01,20000000
+L1.18.BIAYA_BERSAMA,,2027-02,20000000
+L1.18.BIAYA_BERSAMA,,2027-03,20000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,2
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.15.PDPT_BUNGA,,2027-01,1500000
+L1.13.KOREKSI,,2027-02,5000000
+L1.15.PDPT_BUNGA,,2027-02,1500000
+L1.13.KOREKSI,,2027-03,5000000
+L1.15.PDPT_BUNGA,,2027-03,1500000
+L1.9.HC_DASAR,k=LANGSUNG,*,48
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4800000
+L1.9.TUNJANGAN,k=LANGSUNG,*,600000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,700000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,12
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1200000
+L1.9.HC_DASAR,k=JUAL,*,10
+L1.9.GAJI_POKOK,k=JUAL,*,7500000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.HC_DASAR,k=UMUM,*,14
+L1.9.GAJI_POKOK,k=UMUM,*,9500000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,30000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,30000000
+L1.10.TI_DASAR,d=keuangan,*,15000000
+L1.10.TI_DASAR,d=SDM dan umum,*,4000000
+L1.12.PROVISI_BEBAN,,2027-01,5000000
+L1.12.PROVISI_BEBAN,,2027-02,25000000
+L1.12.PROVISI_BEBAN,,2027-03,5000000
+L1.12.PROVISI_PAKAI,,2027-03,12000000
+L1.15.LAIN_LAIN,,2027-02,6000000
+L1.8.KOMISI_PCT,c=agen dan pangkalan,*,0.002
+L1.8.PROMOSI_DASAR,,*,20000000
+L1.8.LISTING,c=pelanggan industri,2027-01,12000000
+L1.14.CKPN_PCT,c=pelanggan industri,*,0.005
+L1.14.DSO,c=pelanggan industri,*,30
+L1.13.PORSI_KENA_PPN,c=pelanggan industri,*,1
+L1.14.CKPN_PCT,c=agen dan pangkalan,*,0.002
+L1.14.DSO,c=agen dan pangkalan,*,7
+L1.13.PORSI_KENA_PPN,c=agen dan pangkalan,*,1
+L1.14.DPO_BAHAN,,*,7
+L1.14.DPO_LAIN,,*,30
+L1.14.UM_PELANGGAN,c=agen dan pangkalan,2027-01,450000000
+L1.14.UM_PELANGGAN,c=agen dan pangkalan,2027-02,380000000
+L1.14.UM_PELANGGAN,c=agen dan pangkalan,2027-03,500000000
+L1.14.UM_PEMASOK,,2027-01,60000000
+L1.14.UM_PEMASOK,,2027-02,50000000
+L1.14.UM_PEMASOK,,2027-03,70000000
+L1.11.TUJUAN,a=tangki timbun dan pipa depot,*,PABRIK
+L1.11.UMUR,a=tangki timbun dan pipa depot,*,240
+L1.11.TGL,a=tangki timbun dan pipa depot,*,2019-01
+L1.11.HARGA_AWAL,a=tangki timbun dan pipa depot,*,9600000000
+L1.11.AKUM_AWAL,a=tangki timbun dan pipa depot,*,3840000000
+L1.11.TUJUAN,"a=pompa, meter, dan filling plant",*,PABRIK
+L1.11.UMUR,"a=pompa, meter, dan filling plant",*,120
+L1.11.TGL,"a=pompa, meter, dan filling plant",*,2022-01
+L1.11.HARGA_AWAL,"a=pompa, meter, dan filling plant",*,3600000000
+L1.11.AKUM_AWAL,"a=pompa, meter, dan filling plant",*,1800000000
+L1.11.TUJUAN,a=truk tangki dan truk gas,*,PABRIK
+L1.11.UMUR,a=truk tangki dan truk gas,*,96
+L1.11.NILAI_SISA,a=truk tangki dan truk gas,*,1870000000
+L1.11.TGL,a=truk tangki dan truk gas,*,2023-01
+L1.11.HARGA_AWAL,a=truk tangki dan truk gas,*,9350000000
+L1.11.AKUM_AWAL,a=truk tangki dan truk gas,*,3740000000
+L1.11.TUJUAN,a=tabung gas lama,*,PABRIK
+L1.11.UMUR,a=tabung gas lama,*,120
+L1.11.TGL,a=tabung gas lama,*,2022-07
+L1.11.HARGA_AWAL,a=tabung gas lama,*,4800000000
+L1.11.AKUM_AWAL,a=tabung gas lama,*,2160000000
+L1.11.TUJUAN,a=sistem otomasi tangki,*,PABRIK
+L1.11.UMUR,a=sistem otomasi tangki,*,60
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,72000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,360000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,144000000
+L1.11.TUJUAN,a=peralatan kantor dan sistem,*,UMUM
+L1.11.UMUR,a=peralatan kantor dan sistem,*,48
+L1.11.TGL,a=peralatan kantor dan sistem,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor dan sistem,*,480000000
+L1.11.AKUM_AWAL,a=peralatan kantor dan sistem,*,240000000
+L1.11.CAPEX,a=sistem otomasi tangki,2027-02,150000000
+L1.11.CAPEX,a=sistem otomasi tangki,2027-03,200000000
+L1.11.BULAN_SIAP,a=sistem otomasi tangki,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,230000000
+L1.12.TUJUAN_SEWA,l=lahan pool truk,*,PABRIK
+L1.12.MULAI_SEWA,l=lahan pool truk,*,2027-02
+L1.12.MASA_SEWA,l=lahan pool truk,*,36
+L1.12.DISKONTO,l=lahan pool truk,*,0.1
+L1.12.BAYAR_SEWA,l=lahan pool truk,2027-02,30000000
+L1.12.BAYAR_SEWA,l=lahan pool truk,2027-03,30000000
+L1.12.CAIR,f=kredit investasi,2027-02,900000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,220000000
+L1.12.PLAFON,f=rekening koran,*,20000000000
+L1.12.KAS_MIN,,*,3000000000
+L1.13.RUGI_FISKAL_AWAL,,*,0
+L1.13.PPH25,,2027-01,180000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,30000000
+L1.13.PPH25,,2027-02,180000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,26000000
+L1.13.PPH25,,2027-03,180000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,24000000
+L1.13.BAYAR_PPH29,,2027-03,140000000
+L1.13.DIVIDEN,,2027-03,1500000000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=BBM industri|c=pelanggan industri,2027-01,1400000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=BBM industri|c=pelanggan industri,2027-02,1150000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=BBM industri|c=pelanggan industri,2027-03,1500000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=BBM industri|c=agen dan pangkalan,2027-01,150000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=BBM industri|c=agen dan pangkalan,2027-02,120000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=BBM industri|c=agen dan pangkalan,2027-03,170000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=LPG tabung|c=pelanggan industri,2027-01,120000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=LPG tabung|c=pelanggan industri,2027-02,100000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=LPG tabung|c=pelanggan industri,2027-03,135000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=LPG tabung|c=agen dan pangkalan,2027-01,380000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=LPG tabung|c=agen dan pangkalan,2027-02,320000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=LPG tabung|c=agen dan pangkalan,2027-03,425000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=gas curah|c=pelanggan industri,2027-01,250000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=gas curah|c=pelanggan industri,2027-02,210000
+L3.OPS42.VOLUME_DIBUTUHKAN,p=gas curah|c=pelanggan industri,2027-03,270000
+L3.OPS42.HARGA_JUAL,p=BBM industri|c=pelanggan industri,2027-01,14250
+L3.OPS42.HARGA_JUAL,p=BBM industri|c=pelanggan industri,2027-02,14250
+L3.OPS42.HARGA_JUAL,p=BBM industri|c=pelanggan industri,2027-03,14500
+L3.OPS42.HARGA_JUAL,p=BBM industri|c=agen dan pangkalan,2027-01,14050
+L3.OPS42.HARGA_JUAL,p=BBM industri|c=agen dan pangkalan,2027-02,14050
+L3.OPS42.HARGA_JUAL,p=BBM industri|c=agen dan pangkalan,2027-03,14300
+L3.OPS42.HARGA_JUAL,p=LPG tabung|c=pelanggan industri,*,12950
+L3.OPS42.HARGA_JUAL,p=LPG tabung|c=agen dan pangkalan,*,12400
+L3.OPS42.HARGA_JUAL,p=gas curah|c=pelanggan industri,*,11150
+L3.OPS42.ALOKASI_PEMASOK,p=BBM industri,*,1800000
+L3.OPS42.HARGA_BELI,p=BBM industri,2027-01,13450
+L3.OPS42.HARGA_BELI,p=BBM industri,2027-02,13450
+L3.OPS42.HARGA_BELI,p=BBM industri,2027-03,13700
+L3.OPS42.ALOKASI_PEMASOK,p=LPG tabung,2027-01,560000
+L3.OPS42.ALOKASI_PEMASOK,p=LPG tabung,2027-02,560000
+L3.OPS42.ALOKASI_PEMASOK,p=LPG tabung,2027-03,500000
+L3.OPS42.HARGA_BELI,p=LPG tabung,2027-01,10900
+L3.OPS42.HARGA_BELI,p=LPG tabung,2027-02,10900
+L3.OPS42.HARGA_BELI,p=LPG tabung,2027-03,10750
+L3.OPS42.ALOKASI_PEMASOK,p=gas curah,*,320000
+L3.OPS42.HARGA_BELI,p=gas curah,*,9400
+L3.OPS42.PORSI_PEMASOK,p=BBM industri|r=pemasok utama,*,1
+L3.OPS42.PORSI_PEMASOK,p=LPG tabung|r=pemasok utama,*,0.8
+L3.OPS42.PORSI_PEMASOK,p=LPG tabung|r=pemasok pendukung,*,0.2
+L3.OPS42.PORSI_PEMASOK,p=gas curah|r=pemasok utama,*,0.6
+L3.OPS42.PORSI_PEMASOK,p=gas curah|r=pemasok pendukung,*,0.4
+L3.OPS42.UANG_MUKA_TEBUSAN,r=pemasok utama,2027-01,2500000000
+L3.OPS42.UANG_MUKA_TEBUSAN,r=pemasok utama,2027-02,2100000000
+L3.OPS42.UANG_MUKA_TEBUSAN,r=pemasok utama,2027-03,2800000000
+L3.OPS42.UANG_MUKA_TEBUSAN,r=pemasok pendukung,2027-01,300000000
+L3.OPS42.UANG_MUKA_TEBUSAN,r=pemasok pendukung,2027-02,250000000
+L3.OPS42.UANG_MUKA_TEBUSAN,r=pemasok pendukung,2027-03,340000000
+L3.OPS42.SUSUT_TERIMA_PCT,p=BBM industri,*,0.002
+L3.OPS42.SUSUT_TANGKI_PCT,p=BBM industri,*,0.001
+L3.OPS42.SUSUT_ANGKUT_PCT,p=BBM industri,*,0.0015
+L3.OPS42.HARI_PENGAMAN,p=BBM industri,*,2
+L3.OPS42.LEAD_TIME_TEBUS,p=BBM industri,*,2
+L3.OPS42.SIKLUS_TEBUS,p=BBM industri,*,3
+L3.OPS42.RUANG_PER_UNIT,p=BBM industri,*,1
+L3.OPS42.SUSUT_TERIMA_PCT,p=LPG tabung,*,0.001
+L3.OPS42.SUSUT_TANGKI_PCT,p=LPG tabung,*,0.0005
+L3.OPS42.SUSUT_ANGKUT_PCT,p=LPG tabung,*,0.0005
+L3.OPS42.HARI_PENGAMAN,p=LPG tabung,*,1
+L3.OPS42.LEAD_TIME_TEBUS,p=LPG tabung,*,2
+L3.OPS42.SIKLUS_TEBUS,p=LPG tabung,*,2
+L3.OPS42.RUANG_PER_UNIT,p=LPG tabung,*,2.2
+L3.OPS42.SUSUT_TERIMA_PCT,p=gas curah,*,0.0015
+L3.OPS42.SUSUT_TANGKI_PCT,p=gas curah,*,0.001
+L3.OPS42.SUSUT_ANGKUT_PCT,p=gas curah,*,0.001
+L3.OPS42.HARI_PENGAMAN,p=gas curah,*,1
+L3.OPS42.LEAD_TIME_TEBUS,p=gas curah,*,1
+L3.OPS42.SIKLUS_TEBUS,p=gas curah,*,3
+L3.OPS42.RUANG_PER_UNIT,p=gas curah,*,2
+L3.OPS42.KLAIM_DITOLAK_PCT,r=pemasok utama,*,0.3
+L3.OPS42.HARI_TAGIH_KLAIM,r=pemasok utama,*,30
+L3.OPS42.KLAIM_DITOLAK_PCT,r=pemasok pendukung,*,0.5
+L3.OPS42.HARI_TAGIH_KLAIM,r=pemasok pendukung,*,45
+L3.OPS42.KAP_TANGKI,,*,1100000
+L3.OPS42.LISTRIK_DEPOT,,*,25000000
+L3.OPS42.PEML_POMPA,,*,10000000
+L3.OPS42.PEML_TANGKI,,*,8000000
+L3.OPS42.KEAMANAN_DEPOT,,*,18000000
+L3.OPS42.TERA_DIPPING,,*,6000000
+L3.OPS42.ASURANSI_DEPOT,,*,15000000
+L3.OPS42.UTIL_NORMAL_DEPOT,,*,0.8
+L3.OPS42.PORSI_BERSAMA_DEPOT,,*,0.4
+L2.E1.LINI,s=bongkar dan terima,*,2
+L2.E1.SHIFT,s=bongkar dan terima,*,1
+L2.E1.JAM_SHIFT,s=bongkar dan terima,*,8
+L2.E1.KAP_JAM,s=bongkar dan terima,*,7500
+L2.E1.HENTI_PCT,s=bongkar dan terima,*,0.05
+L2.E1.ORANG_PER_LINI,s=bongkar dan terima,*,2
+L2.E1.BASIS_UPAH,s=bongkar dan terima,*,BULANAN
+L2.E1.LINI,s=timbun dan dipping,*,1
+L2.E1.SHIFT,s=timbun dan dipping,*,3
+L2.E1.JAM_SHIFT,s=timbun dan dipping,*,8
+L2.E1.KAP_JAM,s=timbun dan dipping,*,20000
+L2.E1.ORANG_PER_LINI,s=timbun dan dipping,*,1
+L2.E1.BASIS_UPAH,s=timbun dan dipping,*,BULANAN
+L2.E1.LINI,s=pengisian dan muat,*,3
+L2.E1.SHIFT,s=pengisian dan muat,*,2
+L2.E1.JAM_SHIFT,s=pengisian dan muat,*,7
+L2.E1.KAP_JAM,s=pengisian dan muat,*,2700
+L2.E1.HENTI_PCT,s=pengisian dan muat,*,0.08
+L2.E1.ORANG_PER_LINI,s=pengisian dan muat,*,2
+L2.E1.BASIS_UPAH,s=pengisian dan muat,*,BORONG
+L2.E1.BOBOT_MASUK,s=bongkar dan terima,*,1
+L2.E1.BOBOT_MASUK,s=timbun dan dipping,*,0.5
+L2.E1.BOBOT_KELUAR,s=timbun dan dipping,*,0.5
+L2.E1.BOBOT_KELUAR,s=pengisian dan muat,*,1
+L2.E1.JAM_MESIN_UNIT,p=BBM industri|s=bongkar dan terima,*,0.00004
+L2.E1.JAM_MESIN_UNIT,p=LPG tabung|s=bongkar dan terima,*,0.00008
+L2.E1.JAM_MESIN_UNIT,p=gas curah|s=bongkar dan terima,*,0.00006
+L2.E1.JAM_MESIN_UNIT,p=BBM industri|s=timbun dan dipping,*,0.00001
+L2.E1.JAM_MESIN_UNIT,p=LPG tabung|s=timbun dan dipping,*,0.00002
+L2.E1.JAM_MESIN_UNIT,p=gas curah|s=timbun dan dipping,*,0.00002
+L2.E1.JAM_MESIN_UNIT,p=BBM industri|s=pengisian dan muat,*,0.00006
+L2.E1.JAM_MESIN_UNIT,p=LPG tabung|s=pengisian dan muat,*,0.0002
+L2.E1.JAM_MESIN_UNIT,p=gas curah|s=pengisian dan muat,*,0.0001
+L2.E1.JAM_ORANG_UNIT,p=BBM industri|s=bongkar dan terima,*,0.00025
+L2.E1.JAM_ORANG_UNIT,p=LPG tabung|s=bongkar dan terima,*,0.0003
+L2.E1.JAM_ORANG_UNIT,p=gas curah|s=bongkar dan terima,*,0.0003
+L2.E1.JAM_ORANG_UNIT,p=BBM industri|s=timbun dan dipping,*,0.0002
+L2.E1.JAM_ORANG_UNIT,p=LPG tabung|s=timbun dan dipping,*,0.0002
+L2.E1.JAM_ORANG_UNIT,p=gas curah|s=timbun dan dipping,*,0.0002
+L2.E1.JAM_ORANG_UNIT,p=BBM industri|s=pengisian dan muat,*,0.0004
+L2.E1.JAM_ORANG_UNIT,p=LPG tabung|s=pengisian dan muat,*,0.0015
+L2.E1.JAM_ORANG_UNIT,p=gas curah|s=pengisian dan muat,*,0.0006
+L2.E1.HC_HARIAN,,*,6
+L2.E1.TARIF_BORONG,s=pengisian dan muat,*,12
+L2.E1.DISKON_PCT,p=BBM industri|c=pelanggan industri,*,0.003
+L2.E1.POOL_AIR_DASAR,,*,2500000
+L2.E1.POOL_LISTRIK_TARIF,,*,35000
+L2.E1.POOL_AIR_TARIF,,*,2000
+L2.E1.POOL_PEML_ALAT_TARIF,,*,12000
+L2.E1.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E1.POOL_VAR_PCT,g=listrik,*,0.4
+L2.E1.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E1.POOL_VAR_PCT,g=pemeliharaan pompa,*,0.4
+L2.E1.LUAS_PRODUK,p=BBM industri,*,2400
+L2.E1.LUAS_PRODUK,p=LPG tabung,*,1600
+L2.E1.LUAS_PRODUK,p=gas curah,*,800
+L2.E1.RABAT_BELI_PCT,r=pemasok utama,*,0.002
+L2.E1.INSENTIF_UNIT,p=BBM industri,*,15
+L2.E1.PP_UNIT,p=LPG tabung,2027-03,150
+L2.E1.PORSI_DIBIAYAI,p=BBM industri,*,0.5
+L2.E1.BUNGA_STOK_PCT,,*,0.095
+L3.OPS42.UNIT_MASUK,v=truk tangki BBM,2027-02,1
+L3.OPS42.UNIT_MASUK,v=tabung beredar,2027-02,300
+L3.OPS42.UNIT_KELUAR,v=tabung beredar,2027-01,40
+L3.OPS42.UNIT_KELUAR,v=tabung beredar,2027-02,40
+L3.OPS42.UNIT_KELUAR,v=tabung beredar,2027-03,40
+L3.OPS42.AWAK_PER_UNIT,v=truk tangki BBM,*,2
+L3.OPS42.TRIP_PER_HARI,v=truk tangki BBM,*,1.5
+L3.OPS42.HARI_LIBUR_OPERASI,v=truk tangki BBM,*,2
+L3.OPS42.KAP_ISI,v=truk tangki BBM,*,8000
+L3.OPS42.AWAK_PER_UNIT,v=truk dan skid gas,*,2
+L3.OPS42.TRIP_PER_HARI,v=truk dan skid gas,*,2
+L3.OPS42.HARI_LIBUR_OPERASI,v=truk dan skid gas,*,2
+L3.OPS42.KAP_ISI,v=truk dan skid gas,*,4500
+L3.OPS42.HARI_SERVIS,v=truk tangki BBM,2027-01,1
+L3.OPS42.HARI_SERVIS,v=truk tangki BBM,2027-02,1.5
+L3.OPS42.HARI_SERVIS,v=truk tangki BBM,2027-03,1
+L3.OPS42.HARI_SERVIS,v=truk dan skid gas,2027-01,1
+L3.OPS42.HARI_SERVIS,v=truk dan skid gas,2027-02,2
+L3.OPS42.HARI_SERVIS,v=truk dan skid gas,2027-03,1
+L3.OPS42.HARI_SERVIS,v=tabung beredar,2027-01,26
+L3.OPS42.HARI_SERVIS,v=tabung beredar,2027-02,24
+L3.OPS42.HARI_SERVIS,v=tabung beredar,2027-03,26
+L3.OPS42.ISI_PER_TRIP,v=truk tangki BBM|c=pelanggan industri,*,8000
+L3.OPS42.KM_TRIP,v=truk tangki BBM|c=pelanggan industri,*,90
+L3.OPS42.UJ_TRIP,v=truk tangki BBM|c=pelanggan industri,*,250000
+L3.OPS42.PREMI_TRIP,v=truk tangki BBM|c=pelanggan industri,*,75000
+L3.OPS42.ISI_PER_TRIP,v=truk tangki BBM|c=agen dan pangkalan,*,5000
+L3.OPS42.KM_TRIP,v=truk tangki BBM|c=agen dan pangkalan,*,60
+L3.OPS42.UJ_TRIP,v=truk tangki BBM|c=agen dan pangkalan,*,180000
+L3.OPS42.PREMI_TRIP,v=truk tangki BBM|c=agen dan pangkalan,*,60000
+L3.OPS42.ISI_PER_TRIP,v=truk dan skid gas|c=pelanggan industri,*,4000
+L3.OPS42.KM_TRIP,v=truk dan skid gas|c=pelanggan industri,*,70
+L3.OPS42.UJ_TRIP,v=truk dan skid gas|c=pelanggan industri,*,200000
+L3.OPS42.PREMI_TRIP,v=truk dan skid gas|c=pelanggan industri,*,60000
+L3.OPS42.ISI_PER_TRIP,v=truk dan skid gas|c=agen dan pangkalan,*,3000
+L3.OPS42.KM_TRIP,v=truk dan skid gas|c=agen dan pangkalan,*,45
+L3.OPS42.UJ_TRIP,v=truk dan skid gas|c=agen dan pangkalan,*,150000
+L3.OPS42.PREMI_TRIP,v=truk dan skid gas|c=agen dan pangkalan,*,50000
+L3.OPS42.KOSONG_BALIK,v=truk tangki BBM,*,0.5
+L3.OPS42.KONSUMSI_SOLAR,v=truk tangki BBM,*,0.3
+L3.OPS42.BAN_PER_KM,v=truk tangki BBM,*,0.0002
+L3.OPS42.SERVIS_KM,v=truk tangki BBM,*,450
+L3.OPS42.PREMI_ASURANSI,v=truk tangki BBM,*,18000000
+L3.OPS42.KOSONG_BALIK,v=truk dan skid gas,*,0.45
+L3.OPS42.KONSUMSI_SOLAR,v=truk dan skid gas,*,0.22
+L3.OPS42.BAN_PER_KM,v=truk dan skid gas,*,0.00015
+L3.OPS42.SERVIS_KM,v=truk dan skid gas,*,400
+L3.OPS42.PREMI_ASURANSI,v=truk dan skid gas,*,12000000
+L3.OPS42.PREMI_ASURANSI,v=tabung beredar,*,30000
+L3.OPS42.HARGA_SOLAR,,2027-01,13000
+L3.OPS42.HARGA_SOLAR,,2027-02,13000
+L3.OPS42.HARGA_SOLAR,,2027-03,13400
+L3.OPS42.HARGA_BAN,,*,3200000
+L3.OPS42.IZIN_KIR,,*,15000000
+L3.OPS42.BENGKEL_POOL,,*,12000000
+L3.OPS42.TELEMATIKA,,*,9000000
+L3.OPS42.UTILITAS_POOL,,*,6000000
+L3.OPS42.UTIL_NORMAL_ARMADA,,*,0.8
+L3.OPS42.PORSI_BERSAMA_ARMADA,,*,0.6
+L3.OPS42.KELOMPOK_INPUT,m=solar,*,BBM
+L3.OPS42.KELOMPOK_INPUT,m=ban,*,PERAWATAN
+L3.OPS42.KELOMPOK_INPUT,m=pelumas,*,PERAWATAN
+L3.OPS42.TABUNG_KELUAR,c=pelanggan industri,2027-01,2400
+L3.OPS42.TABUNG_KELUAR,c=pelanggan industri,2027-02,2000
+L3.OPS42.TABUNG_KELUAR,c=pelanggan industri,2027-03,2600
+L3.OPS42.TABUNG_KEMBALI,c=pelanggan industri,2027-01,2350
+L3.OPS42.TABUNG_KEMBALI,c=pelanggan industri,2027-02,2050
+L3.OPS42.TABUNG_KEMBALI,c=pelanggan industri,2027-03,2500
+L3.OPS42.TABUNG_KELUAR,c=agen dan pangkalan,2027-01,600
+L3.OPS42.TABUNG_KELUAR,c=agen dan pangkalan,2027-02,500
+L3.OPS42.TABUNG_KELUAR,c=agen dan pangkalan,2027-03,650
+L3.OPS42.TABUNG_KEMBALI,c=agen dan pangkalan,2027-01,590
+L3.OPS42.TABUNG_KEMBALI,c=agen dan pangkalan,2027-02,510
+L3.OPS42.TABUNG_KEMBALI,c=agen dan pangkalan,2027-03,620
+L2.E6.STANDAR,v=truk tangki BBM|m=pelumas,*,0.003
+L2.E6.STANDAR,v=truk dan skid gas|m=pelumas,*,0.003
+L2.E6.HARGA_LOKAL,m=pelumas,*,55000
+L2.E6.SELISIH_PAKAI,m=solar,*,0.03
+L2.E6.PORSI_ENERGI,m=solar,*,1
+L2.E6.DIO_INPUT,m=solar,*,3
+L2.E6.DIO_INPUT,m=ban,*,30
+L2.E6.DIO_INPUT,m=pelumas,*,30
+L2.E6.SERVIS_BULAN_UNIT,v=truk tangki BBM,*,1500000
+L2.E6.SERVIS_BULAN_UNIT,v=truk dan skid gas,*,1200000
+L2.E6.SERVIS_BULAN_UNIT,v=tabung beredar,*,2500
+L2.E6.DARURAT,v=truk tangki BBM,2027-02,8000000
+L2.E6.KLAIM_PULIH_PCT,v=truk tangki BBM,*,0.6
+L2.E6.HARI_KLAIM,,*,30
+L2.E6.HARI_KASBON,,*,2
+L2.E6.HARGA_UNIT,v=truk tangki BBM,*,1150000000
+L2.E6.UMUR_UNIT,v=truk tangki BBM,*,96
+L2.E6.HARGA_UNIT,v=tabung beredar,*,1400000
+L2.E6.UMUR_UNIT,v=tabung beredar,*,120
+L2.E6.POOL_RT_DASAR,,*,5000000
+L2.E6.POOL_BENGKEL_TARIF,,*,20000
+L2.E6.POOL_UTILITAS_TARIF,,2027-01,5000
+L2.E6.POOL_UTILITAS_TARIF,,2027-02,5000
+L2.E6.POOL_UTILITAS_TARIF,,2027-03,5500
+L2.E6.POOL_VAR_PCT,g=sdm tidak langsung,*,0.2
+L2.E6.POOL_VAR_PCT,g=pemeliharaan pool,*,0.4
+L2.E6.POOL_VAR_PCT,g=utilitas pool,*,0.5

@@ -1,0 +1,247 @@
+id,indeks,periode,nilai
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=penggalian dan grade control,2027-01,16378.269443
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=crushing screening dan blending,2027-01,15559.355971
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=hauling dan stockpile pelabuhan,2027-01,14314.607493
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=pemuatan dan tonase final,2027-01,14243.034456
+L2.E3.VOL_PROD,p=produk kualitas utama,2027-01,14214.548387
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=penggalian dan grade control,2027-01,6574.548725
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=crushing screening dan blending,2027-01,6114.330314
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=hauling dan stockpile pelabuhan,2027-01,5502.897283
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=pemuatan dan tonase final,2027-01,5464.377002
+L2.E3.VOL_PROD,p=produk blending kualitas rendah,2027-01,5447.983871
+L2.E3.JAM_MESIN,s=penggalian dan grade control,2027-01,0.000000
+L2.E3.JAM_TERSEDIA,s=penggalian dan grade control,2027-01,1200.000000
+L2.E3.JAM_MESIN,s=crushing screening dan blending,2027-01,170.640106
+L2.E3.JAM_TERSEDIA,s=crushing screening dan blending,2027-01,212.500000
+L2.E3.JAM_MESIN,s=hauling dan stockpile pelabuhan,2027-01,49.543762
+L2.E3.JAM_TERSEDIA,s=hauling dan stockpile pelabuhan,2027-01,225.000000
+L2.E3.JAM_MESIN,s=pemuatan dan tonase final,2027-01,24.634264
+L2.E3.JAM_TERSEDIA,s=pemuatan dan tonase final,2027-01,225.000000
+L2.E3.UTIL_PENENTU,,2027-01,0.803012
+L2.E3.SHIFT_AKTIF,s=penggalian dan grade control,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=penggalian dan grade control,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=crushing screening dan blending,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=crushing screening dan blending,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=hauling dan stockpile pelabuhan,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=hauling dan stockpile pelabuhan,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=pemuatan dan tonase final,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pemuatan dan tonase final,2027-01,0.000000
+L2.E3.JAM_MESIN_P,p=produk kualitas utama,2027-01,173.277665
+L2.E3.JAM_ORANG_P,p=produk kualitas utama,2027-01,319.456344
+L2.E3.JAM_MESIN_P,p=produk blending kualitas rendah,2027-01,71.540467
+L2.E3.JAM_ORANG_P,p=produk blending kualitas rendah,2027-01,124.925781
+L2.E3.VOL_IKUTAN,b=low grade dan fines terjual,2027-01,1809.309577
+L2.E3.KREDIT_IKUTAN,p=produk kualitas utama,2027-01,350822531.476270
+L2.E3.KREDIT_IKUTAN,p=produk blending kualitas rendah,2027-01,219109985.363225
+L2.E3.VOL_JUAL_IKUTAN,b=low grade dan fines terjual,2027-01,2328.905500
+L2.E3.PDPT_IKUTAN,b=low grade dan fines terjual,2027-01,815116924.942852
+L2.E3.HPP_IKUTAN,b=low grade dan fines terjual,2027-01,717771001.010606
+L2.E3.SALDO_IKUTAN,b=low grade dan fines terjual,2027-01,302161515.828889
+L2.E3.PAKAI_M,m=jasa penambangan dan pengupasan,2027-01,22952.818168
+L2.E3.HARGA_BAHAN,m=jasa penambangan dan pengupasan,2027-01,250480.000000
+L2.E3.BELI_RP,m=jasa penambangan dan pengupasan,2027-01,5749221894.843655
+L2.E3.PAKAI_M,m=jasa angkutan,2027-01,19662.532258
+L2.E3.HARGA_BAHAN,m=jasa angkutan,2027-01,95000.000000
+L2.E3.BELI_RP,m=jasa angkutan,2027-01,1867940564.516129
+L2.E3.ENERGI,p=produk kualitas utama,2027-01,246676084.647429
+L2.E3.ENERGI,p=produk blending kualitas rendah,2027-01,107904478.522357
+L2.E3.UPAH_VARIABEL,,2027-01,26855628.646686
+L2.E3.UPAH_PRODUK,p=produk kualitas utama,2027-01,192917258.573700
+L2.E3.UPAH_PRODUK,p=produk blending kualitas rendah,2027-01,75441730.072987
+L2.E3.POOL_LISTRIK_GERAK,,2027-01,36906333.474535
+L2.E3.POOL_PEML_MESIN_GERAK,,2027-01,98416889.265426
+L2.E3.OVH_GERAK,p=produk kualitas utama,2027-01,97520670.100231
+L2.E3.OVH_GERAK,p=produk blending kualitas rendah,2027-01,40262974.871365
+L2.E3.FAKTOR_SERAP,,2027-01,0.944720
+L2.E3.IDLE,,2027-01,33001213.991772
+L2.E3.OVH_PRODUK,p=produk kualitas utama,2027-01,590396247.789666
+L2.E3.BIAYA_PROD,p=produk kualitas utama,2027-01,6131978086.475665
+L2.E3.SALDO_WIP,p=produk kualitas utama,2027-01,593417234.175064
+L2.E3.HPP_UNIT,p=produk kualitas utama,2027-01,435953.699487
+L2.E3.HPP,p=produk kualitas utama,2027-01,7411212891.278834
+L2.E3.AFKIR,p=produk kualitas utama,2027-01,9155027.689227
+L2.E3.SALDO_JADI,p=produk kualitas utama,2027-01,1828192933.332540
+L2.E3.OVH_PRODUK,p=produk blending kualitas rendah,2027-01,239567136.523492
+L2.E3.BIAYA_PROD,p=produk blending kualitas rendah,2027-01,2368154792.174253
+L2.E3.SALDO_WIP,p=produk blending kualitas rendah,2027-01,229176270.210412
+L2.E3.HPP_UNIT,p=produk blending kualitas rendah,2027-01,438976.547840
+L2.E3.HPP,p=produk blending kualitas rendah,2027-01,2633859287.038809
+L2.E3.AFKIR,p=produk blending kualitas rendah,2027-01,5487206.847998
+L2.E3.SALDO_JADI,p=produk blending kualitas rendah,2027-01,849632028.077035
+L2.E3.PDPT_NETO,p=produk kualitas utama|c=kontrak pembeli utama,2027-01,12676300000.000000
+L2.E3.PDPT_NETO,p=produk kualitas utama|c=pembeli spot,2027-01,2789404800.000000
+L2.E3.PDPT_NETO,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-01,2935051000.000000
+L2.E3.PDPT_NETO,p=produk blending kualitas rendah|c=pembeli spot,2027-01,1507889600.000000
+L2.E3.SALDO_ASET_LAIN,,2027-01,60536447974.767548
+L2.E3.SALDO_PROVISI_LAIN,,2027-01,30067016847.085354
+L2.E3.SALDO_UTANG_ROYALTI,,2027-01,1090645161.290323
+L3.PRD45.HARGA_DAFTAR,p=produk kualitas utama|c=kontrak pembeli utama,2027-01,910000.000000
+L3.PRD45.HARGA_DAFTAR,p=produk kualitas utama|c=pembeli spot,2027-01,937300.000000
+L3.PRD45.HARGA_DAFTAR,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-01,737450.000000
+L3.PRD45.HARGA_DAFTAR,p=produk blending kualitas rendah|c=pembeli spot,2027-01,760025.000000
+L3.PRD45.TARIF_DEPLESI,,2027-01,12160.000000
+L3.PRD45.TUTUP_TON,,2027-01,2400.000000
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=penggalian dan grade control,2027-02,18391.588555
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=crushing screening dan blending,2027-02,17472.009127
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=hauling dan stockpile pelabuhan,2027-02,16074.248397
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=pemuatan dan tonase final,2027-02,15993.877155
+L2.E3.VOL_PROD,p=produk kualitas utama,2027-02,15961.889401
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=penggalian dan grade control,2027-02,7330.249574
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=crushing screening dan blending,2027-02,6817.132104
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=hauling dan stockpile pelabuhan,2027-02,6135.418894
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=pemuatan dan tonase final,2027-02,6092.470961
+L2.E3.VOL_PROD,p=produk blending kualitas rendah,2027-02,6074.193548
+L2.E3.JAM_MESIN,s=penggalian dan grade control,2027-02,0.000000
+L2.E3.JAM_TERSEDIA,s=penggalian dan grade control,2027-02,966.000000
+L2.E3.JAM_MESIN,s=crushing screening dan blending,2027-02,191.209504
+L2.E3.JAM_TERSEDIA,s=crushing screening dan blending,2027-02,184.000000
+L2.E3.JAM_MESIN,s=hauling dan stockpile pelabuhan,2027-02,55.524168
+L2.E3.JAM_TERSEDIA,s=hauling dan stockpile pelabuhan,2027-02,207.000000
+L2.E3.JAM_MESIN,s=pemuatan dan tonase final,2027-02,27.607935
+L2.E3.JAM_TERSEDIA,s=pemuatan dan tonase final,2027-02,207.000000
+L2.E3.UTIL_PENENTU,,2027-02,1.039182
+L2.E3.SHIFT_AKTIF,s=penggalian dan grade control,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=penggalian dan grade control,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=crushing screening dan blending,2027-02,1.000000
+L2.E3.BIAYA_SHIFT,s=crushing screening dan blending,2027-02,63000000.000000
+L2.E3.SHIFT_AKTIF,s=hauling dan stockpile pelabuhan,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=hauling dan stockpile pelabuhan,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=pemuatan dan tonase final,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pemuatan dan tonase final,2027-02,0.000000
+L2.E3.JAM_MESIN_P,p=produk kualitas utama,2027-02,194.578038
+L2.E3.JAM_ORANG_P,p=produk kualitas utama,2027-02,358.725912
+L2.E3.JAM_MESIN_P,p=produk blending kualitas rendah,2027-02,79.763570
+L2.E3.JAM_ORANG_P,p=produk blending kualitas rendah,2027-02,139.285173
+L2.E3.VOL_IKUTAN,b=low grade dan fines terjual,2027-02,2026.168427
+L2.E3.KREDIT_IKUTAN,p=produk kualitas utama,2027-02,393947826.851732
+L2.E3.KREDIT_IKUTAN,p=produk blending kualitas rendah,2027-02,244295227.556186
+L2.E3.VOL_JUAL_IKUTAN,b=low grade dan fines terjual,2027-02,1735.253014
+L2.E3.PDPT_IKUTAN,b=low grade dan fines terjual,2027-02,607338554.973218
+L2.E3.HPP_IKUTAN,b=low grade dan fines terjual,2027-02,542757529.659291
+L2.E3.SALDO_IKUTAN,b=low grade dan fines terjual,2027-02,397647040.577516
+L2.E3.PAKAI_M,m=jasa penambangan dan pengupasan,2027-02,25721.838129
+L2.E3.HARGA_BAHAN,m=jasa penambangan dan pengupasan,2027-02,263536.000000
+L2.E3.BELI_RP,m=jasa penambangan dan pengupasan,2027-02,6778630333.236413
+L2.E3.PAKAI_M,m=jasa angkutan,2027-02,22036.082949
+L2.E3.HARGA_BAHAN,m=jasa angkutan,2027-02,95000.000000
+L2.E3.BELI_RP,m=jasa angkutan,2027-02,2093427880.184332
+L2.E3.ENERGI,p=produk kualitas utama,2027-02,278384043.948359
+L2.E3.ENERGI,p=produk blending kualitas rendah,2027-02,120908920.863230
+L2.E3.UPAH_VARIABEL,,2027-02,30097479.581657
+L2.E3.UPAH_PRODUK,p=produk kualitas utama,2027-02,241018714.155012
+L2.E3.UPAH_PRODUK,p=produk blending kualitas rendah,2027-02,93582125.426645
+L2.E3.POOL_LISTRIK_GERAK,,2027-02,41563782.358943
+L2.E3.POOL_PEML_MESIN_GERAK,,2027-02,110836752.957180
+L2.E3.OVH_GERAK,p=produk kualitas utama,2027-02,110056062.183161
+L2.E3.OVH_GERAK,p=produk blending kualitas rendah,2027-02,45115391.956891
+L2.E3.FAKTOR_SERAP,,2027-02,1.000000
+L2.E3.IDLE,,2027-02,0.000000
+L2.E3.OVH_PRODUK,p=produk kualitas utama,2027-02,715112953.505038
+L2.E3.BIAYA_PROD,p=produk kualitas utama,2027-02,7203793059.319405
+L2.E3.SALDO_WIP,p=produk kualitas utama,2027-02,771834970.641365
+L2.E3.HPP_UNIT,p=produk kualitas utama,2027-02,439264.497715
+L2.E3.HPP,p=produk kualitas utama,2027-02,5710438470.298738
+L2.E3.AFKIR,p=produk kualitas utama,2027-02,5526230.777708
+L2.E3.SALDO_JADI,p=produk kualitas utama,2027-02,3137603555.109197
+L2.E3.OVH_PRODUK,p=produk blending kualitas rendah,2027-02,288800342.952702
+L2.E3.BIAYA_PROD,p=produk blending kualitas rendah,2027-02,2767829200.544406
+L2.E3.SALDO_WIP,p=produk blending kualitas rendah,2027-02,296553128.629758
+L2.E3.HPP_UNIT,p=produk blending kualitas rendah,2027-02,443224.387742
+L2.E3.HPP,p=produk blending kualitas rendah,2027-02,2216121938.708517
+L2.E3.AFKIR,p=produk blending kualitas rendah,2027-02,4289268.268468
+L2.E3.SALDO_JADI,p=produk blending kualitas rendah,2027-02,1329673163.225110
+L2.E3.PDPT_NETO,p=produk kualitas utama|c=kontrak pembeli utama,2027-02,9675380000.000000
+L2.E3.PDPT_NETO,p=produk kualitas utama|c=pembeli spot,2027-02,1806471680.000000
+L2.E3.PDPT_NETO,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-02,2494793350.000000
+L2.E3.PDPT_NETO,p=produk blending kualitas rendah|c=pembeli spot,2027-02,1098605280.000000
+L2.E3.SALDO_ASET_LAIN,,2027-02,60738453420.975037
+L2.E3.SALDO_PROVISI_LAIN,,2027-02,30190645120.771900
+L2.E3.SALDO_UTANG_ROYALTI,,2027-02,918000000.000000
+L3.PRD45.HARGA_DAFTAR,p=produk kualitas utama|c=kontrak pembeli utama,2027-02,884000.000000
+L3.PRD45.HARGA_DAFTAR,p=produk kualitas utama|c=pembeli spot,2027-02,910520.000000
+L3.PRD45.HARGA_DAFTAR,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-02,716380.000000
+L3.PRD45.HARGA_DAFTAR,p=produk blending kualitas rendah|c=pembeli spot,2027-02,738310.000000
+L3.PRD45.TARIF_DEPLESI,,2027-02,12268.632759
+L3.PRD45.TUTUP_TON,,2027-02,2398.589578
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=penggalian dan grade control,2027-03,22272.601194
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=crushing screening dan blending,2027-03,21158.971134
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=hauling dan stockpile pelabuhan,2027-03,19466.253443
+L2.E3.INPUT_STASIUN,p=produk kualitas utama|s=pemuatan dan tonase final,2027-03,19368.922176
+L2.E3.VOL_PROD,p=produk kualitas utama,2027-03,19330.184332
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=penggalian dan grade control,2027-03,8115.244171
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=crushing screening dan blending,2027-03,7547.177079
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=hauling dan stockpile pelabuhan,2027-03,6792.459371
+L2.E3.INPUT_STASIUN,p=produk blending kualitas rendah|s=pemuatan dan tonase final,2027-03,6744.912156
+L2.E3.VOL_PROD,p=produk blending kualitas rendah,2027-03,6724.677419
+L2.E3.JAM_MESIN,s=penggalian dan grade control,2027-03,0.000000
+L2.E3.JAM_TERSEDIA,s=penggalian dan grade control,2027-03,1248.000000
+L2.E3.JAM_MESIN,s=crushing screening dan blending,2027-03,225.654459
+L2.E3.JAM_TERSEDIA,s=crushing screening dan blending,2027-03,221.000000
+L2.E3.JAM_MESIN,s=hauling dan stockpile pelabuhan,2027-03,65.646782
+L2.E3.JAM_TERSEDIA,s=hauling dan stockpile pelabuhan,2027-03,234.000000
+L2.E3.JAM_MESIN,s=pemuatan dan tonase final,2027-03,32.642293
+L2.E3.JAM_TERSEDIA,s=pemuatan dan tonase final,2027-03,234.000000
+L2.E3.UTIL_PENENTU,,2027-03,1.021061
+L2.E3.SHIFT_AKTIF,s=penggalian dan grade control,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=penggalian dan grade control,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=crushing screening dan blending,2027-03,1.000000
+L2.E3.BIAYA_SHIFT,s=crushing screening dan blending,2027-03,63000000.000000
+L2.E3.SHIFT_AKTIF,s=hauling dan stockpile pelabuhan,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=hauling dan stockpile pelabuhan,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=pemuatan dan tonase final,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=pemuatan dan tonase final,2027-03,0.000000
+L2.E3.JAM_MESIN_P,p=produk kualitas utama,2027-03,235.638103
+L2.E3.JAM_ORANG_P,p=produk kualitas utama,2027-03,434.424636
+L2.E3.JAM_MESIN_P,p=produk blending kualitas rendah,2027-03,88.305431
+L2.E3.JAM_ORANG_P,p=produk blending kualitas rendah,2027-03,154.201187
+L2.E3.VOL_IKUTAN,b=low grade dan fines terjual,2027-03,2373.129715
+L2.E3.KREDIT_IKUTAN,p=produk kualitas utama,2027-03,477079117.570832
+L2.E3.KREDIT_IKUTAN,p=produk blending kualitas rendah,2027-03,270456742.498673
+L2.E3.VOL_JUAL_IKUTAN,b=low grade dan fines terjual,2027-03,2496.160633
+L2.E3.PDPT_IKUTAN,b=low grade dan fines terjual,2027-03,873656221.509804
+L2.E3.HPP_IKUTAN,b=low grade dan fines terjual,2027-03,784360081.238358
+L2.E3.SALDO_IKUTAN,b=low grade dan fines terjual,2027-03,360822819.408664
+L2.E3.PAKAI_M,m=jasa penambangan dan pengupasan,2027-03,30387.845365
+L2.E3.HARGA_BAHAN,m=jasa penambangan dan pengupasan,2027-03,247216.000000
+L2.E3.BELI_RP,m=jasa penambangan dan pengupasan,2027-03,7512361579.787409
+L2.E3.PAKAI_M,m=jasa angkutan,2027-03,26054.861751
+L2.E3.HARGA_BAHAN,m=jasa angkutan,2027-03,95000.000000
+L2.E3.BELI_RP,m=jasa angkutan,2027-03,2475211866.359447
+L2.E3.ENERGI,p=produk kualitas utama,2027-03,352345692.134856
+L2.E3.ENERGI,p=produk blending kualitas rendah,2027-03,139888978.356556
+L2.E3.UPAH_VARIABEL,,2027-03,35586290.652004
+L2.E3.UPAH_PRODUK,p=produk kualitas utama,2027-03,250997011.825254
+L2.E3.UPAH_PRODUK,p=produk blending kualitas rendah,2027-03,89092638.826750
+L2.E3.POOL_LISTRIK_GERAK,,2027-03,49324053.442541
+L2.E3.POOL_PEML_MESIN_GERAK,,2027-03,131530809.180110
+L2.E3.OVH_GERAK,p=produk kualitas utama,2027-03,133946610.891375
+L2.E3.OVH_GERAK,p=produk blending kualitas rendah,2027-03,50196521.960779
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.OVH_PRODUK,p=produk kualitas utama,2027-03,755169392.994915
+L2.E3.BIAYA_PROD,p=produk kualitas utama,2027-03,8223943867.627195
+L2.E3.SALDO_WIP,p=produk kualitas utama,2027-03,795865535.576825
+L2.E3.HPP_UNIT,p=produk kualitas utama,2027-03,428266.501552
+L2.E3.HPP,p=produk kualitas utama,2027-03,8565330031.047330
+L2.E3.AFKIR,p=produk kualitas utama,2027-03,9177139.318979
+L2.E3.SALDO_JADI,p=produk kualitas utama,2027-03,2763009687.434623
+L2.E3.OVH_PRODUK,p=produk blending kualitas rendah,2027-03,279422524.424926
+L2.E3.BIAYA_PROD,p=produk blending kualitas rendah,2027-03,2883009957.013413
+L2.E3.SALDO_WIP,p=produk blending kualitas rendah,2027-03,279000963.581943
+L2.E3.HPP_UNIT,p=produk blending kualitas rendah,2027-03,435000.062508
+L2.E3.HPP,p=produk blending kualitas rendah,2027-03,3045000437.553730
+L2.E3.AFKIR,p=produk blending kualitas rendah,2027-03,6525000.937615
+L2.E3.SALDO_JADI,p=produk blending kualitas rendah,2027-03,1178709846.794992
+L2.E3.PDPT_NETO,p=produk kualitas utama|c=kontrak pembeli utama,2027-03,14901120000.000000
+L2.E3.PDPT_NETO,p=produk kualitas utama|c=pembeli spot,2027-03,3825469440.000000
+L2.E3.PDPT_NETO,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-03,3396273300.000000
+L2.E3.PDPT_NETO,p=produk blending kualitas rendah|c=pembeli spot,2027-03,1938715200.000000
+L2.E3.SALDO_ASET_LAIN,,2027-03,61579621044.786438
+L2.E3.SALDO_PROVISI_LAIN,,2027-03,30175109630.887383
+L2.E3.SALDO_UTANG_ROYALTI,,2027-03,1316903225.806452
+L3.PRD45.HARGA_DAFTAR,p=produk kualitas utama|c=kontrak pembeli utama,2027-03,936000.000000
+L3.PRD45.HARGA_DAFTAR,p=produk kualitas utama|c=pembeli spot,2027-03,964080.000000
+L3.PRD45.HARGA_DAFTAR,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-03,758520.000000
+L3.PRD45.HARGA_DAFTAR,p=produk blending kualitas rendah|c=pembeli spot,2027-03,781740.000000
+L3.PRD45.TARIF_DEPLESI,,2027-03,12500.192416
+L3.PRD45.TUTUP_TON,,2027-03,2383.320864

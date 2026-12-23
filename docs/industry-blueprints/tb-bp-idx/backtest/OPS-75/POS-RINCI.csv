@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E5.TARIF_BP,"t,c",Rp/unit-waktu,Tarif setelah skenario
+L2.E5.KAP_BULAN,t,unit-waktu,Kapasitas per bulan dalam unit-waktu
+L2.E5.TERJUAL,"t,c",unit-waktu,Unit-waktu terjual
+L2.E5.TAGIH,"t,c",unit-waktu,Unit-waktu ditagih
+L2.E5.OKUPANSI_TOTAL,-,%,Okupansi seluruh tipe
+L2.E5.PDPT_KOTOR,"t,c",Rp,Pendapatan kotor kapasitas
+L2.E5.KLAIM,"t,c",Rp,Klaim pelanggan
+L2.E5.PDPT_NETO,"t,c",Rp,Pendapatan bersih kapasitas
+L2.E5.PDPT_LAYANAN,"q,c",Rp,Pendapatan layanan tambahan
+L2.E5.PDPT_NETO_KANAL,c,Rp,Pendapatan bersih per kanal
+L2.E5.IF_PDPT_NETO,c,Rp,Ekspor: pendapatan bersih per kanal
+L2.E5.DIAKUI_MUKA,c,Rp,Pembayaran di muka diakui sebagai pendapatan
+L2.E5.SALDO_MUKA,c,Rp,Pendapatan diterima di muka
+L2.E5.ASET_KONTRAK,c,Rp,Pendapatan masih harus ditagih
+L2.E5.JAM_ORANG_T,t,jam,Jam orang dibutuhkan per tipe
+L2.E5.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E5.UPAH_T,t,Rp,Upah langsung per tipe
+L2.E5.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E5.ENERGI_T,t,Rp,Biaya energi langsung menurut tipe
+L2.E5.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.OVH_T,t,Rp,Overhead menurut tipe
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe
+L2.E5.BUNGA_KAPITAL,o,Rp,Bunga pinjaman dikapitalisasi ke hak konsesi
+L2.E5.TAMBAH_HAK,o,Rp,Penambahan hak konsesi bulan ini
+L2.E5.LALIN_PERIODE,o,unit-waktu,Lalu lintas periode ini milik konsesi
+L2.E5.AMORT_HAK,o,Rp,Amortisasi hak konsesi menurut lalu lintas atau garis lurus
+L2.E5.SALDO_HAK,o,Rp,Saldo hak konsesi
+L2.E5.BUNGA_EFEKTIF,o,Rp,Pendapatan bunga efektif piutang konsesi
+L2.E5.SALDO_PIUT_KONS,o,Rp,Saldo piutang konsesi
+L2.E5.UTANG_KONTRAKTOR,o,Rp,Utang kontraktor termasuk PPN
+L2.E5.BAGI_HASIL,o,Rp,Bagi hasil dan hak konsesi
+L2.E5.SALDO_LIAB_KONS,o,Rp,Saldo liabilitas konsesi
+L2.E5.SALDO_PROVISI,o,Rp,Saldo provisi pemeliharaan besar
+L2.E5.BIAYA_PEMBAYARAN,c,Rp,Biaya layanan pembayaran
+L3.OPS75.LALIN_TOTAL,-,unit-waktu,"Lalu lintas total (kendaraan, penumpang, atau kereta-km)"
+L3.OPS75.YIELD_UNIT,-,Rp/unit-waktu,Yield per unit lalu lintas
+L3.OPS75.BIAYA_UNIT,-,Rp/unit-waktu,Biaya per unit lalu lintas dalam batas beban pokok
+L3.OPS75.PEML_RUTIN_LAJUR,-,Rp/unit,Pemeliharaan rutin per lajur-km
+L3.OPS75.F_ADP,-,Rp,Aset konsesi dalam pengerjaan

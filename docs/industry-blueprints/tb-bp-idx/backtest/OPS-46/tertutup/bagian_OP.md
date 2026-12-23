@@ -1,0 +1,71 @@
+## O. Engine dan lapis khusus OPS-46 yang tidak memengaruhi laporan
+Analisis per proyek, per item, dan per material adalah memo atau subtotal ulang: margin rencana atas RAB dan atas kontrak serta penurunannya, buku pesanan per proyek dan total, penanda kontrak sudah berlaku (menentukan kunci nilai kontrak, K-11; tidak punya nilai rupiah), laju pembakaran buku pesanan, book to bill, kontrak baru bulan ini, selisih harga beli terhadap harga acuan, volume material diterima dan terpasang, persediaan material belum terpasang, beban bahan, subkon dan sewa, dan upah per proyek, indeks biaya per item terhadap anggaran, produktivitas tenaga, kebutuhan tenaga lapangan, laba kotor dan margin kotor per proyek, margin VO, biaya VO tanpa pendapatan, margin akhir dan fade margin, posisi kas proyek, selisih pendapatan dan termin, bagian variabel beban pokok dan overhead variabel per proyek, sumber daya penentu, termin kumulatif, porsi kurva S kumulatif, cek kapasitas, cek jam orang, cek mutasi material, cek termin kumulatif, cek kurva S, cek pipa tender lawan kontrak baru, dan cek alokasi. Pos-pos ini tidak masuk KUNCI, kecuali yang tercantum di `POS-RINCI.csv`. Beberapa pos memo berupa rasio dan bisa tidak terhitung pada proyek atau item yang bulan itu tidak punya volume, pendapatan, atau VO; hal itu tidak memengaruhi laporan.
+**Akun TB baru:** `KAPITALISASI_BIAYA` (pengurang beban, kredit) = upah tidak langsung lapangan dan gaji staf proyek yang dikapitalisasi sebagai pengembangan. Nol di ketiga bulan karena porsi kapitalisasinya kosong (K-17).
+**Pos rincian `L2.E7.IDLE`** (arus bulan itu; saldo akun TB `IDLE` adalah jumlah kumulatifnya, debit): beban kapasitas menganggur menurut K-31 = bagian tetap pool yang tidak terserap + isi pool yang basisnya nol + biaya tenaga langsung di bulan tanpa jam orang (dua yang terakhir nol di masukan ini). Tidak termasuk bagian mengikuti kegiatan dan bukan biaya kontrak.
+**Hubungan kontrol TB.** Debit positif, kredit negatif. Akun laba rugi mulai dari nol dan bersifat kumulatif sejak Januari; akun neraca adalah saldo akhir bulan, dengan `SALDO_LABA` sudah memuat laba berjalan. Jumlah semua akun neraca nol di setiap bulan. Jumlah semua akun laba rugi = minus laba bersih kumulatif sejak Januari (K-100) **ditambah** saldo `IDLE`. `IDLE` satu-satunya akun reklasifikasi di paket ini: biayanya sudah tercatat di akun gaji, penyusutan, dan overhead, lalu dicatat sekali lagi tanpa akun lawan.
+Pembanding aktual (aset dan liabilitas kontrak, pendapatan, pemakaian material, upah langsung, dan biaya langsung menurut buku besar; biaya menurut kartu biaya proyek; volume selesai dan progres menurut opname) kosong pada bulan BP, dan cek yang merujuknya tidak dinilai.
+Peta GL dan saldo GL aktual (L1.16.POSISI, L1.16.AKTUAL_GL) hanya dipakai di bulan aktual.
+Input (kosong pada bulan BP): L2.E7.ASET_KONTRAK_GL, L2.E7.LIAB_KONTRAK_GL, L2.E7.PDPT_GL, L2.E7.PAKAI_GL, L3.OPS46.VOL_SELESAI_AKTUAL, L3.OPS46.PROGRES_OPNAME, dan pembanding biaya di K-36.
+Saldo awal: buku pesanan total (L3.OPS46.BUKU_PESANAN_TOTAL) diisi sebesar jumlah buku pesanan pembuka semua proyek (L2.E7.BUKU_PESANAN); keduanya dipakai pos memo, dan saldo per proyek juga menentukan apakah nilai kontrak dari anggaran sudah terkunci (K-11).
+
+---
+
+## P. Anggota dimensi dan syarat skenario
+
+**Anggota dimensi engine** (ditulis di `anggota.csv` dengan lingkup `E7`; daftar ini mengisi L2.E7.PROYEK, L2.E7.ITEM, L2.E7.KANAL, L2.E7.BAHAN, L2.E7.SUMBER, L2.E7.POOL dan menggantikan daftar di L3.OPS46.PROYEK, L3.OPS46.ITEM, L3.OPS46.KANAL, L3.OPS46.BAHAN, L3.OPS46.SUMBER):
+- proyek `r`: `gedung dan perumahan`, `sipil jalan dan jembatan`, `MEP dan interior`, `design and build`;
+- item pekerjaan `i`: `persiapan dan tanah`, `pondasi dan struktur`, `arsitektur dan finishing`, `mekanikal dan elektrikal`, `pekerjaan luar dan sipil`;
+- kelas pemilik `c`: `pemilik swasta`, `pemilik pemerintah`, `pengembang properti`, `kontraktor utama pemberi subkon`;
+- material `m`: `semen dan beton siap pakai`, `baja tulangan`, `kayu dan bekisting`, `bata dan blok`, `keramik dan lapisan akhir`, `kabel dan pipa`, `aspal dan agregat`, `cat dan pelapis`;
+- sumber daya `s`: `alat gali dan angkut`, `alat angkat`, `perancah dan bekisting`, `regu tukang`;
+- pool `g`, **wajib sepuluh dan berurutan** seperti tabel K-29: `sdm tidak langsung`, `staf proyek`, `penyusutan alat`, `kantor lapangan`, `utilitas lapangan`, `pemeliharaan alat`, `keselamatan kerja`, `asuransi konstruksi`, `pengamanan lokasi`, `uji mutu`. Porsi variabel pool (K-30) diisi menurut nama ini.
+
+**Atribut dan isian teks yang wajib:**
+- kelas pemilik tiap proyek: atribut anggota proyek di `anggota.csv` dengan kunci `L3.OPS46.PEMILIK_PROYEK` dan nilai **nama kelas pemilik persis** seperti daftar di atas (mis. `L3.OPS46.PEMILIK_PROYEK=pemilik swasta`). Setiap proyek wajib punya satu kelas pemilik; proyek tanpa kelas pemilik tidak masuk pendapatan, piutang, dan PPN mana pun;
+- basis upah tiap item: atribut anggota item di `anggota.csv` dengan kunci `L3.OPS46.BASIS_UPAH_ITEM` dan nilai `JAM`, `BORONG`, atau `BULANAN`;
+- kunci dan nilai atribut wajib persis; jangan ditulis juga di `isian.csv`;
+- bulan kontrak ditandatangani dan bulan serah terima akhir: ditulis di `isian.csv` (id L3.OPS46.BULAN_TANDA_KONTRAK dan L3.OPS46.BULAN_SERAH_TERIMA_AKHIR, indeks proyek, periode `*`) dengan format `YYYY-MM`. Kontrak yang ditandatangani sebelum Januari 2027 ditulis dengan bulan sebenarnya (mis. `2026-09`) sehingga tidak ada uang muka diterima di horizon; proyek yang serah terima akhirnya di luar horizon ditulis dengan bulan sebenarnya atau dikosongkan.
+
+**Nama yang wajib persis** (dirujuk rumus engine):
+- kelompok SDM `k` (lingkup `L1`): `LANGSUNG`, `TIDAK_LANGSUNG`, `STAF_PABRIK`, `JUAL`, `UMUM`;
+- tujuan `u` (lingkup `L1`): `PABRIK`, `JUAL`, `UMUM`;
+- nilai basis upah: `JAM`, `BORONG`, `BULANAN`.
+
+Nama proyek, item, material, sumber daya, dan pool tidak dirujuk rumus, tetapi pakai nama di atas supaya seragam. Dimensi lapis umum lain mengikuti pola `PRD-03/masukan/anggota.csv`. Kelas pemilik `c` dipakai bersama lapis umum (piutang, porsi kena PPN, uang muka pelanggan, komisi, listing).
+
+**Pembagi yang wajib tidak nol** (bila nol, mesin memberi galat, bukan nol):
+- (1 − markup penawaran) di setiap proyek (K-11);
+- jumlah anggaran biaya langsung semua item di setiap proyek (K-12) dan nilai kontrak awal di setiap proyek;
+- anggaran biaya langsung termasuk VO di setiap proyek (K-13): setiap proyek dalam daftar wajib punya volume take-off dan biaya langsung anggaran per satuan item lebih dari nol, juga proyek yang belum mulai atau sudah selesai;
+- stok akhir bulan lalu + jumlah diterima untuk **setiap** material di setiap bulan (K-22): setiap material wajib punya stok awal lebih dari nol atau penerimaan lebih dari nol;
+- jam tersedia setiap sumber daya (K-25): unit milik sendiri, shift per hari, dan jam per shift lebih dari nol dan waktu henti di bawah 1 untuk **keempat** sumber daya, juga yang sebagian besar disewa;
+- utilisasi kapasitas normal (K-31);
+- hari kerja × jam efektif per orang per hari, dan hari orang per satuan item di setiap item (pos memo K-27).
+
+EAC nol tidak menimbulkan galat (K-14). Jumlah jam orang, jumlah jam sumber daya, jumlah nilai terpasang bulan itu, dan jumlah luas area kerja semua proyek yang nol juga tidak menimbulkan galat (K-31 sampai K-33), tetapi skenario ini tetap menjaga keempatnya tidak nol di setiap bulan.
+
+**Syarat skenario** (supaya kunci menguji semua kebijakan di atas):
+1. Tiga bulan, Januari sampai Maret 2027, semua berstatus BP. Empat proyek, lima item, empat kelas pemilik, delapan material, empat sumber daya, sepuluh pool. Hari libur (L1.1.HARI_LIBUR) tidak nol di setiap bulan. Paling sedikit dua kelas pemilik punya proyek, dengan hari piutang berbeda.
+2. Proyek: (a) paling sedikit satu proyek **sedang berjalan** sejak sebelum horizon, dengan saldo awal kumulatif tidak nol (nilai terpasang, biaya kontrak, pendapatan, termin, posisi neto kontrak); (b) paling sedikit satu proyek **baru** yang kontraknya ditandatangani pada Januari atau Februari 2027 dengan porsi uang muka tidak nol dan seluruh saldo awalnya nol; (c) paling sedikit satu proyek memakai **nilai kontrak langsung** (K-11) dan paling sedikit dua proyek memakai RAB dengan markup dan potongan negosiasi tidak nol; (d) paling sedikit satu proyek yang **bulan serah terima akhirnya** Februari atau Maret 2027, dengan saldo awal piutang retensi tidak nol **dan** porsi termin tidak nol pada bulan serah terima itu.
+3. Anggaran: anggaran overhead lapangan tidak nol di setiap proyek; harga upah dan harga alat per satuan item berbeda antarproyek di paling sedikit satu item. Semua isian K-10 dan K-11 sama untuk ketiga bulan.
+4. VO: volume VO tidak nol di paling sedikit dua bulan pada satu proyek (supaya kumulatifnya teruji). Di paling sedikit satu sel harga VO dikosongkan (memakai harga kontrak, pada proyek ber-RAB) dan di paling sedikit satu sel lain harga VO diisi berbeda dari harga kontrak. Porsi VO sah di antara 0 dan 1 di paling sedikit satu proyek dan bulan yang ada VO-nya. Paling sedikit satu proyek punya saldo awal VO sah kumulatif dan volume VO kumulatif tidak nol.
+5. Progres: porsi kurva S berbeda antarbulan dan antaritem; paling sedikit satu proyek punya bulan tanpa volume terpasang tetapi luas area kerjanya tidak nol. Persen kenaikan biaya sisa pekerjaan tidak nol di paling sedikit satu proyek.
+6. Kerugian kontrak: di paling sedikit satu proyek EAC melebihi nilai kontrak efektif pada paling sedikit dua bulan dengan persentase penyelesaian di bawah 1 (beban kerugian tidak nol), dan saldo awal provisi kerugian proyek itu tidak nol. Di proyek lain EAC di bawah nilai kontrak efektif.
+7. Termin: porsi termin tidak nol di paling sedikit tiga proyek dan nol di paling sedikit satu bulan pada satu proyek. Paling sedikit satu proyek berakhir dengan aset kontrak dan paling sedikit satu proyek dengan liabilitas kontrak; bila bisa, satu proyek berpindah tanda dalam horizon.
+8. Uang muka: pada paling sedikit satu proyek dan bulan, batas saldo **mengikat** (saldo uang muka bulan lalu + uang muka diterima lebih kecil dari termin bruto × porsi uang muka), mis. proyek berjalan dengan saldo awal uang muka kecil; pada proyek lain batas itu tidak mengikat.
+9. Retensi: porsi retensi tidak nol di semua proyek yang bertermin.
+10. Pemeliharaan: porsi biaya pemeliharaan tidak nol di paling sedikit dua proyek; jumlah cacat dan biaya per cacat tidak nol di paling sedikit satu proyek dan bulan; saldo awal provisi pemeliharaan tidak nol di proyek itu.
+11. Material: setiap material dipakai di paling sedikit satu item (koefisien tidak nol), dan pemakaian tiap material berbeda antarbulan. Persen waste tidak nol untuk paling sedikit dua material dan nol untuk paling sedikit satu. Hari stok tidak nol. Harga beli bulan itu **berbeda** dari harga acuan anggaran dan dari biaya per satuan saldo awal, sehingga harga rata-rata berbeda dari harga beli. Untuk paling sedikit satu material pada satu bulan, stok awal melebihi pemakaian + target stok sehingga jumlah diterima nol (batas minimal nol teruji).
+12. Material usang: porsi usang tidak nol untuk paling sedikit satu material, dengan saldo awal cadangannya tidak nol dan tidak sama dengan saldo awal persediaan × porsi (supaya beban Januari tidak nol).
+13. Subkon: porsi disubkonkan di antara 0 dan 1 di paling sedikit dua sel dengan harga opname tidak nol, pada item yang berbasis JAM atau BORONG.
+14. Sumber daya: jam sumber daya per satuan item tidak nol untuk setiap sumber daya di paling sedikit satu item bervolume. Waktu henti tidak nol di paling sedikit satu sumber daya. Porsi jam disewa di antara 0 dan 1 dengan tarif sewa tidak nol di paling sedikit satu sumber daya, **termasuk** sumber daya yang utilisasinya terbesar di paling sedikit satu bulan. Shift per hari lebih dari 1 di paling sedikit satu sumber daya.
+15. Faktor serap di bawah 1 di paling sedikit satu bulan (beban kapasitas menganggur tidak nol); bila bisa, sama dengan 1 di satu bulan lain.
+16. Upah: paling sedikit satu item berbasis JAM, satu BORONG, dan satu BULANAN, masing-masing dengan jam orang tidak nol; tarif jam harian dan tarif borongan tidak nol; hari orang per satuan item tidak nol di semua item. Jumlah orang kelompok LANGSUNG, TIDAK_LANGSUNG, dan STAF_PABRIK tidak nol.
+17. Tarif pool: tarif listrik, air, dan bahan bakar kerja lapangan diisi di semua bulan; tarif pemeliharaan alat diisi di paling sedikit satu bulan dan dikosongkan di paling sedikit satu bulan; tarif pengujian mutu diisi di paling sedikit dua bulan. Dasar ketujuh pool tunai tidak nol. Porsi variabel diisi untuk pool SEMI (1, 5, 6, 10) dan kosong untuk pool TETAP.
+18. Basis alokasi: luas area kerja tidak nol di paling sedikit tiga proyek, dan porsi luas, porsi jam orang, porsi jam sumber daya, dan porsi nilai terpasang antarproyek saling berbeda.
+19. Keterlambatan dan mobilisasi: minggu keterlambatan dan biaya per minggu tidak nol di paling sedikit satu proyek dan bulan; biaya mobilisasi dan demobilisasi tidak nol di paling sedikit satu proyek dan bulan.
+20. Tender: nilai penawaran dikirim, nilai tender dilewati, tingkat menang, tarif telaah, dan tarif jaminan tidak nol di paling sedikit satu kelas pemilik.
+21. Inflasi dan kenaikan upah tidak nol di paling sedikit satu bulan (K-07), supaya pos yang diindeks berbeda dari yang tidak.
+22. Porsi biaya bersama engine = 1. Blok K-17 kosong. Ongkos kirim per unit (K-40) dan uang muka pelanggan lapis umum (K-93) kosong. Komisi lapis umum (K-41) boleh diisi atau kosong.
+23. Semua input skenario (L1.17) kosong. Neraca pembuka seimbang, termasuk persediaan material dan cadangan usangnya, aset kontrak, piutang retensi, liabilitas kontrak, uang muka kontrak, provisi pemeliharaan, dan provisi kerugian kontrak; saldo awal Rp persediaan dan stok material konsisten (biaya per satuan awal wajar); aset kontrak dan liabilitas kontrak pembuka selaras dengan posisi neto kontrak pembuka (K-19a). Alat milik sendiri di register aset (K-60) bertujuan PABRIK.
+24. Saldo PPN dan utang PPh boleh menjadi lebih bayar (negatif); perlakuannya di K-82, K-84, K-95, dan K-96. Bila terjadi, tulis di KUNCI.md.

@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E5.TERJUAL,"t,c",unit-waktu,Unit-waktu terjual
+L2.E5.TAGIH,"t,c",unit-waktu,Unit-waktu ditagih
+L2.E5.PDPT_KOTOR,"t,c",Rp,Pendapatan kotor kapasitas
+L2.E5.KLAIM,"t,c",Rp,Klaim pelanggan
+L2.E5.PDPT_LAYANAN,"q,c",Rp,Pendapatan layanan tambahan
+L2.E5.PDPT_NETO_KANAL,c,Rp,Pendapatan bersih per kanal
+L2.E5.DIAKUI_MUKA,c,Rp,Pembayaran di muka diakui sebagai pendapatan
+L2.E5.SALDO_MUKA,c,Rp,Pendapatan diterima di muka
+L2.E5.PUNGUT,c,Rp,Pungutan ditagih
+L2.E5.ASET_KONTRAK,c,Rp,Pendapatan masih harus ditagih
+L2.E5.BELI_UNIT,m,satuan,Pembelian bahan
+L2.E5.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E5.ENERGI_T,t,Rp,Biaya energi langsung menurut tipe
+L2.E5.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E5.UPAH_T,t,Rp,Upah langsung per tipe
+L2.E5.OKUPANSI_TOTAL,-,%,Okupansi seluruh tipe
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.OVH_T,t,Rp,Overhead menurut tipe
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe
+L2.E5.SALDO_PROVISI,o,Rp,Saldo provisi pemeliharaan besar
+L3.OPS62.TON_TIMBUN,-,ton,Ton ditimbun pada sel bulan ini
+L3.OPS62.PENYISIHAN_BULAN,-,Rp,Penyisihan penutupan bulan ini menurut kapasitas terpakai
+L3.OPS62.TRIP_ANGKUT,"v,c",trip,Trip angkut menurut kanal
+L3.OPS62.HPP_PER_TON,-,Rp/ton,Beban pokok per ton jasa
+L3.OPS62.HARI_PIUTANG,-,hari,Hari piutang
+L2.E6.VOL_SENDIRI,"v,c",layanan,Layanan dengan armada sendiri
+L2.E6.SEWA_VENDOR,v,Rp,Beban sewa armada pihak ketiga
+L2.E6.UNIT_HARI_SIAP,v,unit-hari,Unit-hari siap operasi
+L2.E6.JARAK_TOTAL,v,satuan aktivitas,Aktivitas total termasuk kosong
+L2.E6.SALDO_BAHAN,m,Rp,Saldo persediaan input
+L2.E6.BEBAN_SERVIS,v,Rp,Beban servis dan suku cadang
+L2.E6.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E6.UTIL_ARMADA,-,%,Utilisasi armada keseluruhan
+L2.E6.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E6.OVH_ARMADA,v,Rp,Overhead per kelas
+L2.E6.DOCKING_AMORT,v,Rp,Penyusutan docking dan perawatan besar
+L2.E6.PENY_UNIT,v,Rp,Penyusutan unit armada baru
+L2.E6.ASET_UNIT_SALDO,v,Rp,Nilai buku unit armada baru
+L2.E6.LABA_LEPAS,v,Rp,Laba (rugi) pelepasan unit
+L2.E6.HPP,v,Rp,Beban pokok per kelas

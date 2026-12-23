@@ -1,0 +1,30 @@
+nama,id,lama,baru
+chargeable weight memakai berat yang lebih kecil,L3.OPS39.CW_SHIPMENT,MAKS(,MIN(
+biaya tambahan hanya dari shipment armada sendiri,L2.E6.PDPT_TAMBAHAN,"L2.E6.VOL_BP[v,c]","L2.E6.VOL_SENDIRI[v,c]"
+potongan dihitung atas tarif dasar dan biaya tambahan,L2.E6.DISKON,"L2.E6.PDPT_KOTOR[v,c] * ","(L2.E6.PDPT_KOTOR[v,c] + L2.E6.PDPT_TAMBAHAN[v,c]) * "
+beban carrier dari seluruh shipment,L2.E6.SEWA_VENDOR,"L2.E6.VOL_SUBKON[v,c]","L2.E6.VOL_BP[v,c]"
+uang jalan dari seluruh shipment,L2.E6.BEBAN_UJ,"L2.E6.VOL_SENDIRI[v,c]","L2.E6.VOL_BP[v,c]"
+km kosong sebagai tambahan persen atas km bermuatan,L2.E6.JARAK_TOTAL,L2.E6.JARAK_MUAT[v] / (L1.0.SATU - L2.E6.KOSONG_PCT[v]),L2.E6.JARAK_MUAT[v] * (L1.0.SATU + L2.E6.KOSONG_PCT[v])
+target stok input memakai pemakaian bulan itu,L2.E6.STOK_TARGET,BERIKUT(L2.E6.PAKAI_M[m]),L2.E6.PAKAI_M[m]
+beban input dinilai harga beli bulan itu,L2.E6.BIAYA_INPUT,L2.E6.HARGA_RATA[m],L2.E6.HARGA_INPUT[m]
+utilisasi armada memakai shipment vendor juga,L2.E6.HARI_JALAN,L2.E6.VOL_SENDIRI_V[v],L2.E6.VOL_JUAL_V[v]
+tarif bengkel dikalikan unit-hari terpakai,L2.E6.POOL_BENGKEL_GERAK,L2.E6.UNIT_HARI_SIAP[v],L2.E6.HARI_JALAN[v]
+premi asuransi setahun dibebankan sebulan,L2.E6.POOL_ASURANSI, / L1.0.BULAN_PER_TAHUN,
+upah pengemudi tanpa porsi biaya bersama,L2.E6.UPAH_ARMADA,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E6.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+overhead tunai lupa beban carrier,L2.E6.IF_OVH_TUNAI, + L2.E6.SEWA_VENDOR[v],
+uang jalan masuk lagi ke overhead tunai,L2.E6.IF_OVH_TUNAI,L2.E6.BEBAN_SERVIS[v],L2.E6.BEBAN_SERVIS[v] + L2.E6.BEBAN_UJ[v]
+overhead tunai lupa biaya rute,L2.E6.IF_OVH_TUNAI, + L2.E6.BEBAN_RUTE[v],
+m3 konsolidasi lupa m3 per shipment,L3.OPS39.M3_KONSOL," * L3.OPS39.VOLUME_M3[v=laut LCL konsolidasi,c]",
+volume kepabeanan lupa moda udara,L3.OPS39.VOL_KEPABEANAN," + L2.E6.VOL_BP[v=udara,c]",
+volume agen tujuan lupa moda darat,L3.OPS39.VOL_AGEN," + L2.E6.VOL_BP[v=darat dan domestik,c]",
+volume handling dari m3 diterima bukan m3 keluar,L3.OPS39.VOL_HANDLING,L2.E1.VOL_JUAL_P[p],L2.E1.BELI_UNIT[p]
+biaya langsung jasa lupa indeks inflasi,L2.E1.HPP_JASA, * L1.1.IDX_INFL,
+m3 diterima lupa selisih terima,L2.E1.BELI_UNIT, / L2.E1.FAKTOR_TERIMA[p],
+borongan gudang lupa indeks upah,L2.E1.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+listrik gudang bertarif lupa indeks inflasi,L2.E1.POOL_LISTRIK_GERAK, * L1.1.IDX_INFL,
+penyusutan hak guna di gudang lupa porsi biaya bersama,L2.E1.POOL_PENY,(L1.12.PENY_ROU_TUJUAN[u=PABRIK] * L2.E1.PORSI_BERSAMA),L1.12.PENY_ROU_TUJUAN[u=PABRIK]
+PPN keluaran lupa pendapatan jasa pendukung,L1.13.PPN_KELUARAN, + L2.IF.PDPT_SAMPINGAN,
+piutang talangan dibagi hari kerja,L1.14.PIUTANG_TALANGAN,L1.1.HARI_KAL,L1.1.HARI_KERJA
+piutang klaim asuransi melebihi klaim bulan itu,L2.E6.PIUTANG_KLAIM,"MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KAL)",(L2.E6.HARI_KLAIM / L1.1.HARI_KAL)
+piutang klaim asuransi lupa sisa klaim bulan lalu,L2.E6.PIUTANG_KLAIM,AWAL(JUMLAH_v(L2.E6.KLAIM_PULIH[v])),L1.0.NOL
+sisa klaim bulan lalu dibagi hari kalender bulan itu,L2.E6.PIUTANG_KLAIM,/ AWAL(L1.1.HARI_KAL),/ L1.1.HARI_KAL

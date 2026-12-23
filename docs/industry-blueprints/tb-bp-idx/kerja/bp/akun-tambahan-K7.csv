@@ -1,0 +1,24 @@
+kunci,nama,lapis,jenis
+PDPT_KONSTRUKSI,Pendapatan usaha – jasa konstruksi,2,pendapatan
+PERS_MATERIAL,Persediaan material proyek (belum terpasang),2,aset
+ASET_KONTRAK,Aset kontrak (tagihan bruto),2,aset
+LIAB_KONTRAK,Liabilitas kontrak (termin lebih tagih),2,liabilitas
+UM_KONTRAK,Uang muka kontrak diterima,2,liabilitas
+PIUTANG_RETENSI,Piutang retensi,2,aset
+HPP_BAHAN_KONTRAK,Beban pokok pendapatan – bahan,2,beban
+HPP_SUBKON_KONTRAK,Beban pokok pendapatan – subkontraktor,2,beban
+HPP_SEWA_ALAT_KONTRAK,Beban pokok pendapatan – sewa alat,2,beban
+HPP_OVH_TUNDA,Beban pokok pendapatan – overhead lapangan tambahan akibat keterlambatan,2,beban
+HPP_PEMELIHARAAN,Beban pokok pendapatan – pemeliharaan,2,beban
+HPP_RUGI_KONTRAK,Beban pokok pendapatan – kerugian kontrak,2,beban
+PROVISI_PEMELIHARAAN,Provisi biaya pemeliharaan,2,liabilitas
+PROVISI_RUGI_KONTRAK,Provisi kerugian kontrak,2,liabilitas
+VARIANS_KONTRAK,Beban pokok – biaya belum dibebankan ke proyek,2,beban
+K7_HPP_MOBIL_DEMOB,Beban pokok pendapatan – mobilisasi dan demobilisasi kontrak,2,beban
+OVH_LAP_KANTOR_LAP,Overhead lapangan – kantor lapangan dan direksi keet,2,beban
+OVH_LAP_UTIL_LAP,"Overhead lapangan – listrik, air, dan bahan bakar kerja lapangan",2,beban
+OVH_LAP_PEML_ALAT,Overhead lapangan – pemeliharaan alat milik sendiri,2,beban
+OVH_LAP_KESELAMATAN,Overhead lapangan – keselamatan kerja dan lingkungan,2,beban
+OVH_LAP_ASURANSI_CAR,Overhead lapangan – asuransi pekerjaan konstruksi,2,beban
+OVH_LAP_PENGAMANAN,"Overhead lapangan – pengamanan, kebersihan, dan pagar lokasi",2,beban
+OVH_LAP_UJI_MUTU,Overhead lapangan – pengujian mutu dan survei lapangan,2,beban

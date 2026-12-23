@@ -1,0 +1,43 @@
+dimensi,lingkup,anggota,atribut
+p,E3,pati,
+p,E3,tepung,
+c,E3,industri pengguna,
+c,E3,distributor,
+s,E3,persiapan bahan,L2.E3.BASIS_UPAH=JAM
+s,E3,proses utama,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pengeringan,L2.E3.BASIS_UPAH=JAM
+s,E3,kemas,L2.E3.BASIS_UPAH=BORONG
+m,E3,bahan baku utama,
+m,E3,bahan penolong,
+m,E3,kemasan,
+b,E3,ampas dan bungkil,
+b,E3,limbah persiapan,
+j,E3,listrik,
+j,E3,gas,
+j,E3,biomassa,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,mesin proses utama,L1.11.TUJUAN=PABRIK
+a,L1,pengering baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang barang jadi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

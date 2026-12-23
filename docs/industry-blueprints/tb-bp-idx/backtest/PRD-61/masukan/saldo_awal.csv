@@ -1,0 +1,90 @@
+id,indeks,nilai
+L1.15.KAS,,25000000000
+L1.14.PIUTANG,c=dealer resmi,62000000000
+L1.14.CKPN_SALDO,c=dealer resmi,310000000
+L1.14.PIUTANG,c=penjualan armada,13000000000
+L1.14.CKPN_SALDO,c=penjualan armada,130000000
+L2.E2.STOK_UNIT,m=komponen lokal,95
+L2.E2.SALDO_BAHAN,m=komponen lokal,1548500000
+L2.E2.CAD_USANG_BAHAN,m=komponen lokal,15485000
+L2.E2.STOK_UNIT,m=kit terurai impor,290
+L2.E2.SALDO_BAHAN,m=kit terurai impor,38280000000
+L2.E2.CAD_USANG_BAHAN,m=kit terurai impor,191400000
+L2.E2.STOK_UNIT,m=suku cadang beli jadi,4000
+L2.E2.SALDO_BAHAN,m=suku cadang beli jadi,1380000000
+L2.E2.CAD_USANG_BAHAN,m=suku cadang beli jadi,27600000
+L2.E2.STOK_UNIT,m=cat dan bahan habis,2000
+L2.E2.SALDO_BAHAN,m=cat dan bahan habis,316000000
+L2.E2.SALDO_WIP,p=unit rakitan,2600000000
+L2.E2.STOK_JADI_UNIT,p=unit rakitan,100
+L2.E2.SALDO_JADI,p=unit rakitan,15800000000
+L2.E2.CAD_USANG_JADI,p=unit rakitan,79000000
+L2.E2.STOK_JADI_UNIT,p=suku cadang purna jual,17000
+L2.E2.SALDO_JADI,p=suku cadang purna jual,5984000000
+L2.E2.CAD_USANG_JADI,p=suku cadang purna jual,179520000
+L2.E2.SALDO_GARANSI,p=unit rakitan,4500000000
+L2.E2.SALDO_GARANSI,p=suku cadang purna jual,20000000
+L2.E2.LIAB_DISKON,p=unit rakitan,3300000000
+L2.E2.LIAB_RETUR,p=unit rakitan,110000000
+L2.E2.PIUTANG_BRUTO,p=unit rakitan,3410000000
+L2.E2.ASET_HAK,p=unit rakitan,100000000
+L2.E2.LIAB_DISKON,p=suku cadang purna jual,250000000
+L2.E2.LIAB_RETUR,p=suku cadang purna jual,75000000
+L2.E2.PIUTANG_BRUTO,p=suku cadang purna jual,325000000
+L2.E2.ASET_HAK,p=suku cadang purna jual,45000000
+L2.E2.UTANG_PPNBM,p=unit rakitan,7600000000
+L2.E2.PIUTANG_PPNBM,p=unit rakitan,7800000000
+L1.11.HARGA,"a=lini press, las, dan cat",60000000000
+L1.11.AKUM,"a=lini press, las, dan cat",30000000000
+L1.11.ADP,"a=lini press, las, dan cat",0
+L1.11.HARGA,a=lini rakit dan fasilitas uji,35000000000
+L1.11.AKUM,a=lini rakit dan fasilitas uji,14000000000
+L1.11.ADP,a=lini rakit dan fasilitas uji,0
+L1.11.HARGA,a=perkakas dan cetakan model berjalan,20000000000
+L1.11.AKUM,a=perkakas dan cetakan model berjalan,12000000000
+L1.11.ADP,a=perkakas dan cetakan model berjalan,0
+L1.11.HARGA,a=perkakas dan cetakan model baru,0
+L1.11.AKUM,a=perkakas dan cetakan model baru,0
+L1.11.ADP,a=perkakas dan cetakan model baru,0
+L1.11.HARGA,a=kendaraan operasional,2000000000
+L1.11.AKUM,a=kendaraan operasional,800000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,1000000000
+L1.11.AKUM,a=peralatan kantor,500000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,30000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=gudang suku cadang,0
+L1.12.LIAB_SEWA,l=gudang suku cadang,0
+L1.12.PREPAID_SALDO,,400000000
+L1.12.AKRUAL,,350000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,60000000000
+L1.14.UTANG_LAIN,,3500000000
+L1.9.UTANG_GAJI,k=LANGSUNG,73500000
+L1.9.UTANG_BPJS,k=LANGSUNG,45600000
+L1.9.UTANG_THR,k=LANGSUNG,342000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,38100000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,23600000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,177000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,50400000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,31200000
+L1.9.UTANG_THR,k=STAF_PABRIK,234400000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,48400000
+L1.9.UTANG_BPJS,k=JUAL,30000000
+L1.9.UTANG_THR,k=JUAL,225000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,70200000
+L1.9.UTANG_BPJS,k=UMUM,43500000
+L1.9.UTANG_THR,k=UMUM,326200000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,2500000000
+L1.13.SALDO_PPN,,1800000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,80000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,41991395000

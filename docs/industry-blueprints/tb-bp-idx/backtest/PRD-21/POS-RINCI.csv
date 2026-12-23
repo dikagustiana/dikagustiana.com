@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E2.INPUT_STASIUN,"p,s",unit,Unit masuk stasiun
+L2.E2.OUTPUT_STASIUN,"p,s",unit,Unit keluar stasiun
+L2.E2.INPUT_UNIT,p,unit,Input produksi setara unit
+L2.E2.VOL_PROD,p,unit,Produksi barang bagus
+L2.E2.STOK_JADI_UNIT,p,unit,Stok barang jadi akhir
+L3.PRD21.HENTI_TOTAL,s,%,Waktu henti dan setup
+L2.E2.JAM_TERSEDIA,s,jam,Jam mesin tersedia
+L2.E2.JAM_MESIN,s,jam,Jam mesin dibutuhkan
+L2.E2.JAM_MESIN_P,p,jam,Jam mesin per produk
+L2.E2.JAM_ORANG_P,p,jam,Jam orang per produk
+L2.E2.UTIL_PENENTU,-,%,Utilisasi stasiun penentu
+L2.E2.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E2.SHIFT_AKTIF,s,shift,Shift tambahan yang dibuka
+L2.E2.BIAYA_SHIFT,s,Rp,Biaya shift tambahan
+L2.E2.SHIFT_PRODUK,p,Rp,Biaya shift tambahan per produk
+L2.E2.PDPT_KOTOR,"p,c",Rp,Pendapatan kotor
+L2.E2.KLAIM,"p,c",Rp,Klaim pelanggan
+L2.E2.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E2.PDPT_GRADE2,p,Rp,Penjualan produk KW
+L2.E2.HARGA_BAHAN,m,Rp/satuan,Harga bahan setelah kurs dan skenario
+L2.E2.PAKAI,"p,m",satuan,Pemakaian rencana
+L2.E2.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E2.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E2.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E2.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E2.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E2.UPAH_VAR_PRODUK,p,Rp,Upah variabel per produk
+L2.E2.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E2.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E2.POOL_LISTRIK_GERAK,-,Rp,"Listrik pabrik, bagian mengikuti kegiatan"
+L2.E2.POOL_PEML_MESIN_GERAK,-,Rp,"Pemeliharaan mesin, bagian mengikuti kegiatan"
+L2.E2.POOL_NILAI,g,Rp,Nilai pool
+L2.E2.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E2.OVH_GERAK,p,Rp,Overhead mengikuti kegiatan per objek biaya
+L2.E2.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E2.BIAYA_PROD,p,Rp,Biaya produksi
+L2.E2.SALDO_WIP,p,Rp,Saldo barang dalam proses
+L2.E2.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E2.HPP,p,Rp,Beban pokok penjualan per produk
+L2.E2.SALDO_JADI,p,Rp,Saldo barang jadi

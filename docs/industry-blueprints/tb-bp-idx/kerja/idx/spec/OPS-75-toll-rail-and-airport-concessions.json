@@ -1,0 +1,1042 @@
+{
+  "slug": "ops75",
+  "file_code": "OPS-75-toll-rail-and-airport-concessions",
+  "title": "Konsesi tol, rel, dan bandara (Toll road, rail track and airport concessions)",
+  "summary": {
+    "ringkasan": "Pemegang konsesi jalan tol, jalur rel, atau bandar udara: dari perjanjian konsesi dan penetapan tarif, pembangunan aset konsesi, pengumpulan tarif dan layanan aeronautika, pendapatan komersial, operasi dan pemeliharaan, kewajiban kepada pemberi konsesi dan kompensasi, sampai penyelesaian pendapatan dengan kas. Kapasitas adalah lajur-km atau kapasitas terminal dan landasan × waktu; pendapatan = lalu lintas × tarif rata-rata ditambah komersial.",
+    "batas": "Mulai dari perjanjian konsesi dan tarif; berhenti saat pendapatan diakui dan tersetel dengan kas. Bukan bagian siklus ini: pembelian material dan kontraktor (P2P), penagihan korporasi (R2C), pendanaan proyek (TRS), pajak (TAX), kontrak konstruksi sebagai bisnis sendiri (OPS-46). Dana talangan pengadaan tanah dipetakan ke baris talangan lapis 1, bukan ke halaman paket. Mata uang fungsional USD adalah batas templat Rupiah. Kompensasi berbasis saham tidak dimodelkan.",
+    "varian": "jalan tol (tarif per golongan dan jarak) · jalur rel dan akses kereta (tarif per kereta-km, hak akses) · bandar udara (aeronautika per pendaratan dan penumpang, non-aeronautika sewa dan komersial) · konsesi dengan jaminan pendapatan atau pembayaran ketersediaan (aset keuangan) · konsesi campuran (jaminan minimum)",
+    "sumber": "Rujukan standar: ISAK 112 (perjanjian konsesi jasa), PSAK 115 (pendapatan dari kontrak dengan pelanggan), PSAK 238 (aset takberwujud: hak konsesi), PSAK 109 (instrumen keuangan: aset keuangan konsesi dan kerugian kredit), PSAK 237 (provisi), PSAK 223 (biaya pinjaman selama pembangunan). Tidak ada angka benchmark.",
+    "cara_baca": "OP-E1 tarif; OP-E2 aset konsesi dan model akuntansi; OP-E3 dan OP-E4 pendapatan tarif dan komersial; OP-E5 pemeliharaan dan provisi; OP-E6 pemberi konsesi, pembayaran ketersediaan, dan bunga efektif; OP-E7 penyelesaian. Engine final: E5 dengan blok konsesi (pemilik pendapatan semua kanal: tarif, aeronautika, komersial, kompensasi); usul engine baru \"aset konsesi\" tidak diperlukan. Blok konsesi punya tiga mode. ASET_TAKBERWUJUD: aset hak konsesi bertambah sebesar pendapatan konstruksi nonkas (biaya + margin), IF_CAPEX_LAIN = pendapatan konstruksi, biaya konstruksi di IF_HPP satu kali dan tidak lewat IF_BELI; amortisasi berbasis sisa lalu lintas atas sisa masa. ASET_KEUANGAN: piutang konsesi di IF_ASET_OPS_LAIN dengan mutasi awal + pendapatan konstruksi + bunga efektif − penerimaan, tidak ikut IF_DASAR_PIUTANG. CAMPURAN: bagian dijamin sebagai aset keuangan, sisanya hak konsesi. Liabilitas konsesi (pembayaran tetap kepada pemberi konsesi pada nilai kini) bertambah dengan akresi; CEK saldo hak konsesi dan piutang konsesi nol di akhir masa. Engine mengelola utangnya sendiri: IF_BELI nol, PPN masukan lewat DASAR_PPN_MASUKAN, bunga masa konstruksi lewat BUNGA_DIKAPITALISASI. Batas tertulis laba kotor (akar ue_tree): HPP memuat gaji, energi, dan operasi, pemeliharaan rutin, pemeliharaan periodik (provisi dan akresi), amortisasi hak konsesi, biaya layanan pembayaran, serta bagi hasil dan hak konsesi; pendapatan dan beban konstruksi nonkas dikeluarkan dari yield dan biaya per unit (memo, margin konstruksi terpisah); di luar laba kotor: beban keuangan dan akresi liabilitas konsesi. Usul penambahan lapis 1: hak konsesi (takberwujud), aset keuangan konsesi, provisi pemeliharaan besar, liabilitas konsesi, piutang kompensasi pemberi konsesi, pendapatan diterima di muka tiket dan langganan."
+  },
+  "connections": [
+    "P2P material pemeliharaan, kontraktor, energi -> OP-E2, OP-E5",
+    "FA aset operasional di luar konsesi -> UE",
+    "R2C penagihan sewa komersial dan klaim kompensasi -> OP-E4, OP-E6",
+    "TRS pendanaan proyek dan bunga dikapitalisasi -> OP-E2",
+    "TAX pajak dan hak konsesi -> OP-E6"
+  ],
+  "pages": [
+    {
+      "pid": "OP-E1",
+      "name": "Perjanjian konsesi, tarif, dan penyesuaian tarif",
+      "varian": "semua varian",
+      "tujuan": "Menetapkan hak, kewajiban, dan tarif dalam perjanjian konsesi dan jadwal penyesuaian tarif",
+      "pemicu": "Penandatanganan perjanjian konsesi; jadwal penyesuaian tarif",
+      "frek": "Per konsesi; berkala sesuai perjanjian",
+      "ue_ringkas": "Tarif dan masa konsesi menetapkan batas atas pendapatan per unit lalu lintas; keterlambatan penyesuaian tarif langsung menekan yield.",
+      "start": "Perjanjian konsesi ditandatangani",
+      "end": "Tarif aktif dan kalender penyesuaian",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer konsesi",
+          "text": "Memetakan perjanjian: masa konsesi, ruas atau terminal, tarif awal, rumus penyesuaian, bagi hasil dengan pemberi konsesi, dan kewajiban pemeliharaan.",
+          "doc": "Perjanjian konsesi, matriks kewajiban",
+          "data": "masa konsesi (tahun), rumus tarif, kewajiban",
+          "ue": "sisa masa konsesi = tanggal akhir − tanggal saat ini",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Staf regulasi",
+          "text": "Menyiapkan usulan penyesuaian tarif berdasarkan inflasi dan syarat pelayanan minimal; mengajukan ke regulator.",
+          "doc": "Usulan penyesuaian tarif",
+          "data": "inflasi, tarif lama, tarif usul",
+          "ue": "kenaikan tarif = tarif usul ÷ tarif lama − 1",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Tarif baru disetujui regulator dan berlaku pada tanggal jadwal?",
+          "yes": 5,
+          "no": 4,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Staf regulasi",
+          "text": "Mencatat penundaan dan menghitung selisih pendapatan akibat tarif lama; klaim kompensasi bila perjanjian mengatur.",
+          "doc": "Catatan penundaan tarif",
+          "data": "hari tertunda, selisih tarif",
+          "ue": "pendapatan tertahan = selisih tarif × lalu lintas",
+          "fsli": "Piutang kompensasi pemberi konsesi",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer konsesi",
+          "text": "Memuat tarif aktif per golongan kendaraan atau jenis pelayanan ke sistem pungutan; golongan dan tarif dikunci menurut tanggal berlaku.",
+          "doc": "Tabel tarif aktif",
+          "data": "tarif per golongan, tanggal berlaku",
+          "ue": "tarif rata-rata tertimbang = Σ tarif × proporsi golongan",
+          "sistem": "Sistem pengumpulan pendapatan",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer keuangan",
+          "text": "Menyusun model pendapatan konsesi sepanjang sisa masa untuk amortisasi dan pengujian penurunan nilai.",
+          "doc": "Model pendapatan konsesi",
+          "data": "proyeksi lalu lintas, tarif",
+          "ue": "pendapatan tahunan proyeksi = lalu lintas × tarif rata-rata",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E2",
+      "name": "Pembangunan dan aset konsesi",
+      "varian": "semua varian",
+      "tujuan": "Membangun atau meningkatkan infrastruktur konsesi dan menetapkan model akuntansi aset (keuangan atau tak berwujud)",
+      "pemicu": "Persetujuan proyek dan kontrak pembangunan",
+      "frek": "Per proyek; bulanan",
+      "ue_ringkas": "Besarnya aset konsesi menentukan beban amortisasi per kendaraan atau penumpang; model akuntansi menentukan apakah pendapatan berupa bunga atau jasa.",
+      "start": "Kontrak konstruksi ditandatangani",
+      "end": "Aset konsesi siap operasi",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Direktur proyek",
+          "text": "Menetapkan lingkup, anggaran, dan jadwal konstruksi serta pendanaan.",
+          "doc": "Anggaran proyek",
+          "data": "anggaran (Rp), jadwal",
+          "ue": "biaya konstruksi per lajur-km atau per m² terminal",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan proyek",
+          "text": "Mencatat biaya konstruksi menurut sertifikat kemajuan kontraktor dan biaya pinjaman dikapitalisasi selama pembangunan (PSAK 223), tidak melebihi bunga pinjaman periode; biaya internal dan bunga tidak menjadi dasar PPN masukan.",
+          "doc": "Sertifikat kemajuan, jurnal biaya",
+          "data": "nilai sertifikat (Rp), bunga dikapitalisasi",
+          "ue": "biaya per ukuran = sertifikat ÷ kemajuan fisik",
+          "sistem": "ERP proyek",
+          "fsli": "Aset konsesi dalam pengerjaan",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan konsesi",
+          "text": "Menetapkan mode (ISAK 112): hak menagih pengguna (aset takberwujud), jaminan pembayaran dari pemberi konsesi (aset keuangan), atau campuran (jaminan minimum). Mengakui pendapatan konstruksi nonkas sebesar biaya + margin dan beban konstruksi satu kali di beban pokok; aset hak konsesi atau piutang konsesi bertambah sebesar pendapatan konstruksi, bukan sebesar kas.",
+          "doc": "Memo klasifikasi konsesi",
+          "data": "nilai wajar jasa konstruksi (Rp), bagian dijamin (%), masa konsesi",
+          "ue": "pendapatan konstruksi = biaya + margin konstruksi",
+          "sistem": "ERP aset",
+          "fsli": "Pendapatan konstruksi; Beban konstruksi; Aset keuangan konsesi; Hak konsesi",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Realisasi biaya melebihi anggaran persetujuan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Direktur proyek",
+          "text": "Mengajukan revisi anggaran dan sumber dana; menjelaskan penyebab (pembebasan lahan, harga material).",
+          "doc": "Permohonan revisi anggaran",
+          "data": "selisih (Rp), sebab",
+          "ue": "porsi biaya di atas anggaran [%]",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan konsesi",
+          "text": "Pada saat siap operasi, memindahkan aset dalam pengerjaan ke hak konsesi (PSAK 238) atau aset keuangan dan menetapkan dasar amortisasi berbasis sisa lalu lintas atas sisa masa konsesi; saldo hak konsesi harus nol di akhir masa.",
+          "doc": "Berita acara siap operasi",
+          "data": "nilai aset (Rp), dasar amortisasi (lalu lintas atau tahun)",
+          "ue": "amortisasi per unit = saldo hak ÷ sisa lalu lintas diproyeksikan",
+          "sistem": "ERP aset",
+          "fsli": "Hak pengusahaan jalan tol dan bandara; Aset konsesi dalam pengerjaan berkurang",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E3",
+      "name": "Lalu lintas, pengumpulan tarif, dan layanan aeronautika",
+      "varian": "semua varian",
+      "tujuan": "Mencatat lalu lintas dan memungut tarif: kendaraan di gerbang tol, kereta di jalur, pesawat dan penumpang di bandara",
+      "pemicu": "Kendaraan, kereta, atau pesawat memakai fasilitas",
+      "frek": "Real time; harian",
+      "ue_ringkas": "Lalu lintas harian rata-rata dan tarif rata-rata per golongan adalah pembentuk pendapatan; transaksi tak terbayar menjadi kebocoran.",
+      "start": "Pengguna memasuki fasilitas",
+      "end": "Pendapatan dan lalu lintas harian terekam",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Operator gerbang atau operasi terminal",
+          "text": "Menangkap transaksi masuk dan keluar: golongan, waktu, titik, dan alat bayar (uang elektronik atau tunai).",
+          "doc": "Log transaksi gerbang, log pergerakan pesawat",
+          "data": "transaksi per golongan, pesawat per tipe, penumpang",
+          "ue": "lalu lintas harian rata-rata (LHR) = Σ transaksi ÷ hari",
+          "sistem": "Sistem tol, sistem manajemen bandara",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Petugas pendapatan",
+          "text": "Menghitung pendapatan transaksi: tarif per golongan atau per jarak; di bandara: tarif pendaratan, parkir pesawat, dan pelayanan jasa penumpang pesawat udara.",
+          "doc": "Rekap pendapatan harian",
+          "data": "transaksi × tarif, pendaratan × tarif",
+          "ue": "pendapatan per transaksi = pendapatan ÷ transaksi",
+          "sistem": "Sistem pendapatan",
+          "fsli": "Pendapatan usaha – tarif tol; Pendapatan usaha – aeronautika",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Petugas settlement",
+          "text": "Mencocokkan transaksi uang elektronik dengan data penerbit; saldo penerbit dan perbedaan waktu dicatat.",
+          "doc": "Laporan settlement penerbit uang elektronik",
+          "data": "nilai transaksi, biaya layanan penerbit",
+          "ue": "biaya penerbit per transaksi [%]",
+          "sistem": "Sistem settlement",
+          "fsli": "Piutang dari penerbit uang elektronik; Beban pokok pendapatan – biaya layanan pembayaran",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Selisih transaksi di gerbang terhadap data settlement melebihi batas kebijakan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Supervisor pendapatan",
+          "text": "Menyelidiki transaksi tanpa bayar, kartu gagal, dan pelanggaran; menetapkan penagihan ulang atau penghapusan.",
+          "doc": "Laporan kebocoran pendapatan",
+          "data": "jumlah transaksi tak terbayar",
+          "ue": "tingkat kebocoran = transaksi tak terbayar ÷ total [%]",
+          "fsli": "Beban penurunan nilai piutang transaksi",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer pendapatan",
+          "text": "Melaporkan LHR, pendapatan harian per ruas atau fasilitas, dan utilisasi kapasitas.",
+          "doc": "Laporan pendapatan harian",
+          "data": "LHR, pendapatan, kapasitas",
+          "ue": "utilisasi = LHR ÷ kapasitas desain [%]",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E4",
+      "name": "Pendapatan komersial dan non-tarif",
+      "varian": "semua varian",
+      "tujuan": "Menyewakan ruang, iklan, parkir, area istirahat, fiber, dan layanan komersial di kawasan konsesi",
+      "pemicu": "Permintaan penyewa; kontrak sewa",
+      "frek": "Per kontrak; bulanan",
+      "ue_ringkas": "Pendapatan non-tarif menambah yield per pengguna dan tidak bergantung pada tarif yang ditetapkan regulator.",
+      "start": "Kontrak komersial ditandatangani",
+      "end": "Tagihan sewa dan layanan terbit",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer komersial",
+          "text": "Menyusun rencana komersial: area sewa, jenis penyewa, dan tarif acuan per m² atau per unit.",
+          "doc": "Rencana komersial",
+          "data": "luas sewa (m²), tarif acuan",
+          "ue": "okupansi = m² tersewa ÷ m² tersedia [%]",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Staf leasing",
+          "text": "Menandatangani kontrak sewa dan layanan: masa, tarif dasar, bagi hasil omzet, dan jaminan.",
+          "doc": "Kontrak sewa",
+          "data": "m², tarif, persen omzet",
+          "ue": "sewa rata-rata per m²",
+          "sistem": "Sistem manajemen properti",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Staf penagihan",
+          "text": "Menerbitkan tagihan bulanan; sewa dibayar di muka dicatat sebagai pendapatan ditangguhkan dan diakui garis lurus.",
+          "doc": "Faktur sewa",
+          "data": "tagihan (Rp), masa",
+          "ue": "pendapatan komersial = m² × tarif + bagi hasil",
+          "sistem": "ERP penagihan",
+          "fsli": "Pendapatan usaha – komersial dan non-aeronautika; Pendapatan ditangguhkan",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Penyewa menunggak melebihi batas kebijakan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer komersial",
+          "text": "Menagih, memberi masa tenggang, atau menghentikan layanan; mengevaluasi penurunan nilai piutang.",
+          "doc": "Daftar tunggakan",
+          "data": "tunggakan (Rp), umur",
+          "ue": "porsi piutang komersial menunggak [%]",
+          "fsli": "Beban penurunan nilai piutang",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer komersial",
+          "text": "Melaporkan pendapatan komersial per penumpang atau per kendaraan untuk menilai nilai tambah pelanggan.",
+          "doc": "Laporan kinerja komersial",
+          "data": "pendapatan komersial, lalu lintas",
+          "ue": "pendapatan komersial per penumpang atau per kendaraan",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E5",
+      "name": "Operasi, pemeliharaan, dan kewajiban pengembalian kondisi",
+      "varian": "semua varian",
+      "tujuan": "Menjalankan operasi dan memelihara fasilitas agar memenuhi standar pelayanan minimal dan kewajiban pengembalian",
+      "pemicu": "Jadwal pemeliharaan; hasil inspeksi",
+      "frek": "Harian; per siklus pemeliharaan besar",
+      "ue_ringkas": "Biaya pemeliharaan rutin per lajur-km tetap; pemeliharaan besar periodik menjadi provisi sepanjang siklus.",
+      "start": "Jadwal pemeliharaan disahkan",
+      "end": "Pemeliharaan dan provisi tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer operasi",
+          "text": "Menyusun program pemeliharaan rutin dan periodik per aset (perkerasan, jembatan, jalur rel, landasan pacu, terminal).",
+          "doc": "Program pemeliharaan",
+          "data": "lajur-km, jadwal siklus",
+          "ue": "biaya rutin per lajur-km",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Pengawas lapangan",
+          "text": "Mencatat pekerjaan, material, dan jam kerja; hasil inspeksi kondisi (indeks kondisi, kekesatan).",
+          "doc": "Perintah kerja, laporan inspeksi",
+          "data": "jam kerja, material, indeks kondisi",
+          "ue": "indeks kondisi aset vs standar",
+          "sistem": "Sistem pemeliharaan",
+          "fsli": "Beban pokok pendapatan – pemeliharaan rutin",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan konsesi",
+          "text": "Menyusun provisi pemeliharaan besar (overlay, penggantian rel) sepanjang siklus atas kewajiban mengembalikan kondisi, diukur pada nilai kini (PSAK 237) dengan akresi diskonto sebagai beban keuangan.",
+          "doc": "Perhitungan provisi pemeliharaan",
+          "data": "estimasi biaya (Rp), siklus (tahun), diskonto",
+          "ue": "provisi = estimasi ÷ (1 + diskonto)^tahun; akresi = saldo awal × diskonto",
+          "sistem": "ERP aset",
+          "fsli": "Beban pokok pendapatan – pemeliharaan periodik; Provisi pemeliharaan besar; Beban keuangan – akresi provisi",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Indeks kondisi atau layanan di bawah standar pelayanan minimal?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer operasi",
+          "text": "Membuat rencana perbaikan dan menanggung denda atau pengurangan tarif bila perjanjian mengatur.",
+          "doc": "Rencana perbaikan, notifikasi regulator",
+          "data": "hari pelanggaran, denda (Rp)",
+          "ue": "denda per hari pelanggaran",
+          "fsli": "Beban denda pelayanan",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer operasi",
+          "text": "Melaporkan biaya operasi dan pemeliharaan per lajur-km atau per penumpang serta kepatuhan layanan.",
+          "doc": "Laporan operasi bulanan",
+          "data": "biaya operasi, lajur-km",
+          "ue": "biaya operasi dan pemeliharaan per unit lalu lintas",
+          "fsli": "Beban pokok pendapatan – gaji, energi, dan operasi",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E6",
+      "name": "Hubungan dengan pemberi konsesi dan kompensasi",
+      "varian": "semua varian",
+      "tujuan": "Mencatat pembayaran hak konsesi, bagi hasil, kompensasi pemerintah, dan penyerahan aset di akhir masa",
+      "pemicu": "Jatuh tempo kewajiban; klaim kompensasi",
+      "frek": "Periodik sesuai perjanjian",
+      "ue_ringkas": "Pembayaran kepada pemberi konsesi adalah biaya per unit pendapatan; kompensasi menutup kerugian tarif tetapi harus dibayar tepat waktu.",
+      "start": "Jatuh tempo kewajiban atau klaim",
+      "end": "Kewajiban dan kompensasi tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer konsesi",
+          "text": "Menghitung kewajiban periode ini: bagi hasil pendapatan, hak konsesi, dan kontribusi sesuai perjanjian.",
+          "doc": "Lembar hitung kewajiban konsesi",
+          "data": "pendapatan dasar (Rp), persen bagi hasil",
+          "ue": "bagi hasil = pendapatan dasar × persen",
+          "sistem": "Lembar hitung",
+          "fsli": "Beban hak konsesi dan bagi hasil; Utang kepada pemberi konsesi",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan konsesi",
+          "text": "Mencatat pembayaran ke pemberi konsesi dan pembayaran tetap bila ada; pembayaran tetap diakui sebagai liabilitas konsesi pada nilai kini dan bertambah dengan akresi bunga tiap periode.",
+          "doc": "Bukti bayar",
+          "data": "pembayaran (Rp), jadwal",
+          "ue": "utang konsesi = nilai kini pembayaran tetap",
+          "sistem": "ERP kas",
+          "fsli": "Liabilitas konsesi; Beban keuangan – akresi liabilitas konsesi",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Staf regulasi",
+          "text": "Mengajukan klaim kompensasi atas selisih tarif, subsidi layanan wajib, atau jaminan pendapatan minimum.",
+          "doc": "Dokumen klaim kompensasi",
+          "data": "jumlah klaim (Rp), dasar perhitungan",
+          "ue": "kompensasi ÷ pendapatan [%]",
+          "fsli": "Pendapatan usaha – kompensasi dan subsidi; Piutang kompensasi pemberi konsesi",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Kompensasi diakui dan dijadwalkan pembayarannya oleh pemberi konsesi?",
+          "yes": 6,
+          "no": 5,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer keuangan",
+          "text": "Mengevaluasi kepastian penerimaan; mengakui hanya sebagian atau menunda pengakuan.",
+          "doc": "Memo kepastian kompensasi",
+          "data": "jumlah ditunda (Rp)",
+          "ue": "porsi klaim belum diakui [%]",
+          "fsli": "Piutang kompensasi pemberi konsesi",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer konsesi",
+          "text": "Melaporkan sisa masa, rencana serah kembali aset, dan kondisi aset yang diwajibkan saat berakhir.",
+          "doc": "Laporan sisa masa konsesi",
+          "data": "sisa masa, kondisi aset",
+          "ue": "sisa masa konsesi",
+          "_t": "S"
+        },
+        {
+          "n": 7,
+          "lane": "Pencatatan",
+          "actor": "Akuntan konsesi",
+          "text": "Untuk konsesi dengan pembayaran ketersediaan atau jaminan pendapatan (aset keuangan, PSAK 109): mengakui pendapatan bunga efektif tiap periode = saldo piutang konsesi × suku bunga efektif, dan mencatat penerimaan pembayaran ketersediaan sebagai pengurang piutang konsesi (bukan pendapatan tarif); bagian di atas jaminan dicatat sebagai pendapatan tarif.",
+          "doc": "Tabel amortisasi piutang konsesi, pernyataan pembayaran ketersediaan",
+          "data": "saldo piutang konsesi (Rp), suku bunga efektif (%), pembayaran ketersediaan (Rp)",
+          "ue": "pendapatan bunga efektif = saldo awal × suku bunga efektif",
+          "sistem": "Model E5 blok konsesi",
+          "fsli": "Aset keuangan konsesi; Pendapatan keuangan – bunga efektif aset keuangan konsesi",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E7",
+      "name": "Penyelesaian pendapatan dan pengakuan",
+      "varian": "semua varian",
+      "tujuan": "Mengakui pendapatan, mencocokkan dengan kas bank, dan menyajikan pendapatan diterima di muka",
+      "pemicu": "Penutupan bulanan",
+      "frek": "Harian; bulanan",
+      "ue_ringkas": "Pendapatan akrual dan kas harus tertutup oleh penerbit uang elektronik, bank, atau pembeli layanan; saldo uang elektronik pengguna di loket adalah liabilitas.",
+      "start": "Akhir hari dan bulan",
+      "end": "Pendapatan dan kas ditutup",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Akuntan pendapatan",
+          "text": "Mengumpulkan rekap pendapatan harian per sumber (tarif, aeronautika, komersial, kompensasi).",
+          "doc": "Rekap pendapatan konsolidasi",
+          "data": "pendapatan per sumber (Rp)",
+          "ue": "pendapatan per lalu lintas = Σ pendapatan ÷ lalu lintas",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menjurnal pendapatan tarif saat jasa dipakai; pendapatan komersial garis lurus; kompensasi saat hak pasti.",
+          "doc": "Jurnal pendapatan",
+          "data": "pendapatan (Rp)",
+          "ue": "pendapatan terakui",
+          "sistem": "ERP pendapatan",
+          "fsli": "Pendapatan usaha – tarif tol; Pendapatan usaha – aeronautika; Pendapatan usaha – komersial dan non-aeronautika",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Petugas kas",
+          "text": "Mencocokkan setoran bank dan kredit penerbit dengan rekap pendapatan harian.",
+          "doc": "Rekening koran, laporan settlement",
+          "data": "setoran (Rp), kredit penerbit (Rp)",
+          "ue": "selisih pendapatan vs kas = piutang penerbit",
+          "sistem": "ERP kas",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Selisih pendapatan terhadap kas bank di luar kebijakan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menyelidiki selisih (transaksi dalam proses, kartu bermasalah) dan menyesuaikan.",
+          "doc": "Daftar selisih pencocokan",
+          "data": "selisih (Rp), sebab",
+          "ue": "porsi pendapatan belum tersetel [%]",
+          "fsli": "Piutang dari penerbit uang elektronik",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menyajikan pendapatan per sumber, piutang penerbit, serta tiket dan langganan yang belum terpakai sebagai liabilitas; saldo uang elektronik pengguna adalah milik penerbit dan bukan liabilitas operator.",
+          "doc": "Laporan pendapatan bulanan",
+          "data": "pendapatan, saldo belum terpakai",
+          "ue": "pendapatan diterima di muka = tiket dan langganan belum terpakai",
+          "fsli": "Pendapatan diterima di muka – tiket dan langganan",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    }
+  ],
+  "ue_tree": {
+    "inti": "Laba kotor per unit lalu lintas = yield per unit (tarif rata-rata tertimbang + komersial + kompensasi + bunga efektif aset keuangan) − biaya per unit dalam batas HPP (gaji, energi, operasi, pemeliharaan, amortisasi hak konsesi, bagi hasil); lalu lintas yang naik menekan amortisasi per unit. Pendapatan dan beban konstruksi nonkas adalah memo di luar yield dan biaya per unit.",
+    "nodes": [
+      {
+        "id": "m",
+        "parent": null,
+        "label": "Laba kotor per unit lalu lintas",
+        "formula": "yield per unit − biaya per unit dalam batas HPP",
+        "unit": "Rp/unit",
+        "lever": "hasil",
+        "steps": "OP-E7.2",
+        "fsli": "Laba kotor",
+        "_t": "N",
+        "i": "m"
+      },
+      {
+        "id": "y",
+        "parent": "m",
+        "label": "Yield per unit lalu lintas",
+        "formula": "pendapatan tarif ÷ lalu lintas + komersial per unit",
+        "unit": "Rp/unit",
+        "lever": "harga",
+        "steps": "OP-E7.2",
+        "fsli": "Pendapatan usaha",
+        "_t": "N",
+        "i": "y"
+      },
+      {
+        "id": "tf",
+        "parent": "y",
+        "label": "Tarif rata-rata tertimbang",
+        "formula": "Σ tarif × proporsi golongan",
+        "unit": "Rp/unit",
+        "lever": "harga",
+        "steps": "OP-E1.5",
+        "_t": "N",
+        "i": "tf"
+      },
+      {
+        "id": "ad",
+        "parent": "tf",
+        "label": "Penyesuaian tarif",
+        "formula": "tarif usul ÷ tarif lama − 1",
+        "unit": "%",
+        "lever": "harga",
+        "steps": "OP-E1.2, OP-E1.4",
+        "_t": "N",
+        "i": "ad"
+      },
+      {
+        "id": "mix",
+        "parent": "tf",
+        "label": "Komposisi golongan kendaraan atau jenis pelayanan",
+        "formula": "proporsi per golongan",
+        "unit": "%",
+        "lever": "harga",
+        "steps": "OP-E3.1",
+        "_t": "N",
+        "i": "mix"
+      },
+      {
+        "id": "cm",
+        "parent": "y",
+        "label": "Pendapatan komersial per unit",
+        "formula": "pendapatan komersial ÷ lalu lintas",
+        "unit": "Rp/unit",
+        "lever": "volume",
+        "steps": "OP-E4.3, OP-E4.6",
+        "_t": "N",
+        "i": "cm"
+      },
+      {
+        "id": "oc",
+        "parent": "cm",
+        "label": "Okupansi area komersial",
+        "formula": "m² tersewa ÷ m² tersedia",
+        "unit": "%",
+        "lever": "kapasitas",
+        "steps": "OP-E4.1",
+        "_t": "N",
+        "i": "oc"
+      },
+      {
+        "id": "vol",
+        "parent": "m",
+        "label": "Lalu lintas",
+        "formula": "Σ transaksi (kendaraan, penumpang, kereta-km)",
+        "unit": "unit",
+        "lever": "volume",
+        "steps": "OP-E3.1",
+        "_t": "N",
+        "i": "vol"
+      },
+      {
+        "id": "cap",
+        "parent": "vol",
+        "label": "Utilisasi kapasitas",
+        "formula": "lalu lintas ÷ kapasitas desain",
+        "unit": "%",
+        "lever": "kapasitas",
+        "steps": "OP-E3.6",
+        "_t": "N",
+        "i": "cap"
+      },
+      {
+        "id": "lk",
+        "parent": "vol",
+        "label": "Kebocoran pendapatan",
+        "formula": "transaksi tak terbayar ÷ total",
+        "unit": "%",
+        "lever": "volume",
+        "steps": "OP-E3.5",
+        "_t": "N",
+        "i": "lk"
+      },
+      {
+        "id": "c",
+        "parent": "m",
+        "label": "Biaya per unit lalu lintas (dalam batas HPP)",
+        "formula": "gaji, energi, operasi + pemeliharaan + amortisasi hak konsesi + bagi hasil + biaya layanan pembayaran",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E5.6",
+        "fsli": "Beban pokok pendapatan",
+        "_t": "N",
+        "i": "c"
+      },
+      {
+        "id": "am",
+        "parent": "c",
+        "label": "Amortisasi hak konsesi per unit",
+        "formula": "saldo hak ÷ sisa lalu lintas diproyeksikan",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E2.6",
+        "fsli": "Beban amortisasi hak konsesi",
+        "_t": "N",
+        "i": "am"
+      },
+      {
+        "id": "mr",
+        "parent": "c",
+        "label": "Pemeliharaan rutin per lajur-km",
+        "formula": "biaya rutin ÷ lajur-km",
+        "unit": "Rp/lajur-km",
+        "lever": "biaya",
+        "steps": "OP-E5.2",
+        "_t": "N",
+        "i": "mr"
+      },
+      {
+        "id": "mp",
+        "parent": "c",
+        "label": "Provisi pemeliharaan besar per tahun",
+        "formula": "estimasi ÷ siklus",
+        "unit": "Rp/tahun",
+        "lever": "biaya",
+        "steps": "OP-E5.3",
+        "_t": "N",
+        "i": "mp"
+      },
+      {
+        "id": "sh",
+        "parent": "c",
+        "label": "Bagi hasil dan hak konsesi per unit pendapatan",
+        "formula": "persen × pendapatan dasar",
+        "unit": "%",
+        "lever": "biaya",
+        "steps": "OP-E6.1",
+        "_t": "N",
+        "i": "sh"
+      },
+      {
+        "id": "cp",
+        "parent": "y",
+        "label": "Kompensasi dan subsidi per unit",
+        "formula": "kompensasi ÷ lalu lintas",
+        "unit": "Rp/unit",
+        "lever": "harga",
+        "steps": "OP-E6.3",
+        "_t": "N",
+        "i": "cp"
+      },
+      {
+        "id": "cs",
+        "parent": "m",
+        "label": "Memo: pendapatan dan beban konstruksi nonkas (di luar yield dan biaya per unit)",
+        "formula": "biaya konstruksi + margin konstruksi",
+        "unit": "Rp",
+        "lever": "memo",
+        "steps": "OP-E2.3",
+        "fsli": "Pendapatan konstruksi",
+        "_t": "N",
+        "i": "cs"
+      },
+      {
+        "id": "bi",
+        "parent": "y",
+        "label": "Pendapatan bunga efektif per unit (mode aset keuangan)",
+        "formula": "saldo piutang konsesi × suku bunga efektif ÷ lalu lintas",
+        "unit": "Rp/unit",
+        "lever": "harga",
+        "steps": "OP-E6.7",
+        "fsli": "Pendapatan keuangan – bunga efektif aset keuangan konsesi",
+        "_t": "N",
+        "i": "bi"
+      },
+      {
+        "id": "go",
+        "parent": "c",
+        "label": "Gaji, energi, dan operasi per unit",
+        "formula": "biaya operasi ÷ lalu lintas",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E5.6",
+        "fsli": "Beban pokok pendapatan – gaji, energi, dan operasi",
+        "_t": "N",
+        "i": "go"
+      },
+      {
+        "id": "ak",
+        "parent": "m",
+        "label": "Memo: akresi liabilitas konsesi dan provisi (di luar laba kotor)",
+        "formula": "saldo awal × tingkat diskonto",
+        "unit": "Rp",
+        "lever": "memo",
+        "steps": "OP-E5.3; OP-E6.2",
+        "_t": "N",
+        "i": "ak"
+      }
+    ]
+  },
+  "fsli_map": {
+    "rows": [
+      {
+        "fsli": "Aset konsesi dalam pengerjaan",
+        "lk": "BS",
+        "steps": "OP-E2.2",
+        "driver": "sertifikat kemajuan + bunga dikapitalisasi",
+        "var": "biaya per ukuran"
+      },
+      {
+        "fsli": "Pendapatan konstruksi (non-kas)",
+        "lk": "P&L",
+        "steps": "OP-E2.3",
+        "driver": "biaya konstruksi + margin konstruksi",
+        "var": "margin konstruksi"
+      },
+      {
+        "fsli": "Beban konstruksi",
+        "lk": "P&L",
+        "steps": "OP-E2.3",
+        "driver": "biaya konstruksi menurut sertifikat kemajuan, dibebankan satu kali",
+        "var": "biaya per ukuran"
+      },
+      {
+        "fsli": "Hak pengusahaan jalan tol, rel, dan bandara",
+        "lk": "BS",
+        "steps": "OP-E2.3, OP-E2.6",
+        "driver": "pendapatan konstruksi bagian takberwujud − akumulasi amortisasi; nol di akhir masa",
+        "var": "nilai hak"
+      },
+      {
+        "fsli": "Aset keuangan konsesi",
+        "lk": "BS",
+        "steps": "OP-E2.3, OP-E6.7",
+        "driver": "pendapatan konstruksi + bunga efektif − penerimaan pembayaran ketersediaan",
+        "var": "nilai wajar"
+      },
+      {
+        "fsli": "Beban amortisasi hak konsesi",
+        "lk": "P&L",
+        "steps": "OP-E2.6",
+        "driver": "nilai hak ÷ lalu lintas diproyeksikan × lalu lintas aktual",
+        "var": "amortisasi per unit"
+      },
+      {
+        "fsli": "Pendapatan usaha – tarif tol",
+        "lk": "P&L",
+        "steps": "OP-E3.2, OP-E7.2",
+        "driver": "transaksi × tarif golongan",
+        "var": "tarif rata-rata"
+      },
+      {
+        "fsli": "Pendapatan usaha – aeronautika",
+        "lk": "P&L",
+        "steps": "OP-E3.2, OP-E7.2",
+        "driver": "pendaratan × tarif; penumpang × tarif",
+        "var": "tarif rata-rata"
+      },
+      {
+        "fsli": "Pendapatan usaha – komersial dan non-aeronautika",
+        "lk": "P&L",
+        "steps": "OP-E4.3, OP-E7.2",
+        "driver": "m² × tarif + bagi hasil omzet",
+        "var": "pendapatan komersial per unit"
+      },
+      {
+        "fsli": "Pendapatan usaha – kompensasi dan subsidi",
+        "lk": "P&L",
+        "steps": "OP-E6.3",
+        "driver": "klaim kompensasi diakui",
+        "var": "kompensasi ÷ pendapatan"
+      },
+      {
+        "fsli": "Piutang kompensasi pemberi konsesi",
+        "lk": "BS",
+        "steps": "OP-E1.4, OP-E6.3, OP-E6.5",
+        "driver": "klaim diakui belum dibayar",
+        "var": "—"
+      },
+      {
+        "fsli": "Piutang dari penerbit uang elektronik",
+        "lk": "BS",
+        "steps": "OP-E3.3, OP-E7.5",
+        "driver": "transaksi belum disetel",
+        "var": "biaya penerbit"
+      },
+      {
+        "fsli": "Beban penurunan nilai piutang transaksi dan komersial",
+        "lk": "P&L",
+        "steps": "OP-E3.5, OP-E4.5",
+        "driver": "tunggakan dan transaksi tak terbayar",
+        "var": "kebocoran"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – pemeliharaan rutin",
+        "lk": "P&L",
+        "steps": "OP-E5.2",
+        "driver": "perintah kerja × biaya",
+        "var": "pemeliharaan rutin per lajur-km"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – pemeliharaan periodik",
+        "lk": "P&L",
+        "steps": "OP-E5.3",
+        "driver": "estimasi ÷ siklus",
+        "var": "provisi per tahun"
+      },
+      {
+        "fsli": "Beban denda pelayanan",
+        "lk": "P&L",
+        "steps": "OP-E5.5",
+        "driver": "hari pelanggaran × denda",
+        "var": "—"
+      },
+      {
+        "fsli": "Beban hak konsesi dan bagi hasil",
+        "lk": "P&L",
+        "steps": "OP-E6.1",
+        "driver": "pendapatan dasar × persen",
+        "var": "persen bagi hasil"
+      },
+      {
+        "fsli": "Utang kepada pemberi konsesi dan liabilitas konsesi",
+        "lk": "BS",
+        "steps": "OP-E6.1, OP-E6.2",
+        "driver": "kewajiban terutang dan nilai kini pembayaran tetap",
+        "var": "jadwal bayar"
+      },
+      {
+        "fsli": "Pendapatan diterima di muka – sewa, tiket, dan langganan",
+        "lk": "BS",
+        "steps": "OP-E4.3, OP-E7.6",
+        "driver": "sewa dibayar di muka dan tiket serta langganan belum terpakai",
+        "var": "saldo"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – gaji, energi, dan operasi",
+        "lk": "P&L",
+        "steps": "OP-E5.6",
+        "driver": "jam kerja dan tagihan operasi",
+        "var": "biaya operasi per unit"
+      },
+      {
+        "fsli": "Pendapatan keuangan – bunga efektif aset keuangan konsesi",
+        "lk": "P&L",
+        "steps": "OP-E6.7",
+        "driver": "saldo piutang konsesi × suku bunga efektif",
+        "var": "suku bunga efektif"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – biaya layanan pembayaran",
+        "lk": "P&L",
+        "steps": "OP-E3.3",
+        "driver": "nilai transaksi uang elektronik × persen biaya penerbit",
+        "var": "biaya penerbit per transaksi"
+      },
+      {
+        "fsli": "Provisi pemeliharaan besar",
+        "lk": "BS",
+        "steps": "OP-E5.3",
+        "driver": "estimasi pemeliharaan besar didiskontokan, diakumulasi sepanjang siklus",
+        "var": "estimasi dan diskonto"
+      },
+      {
+        "fsli": "Beban keuangan – akresi provisi",
+        "lk": "P&L",
+        "steps": "OP-E5.3",
+        "driver": "saldo provisi awal × tingkat diskonto",
+        "var": "tingkat diskonto"
+      },
+      {
+        "fsli": "Beban keuangan – akresi liabilitas konsesi",
+        "lk": "P&L",
+        "steps": "OP-E6.2",
+        "driver": "saldo liabilitas konsesi awal × tingkat diskonto",
+        "var": "tingkat diskonto"
+      }
+    ],
+    "tie": [
+      {
+        "cek": "Pendapatan tarif model lawan rekap gerbang dan buku besar",
+        "model": "Transaksi per golongan × tarif aktif (OP-E3.1, OP-E3.2)",
+        "lapor": "Saldo akun pendapatan tarif di buku besar dan rekap transaksi gerbang",
+        "selisih": "Dijelaskan oleh transaksi tak terbayar yang tercatat",
+        "status": "Rekonsiliasi model lawan GL"
+      },
+      {
+        "cek": "Pendapatan harian lawan kredit bank dan settlement penerbit",
+        "model": "Rekap pendapatan harian (OP-E7.1)",
+        "lapor": "Rekening koran bank dan laporan settlement penerbit uang elektronik",
+        "selisih": "Dijelaskan oleh transaksi dalam proses; sisa lebih dari satu siklus settlement ditelusuri",
+        "status": "Pembanding eksternal: rekening koran dan penerbit"
+      },
+      {
+        "cek": "Lalu lintas model lawan pencacah independen",
+        "model": "Transaksi gerbang atau pergerakan model (OP-E3.1)",
+        "lapor": "Hasil pencacah lalu lintas independen dan survei lalu lintas atau data operator pesawat dan kereta",
+        "selisih": "Dijelaskan oleh kegagalan sensor yang tercatat",
+        "status": "Pembanding terukur: pencacah independen"
+      },
+      {
+        "cek": "Amortisasi hak konsesi model lawan lalu lintas aktual dan buku besar",
+        "model": "Saldo hak ÷ sisa lalu lintas diproyeksikan × lalu lintas aktual (OP-E2.6)",
+        "lapor": "Mutasi akumulasi amortisasi di buku besar dan lalu lintas dari pencacah independen",
+        "selisih": "Dijelaskan oleh revisi proyeksi lalu lintas yang disetujui; saldo hak harus nol di akhir masa",
+        "status": "Pembanding: GL dan data lalu lintas terukur"
+      },
+      {
+        "cek": "Piutang konsesi model lawan pernyataan pemberi konsesi",
+        "model": "Tabel amortisasi suku bunga efektif (OP-E6.7)",
+        "lapor": "Pernyataan pembayaran ketersediaan pemberi konsesi dan saldo di buku besar",
+        "selisih": "Dijelaskan oleh pembayaran dalam proses",
+        "status": "Pembanding eksternal: pernyataan pemberi konsesi"
+      },
+      {
+        "cek": "Pendapatan komersial model lawan rent roll dan buku besar",
+        "model": "m² tersewa × tarif (OP-E4.2, OP-E4.3)",
+        "lapor": "Perjanjian sewa penyewa dan saldo pendapatan komersial di buku besar",
+        "selisih": "Dijelaskan oleh bebas sewa dan bagi hasil omzet",
+        "status": "Pembanding eksternal: perjanjian sewa dan GL"
+      },
+      {
+        "cek": "Provisi pemeliharaan besar model lawan estimasi teknis independen",
+        "model": "Estimasi ÷ siklus dengan nilai kini (OP-E5.3)",
+        "lapor": "Estimasi biaya dari konsultan teknik atau kontrak pekerjaan periodik dan saldo provisi di buku besar",
+        "selisih": "Dijelaskan oleh pemakaian provisi dan perubahan estimasi",
+        "status": "Pembanding eksternal: estimasi teknik"
+      }
+    ],
+    "catatan": "Model akuntansi konsesi (aset takberwujud, aset keuangan, atau campuran) menentukan apakah pendapatan berupa tarif atau bunga dan harus ditetapkan sebelum pemetaan. Pendapatan dan beban konstruksi nonkas tidak boleh dihitung dua kali dalam kas. Konsesi bandara dan jalan tol berbeda dalam jenis tarif; baca per jenis fasilitas."
+  }
+}

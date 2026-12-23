@@ -1,0 +1,381 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,12000000
+L1.9.IMBALAN_KERJA,,2027-02,12000000
+L1.9.IMBALAN_KERJA,,2027-03,12000000
+L1.9.BAYAR_PESANGON,,2027-02,30000000
+L1.9.UKUR_ULANG,,2027-03,15000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,6000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,4000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,2500000
+L1.10.BANK_DASAR,d=keuangan,*,1500000
+L1.18.BIAYA_BERSAMA,,2027-01,20000000
+L1.18.BIAYA_BERSAMA,,2027-02,20000000
+L1.18.BIAYA_BERSAMA,,2027-03,20000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,2
+L1.12.PROVISI_BEBAN,,2027-01,3000000
+L1.12.PROVISI_BEBAN,,2027-02,40000000
+L1.12.PROVISI_BEBAN,,2027-03,3000000
+L1.12.PROVISI_PAKAI,,2027-03,5000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.15.PDPT_BUNGA,,2027-01,1500000
+L1.13.KOREKSI,,2027-02,5000000
+L1.15.PDPT_BUNGA,,2027-02,1500000
+L1.13.KOREKSI,,2027-03,5000000
+L1.15.PDPT_BUNGA,,2027-03,1500000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.9.HC_DASAR,k=LANGSUNG,*,30
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4700000
+L1.9.TUNJANGAN,k=LANGSUNG,*,600000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,6
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,700000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,16
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.HC_DASAR,k=JUAL,*,10
+L1.9.GAJI_POKOK,k=JUAL,*,7000000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,35000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,25000000
+L1.10.TI_DASAR,d=keuangan,*,18000000
+L1.10.TI_DASAR,d=SDM dan umum,*,4000000
+L1.8.KOMISI_PCT,c=pelanggan spot,*,0.015
+L1.8.PROMOSI_DASAR,,*,25000000
+L1.8.LISTING,c=pelanggan kontrak,2027-03,15000000
+L1.14.CKPN_PCT,c=pelanggan kontrak,*,0.01
+L1.14.DSO,c=pelanggan kontrak,*,45
+L1.13.PORSI_KENA_PPN,c=pelanggan kontrak,*,0.1
+L1.14.CKPN_PCT,c=pelanggan spot,*,0.02
+L1.14.DSO,c=pelanggan spot,*,14
+L1.13.PORSI_KENA_PPN,c=pelanggan spot,*,0.1
+L1.14.DPO_BAHAN,,*,14
+L1.14.DPO_LAIN,,*,30
+L1.14.UM_PELANGGAN,c=pelanggan spot,2027-01,120000000
+L1.14.UM_PELANGGAN,c=pelanggan spot,2027-02,90000000
+L1.14.UM_PELANGGAN,c=pelanggan spot,2027-03,140000000
+L1.14.UM_PEMASOK,,2027-01,250000000
+L1.14.UM_PEMASOK,,2027-02,200000000
+L1.14.UM_PEMASOK,,2027-03,300000000
+L1.11.TUJUAN,a=armada pickup,*,PABRIK
+L1.11.UMUR,a=armada pickup,*,96
+L1.11.NILAI_SISA,a=armada pickup,*,560000000
+L1.11.TGL,a=armada pickup,*,2024-01
+L1.11.HARGA_AWAL,a=armada pickup,*,2800000000
+L1.11.AKUM_AWAL,a=armada pickup,*,875000000
+L1.11.TUJUAN,a=bangunan gudang konsolidasi,*,PABRIK
+L1.11.UMUR,a=bangunan gudang konsolidasi,*,240
+L1.11.TGL,a=bangunan gudang konsolidasi,*,2021-01
+L1.11.HARGA_AWAL,a=bangunan gudang konsolidasi,*,6000000000
+L1.11.AKUM_AWAL,a=bangunan gudang konsolidasi,*,1800000000
+L1.11.TUJUAN,a=forklift dan rak gudang,*,PABRIK
+L1.11.UMUR,a=forklift dan rak gudang,*,96
+L1.11.NILAI_SISA,a=forklift dan rak gudang,*,120000000
+L1.11.TGL,a=forklift dan rak gudang,*,2023-07
+L1.11.HARGA_AWAL,a=forklift dan rak gudang,*,1200000000
+L1.11.AKUM_AWAL,a=forklift dan rak gudang,*,506250000
+L1.11.TUJUAN,a=forklift baru,*,PABRIK
+L1.11.UMUR,a=forklift baru,*,96
+L1.11.NILAI_SISA,a=forklift baru,*,45000000
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor dan sistem,*,UMUM
+L1.11.UMUR,a=peralatan kantor dan sistem,*,48
+L1.11.TGL,a=peralatan kantor dan sistem,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor dan sistem,*,720000000
+L1.11.AKUM_AWAL,a=peralatan kantor dan sistem,*,360000000
+L1.11.CAPEX,a=forklift baru,2027-02,450000000
+L1.11.BULAN_SIAP,a=forklift baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=perluasan gudang konsolidasi,*,PABRIK
+L1.12.MULAI_SEWA,l=perluasan gudang konsolidasi,*,2027-02
+L1.12.MASA_SEWA,l=perluasan gudang konsolidasi,*,36
+L1.12.DISKONTO,l=perluasan gudang konsolidasi,*,0.11
+L1.12.BAYAR_SEWA,l=perluasan gudang konsolidasi,2027-02,40000000
+L1.12.BAYAR_SEWA,l=perluasan gudang konsolidasi,2027-03,40000000
+L1.12.CAIR,f=kredit investasi,2027-02,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,110000000
+L1.12.PLAFON,f=rekening koran,*,3000000000
+L1.12.KAS_MIN,,*,2000000000
+L1.13.RUGI_FISKAL_AWAL,,*,0
+L1.13.PPH25,,2027-01,70000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,14000000
+L1.13.PPH25,,2027-02,70000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.PPH25,,2027-03,70000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,10000000
+L1.13.BAYAR_PPH29,,2027-03,45000000
+L1.13.DIVIDEN,,2027-03,800000000
+L3.OPS39.VOL_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-01,60
+L3.OPS39.VOL_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-02,46
+L3.OPS39.VOL_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-03,66
+L3.OPS39.BERAT_AKTUAL,v=laut FCL|c=pelanggan kontrak,*,18000
+L3.OPS39.VOLUME_M3,v=laut FCL|c=pelanggan kontrak,*,55
+L3.OPS39.PORSI_CARRIER,v=laut FCL|c=pelanggan kontrak,*,1
+L3.OPS39.TARIF_JUAL_KG,v=laut FCL|c=pelanggan kontrak,*,2000
+L3.OPS39.TARIF_BELI_KG,v=laut FCL|c=pelanggan kontrak,2027-01,1720
+L3.OPS39.TARIF_BELI_KG,v=laut FCL|c=pelanggan kontrak,2027-02,1720
+L3.OPS39.TARIF_BELI_KG,v=laut FCL|c=pelanggan kontrak,2027-03,1800
+L3.OPS39.BIAYA_TAMBAHAN,v=laut FCL|c=pelanggan kontrak,*,450000
+L3.OPS39.VOL_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-01,24
+L3.OPS39.VOL_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-02,17
+L3.OPS39.VOL_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-03,28
+L3.OPS39.BERAT_AKTUAL,v=laut FCL|c=pelanggan spot,*,16500
+L3.OPS39.VOLUME_M3,v=laut FCL|c=pelanggan spot,*,52
+L3.OPS39.PORSI_CARRIER,v=laut FCL|c=pelanggan spot,*,1
+L3.OPS39.TARIF_JUAL_KG,v=laut FCL|c=pelanggan spot,*,2300
+L3.OPS39.TARIF_BELI_KG,v=laut FCL|c=pelanggan spot,2027-01,1800
+L3.OPS39.TARIF_BELI_KG,v=laut FCL|c=pelanggan spot,2027-02,1800
+L3.OPS39.TARIF_BELI_KG,v=laut FCL|c=pelanggan spot,2027-03,1900
+L3.OPS39.BIAYA_TAMBAHAN,v=laut FCL|c=pelanggan spot,*,650000
+L3.OPS39.VOL_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,140
+L3.OPS39.VOL_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,100
+L3.OPS39.VOL_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,155
+L3.OPS39.BERAT_AKTUAL,v=laut LCL konsolidasi|c=pelanggan kontrak,*,1800
+L3.OPS39.VOLUME_M3,v=laut LCL konsolidasi|c=pelanggan kontrak,*,4
+L3.OPS39.PORSI_CARRIER,v=laut LCL konsolidasi|c=pelanggan kontrak,*,1
+L3.OPS39.TARIF_JUAL_KG,v=laut LCL konsolidasi|c=pelanggan kontrak,*,520
+L3.OPS39.TARIF_BELI_KG,v=laut LCL konsolidasi|c=pelanggan kontrak,*,380
+L3.OPS39.BIAYA_TAMBAHAN,v=laut LCL konsolidasi|c=pelanggan kontrak,*,150000
+L3.OPS39.VOL_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,90
+L3.OPS39.VOL_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,62
+L3.OPS39.VOL_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,100
+L3.OPS39.BERAT_AKTUAL,v=laut LCL konsolidasi|c=pelanggan spot,*,1500
+L3.OPS39.VOLUME_M3,v=laut LCL konsolidasi|c=pelanggan spot,*,3.2
+L3.OPS39.PORSI_CARRIER,v=laut LCL konsolidasi|c=pelanggan spot,*,1
+L3.OPS39.TARIF_JUAL_KG,v=laut LCL konsolidasi|c=pelanggan spot,*,600
+L3.OPS39.TARIF_BELI_KG,v=laut LCL konsolidasi|c=pelanggan spot,*,380
+L3.OPS39.BIAYA_TAMBAHAN,v=laut LCL konsolidasi|c=pelanggan spot,*,200000
+L3.OPS39.VOL_SHIPMENT,v=udara|c=pelanggan kontrak,2027-01,70
+L3.OPS39.VOL_SHIPMENT,v=udara|c=pelanggan kontrak,2027-02,58
+L3.OPS39.VOL_SHIPMENT,v=udara|c=pelanggan kontrak,2027-03,76
+L3.OPS39.BERAT_AKTUAL,v=udara|c=pelanggan kontrak,*,260
+L3.OPS39.VOLUME_M3,v=udara|c=pelanggan kontrak,*,1.5
+L3.OPS39.PORSI_CARRIER,v=udara|c=pelanggan kontrak,*,1
+L3.OPS39.TARIF_JUAL_KG,v=udara|c=pelanggan kontrak,*,46000
+L3.OPS39.TARIF_BELI_KG,v=udara|c=pelanggan kontrak,*,39500
+L3.OPS39.BIAYA_TAMBAHAN,v=udara|c=pelanggan kontrak,*,250000
+L3.OPS39.VOL_SHIPMENT,v=udara|c=pelanggan spot,2027-01,40
+L3.OPS39.VOL_SHIPMENT,v=udara|c=pelanggan spot,2027-02,30
+L3.OPS39.VOL_SHIPMENT,v=udara|c=pelanggan spot,2027-03,45
+L3.OPS39.BERAT_AKTUAL,v=udara|c=pelanggan spot,*,180
+L3.OPS39.VOLUME_M3,v=udara|c=pelanggan spot,*,1.6
+L3.OPS39.PORSI_CARRIER,v=udara|c=pelanggan spot,*,1
+L3.OPS39.TARIF_JUAL_KG,v=udara|c=pelanggan spot,*,52000
+L3.OPS39.TARIF_BELI_KG,v=udara|c=pelanggan spot,*,41000
+L3.OPS39.BIAYA_TAMBAHAN,v=udara|c=pelanggan spot,*,300000
+L3.OPS39.VOL_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-01,110
+L3.OPS39.VOL_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-02,88
+L3.OPS39.VOL_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-03,118
+L3.OPS39.BERAT_AKTUAL,v=darat dan domestik|c=pelanggan kontrak,*,3200
+L3.OPS39.VOLUME_M3,v=darat dan domestik|c=pelanggan kontrak,*,12
+L3.OPS39.PORSI_CARRIER,v=darat dan domestik|c=pelanggan kontrak,*,1
+L3.OPS39.TARIF_JUAL_KG,v=darat dan domestik|c=pelanggan kontrak,*,1250
+L3.OPS39.TARIF_BELI_KG,v=darat dan domestik|c=pelanggan kontrak,*,1020
+L3.OPS39.VOL_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-01,50
+L3.OPS39.VOL_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-02,38
+L3.OPS39.VOL_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-03,56
+L3.OPS39.BERAT_AKTUAL,v=darat dan domestik|c=pelanggan spot,*,2600
+L3.OPS39.VOLUME_M3,v=darat dan domestik|c=pelanggan spot,*,14
+L3.OPS39.PORSI_CARRIER,v=darat dan domestik|c=pelanggan spot,*,1
+L3.OPS39.TARIF_JUAL_KG,v=darat dan domestik|c=pelanggan spot,*,1400
+L3.OPS39.TARIF_BELI_KG,v=darat dan domestik|c=pelanggan spot,*,1060
+L3.OPS39.BIAYA_TAMBAHAN,v=darat dan domestik|c=pelanggan spot,*,100000
+L3.OPS39.VOL_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,260
+L3.OPS39.VOL_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,205
+L3.OPS39.VOL_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,280
+L3.OPS39.BERAT_AKTUAL,v=pickup dan trucking lokal|c=pelanggan kontrak,*,2000
+L3.OPS39.VOLUME_M3,v=pickup dan trucking lokal|c=pelanggan kontrak,*,8
+L3.OPS39.PORSI_CARRIER,v=pickup dan trucking lokal|c=pelanggan kontrak,*,0.35
+L3.OPS39.TARIF_JUAL_KG,v=pickup dan trucking lokal|c=pelanggan kontrak,*,650
+L3.OPS39.TARIF_BELI_KG,v=pickup dan trucking lokal|c=pelanggan kontrak,*,560
+L3.OPS39.VOL_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,120
+L3.OPS39.VOL_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,92
+L3.OPS39.VOL_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,135
+L3.OPS39.BERAT_AKTUAL,v=pickup dan trucking lokal|c=pelanggan spot,*,1600
+L3.OPS39.VOLUME_M3,v=pickup dan trucking lokal|c=pelanggan spot,*,9
+L3.OPS39.PORSI_CARRIER,v=pickup dan trucking lokal|c=pelanggan spot,*,0.5
+L3.OPS39.TARIF_JUAL_KG,v=pickup dan trucking lokal|c=pelanggan spot,*,750
+L3.OPS39.TARIF_BELI_KG,v=pickup dan trucking lokal|c=pelanggan spot,*,580
+L3.OPS39.FAKTOR_VOLUMETRIK,v=laut FCL,*,0
+L3.OPS39.KAP_RUANG,v=laut FCL,*,26000
+L3.OPS39.FAKTOR_VOLUMETRIK,v=laut LCL konsolidasi,*,1000
+L3.OPS39.KAP_RUANG,v=laut LCL konsolidasi,*,5000
+L3.OPS39.FAKTOR_VOLUMETRIK,v=udara,*,167
+L3.OPS39.KAP_RUANG,v=udara,*,400
+L3.OPS39.FAKTOR_VOLUMETRIK,v=darat dan domestik,*,250
+L3.OPS39.KAP_RUANG,v=darat dan domestik,*,8000
+L3.OPS39.FAKTOR_VOLUMETRIK,v=pickup dan trucking lokal,*,200
+L3.OPS39.KAP_RUANG,v=pickup dan trucking lokal,*,2500
+L2.E6.LAYANAN_HARI,v=pickup dan trucking lokal,*,1.3
+L2.E6.AWAK_UNIT,v=pickup dan trucking lokal,*,1
+L2.E6.HARI_LIBUR_JALAN,v=pickup dan trucking lokal,*,2
+L2.E6.HARI_OFF,v=pickup dan trucking lokal,2027-01,1
+L2.E6.HARI_OFF,v=pickup dan trucking lokal,2027-02,1
+L2.E6.HARI_OFF,v=pickup dan trucking lokal,2027-03,1.5
+L2.E6.HC_HARIAN,,*,2
+L2.E6.JARAK_LAYANAN,v=pickup dan trucking lokal|c=pelanggan kontrak,*,45
+L2.E6.JARAK_LAYANAN,v=pickup dan trucking lokal|c=pelanggan spot,*,55
+L2.E6.KOSONG_PCT,v=pickup dan trucking lokal,*,0.4
+L2.E6.UJ_LAYANAN,v=pickup dan trucking lokal|c=pelanggan kontrak,*,60000
+L2.E6.UJ_LAYANAN,v=pickup dan trucking lokal|c=pelanggan spot,*,75000
+L2.E6.RUTE_LAYANAN,v=pickup dan trucking lokal|c=pelanggan spot,*,25000
+L2.E6.HARI_KASBON,,*,3
+L2.E6.JAM_ORANG_LAYANAN,v=pickup dan trucking lokal|c=pelanggan spot,*,1
+L2.E6.PREMI_LAYANAN,v=pickup dan trucking lokal|c=pelanggan kontrak,*,15000
+L2.E6.PREMI_LAYANAN,v=pickup dan trucking lokal|c=pelanggan spot,*,20000
+L2.E6.DISKON_PCT,v=laut FCL|c=pelanggan kontrak,*,0.02
+L2.E6.DISKON_PCT,v=udara|c=pelanggan kontrak,*,0.01
+L2.E6.KLAIM_PCT,v=udara|c=pelanggan spot,*,0.003
+L2.E6.JAM_LEWAT,v=laut FCL|c=pelanggan spot,*,1
+L2.E6.TARIF_JAM_LEWAT,v=laut FCL|c=pelanggan spot,*,900000
+L2.E6.BEBAN_JUAL_LAIN,c=pelanggan spot,2027-01,18000000
+L2.E6.BEBAN_JUAL_LAIN,c=pelanggan spot,2027-02,14000000
+L2.E6.BEBAN_JUAL_LAIN,c=pelanggan spot,2027-03,20000000
+L2.E6.STANDAR,v=pickup dan trucking lokal|m=solar,*,0.12
+L2.E6.STANDAR,v=pickup dan trucking lokal|m=pelumas dan ban,*,0.004
+L2.E6.SELISIH_PAKAI,m=solar,*,0.02
+L2.E6.HARGA_LOKAL,m=solar,2027-01,12800
+L2.E6.HARGA_LOKAL,m=solar,2027-02,12800
+L2.E6.HARGA_LOKAL,m=solar,2027-03,13200
+L2.E6.HARGA_LOKAL,m=pelumas dan ban,*,60000
+L2.E6.PORSI_ENERGI,m=solar,*,1
+L2.E6.DIO_INPUT,m=solar,*,4
+L2.E6.DIO_INPUT,m=pelumas dan ban,*,25
+L2.E6.SERVIS_KM,v=pickup dan trucking lokal,*,250
+L2.E6.SERVIS_BULAN_UNIT,v=pickup dan trucking lokal,*,400000
+L2.E6.DARURAT,v=pickup dan trucking lokal,2027-02,6000000
+L2.E6.KLAIM_PULIH_PCT,v=pickup dan trucking lokal,*,0.5
+L2.E6.HARI_KLAIM,,*,45
+L2.E6.PREMI_UNIT_TAHUN,v=pickup dan trucking lokal,*,7200000
+L2.E6.POOL_IZIN_DASAR,,*,28000000
+L2.E6.POOL_BENGKEL_DASAR,,*,9000000
+L2.E6.POOL_TELEMATIKA_DASAR,,*,22000000
+L2.E6.POOL_UTILITAS_DASAR,,*,14000000
+L2.E6.POOL_RT_DASAR,,*,9000000
+L2.E6.POOL_BENGKEL_TARIF,,*,15000
+L2.E6.POOL_UTILITAS_TARIF,,2027-01,4000
+L2.E6.POOL_UTILITAS_TARIF,,2027-02,4000
+L2.E6.POOL_UTILITAS_TARIF,,2027-03,4500
+L2.E6.POOL_VAR_PCT,g=sdm tidak langsung,*,0.2
+L2.E6.POOL_VAR_PCT,g=pemeliharaan armada,*,0.4
+L2.E6.POOL_VAR_PCT,g=utilitas operasi,*,0.5
+L2.E6.KAP_NORMAL,,*,0.8
+L3.OPS39.PORSI_BERSAMA_FREIGHT,,*,0.45
+L3.OPS39.PEMENUHAN_KONSOL,c=pelanggan kontrak,*,0.95
+L3.OPS39.PEMENUHAN_KONSOL,c=pelanggan spot,*,0.9
+L3.OPS39.JAM_HANDLING,p=kargo konsolidasi|s=terima dan cek,*,0.35
+L3.OPS39.BOBOT_MASUK_GUDANG,s=terima dan cek,*,1
+L3.OPS39.LINI_GUDANG,s=terima dan cek,*,2
+L3.OPS39.KAP_JAM_GUDANG,s=terima dan cek,*,2.6
+L3.OPS39.JAM_SHIFT_GUDANG,s=terima dan cek,*,7
+L3.OPS39.SHIFT_GUDANG,s=terima dan cek,*,1
+L3.OPS39.ORANG_PER_TITIK,s=terima dan cek,*,3
+L3.OPS39.JAM_HANDLING,p=kargo konsolidasi|s=simpan dan konsolidasi,*,0.2
+L3.OPS39.BOBOT_MASUK_GUDANG,s=simpan dan konsolidasi,*,0.5
+L3.OPS39.BOBOT_KELUAR_GUDANG,s=simpan dan konsolidasi,*,0.5
+L3.OPS39.LINI_GUDANG,s=simpan dan konsolidasi,*,2
+L3.OPS39.KAP_JAM_GUDANG,s=simpan dan konsolidasi,*,4
+L3.OPS39.JAM_SHIFT_GUDANG,s=simpan dan konsolidasi,*,7
+L3.OPS39.SHIFT_GUDANG,s=simpan dan konsolidasi,*,1
+L3.OPS39.ORANG_PER_TITIK,s=simpan dan konsolidasi,*,3
+L3.OPS39.JAM_HANDLING,p=kargo konsolidasi|s=stuffing dan muat,*,0.45
+L3.OPS39.BOBOT_KELUAR_GUDANG,s=stuffing dan muat,*,1
+L3.OPS39.LINI_GUDANG,s=stuffing dan muat,*,2
+L3.OPS39.KAP_JAM_GUDANG,s=stuffing dan muat,*,2.9
+L3.OPS39.JAM_SHIFT_GUDANG,s=stuffing dan muat,*,7
+L3.OPS39.SHIFT_GUDANG,s=stuffing dan muat,*,1
+L3.OPS39.ORANG_PER_TITIK,s=stuffing dan muat,*,4
+L3.OPS39.LISTRIK_GUDANG,,*,16000000
+L3.OPS39.PEML_GUDANG,,*,7000000
+L3.OPS39.KEAMANAN_GUDANG,,*,12000000
+L3.OPS39.ASURANSI_GUDANG,,*,9000000
+L3.OPS39.UTIL_NORMAL_GUDANG,,*,0.8
+L3.OPS39.PORSI_KEPABEANAN,,*,0.55
+L3.OPS39.PORSI_AGEN,,*,0.3
+L3.OPS39.TARIF_JASA,v=jasa kepabeanan dan dokumen,*,1500000
+L3.OPS39.BIAYA_JASA,v=jasa kepabeanan dan dokumen,*,650000
+L3.OPS39.TARIF_JASA,v=jasa agen tujuan,*,1100000
+L3.OPS39.BIAYA_JASA,v=jasa agen tujuan,*,700000
+L3.OPS39.TARIF_JASA,v=jasa handling konsolidasi,*,160000
+L3.OPS39.BIAYA_JASA,v=jasa handling konsolidasi,*,35000
+L3.OPS39.PORSI_BERSAMA_GUDANG_KONSOL,,*,0.55
+L2.E1.HENTI_PCT,s=terima dan cek,*,0.05
+L2.E1.HENTI_PCT,s=stuffing dan muat,*,0.08
+L2.E1.JAM_MESIN_UNIT,p=kargo konsolidasi|s=terima dan cek,*,0.15
+L2.E1.JAM_MESIN_UNIT,p=kargo konsolidasi|s=simpan dan konsolidasi,*,0.1
+L2.E1.JAM_MESIN_UNIT,p=kargo konsolidasi|s=stuffing dan muat,*,0.2
+L2.E1.HC_HARIAN,,*,3
+L2.E1.TARIF_BORONG,s=stuffing dan muat,*,9000
+L2.E1.RUANG_UNIT,p=kargo konsolidasi,*,1.25
+L2.E1.KAP_RUANG,,*,450
+L2.E1.LUAS_PRODUK,p=kargo konsolidasi,*,1800
+L2.E1.SIKLUS_PESAN,p=kargo konsolidasi,*,4
+L2.E1.SELISIH_TERIMA_PCT,p=kargo konsolidasi,*,0.002
+L2.E1.POOL_AIR_DASAR,,*,3000000
+L2.E1.POOL_PEML_ALAT_DASAR,,*,6000000
+L2.E1.POOL_MUTU_DASAR,,*,4000000
+L2.E1.POOL_LISTRIK_TARIF,,*,12000
+L2.E1.POOL_AIR_TARIF,,*,1500
+L2.E1.POOL_PEML_ALAT_TARIF,,*,9000
+L2.E1.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E1.POOL_VAR_PCT,g=listrik,*,0.5
+L2.E1.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E1.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L3.OPS39.TALANGAN_BULAN,,2027-01,950000000
+L3.OPS39.TALANGAN_BULAN,,2027-02,760000000
+L3.OPS39.TALANGAN_BULAN,,2027-03,1050000000
+L3.OPS39.HARI_TAGIH_TALANGAN,,*,18
+L3.OPS39.PORSI_BELUM_TAGIH,,*,0.08

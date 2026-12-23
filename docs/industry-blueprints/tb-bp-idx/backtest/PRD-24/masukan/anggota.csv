@@ -1,0 +1,51 @@
+dimensi,lingkup,anggota,atribut
+p,E2,sarung tangan,
+p,E2,masker medis,
+p,E2,kasa dan perban,
+p,E2,produk steril,
+c,E2,distributor alat kesehatan,
+c,E2,rumah sakit dan klinik,
+c,E2,ritel dan apotek,
+c,E2,ekspor,
+s,E2,compounding,L3.PRD24.BASIS_UPAH_L3=BULANAN
+s,E2,lini celup,L3.PRD24.BASIS_UPAH_L3=BULANAN
+s,E2,perakitan masker,L3.PRD24.BASIS_UPAH_L3=JAM
+s,E2,potong dan lipat kasa,L3.PRD24.BASIS_UPAH_L3=JAM
+s,E2,sterilisasi,L3.PRD24.BASIS_UPAH_L3=BULANAN
+s,E2,inspeksi dan kemas,L3.PRD24.BASIS_UPAH_L3=BORONG
+m,E2,lateks atau nitril,L3.PRD24.KELOMPOK_BAHAN=FORMULA
+m,E2,bahan kimia compound,L3.PRD24.KELOMPOK_BAHAN=FORMULA
+m,E2,non-woven dan komponen masker,L3.PRD24.KELOMPOK_BAHAN=FORMULA
+m,E2,kain kasa dan kapas,L3.PRD24.KELOMPOK_BAHAN=FORMULA
+m,E2,jasa sterilisasi EO,L3.PRD24.KELOMPOK_BAHAN=LAIN
+m,E2,kemasan primer,L3.PRD24.KELOMPOK_BAHAN=LAIN
+m,E2,box dan karton,L3.PRD24.KELOMPOK_BAHAN=LAIN
+j,E2,listrik,
+j,E2,gas,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan sanitasi,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,lini celup dan compounding,L1.11.TUJUAN=PABRIK
+a,L1,mesin masker dan kasa,L1.11.TUJUAN=PABRIK
+a,L1,ruang aerasi steril baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang karantina dan barang jadi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

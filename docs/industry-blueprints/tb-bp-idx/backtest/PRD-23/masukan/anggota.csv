@@ -1,0 +1,51 @@
+dimensi,lingkup,anggota,atribut
+p,E2,kabel instalasi,
+p,E2,kabel daya,
+p,E2,panel listrik,
+p,E2,lampu dan perlengkapan,
+c,E2,distributor listrik,
+c,E2,kontraktor dan proyek,
+c,E2,pabrik pengguna,
+c,E2,daring,
+s,E2,drawing dan annealing,L3.PRD23.GRUP_STASIUN=LAIN;L3.PRD23.BASIS_UPAH_L3=BULANAN
+s,E2,stranding dan ekstrusi,L3.PRD23.GRUP_STASIUN=LAIN;L3.PRD23.BASIS_UPAH_L3=BULANAN
+s,E2,uji dan rilis kabel,L3.PRD23.GRUP_STASIUN=LAIN;L3.PRD23.BASIS_UPAH_L3=BULANAN
+s,E2,fabrikasi box panel,L3.PRD23.GRUP_STASIUN=LAIN;L3.PRD23.BASIS_UPAH_L3=JAM
+s,E2,perakitan dan FAT panel,L3.PRD23.GRUP_STASIUN=PANEL;L3.PRD23.BASIS_UPAH_L3=BULANAN
+s,E2,perakitan lampu,L3.PRD23.GRUP_STASIUN=LAIN;L3.PRD23.BASIS_UPAH_L3=BORONG
+m,E2,rod tembaga,
+m,E2,compound insulasi dan selubung,
+m,E2,komponen panel,
+m,E2,pelat baja,
+m,E2,cat,
+m,E2,komponen lampu,
+m,E2,kemasan dan drum,
+j,E2,listrik,
+j,E2,gas,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan sanitasi,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,mesin drawing dan ekstrusi,L1.11.TUJUAN=PABRIK
+a,L1,peralatan uji dan panel,L1.11.TUJUAN=PABRIK
+a,L1,lini ekstrusi baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang drum dan barang jadi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

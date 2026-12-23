@@ -1,0 +1,274 @@
+id,indeks,periode,nilai
+L3.PRD59.TANAM_POHON,h=blok tanam muda,2027-01,69993.000000
+L2.E4.MATI,h=blok tanam muda,2027-01,2778.722100
+L2.E4.CULL,h=blok tanam muda,2027-01,0.000000
+L2.E4.PANEN,h=blok tanam muda,2027-01,0.000000
+L2.E4.POP,h=blok tanam muda,2027-01,67214.277900
+L2.E4.EKOR_HARI,h=blok tanam muda,2027-01,1041821.307450
+L2.E4.BOBOT,h=blok tanam muda,2027-01,0.000455
+L2.E4.KG_HIDUP,h=blok tanam muda,2027-01,30.582496
+L2.E4.PANEN_KG,h=blok tanam muda,2027-01,0.000000
+L2.E4.BELI_MASUK,h=blok tanam muda,2027-01,97990200.000000
+L2.E4.UPAH_H,h=blok tanam muda,2027-01,49331514.198135
+L2.E4.OVH_H,h=blok tanam muda,2027-01,14185825.573501
+L2.E4.KEMATIAN_RP,h=blok tanam muda,2027-01,10729544.347407
+L2.E4.BIO_BIAYA,h=blok tanam muda,2027-01,259536056.342947
+L2.E4.ADJ_LEPAS,h=blok tanam muda,2027-01,0.000000
+L2.E4.UBAH_NW,h=blok tanam muda,2027-01,0.000000
+L2.E4.PDPT_AFKIR,h=blok tanam muda,2027-01,0.000000
+L3.PRD59.TANAM_POHON,h=blok tanam menengah,2027-01,0.000000
+L2.E4.MATI,h=blok tanam menengah,2027-01,6000.000000
+L2.E4.CULL,h=blok tanam menengah,2027-01,0.000000
+L2.E4.PANEN,h=blok tanam menengah,2027-01,0.000000
+L2.E4.POP,h=blok tanam menengah,2027-01,2994000.000000
+L2.E4.EKOR_HARI,h=blok tanam menengah,2027-01,92907000.000000
+L2.E4.BOBOT,h=blok tanam menengah,2027-01,0.063100
+L2.E4.KG_HIDUP,h=blok tanam menengah,2027-01,188921.400000
+L2.E4.PANEN_KG,h=blok tanam menengah,2027-01,0.000000
+L2.E4.BELI_MASUK,h=blok tanam menengah,2027-01,0.000000
+L2.E4.UPAH_H,h=blok tanam menengah,2027-01,1466420059.061184
+L2.E4.OVH_H,h=blok tanam menengah,2027-01,567867248.475622
+L2.E4.KEMATIAN_RP,h=blok tanam menengah,2027-01,100824318.115074
+L2.E4.BIO_BIAYA,h=blok tanam menengah,2027-01,50311334739.421730
+L2.E4.ADJ_LEPAS,h=blok tanam menengah,2027-01,0.000000
+L2.E4.UBAH_NW,h=blok tanam menengah,2027-01,186657260.578267
+L2.E4.PDPT_AFKIR,h=blok tanam menengah,2027-01,0.000000
+L3.PRD59.TANAM_POHON,h=blok tanam siap tebang,2027-01,0.000000
+L2.E4.MATI,h=blok tanam siap tebang,2027-01,2835.000000
+L2.E4.CULL,h=blok tanam siap tebang,2027-01,0.000000
+L2.E4.PANEN,h=blok tanam siap tebang,2027-01,56586.600000
+L2.E4.POP,h=blok tanam siap tebang,2027-01,1358078.400000
+L2.E4.EKOR_HARI,h=blok tanam siap tebang,2027-01,43021465.200000
+L2.E4.BOBOT,h=blok tanam siap tebang,2027-01,0.192170
+L2.E4.KG_HIDUP,h=blok tanam siap tebang,2027-01,260981.926128
+L2.E4.PANEN_KG,h=blok tanam siap tebang,2027-01,10874.246922
+L2.E4.BELI_MASUK,h=blok tanam siap tebang,2027-01,0.000000
+L2.E4.UPAH_H,h=blok tanam siap tebang,2027-01,271615871.955752
+L2.E4.OVH_H,h=blok tanam siap tebang,2027-01,209811095.063206
+L2.E4.KEMATIAN_RP,h=blok tanam siap tebang,2027-01,85021834.975038
+L2.E4.BIO_BIAYA,h=blok tanam siap tebang,2027-01,40728859826.442162
+L2.E4.ADJ_LEPAS,h=blok tanam siap tebang,2027-01,1499992768.966243
+L2.E4.UBAH_NW,h=blok tanam siap tebang,2027-01,318269224.156080
+L2.E4.PDPT_AFKIR,h=blok tanam siap tebang,2027-01,0.000000
+L2.E4.UTIL_RATA,,2027-01,0.880159
+L2.E4.UPAH_VARIABEL,,2027-01,671874043.389129
+L2.E4.JUAL_P,p=kayu bulat hasil tebang,2027-01,10644.319322
+L2.E4.HPP_KG,p=kayu bulat hasil tebang,2027-01,307937.062395
+L2.E4.SALDO_HASIL,p=kayu bulat hasil tebang,2027-01,513089430.689859
+L2.E3.VOL_PROD,p=bibit siap tanam,2027-01,48044.370968
+L2.E3.INPUT_STASIUN,p=bibit siap tanam|s=pembibitan,2027-01,56522.789374
+L2.E3.INPUT_STASIUN,p=bibit siap tanam|s=pengolahan log menjadi chip,2027-01,0.000000
+L2.E3.VOL_PROD,p=chip kayu,2027-01,3887.096774
+L2.E3.INPUT_STASIUN,p=chip kayu|s=pembibitan,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=chip kayu|s=pengolahan log menjadi chip,2027-01,4417.155425
+L2.E3.SHIFT_AKTIF,s=pembibitan,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pembibitan,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=pengolahan log menjadi chip,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pengolahan log menjadi chip,2027-01,0.000000
+L2.E3.FAKTOR_SERAP,,2027-01,1.000000
+L2.E3.IDLE,,2027-01,0.000000
+L2.E3.BELI_RP,m=media tanam dan bahan bibit,2027-01,14646527.755983
+L2.E3.BELI_RP,m=kayu bulat kebun sendiri,2027-01,2688279485.174392
+L2.E3.BELI_RP,m=jasa angkut dan penimbunan kayu,2027-01,706744868.035191
+L2.E3.BELI_RP,m=bahan penolong pabrik chip,2027-01,35843475.546306
+L2.E3.UPAH_VARIABEL,,2027-01,58438966.275660
+L2.E3.OVH_PRODUK,p=bibit siap tanam,2027-01,41308988.184582
+L2.E3.BIAYA_PROD,p=bibit siap tanam,2027-01,90324537.492292
+L2.E3.HPP_UNIT,p=bibit siap tanam,2027-01,1601.460033
+L2.E3.AFKIR,p=bibit siap tanam,2027-01,3603285.073254
+L2.E3.SALDO_JADI,p=bibit siap tanam,2027-01,81356365.203948
+L2.E3.PDPT_NETO,p=bibit siap tanam|c=kebun tanam sendiri,2027-01,97990200.000000
+L2.E3.PDPT_NETO,p=bibit siap tanam|c=pabrik pulp dan pembeli chip,2027-01,0.000000
+L2.E3.OVH_PRODUK,p=chip kayu,2027-01,354758164.547055
+L2.E3.BIAYA_PROD,p=chip kayu,2027-01,4380084550.121912
+L2.E3.HPP_UNIT,p=chip kayu,2027-01,1107934.882100
+L2.E3.AFKIR,p=chip kayu,2027-01,0.000000
+L2.E3.SALDO_JADI,p=chip kayu,2027-01,650464995.297488
+L2.E3.PDPT_NETO,p=chip kayu|c=kebun tanam sendiri,2027-01,0.000000
+L2.E3.PDPT_NETO,p=chip kayu|c=pabrik pulp dan pembeli chip,2027-01,6393112950.000000
+L3.PRD59.PUNGUTAN_BULAN,,2027-01,130490963.064000
+L3.PRD59.PENY_JALAN,,2027-01,103333333.333333
+L2.E3.SALDO_ASET_LAIN,,2027-01,9196666666.666666
+L2.IF.PDPT_INTERNAL,,2027-01,2786269685.174392
+L3.PRD59.TANAM_POHON,h=blok tanam muda,2027-02,52494.750000
+L2.E4.MATI,h=blok tanam muda,2027-02,2519.915983
+L2.E4.CULL,h=blok tanam muda,2027-02,0.000000
+L2.E4.PANEN,h=blok tanam muda,2027-02,0.000000
+L2.E4.POP,h=blok tanam muda,2027-02,117189.111917
+L2.E4.EKOR_HARI,h=blok tanam muda,2027-02,2581647.457435
+L2.E4.BOBOT,h=blok tanam muda,2027-02,0.000440
+L2.E4.KG_HIDUP,h=blok tanam muda,2027-02,51.563209
+L2.E4.PANEN_KG,h=blok tanam muda,2027-02,0.000000
+L2.E4.BELI_MASUK,h=blok tanam muda,2027-02,84068244.044080
+L2.E4.UPAH_H,h=blok tanam muda,2027-02,124528581.028582
+L2.E4.OVH_H,h=blok tanam muda,2027-02,36533200.069636
+L2.E4.KEMATIAN_RP,h=blok tanam muda,2027-02,12735028.457628
+L2.E4.BIO_BIAYA,h=blok tanam muda,2027-02,592244616.540529
+L2.E4.ADJ_LEPAS,h=blok tanam muda,2027-02,0.000000
+L2.E4.UBAH_NW,h=blok tanam muda,2027-02,0.000000
+L2.E4.PDPT_AFKIR,h=blok tanam muda,2027-02,0.000000
+L3.PRD59.TANAM_POHON,h=blok tanam menengah,2027-02,0.000000
+L2.E4.MATI,h=blok tanam menengah,2027-02,5988.000000
+L2.E4.CULL,h=blok tanam menengah,2027-02,29940.000000
+L2.E4.PANEN,h=blok tanam menengah,2027-02,0.000000
+L2.E4.POP,h=blok tanam menengah,2027-02,2958072.000000
+L2.E4.EKOR_HARI,h=blok tanam menengah,2027-02,83329008.000000
+L2.E4.BOBOT,h=blok tanam menengah,2027-02,0.065900
+L2.E4.KG_HIDUP,h=blok tanam menengah,2027-02,194936.944800
+L2.E4.PANEN_KG,h=blok tanam menengah,2027-02,0.000000
+L2.E4.BELI_MASUK,h=blok tanam menengah,2027-02,0.000000
+L2.E4.UPAH_H,h=blok tanam menengah,2027-02,1339821863.861106
+L2.E4.OVH_H,h=blok tanam menengah,2027-02,585490963.528184
+L2.E4.KEMATIAN_RP,h=blok tanam menengah,2027-02,631342513.269732
+L2.E4.BIO_BIAYA,h=blok tanam menengah,2027-02,51980533592.541290
+L2.E4.ADJ_LEPAS,h=blok tanam menengah,2027-02,0.000000
+L2.E4.UBAH_NW,h=blok tanam menengah,2027-02,15153690.880442
+L2.E4.PDPT_AFKIR,h=blok tanam menengah,2027-02,295956900.000000
+L3.PRD59.TANAM_POHON,h=blok tanam siap tebang,2027-02,0.000000
+L2.E4.MATI,h=blok tanam siap tebang,2027-02,2716.156800
+L2.E4.CULL,h=blok tanam siap tebang,2027-02,0.000000
+L2.E4.PANEN,h=blok tanam siap tebang,2027-02,43371.591782
+L2.E4.POP,h=blok tanam siap tebang,2027-02,1311990.651418
+L2.E4.EKOR_HARI,h=blok tanam siap tebang,2027-02,37380966.719846
+L2.E4.BOBOT,h=blok tanam siap tebang,2027-02,0.194130
+L2.E4.KG_HIDUP,h=blok tanam siap tebang,2027-02,254696.745160
+L2.E4.PANEN_KG,h=blok tanam siap tebang,2027-02,8419.727113
+L2.E4.BELI_MASUK,h=blok tanam siap tebang,2027-02,0.000000
+L2.E4.UPAH_H,h=blok tanam siap tebang,2027-02,240414893.711513
+L2.E4.OVH_H,h=blok tanam siap tebang,2027-02,215833839.403140
+L2.E4.KEMATIAN_RP,h=blok tanam siap tebang,2027-02,82426956.086456
+L2.E4.BIO_BIAYA,h=blok tanam siap tebang,2027-02,39814857452.353142
+L2.E4.ADJ_LEPAS,h=blok tanam siap tebang,2027-02,1159206136.350356
+L2.E4.UBAH_NW,h=blok tanam siap tebang,2027-02,225365305.758795
+L2.E4.PDPT_AFKIR,h=blok tanam siap tebang,2027-02,0.000000
+L2.E4.UTIL_RATA,,2027-02,0.896536
+L2.E4.UPAH_VARIABEL,,2027-02,585582686.073865
+L2.E4.JUAL_P,p=kayu bulat hasil tebang,2027-02,8219.947295
+L2.E4.HPP_KG,p=kayu bulat hasil tebang,2027-02,309208.774292
+L2.E4.SALDO_HASIL,p=kayu bulat hasil tebang,2027-02,441657290.246017
+L2.E3.VOL_PROD,p=bibit siap tanam,2027-02,90708.670161
+L2.E3.INPUT_STASIUN,p=bibit siap tanam|s=pembibitan,2027-02,106716.082543
+L2.E3.INPUT_STASIUN,p=bibit siap tanam|s=pengolahan log menjadi chip,2027-02,0.000000
+L2.E3.VOL_PROD,p=chip kayu,2027-02,3162.903226
+L2.E3.INPUT_STASIUN,p=chip kayu|s=pembibitan,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=chip kayu|s=pengolahan log menjadi chip,2027-02,3594.208211
+L2.E3.SHIFT_AKTIF,s=pembibitan,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pembibitan,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=pengolahan log menjadi chip,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pengolahan log menjadi chip,2027-02,0.000000
+L2.E3.FAKTOR_SERAP,,2027-02,0.953281
+L2.E3.IDLE,,2027-02,14133259.795522
+L2.E3.BELI_RP,m=media tanam dan bahan bibit,2027-02,32619594.868291
+L2.E3.BELI_RP,m=kayu bulat kebun sendiri,2027-02,2345593809.380896
+L2.E3.BELI_RP,m=jasa angkut dan penimbunan kayu,2027-02,575073313.782991
+L2.E3.BELI_RP,m=bahan penolong pabrik chip,2027-02,52461925.375353
+L2.E3.UPAH_VARIABEL,,2027-02,47551374.633431
+L2.E3.OVH_PRODUK,p=bibit siap tanam,2027-02,73108455.204473
+L2.E3.BIAYA_PROD,p=bibit siap tanam,2027-02,167938715.045881
+L2.E3.HPP_UNIT,p=bibit siap tanam,2027-02,1325.791081
+L2.E3.AFKIR,p=bibit siap tanam,2027-02,2020560.135653
+L2.E3.SALDO_JADI,p=bibit siap tanam,2027-02,115995118.898576
+L2.E3.PDPT_NETO,p=bibit siap tanam|c=kebun tanam sendiri,2027-02,84068244.044080
+L2.E3.PDPT_NETO,p=bibit siap tanam|c=pabrik pulp dan pembeli chip,2027-02,0.000000
+L2.E3.OVH_PRODUK,p=chip kayu,2027-02,314717857.306410
+L2.E3.BIAYA_PROD,p=chip kayu,2027-02,3613405960.951391
+L2.E3.HPP_UNIT,p=chip kayu,2027-02,1140297.011563
+L2.E3.AFKIR,p=chip kayu,2027-02,0.000000
+L2.E3.SALDO_JADI,p=chip kayu,2027-02,1311341563.297585
+L2.E3.PDPT_NETO,p=chip kayu|c=kebun tanam sendiri,2027-02,0.000000
+L2.E3.PDPT_NETO,p=chip kayu|c=pabrik pulp dan pembeli chip,2027-02,3957641350.000000
+L3.PRD59.PUNGUTAN_BULAN,,2027-02,101036725.352608
+L3.PRD59.PENY_JALAN,,2027-02,105018726.591760
+L2.E3.SALDO_ASET_LAIN,,2027-02,9241647940.074907
+L2.IF.PDPT_INTERNAL,,2027-02,2429662053.424976
+L3.PRD59.TANAM_POHON,h=blok tanam muda,2027-03,81658.500000
+L2.E4.MATI,h=blok tanam muda,2027-03,4413.733569
+L2.E4.CULL,h=blok tanam muda,2027-03,0.000000
+L2.E4.PANEN,h=blok tanam muda,2027-03,0.000000
+L2.E4.POP,h=blok tanam muda,2027-03,194433.878348
+L2.E4.EKOR_HARI,h=blok tanam muda,2027-03,4830156.349099
+L2.E4.BOBOT,h=blok tanam muda,2027-03,0.000455
+L2.E4.KG_HIDUP,h=blok tanam muda,2027-03,88.467415
+L2.E4.PANEN_KG,h=blok tanam muda,2027-03,0.000000
+L2.E4.BELI_MASUK,h=blok tanam muda,2027-03,108262110.972004
+L2.E4.UPAH_H,h=blok tanam muda,2027-03,213123968.508544
+L2.E4.OVH_H,h=blok tanam muda,2027-03,60144065.136779
+L2.E4.KEMATIAN_RP,h=blok tanam muda,2027-03,25214553.940401
+L2.E4.BIO_BIAYA,h=blok tanam muda,2027-03,1110752028.098050
+L2.E4.ADJ_LEPAS,h=blok tanam muda,2027-03,0.000000
+L2.E4.UBAH_NW,h=blok tanam muda,2027-03,0.000000
+L2.E4.PDPT_AFKIR,h=blok tanam muda,2027-03,0.000000
+L3.PRD59.TANAM_POHON,h=blok tanam menengah,2027-03,0.000000
+L2.E4.MATI,h=blok tanam menengah,2027-03,5916.144000
+L2.E4.CULL,h=blok tanam menengah,2027-03,0.000000
+L2.E4.PANEN,h=blok tanam menengah,2027-03,0.000000
+L2.E4.POP,h=blok tanam menengah,2027-03,2952155.856000
+L2.E4.EKOR_HARI,h=blok tanam menengah,2027-03,91608531.768000
+L2.E4.BOBOT,h=blok tanam menengah,2027-03,0.069000
+L2.E4.KG_HIDUP,h=blok tanam menengah,2027-03,203698.754064
+L2.E4.PANEN_KG,h=blok tanam menengah,2027-03,0.000000
+L2.E4.BELI_MASUK,h=blok tanam menengah,2027-03,0.000000
+L2.E4.UPAH_H,h=blok tanam menengah,2027-03,1347366588.059506
+L2.E4.OVH_H,h=blok tanam menengah,2027-03,575444251.306684
+L2.E4.KEMATIAN_RP,h=blok tanam menengah,2027-03,108560397.707137
+L2.E4.BIO_BIAYA,h=blok tanam menengah,2027-03,54171638455.861313
+L2.E4.ADJ_LEPAS,h=blok tanam menengah,2027-03,0.000000
+L2.E4.UBAH_NW,h=blok tanam menengah,2027-03,262201730.599975
+L2.E4.PDPT_AFKIR,h=blok tanam menengah,2027-03,0.000000
+L3.PRD59.TANAM_POHON,h=blok tanam siap tebang,2027-03,0.000000
+L2.E4.MATI,h=blok tanam siap tebang,2027-03,2623.981303
+L2.E4.CULL,h=blok tanam siap tebang,2027-03,0.000000
+L2.E4.PANEN,h=blok tanam siap tebang,2027-03,65468.333506
+L2.E4.POP,h=blok tanam siap tebang,2027-03,1243898.336609
+L2.E4.EKOR_HARI,h=blok tanam siap tebang,2027-03,39616279.314413
+L2.E4.BOBOT,h=blok tanam siap tebang,2027-03,0.196300
+L2.E4.KG_HIDUP,h=blok tanam siap tebang,2027-03,244177.243476
+L2.E4.PANEN_KG,h=blok tanam siap tebang,2027-03,12851.433867
+L2.E4.BELI_MASUK,h=blok tanam siap tebang,2027-03,0.000000
+L2.E4.UPAH_H,h=blok tanam siap tebang,2027-03,233068471.074953
+L2.E4.OVH_H,h=blok tanam siap tebang,2027-03,208814918.266477
+L2.E4.KEMATIAN_RP,h=blok tanam siap tebang,2027-03,80567794.324385
+L2.E4.BIO_BIAYA,h=blok tanam siap tebang,2027-03,38193162899.474571
+L2.E4.ADJ_LEPAS,h=blok tanam siap tebang,2027-03,1768155088.556468
+L2.E4.UBAH_NW,h=blok tanam siap tebang,2027-03,297116146.531086
+L2.E4.PDPT_AFKIR,h=blok tanam siap tebang,2027-03,0.000000
+L2.E4.UTIL_RATA,,2027-03,0.874277
+L2.E4.UPAH_VARIABEL,,2027-03,622863554.931048
+L2.E4.JUAL_P,p=kayu bulat hasil tebang,2027-03,11653.753954
+L2.E4.HPP_KG,p=kayu bulat hasil tebang,2027-03,309445.937831
+L2.E4.SALDO_HASIL,p=kayu bulat hasil tebang,2027-03,609352065.358762
+L2.E3.VOL_PROD,p=bibit siap tanam,2027-03,75816.342339
+L2.E3.INPUT_STASIUN,p=bibit siap tanam|s=pembibitan,2027-03,89195.696869
+L2.E3.INPUT_STASIUN,p=bibit siap tanam|s=pengolahan log menjadi chip,2027-03,0.000000
+L2.E3.VOL_PROD,p=chip kayu,2027-03,4488.709677
+L2.E3.INPUT_STASIUN,p=chip kayu|s=pembibitan,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=chip kayu|s=pengolahan log menjadi chip,2027-03,5100.806452
+L2.E3.SHIFT_AKTIF,s=pembibitan,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=pembibitan,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=pengolahan log menjadi chip,2027-03,1.000000
+L2.E3.BIAYA_SHIFT,s=pengolahan log menjadi chip,2027-03,47250000.000000
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.BELI_RP,m=media tanam dan bahan bibit,2027-03,26339435.850226
+L2.E3.BELI_RP,m=kayu bulat kebun sendiri,2027-03,3124115380.693502
+L2.E3.BELI_RP,m=jasa angkut dan penimbunan kayu,2027-03,816129032.258065
+L2.E3.BELI_RP,m=bahan penolong pabrik chip,2027-03,50642574.104356
+L2.E3.UPAH_VARIABEL,,2027-03,67483669.354839
+L2.E3.OVH_PRODUK,p=bibit siap tanam,2027-03,53279735.972812
+L2.E3.BIAYA_PROD,p=bibit siap tanam,2027-03,122922346.278069
+L2.E3.HPP_UNIT,p=bibit siap tanam,2027-03,1711.916431
+L2.E3.AFKIR,p=bibit siap tanam,2027-03,4493331.254011
+L2.E3.SALDO_JADI,p=bibit siap tanam,2027-03,135283091.518607
+L2.E3.PDPT_NETO,p=bibit siap tanam|c=kebun tanam sendiri,2027-03,108262110.972004
+L2.E3.PDPT_NETO,p=bibit siap tanam|c=pabrik pulp dan pembeli chip,2027-03,0.000000
+L2.E3.OVH_PRODUK,p=chip kayu,2027-03,361798041.604002
+L2.E3.BIAYA_PROD,p=chip kayu,2027-03,4982739351.655051
+L2.E3.HPP_UNIT,p=chip kayu,2027-03,1110608.270089
+L2.E3.AFKIR,p=chip kayu,2027-03,0.000000
+L2.E3.SALDO_JADI,p=chip kayu,2027-03,1153599557.963082
+L2.E3.PDPT_NETO,p=chip kayu|c=kebun tanam sendiri,2027-03,0.000000
+L2.E3.PDPT_NETO,p=chip kayu|c=pabrik pulp dan pembeli chip,2027-03,7227851200.000000
+L3.PRD59.PUNGUTAN_BULAN,,2027-03,154217206.406117
+L3.PRD59.PENY_JALAN,,2027-03,109564181.137215
+L2.E3.SALDO_ASET_LAIN,,2027-03,9532083758.937691
+L2.IF.PDPT_INTERNAL,,2027-03,3232377491.665507

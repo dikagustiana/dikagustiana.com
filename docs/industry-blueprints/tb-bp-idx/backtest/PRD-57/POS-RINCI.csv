@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.PRD57.PRODUKSI_ENT,p,unit,Produksi bagian entitas di titik serah
+L3.PRD57.PRODUKSI_BOE,p,boe,Produksi bagian entitas dalam boe
+L3.PRD57.PULIH_VOL,p,unit,Volume pemulihan biaya
+L3.PRD57.HAK_VOL,p,unit,Hak kontraktor atas produksi
+L3.PRD57.HARGA_REAL,"p,c",Rp/unit,Harga realisasi per satuan alami
+L3.PRD57.KLAIM_DMO,"p,c",%,Pengurang harga kewajiban pasar domestik
+L2.E3.VOL_JUAL_BP,"p,c",unit,Volume penjualan setelah skenario
+L2.E3.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L3.PRD57.NILAI_HAK,c,Rp,Nilai hak kontraktor atas jalur
+L2.E3.PDPT_PROGRES,c,Rp,Pendapatan kontrak menurut progres di luar penagihan
+L2.E3.SALDO_ASET_KONTRAK,c,Rp,Saldo aset kontrak per kanal
+L2.E3.SALDO_LIAB_KONTRAK,c,Rp,Saldo liabilitas kontrak per kanal
+L2.E3.VOL_PROD,p,unit,Produksi barang bagus
+L2.E3.INPUT_STASIUN,"p,s",unit,Unit masuk tahap
+L2.E3.JAM_MESIN,s,jam,Jam mesin dibutuhkan
+L2.E3.JAM_TERSEDIA,s,jam,Jam mesin tersedia
+L2.E3.UTIL_PENENTU,-,%,Utilisasi tahap penentu
+L2.E3.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E3.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E3.JAM_ORANG_P,p,jam,Jam orang per produk
+L2.E3.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E3.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E3.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E3.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E3.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E3.OVH_GERAK,p,Rp,Overhead mengikuti kegiatan per objek biaya
+L2.E3.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E3.BIAYA_PROD,p,Rp,Biaya produksi setelah kredit produk ikutan
+L2.E3.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E3.HPP,p,Rp,Beban pokok penjualan per produk
+L2.E3.SALDO_JADI,p,Rp,Saldo barang jadi
+L3.PRD57.ROYALTI_BULAN,-,Rp,Royalti dan pungutan bulan ini
+L3.PRD57.TARIF_DEPLESI,-,Rp/boe,Tarif deplesi per boe
+L3.PRD57.DEPLESI_BULAN,-,Rp,"Deplesi, penghapusan sumur, dan penurunan nilai"
+L3.PRD57.SALDO_EE,-,Rp,Saldo aset eksplorasi dan evaluasi
+L3.PRD57.SALDO_DEPL,-,Rp,Saldo aset minyak dan gas yang dideplesi
+L3.PRD57.PROVISI_BULAN,-,Rp,Penambahan provisi pembongkaran bulan ini
+L2.E3.SALDO_PROVISI_LAIN,-,Rp,Saldo provisi yang dikelola engine
+L3.PRD57.CAPEX_TOTAL,-,Rp,Belanja modal aset minyak dan gas bulan ini
+L3.PRD57.TALANGAN_MITRA,-,Rp,Tagihan mitra bersih dari cash call

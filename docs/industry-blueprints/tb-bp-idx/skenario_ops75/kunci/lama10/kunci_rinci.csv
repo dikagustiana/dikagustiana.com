@@ -1,0 +1,634 @@
+id,indeks,periode,nilai
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-01,12000.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-01,12000.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-01,35000.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-01,0.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-01,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-01,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-01,50000.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-01,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=konstruksi,2027-01,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pengguna tunai,2027-01,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=penyewa komersial,2027-01,7000.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=konstruksi,2027-01,0.000000
+L2.E5.KAP_BULAN,t=kapasitas lajur jalan atau rel,2027-01,2480000.000000
+L2.E5.KAP_BULAN,t=kapasitas terminal dan landasan,2027-01,279000.000000
+L2.E5.KAP_BULAN,t=ruang komersial,2027-01,372000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-01,420000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-01,1750000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-01,30000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-01,230000.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=konstruksi,2027-01,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pengguna tunai,2027-01,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=penyewa komersial,2027-01,294500.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=konstruksi,2027-01,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-01,420000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-01,1750000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-01,30000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-01,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-01,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-01,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-01,230000.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-01,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=konstruksi,2027-01,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=pengguna tunai,2027-01,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=penyewa komersial,2027-01,294500.000000
+L2.E5.TAGIH,t=ruang komersial|c=pemberi konsesi,2027-01,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=konstruksi,2027-01,0.000000
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.870169
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-01,5040000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-01,21000000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-01,1050000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-01,11500000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=konstruksi,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pengguna tunai,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=penyewa komersial,2027-01,2061500000.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pemberi konsesi,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=konstruksi,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-01,20160000.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-01,123480000.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-01,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=konstruksi,2027-01,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pengguna tunai,2027-01,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=penyewa komersial,2027-01,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pemberi konsesi,2027-01,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=konstruksi,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-01,5019840000.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-01,20456520000.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-01,1050000000.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-01,11155000000.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-01,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=konstruksi,2027-01,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pengguna tunai,2027-01,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=penyewa komersial,2027-01,2061500000.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pemberi konsesi,2027-01,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=konstruksi,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pengguna tunai,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=penyewa komersial,2027-01,618450000.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pemberi konsesi,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=konstruksi,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pengguna tunai,2027-01,5019840000.000000
+L2.E5.PDPT_NETO_KANAL,c=pengguna uang elektronik,2027-01,20456520000.000000
+L2.E5.PDPT_NETO_KANAL,c=maskapai dan operator kereta,2027-01,12205000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa komersial,2027-01,2679950000.000000
+L2.E5.PDPT_NETO_KANAL,c=pemberi konsesi,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=konstruksi,2027-01,0.000000
+L2.E5.IF_PDPT_NETO,c=pengguna tunai,2027-01,5019840000.000000
+L2.E5.IF_PDPT_NETO,c=pengguna uang elektronik,2027-01,20456520000.000000
+L2.E5.IF_PDPT_NETO,c=maskapai dan operator kereta,2027-01,12205000000.000000
+L2.E5.IF_PDPT_NETO,c=penyewa komersial,2027-01,2679950000.000000
+L2.E5.IF_PDPT_NETO,c=pemberi konsesi,2027-01,1500000000.000000
+L2.E5.IF_PDPT_NETO,c=konstruksi,2027-01,20880000000.000000
+L2.E5.DIAKUI_MUKA,c=pengguna tunai,2027-01,0.000000
+L2.E5.DIAKUI_MUKA,c=pengguna uang elektronik,2027-01,100000000.000000
+L2.E5.DIAKUI_MUKA,c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.DIAKUI_MUKA,c=penyewa komersial,2027-01,400000000.000000
+L2.E5.DIAKUI_MUKA,c=pemberi konsesi,2027-01,0.000000
+L2.E5.DIAKUI_MUKA,c=konstruksi,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=pengguna tunai,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=pengguna uang elektronik,2027-01,200000000.000000
+L2.E5.SALDO_MUKA,c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=penyewa komersial,2027-01,2800000000.000000
+L2.E5.SALDO_MUKA,c=pemberi konsesi,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=konstruksi,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=pengguna tunai,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=pengguna uang elektronik,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=maskapai dan operator kereta,2027-01,3937096774.193548
+L2.E5.ASET_KONTRAK,c=penyewa komersial,2027-01,332500000.000000
+L2.E5.ASET_KONTRAK,c=pemberi konsesi,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=konstruksi,2027-01,0.000000
+L2.E5.JAM_ORANG_T,t=kapasitas lajur jalan atau rel,2027-01,8800.000000
+L2.E5.JAM_ORANG_T,t=kapasitas terminal dan landasan,2027-01,4600.000000
+L2.E5.JAM_ORANG_T,t=ruang komersial,2027-01,589.000000
+L2.E5.UPAH_VARIABEL,,2027-01,138000000.000000
+L2.E5.UPAH_T,t=kapasitas lajur jalan atau rel,2027-01,560663984.559297
+L2.E5.UPAH_T,t=kapasitas terminal dan landasan,2027-01,293074355.565087
+L2.E5.UPAH_T,t=ruang komersial,2027-01,37526259.875617
+L2.E5.BELI_RP,m=material pemeliharaan jalan dan rel,2027-01,272448387.096774
+L2.E5.ENERGI_T,t=kapasitas lajur jalan atau rel,2027-01,165660000.000000
+L2.E5.ENERGI_T,t=kapasitas terminal dan landasan,2027-01,519570000.000000
+L2.E5.ENERGI_T,t=ruang komersial,2027-01,133055100.000000
+L2.E5.FAKTOR_SERAP,,2027-01,1.000000
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.OVH_T,t=kapasitas lajur jalan atau rel,2027-01,4663928744.792925
+L2.E5.OVH_T,t=kapasitas terminal dan landasan,2027-01,1314982103.977939
+L2.E5.OVH_T,t=ruang komersial,2027-01,108414187.895803
+L2.E5.HPP_T,t=kapasitas lajur jalan atau rel,2027-01,5720252729.352221
+L2.E5.HPP_T,t=kapasitas terminal dan landasan,2027-01,2134526459.543026
+L2.E5.HPP_T,t=ruang komersial,2027-01,278995547.771419
+L2.E5.BUNGA_KAPITAL,o=konsesi jalan tol,2027-01,0.000000
+L2.E5.BUNGA_KAPITAL,o=konsesi jalur rel,2027-01,0.000000
+L2.E5.BUNGA_KAPITAL,o=konsesi bandara,2027-01,2533333333.333333
+L2.E5.TAMBAH_HAK,o=konsesi jalan tol,2027-01,0.000000
+L2.E5.TAMBAH_HAK,o=konsesi jalur rel,2027-01,0.000000
+L2.E5.TAMBAH_HAK,o=konsesi bandara,2027-01,10021333333.333333
+L2.E5.LALIN_PERIODE,o=konsesi jalan tol,2027-01,2179600.000000
+L2.E5.LALIN_PERIODE,o=konsesi jalur rel,2027-01,136225.000000
+L2.E5.LALIN_PERIODE,o=konsesi bandara,2027-01,408675.000000
+L2.E5.AMORT_HAK,o=konsesi jalan tol,2027-01,5151781818.181818
+L2.E5.AMORT_HAK,o=konsesi jalur rel,2027-01,0.000000
+L2.E5.AMORT_HAK,o=konsesi bandara,2027-01,0.000000
+L2.E5.SALDO_HAK,o=konsesi jalan tol,2027-01,2594848218181.818182
+L2.E5.SALDO_HAK,o=konsesi jalur rel,2027-01,0.000000
+L2.E5.SALDO_HAK,o=konsesi bandara,2027-01,330021333333.333333
+L2.E5.BUNGA_EFEKTIF,o=konsesi jalan tol,2027-01,0.000000
+L2.E5.BUNGA_EFEKTIF,o=konsesi jalur rel,2027-01,1125000000.000000
+L2.E5.BUNGA_EFEKTIF,o=konsesi bandara,2027-01,450000000.000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi jalan tol,2027-01,0.000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi jalur rel,2027-01,159525000000.000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi bandara,2027-01,65442000000.000000
+L2.E5.UTANG_KONTRAKTOR,o=konsesi jalan tol,2027-01,0.000000
+L2.E5.UTANG_KONTRAKTOR,o=konsesi jalur rel,2027-01,12890322580.645161
+L2.E5.UTANG_KONTRAKTOR,o=konsesi bandara,2027-01,19335483870.967742
+L2.E5.BAGI_HASIL,o=konsesi jalan tol,2027-01,322890480.000000
+L2.E5.BAGI_HASIL,o=konsesi jalur rel,2027-01,0.000000
+L2.E5.BAGI_HASIL,o=konsesi bandara,2027-01,302709825.000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi jalan tol,2027-01,0.000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi jalur rel,2027-01,0.000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi bandara,2027-01,85602083333.333333
+L2.E5.SALDO_PROVISI,o=konsesi jalan tol,2027-01,19120000000.000000
+L2.E5.SALDO_PROVISI,o=konsesi jalur rel,2027-01,0.000000
+L2.E5.SALDO_PROVISI,o=konsesi bandara,2027-01,5283333333.333333
+L2.E5.BIAYA_PEMBAYARAN,c=pengguna tunai,2027-01,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=pengguna uang elektronik,2027-01,204565200.000000
+L2.E5.BIAYA_PEMBAYARAN,c=maskapai dan operator kereta,2027-01,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=penyewa komersial,2027-01,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=pemberi konsesi,2027-01,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=konstruksi,2027-01,0.000000
+L3.OPS75.LALIN_TOTAL,,2027-01,2430000.000000
+L3.OPS75.YIELD_UNIT,,2027-01,17875.024691
+L3.OPS75.BIAYA_UNIT,,2027-01,6323.342411
+L3.OPS75.PEML_RUTIN_LAJUR,,2027-01,10787260.000000
+L3.OPS75.F_ADP,,2027-01,330021333333.333333
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-02,12000.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-02,12000.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-02,35000.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-02,0.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-02,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-02,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-02,50000.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-02,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=konstruksi,2027-02,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pengguna tunai,2027-02,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=penyewa komersial,2027-02,7000.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=konstruksi,2027-02,0.000000
+L2.E5.KAP_BULAN,t=kapasitas lajur jalan atau rel,2027-02,2072000.000000
+L2.E5.KAP_BULAN,t=kapasitas terminal dan landasan,2027-02,252000.000000
+L2.E5.KAP_BULAN,t=ruang komersial,2027-02,336000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-02,300000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-02,1300000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-02,27000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-02,160000.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=konstruksi,2027-02,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pengguna tunai,2027-02,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=penyewa komersial,2027-02,252000.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=konstruksi,2027-02,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-02,300000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-02,1300000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-02,27000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-02,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-02,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-02,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-02,160000.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-02,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=konstruksi,2027-02,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=pengguna tunai,2027-02,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=penyewa komersial,2027-02,270000.000000
+L2.E5.TAGIH,t=ruang komersial|c=pemberi konsesi,2027-02,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=konstruksi,2027-02,0.000000
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.766541
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-02,3600000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-02,15600000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-02,945000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-02,8000000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=konstruksi,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pengguna tunai,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=penyewa komersial,2027-02,1890000000.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pemberi konsesi,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=konstruksi,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-02,14400000.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-02,91728000.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-02,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=konstruksi,2027-02,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pengguna tunai,2027-02,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=penyewa komersial,2027-02,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pemberi konsesi,2027-02,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=konstruksi,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-02,3585600000.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-02,15196272000.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-02,945000000.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-02,7760000000.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-02,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=konstruksi,2027-02,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pengguna tunai,2027-02,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=penyewa komersial,2027-02,1890000000.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pemberi konsesi,2027-02,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=konstruksi,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pengguna tunai,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=penyewa komersial,2027-02,529200000.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pemberi konsesi,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=konstruksi,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pengguna tunai,2027-02,3585600000.000000
+L2.E5.PDPT_NETO_KANAL,c=pengguna uang elektronik,2027-02,15196272000.000000
+L2.E5.PDPT_NETO_KANAL,c=maskapai dan operator kereta,2027-02,8705000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa komersial,2027-02,2419200000.000000
+L2.E5.PDPT_NETO_KANAL,c=pemberi konsesi,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=konstruksi,2027-02,0.000000
+L2.E5.IF_PDPT_NETO,c=pengguna tunai,2027-02,3585600000.000000
+L2.E5.IF_PDPT_NETO,c=pengguna uang elektronik,2027-02,15196272000.000000
+L2.E5.IF_PDPT_NETO,c=maskapai dan operator kereta,2027-02,8705000000.000000
+L2.E5.IF_PDPT_NETO,c=penyewa komersial,2027-02,2419200000.000000
+L2.E5.IF_PDPT_NETO,c=pemberi konsesi,2027-02,3500000000.000000
+L2.E5.IF_PDPT_NETO,c=konstruksi,2027-02,16700000000.000000
+L2.E5.DIAKUI_MUKA,c=pengguna tunai,2027-02,0.000000
+L2.E5.DIAKUI_MUKA,c=pengguna uang elektronik,2027-02,100000000.000000
+L2.E5.DIAKUI_MUKA,c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.DIAKUI_MUKA,c=penyewa komersial,2027-02,400000000.000000
+L2.E5.DIAKUI_MUKA,c=pemberi konsesi,2027-02,0.000000
+L2.E5.DIAKUI_MUKA,c=konstruksi,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=pengguna tunai,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=pengguna uang elektronik,2027-02,100000000.000000
+L2.E5.SALDO_MUKA,c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=penyewa komersial,2027-02,2400000000.000000
+L2.E5.SALDO_MUKA,c=pemberi konsesi,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=konstruksi,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=pengguna tunai,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=pengguna uang elektronik,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=maskapai dan operator kereta,2027-02,3108928571.428571
+L2.E5.ASET_KONTRAK,c=penyewa komersial,2027-02,337500000.000000
+L2.E5.ASET_KONTRAK,c=pemberi konsesi,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=konstruksi,2027-02,0.000000
+L2.E5.JAM_ORANG_T,t=kapasitas lajur jalan atau rel,2027-02,6508.000000
+L2.E5.JAM_ORANG_T,t=kapasitas terminal dan landasan,2027-02,3200.000000
+L2.E5.JAM_ORANG_T,t=ruang komersial,2027-02,504.000000
+L2.E5.UPAH_VARIABEL,,2027-02,99840000.000000
+L2.E5.UPAH_T,t=kapasitas lajur jalan atau rel,2027-02,562876476.446533
+L2.E5.UPAH_T,t=kapasitas terminal dan landasan,2027-02,276767781.903643
+L2.E5.UPAH_T,t=ruang komersial,2027-02,43590925.649824
+L2.E5.BELI_RP,m=material pemeliharaan jalan dan rel,2027-02,323158755.760369
+L2.E5.ENERGI_T,t=kapasitas lajur jalan atau rel,2027-02,122880639.300000
+L2.E5.ENERGI_T,t=kapasitas terminal dan landasan,2027-02,362524320.000000
+L2.E5.ENERGI_T,t=ruang komersial,2027-02,114195160.800000
+L2.E5.FAKTOR_SERAP,,2027-02,0.958177
+L2.E5.IDLE,,2027-02,228975779.681898
+L2.E5.OVH_T,t=kapasitas lajur jalan atau rel,2027-02,4595395670.705540
+L2.E5.OVH_T,t=kapasitas terminal dan landasan,2027-02,1248415974.115196
+L2.E5.OVH_T,t=ruang komersial,2027-02,118774650.747232
+L2.E5.HPP_T,t=kapasitas lajur jalan atau rel,2027-02,5525202786.452073
+L2.E5.HPP_T,t=kapasitas terminal dan landasan,2027-02,1892508076.018838
+L2.E5.HPP_T,t=ruang komersial,2027-02,276560737.197055
+L2.E5.BUNGA_KAPITAL,o=konsesi jalan tol,2027-02,0.000000
+L2.E5.BUNGA_KAPITAL,o=konsesi jalur rel,2027-02,0.000000
+L2.E5.BUNGA_KAPITAL,o=konsesi bandara,2027-02,2612668888.888889
+L2.E5.TAMBAH_HAK,o=konsesi jalan tol,2027-02,0.000000
+L2.E5.TAMBAH_HAK,o=konsesi jalur rel,2027-02,0.000000
+L2.E5.TAMBAH_HAK,o=konsesi bandara,2027-02,18852668888.888889
+L2.E5.LALIN_PERIODE,o=konsesi jalan tol,2027-02,1631200.000000
+L2.E5.LALIN_PERIODE,o=konsesi jalur rel,2027-02,101950.000000
+L2.E5.LALIN_PERIODE,o=konsesi bandara,2027-02,305850.000000
+L2.E5.AMORT_HAK,o=konsesi jalan tol,2027-02,3855565041.170849
+L2.E5.AMORT_HAK,o=konsesi jalur rel,2027-02,0.000000
+L2.E5.AMORT_HAK,o=konsesi bandara,2027-02,0.000000
+L2.E5.SALDO_HAK,o=konsesi jalan tol,2027-02,2590992653140.647332
+L2.E5.SALDO_HAK,o=konsesi jalur rel,2027-02,0.000000
+L2.E5.SALDO_HAK,o=konsesi bandara,2027-02,348874002222.222222
+L2.E5.BUNGA_EFEKTIF,o=konsesi jalan tol,2027-02,0.000000
+L2.E5.BUNGA_EFEKTIF,o=konsesi jalur rel,2027-02,1196437500.000000
+L2.E5.BUNGA_EFEKTIF,o=konsesi bandara,2027-02,490815000.000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi jalan tol,2027-02,0.000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi jalur rel,2027-02,167021437500.000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi bandara,2027-02,70092815000.000000
+L2.E5.UTANG_KONTRAKTOR,o=konsesi jalan tol,2027-02,0.000000
+L2.E5.UTANG_KONTRAKTOR,o=konsesi jalur rel,2027-02,10703571428.571429
+L2.E5.UTANG_KONTRAKTOR,o=konsesi bandara,2027-02,17839285714.285714
+L2.E5.BAGI_HASIL,o=konsesi jalan tol,2027-02,239248576.000000
+L2.E5.BAGI_HASIL,o=konsesi jalur rel,2027-02,0.000000
+L2.E5.BAGI_HASIL,o=konsesi bandara,2027-02,224295540.000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi jalan tol,2027-02,0.000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi jalur rel,2027-02,0.000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi bandara,2027-02,96208431423.611111
+L2.E5.SALDO_PROVISI,o=konsesi jalan tol,2027-02,14247466666.666667
+L2.E5.SALDO_PROVISI,o=konsesi jalur rel,2027-02,0.000000
+L2.E5.SALDO_PROVISI,o=konsesi bandara,2027-02,5568555555.555556
+L2.E5.BIAYA_PEMBAYARAN,c=pengguna tunai,2027-02,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=pengguna uang elektronik,2027-02,151962720.000000
+L2.E5.BIAYA_PEMBAYARAN,c=maskapai dan operator kereta,2027-02,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=penyewa komersial,2027-02,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=pemberi konsesi,2027-02,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=konstruksi,2027-02,0.000000
+L3.OPS75.LALIN_TOTAL,,2027-02,1787000.000000
+L3.OPS75.YIELD_UNIT,,2027-02,19638.122272
+L3.OPS75.BIAYA_UNIT,,2027-02,7635.321352
+L3.OPS75.PEML_RUTIN_LAJUR,,2027-02,10848279.251216
+L3.OPS75.F_ADP,,2027-02,348874002222.222222
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-03,12600.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-03,12600.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-03,35000.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-03,0.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TARIF_BP,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-03,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-03,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-03,50000.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-03,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TARIF_BP,t=kapasitas terminal dan landasan|c=konstruksi,2027-03,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pengguna tunai,2027-03,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=penyewa komersial,2027-03,7000.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TARIF_BP,t=ruang komersial|c=konstruksi,2027-03,0.000000
+L2.E5.KAP_BULAN,t=kapasitas lajur jalan atau rel,2027-03,2480000.000000
+L2.E5.KAP_BULAN,t=kapasitas terminal dan landasan,2027-03,279000.000000
+L2.E5.KAP_BULAN,t=ruang komersial,2027-03,372000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-03,400000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-03,1720000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-03,30000.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-03,210000.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TERJUAL,t=kapasitas terminal dan landasan|c=konstruksi,2027-03,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pengguna tunai,2027-03,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=penyewa komersial,2027-03,303800.000000
+L2.E5.TERJUAL,t=ruang komersial|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TERJUAL,t=ruang komersial|c=konstruksi,2027-03,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-03,400000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-03,1720000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-03,30000.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-03,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TAGIH,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-03,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-03,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-03,210000.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-03,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TAGIH,t=kapasitas terminal dan landasan|c=konstruksi,2027-03,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=pengguna tunai,2027-03,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=penyewa komersial,2027-03,303800.000000
+L2.E5.TAGIH,t=ruang komersial|c=pemberi konsesi,2027-03,0.000000
+L2.E5.TAGIH,t=ruang komersial|c=konstruksi,2027-03,0.000000
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.850782
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-03,5040000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-03,21672000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-03,1050000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-03,10500000000.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=kapasitas terminal dan landasan|c=konstruksi,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pengguna tunai,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=penyewa komersial,2027-03,2126600000.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=pemberi konsesi,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=ruang komersial|c=konstruksi,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-03,20160000.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-03,127431360.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-03,0.000000
+L2.E5.KLAIM,t=kapasitas terminal dan landasan|c=konstruksi,2027-03,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pengguna tunai,2027-03,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=penyewa komersial,2027-03,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=pemberi konsesi,2027-03,0.000000
+L2.E5.KLAIM,t=ruang komersial|c=konstruksi,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-03,5019840000.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-03,21111128640.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-03,1050000000.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=penyewa komersial,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=pemberi konsesi,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas lajur jalan atau rel|c=konstruksi,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pengguna tunai,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-03,10185000000.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=penyewa komersial,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=pemberi konsesi,2027-03,0.000000
+L2.E5.PDPT_NETO,t=kapasitas terminal dan landasan|c=konstruksi,2027-03,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pengguna tunai,2027-03,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=penyewa komersial,2027-03,2126600000.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=pemberi konsesi,2027-03,0.000000
+L2.E5.PDPT_NETO,t=ruang komersial|c=konstruksi,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pengguna tunai,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=penyewa komersial,2027-03,637980000.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=pemberi konsesi,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=bagi hasil omzet penyewa|c=konstruksi,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=pengguna tunai,2027-03,5019840000.000000
+L2.E5.PDPT_NETO_KANAL,c=pengguna uang elektronik,2027-03,21111128640.000000
+L2.E5.PDPT_NETO_KANAL,c=maskapai dan operator kereta,2027-03,11235000000.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa komersial,2027-03,2764580000.000000
+L2.E5.PDPT_NETO_KANAL,c=pemberi konsesi,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=konstruksi,2027-03,0.000000
+L2.E5.IF_PDPT_NETO,c=pengguna tunai,2027-03,5019840000.000000
+L2.E5.IF_PDPT_NETO,c=pengguna uang elektronik,2027-03,21111128640.000000
+L2.E5.IF_PDPT_NETO,c=maskapai dan operator kereta,2027-03,11235000000.000000
+L2.E5.IF_PDPT_NETO,c=penyewa komersial,2027-03,2764580000.000000
+L2.E5.IF_PDPT_NETO,c=pemberi konsesi,2027-03,1500000000.000000
+L2.E5.IF_PDPT_NETO,c=konstruksi,2027-03,29160000000.000000
+L2.E5.DIAKUI_MUKA,c=pengguna tunai,2027-03,0.000000
+L2.E5.DIAKUI_MUKA,c=pengguna uang elektronik,2027-03,100000000.000000
+L2.E5.DIAKUI_MUKA,c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.DIAKUI_MUKA,c=penyewa komersial,2027-03,400000000.000000
+L2.E5.DIAKUI_MUKA,c=pemberi konsesi,2027-03,0.000000
+L2.E5.DIAKUI_MUKA,c=konstruksi,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=pengguna tunai,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=penyewa komersial,2027-03,2000000000.000000
+L2.E5.SALDO_MUKA,c=pemberi konsesi,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=konstruksi,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=pengguna tunai,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=pengguna uang elektronik,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=maskapai dan operator kereta,2027-03,3624193548.387097
+L2.E5.ASET_KONTRAK,c=penyewa komersial,2027-03,343000000.000000
+L2.E5.ASET_KONTRAK,c=pemberi konsesi,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=konstruksi,2027-03,0.000000
+L2.E5.JAM_ORANG_T,t=kapasitas lajur jalan atau rel,2027-03,8600.000000
+L2.E5.JAM_ORANG_T,t=kapasitas terminal dan landasan,2027-03,4200.000000
+L2.E5.JAM_ORANG_T,t=ruang komersial,2027-03,607.600000
+L2.E5.UPAH_VARIABEL,,2027-03,131040000.000000
+L2.E5.UPAH_T,t=kapasitas lajur jalan atau rel,2027-03,586543645.574152
+L2.E5.UPAH_T,t=kapasitas terminal dan landasan,2027-03,286451547.838539
+L2.E5.UPAH_T,t=ruang komersial,2027-03,41439990.587309
+L2.E5.BELI_RP,m=material pemeliharaan jalan dan rel,2027-03,316274285.714286
+L2.E5.ENERGI_T,t=kapasitas lajur jalan atau rel,2027-03,163192588.425000
+L2.E5.ENERGI_T,t=kapasitas terminal dan landasan,2027-03,478192235.850000
+L2.E5.ENERGI_T,t=ruang komersial,2027-03,138356953.572600
+L2.E5.FAKTOR_SERAP,,2027-03,1.000000
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.OVH_T,t=kapasitas lajur jalan atau rel,2027-03,4921664963.569200
+L2.E5.OVH_T,t=kapasitas terminal dan landasan,2027-03,1331148097.897150
+L2.E5.OVH_T,t=ruang komersial,2027-03,115293796.073601
+L2.E5.HPP_T,t=kapasitas lajur jalan atau rel,2027-03,5999983830.621573
+L2.E5.HPP_T,t=kapasitas terminal dan landasan,2027-03,2102210705.115102
+L2.E5.HPP_T,t=ruang komersial,2027-03,295090740.233509
+L2.E5.BUNGA_KAPITAL,o=konsesi jalan tol,2027-03,0.000000
+L2.E5.BUNGA_KAPITAL,o=konsesi jalur rel,2027-03,0.000000
+L2.E5.BUNGA_KAPITAL,o=konsesi bandara,2027-03,2761919184.259259
+L2.E5.TAMBAH_HAK,o=konsesi jalan tol,2027-03,5150000000.000000
+L2.E5.TAMBAH_HAK,o=konsesi jalur rel,2027-03,0.000000
+L2.E5.TAMBAH_HAK,o=konsesi bandara,2027-03,11497919184.259259
+L2.E5.LALIN_PERIODE,o=konsesi jalan tol,2027-03,2131040.000000
+L2.E5.LALIN_PERIODE,o=konsesi jalur rel,2027-03,133190.000000
+L2.E5.LALIN_PERIODE,o=konsesi bandara,2027-03,399570.000000
+L2.E5.AMORT_HAK,o=konsesi jalan tol,2027-03,5046965735.767967
+L2.E5.AMORT_HAK,o=konsesi jalur rel,2027-03,0.000000
+L2.E5.AMORT_HAK,o=konsesi bandara,2027-03,0.000000
+L2.E5.SALDO_HAK,o=konsesi jalan tol,2027-03,2591095687404.879366
+L2.E5.SALDO_HAK,o=konsesi jalur rel,2027-03,0.000000
+L2.E5.SALDO_HAK,o=konsesi bandara,2027-03,360371921406.481481
+L2.E5.BUNGA_EFEKTIF,o=konsesi jalan tol,2027-03,0.000000
+L2.E5.BUNGA_EFEKTIF,o=konsesi jalur rel,2027-03,1252660781.250000
+L2.E5.BUNGA_EFEKTIF,o=konsesi bandara,2027-03,525696112.500000
+L2.E5.SALDO_PIUT_KONS,o=konsesi jalan tol,2027-03,0.000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi jalur rel,2027-03,172724098281.250000
+L2.E5.SALDO_PIUT_KONS,o=konsesi bandara,2027-03,76442511112.500000
+L2.E5.UTANG_KONTRAKTOR,o=konsesi jalan tol,2027-03,8056451612.903226
+L2.E5.UTANG_KONTRAKTOR,o=konsesi jalur rel,2027-03,14501612903.225806
+L2.E5.UTANG_KONTRAKTOR,o=konsesi bandara,2027-03,22558064516.129032
+L2.E5.BAGI_HASIL,o=konsesi jalan tol,2027-03,321044389.120000
+L2.E5.BAGI_HASIL,o=konsesi jalur rel,2027-03,0.000000
+L2.E5.BAGI_HASIL,o=konsesi bandara,2027-03,300979114.800000
+L2.E5.SALDO_LIAB_KONS,o=konsesi jalan tol,2027-03,0.000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi jalur rel,2027-03,0.000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi bandara,2027-03,93889907812.861690
+L2.E5.SALDO_PROVISI,o=konsesi jalan tol,2027-03,15342449777.777778
+L2.E5.SALDO_PROVISI,o=konsesi jalur rel,2027-03,0.000000
+L2.E5.SALDO_PROVISI,o=konsesi bandara,2027-03,5855679259.259259
+L2.E5.BIAYA_PEMBAYARAN,c=pengguna tunai,2027-03,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=pengguna uang elektronik,2027-03,211111286.400000
+L2.E5.BIAYA_PEMBAYARAN,c=maskapai dan operator kereta,2027-03,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=penyewa komersial,2027-03,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=pemberi konsesi,2027-03,0.000000
+L2.E5.BIAYA_PEMBAYARAN,c=konstruksi,2027-03,0.000000
+L3.OPS75.LALIN_TOTAL,,2027-03,2360000.000000
+L3.OPS75.YIELD_UNIT,,2027-03,18393.604040
+L3.OPS75.BIAYA_UNIT,,2027-03,6579.400764
+L3.OPS75.PEML_RUTIN_LAJUR,,2027-03,10811327.437351
+L3.OPS75.F_ADP,,2027-03,360371921406.481481

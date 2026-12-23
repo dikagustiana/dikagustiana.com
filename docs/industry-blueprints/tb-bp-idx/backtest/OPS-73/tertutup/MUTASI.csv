@@ -1,0 +1,34 @@
+nama,id,lama,baru
+pelanggan baru ditagih penuh di bulan masuk,L2.E10.PEL_TAGIH, * L2.E10.PORSI_AKTIF_BARU[o],
+batas atas jenjang tayang diabaikan,L2.E10.TARIF_PAKAI,"MIN_BATAS(L2.E10.VOL_PEL[o,c], L2.E10.BATAS_ATAS[o,t])","L2.E10.VOL_PEL[o,c]"
+kredit SLA tanpa batas nol di bawah target,L2.E10.KREDIT_SLA,"MAKS(L1.0.NOL, L2.E10.MENIT_HENTI[o] - L2.E10.MENIT_TARGET[o])",(L2.E10.MENIT_HENTI[o] - L2.E10.MENIT_TARGET[o])
+diskon hanya atas pendapatan paket tetap,L2.E10.DISKON,"(L2.E10.PDPT_TETAP[o,c] + L2.E10.PDPT_PAKAI[o,c])","L2.E10.PDPT_TETAP[o,c]"
+saldo prabayar kedaluwarsa tidak diakui sebagai pendapatan,L2.E10.PDPT_KOTOR," + L2.E10.KEDALUWARSA[o,c]",
+kenaikan pendapatan belum ditagih tidak dikurangkan dari tagihan,L2.E10.TAGIH," - (L2.E10.ASET_BELUM_TAGIH[o,c] - AWAL(L2.E10.ASET_BELUM_TAGIH[o,c]))",
+kas prabayar diterima tidak dikenai PPN,L2.E10.IF_DASAR_PPN," + L2.E10.TERIMA_MUKA[o,c]",
+amortisasi komisi dianggap ber-PPN dan berutang,L2.E10.IF_BEBAN_JUAL_NONKAS,"JUMLAH_o(JUMLAH_c(L2.E10.AMORT_KOMISI[o,c]))",L1.0.NOL
+komisi perpanjangan dari pelanggan akhir bulan itu,L2.E10.KOMISI_PERP,"AWAL(L2.E10.PEL_AKHIR[o,c])","L2.E10.PEL_AKHIR[o,c]"
+biaya per jam tanpa jam operasi di pembagi,L2.E10.BIAYA_JAM,(L2.E10.JAM_OPERASI + JUMLAH_h(L2.E10.JAM_FASE[h])),JUMLAH_h(L2.E10.JAM_FASE[h])
+beban penelitian dan pengembangan tidak dibebankan,L2.E10.IF_PL_LAIN,L1.0.NOL - L2.E10.RD_TOTAL,L1.0.NOL
+rilis tanpa kapitalisasi bulan itu,L2.E10.RILIS,(AWAL(L2.E10.ASET_PL_DEV) + L2.E10.KAPITAL_TOTAL),AWAL(L2.E10.ASET_PL_DEV)
+amortisasi perangkat lunak mulai bulan rilis,L2.E10.AMORT_PL,AWAL(L2.E10.ASET_PL_SIAP),(AWAL(L2.E10.ASET_PL_SIAP) + L2.E10.RILIS)
+faktor serap E10 tanpa batas atas 1,L2.E10.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E10.UTIL_PENENTU / L2.E10.KAP_NORMAL)",L2.E10.UTIL_PENENTU / L2.E10.KAP_NORMAL
+bagian mengikuti kegiatan pusat data dibagi menurut jam tenaga,L2.E10.OVH_GERAK,L2.E10.POOL_PUSAT_DATA_GERAK * L2.E10.JAM_MESIN_PLAN[o] / JUMLAH_o(L2.E10.JAM_MESIN_PLAN[o]),L2.E10.POOL_PUSAT_DATA_GERAK * L2.E10.JAM_ORANG_PLAN[o] / JUMLAH_o(L2.E10.JAM_ORANG_PLAN[o])
+provisi kontrak merugi tidak masuk beban pokok,L2.E10.IF_HPP, + L2.E10.BEBAN_RUGI_KONTRAK,
+biaya SDM langsung E10 tanpa porsi biaya bersama,L2.E10.DASAR_SDM,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E10.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+biaya dukungan tidak diindeks inflasi,L2.E10.BIAYA_DUKUNGAN, * L1.1.IDX_INFL,
+komisi batal tidak mengurangi pendapatan,L2.E12.PDPT_SEBELUM_PROMO, - L2.E12.KOMISI_BATAL[c],
+promo pengguna mengurangi pendapatan juga di kanal merchant,L2.E12.ELIGIBLE,L2.E12.PROMO_PENGGUNA[c: L2.E12.PELANGGAN_KONTRAK=PENGGUNA],L2.E12.PROMO_PENGGUNA[c]
+dasar PPN E12 tanpa eliminasi penjualan internal,L2.E12.IF_DASAR_PPN, * (L1.0.SATU - L2.E12.PORSI_INTERNAL[c]),
+target dana titipan tidak dikurangi komisi dipotong,L2.E12.SETOR_T,(L2.E12.TERIMA_T[c] - L2.E12.KOMISI_T[c]) * L2.E12.HARI_TITIP[c],L2.E12.TERIMA_T[c] * L2.E12.HARI_TITIP[c]
+kas dibatasi tidak dikurangi refund dibayar,L2.E12.KAS_DIBATASI_E, - L2.E12.REFUND_BAYAR[c],
+jam tersedia E12 tanpa porsi biaya bersama,L2.E12.JAM_TERSEDIA,L1.9.HC[k=LANGSUNG] * L2.E12.PORSI_BERSAMA,L1.9.HC[k=LANGSUNG]
+tarif pusat layanan dikali transaksi bukan jam layanan,L2.E12.POOL_PUSAT_LAYANAN_GERAK,JUMLAH_c(L2.E12.JAM_PROSES[c]),JUMLAH_c(L2.E12.VOL_JUAL_BP[c])
+penjualan internal tidak dieliminasi dari pendapatan,L1.15.PENDAPATAN, - L2.IF.PDPT_INTERNAL,
+PPN piutang tanpa porsi kredit,L2.E12.PPN_PIUTANG, * L2.E12.PORSI_KREDIT[c],
+PPN piutang dari nilai tagihan penuh,L2.E12.PPN_PIUTANG,L2.E12.IF_DASAR_PPN[c] * L2.E12.PORSI_KREDIT[c],L2.E12.TAGIH_KREDIT[c]
+piutang tanpa PPN di dalam tagihan kredit,L2.E12.IF_DASAR_PIUTANG, + L2.E12.PPN_PIUTANG[c],
+dasar piutang tidak disetarakan ke sebelum PPN,L2.E12.IF_DASAR_PIUTANG, / (L1.0.SATU + L1.13.PORSI_KENA_PPN[c] * L1.13.TARIF_PPN),
+dasar piutang E12 tanpa eliminasi penjualan internal,L2.E12.IF_DASAR_PIUTANG,L2.E12.TAGIH_KREDIT[c] * (L1.0.SATU - L2.E12.PORSI_INTERNAL[c]),L2.E12.TAGIH_KREDIT[c]
+pengurang biaya SDM dari kapitalisasi tidak dicatat,L2.E10.KAPITAL_PENGURANG,L2.E10.KAPITAL_TOTAL,L1.0.NOL
+biaya dikapitalisasi tetap masuk pool operasi layanan,L2.E10.POOL_SDM_OPS, - L2.E10.KAPITAL_PENGURANG,

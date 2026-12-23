@@ -1,0 +1,27 @@
+nama,id,lama,baru
+rute diabaikan: produk masuk semua stasiun,L2.E2.INPUT_STASIUN,"JIKA(L2.E2.LEWAT[p,s], L2.E2.INPUT_RANTAI[p,s], L1.0.NOL)","L2.E2.INPUT_RANTAI[p,s]"
+shift tambahan tidak dibulatkan ke atas,L2.E2.SHIFT_AKTIF,BULAT_ATAS(L2.E2.KURANG_JAM[s] / L2.E2.JAM_PER_SHIFT[s]),(L2.E2.KURANG_JAM[s] / L2.E2.JAM_PER_SHIFT[s])
+biaya shift tanpa indeks upah,L2.E2.BIAYA_SHIFT, * L1.1.IDX_UPAH,
+biaya shift tidak dibayar lewat upah,L2.E2.IF_UPAH_VARIABEL, + JUMLAH_s(L2.E2.BIAYA_SHIFT[s]),
+faktor serap memakai jam termasuk shift tambahan,L2.E2.UTILISASI,L2.E2.JAM_MESIN[s] / L2.E2.JAM_TERSEDIA[s],L2.E2.JAM_MESIN[s] / L2.E2.JAM_EFEKTIF[s]
+overhead tetap diserap lebih dari 100%,L2.E2.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E2.UTIL_PENENTU / L2.E2.KAP_NORMAL)",(L2.E2.UTIL_PENENTU / L2.E2.KAP_NORMAL)
+energi per unit masuk stasiun,L2.E2.ENERGI,"L2.E2.OUTPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT","L2.E2.INPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT"
+tarif listrik memakai jam orang,L2.E2.POOL_LISTRIK_GERAK,JUMLAH_p(L2.E2.JAM_MESIN_P[p]),JUMLAH_p(L2.E2.JAM_ORANG_P[p])
+bagian mengikuti kegiatan ikut nilai pool,L2.E2.POOL_NILAI,L2.E2.POOL_PEML_MESIN_POKOK,L2.E2.POOL_PEML_MESIN
+bagian mengikuti kegiatan tidak masuk overhead per produk,L2.E2.OVH_PRODUK, + L2.E2.OVH_GERAK[p],
+upah harian memakai jam mesin,L2.E2.UPAH_VARIABEL,JUMLAH_s(L2.E2.JAM_ORANG[s: L2.E2.BASIS_UPAH=JAM]),JUMLAH_s(L2.E2.JAM_MESIN[s: L2.E2.BASIS_UPAH=JAM])
+rework diabaikan,L2.E2.PAKAI_STD, * (L1.0.SATU - L2.E2.REWORK_PCT[p]),
+target stok bahan memakai bulan berjalan,L2.E2.STOK_TARGET,BERIKUT(L2.E2.PAKAI_M[m]),L2.E2.PAKAI_M[m]
+retur dihitung dari pendapatan kotor,L2.E2.RETUR,"(L2.E2.PDPT_KOTOR[p,c] - L2.E2.DISKON[p,c]) * ","L2.E2.PDPT_KOTOR[p,c] * "
+penghapusan dari target stok,L2.E2.UNIT_HAPUS,AWAL(L2.E2.STOK_JADI_UNIT[p]),L2.E2.STOK_JADI_TARGET[p]
+unit dihapus tidak diganti produksi,L2.E2.VOL_PROD, + L2.E2.UNIT_HAPUS[p],
+recall tidak dikali peluang,L3.PRD61.GARANSI_RECALL_UNIT,L3.PRD61.PELUANG_RECALL[p] * ,
+garansi per unit diproduksi,L2.E2.BEBAN_GARANSI,L2.E2.VOL_JUAL_P[p] * L2.E2.GARANSI_UNIT[p],L2.E2.VOL_PROD[p] * L2.E2.GARANSI_UNIT[p]
+liabilitas insentif tanpa hari terutang,L2.E2.LIAB_DISKON, * L2.E2.HARI_LIAB_DISKON[p] / L1.1.HARI_KAL,
+aset hak pengembalian tanpa porsi dapat dipulihkan,L2.E2.ASET_HAK, * L2.E2.HAK_KEMBALI_PCT[p],
+piutang PPnBM memakai hari setor,L2.E2.PIUTANG_PPNBM,L1.14.DSO[c],L2.E2.HARI_SETOR_PPNBM[p]
+PPnBM dari pendapatan kotor,L2.E2.PPNBM_PUNGUT,"L2.E2.PDPT_NETO[p,c] * L2.E2.PPNBM_TARIF[p]","L2.E2.PDPT_KOTOR[p,c] * L2.E2.PPNBM_TARIF[p]"
+cadangan usang bahan dari pembelian,L2.E2.CAD_USANG_BAHAN,L2.E2.SALDO_BAHAN[m] * ,L2.E2.BELI_RP[m] * 
+beban usang tanpa barang jadi,L2.E2.BEBAN_USANG, + JUMLAH_p(L2.E2.CAD_USANG_JADI[p] - AWAL(L2.E2.CAD_USANG_JADI[p])),
+bea masuk tidak masuk harga kit,L3.PRD61.HARGA_KIT_DARAT, * (L1.0.SATU + L3.PRD61.TARIF_BEA_KIT),
+energi proses tidak masuk biaya konversi diserap,L2.E2.BIAYA_KONVERSI, + L2.E2.ENERGI[p],

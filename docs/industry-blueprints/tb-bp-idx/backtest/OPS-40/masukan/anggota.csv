@@ -1,0 +1,41 @@
+dimensi,lingkup,anggota,atribut
+t,E5,posisi palet dingin,L2.E5.BASIS_UPAH=JAM
+t,E5,posisi palet beku,L2.E5.BASIS_UPAH=BORONG
+t,E5,area dedicated,L2.E5.BASIS_UPAH=BULANAN
+c,E5,pelanggan kontrak,
+c,E5,pelanggan spot,
+c,E5,pelanggan dedicated,
+q,E5,handling masuk,
+q,E5,handling keluar,
+q,E5,blasting,
+q,E5,jasa tambahan,
+m,E5,bahan pembungkus,
+m,E5,refrigeran,
+j,E5,listrik,
+g,E5,SDM tidak langsung,
+g,E5,staf operasi,
+g,E5,penyusutan aset operasi,
+g,E5,listrik fasilitas,
+g,E5,air dan utilitas,
+g,E5,pemeliharaan peralatan,
+g,E5,pemeliharaan bangunan,
+g,E5,kebersihan dan keamanan,
+g,E5,keselamatan dan mutu,
+g,E5,asuransi operasi,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,bangunan gudang berpendingin,L1.11.TUJUAN=PABRIK
+a,L1,mesin pendingin,L1.11.TUJUAN=PABRIK
+a,L1,rak dan pendingin baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,forklift sewa,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

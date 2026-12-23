@@ -1,0 +1,83 @@
+id,dimensi,satuan,arus_saldo,label_id,akun_penampung,dipakai_di_contoh_PRD-03
+L1.1.KURS,-,Rp/USD,TARIF,Kurs Rp per USD,,
+L1.9.UTANG_GAJI,k,Rp,SALDO,Utang gaji dan upah,TB:Utang gaji dan upah,ya
+L1.9.UTANG_BPJS,k,Rp,SALDO,Utang iuran BPJS bagian perusahaan,TB:Utang iuran BPJS,ya
+L1.9.UTANG_THR,k,Rp,SALDO,Utang THR,TB:Utang THR,ya
+L1.9.UTANG_BONUS,k,Rp,SALDO,Utang bonus,TB:Utang bonus,ya
+L1.9.LIAB_IMBALAN,-,Rp,SALDO,Liabilitas imbalan kerja,TB:Liabilitas imbalan kerja,ya
+L1.11.HARGA_AWAL,a,Rp,SALDO,Harga perolehan saldo awal,TB:Aset tetap – harga perolehan per kelas,
+L1.11.AKUM_AWAL,a,Rp,SALDO,Akumulasi penyusutan saldo awal,TB:Akumulasi penyusutan per kelas,
+L1.11.ADP,a,Rp,SALDO,Aset dalam penyelesaian,TB:Aset dalam penyelesaian,ya
+L1.11.HARGA,a,Rp,SALDO,Harga perolehan,TB:Aset tetap – harga perolehan per kelas,ya
+L1.11.AKUM,a,Rp,SALDO,Akumulasi penyusutan,TB:Akumulasi penyusutan per kelas,ya
+L1.12.ROU,l,Rp,SALDO,Aset hak guna,TB:Aset hak guna,ya
+L1.12.LIAB_SEWA,l,Rp,SALDO,Liabilitas sewa,TB:Liabilitas sewa,ya
+L1.12.PINJAMAN,f,Rp,SALDO,Saldo pinjaman,TB:Utang bank,ya
+L1.12.DERIVATIF_NW,-,Rp,SALDO,Nilai wajar derivatif neto,TB:Aset (liabilitas) derivatif neto,
+L1.12.KAS_DIBATASI_LAIN,-,Rp,SALDO,Kas dibatasi lain,TB:Kas dibatasi lain,
+L1.12.PREPAID_AMORT_AWAL,-,Rp,MEMO,Amortisasi saldo pembuka biaya dibayar di muka,,
+L1.12.PREPAID_SISA_AWAL,-,Rp,MEMO,Sisa saldo pembuka belum diamortisasi,,
+L1.12.PREPAID_SALDO,-,Rp,SALDO,Biaya dibayar di muka,TB:Biaya dibayar di muka,ya
+L1.12.AKRUAL,-,Rp,SALDO,Beban akrual,TB:Beban akrual,ya
+L1.12.PROVISI,-,Rp,SALDO,Provisi,TB:Provisi,ya
+L1.13.PAJAK_TANGGUHAN_SALDO,-,Rp,SALDO,Aset (liabilitas) pajak tangguhan neto,TB:Aset (liabilitas) pajak tangguhan neto,ya
+L1.13.UTANG_PPH,-,Rp,SALDO,Utang (lebih bayar) PPh badan,TB:Utang PPh badan,ya
+L1.13.SALDO_PPH_FINAL,-,Rp,SALDO,Utang (dibayar di muka) PPh final,TB:Utang (dibayar di muka) PPh final,
+L1.13.SALDO_PPN,-,Rp,SALDO,Saldo PPN kurang (lebih) bayar,TB:Utang PPN (PPN keluaran),ya
+L1.13.AKUM_OCI,-,Rp,SALDO,Akumulasi penghasilan komprehensif lain,TB:Penghasilan komprehensif lain – akumulasi,ya
+L1.13.MODAL,-,Rp,SALDO,Modal disetor,TB:Modal disetor,ya
+L1.13.SALDO_LABA,-,Rp,SALDO,Saldo laba,TB:Saldo laba,ya
+L1.14.PIUTANG,c,Rp,SALDO,Piutang usaha termasuk PPN,TB:Piutang usaha,ya
+L1.14.CKPN_SALDO,c,Rp,SALDO,Cadangan kerugian piutang,TB:Cadangan kerugian piutang,ya
+L1.14.PIUTANG_TALANGAN,-,Rp,SALDO,Piutang dana talangan,TB:Piutang dana talangan pelanggan,
+L1.14.UTANG_BAHAN,-,Rp,SALDO,Utang usaha bahan termasuk PPN,TB:Utang usaha,ya
+L1.14.UTANG_LAIN,-,Rp,SALDO,Utang opex termasuk PPN,TB:Utang lain-lain dan utang capex,ya
+L1.14.UM_PELANGGAN,c,Rp,SALDO,Uang muka pelanggan,TB:Uang muka pelanggan,
+L1.14.UM_PEMASOK,-,Rp,SALDO,Uang muka pemasok,TB:Uang muka pembelian,
+L1.15.KAS,-,Rp,SALDO,Kas dan setara kas,TB:Kas dan bank,ya
+L1.15.MK_ASET,-,Rp,SUBTOTAL,Aset modal kerja,,
+L1.15.MK_LIAB,-,Rp,SUBTOTAL,Liabilitas modal kerja,,
+L1.16.AKTUAL_GL,n,Rp,SALDO,Saldo atau mutasi GL,TB:Akun menurut pemetaan GL,
+L2.E3.STOK_IKUTAN_UNIT,b,unit,KUANTITAS,Stok produk ikutan akhir,,
+L2.E3.SALDO_IKUTAN,b,Rp,SALDO,Saldo persediaan produk ikutan,TB:Persediaan produk ikutan,
+L2.E3.STOK_UNIT,m,satuan,KUANTITAS,Stok bahan akhir,,ya
+L2.E3.SALDO_BAHAN,m,Rp,SALDO,Saldo persediaan bahan,TB:Persediaan bahan baku dan kemasan,ya
+L2.E3.STOK_JADI_UNIT,p,unit,KUANTITAS,Stok barang jadi akhir,,ya
+L2.E3.SALDO_WIP,p,Rp,SALDO,Saldo barang dalam proses,TB:Persediaan barang dalam proses,ya
+L2.E3.SALDO_JADI,p,Rp,SALDO,Saldo barang jadi,TB:Persediaan barang jadi,ya
+L2.E3.SALDO_ASET_LAIN,-,Rp,SALDO,Saldo aset tetap yang dikelola engine,TB:Aset tetap yang dikelola engine,
+L2.E3.SALDO_HAK_BAHAN,-,Rp,SALDO,Saldo hak ambil-atau-bayar bahan,TB:Uang muka – hak ambil-atau-bayar bahan,
+L2.E3.SALDO_PROVISI_LAIN,-,Rp,SALDO,Saldo provisi yang dikelola engine,TB:Provisi yang dikelola engine,
+L2.E3.SALDO_UTANG_ROYALTI,-,Rp,SALDO,Saldo utang royalti dan iuran,TB:Utang royalti dan iuran,
+L2.E3.SALDO_ASET_KONTRAK,c,Rp,SALDO,Saldo aset kontrak per kanal,TB:Aset kontrak,
+L2.E3.SALDO_LIAB_KONTRAK,c,Rp,SALDO,Saldo liabilitas kontrak per kanal,TB:Liabilitas kontrak,
+L2.E3.PITA_STOK_UNIT,p,unit,KUANTITAS,Persediaan pita akhir,,
+L2.E3.PITA_SALDO,p,Rp,SALDO,Saldo persediaan pita cukai,TB:Persediaan pita cukai,
+L2.E3.CUKAI_JADI_SALDO,p,Rp,SALDO,Cukai dan pajak rokok melekat di persediaan barang jadi,TB:Persediaan barang jadi,
+L2.E3.UTANG_CUKAI,p,Rp,SALDO,Saldo utang cukai berjangka,TB:Utang cukai,
+L2.E3.UTANG_PAJAK_ROKOK,p,Rp,SALDO,Saldo utang pajak rokok berjangka,TB:Utang pajak rokok,
+L2.E3.CAD_NRV,p,Rp,SALDO,Saldo cadangan penurunan nilai persediaan barang jadi,TB:Penyisihan penurunan nilai persediaan,
+L2.E3.KEM_PASAR,q,unit,KUANTITAS,Kemasan di pasar akhir bulan,,
+L2.E3.KEM_MILIK,q,unit,KUANTITAS,Kemasan dimiliki akhir bulan,,
+L2.E3.SALDO_KEMASAN,q,Rp,SALDO,Saldo kemasan beredar neto,TB:Kemasan beredar – nilai tercatat neto,
+L2.E3.SALDO_JAMINAN,q,Rp,SALDO,Saldo liabilitas jaminan kemasan,TB:Jaminan kemasan dari distributor,
+L2.E10.PEL_AKHIR,"o,c",pelanggan,KUANTITAS,Pelanggan akhir bulan,,
+L2.E10.ARPU_BP,"o,c",Rp/pelanggan,TARIF,Harga paket setelah skenario,,
+L2.E10.LIS_TERPASANG,"o,c",unit,KUANTITAS,Lisensi terpasang akhir bulan,,
+L2.E10.ASET_BUNDEL,"o,c",Rp,SALDO,Aset kontrak bundel perangkat,TB:Aset kontrak – alokasi harga bundel perangkat,
+L2.E10.SALDO_AKTIVASI,"o,c",Rp,SALDO,Pendapatan aktivasi ditangguhkan,TB:Liabilitas kontrak – pendapatan aktivasi ditangguhkan,
+L2.E10.SALDO_MUKA,"o,c",Rp,SALDO,Liabilitas kontrak prabayar,TB:Liabilitas kontrak – pendapatan langganan diterima di muka,
+L2.E10.SALDO_MUKA_GL,-,Rp,SALDO,Saldo diterima di muka menurut buku besar,TB:Liabilitas kontrak – pendapatan langganan diterima di muka,
+L2.E10.ASET_BELUM_TAGIH,"o,c",Rp,SALDO,Pendapatan pascabayar belum ditagih,TB:Aset kontrak – pendapatan langganan belum ditagih,
+L2.E10.SALDO_PUNGUTAN,-,Rp,SALDO,Utang pungutan regulator,TB:Utang pungutan regulator,
+L2.E10.STOK_UNIT,v,unit,KUANTITAS,Stok perangkat akhir,,ya
+L2.E10.SALDO_PERANGKAT,v,Rp,SALDO,Saldo persediaan perangkat,TB:Persediaan perangkat bundel,
+L2.E10.PERSEDIAAN_GL,v,Rp,SALDO,Saldo persediaan perangkat menurut buku besar,TB:Persediaan perangkat bundel,
+L2.E10.ASET_PERANGKAT,v,Rp,SALDO,Nilai buku perangkat di lokasi pelanggan,"TB:Aset tetap – perangkat di lokasi pelanggan, nilai buku (kelolaan engine)",
+L2.E10.ASET_PL_DEV,-,Rp,SALDO,Perangkat lunak dalam pengembangan,TB:Aset takberwujud – perangkat lunak dalam pengembangan,
+L2.E10.ASET_PL_SIAP,-,Rp,SALDO,Perangkat lunak siap pakai,"TB:Aset takberwujud – perangkat lunak siap pakai, nilai buku",
+L2.E10.ASET_KOMISI,"o,c",Rp,SALDO,Aset biaya memperoleh kontrak,TB:Aset biaya memperoleh kontrak,
+L2.E10.ASET_KOMISI_GL,-,Rp,SALDO,Aset biaya memperoleh kontrak menurut buku besar,TB:Aset biaya memperoleh kontrak,
+L2.E10.SALDO_GARANSI,-,Rp,SALDO,Provisi garansi,TB:Provisi garansi langganan dan perangkat,
+L2.E10.PROVISI_RUGI,-,Rp,SALDO,Provisi kontrak merugi,TB:Provisi kontrak merugi,
+L3.OPS78.ASET_TOP_PEMASOK,-,Rp,SALDO,Aset ambil-atau-bayar menurut pernyataan pemasok,TB:Biaya dibayar di muka,

@@ -1,0 +1,28 @@
+nama,id,lama,baru
+komisi batal penuh tanpa porsi yang dibalik pemasok,L2.E12.KOMISI_BATAL, * L2.E12.PORSI_KOMISI_BALIK[c],
+refund paket prinsipal tidak mengurangi pendapatan,L2.E12.PDPT_SEBELUM_PROMO, - L2.E12.REFUND_PRINS[c],
+pengurang pendapatan tidak dibatasi pendapatan kanal,L2.E12.PENGURANG_PROMO,"MIN(L2.E12.ELIGIBLE[c], MAKS(L1.0.NOL, L2.E12.PDPT_SEBELUM_PROMO[c]))",L2.E12.ELIGIBLE[c]
+promo pengguna mengurangi pendapatan juga di kanal merchant,L2.E12.ELIGIBLE,L2.E12.PROMO_PENGGUNA[c: L2.E12.PELANGGAN_KONTRAK=PENGGUNA],L2.E12.PROMO_PENGGUNA[c]
+poin kedaluwarsa dihitung dari poin terbit bulan itu,L2.E12.POIN_HANGUS,AWAL(L2.E12.LIAB_POIN[c]),L2.E12.POIN_TERBIT[c]
+dasar PPN prinsipal memakai pendapatan neto,L2.E12.IF_DASAR_PPN,L2.E12.NILAI_TAGIH[c: L2.E12.PERAN=PRINSIPAL],L2.E12.PDPT_NETO[c: L2.E12.PERAN=PRINSIPAL]
+nilai ditagih tidak dikurangi refund,L2.E12.NILAI_TAGIH, - L2.E12.REFUND_GTV[c],
+target dana titipan tidak dikurangi komisi dipotong,L2.E12.SETOR_T,(L2.E12.TERIMA_T[c] - L2.E12.KOMISI_T[c]) * L2.E12.HARI_TITIP[c],L2.E12.TERIMA_T[c] * L2.E12.HARI_TITIP[c]
+kewajiban baru ke pemasok tidak dikurangi komisi neto,L2.E12.BARU_K, - L2.E12.KOMISI_NETO[c],
+kas dibatasi tidak dikurangi refund dibayar,L2.E12.KAS_DIBATASI_E, - L2.E12.REFUND_BAYAR[c],
+dana jamaah dipakai hanya dari setoran bulan itu,L2.E12.JAMAAH_DIPAKAI,"MIN(AWAL(L2.E12.DANA_JAMAAH[c]) + L2.E12.SETORAN_JAMAAH[c], ","MIN(L2.E12.SETORAN_JAMAAH[c], "
+uang muka pelanggan dari NTB prinsipal bulan itu bukan bulan berikut,L2.E12.UM_PELANGGAN,BERIKUT(L2.E12.GTV_P_TUNAI[c]),L2.E12.GTV_P_TUNAI[c]
+target stok blok dari pemakaian bulan itu bukan bulan berikut,L2.E12.STOK_TARGET,BERIKUT(L2.E12.UNIT_PAKAI[c]),L2.E12.UNIT_PAKAI[c]
+unit batal tidak kembali ke blok,L2.E12.UNIT_PAKAI, * (L1.0.SATU - L2.E12.REFUND_PCT[c]),
+beban blok dinilai harga beli bukan harga rata-rata,L2.E12.HPP_BLOK_RP,L2.E12.HARGA_RATA[c],L2.E12.HARGA_BELI_BP[c]
+utang biaya langsung tidak dikurangi deposit dipakai,L2.E12.UTANG_BIAYA, - L2.E12.DEPOSIT_PAKAI[c],
+biaya pihak ketiga hanya dari unit blok dipakai,L2.E12.BIAYA_PIHAK3,L2.E12.VOL_JUAL_BP[c],L2.E12.UNIT_PAKAI[c]
+penerimaan tunai termasuk bagian kredit,L2.E12.PENERIMAAN, * (L1.0.SATU - L2.E12.PORSI_KREDIT[c]),
+tarif pusat layanan dikali unit terjual bukan jam layanan,L2.E12.POOL_PUSAT_LAYANAN_GERAK,JUMLAH_c(L2.E12.JAM_PROSES[c]),JUMLAH_c(L2.E12.VOL_JUAL_BP[c])
+bagian mengikuti kegiatan sistem reservasi ikut nilai pool,L2.E12.POOL_NILAI,L2.E12.POOL_SISTEM_POKOK,L2.E12.POOL_SISTEM
+beban promo dianggap ber-PPN dan berutang,L2.E12.IF_BEBAN_JUAL_NONKAS,JUMLAH_c(L2.E12.BEBAN_PROMO[c]),L1.0.NOL
+upah layanan dibagi menurut unit terjual bukan jam layanan,L2.E12.UPAH_KANAL,L2.E12.JAM_PROSES[c] / JUMLAH_c(L2.E12.JAM_PROSES[c]),L2.E12.VOL_JUAL_BP[c] / JUMLAH_c(L2.E12.VOL_JUAL_BP[c])
+pool berbasis jam layanan dialokasi menurut jam sistem,L2.E12.DRIVER,"L2.E12.JAM_PROSES[c], L2.E12.JAM_SISTEM[c]","L2.E12.JAM_SISTEM[c], L2.E12.JAM_PROSES[c]"
+PPN piutang tanpa porsi kredit,L2.E12.PPN_PIUTANG, * L2.E12.PORSI_KREDIT[c],
+PPN piutang dari nilai tagihan penuh,L2.E12.PPN_PIUTANG,L2.E12.IF_DASAR_PPN[c] * L2.E12.PORSI_KREDIT[c],L2.E12.TAGIH_KREDIT[c]
+piutang tanpa PPN di dalam tagihan kredit,L2.E12.IF_DASAR_PIUTANG, + L2.E12.PPN_PIUTANG[c],
+dasar piutang tidak disetarakan ke sebelum PPN,L2.E12.IF_DASAR_PIUTANG, / (L1.0.SATU + L1.13.PORSI_KENA_PPN[c] * L1.13.TARIF_PPN),

@@ -1,0 +1,487 @@
+id,indeks,periode,nilai
+L3.OPS41.PELEPASAN_UNIT,v=mobil penumpang,2027-01,2.400000
+L2.E6.UNIT_AKHIR,v=mobil penumpang,2027-01,129.600000
+L2.E6.UNIT_HARI_SIAP,v=mobil penumpang,2027-01,3480.000000
+L2.E6.JARAK_TOTAL,v=mobil penumpang,2027-01,111420.000000
+L2.E6.PAKAI,v=mobil penumpang|m=bahan bakar,2027-01,9181.008000
+L2.E6.PAKAI,v=mobil penumpang|m=ban,2027-01,11.142000
+L2.E6.PAKAI,v=mobil penumpang|m=pelumas,2027-01,56.824200
+L2.E6.BEBAN_BBM,v=mobil penumpang,2027-01,91546169.923005
+L2.E6.BEBAN_BAHAN_AWAT,v=mobil penumpang,2027-01,16435041.639327
+L2.E6.BEBAN_UJ,v=mobil penumpang,2027-01,25752600.000000
+L2.E6.BEBAN_TANGANI,v=mobil penumpang,2027-01,0.000000
+L2.E6.SEWA_VENDOR,v=mobil penumpang,2027-01,0.000000
+L2.E6.BEBAN_SERVIS,v=mobil penumpang,2027-01,52923852.000000
+L2.E6.KLAIM_PULIH,v=mobil penumpang,2027-01,18000000.000000
+L2.E6.DOCKING_AMORT,v=mobil penumpang,2027-01,3000000.000000
+L2.E6.DOCKING_SALDO,v=mobil penumpang,2027-01,33000000.000000
+L2.E6.LABA_LEPAS,v=mobil penumpang,2027-01,0.000000
+L2.E6.PENY_UNIT,v=mobil penumpang,2027-01,106000000.000000
+L2.E6.ASET_UNIT_SALDO,v=mobil penumpang,2027-01,5654000000.000000
+L2.E6.UPAH_ARMADA,v=mobil penumpang,2027-01,236892084.545455
+L2.E6.OVH_GERAK,v=mobil penumpang,2027-01,24457440.000000
+L2.E6.OVH_ARMADA,v=mobil penumpang,2027-01,533428461.002404
+L2.E6.HPP,v=mobil penumpang,2027-01,1095978209.110191
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=kontrak korporat,2027-01,1738.500000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=kontrak korporat,2027-01,316129.032258
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=kontrak korporat,2027-01,549590322.580645
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=kontrak korporat,2027-01,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=kontrak korporat,2027-01,5495903.225806
+L2.E6.PDPT_NETO,v=mobil penumpang|c=kontrak korporat,2027-01,516614903.225806
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=sewa harian,2027-01,655.500000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=sewa harian,2027-01,480000.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=sewa harian,2027-01,314640000.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=sewa harian,2027-01,13110000.000000
+L2.E6.KLAIM,v=mobil penumpang|c=sewa harian,2027-01,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=sewa harian,2027-01,327750000.000000
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=sewa dengan sopir,2027-01,427.500000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=sewa dengan sopir,2027-01,690000.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=sewa dengan sopir,2027-01,294975000.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=sewa dengan sopir,2027-01,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=sewa dengan sopir,2027-01,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=sewa dengan sopir,2027-01,312075000.000000
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=shuttle karyawan,2027-01,0.000000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=shuttle karyawan,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=shuttle karyawan,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=shuttle karyawan,2027-01,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=shuttle karyawan,2027-01,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=shuttle karyawan,2027-01,0.000000
+L3.OPS41.PELEPASAN_UNIT,v=minibus dan van,2027-01,0.833333
+L2.E6.UNIT_AKHIR,v=minibus dan van,2027-01,59.166667
+L2.E6.UNIT_HARI_SIAP,v=minibus dan van,2027-01,1560.000000
+L2.E6.JARAK_TOTAL,v=minibus dan van,2027-01,131328.586957
+L2.E6.PAKAI,v=minibus dan van|m=bahan bakar,2027-01,14879.528902
+L2.E6.PAKAI,v=minibus dan van|m=ban,2027-01,13.132859
+L2.E6.PAKAI,v=minibus dan van|m=pelumas,2027-01,93.768611
+L2.E6.BEBAN_BBM,v=minibus dan van,2027-01,148367573.718777
+L2.E6.BEBAN_BAHAN_AWAT,v=minibus dan van,2027-01,20955992.760852
+L2.E6.BEBAN_UJ,v=minibus dan van,2027-01,47222136.000000
+L2.E6.BEBAN_TANGANI,v=minibus dan van,2027-01,11294277.120000
+L2.E6.SEWA_VENDOR,v=minibus dan van,2027-01,73656000.000000
+L2.E6.BEBAN_SERVIS,v=minibus dan van,2027-01,50466780.260870
+L2.E6.KLAIM_PULIH,v=minibus dan van,2027-01,0.000000
+L2.E6.DOCKING_AMORT,v=minibus dan van,2027-01,14400000.000000
+L2.E6.DOCKING_SALDO,v=minibus dan van,2027-01,21600000.000000
+L2.E6.LABA_LEPAS,v=minibus dan van,2027-01,0.000000
+L2.E6.PENY_UNIT,v=minibus dan van,2027-01,0.000000
+L2.E6.ASET_UNIT_SALDO,v=minibus dan van,2027-01,0.000000
+L2.E6.UPAH_ARMADA,v=minibus dan van,2027-01,315856112.727273
+L2.E6.OVH_GERAK,v=minibus dan van,2027-01,10963680.000000
+L2.E6.OVH_ARMADA,v=minibus dan van,2027-01,270543285.816670
+L2.E6.HPP,v=minibus dan van,2027-01,958140385.604441
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=kontrak korporat,2027-01,494.100000
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=kontrak korporat,2027-01,477419.354839
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=kontrak korporat,2027-01,235892903.225806
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=kontrak korporat,2027-01,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=kontrak korporat,2027-01,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=kontrak korporat,2027-01,226457187.096774
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=sewa harian,2027-01,124.200000
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=sewa harian,2027-01,740000.000000
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=sewa harian,2027-01,91908000.000000
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=sewa harian,2027-01,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=sewa harian,2027-01,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=sewa harian,2027-01,91908000.000000
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=sewa dengan sopir,2027-01,270.000000
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=sewa dengan sopir,2027-01,1000000.000000
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=sewa dengan sopir,2027-01,270000000.000000
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=sewa dengan sopir,2027-01,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=sewa dengan sopir,2027-01,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=sewa dengan sopir,2027-01,283500000.000000
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=shuttle karyawan,2027-01,669.600000
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=shuttle karyawan,2027-01,548387.096774
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=shuttle karyawan,2027-01,367200000.000000
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=shuttle karyawan,2027-01,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=shuttle karyawan,2027-01,1836000.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=shuttle karyawan,2027-01,365364000.000000
+L3.OPS41.PELEPASAN_UNIT,v=bus pariwisata,2027-01,0.200000
+L2.E6.UNIT_AKHIR,v=bus pariwisata,2027-01,23.800000
+L2.E6.UNIT_HARI_SIAP,v=bus pariwisata,2027-01,648.000000
+L2.E6.JARAK_TOTAL,v=bus pariwisata,2027-01,106363.636364
+L2.E6.PAKAI,v=bus pariwisata|m=bahan bakar,2027-01,30675.272727
+L2.E6.PAKAI,v=bus pariwisata|m=ban,2027-01,15.954545
+L2.E6.PAKAI,v=bus pariwisata|m=pelumas,2027-01,216.981818
+L2.E6.BEBAN_BBM,v=bus pariwisata,2027-01,305870959.869052
+L2.E6.BEBAN_BAHAN_AWAT,v=bus pariwisata,2027-01,31553522.510988
+L2.E6.BEBAN_UJ,v=bus pariwisata,2027-01,103733280.000000
+L2.E6.BEBAN_TANGANI,v=bus pariwisata,2027-01,30274214.400000
+L2.E6.SEWA_VENDOR,v=bus pariwisata,2027-01,100800000.000000
+L2.E6.BEBAN_SERVIS,v=bus pariwisata,2027-01,66811636.363636
+L2.E6.KLAIM_PULIH,v=bus pariwisata,2027-01,0.000000
+L2.E6.DOCKING_AMORT,v=bus pariwisata,2027-01,15000000.000000
+L2.E6.DOCKING_SALDO,v=bus pariwisata,2027-01,225000000.000000
+L2.E6.LABA_LEPAS,v=bus pariwisata,2027-01,0.000000
+L2.E6.PENY_UNIT,v=bus pariwisata,2027-01,0.000000
+L2.E6.ASET_UNIT_SALDO,v=bus pariwisata,2027-01,0.000000
+L2.E6.UPAH_ARMADA,v=bus pariwisata,2027-01,315856112.727273
+L2.E6.OVH_GERAK,v=bus pariwisata,2027-01,4554144.000000
+L2.E6.OVH_ARMADA,v=bus pariwisata,2027-01,143703023.847593
+L2.E6.HPP,v=bus pariwisata,2027-01,1129867549.718543
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=kontrak korporat,2027-01,0.000000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=kontrak korporat,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=kontrak korporat,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=kontrak korporat,2027-01,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=kontrak korporat,2027-01,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=kontrak korporat,2027-01,0.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=sewa harian,2027-01,0.000000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=sewa harian,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=sewa harian,2027-01,0.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=sewa harian,2027-01,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=sewa harian,2027-01,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=sewa harian,2027-01,0.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=sewa dengan sopir,2027-01,360.000000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=sewa dengan sopir,2027-01,3500000.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=sewa dengan sopir,2027-01,1260000000.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=sewa dengan sopir,2027-01,54000000.000000
+L2.E6.KLAIM,v=bus pariwisata|c=sewa dengan sopir,2027-01,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=sewa dengan sopir,2027-01,1368000000.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=shuttle karyawan,2027-01,223.200000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=shuttle karyawan,2027-01,1645161.290323
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=shuttle karyawan,2027-01,367200000.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=shuttle karyawan,2027-01,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=shuttle karyawan,2027-01,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=shuttle karyawan,2027-01,367200000.000000
+L2.E6.BELI_UNIT,m=bahan bakar,2027-01,53619.110980
+L2.E6.BELI_RP,m=bahan bakar,2027-01,536191109.797630
+L2.E6.HARGA_RATA,m=bahan bakar,2027-01,9971.254782
+L2.E6.SALDO_BAHAN,m=bahan bakar,2027-01,78606406.286796
+L2.E6.BELI_UNIT,m=ban,2027-01,35.348760
+L2.E6.BELI_RP,m=ban,2027-01,42418511.848145
+L2.E6.HARGA_RATA,m=ban,2027-01,1173456.762880
+L2.E6.SALDO_BAHAN,m=ban,2027-01,41211045.481453
+L2.E6.BELI_UNIT,m=pelumas,2027-01,329.063390
+L2.E6.BELI_RP,m=pelumas,2027-01,19743803.383533
+L2.E6.HARGA_RATA,m=pelumas,2027-01,59136.536675
+L2.E6.SALDO_BAHAN,m=pelumas,2027-01,12506712.839058
+L2.E6.KASBON_SALDO,,2027-01,17100775.741935
+L2.E6.PIUTANG_KLAIM,,2027-01,11612903.225806
+L2.E6.UPAH_VARIABEL,,2027-01,114267510.000000
+L2.E6.POOL_ASURANSI,,2027-01,153612000.000000
+L2.E6.POOL_BENGKEL_GERAK,,2027-01,28553760.000000
+L2.E6.POOL_UTILITAS_GERAK,,2027-01,11421504.000000
+L2.E6.UTIL_ARMADA,,2027-01,0.842595
+L2.E6.FAKTOR_SERAP,,2027-01,1.000000
+L2.E6.IDLE,,2027-01,0.000000
+L3.OPS41.PELEPASAN_UNIT,v=mobil penumpang,2027-02,2.592000
+L2.E6.UNIT_AKHIR,v=mobil penumpang,2027-02,127.008000
+L2.E6.UNIT_HARI_SIAP,v=mobil penumpang,2027-02,3499.200000
+L2.E6.JARAK_TOTAL,v=mobil penumpang,2027-02,106920.000000
+L2.E6.PAKAI,v=mobil penumpang|m=bahan bakar,2027-02,8810.208000
+L2.E6.PAKAI,v=mobil penumpang|m=ban,2027-02,10.692000
+L2.E6.PAKAI,v=mobil penumpang|m=pelumas,2027-02,54.529200
+L2.E6.BEBAN_BBM,v=mobil penumpang,2027-02,88068051.899140
+L2.E6.BEBAN_BAHAN_AWAT,v=mobil penumpang,2027-02,16030530.019822
+L2.E6.BEBAN_UJ,v=mobil penumpang,2027-02,24622122.666240
+L2.E6.BEBAN_TANGANI,v=mobil penumpang,2027-02,0.000000
+L2.E6.SEWA_VENDOR,v=mobil penumpang,2027-02,0.000000
+L2.E6.BEBAN_SERVIS,v=mobil penumpang,2027-02,55468498.032000
+L2.E6.KLAIM_PULIH,v=mobil penumpang,2027-02,0.000000
+L2.E6.DOCKING_AMORT,v=mobil penumpang,2027-02,3000000.000000
+L2.E6.DOCKING_SALDO,v=mobil penumpang,2027-02,30000000.000000
+L2.E6.LABA_LEPAS,v=mobil penumpang,2027-02,-114000000.000000
+L2.E6.PENY_UNIT,v=mobil penumpang,2027-02,106000000.000000
+L2.E6.ASET_UNIT_SALDO,v=mobil penumpang,2027-02,5034000000.000000
+L2.E6.UPAH_ARMADA,v=mobil penumpang,2027-02,248780756.345955
+L2.E6.OVH_GERAK,v=mobil penumpang,2027-02,24739931.865600
+L2.E6.OVH_ARMADA,v=mobil penumpang,2027-02,552986580.101365
+L2.E6.HPP,v=mobil penumpang,2027-02,1094956539.064522
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=kontrak korporat,2027-02,1692.900000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=kontrak korporat,2027-02,350000.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=kontrak korporat,2027-02,592515000.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=kontrak korporat,2027-02,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=kontrak korporat,2027-02,5925150.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=kontrak korporat,2027-02,556964100.000000
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=sewa harian,2027-02,615.600000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=sewa harian,2027-02,480000.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=sewa harian,2027-02,295488000.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=sewa harian,2027-02,12312000.000000
+L2.E6.KLAIM,v=mobil penumpang|c=sewa harian,2027-02,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=sewa harian,2027-02,307800000.000000
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=sewa dengan sopir,2027-02,406.296000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=sewa dengan sopir,2027-02,690000.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=sewa dengan sopir,2027-02,280344240.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=sewa dengan sopir,2027-02,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=sewa dengan sopir,2027-02,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=sewa dengan sopir,2027-02,296596080.000000
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=shuttle karyawan,2027-02,0.000000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=shuttle karyawan,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=shuttle karyawan,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=shuttle karyawan,2027-02,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=shuttle karyawan,2027-02,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=shuttle karyawan,2027-02,0.000000
+L3.OPS41.PELEPASAN_UNIT,v=minibus dan van,2027-02,0.821759
+L2.E6.UNIT_AKHIR,v=minibus dan van,2027-02,60.344907
+L2.E6.UNIT_HARI_SIAP,v=minibus dan van,2027-02,1420.000000
+L2.E6.JARAK_TOTAL,v=minibus dan van,2027-02,115873.736413
+L2.E6.PAKAI,v=minibus dan van|m=bahan bakar,2027-02,13128.494336
+L2.E6.PAKAI,v=minibus dan van|m=ban,2027-02,11.587374
+L2.E6.PAKAI,v=minibus dan van|m=pelumas,2027-02,82.733848
+L2.E6.BEBAN_BBM,v=minibus dan van,2027-02,131234236.524834
+L2.E6.BEBAN_BAHAN_AWAT,v=minibus dan van,2027-02,18814295.428517
+L2.E6.BEBAN_UJ,v=minibus dan van,2027-02,41843779.284000
+L2.E6.BEBAN_TANGANI,v=minibus dan van,2027-02,10119955.668480
+L2.E6.SEWA_VENDOR,v=minibus dan van,2027-02,65604000.000000
+L2.E6.BEBAN_SERVIS,v=minibus dan van,2027-02,47310952.282703
+L2.E6.KLAIM_PULIH,v=minibus dan van,2027-02,0.000000
+L2.E6.DOCKING_AMORT,v=minibus dan van,2027-02,14400000.000000
+L2.E6.DOCKING_SALDO,v=minibus dan van,2027-02,7200000.000000
+L2.E6.LABA_LEPAS,v=minibus dan van,2027-02,0.000000
+L2.E6.PENY_UNIT,v=minibus dan van,2027-02,12500000.000000
+L2.E6.ASET_UNIT_SALDO,v=minibus dan van,2027-02,887500000.000000
+L2.E6.UPAH_ARMADA,v=minibus dan van,2027-02,302870948.226385
+L2.E6.OVH_GERAK,v=minibus dan van,2027-02,10039638.560000
+L2.E6.OVH_ARMADA,v=minibus dan van,2027-02,253715928.018186
+L2.E6.HPP,v=minibus dan van,2027-02,903233121.941905
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=kontrak korporat,2027-02,439.312500
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=kontrak korporat,2027-02,528571.428571
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=kontrak korporat,2027-02,232208035.714286
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=kontrak korporat,2027-02,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=kontrak korporat,2027-02,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=kontrak korporat,2027-02,222919714.285714
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=sewa harian,2027-02,106.500000
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=sewa harian,2027-02,740000.000000
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=sewa harian,2027-02,78810000.000000
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=sewa harian,2027-02,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=sewa harian,2027-02,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=sewa harian,2027-02,78810000.000000
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=sewa dengan sopir,2027-02,234.300000
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=sewa dengan sopir,2027-02,1000000.000000
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=sewa dengan sopir,2027-02,234300000.000000
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=sewa dengan sopir,2027-02,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=sewa dengan sopir,2027-02,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=sewa dengan sopir,2027-02,246015000.000000
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=shuttle karyawan,2027-02,596.400000
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=shuttle karyawan,2027-02,607142.857143
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=shuttle karyawan,2027-02,362100000.000000
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=shuttle karyawan,2027-02,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=shuttle karyawan,2027-02,1810500.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=shuttle karyawan,2027-02,360289500.000000
+L3.OPS41.PELEPASAN_UNIT,v=bus pariwisata,2027-02,0.198333
+L2.E6.UNIT_AKHIR,v=bus pariwisata,2027-02,23.601667
+L2.E6.UNIT_HARI_SIAP,v=bus pariwisata,2027-02,595.000000
+L2.E6.JARAK_TOTAL,v=bus pariwisata,2027-02,93404.181818
+L2.E6.PAKAI,v=bus pariwisata|m=bahan bakar,2027-02,26937.766036
+L2.E6.PAKAI,v=bus pariwisata|m=ban,2027-02,14.010627
+L2.E6.PAKAI,v=bus pariwisata|m=pelumas,2027-02,190.544531
+L2.E6.BEBAN_BBM,v=bus pariwisata,2027-02,269273617.301357
+L2.E6.BEBAN_BAHAN_AWAT,v=bus pariwisata,2027-02,28267628.321920
+L2.E6.BEBAN_UJ,v=bus pariwisata,2027-02,91586956.272000
+L2.E6.BEBAN_TANGANI,v=bus pariwisata,2027-02,26827045.459200
+L2.E6.SEWA_VENDOR,v=bus pariwisata,2027-02,87964800.000000
+L2.E6.BEBAN_SERVIS,v=bus pariwisata,2027-02,61774757.334691
+L2.E6.KLAIM_PULIH,v=bus pariwisata,2027-02,36000000.000000
+L2.E6.DOCKING_AMORT,v=bus pariwisata,2027-02,20000000.000000
+L2.E6.DOCKING_SALDO,v=bus pariwisata,2027-02,325000000.000000
+L2.E6.LABA_LEPAS,v=bus pariwisata,2027-02,0.000000
+L2.E6.PENY_UNIT,v=bus pariwisata,2027-02,0.000000
+L2.E6.ASET_UNIT_SALDO,v=bus pariwisata,2027-02,0.000000
+L2.E6.UPAH_ARMADA,v=bus pariwisata,2027-02,304577263.427660
+L2.E6.OVH_GERAK,v=bus pariwisata,2027-02,4206749.960000
+L2.E6.OVH_ARMADA,v=bus pariwisata,2027-02,135785754.411575
+L2.E6.HPP,v=bus pariwisata,2027-02,1085336733.821203
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=kontrak korporat,2027-02,0.000000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=kontrak korporat,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=kontrak korporat,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=kontrak korporat,2027-02,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=kontrak korporat,2027-02,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=kontrak korporat,2027-02,0.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=sewa harian,2027-02,0.000000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=sewa harian,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=sewa harian,2027-02,0.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=sewa harian,2027-02,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=sewa harian,2027-02,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=sewa harian,2027-02,0.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=sewa dengan sopir,2027-02,314.160000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=sewa dengan sopir,2027-02,3500000.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=sewa dengan sopir,2027-02,1099560000.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=sewa dengan sopir,2027-02,47124000.000000
+L2.E6.KLAIM,v=bus pariwisata|c=sewa dengan sopir,2027-02,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=sewa dengan sopir,2027-02,1193808000.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=shuttle karyawan,2027-02,199.920000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=shuttle karyawan,2027-02,1821428.571429
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=shuttle karyawan,2027-02,364140000.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=shuttle karyawan,2027-02,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=shuttle karyawan,2027-02,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=shuttle karyawan,2027-02,364140000.000000
+L2.E6.BELI_UNIT,m=bahan bakar,2027-02,50787.522469
+L2.E6.BELI_RP,m=bahan bakar,2027-02,507875224.693980
+L2.E6.HARGA_RATA,m=bahan bakar,2027-02,9996.137651
+L2.E6.SALDO_BAHAN,m=bahan bakar,2027-02,97905725.255445
+L2.E6.BELI_UNIT,m=ban,2027-02,44.767920
+L2.E6.BELI_RP,m=ban,2027-02,53721503.566243
+L2.E6.HARGA_RATA,m=ban,2027-02,1188331.290781
+L2.E6.SALDO_BAHAN,m=ban,2027-02,51808005.419063
+L2.E6.BELI_UNIT,m=pelumas,2027-02,379.055170
+L2.E6.BELI_RP,m=pelumas,2027-02,23501420.515867
+L2.E6.HARGA_RATA,m=pelumas,2027-02,60974.521152
+L2.E6.SALDO_BAHAN,m=pelumas,2027-02,16020223.213298
+L2.E6.KASBON_SALDO,,2027-02,16934234.809526
+L2.E6.PIUTANG_KLAIM,,2027-02,25714285.714286
+L2.E6.UPAH_VARIABEL,,2027-02,101892168.000000
+L2.E6.POOL_ASURANSI,,2027-02,158346512.600000
+L2.E6.POOL_BENGKEL_GERAK,,2027-02,27847371.704000
+L2.E6.POOL_UTILITAS_GERAK,,2027-02,11138948.681600
+L2.E6.UTIL_ARMADA,,2027-02,0.807858
+L2.E6.FAKTOR_SERAP,,2027-02,0.961736
+L2.E6.IDLE,,2027-02,34681666.626451
+L3.OPS41.PELEPASAN_UNIT,v=mobil penumpang,2027-03,2.540160
+L2.E6.UNIT_AKHIR,v=mobil penumpang,2027-03,124.467840
+L2.E6.UNIT_HARI_SIAP,v=mobil penumpang,2027-03,3683.232000
+L2.E6.JARAK_TOTAL,v=mobil penumpang,2027-03,117926.928000
+L2.E6.PAKAI,v=mobil penumpang|m=bahan bakar,2027-03,9717.178867
+L2.E6.PAKAI,v=mobil penumpang|m=ban,2027-03,11.792693
+L2.E6.PAKAI,v=mobil penumpang|m=pelumas,2027-03,60.142733
+L2.E6.BEBAN_BBM,v=mobil penumpang,2027-03,100455205.440767
+L2.E6.BEBAN_BAHAN_AWAT,v=mobil penumpang,2027-03,17778377.405413
+L2.E6.BEBAN_UJ,v=mobil penumpang,2027-03,27557191.606795
+L2.E6.BEBAN_TANGANI,v=mobil penumpang,2027-03,0.000000
+L2.E6.SEWA_VENDOR,v=mobil penumpang,2027-03,0.000000
+L2.E6.BEBAN_SERVIS,v=mobil penumpang,2027-03,56632446.049474
+L2.E6.KLAIM_PULIH,v=mobil penumpang,2027-03,10800000.000000
+L2.E6.DOCKING_AMORT,v=mobil penumpang,2027-03,3000000.000000
+L2.E6.DOCKING_SALDO,v=mobil penumpang,2027-03,27000000.000000
+L2.E6.LABA_LEPAS,v=mobil penumpang,2027-03,0.000000
+L2.E6.PENY_UNIT,v=mobil penumpang,2027-03,106000000.000000
+L2.E6.ASET_UNIT_SALDO,v=mobil penumpang,2027-03,4928000000.000000
+L2.E6.UPAH_ARMADA,v=mobil penumpang,2027-03,247948858.949154
+L2.E6.OVH_GERAK,v=mobil penumpang,2027-03,18693767.405779
+L2.E6.OVH_ARMADA,v=mobil penumpang,2027-03,559263714.025467
+L2.E6.HPP,v=mobil penumpang,2027-03,1136635793.477070
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=kontrak korporat,2027-03,1840.028400
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=kontrak korporat,2027-03,316129.032258
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=kontrak korporat,2027-03,581686397.419355
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=kontrak korporat,2027-03,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=kontrak korporat,2027-03,5816863.974194
+L2.E6.PDPT_NETO,v=mobil penumpang|c=kontrak korporat,2027-03,546785213.574194
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=sewa harian,2027-03,693.781200
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=sewa harian,2027-03,480000.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=sewa harian,2027-03,333014976.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=sewa harian,2027-03,13875624.000000
+L2.E6.KLAIM,v=mobil penumpang|c=sewa harian,2027-03,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=sewa harian,2027-03,346890600.000000
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=sewa dengan sopir,2027-03,452.466000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=sewa dengan sopir,2027-03,690000.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=sewa dengan sopir,2027-03,312201540.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=sewa dengan sopir,2027-03,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=sewa dengan sopir,2027-03,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=sewa dengan sopir,2027-03,330300180.000000
+L3.OPS41.VOL_HARI_SEWA,v=mobil penumpang|c=shuttle karyawan,2027-03,0.000000
+L3.OPS41.HARGA_HARI,v=mobil penumpang|c=shuttle karyawan,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=mobil penumpang|c=shuttle karyawan,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=mobil penumpang|c=shuttle karyawan,2027-03,0.000000
+L2.E6.KLAIM,v=mobil penumpang|c=shuttle karyawan,2027-03,0.000000
+L2.E6.PDPT_NETO,v=mobil penumpang|c=shuttle karyawan,2027-03,0.000000
+L3.OPS41.PELEPASAN_UNIT,v=minibus dan van,2027-03,0.838124
+L2.E6.UNIT_AKHIR,v=minibus dan van,2027-03,59.506784
+L2.E6.UNIT_HARI_SIAP,v=minibus dan van,2027-03,1568.967593
+L2.E6.JARAK_TOTAL,v=minibus dan van,2027-03,132083.523664
+L2.E6.PAKAI,v=minibus dan van|m=bahan bakar,2027-03,14965.063231
+L2.E6.PAKAI,v=minibus dan van|m=ban,2027-03,13.208352
+L2.E6.PAKAI,v=minibus dan van|m=pelumas,2027-03,94.307636
+L2.E6.BEBAN_BBM,v=minibus dan van,2027-03,154707299.501420
+L2.E6.BEBAN_BAHAN_AWAT,v=minibus dan van,2027-03,21571186.911802
+L2.E6.BEBAN_UJ,v=minibus dan van,2027-03,48017444.710537
+L2.E6.BEBAN_TANGANI,v=minibus dan van,2027-03,11484493.779678
+L2.E6.SEWA_VENDOR,v=minibus dan van,2027-03,74079408.333333
+L2.E6.BEBAN_SERVIS,v=minibus dan van,2027-03,51316734.823159
+L2.E6.KLAIM_PULIH,v=minibus dan van,2027-03,6000000.000000
+L2.E6.DOCKING_AMORT,v=minibus dan van,2027-03,7200000.000000
+L2.E6.DOCKING_SALDO,v=minibus dan van,2027-03,0.000000
+L2.E6.LABA_LEPAS,v=minibus dan van,2027-03,0.000000
+L2.E6.PENY_UNIT,v=minibus dan van,2027-03,12500000.000000
+L2.E6.ASET_UNIT_SALDO,v=minibus dan van,2027-03,875000000.000000
+L2.E6.UPAH_ARMADA,v=minibus dan van,2027-03,314152408.983350
+L2.E6.OVH_GERAK,v=minibus dan van,2027-03,7963091.991797
+L2.E6.OVH_ARMADA,v=minibus dan van,2027-03,269447263.939147
+L2.E6.HPP,v=minibus dan van,2027-03,981945047.544177
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=kontrak korporat,2027-03,496.940313
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=kontrak korporat,2027-03,477419.354839
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=kontrak korporat,2027-03,237248923.387097
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=kontrak korporat,2027-03,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=kontrak korporat,2027-03,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=kontrak korporat,2027-03,227758966.451613
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=sewa harian,2027-03,124.913958
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=sewa harian,2027-03,740000.000000
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=sewa harian,2027-03,92436329.166667
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=sewa harian,2027-03,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=sewa harian,2027-03,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=sewa harian,2027-03,92436329.166667
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=sewa dengan sopir,2027-03,271.552083
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=sewa dengan sopir,2027-03,1000000.000000
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=sewa dengan sopir,2027-03,271552083.333333
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=sewa dengan sopir,2027-03,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=sewa dengan sopir,2027-03,0.000000
+L2.E6.PDPT_NETO,v=minibus dan van|c=sewa dengan sopir,2027-03,285129687.500000
+L3.OPS41.VOL_HARI_SEWA,v=minibus dan van|c=shuttle karyawan,2027-03,673.449167
+L3.OPS41.HARGA_HARI,v=minibus dan van|c=shuttle karyawan,2027-03,548387.096774
+L2.E6.PDPT_KOTOR,v=minibus dan van|c=shuttle karyawan,2027-03,369310833.333333
+L2.E6.PDPT_LEWAT,v=minibus dan van|c=shuttle karyawan,2027-03,0.000000
+L2.E6.KLAIM,v=minibus dan van|c=shuttle karyawan,2027-03,1846554.166667
+L2.E6.PDPT_NETO,v=minibus dan van|c=shuttle karyawan,2027-03,367464279.166667
+L3.OPS41.PELEPASAN_UNIT,v=bus pariwisata,2027-03,0.196681
+L2.E6.UNIT_AKHIR,v=bus pariwisata,2027-03,23.404986
+L2.E6.UNIT_HARI_SIAP,v=bus pariwisata,2027-03,637.245000
+L2.E6.JARAK_TOTAL,v=bus pariwisata,2027-03,104598.295455
+L2.E6.PAKAI,v=bus pariwisata|m=bahan bakar,2027-03,30166.148409
+L2.E6.PAKAI,v=bus pariwisata|m=ban,2027-03,15.689744
+L2.E6.PAKAI,v=bus pariwisata|m=pelumas,2027-03,213.380523
+L2.E6.BEBAN_BBM,v=bus pariwisata,2027-03,311854569.850590
+L2.E6.BEBAN_BAHAN_AWAT,v=bus pariwisata,2027-03,31862595.011431
+L2.E6.BEBAN_UJ,v=bus pariwisata,2027-03,103136783.600571
+L2.E6.BEBAN_TANGANI,v=bus pariwisata,2027-03,30100128.900292
+L2.E6.SEWA_VENDOR,v=bus pariwisata,2027-03,99127000.000000
+L2.E6.BEBAN_SERVIS,v=bus pariwisata,2027-03,66427450.107009
+L2.E6.KLAIM_PULIH,v=bus pariwisata,2027-03,0.000000
+L2.E6.DOCKING_AMORT,v=bus pariwisata,2027-03,20000000.000000
+L2.E6.DOCKING_SALDO,v=bus pariwisata,2027-03,305000000.000000
+L2.E6.LABA_LEPAS,v=bus pariwisata,2027-03,0.000000
+L2.E6.PENY_UNIT,v=bus pariwisata,2027-03,0.000000
+L2.E6.ASET_UNIT_SALDO,v=bus pariwisata,2027-03,0.000000
+L2.E6.UPAH_ARMADA,v=bus pariwisata,2027-03,307172583.317496
+L2.E6.OVH_GERAK,v=bus pariwisata,2027-03,3234254.537997
+L2.E6.OVH_ARMADA,v=bus pariwisata,2027-03,139864559.041108
+L2.E6.HPP,v=bus pariwisata,2027-03,1125716942.518481
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=kontrak korporat,2027-03,0.000000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=kontrak korporat,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=kontrak korporat,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=kontrak korporat,2027-03,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=kontrak korporat,2027-03,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=kontrak korporat,2027-03,0.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=sewa harian,2027-03,0.000000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=sewa harian,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=sewa harian,2027-03,0.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=sewa harian,2027-03,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=sewa harian,2027-03,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=sewa harian,2027-03,0.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=sewa dengan sopir,2027-03,354.025000
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=sewa dengan sopir,2027-03,3500000.000000
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=sewa dengan sopir,2027-03,1239087500.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=sewa dengan sopir,2027-03,53103750.000000
+L2.E6.KLAIM,v=bus pariwisata|c=sewa dengan sopir,2027-03,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=sewa dengan sopir,2027-03,1345295000.000000
+L3.OPS41.VOL_HARI_SEWA,v=bus pariwisata|c=shuttle karyawan,2027-03,219.495500
+L3.OPS41.HARGA_HARI,v=bus pariwisata|c=shuttle karyawan,2027-03,1645161.290323
+L2.E6.PDPT_KOTOR,v=bus pariwisata|c=shuttle karyawan,2027-03,361105500.000000
+L2.E6.PDPT_LEWAT,v=bus pariwisata|c=shuttle karyawan,2027-03,0.000000
+L2.E6.KLAIM,v=bus pariwisata|c=shuttle karyawan,2027-03,0.000000
+L2.E6.PDPT_NETO,v=bus pariwisata|c=shuttle karyawan,2027-03,361105500.000000
+L2.E6.BELI_UNIT,m=bahan bakar,2027-03,53900.549658
+L2.E6.BELI_RP,m=bahan bakar,2027-03,560565716.439392
+L2.E6.HARGA_RATA,m=bahan bakar,2027-03,10337.898151
+L2.E6.SALDO_BAHAN,m=bahan bakar,2027-03,91454366.902061
+L2.E6.BELI_UNIT,m=ban,2027-03,36.471698
+L2.E6.BELI_RP,m=ban,2027-03,43766038.090784
+L2.E6.HARGA_RATA,m=ban,2027-03,1193646.428821
+L2.E6.SALDO_BAHAN,m=ban,2027-03,47003627.955663
+L2.E6.BELI_UNIT,m=pelumas,2027-03,342.404793
+L2.E6.BELI_RP,m=pelumas,2027-03,21229097.189849
+L2.E6.HARGA_RATA,m=pelumas,2027-03,61554.764085
+L2.E6.SALDO_BAHAN,m=pelumas,2027-03,14607576.628685
+L2.E6.KASBON_SALDO,,2027-03,17294653.540442
+L2.E6.PIUTANG_KLAIM,,2027-03,10838709.677419
+L2.E6.UPAH_VARIABEL,,2027-03,114937051.250000
+L2.E6.POOL_ASURANSI,,2027-03,158317064.298172
+L2.E6.POOL_BENGKEL_GERAK,,2027-03,29891113.935573
+L2.E6.POOL_UTILITAS_GERAK,,2027-03,0.000000
+L2.E6.UTIL_ARMADA,,2027-03,0.841600
+L2.E6.FAKTOR_SERAP,,2027-03,1.000000
+L2.E6.IDLE,,2027-03,0.000000

@@ -1,0 +1,399 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.9.HC_DASAR,k=LANGSUNG,*,50
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,15
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,12
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,9000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,10
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,18000000
+L1.9.IMBALAN_KERJA,,2027-02,18000000
+L1.9.IMBALAN_KERJA,,2027-03,18000000
+L1.9.BAYAR_PESANGON,,2027-02,25000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,40000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,5000000
+L1.8.PROMOSI_DASAR,,*,60000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=kiln dan penggilingan,*,PABRIK
+L1.11.UMUR,a=kiln dan penggilingan,*,240
+L1.11.TGL,a=kiln dan penggilingan,*,2019-07
+L1.11.HARGA_AWAL,a=kiln dan penggilingan,*,95000000000
+L1.11.AKUM_AWAL,a=kiln dan penggilingan,*,30000000000
+L1.11.TUJUAN,a=mesin cetak bata ringan baru,*,PABRIK
+L1.11.UMUR,a=mesin cetak bata ringan baru,*,120
+L1.11.NILAI_SISA,a=mesin cetak bata ringan baru,*,200000000
+L1.11.TUJUAN,a=truk curah,*,JUAL
+L1.11.UMUR,a=truk curah,*,96
+L1.11.NILAI_SISA,a=truk curah,*,300000000
+L1.11.TGL,a=truk curah,*,2023-01
+L1.11.HARGA_AWAL,a=truk curah,*,3000000000
+L1.11.AKUM_AWAL,a=truk curah,*,1200000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,400000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,200000000
+L1.11.BULAN_SIAP,a=mesin cetak bata ringan baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk curah,*,2027-03
+L1.11.HASIL_JUAL,a=truk curah,2027-03,1000000000
+L1.12.TUJUAN_SEWA,l=gudang semen sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang semen sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang semen sewaan,*,24
+L1.12.DISKONTO,l=gudang semen sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang semen sewaan,2027-02,60000000
+L1.12.BAYAR_SEWA,l=gudang semen sewaan,2027-03,60000000
+L1.12.PREPAID_BAYAR,,2027-01,120000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,800000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,800000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,800000000
+L1.12.PLAFON,f=rekening koran,*,10000000000
+L1.12.KAS_MIN,,*,3000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.85
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,15000000
+L1.13.PPH25,,2027-01,350000000
+L1.15.PDPT_BUNGA,,2027-01,3000000
+L1.13.KOREKSI,,2027-02,15000000
+L1.13.PPH25,,2027-02,350000000
+L1.15.PDPT_BUNGA,,2027-02,3000000
+L1.13.KOREKSI,,2027-03,15000000
+L1.13.PPH25,,2027-03,350000000
+L1.15.PDPT_BUNGA,,2027-03,3000000
+L1.15.LAIN_LAIN,,2027-02,10000000
+L1.13.DIVIDEN,,2027-03,2500000000
+L1.11.CAPEX,a=mesin cetak bata ringan baru,2027-01,2500000000
+L1.11.CAPEX,a=mesin cetak bata ringan baru,2027-02,1500000000
+L1.8.KIRIM_UNIT,c=toko bangunan dan distributor,*,40000
+L1.8.KOMISI_PCT,c=toko bangunan dan distributor,*,0.01
+L1.14.CKPN_PCT,c=toko bangunan dan distributor,*,0.01
+L1.14.DSO,c=toko bangunan dan distributor,*,21
+L1.13.PORSI_KENA_PPN,c=toko bangunan dan distributor,*,1
+L1.8.KIRIM_UNIT,c=proyek dan kontraktor,*,60000
+L1.14.CKPN_PCT,c=proyek dan kontraktor,*,0.02
+L1.14.DSO,c=proyek dan kontraktor,*,60
+L1.13.PORSI_KENA_PPN,c=proyek dan kontraktor,*,1
+L1.8.KIRIM_UNIT,c=pabrik beton,*,25000
+L1.14.CKPN_PCT,c=pabrik beton,*,0.005
+L1.14.DSO,c=pabrik beton,*,30
+L1.13.PORSI_KENA_PPN,c=pabrik beton,*,1
+L2.E3.VOL_JUAL,p=semen kantong|c=toko bangunan dan distributor,2027-01,8450
+L2.E3.VOL_JUAL,p=semen kantong|c=toko bangunan dan distributor,2027-02,5000
+L2.E3.VOL_JUAL,p=semen kantong|c=toko bangunan dan distributor,2027-03,9800
+L2.E3.VOL_JUAL,p=semen kantong|c=proyek dan kontraktor,2027-01,2100
+L2.E3.VOL_JUAL,p=semen kantong|c=proyek dan kontraktor,2027-02,1200
+L2.E3.VOL_JUAL,p=semen kantong|c=proyek dan kontraktor,2027-03,2700
+L2.E3.VOL_JUAL,p=semen curah|c=proyek dan kontraktor,2027-01,1600
+L2.E3.VOL_JUAL,p=semen curah|c=proyek dan kontraktor,2027-02,1000
+L2.E3.VOL_JUAL,p=semen curah|c=proyek dan kontraktor,2027-03,2000
+L2.E3.VOL_JUAL,p=semen curah|c=pabrik beton,2027-01,3800
+L2.E3.VOL_JUAL,p=semen curah|c=pabrik beton,2027-02,2600
+L2.E3.VOL_JUAL,p=semen curah|c=pabrik beton,2027-03,4400
+L2.E3.VOL_JUAL,p=bata ringan AAC|c=toko bangunan dan distributor,2027-01,2600
+L2.E3.VOL_JUAL,p=bata ringan AAC|c=toko bangunan dan distributor,2027-02,2000
+L2.E3.VOL_JUAL,p=bata ringan AAC|c=toko bangunan dan distributor,2027-03,3200
+L2.E3.VOL_JUAL,p=bata ringan AAC|c=proyek dan kontraktor,2027-01,2400
+L2.E3.VOL_JUAL,p=bata ringan AAC|c=proyek dan kontraktor,2027-02,1900
+L2.E3.VOL_JUAL,p=bata ringan AAC|c=proyek dan kontraktor,2027-03,3000
+L2.E3.VOL_JUAL,p=mortar instan|c=toko bangunan dan distributor,2027-01,700
+L2.E3.VOL_JUAL,p=mortar instan|c=toko bangunan dan distributor,2027-02,550
+L2.E3.VOL_JUAL,p=mortar instan|c=toko bangunan dan distributor,2027-03,850
+L2.E3.VOL_JUAL,p=mortar instan|c=proyek dan kontraktor,2027-01,400
+L2.E3.VOL_JUAL,p=mortar instan|c=proyek dan kontraktor,2027-02,300
+L2.E3.VOL_JUAL,p=mortar instan|c=proyek dan kontraktor,2027-03,520
+L2.E3.HARGA,p=semen kantong|c=toko bangunan dan distributor,*,1060000
+L2.E3.HARGA,p=semen kantong|c=proyek dan kontraktor,*,1010000
+L2.E3.HARGA,p=semen kantong|c=pabrik beton,*,1010000
+L2.E3.HARGA,p=semen curah|c=toko bangunan dan distributor,*,930000
+L2.E3.HARGA,p=semen curah|c=proyek dan kontraktor,*,910000
+L2.E3.HARGA,p=semen curah|c=pabrik beton,*,900000
+L2.E3.HARGA,p=bata ringan AAC|c=toko bangunan dan distributor,*,640000
+L2.E3.HARGA,p=bata ringan AAC|c=proyek dan kontraktor,*,610000
+L2.E3.HARGA,p=bata ringan AAC|c=pabrik beton,*,610000
+L2.E3.HARGA,p=mortar instan|c=toko bangunan dan distributor,*,1380000
+L2.E3.HARGA,p=mortar instan|c=proyek dan kontraktor,*,1320000
+L2.E3.HARGA,p=mortar instan|c=pabrik beton,*,1320000
+L2.E3.DISKON_PCT,p=semen kantong|c=toko bangunan dan distributor,*,0.025
+L2.E3.RETUR_PCT,p=semen kantong|c=toko bangunan dan distributor,*,0.003
+L2.E3.DISKON_PCT,p=semen kantong|c=proyek dan kontraktor,*,0.01
+L2.E3.KLAIM_PCT,p=semen kantong|c=proyek dan kontraktor,*,0.002
+L2.E3.DISKON_PCT,p=semen kantong|c=pabrik beton,*,0.015
+L2.E3.DISKON_PCT,p=semen curah|c=toko bangunan dan distributor,*,0.025
+L2.E3.RETUR_PCT,p=semen curah|c=toko bangunan dan distributor,*,0.003
+L2.E3.DISKON_PCT,p=semen curah|c=proyek dan kontraktor,*,0.01
+L2.E3.KLAIM_PCT,p=semen curah|c=proyek dan kontraktor,*,0.002
+L2.E3.DISKON_PCT,p=semen curah|c=pabrik beton,*,0.015
+L2.E3.DISKON_PCT,p=bata ringan AAC|c=toko bangunan dan distributor,*,0.025
+L2.E3.RETUR_PCT,p=bata ringan AAC|c=toko bangunan dan distributor,*,0.003
+L2.E3.DISKON_PCT,p=bata ringan AAC|c=proyek dan kontraktor,*,0.01
+L2.E3.KLAIM_PCT,p=bata ringan AAC|c=proyek dan kontraktor,*,0.002
+L2.E3.DISKON_PCT,p=bata ringan AAC|c=pabrik beton,*,0.015
+L2.E3.DISKON_PCT,p=mortar instan|c=toko bangunan dan distributor,*,0.025
+L2.E3.RETUR_PCT,p=mortar instan|c=toko bangunan dan distributor,*,0.003
+L2.E3.DISKON_PCT,p=mortar instan|c=proyek dan kontraktor,*,0.01
+L2.E3.KLAIM_PCT,p=mortar instan|c=proyek dan kontraktor,*,0.002
+L2.E3.DISKON_PCT,p=mortar instan|c=pabrik beton,*,0.015
+L3.PRD14.HARGA_IKUTAN_L3,b=reject bata ringan dan sisa produk,2027-01,55000
+L3.PRD14.HARGA_IKUTAN_L3,b=reject bata ringan dan sisa produk,2027-02,55000
+L3.PRD14.HARGA_IKUTAN_L3,b=reject bata ringan dan sisa produk,2027-03,60000
+L3.PRD14.BIAYA_OLAH_IKUTAN,b=reject bata ringan dan sisa produk,*,0.25
+L2.E3.DIO_IKUTAN,b=reject bata ringan dan sisa produk,*,10
+L2.E3.LINI,s=penggilingan bahan baku,*,1
+L2.E3.SHIFT,s=penggilingan bahan baku,*,3
+L2.E3.JAM_SHIFT,s=penggilingan bahan baku,*,8
+L2.E3.BASIS_UPAH,s=penggilingan bahan baku,*,BULANAN
+L3.PRD14.HENTI_RAW,,*,0.1
+L2.E3.KAP_JAM,s=penggilingan bahan baku,*,62.5
+L2.E3.LINI,s=pembakaran klinker,*,1
+L2.E3.SHIFT,s=pembakaran klinker,*,3
+L2.E3.JAM_SHIFT,s=pembakaran klinker,*,8
+L2.E3.BASIS_UPAH,s=pembakaran klinker,*,BULANAN
+L3.PRD14.HENTI_KILN,,*,0.08
+L2.E3.KAP_JAM,s=pembakaran klinker,*,38.5
+L2.E3.LINI,s=penggilingan semen,*,1
+L2.E3.SHIFT,s=penggilingan semen,*,3
+L2.E3.JAM_SHIFT,s=penggilingan semen,*,8
+L2.E3.BASIS_UPAH,s=penggilingan semen,*,BULANAN
+L3.PRD14.HENTI_FINISH,,*,0.1
+L2.E3.KAP_JAM,s=penggilingan semen,*,52.7
+L2.E3.LINI,s=pengantongan atau curah,*,1
+L2.E3.SHIFT,s=pengantongan atau curah,*,2
+L2.E3.JAM_SHIFT,s=pengantongan atau curah,*,8
+L2.E3.BASIS_UPAH,s=pengantongan atau curah,*,BORONG
+L2.E3.HENTI_PCT,s=pengantongan atau curah,*,0.05
+L2.E3.KAP_JAM,s=pengantongan atau curah,*,250
+L2.E3.LINI,s=pencetakan bata ringan,*,1
+L2.E3.SHIFT,s=pencetakan bata ringan,*,2
+L2.E3.JAM_SHIFT,s=pencetakan bata ringan,*,8
+L2.E3.BASIS_UPAH,s=pencetakan bata ringan,*,JAM
+L2.E3.HENTI_PCT,s=pencetakan bata ringan,*,0.06
+L2.E3.KAP_JAM,s=pencetakan bata ringan,*,19.3
+L2.E3.LINI,s=autoklaf,*,1
+L2.E3.SHIFT,s=autoklaf,*,3
+L2.E3.JAM_SHIFT,s=autoklaf,*,8
+L2.E3.BASIS_UPAH,s=autoklaf,*,BULANAN
+L2.E3.HENTI_PCT,s=autoklaf,*,0.05
+L2.E3.KAP_JAM,s=autoklaf,*,23.9
+L2.E3.LINI,s=pencampuran mortar,*,1
+L2.E3.SHIFT,s=pencampuran mortar,*,2
+L2.E3.JAM_SHIFT,s=pencampuran mortar,*,8
+L2.E3.BASIS_UPAH,s=pencampuran mortar,*,JAM
+L2.E3.HENTI_PCT,s=pencampuran mortar,*,0.05
+L2.E3.KAP_JAM,s=pencampuran mortar,*,6.3
+L2.E3.ORANG_PER_LINI,s=penggilingan bahan baku,*,3
+L2.E3.ORANG_PER_LINI,s=pembakaran klinker,*,4
+L2.E3.ORANG_PER_LINI,s=penggilingan semen,*,3
+L2.E3.ORANG_PER_LINI,s=pengantongan atau curah,*,6
+L2.E3.ORANG_PER_LINI,s=pencetakan bata ringan,*,7
+L2.E3.ORANG_PER_LINI,s=autoklaf,*,2
+L2.E3.ORANG_PER_LINI,s=pencampuran mortar,*,4
+L2.E3.HC_HARIAN,,*,25
+L2.E3.SHIFT_CADANGAN,s=pengantongan atau curah,*,1
+L2.E3.SHIFT_CADANGAN,s=pencetakan bata ringan,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=pengantongan atau curah,*,45000000
+L2.E3.BIAYA_SHIFT_DASAR,s=pencetakan bata ringan,*,40000000
+L2.E3.TARIF_BORONG,s=pengantongan atau curah,*,2650
+L2.E3.TARIF_BORONG_PRODUK,p=semen curah|s=pengantongan atau curah,*,660
+L3.PRD14.JAM_RAW,p=semen kantong,*,0.016
+L3.PRD14.JAM_KILN,p=semen kantong,2027-01,0.026
+L3.PRD14.JAM_KILN,p=semen kantong,2027-02,0.026
+L3.PRD14.JAM_KILN,p=semen kantong,2027-03,0.0268
+L3.PRD14.JAM_FINISH,p=semen kantong,*,0.021
+L2.E3.JAM_MESIN_UNIT,p=semen kantong|s=pengantongan atau curah,*,0.032
+L3.PRD14.JAM_ORANG_TAHAP,p=semen kantong|s=penggilingan bahan baku,*,0.03
+L3.PRD14.JAM_ORANG_TAHAP,p=semen kantong|s=pembakaran klinker,*,0.045
+L3.PRD14.JAM_ORANG_TAHAP,p=semen kantong|s=penggilingan semen,*,0.03
+L3.PRD14.JAM_ORANG_TAHAP,p=semen kantong|s=pengantongan atau curah,*,0.12
+L2.E3.ENERGI_UNIT,p=semen kantong|s=pembakaran klinker|j=listrik,*,22
+L2.E3.ENERGI_UNIT,p=semen kantong|s=pengantongan atau curah|j=listrik,*,1.5
+L2.E3.TIDAK_LEWAT,p=semen kantong|s=pencetakan bata ringan,*,YA
+L2.E3.TIDAK_LEWAT,p=semen kantong|s=autoklaf,*,YA
+L2.E3.TIDAK_LEWAT,p=semen kantong|s=pencampuran mortar,*,YA
+L3.PRD14.LOSS_RAW,p=semen kantong,*,0.02
+L3.PRD14.REND_KLINKER_FISIK,p=semen kantong,*,0.62
+L3.PRD14.PORSI_GYPSUM,p=semen kantong,*,0.04
+L3.PRD14.PORSI_ADITIF,p=semen kantong,*,0.18
+L3.PRD14.RESEP_RAW,p=semen kantong,*,1
+L3.PRD14.PANAS_SPESIFIK,p=semen kantong,*,760000
+L3.PRD14.LISTRIK_RAW,p=semen kantong,*,24
+L3.PRD14.LOSS_FINISH,p=semen kantong,*,0.99
+L3.PRD14.LISTRIK_FINISH,p=semen kantong,*,36
+L3.PRD14.ISI_SAK,p=semen kantong,*,0.05
+L3.PRD14.PECAH_PCT,p=semen kantong,*,0.012
+L3.PRD14.REND_PACK,p=semen kantong,*,0.995
+L3.PRD14.PORSI_KLINKER_BELI,p=semen kantong,2027-01,0.08
+L3.PRD14.PORSI_KLINKER_BELI,p=semen kantong,2027-02,0.08
+L3.PRD14.PORSI_KLINKER_BELI,p=semen kantong,2027-03,0.15
+L2.E3.HARI_WIP,p=semen kantong,*,4
+L3.PRD14.HARI_STOK_JADI,p=semen kantong,*,6
+L3.PRD14.SUSUT_OPNAME,p=semen kantong,*,0.002
+L2.E3.LUAS_PRODUK,p=semen kantong,*,4000
+L3.PRD14.JAM_RAW,p=semen curah,*,0.016
+L3.PRD14.JAM_KILN,p=semen curah,2027-01,0.026
+L3.PRD14.JAM_KILN,p=semen curah,2027-02,0.026
+L3.PRD14.JAM_KILN,p=semen curah,2027-03,0.0268
+L3.PRD14.JAM_FINISH,p=semen curah,*,0.019
+L2.E3.JAM_MESIN_UNIT,p=semen curah|s=pengantongan atau curah,*,0.004
+L3.PRD14.JAM_ORANG_TAHAP,p=semen curah|s=penggilingan bahan baku,*,0.03
+L3.PRD14.JAM_ORANG_TAHAP,p=semen curah|s=pembakaran klinker,*,0.045
+L3.PRD14.JAM_ORANG_TAHAP,p=semen curah|s=penggilingan semen,*,0.03
+L3.PRD14.JAM_ORANG_TAHAP,p=semen curah|s=pengantongan atau curah,*,0.03
+L2.E3.ENERGI_UNIT,p=semen curah|s=pembakaran klinker|j=listrik,*,22
+L2.E3.ENERGI_UNIT,p=semen curah|s=pengantongan atau curah|j=listrik,*,1
+L2.E3.TIDAK_LEWAT,p=semen curah|s=pencetakan bata ringan,*,YA
+L2.E3.TIDAK_LEWAT,p=semen curah|s=autoklaf,*,YA
+L2.E3.TIDAK_LEWAT,p=semen curah|s=pencampuran mortar,*,YA
+L3.PRD14.LOSS_RAW,p=semen curah,*,0.02
+L3.PRD14.REND_KLINKER_FISIK,p=semen curah,*,0.62
+L3.PRD14.PORSI_GYPSUM,p=semen curah,*,0.045
+L3.PRD14.PORSI_ADITIF,p=semen curah,*,0.05
+L3.PRD14.RESEP_RAW,p=semen curah,*,1
+L3.PRD14.PANAS_SPESIFIK,p=semen curah,*,760000
+L3.PRD14.LISTRIK_RAW,p=semen curah,*,24
+L3.PRD14.LOSS_FINISH,p=semen curah,*,0.99
+L3.PRD14.LISTRIK_FINISH,p=semen curah,*,40
+L3.PRD14.ISI_SAK,p=semen curah,*,30
+L3.PRD14.PECAH_PCT,p=semen curah,*,0
+L3.PRD14.REND_PACK,p=semen curah,*,0.998
+L3.PRD14.PORSI_KLINKER_BELI,p=semen curah,2027-01,0.08
+L3.PRD14.PORSI_KLINKER_BELI,p=semen curah,2027-02,0.08
+L3.PRD14.PORSI_KLINKER_BELI,p=semen curah,2027-03,0.15
+L2.E3.HARI_WIP,p=semen curah,*,4
+L3.PRD14.HARI_STOK_JADI,p=semen curah,*,3
+L3.PRD14.SUSUT_OPNAME,p=semen curah,*,0.001
+L2.E3.LUAS_PRODUK,p=semen curah,*,2500
+L3.PRD14.JAM_CETAK,p=bata ringan AAC,*,0.052
+L3.PRD14.JAM_ORANG_TAHAP,p=bata ringan AAC|s=pencetakan bata ringan,*,0.3
+L3.PRD14.JAM_ORANG_TAHAP,p=bata ringan AAC|s=autoklaf,*,0.1
+L2.E3.ENERGI_UNIT,p=bata ringan AAC|s=pencetakan bata ringan|j=listrik,*,9
+L2.E3.ENERGI_UNIT,p=bata ringan AAC|s=autoklaf|j=listrik,*,3
+L2.E3.REND_PCT,p=bata ringan AAC|s=autoklaf,*,0.99
+L2.E3.TIDAK_LEWAT,p=bata ringan AAC|s=penggilingan bahan baku,*,YA
+L2.E3.TIDAK_LEWAT,p=bata ringan AAC|s=pembakaran klinker,*,YA
+L2.E3.TIDAK_LEWAT,p=bata ringan AAC|s=penggilingan semen,*,YA
+L2.E3.TIDAK_LEWAT,p=bata ringan AAC|s=pengantongan atau curah,*,YA
+L2.E3.TIDAK_LEWAT,p=bata ringan AAC|s=pencampuran mortar,*,YA
+L3.PRD14.ISI_SAK,p=bata ringan AAC,*,2
+L3.PRD14.PECAH_PCT,p=bata ringan AAC,*,0.02
+L3.PRD14.REJECT_AAC,p=bata ringan AAC,*,0.02
+L3.PRD14.KOEF_REJECT,p=bata ringan AAC,*,0.03
+L3.PRD14.SEMEN_M3,p=bata ringan AAC,*,0.075
+L3.PRD14.PASIR_M3,p=bata ringan AAC,*,0.52
+L3.PRD14.BOILER_M3,p=bata ringan AAC,*,6
+L3.PRD14.SIKLUS_UNIT,p=bata ringan AAC,*,0.0035
+L2.E3.HARI_WIP,p=bata ringan AAC,*,1
+L3.PRD14.HARI_STOK_JADI,p=bata ringan AAC,*,10
+L3.PRD14.SUSUT_OPNAME,p=bata ringan AAC,*,0.004
+L2.E3.LUAS_PRODUK,p=bata ringan AAC,*,3000
+L2.E3.JAM_MESIN_UNIT,p=mortar instan|s=pencampuran mortar,*,0.16
+L3.PRD14.JAM_ORANG_TAHAP,p=mortar instan|s=pencampuran mortar,*,0.55
+L2.E3.ENERGI_UNIT,p=mortar instan|s=pencampuran mortar|j=listrik,*,6
+L2.E3.TIDAK_LEWAT,p=mortar instan|s=penggilingan bahan baku,*,YA
+L2.E3.TIDAK_LEWAT,p=mortar instan|s=pembakaran klinker,*,YA
+L2.E3.TIDAK_LEWAT,p=mortar instan|s=penggilingan semen,*,YA
+L2.E3.TIDAK_LEWAT,p=mortar instan|s=pengantongan atau curah,*,YA
+L2.E3.TIDAK_LEWAT,p=mortar instan|s=pencetakan bata ringan,*,YA
+L2.E3.TIDAK_LEWAT,p=mortar instan|s=autoklaf,*,YA
+L3.PRD14.ISI_SAK,p=mortar instan,*,0.04
+L3.PRD14.PECAH_PCT,p=mortar instan,*,0.01
+L3.PRD14.SEMEN_M3,p=mortar instan,*,0.24
+L3.PRD14.PASIR_M3,p=mortar instan,*,0.77
+L3.PRD14.LOSS_MORTAR,p=mortar instan,*,0.985
+L3.PRD14.ISI_SAK_MORTAR,p=mortar instan,*,0.04
+L2.E3.HARI_WIP,p=mortar instan,*,0.5
+L3.PRD14.HARI_STOK_JADI,p=mortar instan,*,8
+L3.PRD14.SUSUT_OPNAME,p=mortar instan,*,0.002
+L2.E3.LUAS_PRODUK,p=mortar instan,*,800
+L3.PRD14.JAM_SIKLUS,,*,12
+L3.PRD14.NILAI_KALOR,,2027-01,5200000
+L3.PRD14.NILAI_KALOR,,2027-02,5200000
+L3.PRD14.NILAI_KALOR,,2027-03,4900000
+L3.PRD14.KAP_NORMAL_L3,,*,0.85
+L3.PRD14.BIAYA_QUARRY,,*,38000
+L3.PRD14.HARGA_KLINKER_BELI,,2027-01,880000
+L3.PRD14.HARGA_KLINKER_BELI,,2027-02,880000
+L3.PRD14.HARGA_KLINKER_BELI,,2027-03,910000
+L3.PRD14.HARGA_GYPSUM,,*,950000
+L3.PRD14.HARGA_ADITIF,,*,240000
+L3.PRD14.HARGA_PASIR,,*,175000
+L3.PRD14.HARGA_SEMEN_BATA,,*,1020000
+L3.PRD14.HARGA_KANTONG,,*,4200
+L3.PRD14.REFAKSI_BAHAN,m=batu kapur dan tanah liat,*,0.05
+L3.PRD14.HARI_STOK_BAHAN,m=batu kapur dan tanah liat,*,20
+L3.PRD14.HARI_STOK_BAHAN,m=klinker beli,*,15
+L3.PRD14.REFAKSI_BAHAN,m=gypsum,*,0.02
+L3.PRD14.HARI_STOK_BAHAN,m=gypsum,*,30
+L3.PRD14.HARI_STOK_BAHAN,m=aditif dan fly ash,*,20
+L3.PRD14.REFAKSI_BAHAN,m=pasir dan kapur,*,0.03
+L3.PRD14.HARI_STOK_BAHAN,m=pasir dan kapur,*,15
+L3.PRD14.HARI_STOK_BAHAN,m=semen untuk bata ringan,*,7
+L3.PRD14.HARI_STOK_BAHAN,m=kantong dan kemasan,*,30
+L3.PRD14.HARGA_BATUBARA,,2027-01,1250000
+L3.PRD14.HARGA_BATUBARA,,2027-02,1250000
+L3.PRD14.HARGA_BATUBARA,,2027-03,1320000
+L3.PRD14.HARGA_LISTRIK,,*,1450
+L3.PRD14.HARGA_BBM_BOILER,,*,9500
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,140000000
+L2.E3.POOL_AIR_DASAR,,*,30000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,220000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,35000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,30000000
+L2.E3.POOL_MUTU_DASAR,,*,55000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,75000000
+L2.E3.POOL_LISTRIK_TARIF,,*,150000
+L2.E3.POOL_AIR_TARIF,,*,12000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,140000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

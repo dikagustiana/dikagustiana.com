@@ -1,0 +1,30 @@
+nama,id,lama,baru
+kapasitas kamar lupa tempat tidur tutup,L2.E5.UNIT_TERSEDIA, - L2.E5.UNIT_TUTUP[t],
+hari rawat tidak dibatasi kapasitas,L2.E5.TERJUAL,"L2.E5.KAP_BULAN[t] / JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c])",L1.0.SATU
+paket per kasus tidak dibagi lama rawat,L3.OPS49.GAP_TARIF,"L3.OPS49.TARIF_PAKET_KASUS[t,c] / L3.OPS49.ALOS[t]","L3.OPS49.TARIF_PAKET_KASUS[t,c]"
+selisih klaim kamar dihitung sebelum potongan,L2.E5.KLAIM,"(L2.E5.PDPT_KOTOR[t,c] - L2.E5.DISKON[t,c])","L2.E5.PDPT_KOTOR[t,c]"
+aset kontrak kamar dibagi hari kerja,L2.E5.ASET_KONTRAK,L1.1.HARI_KAL,L1.1.HARI_KERJA
+dasar piutang kamar tidak dikurangi uang muka diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+jasa visite tidak masuk upah borongan,L2.E5.UPAH_VARIABEL, + JUMLAH_q(L2.E5.VOL_LAYANAN_Q[q] * L2.E5.TARIF_BORONG_Q[q]),
+upah harian bangsal dan jasa visite tanpa indeks upah,L2.E5.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+BMHP untuk tindakan keperawatan tidak dihitung,L2.E5.PAKAI_LAYANAN,"L2.E5.RESEP_LAYANAN[q,m]",L1.0.NOL
+tarif pool air bangsal dikalikan jam alat,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+upah langsung bangsal tanpa porsi biaya bersama,L2.E5.UPAH_T,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E5.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+layanan ditolak tidak dikurangkan dari permintaan,L2.E8.VOL_JUAL," - L2.E8.TOLAK_UNIT[p,c]",
+layanan tanpa tagihan tidak ikut dikerjakan,L2.E8.VOL_KERJA_P, + L2.E8.VOL_BOCOR_P[p],
+selisih klaim layanan tanpa porsi klaim ditolak,L3.OPS49.SELISIH_KLAIM_LAYANAN," + L3.OPS49.KLAIM_DITOLAK_LAYANAN[p,c]",
+dasar tagihan mengurangkan saldo aset kontrak bukan kenaikannya,L2.E8.TAGIHAN, - AWAL(L2.E8.ASET_BELUM_TAGIH[c]),
+dasar tagihan lupa mengurangkan pendapatan dari uang muka,L2.E8.TAGIHAN, - L2.E8.DIAKUI_DARI_MUKA[c],
+jasa medis dihitung dari pendapatan neto,L3.OPS49.JASA_MEDIS_UNIT,"L2.E8.PDPT_KOTOR[p,c]","L2.E8.PDPT_NETO[p,c]"
+jasa medis tanpa indeks inflasi,L2.E8.BIAYA_SUBKON, * L1.1.IDX_INFL,
+pemakaian bahan layanan lupa susut dan kedaluwarsa,L2.E8.PAKAI, * (L1.0.SATU + L2.E8.SELISIH_PAKAI[m]),
+target stok bahan layanan memakai pemakaian bulan itu,L2.E8.STOK_TARGET,BERIKUT(L2.E8.PAKAI_M[m]),L2.E8.PAKAI_M[m]
+jam alat lini lupa porsi pekerjaan ulang,L2.E8.JAM_ALAT_P, * (L1.0.SATU + L2.E8.ULANG_PCT[p]),
+faktor serap layanan memakai utilisasi tertagih,L2.E8.UTIL_PENENTU,L2.E8.UTIL_TOTAL[r],L2.E8.UTIL_TAGIH[r]
+porsi terserap memakai jam tersedia tanpa lembur,L2.E8.TERSERAP_PCT,JUMLAH_r(L2.E8.JAM_DIBUTUHKAN[r]) / JUMLAH_r(L2.E8.JAM_KAPASITAS[r]),JUMLAH_r(L2.E8.JAM_DIBUTUHKAN[r]) / JUMLAH_r(L2.E8.JAM_TERSEDIA[r])
+tarif pool kendaraan dikalikan jam alat,L2.E8.POOL_KENDARAAN_GERAK,L2.E8.JAM_ORANG_P[p],L2.E8.JAM_ALAT_P[p]
+upah harian layanan tidak masuk lapis umum,L2.IF.UPAH_VARIABEL, + L2.E8.IF_UPAH_VARIABEL,
+utang gaji kelompok langsung dicatat lagi di engine layanan,L2.E8.IF_LIAB_OPS_LAIN,JUMLAH_c(L2.E8.PDPT_MUKA[c]),JUMLAH_c(L2.E8.PDPT_MUKA[c]) + L1.9.UTANG_GAJI[k=LANGSUNG]
+uang muka kontrak diterima tidak masuk dasar PPN,L2.E8.IF_DASAR_PPN, + L2.E8.UM_KONTRAK_TERIMA[c],
+biaya bahan layanan memakai harga beli bukan harga rata-rata,L2.E8.BIAYA_BAHAN,L2.E8.HARGA_RATA[m],L2.E8.HARGA_BAHAN[m]
+biaya bahan bangsal per kamar memakai harga beli bukan harga rata-rata,L2.E5.BIAYA_BAHAN_T,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]

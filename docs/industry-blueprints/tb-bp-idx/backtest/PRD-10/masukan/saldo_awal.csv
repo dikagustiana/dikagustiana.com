@@ -1,0 +1,148 @@
+id,indeks,nilai
+L1.15.KAS,,6000000000
+L1.14.PIUTANG,c=pembeli domestik,7000000000
+L1.14.CKPN_SALDO,c=pembeli domestik,70000000
+L1.14.PIUTANG,c=pembeli ekspor,6000000000
+L1.14.CKPN_SALDO,c=pembeli ekspor,18000000
+L1.14.PIUTANG,c=pabrik pengolahan sendiri,0
+L1.14.CKPN_SALDO,c=pabrik pengolahan sendiri,0
+L1.14.PIUTANG,c=pembeli luar,300000000
+L1.14.CKPN_SALDO,c=pembeli luar,1500000
+L2.E4.POP,h=blok karet belum menghasilkan,145000
+L2.E4.MASUK_KUM,h=blok karet belum menghasilkan,150000
+L2.E4.KELUAR_KUM,h=blok karet belum menghasilkan,5000
+L2.E4.UMUR,h=blok karet belum menghasilkan,900
+L2.E4.BOBOT,h=blok karet belum menghasilkan,0
+L2.E4.KG_HIDUP,h=blok karet belum menghasilkan,0
+L2.E4.HASIL_KG_KUM,h=blok karet belum menghasilkan,0
+L2.E4.BIO_BIAYA,h=blok karet belum menghasilkan,9000000000
+L2.E4.ADJ_NW,h=blok karet belum menghasilkan,0
+L2.E4.POP,h=blok karet menghasilkan,520000
+L2.E4.MASUK_KUM,h=blok karet menghasilkan,560000
+L2.E4.KELUAR_KUM,h=blok karet menghasilkan,40000
+L2.E4.UMUR,h=blok karet menghasilkan,4380
+L2.E4.BOBOT,h=blok karet menghasilkan,0
+L2.E4.KG_HIDUP,h=blok karet menghasilkan,0
+L2.E4.HASIL_KG_KUM,h=blok karet menghasilkan,0
+L2.E4.BIO_BIAYA,h=blok karet menghasilkan,36000000000
+L2.E4.ADJ_NW,h=blok karet menghasilkan,0
+L2.E4.POP,h=petak tebu tanaman pertama,0
+L2.E4.MASUK_KUM,h=petak tebu tanaman pertama,0
+L2.E4.KELUAR_KUM,h=petak tebu tanaman pertama,0
+L2.E4.UMUR,h=petak tebu tanaman pertama,0
+L2.E4.BOBOT,h=petak tebu tanaman pertama,0
+L2.E4.KG_HIDUP,h=petak tebu tanaman pertama,0
+L2.E4.HASIL_KG_KUM,h=petak tebu tanaman pertama,0
+L2.E4.BIO_BIAYA,h=petak tebu tanaman pertama,0
+L2.E4.ADJ_NW,h=petak tebu tanaman pertama,0
+L2.E4.POP,h=petak tebu keprasan,400
+L2.E4.MASUK_KUM,h=petak tebu keprasan,420
+L2.E4.KELUAR_KUM,h=petak tebu keprasan,20
+L2.E4.UMUR,h=petak tebu keprasan,300
+L2.E4.BOBOT,h=petak tebu keprasan,82000
+L2.E4.KG_HIDUP,h=petak tebu keprasan,32800000
+L2.E4.HASIL_KG_KUM,h=petak tebu keprasan,0
+L2.E4.BIO_BIAYA,h=petak tebu keprasan,9600000000
+L2.E4.ADJ_NW,h=petak tebu keprasan,0
+L2.E4.POP,h=blok kakao menghasilkan,240000
+L2.E4.MASUK_KUM,h=blok kakao menghasilkan,250000
+L2.E4.KELUAR_KUM,h=blok kakao menghasilkan,10000
+L2.E4.UMUR,h=blok kakao menghasilkan,3285
+L2.E4.BOBOT,h=blok kakao menghasilkan,0
+L2.E4.KG_HIDUP,h=blok kakao menghasilkan,0
+L2.E4.HASIL_KG_KUM,h=blok kakao menghasilkan,0
+L2.E4.BIO_BIAYA,h=blok kakao menghasilkan,10000000000
+L2.E4.ADJ_NW,h=blok kakao menghasilkan,0
+L2.E4.STOK_UNIT,m=pupuk,60000
+L2.E4.SALDO_BAHAN,m=pupuk,570000000
+L2.E4.STOK_UNIT,m=pestisida dan herbisida,3000
+L2.E4.SALDO_BAHAN,m=pestisida dan herbisida,270000000
+L2.E4.STOK_KG,p=karet kering kebun,15000
+L2.E4.SALDO_HASIL,p=karet kering kebun,135000000
+L2.E4.STOK_KG,p=tebu tebang kebun,80000
+L2.E4.SALDO_HASIL,p=tebu tebang kebun,26400000
+L2.E4.STOK_KG,p=biji kakao basah kebun,1500
+L2.E4.SALDO_HASIL,p=biji kakao basah kebun,18000000
+L2.E4.UTANG_PLASMA,,0
+L2.E3.STOK_UNIT,m=karet kebun sendiri,8000
+L2.E3.SALDO_BAHAN,m=karet kebun sendiri,72000000
+L2.E3.STOK_UNIT,m=karet petani,30000
+L2.E3.SALDO_BAHAN,m=karet petani,606000000
+L2.E3.STOK_UNIT,m=tebu kebun sendiri,0
+L2.E3.SALDO_BAHAN,m=tebu kebun sendiri,0
+L2.E3.STOK_UNIT,m=tebu rakyat,70000
+L2.E3.SALDO_BAHAN,m=tebu rakyat,42000000
+L2.E3.STOK_UNIT,m=biji kakao basah kebun sendiri,0
+L2.E3.SALDO_BAHAN,m=biji kakao basah kebun sendiri,0
+L2.E3.STOK_UNIT,m=biji kakao basah petani,1000
+L2.E3.SALDO_BAHAN,m=biji kakao basah petani,22000000
+L2.E3.STOK_UNIT,m=jasa tebang dan angkut tebu,0
+L2.E3.SALDO_BAHAN,m=jasa tebang dan angkut tebu,0
+L2.E3.STOK_UNIT,m=bahan penolong olah,20000
+L2.E3.SALDO_BAHAN,m=bahan penolong olah,84000000
+L2.E3.STOK_UNIT,m=kemasan dan karung,15000
+L2.E3.SALDO_BAHAN,m=kemasan dan karung,112500000
+L2.E3.SALDO_WIP,p=karet remah,200000000
+L2.E3.STOK_JADI_UNIT,p=karet remah,120000
+L2.E3.SALDO_JADI,p=karet remah,2520000000
+L2.E3.SALDO_WIP,p=gula kristal,150000000
+L2.E3.STOK_JADI_UNIT,p=gula kristal,150000
+L2.E3.SALDO_JADI,p=gula kristal,1425000000
+L2.E3.SALDO_WIP,p=biji kakao kering,300000000
+L2.E3.STOK_JADI_UNIT,p=biji kakao kering,20000
+L2.E3.SALDO_JADI,p=biji kakao kering,1040000000
+L2.E3.STOK_IKUTAN_UNIT,b=tetes tebu,200000
+L2.E3.SALDO_IKUTAN,b=tetes tebu,320000000
+L2.E3.STOK_IKUTAN_UNIT,b=ampas dan blotong,300000
+L2.E3.SALDO_IKUTAN,b=ampas dan blotong,15000000
+L1.11.HARGA,a=pabrik gula dan gilingan,45000000000
+L1.11.AKUM,a=pabrik gula dan gilingan,18000000000
+L1.11.ADP,a=pabrik gula dan gilingan,0
+L1.11.HARGA,a=pabrik karet dan kakao,15000000000
+L1.11.AKUM,a=pabrik karet dan kakao,6000000000
+L1.11.ADP,a=pabrik karet dan kakao,0
+L1.11.HARGA,a=dryer karet baru,0
+L1.11.AKUM,a=dryer karet baru,0
+L1.11.ADP,a=dryer karet baru,0
+L1.11.HARGA,a=truk angkut produk,1800000000
+L1.11.AKUM,a=truk angkut produk,720000000
+L1.11.ADP,a=truk angkut produk,0
+L1.11.HARGA,a=peralatan kantor,300000000
+L1.11.AKUM,a=peralatan kantor,150000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,20000000000
+L1.12.PINJAMAN,f=rekening koran,3000000000
+L1.12.ROU,l=gudang penyangga sewaan,0
+L1.12.LIAB_SEWA,l=gudang penyangga sewaan,0
+L1.12.PREPAID_SALDO,,120000000
+L1.12.AKRUAL,,250000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,4500000000
+L1.14.UTANG_LAIN,,900000000
+L1.9.UTANG_GAJI,k=LANGSUNG,380000000
+L1.9.UTANG_BPJS,k=LANGSUNG,90000000
+L1.9.UTANG_THR,k=LANGSUNG,1700000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,26000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,7000000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,120000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,40000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,10000000
+L1.9.UTANG_THR,k=STAF_PABRIK,180000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,9000000
+L1.9.UTANG_BPJS,k=JUAL,2500000
+L1.9.UTANG_THR,k=JUAL,42000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,30000000
+L1.9.UTANG_BPJS,k=UMUM,7000000
+L1.9.UTANG_THR,k=UMUM,135000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,2500000000
+L1.13.SALDO_PPN,,600000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,60000000000
+L1.13.SALDO_LABA,,34559900000
+L1.13.AKUM_OCI,,0

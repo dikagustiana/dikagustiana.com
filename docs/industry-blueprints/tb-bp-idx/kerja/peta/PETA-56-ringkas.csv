@@ -1,0 +1,57 @@
+sub_industri,engine,baris_peta,TERPETAKAN,OTOMATIS,BELUM_ENGINE,BELUM_KELAS,NONKEUANGAN
+OPS-27-distribution,E1 arus persediaan,49,0,0,48,1,0
+OPS-28-consumer-goods-distribution,E1 arus persediaan,49,0,0,44,5,0
+OPS-29-pharma-distribution,E1 arus persediaan,45,0,0,42,2,1
+OPS-30-minimarkets-and-supermarkets,E1 arus persediaan,40,0,0,37,3,0
+OPS-31-fashion-retail,E1 arus persediaan,41,0,0,37,4,0
+OPS-32-electronics-retail,E1 arus persediaan,41,0,0,36,5,0
+OPS-33-restaurants-and-cafes,"E2, E5, E1",40,0,22,13,5,0
+OPS-34-vehicle-and-equipment-dealers,E1 arus persediaan,44,0,0,39,5,0
+OPS-35-industrial-trading,E1 arus persediaan,35,0,0,33,2,0
+OPS-36-it-hardware-distribution,E1 arus persediaan,45,0,0,42,2,1
+OPS-37-trucking,E6 armada dan trip,41,0,0,35,6,0
+OPS-38-shipping-and-barging,E6 armada dan trip,36,0,0,29,7,0
+OPS-39-freight-and-forwarding,"E6, E1",33,0,0,26,7,0
+OPS-40-warehousing-and-cold-storage,E5 kapasitas x waktu,40,0,0,32,5,3
+OPS-41-bus-and-car-rental,E6 armada dan trip,35,0,0,31,4,0
+OPS-42-fuel-and-gas-distribution,"E1, E6",37,0,0,33,4,0
+OPS-43-port-services,E5 kapasitas x waktu,50,0,0,41,9,0
+OPS-44-mining-services,"E7 proyek, E6",48,0,0,42,6,0
+OPS-46-contractors,E7 proyek dan kontrak,48,0,0,42,6,0
+OPS-48-hotels-and-resorts,E5 kapasitas x waktu,49,0,0,43,6,0
+OPS-49-hospitals-and-clinics,"E5, E8",50,0,0,40,10,0
+OPS-50-laboratories,E8 jam orang,45,0,0,40,4,1
+OPS-51-schools,E5 kapasitas x waktu,47,0,0,39,8,0
+OPS-52-manpower-outsourcing,E8 jam orang,39,0,0,34,5,0
+OPS-53-facility-management,E8 jam orang,41,0,0,38,3,0
+OPS-54-inspection-and-testing,E8 jam orang,37,0,0,31,6,0
+OPS-55-leisure-and-venues,E5 kapasitas x waktu,39,0,0,36,3,0
+OPS-56-malls-and-offices,E5 kapasitas x waktu,47,0,0,42,5,0
+PRD-01-processing-plants,E3 konversi yield,45,0,0,44,1,0
+PRD-02-processed-foods,E3 konversi yield,46,0,0,44,1,1
+PRD-03-snacks-and-bakery,E2 konversi BOM,44,43,0,0,0,1
+PRD-04-dairy-and-beverages,"E3, sebagian E2",41,0,26,10,5,0
+PRD-05-animal-feed,E3 konversi yield,40,0,0,35,5,0
+PRD-06-poultry-and-eggs,E4 kohort biologis,39,0,0,35,4,0
+PRD-07-livestock,E4 kohort biologis,36,0,0,32,4,0
+PRD-08-fisheries-and-seafood,"E3, E4",51,0,0,41,8,2
+PRD-09-palm-oil-plantations,"E4, E3",47,0,0,40,7,0
+PRD-10-rubber-sugarcane-and-cocoa,"E4, E3",53,0,0,38,15,0
+PRD-11-rice-and-flour-milling,E3 konversi yield,47,0,0,37,9,1
+PRD-12-agri-processing,E3 konversi yield,42,0,0,36,5,1
+PRD-13-seeds-and-agri-trading,E1 arus persediaan,41,0,0,32,8,1
+PRD-14-cement-and-building-materials,E3 konversi yield,44,0,0,35,8,1
+PRD-15-ceramics-and-sanitaryware,"E2, E3",57,0,39,12,4,2
+PRD-16-steel-and-metal,E3 konversi yield,51,0,0,47,4,0
+PRD-17-plastics-and-packaging,E2 konversi BOM,53,0,34,15,4,0
+PRD-18-chemicals-and-paints,E2 konversi BOM,55,0,37,14,3,1
+PRD-19-paper-and-pulp,E3 konversi yield,55,0,0,51,4,0
+PRD-20-wood-and-furniture,"E2, E3",55,0,36,13,6,0
+PRD-21-textiles-and-garments,E2 konversi BOM,57,0,36,17,4,0
+PRD-22-auto-parts-and-tyres,E2 konversi BOM,57,0,39,13,5,0
+PRD-23-electrical-equipment,E2 konversi BOM,53,0,28,15,10,0
+PRD-24-medical-supplies,E2 konversi BOM,50,0,28,12,10,0
+PRD-25-personal-and-home-care,E2 konversi BOM,44,0,26,11,7,0
+PRD-26-printing,E2 konversi BOM,46,0,29,12,5,0
+PRD-45-mining,E3 konversi yield,46,0,0,34,12,0
+PRD-47-precast-and-ready-mix,"E2, E7",46,0,24,14,7,1

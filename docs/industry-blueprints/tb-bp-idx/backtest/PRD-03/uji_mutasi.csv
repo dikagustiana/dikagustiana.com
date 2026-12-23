@@ -1,0 +1,26 @@
+kode,asal,uraian,hasil,pos,jumlah,catatan
+K00,kontrol,Tanpa mutasi,COCOK,,0/201,
+U01,balik A-01,PAKAI_STD kembali: semua bahan dari unit masuk stasiun pertama dikurangi rework,TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih -291,713.24)",88/201,
+U02,balik A-01 (L3),"Penanda stasiun titik pakai minyak ke stasiun kemas, bukan oven",TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih 58,272.45)",88/201,
+U03,balik A-01 (L3),"Basis kemasan MASUK (per unit masuk), bukan BAGUS",TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih -250,820.48)",88/201,
+U04,balik A-02,UPAH_PRODUK dan UPAH_VAR_PRODUK kembali: seluruh SDM langsung dibagi jam orang,TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih 4,584.28)",57/201,
+U05,A-02 sebagian,Upah terlusur ditambah alokasi SDM langsung penuh (upah variabel terhitung dua kali),TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih -2,445,131.16)",69/201,
+U06,balik A-03,PREPAID_AMORT kembali: saldo pembuka prepaid tidak diamortisasi,TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih 110,000.27)",51/201,
+U07,A-03 sebagian,Sisa masa saldo pembuka diabaikan: dibagi masa manfaat x 2,TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih 55,000.27)",51/201,
+U08,balik C-01,Mesin lama: tb_akhir akun neraca = tb_awal + jumlah ARUS,TIDAK TERPASANG,,,"patch: **** Can't open patch file /home/claude/diag03/patch/C01-mesin-tb_akhir.diff : No such file or directory
+"
+U09,balik D-01,"KEMAS_PAK_RP kembali ke anggota literal termasuk label (memo, di luar kunci)",LOLOS,,0/201,pos memo L3.PRD03.KEMAS_PAK_RP tidak ada di kunci.csv
+F-N13,Fable P8 N13,Beban penurunan nilai persediaan dibuang dari IF_HPP,LOLOS,,0/201,skenario tidak menggerakkan jalur: L2.E2.BEBAN_NRV = 0 di semua bulan
+F-N13b,Fable P8 N13b,Cadangan penurunan nilai dibuang dari saldo persediaan,LOLOS,,0/201,skenario tidak menggerakkan jalur: L2.E2.CAD_NRV = 0 di semua bulan
+F-N18,Fable P8 N18,Beban penurunan nilai ditambahkan ke IF_PENY_LAIN (EBITDA dan arus kas),LOLOS,,0/201,skenario tidak menggerakkan jalur: L2.E2.BEBAN_NRV = 0 di semua bulan
+F-N21,Fable P8 N21,TARIF_JAM_HARIAN diganti nol di E2 (upah harian hilang),TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih 944,434.04)",72/201,
+F-N23,Fable P8 N23,EFEK_KURS_KAS dibuang dari L1.15.KAS,LOLOS,,0/201,skenario tidak menggerakkan jalur: L1.12.EFEK_KURS_KAS = 0 di semua bulan
+F-N09,Fable P8 N09,Beban penjualan nonkas engine ikut dasar PPN masukan (pengurang dibuang),LOLOS,,0/201,skenario tidak menggerakkan jalur: L2.IF.BEBAN_JUAL_NONKAS = 0 di semua bulan
+F-N09b,turunan N09,Penyusutan umum (nonkas) ikut dasar PPN masukan,TERTANGKAP,"L1.13.DASAR_BELI_LAIN 2027-01 (selisih 1,000,000.31)",38/201,
+F-N06,Fable P8 N06,Aset PPh final lebih setor dibuang dari MK_ASET,LOLOS,,0/201,skenario tidak menggerakkan jalur: L1.13.SALDO_PPH_FINAL = 0 di semua bulan
+F-CAPEX,Fable P7 M16/M19,PPN masukan atas capex dibuang dari PPN_MASUKAN,TERTANGKAP,"L1.13.PPN_MASUKAN 2027-01 (selisih -9,899,999.90)",27/201,
+F-MUT2,mesin MUT2,Saringan PENY_TUJUAN diganti TUJUAN=PABRIK (penyusutan JUAL/UMUM hilang dari laba rugi),TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih -1,539,999.73)",59/201,
+F-REV2,revolver ganda,Penarikan/pelunasan revolver masuk arus kas pendanaan dua kali,TERTANGKAP,"L1.15.KAS 2027-01 (selisih -49,999,999.81)",15/201,
+F-N16,Fable P8 N16,Selektor k=STAF_PABRIK diganti k=JUAL di pool staf E2 (beban ganda),TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih -1,445,729.35)",69/201,
+F-N17,Fable P8 N17,Tanda koreksi fiskal dibalik di PPh,TERTANGKAP,"L1.13.PPH_YTD 2027-01 (selisih -879,999.73)",30/201,
+F-PKP,porsi kena PPN,Porsi kena PPN per kanal diabaikan di PPN keluaran,TERTANGKAP,"L1.13.PPN_KELUARAN 2027-01 (selisih 6,825,208.29)",30/201,

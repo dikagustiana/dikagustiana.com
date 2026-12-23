@@ -1,0 +1,29 @@
+dimensi,lingkup,anggota,atribut
+b,E9,entitas anak operasi,L3.OPS64.METODE_INVESTEE=BIAYA
+b,E9,entitas anak jasa,L3.OPS64.METODE_INVESTEE=BIAYA
+b,E9,asosiasi,L3.OPS64.METODE_INVESTEE=EKUITAS
+b,E9,ventura bersama,L3.OPS64.METODE_INVESTEE=EKUITAS
+b,E9,saham tercatat nilai wajar laba rugi,L3.OPS64.METODE_INVESTEE=NW_LR
+b,E9,saham tercatat nilai wajar OCI,L3.OPS64.METODE_INVESTEE=NW_OCI
+b,E9,obligasi tercatat nilai wajar,L3.OPS64.METODE_INVESTEE=NW_OCI
+q,E9,pinjaman modal kerja ke entitas anak,
+q,E9,pinjaman investasi ke entitas anak,
+c,E9,jasa manajemen ke entitas anak,
+c,E9,jasa pendukung ke pihak berelasi lain,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,direksi,
+d,L1,keuangan,
+a,L1,peralatan unit investasi,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,kendaraan direksi,L1.11.TUJUAN=UMUM
+a,L1,perangkat TI kantor,L1.11.TUJUAN=UMUM
+l,L1,ruang kerja unit investasi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

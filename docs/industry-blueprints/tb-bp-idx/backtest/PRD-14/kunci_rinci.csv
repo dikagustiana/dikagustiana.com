@@ -1,0 +1,640 @@
+id,indeks,periode,nilai
+L2.E3.INPUT_STASIUN,p=semen kantong|s=penggilingan bahan baku,2027-01,11335.731463
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pembakaran klinker,2027-01,11109.016834
+L2.E3.INPUT_STASIUN,p=semen kantong|s=penggilingan semen,2027-01,9598.091467
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pengantongan atau curah,2027-01,9502.110553
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pencetakan bata ringan,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=semen kantong|s=autoklaf,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pencampuran mortar,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=penggilingan bahan baku,2027-01,7279.811544
+L2.E3.INPUT_STASIUN,p=semen curah|s=pembakaran klinker,2027-01,7134.215314
+L2.E3.INPUT_STASIUN,p=semen curah|s=penggilingan semen,2027-01,5312.531221
+L2.E3.INPUT_STASIUN,p=semen curah|s=pengantongan atau curah,2027-01,5259.405909
+L2.E3.INPUT_STASIUN,p=semen curah|s=pencetakan bata ringan,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=autoklaf,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=pencampuran mortar,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=penggilingan bahan baku,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pembakaran klinker,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=penggilingan semen,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pengantongan atau curah,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pencetakan bata ringan,2027-01,4853.657114
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=autoklaf,2027-01,4610.974259
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pencampuran mortar,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=penggilingan bahan baku,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pembakaran klinker,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=penggilingan semen,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pengantongan atau curah,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pencetakan bata ringan,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=autoklaf,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pencampuran mortar,2027-01,1035.487146
+L2.E3.VOL_PROD,p=semen kantong,2027-01,9454.600000
+L2.E3.VOL_PROD,p=semen curah,2027-01,5248.887097
+L2.E3.VOL_PROD,p=bata ringan AAC,2027-01,4564.864516
+L2.E3.VOL_PROD,p=mortar instan,2027-01,1019.954839
+L2.E3.JAM_MESIN,s=penggilingan bahan baku,2027-01,297.848688
+L2.E3.JAM_MESIN,s=pembakaran klinker,2027-01,474.324036
+L2.E3.JAM_MESIN,s=penggilingan semen,2027-01,302.498014
+L2.E3.JAM_MESIN,s=pengantongan atau curah,2027-01,325.105161
+L2.E3.JAM_MESIN,s=pencetakan bata ringan,2027-01,252.390170
+L2.E3.JAM_MESIN,s=autoklaf,2027-01,193.660919
+L2.E3.JAM_MESIN,s=pencampuran mortar,2027-01,165.677943
+L2.E3.JAM_TERSEDIA,s=penggilingan bahan baku,2027-01,540.000000
+L2.E3.JAM_TERSEDIA,s=pembakaran klinker,2027-01,552.000000
+L2.E3.JAM_TERSEDIA,s=penggilingan semen,2027-01,540.000000
+L2.E3.JAM_TERSEDIA,s=pengantongan atau curah,2027-01,380.000000
+L2.E3.JAM_TERSEDIA,s=pencetakan bata ringan,2027-01,376.000000
+L2.E3.JAM_TERSEDIA,s=autoklaf,2027-01,570.000000
+L2.E3.JAM_TERSEDIA,s=pencampuran mortar,2027-01,380.000000
+L2.E3.UTIL_PENENTU,,2027-01,0.859283
+L2.E3.SHIFT_AKTIF,s=penggilingan bahan baku,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=pembakaran klinker,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=penggilingan semen,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=pengantongan atau curah,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=pencetakan bata ringan,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=autoklaf,2027-01,0.000000
+L2.E3.SHIFT_AKTIF,s=pencampuran mortar,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=penggilingan bahan baku,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pembakaran klinker,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=penggilingan semen,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pengantongan atau curah,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pencetakan bata ringan,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=autoklaf,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pencampuran mortar,2027-01,0.000000
+L2.E3.JAM_MESIN_P,p=semen kantong,2027-01,975.833600
+L2.E3.JAM_MESIN_P,p=semen curah,2027-01,423.942300
+L2.E3.JAM_MESIN_P,p=bata ringan AAC,2027-01,446.051089
+L2.E3.JAM_MESIN_P,p=mortar instan,2027-01,165.677943
+L2.E3.JAM_ORANG_P,p=semen kantong,2027-01,2268.173712
+L2.E3.JAM_ORANG_P,p=semen curah,2027-01,856.592149
+L2.E3.JAM_ORANG_P,p=bata ringan AAC,2027-01,1917.194560
+L2.E3.JAM_ORANG_P,p=mortar instan,2027-01,569.517930
+L2.E3.VOL_IKUTAN,b=reject bata ringan dan sisa produk,2027-01,145.609713
+L2.E3.KREDIT_IKUTAN,p=semen kantong,2027-01,0.000000
+L2.E3.KREDIT_IKUTAN,p=semen curah,2027-01,0.000000
+L2.E3.KREDIT_IKUTAN,p=bata ringan AAC,2027-01,6006400.679117
+L2.E3.KREDIT_IKUTAN,p=mortar instan,2027-01,0.000000
+L2.E3.VOL_JUAL_IKUTAN,b=reject bata ringan dan sisa produk,2027-01,155.589099
+L2.E3.PDPT_IKUTAN,b=reject bata ringan dan sisa produk,2027-01,8557400.420927
+L2.E3.HPP_IKUTAN,b=reject bata ringan dan sisa produk,2027-01,6406699.507217
+L2.E3.SALDO_IKUTAN,b=reject bata ringan dan sisa produk,2027-01,2059701.171900
+L2.E3.PAKAI_M,m=batu kapur dan tanah liat,2027-01,18615.543008
+L2.E3.PAKAI_M,m=klinker beli,2027-01,969.986466
+L2.E3.PAKAI_M,m=gypsum,2027-01,614.383919
+L2.E3.PAKAI_M,m=aditif dan fly ash,2027-01,1964.272355
+L2.E3.PAKAI_M,m=pasir dan kapur,2027-01,3321.226802
+L2.E3.PAKAI_M,m=semen untuk bata ringan,2027-01,612.541199
+L2.E3.PAKAI_M,m=kantong dan kemasan,2027-01,219618.007484
+L2.E3.HARGA_BAHAN,m=batu kapur dan tanah liat,2027-01,40000.000000
+L2.E3.HARGA_BAHAN,m=klinker beli,2027-01,880000.000000
+L2.E3.HARGA_BAHAN,m=gypsum,2027-01,969387.755102
+L2.E3.HARGA_BAHAN,m=aditif dan fly ash,2027-01,240000.000000
+L2.E3.HARGA_BAHAN,m=pasir dan kapur,2027-01,180412.371134
+L2.E3.HARGA_BAHAN,m=semen untuk bata ringan,2027-01,1020000.000000
+L2.E3.HARGA_BAHAN,m=kantong dan kemasan,2027-01,4200.000000
+L2.E3.BELI_RP,m=batu kapur dan tanah liat,2027-01,243214578.490497
+L2.E3.BELI_RP,m=klinker beli,2027-01,123066165.419117
+L2.E3.BELI_RP,m=gypsum,2027-01,177583369.974941
+L2.E3.BELI_RP,m=aditif dan fly ash,2027-01,139986702.339825
+L2.E3.BELI_RP,m=pasir dan kapur,2027-01,452570329.294016
+L2.E3.BELI_RP,m=semen untuk bata ringan,2027-01,679661408.007071
+L2.E3.BELI_RP,m=kantong dan kemasan,2027-01,745826802.270968
+L2.E3.HARGA_RATA,m=batu kapur dan tanah liat,2027-01,40000.000000
+L2.E3.HARGA_RATA,m=klinker beli,2027-01,871043.759621
+L2.E3.HARGA_RATA,m=gypsum,2027-01,965742.065078
+L2.E3.HARGA_RATA,m=aditif dan fly ash,2027-01,240000.000000
+L2.E3.HARGA_RATA,m=pasir dan kapur,2027-01,180206.536831
+L2.E3.HARGA_RATA,m=semen untuk bata ringan,2027-01,1018810.050651
+L2.E3.HARGA_RATA,m=kantong dan kemasan,2027-01,4172.332460
+L2.E3.SALDO_BAHAN,m=batu kapur dan tanah liat,2027-01,378592858.182978
+L2.E3.SALDO_BAHAN,m=klinker beli,2027-01,322165507.461382
+L2.E3.SALDO_BAHAN,m=gypsum,2027-01,452746974.946331
+L2.E3.SALDO_BAHAN,m=aditif dan fly ash,2027-01,244561337.178534
+L2.E3.SALDO_BAHAN,m=pasir dan kapur,2027-01,304063549.303249
+L2.E3.SALDO_BAHAN,m=semen untuk bata ringan,2027-01,146498278.437009
+L2.E3.SALDO_BAHAN,m=kantong dan kemasan,2027-01,742507460.865888
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=batu kapur dan tanah liat,2027-01,453429258.527561
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=klinker beli,2027-01,513887108.574193
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=gypsum,2027-01,365228197.139552
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=aditif dan fly ash,2027-01,408438720.000000
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=pasir dan kapur,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=semen untuk bata ringan,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=kantong dan kemasan,2027-01,798422145.782862
+L2.E3.BIAYA_BAHAN,p=semen curah|m=batu kapur dan tanah liat,2027-01,291192461.779958
+L2.E3.BIAYA_BAHAN,p=semen curah|m=klinker beli,2027-01,331013549.383542
+L2.E3.BIAYA_BAHAN,p=semen curah|m=gypsum,2027-01,228108197.889058
+L2.E3.BIAYA_BAHAN,p=semen curah|m=aditif dan fly ash,2027-01,62986645.161290
+L2.E3.BIAYA_BAHAN,p=semen curah|m=pasir dan kapur,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=semen curah|m=semen untuk bata ringan,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=semen curah|m=kantong dan kemasan,2027-01,730003.400409
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=batu kapur dan tanah liat,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=klinker beli,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=gypsum,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=aditif dan fly ash,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=pasir dan kapur,2027-01,454823584.569563
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=semen untuk bata ringan,2027-01,370871598.795357
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=kantong dan kemasan,2027-01,9713527.521819
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=batu kapur dan tanah liat,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=klinker beli,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=gypsum,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=aditif dan fly ash,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=pasir dan kapur,2027-01,143683195.421204
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=semen untuk bata ringan,2027-01,253191530.774705
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=kantong dan kemasan,2027-01,107453664.699990
+L2.E3.ENERGI,p=semen kantong,2027-01,2541502640.096652
+L2.E3.ENERGI,p=semen curah,2027-01,1612782735.042768
+L2.E3.ENERGI,p=bata ringan AAC,2027-01,347954613.596234
+L2.E3.ENERGI,p=mortar instan,2027-01,9053781.860160
+L2.E3.UPAH_VARIABEL,,2027-01,76736611.249757
+L2.E3.UPAH_PRODUK,p=semen kantong,2027-01,170468942.805366
+L2.E3.UPAH_PRODUK,p=semen curah,2027-01,64378824.846311
+L2.E3.UPAH_PRODUK,p=bata ringan AAC,2027-01,144090431.933429
+L2.E3.UPAH_PRODUK,p=mortar instan,2027-01,42803211.664651
+L2.E3.POOL_LISTRIK_GERAK,,2027-01,303234368.416639
+L2.E3.OVH_GERAK,p=semen kantong,2027-01,296175255.813906
+L2.E3.OVH_GERAK,p=semen curah,2027-01,128670727.380542
+L2.E3.OVH_GERAK,p=bata ringan AAC,2027-01,135380965.966806
+L2.E3.OVH_GERAK,p=mortar instan,2027-01,50284912.584248
+L2.E3.FAKTOR_SERAP,,2027-01,1.000000
+L2.E3.IDLE,,2027-01,0.000000
+L2.E3.OVH_PRODUK,p=semen kantong,2027-01,867215038.134228
+L2.E3.OVH_PRODUK,p=semen curah,2027-01,376056983.766900
+L2.E3.OVH_PRODUK,p=bata ringan AAC,2027-01,444881214.457447
+L2.E3.OVH_PRODUK,p=mortar instan,2027-01,155233148.720259
+L2.E3.BIAYA_PROD,p=semen kantong,2027-01,6118592051.060413
+L2.E3.BIAYA_PROD,p=semen curah,2027-01,2967249401.270236
+L2.E3.BIAYA_PROD,p=bata ringan AAC,2027-01,1766328570.194732
+L2.E3.BIAYA_PROD,p=mortar instan,2027-01,711418533.140969
+L2.E3.SALDO_WIP,p=semen kantong,2027-01,789495748.523924
+L2.E3.SALDO_WIP,p=semen curah,2027-01,382870890.486482
+L2.E3.SALDO_WIP,p=bata ringan AAC,2027-01,56978340.974024
+L2.E3.SALDO_WIP,p=mortar instan,2027-01,11474492.470016
+L2.E3.HPP_UNIT,p=semen kantong,2027-01,698968.599743
+L2.E3.HPP_UNIT,p=semen curah,2027-01,618272.450120
+L2.E3.HPP_UNIT,p=bata ringan AAC,2027-01,388571.887381
+L2.E3.HPP_UNIT,p=mortar instan,2027-01,703011.961817
+L2.E3.HPP,p=semen kantong,2027-01,7374118727.286336
+L2.E3.HPP,p=semen curah,2027-01,3338671230.646046
+L2.E3.HPP,p=bata ringan AAC,2027-01,1942859436.906752
+L2.E3.HPP,p=mortar instan,2027-01,773313157.998551
+L2.E3.AFKIR,p=semen kantong,2027-01,3215255.558817
+L2.E3.AFKIR,p=semen curah,2027-01,309136.225060
+L2.E3.AFKIR,p=bata ringan AAC,2027-01,2642288.834193
+L2.E3.AFKIR,p=mortar instan,2027-01,421807.177090
+L2.E3.SALDO_JADI,p=semen kantong,2027-01,838762319.691337
+L2.E3.SALDO_JADI,p=semen curah,2027-01,215398143.912648
+L2.E3.SALDO_JADI,p=bata ringan AAC,2027-01,488848503.479763
+L2.E3.SALDO_JADI,p=mortar instan,2027-01,154209075.495312
+L2.E3.PDPT_NETO,p=semen kantong|c=toko bangunan dan distributor,2027-01,8706875775.000000
+L2.E3.PDPT_NETO,p=semen kantong|c=proyek dan kontraktor,2027-01,2095548000.000000
+L2.E3.PDPT_NETO,p=semen kantong|c=pabrik beton,2027-01,0.000000
+L2.E3.PDPT_NETO,p=semen curah|c=toko bangunan dan distributor,2027-01,0.000000
+L2.E3.PDPT_NETO,p=semen curah|c=proyek dan kontraktor,2027-01,1438528000.000000
+L2.E3.PDPT_NETO,p=semen curah|c=pabrik beton,2027-01,3368700000.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=toko bangunan dan distributor,2027-01,1617532800.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=proyek dan kontraktor,2027-01,1446432000.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=pabrik beton,2027-01,0.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=toko bangunan dan distributor,2027-01,939024450.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=proyek dan kontraktor,2027-01,521664000.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=pabrik beton,2027-01,0.000000
+L3.PRD14.REND_KILN,p=semen kantong,2027-01,0.863991
+L3.PRD14.REND_KILN,p=semen curah,2027-01,0.744655
+L3.PRD14.REND_KILN,p=bata ringan AAC,2027-01,0.000000
+L3.PRD14.REND_KILN,p=mortar instan,2027-01,0.000000
+L3.PRD14.KLINKER_BELI_TON,p=semen kantong,2027-01,0.062400
+L3.PRD14.KLINKER_BELI_TON,p=semen curah,2027-01,0.072400
+L3.PRD14.KLINKER_BELI_TON,p=bata ringan AAC,2027-01,0.000000
+L3.PRD14.KLINKER_BELI_TON,p=mortar instan,2027-01,0.000000
+L3.PRD14.KANTONG_RESEP,p=semen kantong,2027-01,20.240000
+L3.PRD14.KANTONG_RESEP,p=semen curah,2027-01,0.033333
+L3.PRD14.KANTONG_RESEP,p=bata ringan AAC,2027-01,0.510000
+L3.PRD14.KANTONG_RESEP,p=mortar instan,2027-01,25.250000
+L3.PRD14.BATUBARA_UMPAN,p=semen kantong,2027-01,0.090615
+L3.PRD14.BATUBARA_UMPAN,p=semen curah,2027-01,0.090615
+L3.PRD14.BATUBARA_UMPAN,p=bata ringan AAC,2027-01,0.000000
+L3.PRD14.BATUBARA_UMPAN,p=mortar instan,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=semen kantong|s=penggilingan bahan baku,2027-02,9209.213451
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pembakaran klinker,2027-02,9025.029182
+L2.E3.INPUT_STASIUN,p=semen kantong|s=penggilingan semen,2027-02,7797.544722
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pengantongan atau curah,2027-02,7719.569275
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pencetakan bata ringan,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=semen kantong|s=autoklaf,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pencampuran mortar,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=penggilingan bahan baku,2027-02,5461.259804
+L2.E3.INPUT_STASIUN,p=semen curah|s=pembakaran klinker,2027-02,5352.034608
+L2.E3.INPUT_STASIUN,p=semen curah|s=penggilingan semen,2027-02,3985.420919
+L2.E3.INPUT_STASIUN,p=semen curah|s=pengantongan atau curah,2027-02,3945.566709
+L2.E3.INPUT_STASIUN,p=semen curah|s=pencetakan bata ringan,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=autoklaf,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=pencampuran mortar,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=penggilingan bahan baku,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pembakaran klinker,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=penggilingan semen,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pengantongan atau curah,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pencetakan bata ringan,2027-02,5168.796870
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=autoklaf,2027-02,4910.357026
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pencampuran mortar,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=penggilingan bahan baku,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pembakaran klinker,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=penggilingan semen,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pengantongan atau curah,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pencetakan bata ringan,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=autoklaf,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pencampuran mortar,2027-02,1038.083698
+L2.E3.VOL_PROD,p=semen kantong,2027-02,7680.971429
+L2.E3.VOL_PROD,p=semen curah,2027-02,3937.675576
+L2.E3.VOL_PROD,p=bata ringan AAC,2027-02,4861.253456
+L2.E3.VOL_PROD,p=mortar instan,2027-02,1022.512442
+L2.E3.JAM_MESIN,s=penggilingan bahan baku,2027-02,234.727572
+L2.E3.JAM_MESIN,s=pembakaran klinker,2027-02,373.803659
+L2.E3.JAM_MESIN,s=penggilingan semen,2027-02,239.471437
+L2.E3.JAM_MESIN,s=pengantongan atau curah,2027-02,262.808484
+L2.E3.JAM_MESIN,s=pencetakan bata ringan,2027-02,268.777437
+L2.E3.JAM_MESIN,s=autoklaf,2027-02,206.234995
+L2.E3.JAM_MESIN,s=pencampuran mortar,2027-02,166.093392
+L2.E3.JAM_TERSEDIA,s=penggilingan bahan baku,2027-02,496.800000
+L2.E3.JAM_TERSEDIA,s=pembakaran klinker,2027-02,507.840000
+L2.E3.JAM_TERSEDIA,s=penggilingan semen,2027-02,496.800000
+L2.E3.JAM_TERSEDIA,s=pengantongan atau curah,2027-02,349.600000
+L2.E3.JAM_TERSEDIA,s=pencetakan bata ringan,2027-02,345.920000
+L2.E3.JAM_TERSEDIA,s=autoklaf,2027-02,524.400000
+L2.E3.JAM_TERSEDIA,s=pencampuran mortar,2027-02,349.600000
+L2.E3.UTIL_PENENTU,,2027-02,0.776993
+L2.E3.SHIFT_AKTIF,s=penggilingan bahan baku,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=pembakaran klinker,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=penggilingan semen,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=pengantongan atau curah,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=pencetakan bata ringan,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=autoklaf,2027-02,0.000000
+L2.E3.SHIFT_AKTIF,s=pencampuran mortar,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=penggilingan bahan baku,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pembakaran klinker,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=penggilingan semen,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pengantongan atau curah,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pencetakan bata ringan,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=autoklaf,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pencampuran mortar,2027-02,0.000000
+L2.E3.JAM_MESIN_P,p=semen kantong,2027-02,792.772830
+L2.E3.JAM_MESIN_P,p=semen curah,2027-02,318.038321
+L2.E3.JAM_MESIN_P,p=bata ringan AAC,2027-02,475.012432
+L2.E3.JAM_MESIN_P,p=mortar instan,2027-02,166.093392
+L2.E3.JAM_ORANG_P,p=semen kantong,2027-02,1842.677371
+L2.E3.JAM_ORANG_P,p=semen curah,2027-02,642.608980
+L2.E3.JAM_ORANG_P,p=bata ringan AAC,2027-02,2041.674764
+L2.E3.JAM_ORANG_P,p=mortar instan,2027-02,570.946034
+L2.E3.VOL_IKUTAN,b=reject bata ringan dan sisa produk,2027-02,155.063906
+L2.E3.KREDIT_IKUTAN,p=semen kantong,2027-02,0.000000
+L2.E3.KREDIT_IKUTAN,p=semen curah,2027-02,0.000000
+L2.E3.KREDIT_IKUTAN,p=bata ringan AAC,2027-02,6396386.126607
+L2.E3.KREDIT_IKUTAN,p=mortar instan,2027-02,0.000000
+L2.E3.VOL_JUAL_IKUTAN,b=reject bata ringan dan sisa produk,2027-02,136.793664
+L2.E3.PDPT_IKUTAN,b=reject bata ringan dan sisa produk,2027-02,7523651.517675
+L2.E3.HPP_IKUTAN,b=reject bata ringan dan sisa produk,2027-02,5640304.586791
+L2.E3.SALDO_IKUTAN,b=reject bata ringan dan sisa produk,2027-02,2815782.711716
+L2.E3.PAKAI_M,m=batu kapur dan tanah liat,2027-02,14670.473255
+L2.E3.PAKAI_M,m=klinker beli,2027-02,764.380329
+L2.E3.PAKAI_M,m=gypsum,2027-02,484.434258
+L2.E3.PAKAI_M,m=aditif dan fly ash,2027-02,1579.458636
+L2.E3.PAKAI_M,m=pasir dan kapur,2027-02,3487.098820
+L2.E3.PAKAI_M,m=semen untuk bata ringan,2027-02,636.799853
+L2.E3.PAKAI_M,m=kantong dan kemasan,2027-02,183891.796000
+L2.E3.HARGA_BAHAN,m=batu kapur dan tanah liat,2027-02,40000.000000
+L2.E3.HARGA_BAHAN,m=klinker beli,2027-02,880000.000000
+L2.E3.HARGA_BAHAN,m=gypsum,2027-02,969387.755102
+L2.E3.HARGA_BAHAN,m=aditif dan fly ash,2027-02,240000.000000
+L2.E3.HARGA_BAHAN,m=pasir dan kapur,2027-02,180412.371134
+L2.E3.HARGA_BAHAN,m=semen untuk bata ringan,2027-02,1020000.000000
+L2.E3.HARGA_BAHAN,m=kantong dan kemasan,2027-02,4200.000000
+L2.E3.BELI_RP,m=batu kapur dan tanah liat,2027-02,827720960.422018
+L2.E3.BELI_RP,m=klinker beli,2027-02,1428012996.319132
+L2.E3.BELI_RP,m=gypsum,2027-02,819972649.979782
+L2.E3.BELI_RP,m=aditif dan fly ash,2027-02,566683869.088747
+L2.E3.BELI_RP,m=pasir dan kapur,2027-02,745743647.505262
+L2.E3.BELI_RP,m=semen untuk bata ringan,2027-02,707581525.925047
+L2.E3.BELI_RP,m=kantong dan kemasan,2027-02,1306451610.494931
+L2.E3.HARGA_RATA,m=batu kapur dan tanah liat,2027-02,40000.000000
+L2.E3.HARGA_RATA,m=klinker beli,2027-02,878337.567879
+L2.E3.HARGA_RATA,m=gypsum,2027-02,968087.716890
+L2.E3.HARGA_RATA,m=aditif dan fly ash,2027-02,240000.000000
+L2.E3.HARGA_RATA,m=pasir dan kapur,2027-02,180352.705441
+L2.E3.HARGA_RATA,m=semen untuk bata ringan,2027-02,1019795.693353
+L2.E3.HARGA_RATA,m=kantong dan kemasan,2027-02,4189.931469
+L2.E3.SALDO_BAHAN,m=batu kapur dan tanah liat,2027-02,619494888.421380
+L2.E3.SALDO_BAHAN,m=klinker beli,2027-02,1078794544.805936
+L2.E3.SALDO_BAHAN,m=gypsum,2027-02,803744770.052894
+L2.E3.SALDO_BAHAN,m=aditif dan fly ash,2027-02,432175133.640553
+L2.E3.SALDO_BAHAN,m=pasir dan kapur,2027-02,420899490.526983
+L2.E3.SALDO_BAHAN,m=semen untuk bata ringan,2027-02,204674057.013933
+L2.E3.SALDO_BAHAN,m=kantong dan kemasan,2027-02,1278465048.358602
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=batu kapur dan tanah liat,2027-02,368368538.026836
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=klinker beli,2027-02,420980711.643455
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=gypsum,2027-02,297434163.751474
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=aditif dan fly ash,2027-02,331817965.714286
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=pasir dan kapur,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=semen untuk bata ringan,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=kantong dan kemasan,2027-02,651378736.600502
+L2.E3.BIAYA_BAHAN,p=semen curah|m=batu kapur dan tanah liat,2027-02,218450392.156780
+L2.E3.BIAYA_BAHAN,p=semen curah|m=klinker beli,2027-02,250403247.331123
+L2.E3.BIAYA_BAHAN,p=semen curah|m=gypsum,2027-02,171540691.121745
+L2.E3.BIAYA_BAHAN,p=semen curah|m=aditif dan fly ash,2027-02,47252106.912442
+L2.E3.BIAYA_BAHAN,p=semen curah|m=pasir dan kapur,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=semen curah|m=semen untuk bata ringan,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=semen curah|m=kantong dan kemasan,2027-02,549953.027061
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=batu kapur dan tanah liat,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=klinker beli,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=gypsum,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=aditif dan fly ash,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=pasir dan kapur,2027-02,484747379.675859
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=semen untuk bata ringan,2027-02,395333759.086937
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=kantong dan kemasan,2027-02,10387842.606539
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=batu kapur dan tanah liat,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=klinker beli,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=gypsum,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=aditif dan fly ash,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=pasir dan kapur,2027-02,144160326.605669
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=semen untuk bata ringan,2027-02,254071988.261187
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=kantong dan kemasan,2027-02,108177490.768114
+L2.E3.ENERGI,p=semen kantong,2027-02,2075055021.898583
+L2.E3.ENERGI,p=semen curah,2027-02,1215946950.941356
+L2.E3.ENERGI,p=bata ringan AAC,2027-02,372399452.335579
+L2.E3.ENERGI,p=mortar instan,2027-02,9121867.236338
+L2.E3.UPAH_VARIABEL,,2027-02,73109727.864557
+L2.E3.UPAH_PRODUK,p=semen kantong,2027-02,151130681.001247
+L2.E3.UPAH_PRODUK,p=semen curah,2027-02,52704794.839344
+L2.E3.UPAH_PRODUK,p=bata ringan AAC,2027-02,167451829.717754
+L2.E3.UPAH_PRODUK,p=mortar instan,2027-02,46827222.306212
+L2.E3.POOL_LISTRIK_GERAK,,2027-02,265421991.380881
+L2.E3.OVH_GERAK,p=semen kantong,2027-02,241817554.010241
+L2.E3.OVH_GERAK,p=semen curah,2027-02,97010449.848117
+L2.E3.OVH_GERAK,p=bata ringan AAC,2027-02,144891878.459765
+L2.E3.OVH_GERAK,p=mortar instan,2027-02,50663060.328717
+L2.E3.FAKTOR_SERAP,,2027-02,0.914109
+L2.E3.IDLE,,2027-02,94283190.410935
+L2.E3.OVH_PRODUK,p=semen kantong,2027-02,770797623.973281
+L2.E3.OVH_PRODUK,p=semen curah,2027-02,309715686.727116
+L2.E3.OVH_PRODUK,p=bata ringan AAC,2027-02,511768038.022283
+L2.E3.OVH_PRODUK,p=mortar instan,2027-02,168938771.338736
+L2.E3.BIAYA_PROD,p=semen kantong,2027-02,5066963442.609664
+L2.E3.BIAYA_PROD,p=semen curah,2027-02,2266563823.056969
+L2.E3.BIAYA_PROD,p=bata ringan AAC,2027-02,1935691915.318344
+L2.E3.BIAYA_PROD,p=mortar instan,2027-02,731297666.516255
+L2.E3.SALDO_WIP,p=semen kantong,2027-02,723851920.372809
+L2.E3.SALDO_WIP,p=semen curah,2027-02,323794831.865281
+L2.E3.SALDO_WIP,p=bata ringan AAC,2027-02,69131854.118512
+L2.E3.SALDO_WIP,p=mortar instan,2027-02,13058886.902076
+L2.E3.HPP_UNIT,p=semen kantong,2027-02,672377.975594
+L2.E3.HPP_UNIT,p=semen curah,2027-02,592860.678802
+L2.E3.HPP_UNIT,p=bata ringan AAC,2027-02,394224.800305
+L2.E3.HPP_UNIT,p=mortar instan,2027-02,711768.770325
+L2.E3.HPP,p=semen kantong,2027-02,4168743448.683571
+L2.E3.HPP,p=semen curah,2027-02,2134298443.687316
+L2.E3.HPP,p=bata ringan AAC,2027-02,1537476721.190170
+L2.E3.HPP,p=mortar instan,2027-02,605003454.776144
+L2.E3.AFKIR,p=semen kantong,2027-02,1613707.141426
+L2.E3.AFKIR,p=semen curah,2027-02,206545.010679
+L2.E3.AFKIR,p=bata ringan AAC,2027-02,1983840.930568
+L2.E3.AFKIR,p=mortar instan,2027-02,312259.847626
+L2.E3.SALDO_JADI,p=semen kantong,2027-02,1801012434.627119
+L2.E3.SALDO_JADI,p=semen curah,2027-02,406533036.892822
+L2.E3.SALDO_JADI,p=bata ringan AAC,2027-02,872926343.532881
+L2.E3.SALDO_JADI,p=mortar instan,2027-02,278606632.955737
+L2.E3.PDPT_NETO,p=semen kantong|c=toko bangunan dan distributor,2027-02,5151997500.000000
+L2.E3.PDPT_NETO,p=semen kantong|c=proyek dan kontraktor,2027-02,1197456000.000000
+L2.E3.PDPT_NETO,p=semen kantong|c=pabrik beton,2027-02,0.000000
+L2.E3.PDPT_NETO,p=semen curah|c=toko bangunan dan distributor,2027-02,0.000000
+L2.E3.PDPT_NETO,p=semen curah|c=proyek dan kontraktor,2027-02,899080000.000000
+L2.E3.PDPT_NETO,p=semen curah|c=pabrik beton,2027-02,2304900000.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=toko bangunan dan distributor,2027-02,1244256000.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=proyek dan kontraktor,2027-02,1145092000.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=pabrik beton,2027-02,0.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=toko bangunan dan distributor,2027-02,737804925.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=proyek dan kontraktor,2027-02,391248000.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=pabrik beton,2027-02,0.000000
+L3.PRD14.REND_KILN,p=semen kantong,2027-02,0.863991
+L3.PRD14.REND_KILN,p=semen curah,2027-02,0.744655
+L3.PRD14.REND_KILN,p=bata ringan AAC,2027-02,0.000000
+L3.PRD14.REND_KILN,p=mortar instan,2027-02,0.000000
+L3.PRD14.KLINKER_BELI_TON,p=semen kantong,2027-02,0.062400
+L3.PRD14.KLINKER_BELI_TON,p=semen curah,2027-02,0.072400
+L3.PRD14.KLINKER_BELI_TON,p=bata ringan AAC,2027-02,0.000000
+L3.PRD14.KLINKER_BELI_TON,p=mortar instan,2027-02,0.000000
+L3.PRD14.KANTONG_RESEP,p=semen kantong,2027-02,20.240000
+L3.PRD14.KANTONG_RESEP,p=semen curah,2027-02,0.033333
+L3.PRD14.KANTONG_RESEP,p=bata ringan AAC,2027-02,0.510000
+L3.PRD14.KANTONG_RESEP,p=mortar instan,2027-02,25.250000
+L3.PRD14.BATUBARA_UMPAN,p=semen kantong,2027-02,0.090615
+L3.PRD14.BATUBARA_UMPAN,p=semen curah,2027-02,0.090615
+L3.PRD14.BATUBARA_UMPAN,p=bata ringan AAC,2027-02,0.000000
+L3.PRD14.BATUBARA_UMPAN,p=mortar instan,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=semen kantong|s=penggilingan bahan baku,2027-03,13565.528794
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pembakaran klinker,2027-03,13294.218218
+L2.E3.INPUT_STASIUN,p=semen kantong|s=penggilingan semen,2027-03,12431.998937
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pengantongan atau curah,2027-03,12307.678948
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pencetakan bata ringan,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=semen kantong|s=autoklaf,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=semen kantong|s=pencampuran mortar,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=penggilingan bahan baku,2027-03,8116.792301
+L2.E3.INPUT_STASIUN,p=semen curah|s=pembakaran klinker,2027-03,7954.456455
+L2.E3.INPUT_STASIUN,p=semen curah|s=penggilingan semen,2027-03,6411.131624
+L2.E3.INPUT_STASIUN,p=semen curah|s=pengantongan atau curah,2027-03,6347.020308
+L2.E3.INPUT_STASIUN,p=semen curah|s=pencetakan bata ringan,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=autoklaf,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=semen curah|s=pencampuran mortar,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=penggilingan bahan baku,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pembakaran klinker,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=penggilingan semen,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pengantongan atau curah,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pencetakan bata ringan,2027-03,6373.813321
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=autoklaf,2027-03,6055.122655
+L2.E3.INPUT_STASIUN,p=bata ringan AAC|s=pencampuran mortar,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=penggilingan bahan baku,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pembakaran klinker,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=penggilingan semen,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pengantongan atau curah,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pencetakan bata ringan,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=autoklaf,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=mortar instan|s=pencampuran mortar,2027-03,1353.200683
+L2.E3.VOL_PROD,p=semen kantong,2027-03,12246.140553
+L2.E3.VOL_PROD,p=semen curah,2027-03,6334.326267
+L2.E3.VOL_PROD,p=bata ringan AAC,2027-03,5994.571429
+L2.E3.VOL_PROD,p=mortar instan,2027-03,1332.902673
+L2.E3.JAM_MESIN,s=penggilingan bahan baku,2027-03,346.917138
+L2.E3.JAM_MESIN,s=pembakaran klinker,2027-03,569.464481
+L2.E3.JAM_MESIN,s=penggilingan semen,2027-03,382.883479
+L2.E3.JAM_MESIN,s=pengantongan atau curah,2027-03,419.233808
+L2.E3.JAM_MESIN,s=pencetakan bata ringan,2027-03,331.438293
+L2.E3.JAM_MESIN,s=autoklaf,2027-03,254.315152
+L2.E3.JAM_MESIN,s=pencampuran mortar,2027-03,216.512109
+L2.E3.JAM_TERSEDIA,s=penggilingan bahan baku,2027-03,561.600000
+L2.E3.JAM_TERSEDIA,s=pembakaran klinker,2027-03,574.080000
+L2.E3.JAM_TERSEDIA,s=penggilingan semen,2027-03,561.600000
+L2.E3.JAM_TERSEDIA,s=pengantongan atau curah,2027-03,395.200000
+L2.E3.JAM_TERSEDIA,s=pencetakan bata ringan,2027-03,391.040000
+L2.E3.JAM_TERSEDIA,s=autoklaf,2027-03,592.800000
+L2.E3.JAM_TERSEDIA,s=pencampuran mortar,2027-03,395.200000
+L2.E3.UTIL_PENENTU,,2027-03,1.060814
+L2.E3.SHIFT_AKTIF,s=penggilingan bahan baku,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=pembakaran klinker,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=penggilingan semen,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=pengantongan atau curah,2027-03,1.000000
+L2.E3.SHIFT_AKTIF,s=pencetakan bata ringan,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=autoklaf,2027-03,0.000000
+L2.E3.SHIFT_AKTIF,s=pencampuran mortar,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=penggilingan bahan baku,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=pembakaran klinker,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=penggilingan semen,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=pengantongan atau curah,2027-03,47250000.000000
+L2.E3.BIAYA_SHIFT,s=pencetakan bata ringan,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=autoklaf,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=pencampuran mortar,2027-03,0.000000
+L2.E3.JAM_MESIN_P,p=semen kantong,2027-03,1228.251213
+L2.E3.JAM_MESIN_P,p=semen curah,2027-03,490.247692
+L2.E3.JAM_MESIN_P,p=bata ringan AAC,2027-03,585.753444
+L2.E3.JAM_MESIN_P,p=mortar instan,2027-03,216.512109
+L2.E3.JAM_ORANG_P,p=semen kantong,2027-03,2855.087125
+L2.E3.JAM_ORANG_P,p=semen curah,2027-03,984.198867
+L2.E3.JAM_ORANG_P,p=bata ringan AAC,2027-03,2517.656262
+L2.E3.JAM_ORANG_P,p=mortar instan,2027-03,744.260376
+L2.E3.VOL_IKUTAN,b=reject bata ringan dan sisa produk,2027-03,191.214400
+L2.E3.KREDIT_IKUTAN,p=semen kantong,2027-03,0.000000
+L2.E3.KREDIT_IKUTAN,p=semen curah,2027-03,0.000000
+L2.E3.KREDIT_IKUTAN,p=bata ringan AAC,2027-03,8604647.983595
+L2.E3.KREDIT_IKUTAN,p=mortar instan,2027-03,0.000000
+L2.E3.VOL_JUAL_IKUTAN,b=reject bata ringan dan sisa produk,2027-03,197.823192
+L2.E3.PDPT_IKUTAN,b=reject bata ringan dan sisa produk,2027-03,11869391.534975
+L2.E3.HPP_IKUTAN,b=reject bata ringan dan sisa produk,2027-03,8705897.083522
+L2.E3.SALDO_IKUTAN,b=reject bata ringan dan sisa produk,2027-03,2714533.611789
+L2.E3.PAKAI_M,m=batu kapur dan tanah liat,2027-03,21682.321095
+L2.E3.PAKAI_M,m=klinker beli,2027-03,2292.683235
+L2.E3.PAKAI_M,m=gypsum,2027-03,774.890304
+L2.E3.PAKAI_M,m=aditif dan fly ash,2027-03,2521.021613
+L2.E3.PAKAI_M,m=pasir dan kapur,2027-03,4356.347453
+L2.E3.PAKAI_M,m=semen untuk bata ringan,2027-03,802.804163
+L2.E3.PAKAI_M,m=kantong dan kemasan,2027-03,284786.052919
+L2.E3.HARGA_BAHAN,m=batu kapur dan tanah liat,2027-03,40000.000000
+L2.E3.HARGA_BAHAN,m=klinker beli,2027-03,910000.000000
+L2.E3.HARGA_BAHAN,m=gypsum,2027-03,969387.755102
+L2.E3.HARGA_BAHAN,m=aditif dan fly ash,2027-03,240000.000000
+L2.E3.HARGA_BAHAN,m=pasir dan kapur,2027-03,180412.371134
+L2.E3.HARGA_BAHAN,m=semen untuk bata ringan,2027-03,1020000.000000
+L2.E3.HARGA_BAHAN,m=kantong dan kemasan,2027-03,4200.000000
+L2.E3.BELI_RP,m=batu kapur dan tanah liat,2027-03,807341725.555605
+L2.E3.BELI_RP,m=klinker beli,2027-03,1978178865.842092
+L2.E3.BELI_RP,m=gypsum,2027-03,673282967.877588
+L2.E3.BELI_RP,m=aditif dan fly ash,2027-03,563221787.067043
+L2.E3.BELI_RP,m=pasir dan kapur,2027-03,745193289.365010
+L2.E3.BELI_RP,m=semen untuk bata ringan,2027-03,799049111.292024
+L2.E3.BELI_RP,m=kantong dan kemasan,2027-03,1072081689.535454
+L2.E3.HARGA_RATA,m=batu kapur dan tanah liat,2027-03,40000.000000
+L2.E3.HARGA_RATA,m=klinker beli,2027-03,898569.075360
+L2.E3.HARGA_RATA,m=gypsum,2027-03,968679.888863
+L2.E3.HARGA_RATA,m=aditif dan fly ash,2027-03,240000.000000
+L2.E3.HARGA_RATA,m=pasir dan kapur,2027-03,180390.830336
+L2.E3.HARGA_RATA,m=semen untuk bata ringan,2027-03,1019958.332197
+L2.E3.HARGA_RATA,m=kantong dan kemasan,2027-03,4194.517720
+L2.E3.SALDO_BAHAN,m=batu kapur dan tanah liat,2027-03,559543770.187053
+L2.E3.SALDO_BAHAN,m=klinker beli,2027-03,996839155.646096
+L2.E3.SALDO_BAHAN,m=gypsum,2027-03,726407084.228106
+L2.E3.SALDO_BAHAN,m=aditif dan fly ash,2027-03,390351733.610822
+L2.E3.SALDO_BAHAN,m=pasir dan kapur,2027-03,380247645.616954
+L2.E3.SALDO_BAHAN,m=semen untuk bata ringan,2027-03,184896373.108992
+L2.E3.SALDO_BAHAN,m=kantong dan kemasan,2027-03,1156006592.406913
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=batu kapur dan tanah liat,2027-03,542621151.764364
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=klinker beli,2027-03,1287468373.631624
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=gypsum,2027-03,474503602.794919
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=aditif dan fly ash,2027-03,529033271.889401
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=pasir dan kapur,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=semen untuk bata ringan,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=semen kantong|m=kantong dan kemasan,2027-03,1039661067.972118
+L2.E3.BIAYA_BAHAN,p=semen curah|m=batu kapur dan tanah liat,2027-03,324671692.025568
+L2.E3.BIAYA_BAHAN,p=semen curah|m=klinker beli,2027-03,772665881.370307
+L2.E3.BIAYA_BAHAN,p=semen curah|m=gypsum,2027-03,276117050.907457
+L2.E3.BIAYA_BAHAN,p=semen curah|m=aditif dan fly ash,2027-03,76011915.207373
+L2.E3.BIAYA_BAHAN,p=semen curah|m=pasir dan kapur,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=semen curah|m=semen untuk bata ringan,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=semen curah|m=kantong dan kemasan,2027-03,885648.125828
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=batu kapur dan tanah liat,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=klinker beli,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=gypsum,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=aditif dan fly ash,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=pasir dan kapur,2027-03,597884288.257102
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=semen untuk bata ringan,2027-03,487576800.360532
+L2.E3.BIAYA_BAHAN,p=bata ringan AAC|m=kantong dan kemasan,2027-03,12823611.402478
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=batu kapur dan tanah liat,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=klinker beli,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=gypsum,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=aditif dan fly ash,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=pasir dan kapur,2027-03,187960846.017936
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=semen untuk bata ringan,2027-03,331249994.836433
+L2.E3.BIAYA_BAHAN,p=mortar instan|m=kantong dan kemasan,2027-03,141169817.986719
+L2.E3.ENERGI,p=semen kantong,2027-03,3308529651.910834
+L2.E3.ENERGI,p=semen curah,2027-03,1956012548.222130
+L2.E3.ENERGI,p=bata ringan AAC,2027-03,461514095.649604
+L2.E3.ENERGI,p=mortar instan,2027-03,11950323.066786
+L2.E3.UPAH_VARIABEL,,2027-03,99827515.185963
+L2.E3.UPAH_PRODUK,p=semen kantong,2027-03,197845063.135866
+L2.E3.UPAH_PRODUK,p=semen curah,2027-03,68200681.278174
+L2.E3.UPAH_PRODUK,p=bata ringan AAC,2027-03,174462578.615312
+L2.E3.UPAH_PRODUK,p=mortar instan,2027-03,51573992.156611
+L2.E3.POOL_LISTRIK_GERAK,,2027-03,383814794.648439
+L2.E3.OVH_GERAK,p=semen kantong,2027-03,376523710.565369
+L2.E3.OVH_GERAK,p=semen curah,2027-03,150286747.610406
+L2.E3.OVH_GERAK,p=bata ringan AAC,2027-03,179564292.683419
+L2.E3.OVH_GERAK,p=mortar instan,2027-03,66372369.032997
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.OVH_PRODUK,p=semen kantong,2027-03,993537903.161581
+L2.E3.OVH_PRODUK,p=semen curah,2027-03,396678990.273007
+L2.E3.OVH_PRODUK,p=bata ringan AAC,2027-03,523432541.528093
+L2.E3.OVH_PRODUK,p=mortar instan,2027-03,183172375.880021
+L2.E3.BIAYA_PROD,p=semen kantong,2027-03,8373200086.260708
+L2.E3.BIAYA_PROD,p=semen curah,2027-03,3871244407.409844
+L2.E3.BIAYA_PROD,p=bata ringan AAC,2027-03,2249089267.829525
+L2.E3.BIAYA_PROD,p=mortar instan,2027-03,907077349.944507
+L2.E3.SALDO_WIP,p=semen kantong,2027-03,1080412914.356220
+L2.E3.SALDO_WIP,p=semen curah,2027-03,499515407.407722
+L2.E3.SALDO_WIP,p=bata ringan AAC,2027-03,72551266.704178
+L2.E3.SALDO_WIP,p=mortar instan,2027-03,14630279.837815
+L2.E3.HPP_UNIT,p=semen kantong,2027-03,657811.791546
+L2.E3.HPP_UNIT,p=semen curah,2027-03,584335.209718
+L2.E3.HPP_UNIT,p=bata ringan AAC,2027-03,379906.257900
+L2.E3.HPP_UNIT,p=mortar instan,2027-03,686708.307305
+L2.E3.HPP,p=semen kantong,2027-03,8222647394.326586
+L2.E3.HPP,p=semen curah,2027-03,3739745342.192282
+L2.E3.HPP,p=bata ringan AAC,2027-03,2355418798.978638
+L2.E3.HPP,p=mortar instan,2027-03,940790381.007519
+L2.E3.AFKIR,p=semen kantong,2027-03,3523991.740426
+L2.E3.AFKIR,p=semen curah,2027-03,400687.000949
+L2.E3.AFKIR,p=bata ringan AAC,2027-03,3364883.998541
+L2.E3.AFKIR,p=mortar instan,2027-03,537594.503433
+L2.E3.SALDO_JADI,p=semen kantong,2027-03,1591480140.837404
+L2.E3.SALDO_JADI,p=semen curah,2027-03,361910839.566995
+L2.E3.SALDO_JADI,p=bata ringan AAC,2027-03,759812515.799561
+L2.E3.SALDO_JADI,p=mortar instan,2027-03,242784614.453553
+L2.E3.PDPT_NETO,p=semen kantong|c=toko bangunan dan distributor,2027-03,10097915100.000000
+L2.E3.PDPT_NETO,p=semen kantong|c=proyek dan kontraktor,2027-03,2694276000.000000
+L2.E3.PDPT_NETO,p=semen kantong|c=pabrik beton,2027-03,0.000000
+L2.E3.PDPT_NETO,p=semen curah|c=toko bangunan dan distributor,2027-03,0.000000
+L2.E3.PDPT_NETO,p=semen curah|c=proyek dan kontraktor,2027-03,1798160000.000000
+L2.E3.PDPT_NETO,p=semen curah|c=pabrik beton,2027-03,3900600000.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=toko bangunan dan distributor,2027-03,1990809600.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=proyek dan kontraktor,2027-03,1808040000.000000
+L2.E3.PDPT_NETO,p=bata ringan AAC|c=pabrik beton,2027-03,0.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=toko bangunan dan distributor,2027-03,1140243975.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=proyek dan kontraktor,2027-03,678163200.000000
+L2.E3.PDPT_NETO,p=mortar instan|c=pabrik beton,2027-03,0.000000
+L3.PRD14.REND_KILN,p=semen kantong,2027-03,0.935143
+L3.PRD14.REND_KILN,p=semen curah,2027-03,0.805980
+L3.PRD14.REND_KILN,p=bata ringan AAC,2027-03,0.000000
+L3.PRD14.REND_KILN,p=mortar instan,2027-03,0.000000
+L3.PRD14.KLINKER_BELI_TON,p=semen kantong,2027-03,0.117000
+L3.PRD14.KLINKER_BELI_TON,p=semen curah,2027-03,0.135750
+L3.PRD14.KLINKER_BELI_TON,p=bata ringan AAC,2027-03,0.000000
+L3.PRD14.KLINKER_BELI_TON,p=mortar instan,2027-03,0.000000
+L3.PRD14.KANTONG_RESEP,p=semen kantong,2027-03,20.240000
+L3.PRD14.KANTONG_RESEP,p=semen curah,2027-03,0.033333
+L3.PRD14.KANTONG_RESEP,p=bata ringan AAC,2027-03,0.510000
+L3.PRD14.KANTONG_RESEP,p=mortar instan,2027-03,25.250000
+L3.PRD14.BATUBARA_UMPAN,p=semen kantong,2027-03,0.096163
+L3.PRD14.BATUBARA_UMPAN,p=semen curah,2027-03,0.096163
+L3.PRD14.BATUBARA_UMPAN,p=bata ringan AAC,2027-03,0.000000
+L3.PRD14.BATUBARA_UMPAN,p=mortar instan,2027-03,0.000000

@@ -1,0 +1,27 @@
+nama,id,lama,baru
+ekor-hari tanpa porsi bulan,L2.E4.EKOR_HARI, * L2.E4.PORSI_BULAN[h],
+ekor tersedia memakai ekor masuk bruto,L2.E4.TERSEDIA,L2.E4.MASUK_BERSIH[h],L2.E4.MASUK[h]
+biaya per ekor dibagi ekor masuk hidup,L2.E4.BIAYA_EKOR,L2.E4.BIAYA_SUMBER[h] / (AWAL(L2.E4.POP[h]) + L2.E4.MASUK[h]),L2.E4.BIAYA_SUMBER[h] / (AWAL(L2.E4.POP[h]) + L2.E4.MASUK_BERSIH[h])
+pembelian benur atas ekor masuk hidup,L2.E4.BELI_MASUK,L2.E4.MASUK[h] * L2.E4.HARGA_MASUK[h],L2.E4.MASUK_BERSIH[h] * L2.E4.HARGA_MASUK[h]
+dosis persiapan atas ekor masuk hidup,L2.E4.PAKAI_STD,"L2.E4.MASUK[h] * L2.E4.DOSIS_MASUK[h,m]","L2.E4.MASUK_BERSIH[h] * L2.E4.DOSIS_MASUK[h,m]"
+bahan persiapan per m2 tanpa dibagi kepadatan,L3.PRD08.DOSIS_PERSIAPAN,"L3.PRD08.PERSIAPAN_M2[h,m] / L3.PRD08.KEPADATAN[h]","L3.PRD08.PERSIAPAN_M2[h,m]"
+listrik aerator tanpa jam aerator,L3.PRD08.LISTRIK_AERATOR, * L3.PRD08.JAM_AERATOR,
+jam orang tersedia kolam memakai hari kalender,L2.E4.JAM_ORANG_TERSEDIA,L1.1.HARI_KERJA,L1.1.HARI_KAL
+faktor serap E4 tanpa batas atas 1,L2.E4.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E4.UTIL_RATA / L2.E4.KAP_NORMAL)",L2.E4.UTIL_RATA / L2.E4.KAP_NORMAL
+basis luas dan keluaran kg tertukar,L2.E4.DRIVER_KOHORT,"L2.E4.KG_OUT[h], L2.E4.LUAS_H[h]","L2.E4.LUAS_H[h], L2.E4.KG_OUT[h]"
+bagian mengikuti kegiatan tidak masuk overhead kohort,L2.E4.OVH_H, + L2.E4.OVH_GERAK[h],
+penjualan ekor dibuang memakai ekor mati,L2.E4.PDPT_AFKIR,L2.E4.CULL[h] * L2.E4.BOBOT[h],L2.E4.MATI[h] * L2.E4.BOBOT[h]
+susut pengolahan diabaikan,L2.E4.PROD_KG, * (L1.0.SATU - L2.E4.SUSUT_PROSES[p]),
+susut stok hasil dari kg masuk,L2.E4.SUSUT_KG,AWAL(L2.E4.STOK_KG[p]) * L2.E4.SUSUT_PCT[p],L2.E4.PROD_KG_P[p] * L2.E4.SUSUT_PCT[p]
+stok target hasil panen memakai bulan berikut,L2.E4.STOK_TARGET_P,L2.E4.PROD_KG_P[p] * L2.E4.DIO_STOK[p],BERIKUT(L2.E4.PROD_KG_P[p]) * L2.E4.DIO_STOK[p]
+harga transfer udang memakai harga pasar,L3.PRD08.HARGA_TRANSFER_UDANG,L2.E4.HPP_KG[p=udang panen segar] / (L1.0.SATU + L1.17.SKEN_HARGA),L3.PRD08.HARGA_PASAR_SEGAR[p=udang panen segar] / (L1.0.SATU + L1.17.SKEN_HARGA)
+"reject pemasok dikalikan, bukan dibagi",L2.E3.HARGA_BAHAN,/ (L1.0.SATU - L2.E3.REFAKSI_PCT[m]),* (L1.0.SATU - L2.E3.REFAKSI_PCT[m])
+borongan dihitung dari kg masuk tahap,L2.E3.UPAH_VARIABEL,"L2.E3.OUTPUT_STASIUN[p,s: L2.E3.BASIS_UPAH=BORONG]) * L2.E3.TARIF_BORONG[s]","L2.E3.INPUT_STASIUN[p,s: L2.E3.BASIS_UPAH=BORONG]) * L2.E3.TARIF_BORONG[s]"
+shift tambahan tidak dibulatkan ke atas,L2.E3.SHIFT_AKTIF,BULAT_ATAS(L2.E3.KURANG_JAM[s] / L2.E3.JAM_PER_SHIFT[s]),L2.E3.KURANG_JAM[s] / L2.E3.JAM_PER_SHIFT[s]
+biaya shift tidak dikirim ke lapis umum,L2.E3.IF_UPAH_VARIABEL, + JUMLAH_s(L2.E3.BIAYA_SHIFT[s]),
+NRV ikutan tanpa biaya olah,L2.E3.NRV_IKUTAN, * (L1.0.SATU - L2.E3.BIAYA_IKUTAN_PCT[b]),
+target stok barang jadi memakai bulan itu,L2.E3.STOK_JADI_TARGET,BERIKUT(L2.E3.VOL_JUAL_P[p]) * L2.E3.DIO_JADI[p],L2.E3.VOL_JUAL_P[p] * L2.E3.DIO_JADI[p]
+es glazing per kg tanpa pembagi berat bersih,L3.PRD08.GLAZING_PER_KG,L3.PRD08.GLAZING_PCT[p] / (L1.0.SATU - L3.PRD08.GLAZING_PCT[p]),L3.PRD08.GLAZING_PCT[p]
+beban pokok laporan tanpa eliminasi internal,L1.15.HPP, - L2.IF.PDPT_INTERNAL,
+biaya konversi budidaya tanpa overhead,L2.E4.BIAYA_KONVERSI, + L2.E4.OVH_H[h],
+biaya konversi pabrik tanpa energi,L2.E3.BIAYA_KONVERSI, + L2.E3.ENERGI[p],

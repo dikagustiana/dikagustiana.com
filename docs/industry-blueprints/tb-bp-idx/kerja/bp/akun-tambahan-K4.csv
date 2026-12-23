@@ -1,0 +1,14 @@
+kunci,nama,lapis,jenis
+ASET_BIO_BIAYA,Aset biologis – biaya perolehan dan akumulasi,2,aset
+ASET_BIO_NW,Aset biologis – penyesuaian nilai wajar,2,aset
+PERS_PANEN,Persediaan hasil ternak dan hasil panen,2,aset
+UTANG_PLASMA,Utang plasma kemitraan,2,liabilitas
+UNTUNG_NW,Keuntungan (kerugian) nilai wajar aset biologis,2,pendapatan
+BEBAN_DEPLESI,Beban pokok – kematian dan deplesi ternak,2,beban
+SUSUT_PERS,Beban pokok – susut persediaan hasil ternak,2,beban
+OVH_T_LISTRIK,Overhead peternakan – listrik dan air kandang,2,beban
+OVH_T_PEML_KDG,Overhead peternakan – pemeliharaan kandang dan peralatan,2,beban
+OVH_T_SANITASI,"Overhead peternakan – sanitasi, biosekuriti, dan limbah",2,beban
+OVH_T_RT_FARM,Overhead peternakan – rumah tangga dan keamanan farm,2,beban
+OVH_T_LAB_KESEHATAN,Overhead peternakan – laboratorium dan diagnostik kesehatan hewan,2,beban
+OVH_T_ASURANSI_TERNAK,Overhead peternakan – asuransi ternak dan kandang,2,beban

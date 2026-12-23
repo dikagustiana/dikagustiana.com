@@ -1,0 +1,35 @@
+nama,id,lama,baru
+perangkat keras diakui bruto juga untuk porsi agen,L3.OPS63.HARGA_EFEKTIF_HW, - (L1.0.SATU - L3.OPS63.PRINSIPAL_HW) * L3.OPS63.HARGA_BELI_HW,
+lisensi porsi agen ikut dibeli lewat persediaan,L3.OPS63.RESEP_LIS,L3.OPS63.PRINSIPAL_LIS,L1.0.SATU
+jam yang ditolak tetap ditagih,L2.E8.VOL_JUAL," - L2.E8.TOLAK_UNIT[p,c]",
+jam tanpa tagihan tidak ikut dikerjakan,L2.E8.VOL_KERJA_P, + L2.E8.VOL_BOCOR_P[p],
+potongan SLA dihitung sebelum diskon,L2.E8.POTONGAN_SLA,"(L2.E8.PDPT_KOTOR[p,c] - L2.E8.DISKON[p,c])","L2.E8.PDPT_KOTOR[p,c]"
+dasar tagihan lupa mengurangkan pendapatan dari uang muka,L2.E8.TAGIHAN, - L2.E8.DIAKUI_DARI_MUKA[c],
+penjualan internal tetap menjadi dasar piutang,L2.E8.IF_DASAR_PIUTANG, * (L1.0.SATU - L2.E8.PORSI_INTERNAL[c]),
+jam menunggu klien tidak memakan kapasitas,L2.E8.JAM_NONTAGIH, + L2.E8.JAM_TUNGGU[r],
+pengerjaan ulang tidak menambah pemakaian perangkat,L2.E8.PAKAI, * (L1.0.SATU + L2.E8.ULANG_PCT[p]),
+biaya perjalanan tanpa indeks inflasi,L2.E8.BIAYA_DINAS, * L1.1.IDX_INFL,
+upah langsung konsultan tanpa porsi biaya bersama,L2.E8.TERSERAP_UPAH,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E8.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+faktor serap konsultan tanpa batas atas 1,L2.E8.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E8.UTIL_PENENTU / L2.E8.KAP_NORMAL)",L2.E8.UTIL_PENENTU / L2.E8.KAP_NORMAL
+kapitalisasi pengembangan tanpa gaji staf,L2.E8.KAPITAL_PENGEMBANGAN, + L2.E8.KAPITAL_STAF,
+amortisasi pengembangan tidak masuk beban pokok,L2.E8.IF_HPP, + L2.E8.AMORT_PENGEMBANGAN,
+kapitalisasi SDM tidak langsung tanpa porsi biaya bersama,L2.E8.KAPITAL_SDM_TL, * L2.E8.PORSI_BERSAMA,
+saldo pembuka pengembangan diamortisasi walau sisa masa kosong,L2.E8.PENGEMBANGAN_AWAL_LEPAS,"L2.E8.SISA_MASA_PENGEMBANGAN, L1.0.NOL)","L2.E8.SISA_MASA_PENGEMBANGAN, AWAL(L2.E8.SALDO_PENGEMBANGAN) / L2.E8.MASA_AMORT_PENGEMBANGAN)"
+utang gaji langsung dicatat lagi di liabilitas engine,L2.E8.IF_LIAB_OPS_LAIN,JUMLAH_c(L2.E8.PDPT_MUKA[c]),JUMLAH_c(L2.E8.PDPT_MUKA[c]) + L1.9.UTANG_GAJI[k=LANGSUNG]
+uang muka konsultasi tidak masuk dasar PPN,L2.E8.IF_DASAR_PPN, + L2.E8.UM_KONTRAK_TERIMA[c],
+perjalanan untuk pekerjaan tanpa tagihan ikut ditagih ulang,L2.E8.PDPT_TAGIH_DINAS," * JIKA(L2.E8.VOL_KERJA_P[p], L2.E8.VOL_JUAL_P[p] / L2.E8.VOL_KERJA_P[p], L1.0.NOL)",
+barang terjual dinilai harga beli bulan itu,L2.E8.BIAYA_BAHAN,L2.E8.HARGA_RATA[m],L2.E8.HARGA_BAHAN[m]
+nilai kontrak langsung diabaikan dan memakai anggaran,L2.E7.NILAI_KONTRAK_AWAL,", L2.E7.NILAI_KONTRAK_LANGSUNG[r])",", L2.E7.NILAI_RAB[r])"
+penjualan internal tidak dieliminasi dari beban pokok,L1.15.HPP, - L2.IF.PDPT_INTERNAL,
+utang usaha tanpa pengurangan pembelian internal,L1.14.UTANG_BAHAN, - L2.IF.PDPT_INTERNAL,
+PPN masukan atas pembelian internal ikut dikreditkan,L1.13.PPN_MASUKAN, - L2.IF.PDPT_INTERNAL,
+VO belum tertulis dianggap sah seluruhnya,L2.E7.NILAI_VO_SAH, * L2.E7.VO_SAH_PCT[r],
+VO dinilai harga kontrak bukan harga VO yang diisi,L2.E7.HARGA_VO_EFEKTIF,"L2.E7.HARGA_KONTRAK[r,i], L2.E7.HARGA_VO[r,i])","L2.E7.HARGA_KONTRAK[r,i], L2.E7.HARGA_KONTRAK[r,i])"
+jam orang proyek tidak dikurangi porsi subkon,L2.E7.JAM_ORANG," * (L1.0.SATU - L2.E7.PORSI_SUBKON[r,i])",
+utilisasi lingkungan proyek memuat jam yang disewa,L2.E7.JAM_SENDIRI, * (L1.0.SATU - L2.E7.PORSI_SEWA[s]),
+sisa overhead proyek tidak dikurangi progres,L2.E7.SISA_OVH, * (L1.0.SATU - L2.E7.PROGRES_KUM[r]),
+overhead keterlambatan tidak masuk biaya kontrak,L2.E7.BIAYA_KONTRAK, + L2.E7.OVH_TUNDA[r],
+upah langsung proyek tanpa porsi biaya bersama,L2.E7.UPAH_PROYEK,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+dasar PPN proyek tanpa uang muka diterima,L2.E7.IF_DASAR_PPN,L2.E7.UM_DITERIMA[r: L2.E7.PEMILIK=c] + ,
+bagian mengikuti kegiatan tidak masuk overhead proyek,L2.E7.OVH_PROYEK, + L2.E7.OVH_GERAK[r],
+tenaga langsung masuk beban menganggur walau ada jam orang,L2.E7.SDM_TANPA_JAM,"L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA, L1.0.NOL)","L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA, L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA)"

@@ -1,0 +1,5 @@
+6bc3fdf1ee07a91e16002394ce8fe8c9  backtest/PRD-26/masukan/anggota.csv
+311002d27b95614cbcb5c61eabb6b559  backtest/PRD-26/masukan/isian.csv
+8bebc78d0ab49635eadbc0e1015b3705  backtest/PRD-26/masukan/periode.csv
+d978b465d9f3982773b240ce9e2d98b2  backtest/PRD-26/masukan/saldo_awal.csv
+5ffb92182eee2663e5c39da3a23ec893  backtest/PRD-26/masukan/tb_awal.csv

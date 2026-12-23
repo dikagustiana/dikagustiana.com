@@ -1,0 +1,45 @@
+dimensi,lingkup,anggota,atribut
+p,E3,produk ringan,
+p,E3,produk tengah,
+p,E3,produk berat,
+p,E3,pupuk urea,
+p,E3,jasa olah umpan pelanggan,
+c,E3,pembeli komersial,
+c,E3,pemerintah penugasan,
+c,E3,pelanggan jasa olah,
+s,E3,unit proses utama,L2.E3.BASIS_UPAH=BULANAN
+s,E3,blending dan tangki penerima,L2.E3.BASIS_UPAH=BULANAN
+s,E3,unit amonia dan urea,L2.E3.BASIS_UPAH=BULANAN
+b,E3,belerang,
+b,E3,gas sisa terjual,
+m,E3,umpan olah,
+m,E3,gas umpan,
+m,E3,katalis dan bahan kimia penolong,
+j,E3,gas bakar proses,
+j,E3,listrik dan uap beli,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,peralatan kilang dan pabrik pupuk,L1.11.TUJUAN=PABRIK
+a,L1,tangki timbun baru,L1.11.TUJUAN=PABRIK
+a,L1,truk tangki distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang pupuk sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

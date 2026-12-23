@@ -1,0 +1,616 @@
+id,indeks,periode,nilai
+L2.E1.VOL_JUAL_BP,p=obat keras|c=apotek,2027-01,5821.200000
+L2.E1.PDPT_KOTOR,p=obat keras|c=apotek,2027-01,422037000.000000
+L2.E1.DISKON,p=obat keras|c=apotek,2027-01,8440740.000000
+L2.E1.RETUR,p=obat keras|c=apotek,2027-01,3308770.080000
+L2.E1.PDPT_NETO,p=obat keras|c=apotek,2027-01,410287489.920000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=apotek,2027-01,0.970200
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=apotek,2027-01,0.008000
+L2.E1.VOL_JUAL_BP,p=obat keras|c=rumah sakit dan klinik,2027-01,3684.800000
+L2.E1.PDPT_KOTOR,p=obat keras|c=rumah sakit dan klinik,2027-01,257936000.000000
+L2.E1.DISKON,p=obat keras|c=rumah sakit dan klinik,2027-01,10317440.000000
+L2.E1.RETUR,p=obat keras|c=rumah sakit dan klinik,2027-01,990474.240000
+L2.E1.PDPT_NETO,p=obat keras|c=rumah sakit dan klinik,2027-01,246628085.760000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=rumah sakit dan klinik,2027-01,0.921200
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=rumah sakit dan klinik,2027-01,0.004000
+L2.E1.VOL_JUAL_BP,p=obat keras|c=toko obat dan e-katalog,2027-01,1440.600000
+L2.E1.PDPT_KOTOR,p=obat keras|c=toko obat dan e-katalog,2027-01,103002900.000000
+L2.E1.DISKON,p=obat keras|c=toko obat dan e-katalog,2027-01,5150145.000000
+L2.E1.RETUR,p=obat keras|c=toko obat dan e-katalog,2027-01,1174233.060000
+L2.E1.PDPT_NETO,p=obat keras|c=toko obat dan e-katalog,2027-01,96678521.940000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=toko obat dan e-katalog,2027-01,0.960400
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=toko obat dan e-katalog,2027-01,0.012000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=apotek,2027-01,8820.900000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=apotek,2027-01,189649350.000000
+L2.E1.DISKON,p=obat bebas|c=apotek,2027-01,3792987.000000
+L2.E1.RETUR,p=obat bebas|c=apotek,2027-01,2943964.789920
+L2.E1.PDPT_NETO,p=obat bebas|c=apotek,2027-01,181053834.580080
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=apotek,2027-01,0.980100
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=apotek,2027-01,0.016000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=rumah sakit dan klinik,2027-01,1395.900000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=rumah sakit dan klinik,2027-01,29313900.000000
+L2.E1.DISKON,p=obat bebas|c=rumah sakit dan klinik,2027-01,1172556.000000
+L2.E1.RETUR,p=obat bebas|c=rumah sakit dan klinik,2027-01,168848.064000
+L2.E1.PDPT_NETO,p=obat bebas|c=rumah sakit dan klinik,2027-01,27972495.936000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=rumah sakit dan klinik,2027-01,0.930600
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=rumah sakit dan klinik,2027-01,0.006000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=toko obat dan e-katalog,2027-01,6791.400000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=toko obat dan e-katalog,2027-01,142619400.000000
+L2.E1.DISKON,p=obat bebas|c=toko obat dan e-katalog,2027-01,7130970.000000
+L2.E1.RETUR,p=obat bebas|c=toko obat dan e-katalog,2027-01,2535665.967450
+L2.E1.PDPT_NETO,p=obat bebas|c=toko obat dan e-katalog,2027-01,130920437.582550
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=toko obat dan e-katalog,2027-01,0.970200
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=toko obat dan e-katalog,2027-01,0.019000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=apotek,2027-01,752.400000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=apotek,2027-01,145213200.000000
+L2.E1.DISKON,p=alat kesehatan|c=apotek,2027-01,2904264.000000
+L2.E1.RETUR,p=alat kesehatan|c=apotek,2027-01,1707707.232000
+L2.E1.PDPT_NETO,p=alat kesehatan|c=apotek,2027-01,140601228.768000
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=apotek,2027-01,0.940500
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=apotek,2027-01,0.012000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=rumah sakit dan klinik,2027-01,1071.600000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=rumah sakit dan klinik,2027-01,198246000.000000
+L2.E1.DISKON,p=alat kesehatan|c=rumah sakit dan klinik,2027-01,7929840.000000
+L2.E1.RETUR,p=alat kesehatan|c=rumah sakit dan klinik,2027-01,1522529.280000
+L2.E1.PDPT_NETO,p=alat kesehatan|c=rumah sakit dan klinik,2027-01,188793630.720000
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=rumah sakit dan klinik,2027-01,0.893000
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=rumah sakit dan klinik,2027-01,0.008000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=toko obat dan e-katalog,2027-01,558.600000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=toko obat dan e-katalog,2027-01,105854700.000000
+L2.E1.DISKON,p=alat kesehatan|c=toko obat dan e-katalog,2027-01,5292735.000000
+L2.E1.RETUR,p=alat kesehatan|c=toko obat dan e-katalog,2027-01,1106181.615000
+L2.E1.PDPT_NETO,p=alat kesehatan|c=toko obat dan e-katalog,2027-01,99455783.385000
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=toko obat dan e-katalog,2027-01,0.931000
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=toko obat dan e-katalog,2027-01,0.011000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=apotek,2027-01,276.210000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=apotek,2027-01,88939620.000000
+L2.E1.DISKON,p=produk rantai dingin|c=apotek,2027-01,1778792.400000
+L2.E1.RETUR,p=produk rantai dingin|c=apotek,2027-01,1220251.586400
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=apotek,2027-01,85940576.013600
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=apotek,2027-01,0.920700
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=apotek,2027-01,0.014000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=rumah sakit dan klinik,2027-01,611.940000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=rumah sakit dan klinik,2027-01,191843190.000000
+L2.E1.DISKON,p=produk rantai dingin|c=rumah sakit dan klinik,2027-01,7673727.600000
+L2.E1.RETUR,p=produk rantai dingin|c=rumah sakit dan klinik,2027-01,1841694.624000
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=rumah sakit dan klinik,2027-01,182327767.776000
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=rumah sakit dan klinik,2027-01,0.874200
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=rumah sakit dan klinik,2027-01,0.010000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=toko obat dan e-katalog,2027-01,91.140000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=toko obat dan e-katalog,2027-01,28800240.000000
+L2.E1.DISKON,p=produk rantai dingin|c=toko obat dan e-katalog,2027-01,1440012.000000
+L2.E1.RETUR,p=produk rantai dingin|c=toko obat dan e-katalog,2027-01,355682.964000
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=toko obat dan e-katalog,2027-01,27004545.036000
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=toko obat dan e-katalog,2027-01,0.911400
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=toko obat dan e-katalog,2027-01,0.013000
+L2.E1.BIAYA_SALURAN,c=apotek,2027-01,0.000000
+L2.E1.TRIP,c=apotek,2027-01,52.235700
+L2.E1.BIAYA_KIRIM,c=apotek,2027-01,6025910.352000
+L3.OPS29.KIRIM_PER_UNIT,c=apotek,2027-01,384.533333
+L2.E1.BIAYA_SALURAN,c=rumah sakit dan klinik,2027-01,0.000000
+L2.E1.TRIP,c=rumah sakit dan klinik,2027-01,18.037973
+L2.E1.BIAYA_KIRIM,c=rumah sakit dan klinik,2027-01,5846900.828160
+L3.OPS29.KIRIM_PER_UNIT,c=rumah sakit dan klinik,2027-01,864.384000
+L2.E1.BIAYA_SALURAN,c=toko obat dan e-katalog,2027-01,5310889.319153
+L2.E1.TRIP,c=toko obat dan e-katalog,2027-01,11.102175
+L2.E1.BIAYA_KIRIM,c=toko obat dan e-katalog,2027-01,7055210.169000
+L3.OPS29.KIRIM_PER_UNIT,c=toko obat dan e-katalog,2027-01,794.350000
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=terima,2027-01,11448.314194
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=simpan,2027-01,11487.612194
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=ambil dan kemas,2027-01,10946.600000
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=muat dan kirim,2027-01,9851.940000
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=retur,2027-01,78.596000
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=terima,2027-01,16313.774332
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=simpan,2027-01,16453.047532
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=ambil dan kemas,2027-01,17008.200000
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=muat dan kirim,2027-01,15307.380000
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=retur,2027-01,278.546400
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=terima,2027-01,3506.719426
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=simpan,2027-01,3518.592526
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=ambil dan kemas,2027-01,2382.600000
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=muat dan kirim,2027-01,2144.340000
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=retur,2027-01,23.746200
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=terima,2027-01,1157.381940
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=simpan,2027-01,1162.967520
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=ambil dan kemas,2027-01,979.290000
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=muat dan kirim,2027-01,881.361000
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=retur,2027-01,11.171160
+L2.E1.JAM_ORANG,s=terima,2027-01,495.666358
+L2.E1.UTILISASI,s=terima,2027-01,0.745910
+L2.E1.JAM_ORANG,s=simpan,2027-01,209.636186
+L2.E1.UTILISASI,s=simpan,2027-01,0.681903
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-01,1081.057300
+L2.E1.UTILISASI,s=ambil dan kemas,2027-01,0.857897
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-01,543.445799
+L2.E1.UTILISASI,s=muat dan kirim,2027-01,0.792426
+L2.E1.JAM_ORANG,s=retur,2027-01,67.347616
+L2.E1.UTILISASI,s=retur,2027-01,0.323787
+L2.E1.UTIL_RUANG,,2027-01,0.494454
+L2.E1.STOK_TARGET,p=obat keras,2027-01,6504.386452
+L2.E1.BELI_UNIT,p=obat keras,2027-01,11448.314194
+L2.E1.STOK_UNIT,p=obat keras,2027-01,6504.386452
+L2.E1.BELI_RP,p=obat keras,2027-01,558677732.676740
+L2.E1.RABAT_BELI_RP,p=obat keras,2027-01,8547769.309954
+L2.E1.KLAIM_TERIMA_RP,p=obat keras,2027-01,1676033.198030
+L2.E1.PP_RP,p=obat keras,2027-01,0.000000
+L2.E1.HPP_UNIT,p=obat keras,2027-01,48309.142965
+L2.E1.HPP_BARANG,p=obat keras,2027-01,525023958.982984
+L2.E1.SALDO_DAGANG,p=obat keras,2027-01,314221334.992248
+L2.E1.PENYISIHAN_SALDO,p=obat keras,2027-01,4713320.024884
+L2.E1.INSENTIF_RP,p=obat keras,2027-01,0.000000
+L2.E1.KLAIM_BARANG,p=obat keras,2027-01,569535.810075
+L3.OPS29.HARGA_FAKTUR_NETO,p=obat keras,2027-01,48500.000000
+L2.E1.STOK_TARGET,p=obat bebas,2027-01,8401.842581
+L2.E1.BELI_UNIT,p=obat bebas,2027-01,16313.774332
+L2.E1.STOK_UNIT,p=obat bebas,2027-01,8401.842581
+L2.E1.BELI_RP,p=obat bebas,2027-01,226272049.989094
+L2.E1.RABAT_BELI_RP,p=obat bebas,2027-01,3461962.364833
+L2.E1.KLAIM_TERIMA_RP,p=obat bebas,2027-01,1131360.249945
+L2.E1.PP_RP,p=obat bebas,2027-01,0.000000
+L2.E1.HPP_UNIT,p=obat bebas,2027-01,13743.496498
+L2.E1.HPP_BARANG,p=obat bebas,2027-01,229923935.657141
+L2.E1.SALDO_DAGANG,p=obat bebas,2027-01,115470694.080222
+L2.E1.PENYISIHAN_SALDO,p=obat bebas,2027-01,2309413.881604
+L2.E1.INSENTIF_RP,p=obat bebas,2027-01,2551230.000000
+L2.E1.KLAIM_BARANG,p=obat bebas,2027-01,382820.147281
+L3.OPS29.HARGA_FAKTUR_NETO,p=obat bebas,2027-01,13720.000000
+L2.E1.STOK_TARGET,p=alat kesehatan,2027-01,3116.833548
+L2.E1.BELI_UNIT,p=alat kesehatan,2027-01,3506.719426
+L2.E1.STOK_UNIT,p=alat kesehatan,2027-01,3116.833548
+L2.E1.BELI_RP,p=alat kesehatan,2027-01,423611706.602172
+L2.E1.RABAT_BELI_RP,p=alat kesehatan,2027-01,8048622.425441
+L2.E1.KLAIM_TERIMA_RP,p=alat kesehatan,2027-01,2118058.533011
+L2.E1.PP_RP,p=alat kesehatan,2027-01,0.000000
+L2.E1.HPP_UNIT,p=alat kesehatan,2027-01,119588.778039
+L2.E1.HPP_BARANG,p=alat kesehatan,2027-01,282092443.513754
+L2.E1.SALDO_DAGANG,p=alat kesehatan,2027-01,372738315.401387
+L2.E1.PENYISIHAN_SALDO,p=alat kesehatan,2027-01,5591074.731021
+L2.E1.INSENTIF_RP,p=alat kesehatan,2027-01,0.000000
+L2.E1.KLAIM_BARANG,p=alat kesehatan,2027-01,454364.646570
+L3.OPS29.HARGA_FAKTUR_NETO,p=alat kesehatan,2027-01,120000.000000
+L2.E1.STOK_TARGET,p=produk rantai dingin,2027-01,764.550000
+L2.E1.BELI_UNIT,p=produk rantai dingin,2027-01,1157.381940
+L2.E1.STOK_UNIT,p=produk rantai dingin,2027-01,764.550000
+L2.E1.BELI_RP,p=produk rantai dingin,2027-01,236221653.855242
+L2.E1.RABAT_BELI_RP,p=produk rantai dingin,2027-01,3876397.339765
+L2.E1.KLAIM_TERIMA_RP,p=produk rantai dingin,2027-01,1889773.230842
+L2.E1.PP_RP,p=produk rantai dingin,2027-01,0.000000
+L2.E1.HPP_UNIT,p=produk rantai dingin,2027-01,201710.924622
+L2.E1.HPP_BARANG,p=produk rantai dingin,2027-01,195280146.360444
+L2.E1.SALDO_DAGANG,p=produk rantai dingin,2027-01,154218087.419802
+L2.E1.PENYISIHAN_SALDO,p=produk rantai dingin,2027-01,7402468.196150
+L2.E1.INSENTIF_RP,p=produk rantai dingin,2027-01,1958580.000000
+L2.E1.KLAIM_BARANG,p=produk rantai dingin,2027-01,608403.153429
+L3.OPS29.HARGA_FAKTUR_NETO,p=produk rantai dingin,2027-01,201600.000000
+L2.E1.KLAIM_TERHITUNG,r=prinsipal obat,2027-01,23970374.461898
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal obat,2027-01,44074559.494458
+L2.E1.KLAIM_TERHITUNG,r=prinsipal alat kesehatan,2027-01,13304535.947278
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal alat kesehatan,2027-01,17767993.168300
+L2.E1.SALDO_PEMBIAYAAN,,2027-01,173508729.588337
+L2.E1.UPAH_VARIABEL,,2027-01,40487853.350577
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L2.E1.OVH_GERAK,p=obat keras,2027-01,5380707.876965
+L2.E1.OVH_PRODUK,p=obat keras,2027-01,43400292.143702
+L2.E1.UPAH_PRODUK,p=obat keras,2027-01,31916256.810390
+L2.E1.OVH_GERAK,p=obat bebas,2027-01,6179513.580584
+L2.E1.OVH_PRODUK,p=obat bebas,2027-01,54375010.316487
+L2.E1.UPAH_PRODUK,p=obat bebas,2027-01,43296093.581983
+L2.E1.OVH_GERAK,p=alat kesehatan,2027-01,1988277.313318
+L2.E1.OVH_PRODUK,p=alat kesehatan,2027-01,18664975.922642
+L2.E1.UPAH_PRODUK,p=alat kesehatan,2027-01,11130497.465447
+L2.E1.OVH_GERAK,p=produk rantai dingin,2027-01,1140215.451282
+L2.E1.OVH_PRODUK,p=produk rantai dingin,2027-01,10766845.839317
+L2.E1.UPAH_PRODUK,p=produk rantai dingin,2027-01,5895725.492758
+L3.OPS29.JAM_AWAK_UNIT,,2027-01,0.019281
+L3.OPS29.HPP_PER_UNIT,,2027-01,39350.278861
+L2.E1.VOL_JUAL_BP,p=obat keras|c=apotek,2027-02,5627.160000
+L2.E1.PDPT_KOTOR,p=obat keras|c=apotek,2027-02,407969100.000000
+L2.E1.DISKON,p=obat keras|c=apotek,2027-02,8159382.000000
+L2.E1.RETUR,p=obat keras|c=apotek,2027-02,3198477.744000
+L2.E1.PDPT_NETO,p=obat keras|c=apotek,2027-02,396611240.256000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=apotek,2027-02,0.970200
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=apotek,2027-02,0.008000
+L2.E1.VOL_JUAL_BP,p=obat keras|c=rumah sakit dan klinik,2027-02,3592.680000
+L2.E1.PDPT_KOTOR,p=obat keras|c=rumah sakit dan klinik,2027-02,251487600.000000
+L2.E1.DISKON,p=obat keras|c=rumah sakit dan klinik,2027-02,10059504.000000
+L2.E1.RETUR,p=obat keras|c=rumah sakit dan klinik,2027-02,965712.384000
+L2.E1.PDPT_NETO,p=obat keras|c=rumah sakit dan klinik,2027-02,240462383.616000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=rumah sakit dan klinik,2027-02,0.921200
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=rumah sakit dan klinik,2027-02,0.004000
+L2.E1.VOL_JUAL_BP,p=obat keras|c=toko obat dan e-katalog,2027-02,1392.580000
+L2.E1.PDPT_KOTOR,p=obat keras|c=toko obat dan e-katalog,2027-02,99569470.000000
+L2.E1.DISKON,p=obat keras|c=toko obat dan e-katalog,2027-02,4978473.500000
+L2.E1.RETUR,p=obat keras|c=toko obat dan e-katalog,2027-02,1135091.958000
+L2.E1.PDPT_NETO,p=obat keras|c=toko obat dan e-katalog,2027-02,93455904.542000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=toko obat dan e-katalog,2027-02,0.960400
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=toko obat dan e-katalog,2027-02,0.012000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=apotek,2027-02,8428.860000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=apotek,2027-02,181220490.000000
+L2.E1.DISKON,p=obat bebas|c=apotek,2027-02,3624409.800000
+L2.E1.RETUR,p=obat bebas|c=apotek,2027-02,2813121.910368
+L2.E1.PDPT_NETO,p=obat bebas|c=apotek,2027-02,173006997.487632
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=apotek,2027-02,0.980100
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=apotek,2027-02,0.016000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=rumah sakit dan klinik,2027-02,1349.370000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=rumah sakit dan klinik,2027-02,28336770.000000
+L2.E1.DISKON,p=obat bebas|c=rumah sakit dan klinik,2027-02,1133470.800000
+L2.E1.RETUR,p=obat bebas|c=rumah sakit dan klinik,2027-02,163219.795200
+L2.E1.PDPT_NETO,p=obat bebas|c=rumah sakit dan klinik,2027-02,27040079.404800
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=rumah sakit dan klinik,2027-02,0.930600
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=rumah sakit dan klinik,2027-02,0.006000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=toko obat dan e-katalog,2027-02,6500.340000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=toko obat dan e-katalog,2027-02,136507140.000000
+L2.E1.DISKON,p=obat bebas|c=toko obat dan e-katalog,2027-02,6825357.000000
+L2.E1.RETUR,p=obat bebas|c=toko obat dan e-katalog,2027-02,2426994.568845
+L2.E1.PDPT_NETO,p=obat bebas|c=toko obat dan e-katalog,2027-02,125309561.686155
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=toko obat dan e-katalog,2027-02,0.970200
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=toko obat dan e-katalog,2027-02,0.019000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=apotek,2027-02,733.590000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=apotek,2027-02,141582870.000000
+L2.E1.DISKON,p=alat kesehatan|c=apotek,2027-02,2831657.400000
+L2.E1.RETUR,p=alat kesehatan|c=apotek,2027-02,1665014.551200
+L2.E1.PDPT_NETO,p=alat kesehatan|c=apotek,2027-02,137086198.048800
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=apotek,2027-02,0.940500
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=apotek,2027-02,0.012000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=rumah sakit dan klinik,2027-02,1026.950000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=rumah sakit dan klinik,2027-02,189985750.000000
+L2.E1.DISKON,p=alat kesehatan|c=rumah sakit dan klinik,2027-02,7599430.000000
+L2.E1.RETUR,p=alat kesehatan|c=rumah sakit dan klinik,2027-02,1459090.560000
+L2.E1.PDPT_NETO,p=alat kesehatan|c=rumah sakit dan klinik,2027-02,180927229.440000
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=rumah sakit dan klinik,2027-02,0.893000
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=rumah sakit dan klinik,2027-02,0.008000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=toko obat dan e-katalog,2027-02,539.980000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=toko obat dan e-katalog,2027-02,102326210.000000
+L2.E1.DISKON,p=alat kesehatan|c=toko obat dan e-katalog,2027-02,5116310.500000
+L2.E1.RETUR,p=alat kesehatan|c=toko obat dan e-katalog,2027-02,1069308.894500
+L2.E1.PDPT_NETO,p=alat kesehatan|c=toko obat dan e-katalog,2027-02,96140590.605500
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=toko obat dan e-katalog,2027-02,0.931000
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=toko obat dan e-katalog,2027-02,0.011000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=apotek,2027-02,267.003000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=apotek,2027-02,85974966.000000
+L2.E1.DISKON,p=produk rantai dingin|c=apotek,2027-02,1719499.320000
+L2.E1.RETUR,p=produk rantai dingin|c=apotek,2027-02,1179576.533520
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=apotek,2027-02,83075890.146480
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=apotek,2027-02,0.920700
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=apotek,2027-02,0.014000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=rumah sakit dan klinik,2027-02,594.456000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=rumah sakit dan klinik,2027-02,186361956.000000
+L2.E1.DISKON,p=produk rantai dingin|c=rumah sakit dan klinik,2027-02,7454478.240000
+L2.E1.RETUR,p=produk rantai dingin|c=rumah sakit dan klinik,2027-02,1789074.777600
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=rumah sakit dan klinik,2027-02,177118402.982400
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=rumah sakit dan klinik,2027-02,0.874200
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=rumah sakit dan klinik,2027-02,0.010000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=toko obat dan e-katalog,2027-02,86.583000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=toko obat dan e-katalog,2027-02,27360228.000000
+L2.E1.DISKON,p=produk rantai dingin|c=toko obat dan e-katalog,2027-02,1368011.400000
+L2.E1.RETUR,p=produk rantai dingin|c=toko obat dan e-katalog,2027-02,337898.815800
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=toko obat dan e-katalog,2027-02,25654317.784200
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=toko obat dan e-katalog,2027-02,0.911400
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=toko obat dan e-katalog,2027-02,0.013000
+L2.E1.BIAYA_SALURAN,c=apotek,2027-02,0.000000
+L2.E1.TRIP,c=apotek,2027-02,50.188710
+L2.E1.BIAYA_KIRIM,c=apotek,2027-02,5816979.896614
+L3.OPS29.KIRIM_PER_UNIT,c=apotek,2027-02,386.340533
+L2.E1.BIAYA_SALURAN,c=rumah sakit dan klinik,2027-02,0.000000
+L2.E1.TRIP,c=rumah sakit dan klinik,2027-02,17.502549
+L2.E1.BIAYA_KIRIM,c=rumah sakit dan klinik,2027-02,5690321.443611
+L3.OPS29.KIRIM_PER_UNIT,c=rumah sakit dan klinik,2027-02,866.970304
+L2.E1.BIAYA_SALURAN,c=toko obat dan e-katalog,2027-02,5108405.619268
+L2.E1.TRIP,c=toko obat dan e-katalog,2027-02,10.649354
+L2.E1.BIAYA_KIRIM,c=toko obat dan e-katalog,2027-02,6775149.525889
+L3.OPS29.KIRIM_PER_UNIT,c=toko obat dan e-katalog,2027-02,795.253600
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=terima,2027-02,11141.792814
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=simpan,2027-02,11179.842294
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=ambil dan kemas,2027-02,10612.420000
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=muat dan kirim,2027-02,9551.178000
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=retur,2027-02,76.098960
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=terima,2027-02,15334.523412
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=simpan,2027-02,15467.755632
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=ambil dan kemas,2027-02,16278.570000
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=muat dan kirim,2027-02,14650.713000
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=retur,2027-02,266.464440
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=terima,2027-02,2032.030194
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=simpan,2027-02,2043.509424
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=ambil dan kemas,2027-02,2300.520000
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=muat dan kirim,2027-02,2070.468000
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=retur,2027-02,22.958460
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=terima,2027-02,895.952610
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=simpan,2027-02,901.356700
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=ambil dan kemas,2027-02,948.042000
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=muat dan kirim,2027-02,853.237800
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=retur,2027-02,10.808181
+L2.E1.JAM_ORANG,s=terima,2027-02,433.300269
+L2.E1.UTILISASI,s=terima,2027-02,0.732763
+L2.E1.JAM_ORANG,s=simpan,2027-02,182.880060
+L2.E1.UTILISASI,s=simpan,2027-02,0.670119
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-02,1041.180740
+L2.E1.UTILISASI,s=ambil dan kemas,2027-02,0.894455
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-02,522.963407
+L2.E1.UTILISASI,s=muat dan kirim,2027-02,0.826194
+L2.E1.JAM_ORANG,s=retur,2027-02,64.711936
+L2.E1.UTILISASI,s=retur,2027-02,0.337041
+L2.E1.UTIL_RUANG,,2027-02,0.467796
+L2.E1.STOK_TARGET,p=obat keras,2027-02,7034.090000
+L2.E1.BELI_UNIT,p=obat keras,2027-02,11141.792814
+L2.E1.STOK_UNIT,p=obat keras,2027-02,7034.090000
+L2.E1.BELI_RP,p=obat keras,2027-02,543719489.332203
+L2.E1.RABAT_BELI_RP,p=obat keras,2027-02,8318908.186783
+L2.E1.KLAIM_TERIMA_RP,p=obat keras,2027-02,1631158.467997
+L2.E1.PP_RP,p=obat keras,2027-02,0.000000
+L2.E1.HPP_UNIT,p=obat keras,2027-02,48146.403628
+L2.E1.HPP_BARANG,p=obat keras,2027-02,507285965.551089
+L2.E1.SALDO_DAGANG,p=obat keras,2027-02,338666136.299057
+L2.E1.PENYISIHAN_SALDO,p=obat keras,2027-02,5079992.044486
+L2.E1.INSENTIF_RP,p=obat keras,2027-02,0.000000
+L2.E1.KLAIM_BARANG,p=obat keras,2027-02,549583.686580
+L3.OPS29.HARGA_FAKTUR_NETO,p=obat keras,2027-02,48500.000000
+L2.E1.STOK_TARGET,p=obat bebas,2027-02,7552.285714
+L2.E1.BELI_UNIT,p=obat bebas,2027-02,15334.523412
+L2.E1.STOK_UNIT,p=obat bebas,2027-02,7552.285714
+L2.E1.BELI_RP,p=obat bebas,2027-02,212689839.718917
+L2.E1.RABAT_BELI_RP,p=obat bebas,2027-02,3254154.547699
+L2.E1.KLAIM_TERIMA_RP,p=obat bebas,2027-02,1063449.198595
+L2.E1.PP_RP,p=obat bebas,2027-02,2520552.774194
+L2.E1.HPP_UNIT,p=obat bebas,2027-02,13581.003447
+L2.E1.HPP_BARANG,p=obat bebas,2027-02,217460460.800871
+L2.E1.SALDO_DAGANG,p=obat bebas,2027-02,102567618.316926
+L2.E1.PENYISIHAN_SALDO,p=obat bebas,2027-02,2051352.366339
+L2.E1.INSENTIF_RP,p=obat bebas,2027-02,2441785.500000
+L2.E1.KLAIM_BARANG,p=obat bebas,2027-02,361885.447809
+L3.OPS29.HARGA_FAKTUR_NETO,p=obat bebas,2027-02,13720.000000
+L2.E1.STOK_TARGET,p=alat kesehatan,2027-02,2845.725000
+L2.E1.BELI_UNIT,p=alat kesehatan,2027-02,2032.030194
+L2.E1.STOK_UNIT,p=alat kesehatan,2027-02,2845.725000
+L2.E1.BELI_RP,p=alat kesehatan,2027-02,245469247.396311
+L2.E1.RABAT_BELI_RP,p=alat kesehatan,2027-02,4663915.700530
+L2.E1.KLAIM_TERIMA_RP,p=alat kesehatan,2027-02,1227346.236982
+L2.E1.PP_RP,p=alat kesehatan,2027-02,0.000000
+L2.E1.HPP_UNIT,p=alat kesehatan,2027-02,119157.738913
+L2.E1.HPP_BARANG,p=alat kesehatan,2027-02,271389083.342045
+L2.E1.SALDO_DAGANG,p=alat kesehatan,2027-02,339090156.568740
+L2.E1.PENYISIHAN_SALDO,p=alat kesehatan,2027-02,5086352.348531
+L2.E1.INSENTIF_RP,p=alat kesehatan,2027-02,0.000000
+L2.E1.KLAIM_BARANG,p=alat kesehatan,2027-02,437708.509205
+L3.OPS29.HARGA_FAKTUR_NETO,p=alat kesehatan,2027-02,120000.000000
+L2.E1.STOK_TARGET,p=produk rantai dingin,2027-02,699.492857
+L2.E1.BELI_UNIT,p=produk rantai dingin,2027-02,895.952610
+L2.E1.STOK_UNIT,p=produk rantai dingin,2027-02,699.492857
+L2.E1.BELI_RP,p=produk rantai dingin,2027-02,182863927.685128
+L2.E1.RABAT_BELI_RP,p=produk rantai dingin,2027-02,3000797.053313
+L2.E1.KLAIM_TERIMA_RP,p=produk rantai dingin,2027-02,1462911.421481
+L2.E1.PP_RP,p=produk rantai dingin,2027-02,0.000000
+L2.E1.HPP_UNIT,p=produk rantai dingin,2027-02,201180.225928
+L2.E1.HPP_BARANG,p=produk rantai dingin,2027-02,188552911.453684
+L2.E1.SALDO_DAGANG,p=produk rantai dingin,2027-02,140724131.034949
+L2.E1.PENYISIHAN_SALDO,p=produk rantai dingin,2027-02,6754758.289678
+L2.E1.INSENTIF_RP,p=produk rantai dingin,2027-02,1896084.000000
+L2.E1.KLAIM_BARANG,p=produk rantai dingin,2027-02,587085.919771
+L3.OPS29.HARGA_FAKTUR_NETO,p=produk rantai dingin,2027-02,201600.000000
+L2.E1.KLAIM_TERHITUNG,r=prinsipal obat,2027-02,24862207.414040
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal obat,2027-02,50612350.807154
+L2.E1.KLAIM_TERHITUNG,r=prinsipal alat kesehatan,2027-02,8555119.236897
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal alat kesehatan,2027-02,12649354.871698
+L2.E1.SALDO_PEMBIAYAAN,,2027-02,158016699.384602
+L2.E1.UPAH_VARIABEL,,2027-02,38504008.471001
+L2.E1.FAKTOR_SERAP,,2027-02,1.000000
+L2.E1.IDLE,,2027-02,0.000000
+L2.E1.OVH_GERAK,p=obat keras,2027-02,5255292.970065
+L2.E1.OVH_PRODUK,p=obat keras,2027-02,51769755.169559
+L2.E1.UPAH_PRODUK,p=obat keras,2027-02,32362560.411179
+L2.E1.OVH_GERAK,p=obat bebas,2027-02,5913075.340929
+L2.E1.OVH_PRODUK,p=obat bebas,2027-02,63016414.780455
+L2.E1.UPAH_PRODUK,p=obat bebas,2027-02,43101895.637203
+L2.E1.OVH_GERAK,p=alat kesehatan,2027-02,1574395.924115
+L2.E1.OVH_PRODUK,p=alat kesehatan,2027-02,18747247.782222
+L2.E1.UPAH_PRODUK,p=alat kesehatan,2027-02,9323572.518890
+L2.E1.OVH_GERAK,p=produk rantai dingin,2027-02,1021682.697469
+L2.E1.OVH_PRODUK,p=produk rantai dingin,2027-02,11763740.740053
+L2.E1.UPAH_PRODUK,p=produk rantai dingin,2027-02,5466699.903730
+L3.OPS29.JAM_AWAK_UNIT,,2027-02,0.019279
+L3.OPS29.HPP_PER_UNIT,,2027-02,39306.769429
+L2.E1.VOL_JUAL_BP,p=obat keras|c=apotek,2027-03,4462.920000
+L2.E1.PDPT_KOTOR,p=obat keras|c=apotek,2027-03,330256080.000000
+L2.E1.DISKON,p=obat keras|c=apotek,2027-03,6605121.600000
+L2.E1.RETUR,p=obat keras|c=apotek,2027-03,2589207.667200
+L2.E1.PDPT_NETO,p=obat keras|c=apotek,2027-03,321061750.732800
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=apotek,2027-03,0.970200
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=apotek,2027-03,0.008000
+L2.E1.VOL_JUAL_BP,p=obat keras|c=rumah sakit dan klinik,2027-03,2947.840000
+L2.E1.PDPT_KOTOR,p=obat keras|c=rumah sakit dan klinik,2027-03,206348800.000000
+L2.E1.DISKON,p=obat keras|c=rumah sakit dan klinik,2027-03,8253952.000000
+L2.E1.RETUR,p=obat keras|c=rumah sakit dan klinik,2027-03,792379.392000
+L2.E1.PDPT_NETO,p=obat keras|c=rumah sakit dan klinik,2027-03,197302468.608000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=rumah sakit dan klinik,2027-03,0.921200
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=rumah sakit dan klinik,2027-03,0.004000
+L2.E1.VOL_JUAL_BP,p=obat keras|c=toko obat dan e-katalog,2027-03,1152.480000
+L2.E1.PDPT_KOTOR,p=obat keras|c=toko obat dan e-katalog,2027-03,82402320.000000
+L2.E1.DISKON,p=obat keras|c=toko obat dan e-katalog,2027-03,4120116.000000
+L2.E1.RETUR,p=obat keras|c=toko obat dan e-katalog,2027-03,939386.448000
+L2.E1.PDPT_NETO,p=obat keras|c=toko obat dan e-katalog,2027-03,77342817.552000
+L3.OPS29.PEMENUHAN_GABUNG,p=obat keras|c=toko obat dan e-katalog,2027-03,0.960400
+L3.OPS29.RETUR_TOTAL,p=obat keras|c=toko obat dan e-katalog,2027-03,0.012000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=apotek,2027-03,6860.700000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=apotek,2027-03,147505050.000000
+L2.E1.DISKON,p=obat bebas|c=apotek,2027-03,2950101.000000
+L2.E1.RETUR,p=obat bebas|c=apotek,2027-03,2289750.392160
+L2.E1.PDPT_NETO,p=obat bebas|c=apotek,2027-03,140819649.117840
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=apotek,2027-03,0.980100
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=apotek,2027-03,0.016000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=rumah sakit dan klinik,2027-03,1116.720000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=rumah sakit dan klinik,2027-03,23451120.000000
+L2.E1.DISKON,p=obat bebas|c=rumah sakit dan klinik,2027-03,938044.800000
+L2.E1.RETUR,p=obat bebas|c=rumah sakit dan klinik,2027-03,135078.451200
+L2.E1.PDPT_NETO,p=obat bebas|c=rumah sakit dan klinik,2027-03,22377996.748800
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=rumah sakit dan klinik,2027-03,0.930600
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=rumah sakit dan klinik,2027-03,0.006000
+L2.E1.VOL_JUAL_BP,p=obat bebas|c=toko obat dan e-katalog,2027-03,5239.080000
+L2.E1.PDPT_KOTOR,p=obat bebas|c=toko obat dan e-katalog,2027-03,110020680.000000
+L2.E1.DISKON,p=obat bebas|c=toko obat dan e-katalog,2027-03,5501034.000000
+L2.E1.RETUR,p=obat bebas|c=toko obat dan e-katalog,2027-03,1956085.174890
+L2.E1.PDPT_NETO,p=obat bebas|c=toko obat dan e-katalog,2027-03,100995766.135110
+L3.OPS29.PEMENUHAN_GABUNG,p=obat bebas|c=toko obat dan e-katalog,2027-03,0.970200
+L3.OPS29.RETUR_TOTAL,p=obat bebas|c=toko obat dan e-katalog,2027-03,0.019000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=apotek,2027-03,601.920000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=apotek,2027-03,116170560.000000
+L2.E1.DISKON,p=alat kesehatan|c=apotek,2027-03,2323411.200000
+L2.E1.RETUR,p=alat kesehatan|c=apotek,2027-03,1366165.785600
+L2.E1.PDPT_NETO,p=alat kesehatan|c=apotek,2027-03,112480983.014400
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=apotek,2027-03,0.940500
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=apotek,2027-03,0.012000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=rumah sakit dan klinik,2027-03,848.350000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=rumah sakit dan klinik,2027-03,156944750.000000
+L2.E1.DISKON,p=alat kesehatan|c=rumah sakit dan klinik,2027-03,6277790.000000
+L2.E1.RETUR,p=alat kesehatan|c=rumah sakit dan klinik,2027-03,1205335.680000
+L2.E1.PDPT_NETO,p=alat kesehatan|c=rumah sakit dan klinik,2027-03,149461624.320000
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=rumah sakit dan klinik,2027-03,0.893000
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=rumah sakit dan klinik,2027-03,0.008000
+L2.E1.VOL_JUAL_BP,p=alat kesehatan|c=toko obat dan e-katalog,2027-03,446.880000
+L2.E1.PDPT_KOTOR,p=alat kesehatan|c=toko obat dan e-katalog,2027-03,84683760.000000
+L2.E1.DISKON,p=alat kesehatan|c=toko obat dan e-katalog,2027-03,4234188.000000
+L2.E1.RETUR,p=alat kesehatan|c=toko obat dan e-katalog,2027-03,884945.292000
+L2.E1.PDPT_NETO,p=alat kesehatan|c=toko obat dan e-katalog,2027-03,79564626.708000
+L3.OPS29.PEMENUHAN_GABUNG,p=alat kesehatan|c=toko obat dan e-katalog,2027-03,0.931000
+L3.OPS29.RETUR_TOTAL,p=alat kesehatan|c=toko obat dan e-katalog,2027-03,0.011000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=apotek,2027-03,220.968000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=apotek,2027-03,71151696.000000
+L2.E1.DISKON,p=produk rantai dingin|c=apotek,2027-03,1423033.920000
+L2.E1.RETUR,p=produk rantai dingin|c=apotek,2027-03,976201.269120
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=apotek,2027-03,68752460.810880
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=apotek,2027-03,0.920700
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=apotek,2027-03,0.014000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=rumah sakit dan klinik,2027-03,489.552000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=rumah sakit dan klinik,2027-03,153474552.000000
+L2.E1.DISKON,p=produk rantai dingin|c=rumah sakit dan klinik,2027-03,6138982.080000
+L2.E1.RETUR,p=produk rantai dingin|c=rumah sakit dan klinik,2027-03,1473355.699200
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=rumah sakit dan klinik,2027-03,145862214.220800
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=rumah sakit dan klinik,2027-03,0.874200
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=rumah sakit dan klinik,2027-03,0.010000
+L2.E1.VOL_JUAL_BP,p=produk rantai dingin|c=toko obat dan e-katalog,2027-03,72.912000
+L2.E1.PDPT_KOTOR,p=produk rantai dingin|c=toko obat dan e-katalog,2027-03,23040192.000000
+L2.E1.DISKON,p=produk rantai dingin|c=toko obat dan e-katalog,2027-03,1152009.600000
+L2.E1.RETUR,p=produk rantai dingin|c=toko obat dan e-katalog,2027-03,284546.371200
+L2.E1.PDPT_NETO,p=produk rantai dingin|c=toko obat dan e-katalog,2027-03,21603636.028800
+L3.OPS29.PEMENUHAN_GABUNG,p=produk rantai dingin|c=toko obat dan e-katalog,2027-03,0.911400
+L3.OPS29.RETUR_TOTAL,p=produk rantai dingin|c=toko obat dan e-katalog,2027-03,0.013000
+L2.E1.BIAYA_SALURAN,c=apotek,2027-03,0.000000
+L2.E1.TRIP,c=apotek,2027-03,40.488360
+L2.E1.BIAYA_KIRIM,c=apotek,2027-03,4711090.775752
+L3.OPS29.KIRIM_PER_UNIT,c=apotek,2027-03,387.855569
+L2.E1.BIAYA_SALURAN,c=rumah sakit dan klinik,2027-03,0.000000
+L2.E1.TRIP,c=rumah sakit dan klinik,2027-03,14.406565
+L2.E1.BIAYA_KIRIM,c=rumah sakit dan klinik,2027-03,4695487.658768
+L3.OPS29.KIRIM_PER_UNIT,c=rumah sakit dan klinik,2027-03,869.138489
+L2.E1.BIAYA_SALURAN,c=toko obat dan e-katalog,2027-03,4192602.696359
+L2.E1.TRIP,c=toko obat dan e-katalog,2027-03,8.639190
+L2.E1.BIAYA_KIRIM,c=toko obat dan e-katalog,2027-03,5501513.032412
+L3.OPS29.KIRIM_PER_UNIT,c=toko obat dan e-katalog,2027-03,796.011118
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=terima,2027-03,6776.090826
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=simpan,2027-03,6806.753066
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=ambil dan kemas,2027-03,8563.240000
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=muat dan kirim,2027-03,7706.916000
+L2.E1.UNIT_AKTIVITAS,p=obat keras|s=retur,2027-03,61.324480
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=terima,2027-03,12412.647072
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=simpan,2027-03,12520.654092
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=ambil dan kemas,2027-03,13216.500000
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=muat dan kirim,2027-03,11894.850000
+L2.E1.UNIT_AKTIVITAS,p=obat bebas|s=retur,2027-03,216.014040
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=terima,2027-03,1624.214468
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=simpan,2027-03,1633.677228
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=ambil dan kemas,2027-03,1897.150000
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=muat dan kirim,2027-03,1707.435000
+L2.E1.UNIT_AKTIVITAS,p=alat kesehatan|s=retur,2027-03,18.925520
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=terima,2027-03,726.956538
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=simpan,2027-03,731.425002
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=ambil dan kemas,2027-03,783.432000
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=muat dan kirim,2027-03,705.088800
+L2.E1.UNIT_AKTIVITAS,p=produk rantai dingin|s=retur,2027-03,8.936928
+L2.E1.JAM_ORANG,s=terima,2027-03,316.641968
+L2.E1.UTILISASI,s=terima,2027-03,0.495489
+L2.E1.JAM_ORANG,s=simpan,2027-03,134.409061
+L2.E1.UTILISASI,s=simpan,2027-03,0.453439
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-03,845.906140
+L2.E1.UTILISASI,s=ambil dan kemas,2027-03,0.670072
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-03,423.738542
+L2.E1.UTILISASI,s=muat dan kirim,2027-03,0.618935
+L2.E1.JAM_ORANG,s=retur,2027-03,52.526307
+L2.E1.UTILISASI,s=retur,2027-03,0.252530
+L2.E1.UTIL_RUANG,,2027-03,0.404110
+L2.E1.STOK_TARGET,p=obat keras,2027-03,5248.437419
+L2.E1.BELI_UNIT,p=obat keras,2027-03,6776.090826
+L2.E1.STOK_UNIT,p=obat keras,2027-03,5248.437419
+L2.E1.BELI_RP,p=obat keras,2027-03,337246040.401675
+L2.E1.RABAT_BELI_RP,p=obat keras,2027-03,5159864.418146
+L2.E1.KLAIM_TERIMA_RP,p=obat keras,2027-03,1011738.121205
+L2.E1.PP_RP,p=obat keras,2027-03,0.000000
+L2.E1.HPP_UNIT,p=obat keras,2027-03,48567.638528
+L2.E1.HPP_BARANG,p=obat keras,2027-03,412917959.768256
+L2.E1.SALDO_DAGANG,p=obat keras,2027-03,254904211.418390
+L2.E1.PENYISIHAN_SALDO,p=obat keras,2027-03,3823563.171276
+L2.E1.INSENTIF_RP,p=obat keras,2027-03,0.000000
+L2.E1.KLAIM_BARANG,p=obat keras,2027-03,446757.776631
+L3.OPS29.HARGA_FAKTUR_NETO,p=obat keras,2027-03,49470.000000
+L2.E1.STOK_TARGET,p=obat bebas,2027-03,6821.419355
+L2.E1.BELI_UNIT,p=obat bebas,2027-03,12412.647072
+L2.E1.STOK_UNIT,p=obat bebas,2027-03,6821.419355
+L2.E1.BELI_RP,p=obat bebas,2027-03,172163414.895393
+L2.E1.RABAT_BELI_RP,p=obat bebas,2027-03,2634100.247900
+L2.E1.KLAIM_TERIMA_RP,p=obat bebas,2027-03,860817.074477
+L2.E1.PP_RP,p=obat bebas,2027-03,0.000000
+L2.E1.HPP_UNIT,p=obat bebas,2027-03,13627.990436
+L2.E1.HPP_BARANG,p=obat bebas,2027-03,177170498.322554
+L2.E1.SALDO_DAGANG,p=obat bebas,2027-03,92962237.725757
+L2.E1.PENYISIHAN_SALDO,p=obat bebas,2027-03,1859244.754515
+L2.E1.INSENTIF_RP,p=obat bebas,2027-03,1982475.000000
+L2.E1.KLAIM_BARANG,p=obat bebas,2027-03,294383.727110
+L3.OPS29.HARGA_FAKTUR_NETO,p=obat bebas,2027-03,13720.000000
+L2.E1.STOK_TARGET,p=alat kesehatan,2027-03,2570.332258
+L2.E1.BELI_UNIT,p=alat kesehatan,2027-03,1624.214468
+L2.E1.STOK_UNIT,p=alat kesehatan,2027-03,2570.332258
+L2.E1.BELI_RP,p=alat kesehatan,2027-03,196205107.783511
+L2.E1.RABAT_BELI_RP,p=alat kesehatan,2027-03,3727897.047887
+L2.E1.KLAIM_TERIMA_RP,p=alat kesehatan,2027-03,981025.538918
+L2.E1.PP_RP,p=alat kesehatan,2027-03,0.000000
+L2.E1.HPP_UNIT,p=alat kesehatan,2027-03,118917.063553
+L2.E1.HPP_BARANG,p=alat kesehatan,2027-03,223352939.854413
+L2.E1.SALDO_DAGANG,p=alat kesehatan,2027-03,305656364.483834
+L2.E1.PENYISIHAN_SALDO,p=alat kesehatan,2027-03,4584845.467258
+L2.E1.INSENTIF_RP,p=alat kesehatan,2027-03,0.000000
+L2.E1.KLAIM_BARANG,p=alat kesehatan,2027-03,360090.762337
+L3.OPS29.HARGA_FAKTUR_NETO,p=alat kesehatan,2027-03,120000.000000
+L2.E1.STOK_TARGET,p=produk rantai dingin,2027-03,631.800000
+L2.E1.BELI_UNIT,p=produk rantai dingin,2027-03,726.956538
+L2.E1.STOK_UNIT,p=produk rantai dingin,2027-03,631.800000
+L2.E1.BELI_RP,p=produk rantai dingin,2027-03,148371829.421319
+L2.E1.RABAT_BELI_RP,p=produk rantai dingin,2027-03,2434781.720804
+L2.E1.KLAIM_TERIMA_RP,p=produk rantai dingin,2027-03,1186974.635371
+L2.E1.PP_RP,p=produk rantai dingin,2027-03,0.000000
+L2.E1.HPP_UNIT,p=produk rantai dingin,2027-03,200948.489027
+L2.E1.HPP_BARANG,p=produk rantai dingin,2027-03,155633614.477637
+L2.E1.SALDO_DAGANG,p=produk rantai dingin,2027-03,126959255.367568
+L2.E1.PENYISIHAN_SALDO,p=produk rantai dingin,2027-03,6094044.257643
+L2.E1.INSENTIF_RP,p=produk rantai dingin,2027-03,1566864.000000
+L2.E1.KLAIM_BARANG,p=produk rantai dingin,2027-03,484882.788100
+L3.OPS29.HARGA_FAKTUR_NETO,p=produk rantai dingin,2027-03,201600.000000
+L2.E1.KLAIM_TERHITUNG,r=prinsipal obat,2027-03,16246303.654999
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal obat,2027-03,29872235.752741
+L2.E1.KLAIM_TERHITUNG,r=prinsipal alat kesehatan,2027-03,6886349.203884
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal alat kesehatan,2027-03,9196608.291639
+L2.E1.SALDO_PEMBIAYAAN,,2027-03,142480611.492178
+L2.E1.UPAH_VARIABEL,,2027-03,30643257.772050
+L2.E1.FAKTOR_SERAP,,2027-03,0.788320
+L2.E1.IDLE,,2027-03,24649781.407565
+L2.E1.OVH_GERAK,p=obat keras,2027-03,3870638.193744
+L2.E1.OVH_PRODUK,p=obat keras,2027-03,39896856.390769
+L2.E1.UPAH_PRODUK,p=obat keras,2027-03,28009772.051523
+L2.E1.OVH_GERAK,p=obat bebas,2027-03,4819844.492842
+L2.E1.OVH_PRODUK,p=obat bebas,2027-03,52605489.138777
+L2.E1.UPAH_PRODUK,p=obat bebas,2027-03,40397651.456773
+L2.E1.OVH_GERAK,p=alat kesehatan,2027-03,1291184.864183
+L2.E1.OVH_PRODUK,p=alat kesehatan,2027-03,15601272.161459
+L2.E1.UPAH_PRODUK,p=alat kesehatan,2027-03,8800429.219688
+L2.E1.OVH_GERAK,p=produk rantai dingin,2027-03,843170.982187
+L2.E1.OVH_PRODUK,p=produk rantai dingin,2027-03,9831406.374097
+L2.E1.UPAH_PRODUK,p=produk rantai dingin,2027-03,5186125.044067
+L3.OPS29.JAM_AWAK_UNIT,,2027-03,0.019248
+L3.OPS29.HPP_PER_UNIT,,2027-03,39618.244291

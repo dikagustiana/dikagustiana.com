@@ -1,0 +1,1132 @@
+{
+ "slug": "ops69",
+ "file_code": "OPS-69-broadcasting-and-film",
+ "title": "Media siaran dan film (Broadcasting and film)",
+ "summary": {
+  "ringkasan": "Media siaran dan film: perencanaan program, produksi atau akuisisi konten ke dalam pustaka konten (kapitalisasi biaya langsung per judul), penyiaran dan distribusi sinyal, penjualan iklan dan sponsor, langganan TV berbayar atau streaming, lisensi dan distribusi hak ke stasiun dan platform, amortisasi menurut pola tayang dan penurunan nilai konten, serta perizinan dan royalti.",
+  "batas": "Mulai dari anggaran konten dan slate; berhenti saat pendapatan diakui, konten diamortisasi, dan kewajiban royalti tercatat. Bukan bagian: pembayaran pemasok (P2P), gaji karyawan (PAY), penyusutan aset tetap di luar peralatan siaran (FA). Bioskop (penjualan tiket serta makanan dan minuman oleh pengelola layar) keluar dari paket ini dan dipetakan ke paket lama OPS-55 (engine E5); halaman dan langkah bioskop sudah dibuang, termasuk bagi hasil tiket dari pengelola layar. Produksi pesanan pihak ketiga yang diakui menurut progres tidak dimodelkan; bila material, tambahkan E7 sebagai varian opsional.",
+  "varian": "TV free-to-air dan radio (iklan) · TV berbayar dan layanan streaming (langganan) · produksi dan distribusi hak film dan serial (lisensi ke stasiun dan platform). Satu perusahaan sering memakai beberapa varian sekaligus.",
+  "sumber": "Proses disusun generik dari praktik industri penyiaran dan film, standar PSAK 115 (pendapatan, termasuk pengakuan lisensi), PSAK 238 (aset takberwujud: pustaka konten), PSAK 202 (persediaan konten), PSAK 236 (penurunan nilai aset), dan peraturan penyiaran. Kode IDX-IC: E612 Penyiaran, E613 Penyiaran Berbayar, E621 Hiburan & Film (hanya sisi produksi dan distribusi). Tidak ada nama perusahaan atau data klien.",
+  "cara_baca": "Engine final (KEPUTUSAN-P6): E5 dan E10. E5 (kapasitas × waktu: jam siar dan slot iklan) memiliki pendapatan slot iklan dan sponsor serta pendapatan lisensi dan hak siar, dan memuat blok pustaka konten (kapitalisasi biaya langsung per judul, amortisasi menurut pola tayang, penurunan nilai). E10 (pelanggan × tarif) memiliki pendapatan kanal berbayar (langganan TV berbayar dan streaming). Satu kanal satu engine pemilik pendapatan: E5 mengekspor nol untuk kanal langganan, E10 mengekspor nol untuk iklan dan lisensi. E7 tidak lagi dipakai; bioskop keluar ke OPS-55 (E5). Yang perlu ada di lapis 1: aset program dan film (dalam proses dan siap tayang) dikelola sebagai aset engine E5, uang muka hak siar, pendapatan diterima di muka langganan dan iklan, utang royalti, dan beban amortisasi konten sebagai akun generik. Komisi agensi iklan dan diskon volume dimodelkan sebagai pengurang pendapatan engine, bukan KOMISI_PCT lapis 1. Batas HPP untuk akar laba kotor: HPP = amortisasi dan penurunan nilai aset program dan film + royalti dan bagi hasil + biaya transmisi dan distribusi sinyal + biaya hak penggunaan frekuensi + penyusutan peralatan siaran; di luar HPP = biaya akuisisi pelanggan, pemasaran, umum dan administrasi, bunga, dan pajak."
+ },
+ "connections": [
+  "P2P kontrak produksi, lisensi, dan transmisi -> OP-E2, OP-E3",
+  "OP-E4 faktur iklan -> R2C (piutang agensi)",
+  "OP-E5 pembayaran pelanggan -> TRS (virtual account, debit otomatis)",
+  "OP-E7 amortisasi -> UE (beban program per jam tayang)",
+  "FA penyusutan peralatan siaran dan menara -> UE (biaya tetap per jam siar)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Perencanaan program dan anggaran konten",
+   "varian": "semua varian",
+   "tujuan": "Menetapkan komposisi program, anggaran konten, dan target pendapatan per slot atau per judul",
+   "pemicu": "Siklus anggaran tahunan; evaluasi rating per kuartal",
+   "frek": "Tahunan, per kuartal",
+   "ue_ringkas": "Anggaran konten per jam tayang menentukan biaya program per jam; target rating menentukan harga iklan per slot.",
+   "start": "Data rating, kinerja judul, dan arah strategi",
+   "end": "Anggaran konten dan slate disetujui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kepala programming",
+     "text": "Menyusun komposisi jam tayang per segmen (berita, hiburan, olahraga, film) dari rating dan share 4 kuartal terakhir.",
+     "doc": "Usulan komposisi program",
+     "data": "rating (%), share (%), jam tayang",
+     "ue": "biaya program per jam tayang",
+     "sistem": "Sistem data rating",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Keuangan",
+     "text": "Menghitung anggaran konten: biaya produksi sendiri + biaya lisensi dan hak siar + biaya talent, dibanding target pendapatan per slot.",
+     "doc": "Model anggaran konten",
+     "data": "anggaran produksi (Rp), anggaran lisensi (Rp)",
+     "ue": "margin program = pendapatan slot − biaya program",
+     "sistem": "Spreadsheet anggaran",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Direksi",
+     "text": "Menyetujui slate: judul baru, judul lanjutan, dan judul dihentikan; komitmen di atas batas wewenang butuh dua tanda tangan.",
+     "doc": "Keputusan slate",
+     "data": "jumlah judul, komitmen (Rp)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Keuangan",
+     "text": "Mencatat komitmen hak siar dan produksi jangka panjang untuk pengungkapan komitmen.",
+     "doc": "Daftar komitmen",
+     "data": "komitmen jatuh tempo per tahun (Rp)",
+     "sistem": "ERP",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Menetapkan target pendapatan iklan, langganan, dan lisensi per kuartal sebagai dasar anggaran.",
+     "doc": "Anggaran tahunan",
+     "data": "target pendapatan per kanal (Rp)",
+     "sistem": "ERP",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Produksi dan akuisisi konten",
+   "varian": "produksi sendiri · rumah produksi · film layar lebar · akuisisi lisensi",
+   "tujuan": "Memproduksi atau memperoleh konten, mengendalikan biaya per judul, dan mengakui biaya dalam proses",
+   "pemicu": "Slate disetujui; kontrak produksi atau lisensi ditandatangani",
+   "frek": "Per judul",
+   "ue_ringkas": "Biaya per episode atau per film dan realisasi terhadap anggaran menentukan nilai konten yang diamortisasi.",
+   "start": "Slate disetujui",
+   "end": "Konten siap tayang atau siap rilis dan biaya final",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Produser",
+     "text": "Membuat anggaran per judul: pra-produksi, produksi, pasca-produksi, talent, hak cipta musik, dan cadangan 5%–10%.",
+     "doc": "Anggaran judul",
+     "data": "biaya per episode (Rp), jumlah episode",
+     "ue": "biaya per jam tayang",
+     "sistem": "Sistem anggaran produksi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Kepala produksi",
+     "text": "Menjalankan syuting dan pasca-produksi; biaya aktual dilaporkan mingguan terhadap anggaran.",
+     "doc": "Laporan biaya produksi mingguan",
+     "data": "biaya aktual (Rp), hari syuting",
+     "ue": "varians biaya = aktual − anggaran",
+     "sistem": "Sistem anggaran produksi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakumulasi biaya langsung per judul (naskah, pemeran dan kru, produksi, pasca-produksi, hak cipta musik) dalam produksi dalam proses sebagai pustaka konten; pra-produksi yang langsung terkait judul ikut dikapitalisasi, sedangkan overhead umum, pengembangan ide yang belum menjadi judul, dan bahan promosi dibebankan.",
+     "doc": "Jurnal biaya per judul",
+     "data": "biaya kapitalisasi per judul (Rp), biaya dibebankan (Rp)",
+     "sistem": "ERP",
+     "fsli": "Aset program dan film dalam proses",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Legal",
+     "text": "Menandatangani kontrak lisensi hak siar atau film pihak ketiga: harga, periode, jumlah tayang, wilayah, dan jadwal pembayaran.",
+     "doc": "Kontrak lisensi",
+     "data": "harga lisensi (Rp), jumlah tayang, periode lisensi",
+     "ue": "harga per tayang",
+     "sistem": "Manajemen kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui aset lisensi saat konten tersedia untuk tayang dan kewajiban pembayarannya; pembayaran di muka dicatat sebagai uang muka hak siar.",
+     "doc": "Jurnal lisensi",
+     "data": "nilai lisensi tersedia (Rp), uang muka (Rp)",
+     "sistem": "ERP",
+     "fsli": "Aset program dan film siap tayang; Uang muka hak siar; Utang usaha hak siar",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Memindahkan judul selesai dari dalam proses ke aset konten siap tayang dan menetapkan tanggal mulai amortisasi.",
+     "doc": "Berita acara selesai produksi",
+     "data": "biaya final (Rp)",
+     "sistem": "ERP",
+     "fsli": "Aset program dan film siap tayang",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Penjadwalan siaran dan distribusi sinyal",
+   "varian": "TV free-to-air · radio · TV berbayar · distribusi digital",
+   "tujuan": "Menyusun grid siaran, mengirim sinyal lewat menara, satelit, kabel, atau jaringan internet, dan menjaga ketersediaan",
+   "pemicu": "Grid disetujui; jadwal rilis judul",
+   "frek": "Harian",
+   "ue_ringkas": "Biaya transmisi per jam siar dan ketersediaan sinyal menentukan jangkauan dan biaya tetap per jam tayang.",
+   "start": "Grid siaran mingguan",
+   "end": "Siaran tayang dan log siaran as-run tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Programming",
+     "text": "Menetapkan grid mingguan: slot, durasi, jenis iklan, dan jeda; perubahan kurang dari 48 jam ditandai sebagai penggantian.",
+     "doc": "Grid siaran",
+     "data": "jam siar per hari, slot per hari",
+     "sistem": "Sistem penjadwalan siaran",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Operasi siaran",
+     "text": "Mengirim sinyal dari playout ke pemancar, satelit, atau kepala jaringan kabel; ketersediaan dipantau 24 jam.",
+     "doc": "Log operasi master control",
+     "data": "jam siar, jam gangguan",
+     "ue": "ketersediaan = (jam siar − jam gangguan) ÷ jam siar",
+     "sistem": "Playout, sistem pemantauan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "",
+     "text": "Sistem mencatat log as-run: setiap spot iklan dan program yang benar-benar tayang, dengan waktu dan durasi.",
+     "auto": true,
+     "data": "spot tayang, detik tayang",
+     "ue": "spot tayang ÷ spot terjual",
+     "sistem": "Playout, sistem traffic",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Teknik",
+     "text": "Mencatat biaya transmisi, sewa transponder satelit, sewa menara, dan listrik pemancar per periode.",
+     "doc": "Tagihan transmisi",
+     "data": "biaya transmisi (Rp)",
+     "ue": "biaya transmisi per jam siar",
+     "sistem": "ERP",
+     "fsli": "Beban transmisi dan distribusi sinyal",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Operasi siaran",
+     "text": "Menyusun laporan kepatuhan siaran: batas iklan, muatan lokal, dan sensor untuk pengawas penyiaran.",
+     "doc": "Laporan kepatuhan siaran",
+     "data": "persentase iklan, muatan lokal (%)",
+     "sistem": "Sistem traffic",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mencatat beban penyusutan menara, pemancar, dan peralatan studio.",
+     "doc": "Jurnal penyusutan",
+     "data": "nilai aset tetap (Rp)",
+     "sistem": "ERP",
+     "fsli": "Beban penyusutan peralatan siaran",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Penjualan iklan dan sponsor",
+   "varian": "TV · radio · digital · sponsor program",
+   "tujuan": "Menjual slot iklan dan sponsor lewat agensi atau langsung, menjadwalkan spot, dan menagih berdasarkan as-run",
+   "pemicu": "Rate card terbit; agensi menerbitkan order",
+   "frek": "Per kampanye, tagihan bulanan",
+   "ue_ringkas": "Pendapatan iklan = spot tayang × tarif neto; tingkat isi slot (sell-out) dan diskon agensi menentukan margin.",
+   "start": "Permintaan kampanye dari agensi atau pengiklan",
+   "end": "Faktur iklan terbit dan piutang dicatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim penjualan iklan",
+     "text": "Menerbitkan rate card per slot dan segmen; negosiasi memberi diskon volume dan komisi agensi (umumnya 15%).",
+     "doc": "Rate card, penawaran",
+     "data": "tarif per detik (Rp), diskon (%)",
+     "ue": "tarif neto = tarif − diskon − komisi",
+     "sistem": "Sistem traffic dan billing",
+     "_t": "S",
+     "fsli": "Pengurang pendapatan – komisi agensi dan diskon volume"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf traffic",
+     "text": "Menerima surat order dan menempatkan spot di slot yang tersedia sesuai prioritas dan aturan kompetitor.",
+     "doc": "Surat order iklan",
+     "data": "spot dipesan, detik dipesan",
+     "ue": "sell-out = slot terjual ÷ slot tersedia",
+     "sistem": "Sistem traffic",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Keuangan",
+     "text": "Memeriksa batas kredit agensi; di atas batas, uang muka atau jaminan diminta.",
+     "doc": "Hasil cek kredit",
+     "data": "batas kredit (Rp)",
+     "sistem": "ERP",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf traffic",
+     "text": "Mencocokkan as-run dengan order: spot tayang, spot diganti (make-good), dan spot tidak tayang.",
+     "doc": "Laporan as-run versus order",
+     "data": "spot tayang, make-good",
+     "sistem": "Sistem traffic",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Penagihan",
+     "text": "Menerbitkan faktur bulanan atas spot tayang dengan tarif neto; make-good tidak ditagih.",
+     "doc": "Faktur iklan",
+     "data": "tagihan (Rp), pajak pertambahan nilai",
+     "sistem": "ERP, e-faktur",
+     "fsli": "Pendapatan iklan; Piutang usaha – agensi",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan pada saat spot tayang; faktur yang diterbitkan sebelum tayang dicatat sebagai pendapatan diterima di muka.",
+     "doc": "Jurnal pendapatan iklan",
+     "data": "pendapatan diakui (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan diterima di muka – iklan",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pelaporan",
+     "actor": "Piutang",
+     "text": "Menagih agensi; pembayaran sering mengikuti pembayaran pengiklan, jadi aging piutang dipantau mingguan.",
+     "doc": "Laporan umur piutang",
+     "data": "hari piutang (DSO)",
+     "ue": "DSO = piutang ÷ pendapatan harian",
+     "sistem": "ERP",
+     "_t": "S",
+     "fsli": "Piutang usaha – agensi"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Langganan dan penagihan pelanggan",
+   "varian": "TV berbayar · layanan streaming · bundel kabel",
+   "tujuan": "Mengaktifkan pelanggan, menagih langganan bulanan, dan mengelola berhenti berlangganan",
+   "pemicu": "Pelanggan mendaftar; tanggal tagihan bulanan",
+   "frek": "Harian, bulanan",
+   "ue_ringkas": "Pendapatan langganan = pelanggan aktif rata-rata × ARPU; churn menentukan biaya akuisisi yang bisa ditutup.",
+   "start": "Pendaftaran pelanggan",
+   "end": "Pendapatan langganan bulan itu diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Penjualan",
+     "text": "Menjual paket langganan, termasuk perangkat penerima atau aplikasi; paket bundel dan promo bulan gratis dicatat sebagai diskon.",
+     "doc": "Formulir pendaftaran",
+     "data": "jumlah pendaftar, harga paket (Rp)",
+     "ue": "biaya akuisisi per pelanggan",
+     "sistem": "Sistem CRM",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Layanan pelanggan",
+     "text": "Mengaktifkan akses setelah pembayaran pertama dan registrasi perangkat.",
+     "doc": "Konfirmasi aktivasi",
+     "data": "pelanggan aktif baru",
+     "sistem": "Sistem otorisasi akses (CAS/DRM)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "",
+     "text": "Sistem menerbitkan tagihan bulanan atau pra-bayar per paket pada tanggal tagihan.",
+     "auto": true,
+     "data": "tagihan (Rp)",
+     "ue": "ARPU = pendapatan langganan ÷ pelanggan aktif rata-rata",
+     "sistem": "Sistem billing",
+     "fsli": "Pendapatan diterima di muka – langganan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Piutang",
+     "text": "Mencocokkan pembayaran (virtual account, debit otomatis, kanal ritel) dengan tagihan; selisih dialokasikan manual.",
+     "doc": "Laporan rekonsiliasi pembayaran",
+     "data": "pembayaran diterima (Rp)",
+     "sistem": "ERP, sistem billing",
+     "fsli": "Piutang usaha – pelanggan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Retensi",
+     "text": "Menangani permintaan berhenti: tawaran retensi, penghentian akses setelah masa tenggang 30 hari tunggakan.",
+     "doc": "Catatan retensi",
+     "data": "pelanggan berhenti",
+     "ue": "churn bulanan = berhenti ÷ pelanggan awal",
+     "sistem": "Sistem CRM",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan langganan secara merata sepanjang periode layanan; saldo prabayar yang belum dipakai tetap di pendapatan diterima di muka.",
+     "doc": "Jurnal pendapatan langganan",
+     "data": "pendapatan diakui (Rp), saldo prabayar (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan langganan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Lisensi, sindikasi, dan distribusi hak",
+   "varian": "film dan serial · hak siar olahraga · musik dan format",
+   "tujuan": "Menjual atau melisensikan hak atas konten ke stasiun dan platform, dan membayar royalti kepada pemilik hak",
+   "pemicu": "Konten selesai; jendela rilis dibuka",
+   "frek": "Per kontrak",
+   "ue_ringkas": "Pendapatan lisensi diakui saat hak tersedia; minimum guarantee, bagi hasil variabel, dan royalti kepada pemilik hak menentukan margin bersih per judul.",
+   "start": "Judul tersedia untuk dilisensikan",
+   "end": "Pendapatan lisensi diakui dan bagi hasil dibayar",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim distribusi",
+     "text": "Menetapkan jendela rilis: berbayar, free-to-air, dan platform digital; setiap jendela punya harga minimum.",
+     "doc": "Rencana jendela rilis",
+     "data": "jumlah jendela, harga minimum (Rp)",
+     "sistem": "Sistem manajemen hak",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Legal",
+     "text": "Menandatangani kontrak lisensi: wilayah, periode, eksklusivitas, minimum guarantee, dan persentase bagi hasil.",
+     "doc": "Kontrak lisensi keluar",
+     "data": "minimum guarantee (Rp), bagi hasil (%)",
+     "sistem": "Manajemen kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan lisensi saat konten tersedia dan periode lisensi dimulai; minimum guarantee yang diterima lebih awal menjadi pendapatan diterima di muka.",
+     "doc": "Jurnal pendapatan lisensi",
+     "data": "pendapatan lisensi (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan lisensi dan hak siar; Pendapatan diterima di muka – lisensi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Penerima lisensi",
+     "text": "Melaporkan penggunaan konten (jumlah tayang atau penonton) per judul per bulan; pendapatan variabel di atas minimum guarantee diakui saat penggunaan terjadi sesuai persentase bagi hasil kontrak.",
+     "doc": "Laporan penggunaan penerima lisensi",
+     "data": "penggunaan (tayang, penonton), pendapatan variabel (Rp)",
+     "ue": "pendapatan variabel = penggunaan × tarif bagi hasil − minimum guarantee",
+     "sistem": "Sistem manajemen hak",
+     "fsli": "Pendapatan lisensi dan hak siar",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Keuangan",
+     "text": "Menghitung royalti dan bagi hasil untuk pemilik hak, sutradara, dan penulis lagu (lewat lembaga manajemen kolektif).",
+     "doc": "Perhitungan royalti",
+     "data": "royalti terutang (Rp)",
+     "sistem": "ERP",
+     "fsli": "Beban royalti dan bagi hasil; Utang royalti",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Piutang",
+     "text": "Menagih lisensi dan bagi hasil dari mitra, memotong minimum guarantee yang sudah dibayar.",
+     "doc": "Faktur lisensi",
+     "data": "tagihan lisensi (Rp)",
+     "sistem": "ERP",
+     "fsli": "Piutang usaha – lisensi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Amortisasi konten dan penurunan nilai",
+   "varian": "semua varian",
+   "tujuan": "Mengamortisasi pustaka konten menurut pola tayang dan menguji penurunan nilai judul",
+   "pemicu": "Judul tayang pertama; akhir periode",
+   "frek": "Bulanan, tahunan",
+   "ue_ringkas": "Pola amortisasi menentukan beban program per periode dan margin kotor; judul gagal harus dihapus segera.",
+   "start": "Judul siap tayang",
+   "end": "Beban amortisasi dan penurunan nilai tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Akuntansi",
+     "text": "Menetapkan pola amortisasi tiap judul: lisensi menurut jumlah tayang yang tersisa, produksi sendiri menurut pola manfaat (akselerasi, misalnya 60% pada tayang pertama, atau garis lurus sepanjang periode hak).",
+     "doc": "Kebijakan amortisasi per kelas",
+     "data": "pola amortisasi (%), jumlah tayang berhak",
+     "sistem": "ERP",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Menghitung amortisasi bulanan: untuk lisensi, biaya × tayang bulan ini ÷ total tayang berhak; untuk produksi sendiri, biaya tersisa × (pendapatan periode ÷ estimasi total pendapatan judul).",
+     "doc": "Jadwal amortisasi",
+     "data": "amortisasi bulan ini (Rp)",
+     "ue": "amortisasi per jam tayang = amortisasi ÷ jam tayang",
+     "sistem": "ERP",
+     "fsli": "Beban amortisasi program dan film",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntansi",
+     "text": "Meninjau estimasi total pendapatan judul tiap kuartal; bila turun, amortisasi dipercepat prospektif.",
+     "doc": "Tinjauan estimasi pendapatan",
+     "data": "estimasi pendapatan baru (Rp)",
+     "sistem": "ERP",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Kepala keuangan",
+     "text": "Menguji penurunan nilai judul yang batal tayang, rating di bawah target, atau lisensi habis sebelum dipakai; judul yang dihentikan dihapus ke beban seketika.",
+     "doc": "Memo penurunan nilai",
+     "data": "nilai tercatat vs jumlah terpulihkan (Rp)",
+     "sistem": "ERP",
+     "fsli": "Beban penurunan nilai aset program",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mencocokkan saldo sub-ledger judul dengan buku besar aset program dan film.",
+     "doc": "Rekonsiliasi sub-ledger",
+     "data": "saldo per judul (Rp)",
+     "sistem": "ERP",
+     "fsli": "Aset program dan film siap tayang",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E8",
+   "name": "Perizinan penyiaran, royalti, dan kepatuhan",
+   "varian": "TV · radio · berbayar · film",
+   "tujuan": "Mengurus izin penyiaran dan frekuensi, membayar royalti hak cipta, dan memenuhi kewajiban pelaporan ke pengawas",
+   "pemicu": "Jatuh tempo izin; tagihan biaya hak penggunaan spektrum",
+   "frek": "Tahunan, bulanan",
+   "ue_ringkas": "Biaya izin dan royalti adalah biaya tetap dan semi-variabel per jam siar atau per pelanggan.",
+   "start": "Kalender izin dan kewajiban",
+   "end": "Izin berlaku dan pembayaran tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Legal",
+     "text": "Menjaga kalender izin penyelenggaraan penyiaran dan izin stasiun radio; perpanjangan diajukan sebelum jatuh tempo.",
+     "doc": "Kalender izin",
+     "data": "jumlah izin, tanggal jatuh tempo",
+     "sistem": "Sistem manajemen kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Keuangan",
+     "text": "Menghitung biaya hak penggunaan spektrum frekuensi dan kontribusi kepada pemerintah; dibayar tahunan atau per termin.",
+     "doc": "Tagihan biaya hak spektrum",
+     "data": "biaya spektrum (Rp)",
+     "sistem": "ERP",
+     "fsli": "Beban izin dan biaya hak penggunaan frekuensi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Keuangan",
+     "text": "Membayar royalti hak cipta musik dan karya lain berdasarkan log siaran atau tarif per pelanggan.",
+     "doc": "Pembayaran royalti",
+     "data": "royalti (Rp)",
+     "ue": "royalti per jam siar",
+     "sistem": "ERP",
+     "fsli": "Beban royalti dan bagi hasil",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Kepatuhan",
+     "text": "Menanggapi teguran pengawas atas muatan siaran; denda dicatat saat kemungkinan terjadi dapat diestimasi.",
+     "doc": "Surat teguran, keputusan sanksi",
+     "data": "jumlah teguran",
+     "sistem": "Manajemen kepatuhan",
+     "fsli": "Provisi denda dan sengketa",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mengajukan laporan pajak tontonan dan pajak hiburan sesuai ketentuan daerah bila berlaku.",
+     "doc": "Laporan pajak",
+     "data": "pajak terutang (Rp)",
+     "sistem": "ERP",
+     "fsli": "Utang pajak lain",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan (iklan + langganan + lisensi, neto komisi agensi dan diskon) − HPP (amortisasi dan penurunan nilai konten + royalti + transmisi dan izin frekuensi + penyusutan peralatan siaran)",
+  "contoh": "",
+  "nodes": [
+   {
+    "id": "g",
+    "parent": null,
+    "label": "Laba kotor per jam tayang",
+    "formula": "(pendapatan − HPP) ÷ jam tayang",
+    "unit": "Rp/jam tayang",
+    "lever": "hasil",
+    "steps": null,
+    "i": "g",
+    "_t": "N",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "rev",
+    "parent": "g",
+    "label": "Pendapatan neto",
+    "formula": "iklan + langganan + lisensi − komisi agensi dan diskon",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": null,
+    "i": "rev",
+    "_t": "N"
+   },
+   {
+    "id": "ad",
+    "parent": "rev",
+    "label": "Pendapatan iklan",
+    "formula": "spot tayang × tarif neto",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E4.5; OP-E4.6",
+    "i": "ad",
+    "_t": "N",
+    "fsli": "Pendapatan iklan"
+   },
+   {
+    "id": "sell",
+    "parent": "ad",
+    "label": "Sell-out slot",
+    "formula": "slot terjual ÷ slot tersedia",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E4.2",
+    "i": "sell",
+    "_t": "N"
+   },
+   {
+    "id": "rate",
+    "parent": "ad",
+    "label": "Tarif neto per detik",
+    "formula": "tarif rate card − diskon − komisi agensi",
+    "unit": "Rp/detik",
+    "lever": "harga",
+    "steps": "OP-E4.1",
+    "i": "rate",
+    "_t": "N",
+    "fsli": "Pengurang pendapatan – komisi agensi dan diskon volume"
+   },
+   {
+    "id": "air",
+    "parent": "ad",
+    "label": "Spot tayang terhadap terjual",
+    "formula": "spot tayang ÷ spot terjual",
+    "unit": "%",
+    "lever": "kapasitas",
+    "steps": "OP-E3.3; OP-E4.4",
+    "i": "air",
+    "_t": "N"
+   },
+   {
+    "id": "sub",
+    "parent": "rev",
+    "label": "Pendapatan langganan (kanal E10)",
+    "formula": "pelanggan aktif rata-rata × ARPU",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E5.6",
+    "i": "sub",
+    "_t": "N",
+    "fsli": "Pendapatan langganan"
+   },
+   {
+    "id": "churn",
+    "parent": "sub",
+    "label": "Churn bulanan",
+    "formula": "berhenti ÷ pelanggan awal",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E5.5",
+    "i": "churn",
+    "_t": "N"
+   },
+   {
+    "id": "lic",
+    "parent": "rev",
+    "label": "Pendapatan lisensi dan hak siar",
+    "formula": "lisensi diakui + pendapatan variabel di atas minimum guarantee",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E6.3; OP-E6.4",
+    "i": "lic",
+    "_t": "N",
+    "fsli": "Pendapatan lisensi dan hak siar"
+   },
+   {
+    "id": "hpp",
+    "parent": "g",
+    "label": "Harga pokok pendapatan",
+    "formula": "amortisasi + royalti + transmisi + izin frekuensi + penyusutan",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": null,
+    "i": "hpp",
+    "_t": "N"
+   },
+   {
+    "id": "pc",
+    "parent": "hpp",
+    "label": "Beban amortisasi program dan film",
+    "formula": "biaya tersisa × pola tayang",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E7.2",
+    "i": "pc",
+    "_t": "N",
+    "fsli": "Beban amortisasi program dan film"
+   },
+   {
+    "id": "pcost",
+    "parent": "pc",
+    "label": "Biaya per episode atau per film",
+    "formula": "biaya langsung dikapitalisasi ÷ episode",
+    "unit": "Rp/episode",
+    "lever": "biaya",
+    "steps": "OP-E2.2; OP-E2.3",
+    "i": "pcost",
+    "_t": "N"
+   },
+   {
+    "id": "amort",
+    "parent": "pc",
+    "label": "Pola amortisasi",
+    "formula": "beban amortisasi ÷ saldo aset program",
+    "unit": "%",
+    "lever": "biaya",
+    "steps": "OP-E7.1; OP-E7.3",
+    "i": "amort",
+    "_t": "N"
+   },
+   {
+    "id": "imp",
+    "parent": "hpp",
+    "label": "Penurunan nilai konten",
+    "formula": "nilai tercatat − jumlah terpulihkan",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E7.4",
+    "i": "imp",
+    "_t": "N",
+    "fsli": "Beban penurunan nilai aset program"
+   },
+   {
+    "id": "roy",
+    "parent": "hpp",
+    "label": "Royalti dan bagi hasil",
+    "formula": "% bagi hasil × pendapatan lisensi + royalti hak cipta",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E6.5; OP-E8.3",
+    "i": "roy",
+    "_t": "N",
+    "fsli": "Beban royalti dan bagi hasil"
+   },
+   {
+    "id": "tx",
+    "parent": "hpp",
+    "label": "Biaya transmisi dan distribusi sinyal",
+    "formula": "transponder + menara + listrik pemancar",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.4; OP-E8.2",
+    "i": "tx",
+    "_t": "N",
+    "fsli": "Beban transmisi dan distribusi sinyal"
+   },
+   {
+    "id": "txh",
+    "parent": "tx",
+    "label": "Biaya transmisi per jam siar",
+    "formula": "biaya transmisi ÷ jam siar",
+    "unit": "Rp/jam",
+    "lever": "biaya",
+    "steps": "OP-E3.2; OP-E3.4",
+    "i": "txh",
+    "_t": "N"
+   },
+   {
+    "id": "frq",
+    "parent": "hpp",
+    "label": "Biaya hak penggunaan frekuensi",
+    "formula": "lebar pita × tarif regulator",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E8.2",
+    "i": "frq",
+    "_t": "N",
+    "fsli": "Beban izin dan biaya hak penggunaan frekuensi"
+   },
+   {
+    "id": "cap",
+    "parent": "hpp",
+    "label": "Penyusutan peralatan siaran",
+    "formula": "penyusutan ÷ jam siar",
+    "unit": "Rp/jam",
+    "lever": "modal",
+    "steps": "OP-E3.6",
+    "i": "cap",
+    "_t": "N",
+    "fsli": "Beban penyusutan peralatan siaran"
+   },
+   {
+    "id": "memo",
+    "parent": "g",
+    "label": "Memo di luar laba kotor",
+    "formula": "tidak mengurangi laba kotor",
+    "unit": "Rp",
+    "lever": "memo",
+    "steps": null,
+    "i": "memo",
+    "_t": "N"
+   },
+   {
+    "id": "dso",
+    "parent": "memo",
+    "label": "Hari piutang agensi",
+    "formula": "piutang ÷ pendapatan harian",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "OP-E4.7",
+    "i": "dso",
+    "_t": "N",
+    "fsli": "Piutang usaha – agensi"
+   },
+   {
+    "id": "cacu",
+    "parent": "memo",
+    "label": "Biaya akuisisi per pelanggan",
+    "formula": "biaya pemasaran ÷ pelanggan baru",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E5.1",
+    "i": "cacu",
+    "_t": "N"
+   },
+   {
+    "id": "lib",
+    "parent": "memo",
+    "label": "Saldo pustaka konten",
+    "formula": "saldo awal + kapitalisasi − amortisasi − penurunan nilai",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E2.6; OP-E7.5",
+    "i": "lib",
+    "_t": "N",
+    "fsli": "Aset program dan film siap tayang"
+   }
+  ],
+  "catatan": "Akar pohon adalah laba kotor. Batas HPP: amortisasi dan penurunan nilai aset program dan film, royalti dan bagi hasil, biaya transmisi dan distribusi sinyal, biaya hak penggunaan frekuensi, dan penyusutan peralatan siaran. Simpul memo di luar HPP (akuisisi pelanggan, saldo konten, hari piutang) tidak mengurangi laba kotor. Biaya dikapitalisasi saat produksi, diamortisasi menurut pola tayang, sedangkan pendapatan iklan diakui saat spot tayang."
+ },
+ "fsli_map": {
+  "contoh": "",
+  "rows": [
+   {
+    "fsli": "Pendapatan iklan",
+    "lk": "P&L",
+    "steps": "OP-E4.5",
+    "driver": "spot tayang × tarif neto",
+    "var": "sell_out, tarif_neto",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pengurang pendapatan – komisi agensi dan diskon volume",
+    "lk": "P&L",
+    "steps": "OP-E4.1",
+    "driver": "tarif × komisi % dan diskon %",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan langganan",
+    "lk": "P&L",
+    "steps": "OP-E5.6",
+    "driver": "pelanggan aktif rata-rata × ARPU",
+    "var": "churn_bulanan, ARPU",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan lisensi dan hak siar",
+    "lk": "P&L",
+    "steps": "OP-E6.3, OP-E6.4",
+    "driver": "lisensi tersedia × harga kontrak + pendapatan variabel di atas minimum guarantee",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha – agensi",
+    "lk": "BS",
+    "steps": "OP-E4.5, OP-E4.7",
+    "driver": "tagihan − pembayaran",
+    "var": "DSO",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha – pelanggan",
+    "lk": "BS",
+    "steps": "OP-E5.4",
+    "driver": "tagihan − pembayaran",
+    "var": "DSO",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha – lisensi",
+    "lk": "BS",
+    "steps": "OP-E6.6",
+    "driver": "tagihan lisensi − pembayaran",
+    "var": "DSO",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka – iklan",
+    "lk": "BS",
+    "steps": "OP-E4.6",
+    "driver": "faktur sebelum spot tayang",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka – langganan",
+    "lk": "BS",
+    "steps": "OP-E5.3",
+    "driver": "tagihan prabayar − porsi diakui",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka – lisensi",
+    "lk": "BS",
+    "steps": "OP-E6.3",
+    "driver": "minimum guarantee diterima − porsi diakui",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset program dan film dalam proses",
+    "lk": "BS",
+    "steps": "OP-E2.3",
+    "driver": "biaya langsung kapitalisasi per judul",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset program dan film siap tayang",
+    "lk": "BS",
+    "steps": "OP-E2.5, OP-E2.6, OP-E7.5",
+    "driver": "biaya final dan lisensi tersedia − amortisasi − penurunan nilai",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Uang muka hak siar",
+    "lk": "BS",
+    "steps": "OP-E2.5",
+    "driver": "pembayaran di muka atas hak siar",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang usaha hak siar",
+    "lk": "BS",
+    "steps": "OP-E2.5",
+    "driver": "nilai lisensi tersedia − pembayaran",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban amortisasi program dan film",
+    "lk": "P&L",
+    "steps": "OP-E7.2",
+    "driver": "tayang atau pendapatan periode ÷ total berhak × biaya tersisa",
+    "var": "pola_amortisasi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penurunan nilai aset program",
+    "lk": "P&L",
+    "steps": "OP-E7.4",
+    "driver": "nilai tercatat − jumlah terpulihkan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban royalti dan bagi hasil",
+    "lk": "P&L",
+    "steps": "OP-E6.5, OP-E8.3",
+    "driver": "royalti % × pendapatan atau tarif per jam",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang royalti",
+    "lk": "BS",
+    "steps": "OP-E6.5",
+    "driver": "royalti terutang − pembayaran",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban transmisi dan distribusi sinyal",
+    "lk": "P&L",
+    "steps": "OP-E3.4",
+    "driver": "sewa transponder, menara, listrik",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban izin dan biaya hak penggunaan frekuensi",
+    "lk": "P&L",
+    "steps": "OP-E8.2",
+    "driver": "tarif regulator × alokasi spektrum",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penyusutan peralatan siaran",
+    "lk": "P&L",
+    "steps": "OP-E3.6",
+    "driver": "nilai aset ÷ umur manfaat",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi denda dan sengketa",
+    "lk": "BS",
+    "steps": "OP-E8.4",
+    "driver": "estimasi kewajiban",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang pajak lain",
+    "lk": "BS",
+    "steps": "OP-E8.5",
+    "driver": "pajak tontonan dan hiburan terutang",
+    "var": "—",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Pendapatan iklan model (spot as-run × tarif neto) sama dengan faktur ke agensi dan laporan pemantauan iklan pihak luar",
+    "model": "Σ spot tayang menurut log as-run master control × tarif neto per kontrak",
+    "lapor": "Laporan pemantauan iklan pihak luar, faktur terbit ke agensi, dan pendapatan iklan di buku besar",
+    "selisih": "Selisih adalah spot tayang yang belum ditagih, make-good, atau faktur tanpa tayang",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan langganan model sama dengan penerimaan bank dan sistem billing",
+    "model": "Pelanggan aktif harian rata-rata × tarif paket neto promo",
+    "lapor": "Sistem billing, rekening koran penerimaan, dan pendapatan langganan di buku besar",
+    "selisih": "Selisih berasal dari promo bulan gratis, penghentian di tengah periode, dan penerimaan belum dialokasikan",
+    "status": "usulan"
+   },
+   {
+    "cek": "Saldo aset konten lisensi model sama dengan sisa hak menurut kontrak lisensi pihak luar",
+    "model": "Roll-forward saldo per judul: kapitalisasi − amortisasi menurut pola tayang − penurunan nilai",
+    "lapor": "Daftar kontrak lisensi (sisa tayang × harga per tayang) dan saldo aset program di buku besar",
+    "selisih": "Selisih adalah judul belum dialihkan dari dalam proses, tayang tidak tercatat, atau lisensi lewat masa berlaku",
+    "status": "usulan"
+   },
+   {
+    "cek": "Beban royalti hak cipta musik model sama dengan tagihan lembaga manajemen kolektif",
+    "model": "Durasi musik di log siaran × tarif per jam siar atau per pelanggan",
+    "lapor": "Tagihan lembaga manajemen kolektif dan beban royalti di buku besar",
+    "selisih": "Selisih adalah musik tidak terlaporkan di log siaran dan perbedaan tarif",
+    "status": "usulan"
+   },
+   {
+    "cek": "Beban transmisi model sama dengan tagihan penyedia transponder dan menara",
+    "model": "Kontrak sewa transponder dan menara × periode ditambah listrik pemancar per meter",
+    "lapor": "Tagihan penyedia transponder, menara, dan listrik, serta beban transmisi di buku besar",
+    "selisih": "Selisih adalah tagihan lintas periode dan situs yang sudah tidak dipakai",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Bila perusahaan hanya penyiar iklan, baris langganan dan lisensi tidak dipakai. Bila hanya rumah produksi atau distributor hak, baris iklan dan transmisi tidak dipakai. Bioskop tidak dimodelkan di paket ini (OPS-55)."
+ }
+}

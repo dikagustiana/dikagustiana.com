@@ -1,0 +1,40 @@
+id,dimensi,satuan,label_id
+L3.PRD47.VOL_DITERIMA,"p,c",unit,Volume diterima pelanggan
+L3.PRD47.PASOK_STRUKTUR,-,unit,Elemen struktur dipasok ke kontrak sendiri
+L2.E2.INPUT_STASIUN,"p,s",unit,Unit masuk stasiun
+L2.E2.VOL_PROD,p,unit,Produksi barang bagus
+L2.E2.UTIL_PENENTU,-,%,Utilisasi stasiun penentu
+L2.E2.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E2.SHIFT_AKTIF,s,shift,Shift tambahan yang dibuka
+L2.E2.BIAYA_SHIFT,s,Rp,Biaya shift tambahan
+L2.E2.SHIFT_PRODUK,p,Rp,Biaya shift tambahan per produk
+L2.E2.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L3.PRD47.KIRIM_TOTAL,c,Rp,Beban pengiriman dan angkut
+L2.E2.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E2.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E2.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E2.IF_UPAH_VARIABEL,-,Rp,Ekspor: upah harian dan borongan dari operasi
+L2.E2.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E2.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E2.POOL_LISTRIK_GERAK,-,Rp,"Listrik pabrik, bagian mengikuti kegiatan"
+L2.E2.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E2.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E2.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E2.HPP,p,Rp,Beban pokok penjualan per produk
+L2.E2.SALDO_JADI,p,Rp,Saldo barang jadi
+L2.E2.IF_PDPT_INTERNAL,-,Rp,Ekspor: penjualan ke engine lain dalam paket
+L2.E7.RAP_TOTAL,r,Rp,Anggaran biaya proyek (RAP)
+L2.E7.NILAI_KONTRAK_AWAL,r,Rp,Nilai kontrak awal
+L2.E7.NILAI_VO_SAH,r,Rp,Nilai VO sah
+L2.E7.PROGRES_KUM,r,%,Progres fisik kumulatif
+L2.E7.EAC,r,Rp,Estimasi biaya sampai selesai (EAC)
+L2.E7.POC_KUM,r,%,Persentase penyelesaian kumulatif
+L2.E7.PDPT_POC,r,Rp,Pendapatan bulan ini menurut progres
+L2.E7.POTONG_UM,r,Rp,Pelunasan uang muka dari termin
+L2.E7.TAGIH_PIUTANG,r,Rp,Dasar piutang usaha: termin neto dan retensi yang ditagih
+L2.E7.ASET_KONTRAK,r,Rp,Aset kontrak (tagihan bruto)
+L2.E7.BELI_RP,m,Rp,Nilai material diterima
+L2.E7.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E7.UPAH_PROYEK,r,Rp,Upah langsung per proyek
+L2.E7.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E7.BIAYA_KONTRAK,r,Rp,Biaya kontrak per proyek

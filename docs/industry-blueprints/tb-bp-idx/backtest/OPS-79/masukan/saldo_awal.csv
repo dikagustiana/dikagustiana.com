@@ -1,0 +1,94 @@
+id,indeks,nilai
+L1.15.KAS,,12000000000
+L1.14.PIUTANG,c=penumpang berjadwal,1900000000
+L1.14.CKPN_SALDO,c=penumpang berjadwal,9500000
+L1.14.PIUTANG,c=barang kendaraan dan pos,6300000000
+L1.14.CKPN_SALDO,c=barang kendaraan dan pos,126000000
+L1.14.PIUTANG,c=layanan publik bersubsidi,150000000
+L1.14.CKPN_SALDO,c=layanan publik bersubsidi,1500000
+L2.E5.STOK_UNIT,m=makanan dan minuman penumpang,2600
+L2.E5.SALDO_BAHAN,m=makanan dan minuman penumpang,38480000
+L2.E5.ASET_KONTRAK,c=penumpang berjadwal,0
+L2.E5.SALDO_MUKA,c=penumpang berjadwal,0
+L2.E5.SALDO_DEPOSIT,c=penumpang berjadwal,0
+L2.E5.SALDO_PUNGUT,c=penumpang berjadwal,480000000
+L2.E5.ASET_KONTRAK,c=barang kendaraan dan pos,1200000000
+L2.E5.SALDO_MUKA,c=barang kendaraan dan pos,0
+L2.E5.SALDO_DEPOSIT,c=barang kendaraan dan pos,600000000
+L2.E5.SALDO_PUNGUT,c=barang kendaraan dan pos,0
+L2.E5.ASET_KONTRAK,c=layanan publik bersubsidi,0
+L2.E5.SALDO_MUKA,c=layanan publik bersubsidi,0
+L2.E5.SALDO_DEPOSIT,c=layanan publik bersubsidi,0
+L2.E5.SALDO_PUNGUT,c=layanan publik bersubsidi,10000000
+L2.E5.SALDO_PROVISI,o=kompensasi layanan publik,0
+L2.E5.SALDO_PIUT_KOMP,o=kompensasi layanan publik,2400000000
+L2.E5.SALDO_PROVISI,o=kondisi pengembalian armada,520000000
+L2.E5.SALDO_PIUT_KOMP,o=kondisi pengembalian armada,0
+L2.E5.SALDO_PROVISI,o=kompensasi penumpang,0
+L2.E5.SALDO_PIUT_KOMP,o=kompensasi penumpang,0
+L2.E6.UNIT_AKHIR,v=armada penumpang,6
+L2.E6.UNIT_KELOLA,v=armada penumpang,6
+L2.E6.ASET_UNIT_SALDO,v=armada penumpang,78000000000
+L2.E6.DOCKING_SALDO,v=armada penumpang,2200000000
+L2.E6.UNIT_AKHIR,v=armada barang dan kendaraan,4
+L2.E6.UNIT_KELOLA,v=armada barang dan kendaraan,3
+L2.E6.ASET_UNIT_SALDO,v=armada barang dan kendaraan,54000000000
+L2.E6.DOCKING_SALDO,v=armada barang dan kendaraan,3600000000
+L2.E6.STOK_UNIT,m=bahan bakar,54000
+L2.E6.SALDO_BAHAN,m=bahan bakar,669600000
+L2.E6.STOK_UNIT,m=komponen perawatan,900
+L2.E6.SALDO_BAHAN,m=komponen perawatan,396000000
+L2.E6.KASBON_SALDO,,46000000
+L2.E6.PIUTANG_KLAIM,,0
+L1.11.HARGA,a=dermaga dan terminal,24000000000
+L1.11.AKUM,a=dermaga dan terminal,8400000000
+L1.11.ADP,a=dermaga dan terminal,0
+L1.11.HARGA,a=peralatan terminal dan tiket,3000000000
+L1.11.AKUM,a=peralatan terminal dan tiket,1800000000
+L1.11.ADP,a=peralatan terminal dan tiket,0
+L1.11.HARGA,a=gangway dan peralatan sandar baru,0
+L1.11.AKUM,a=gangway dan peralatan sandar baru,0
+L1.11.ADP,a=gangway dan peralatan sandar baru,0
+L1.11.HARGA,a=kendaraan operasional,1200000000
+L1.11.AKUM,a=kendaraan operasional,600000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,800000000
+L1.11.AKUM,a=peralatan kantor,400000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,65000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=kapal roro sewa,16230492508
+L1.12.LIAB_SEWA,l=kapal roro sewa,16469889494
+L1.12.PREPAID_SALDO,,200000000
+L1.12.AKRUAL,,750000000
+L1.12.PROVISI,,250000000
+L1.14.UTANG_BAHAN,,5200000000
+L1.14.UTANG_LAIN,,4600000000
+L1.14.UM_PEMASOK,,5000000000
+L1.9.UTANG_GAJI,k=LANGSUNG,270451613
+L1.9.UTANG_BPJS,k=LANGSUNG,89249032
+L1.9.UTANG_THR,k=LANGSUNG,1572000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,27870968
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,9197419
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,162000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,27096774
+L1.9.UTANG_BPJS,k=STAF_PABRIK,8941935
+L1.9.UTANG_THR,k=STAF_PABRIK,157500000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,27419355
+L1.9.UTANG_BPJS,k=JUAL,9048387
+L1.9.UTANG_THR,k=JUAL,159375000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,41290323
+L1.9.UTANG_BPJS,k=UMUM,13625806
+L1.9.UTANG_THR,k=UMUM,240000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,5000000000
+L1.13.SALDO_PPN,,900000000
+L1.13.UTANG_PPH,,600000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,510000000
+L1.13.MODAL,,60000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,39308616402

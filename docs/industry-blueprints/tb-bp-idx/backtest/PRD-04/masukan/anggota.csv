@@ -1,0 +1,77 @@
+dimensi,lingkup,anggota,atribut
+c,L1,ritel modern,
+c,L1,distributor dan pasar tradisional,
+c,L1,horeka dan institusi,
+c,L1,daring,
+p,E3,susu pasteurisasi dan yoghurt,
+p,E3,susu UHT dan kental,
+c,E3,ritel modern,
+c,E3,distributor dan pasar tradisional,
+c,E3,horeka dan institusi,
+c,E3,daring,
+s,E3,penerimaan dan standardisasi,L2.E3.BASIS_UPAH=BULANAN
+s,E3,perlakuan panas,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pengisian,L2.E3.BASIS_UPAH=JAM
+s,E3,pengemasan,L2.E3.BASIS_UPAH=BORONG
+m,E3,susu segar,
+m,E3,kultur dan bahan penstabil,
+m,E3,gula dan perisa susu,
+m,E3,kemasan primer susu,
+m,E3,karton dan palet susu,
+j,E3,uap,
+j,E3,listrik,
+j,E3,pendingin,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+b,E3,krim terpisah,
+p,E2,teh dan minuman siap minum,
+p,E2,sari buah,
+p,E2,air minum dalam kemasan,
+c,E2,ritel modern,
+c,E2,distributor dan pasar tradisional,
+c,E2,horeka dan institusi,
+c,E2,daring,
+s,E2,pencampuran sirup,L2.E2.BASIS_UPAH=BULANAN
+s,E2,pengisian minuman,L2.E2.BASIS_UPAH=JAM
+s,E2,pengemasan minuman,L2.E2.BASIS_UPAH=BORONG
+m,E2,gula dan pemanis,
+m,E2,konsentrat dan perisa,
+m,E2,air proses dan bahan curah,
+m,E2,kemasan primer minuman,
+m,E2,karton minuman,
+j,E2,listrik,
+j,E2,uap,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan sanitasi,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,lini proses dan pengisian,L1.11.TUJUAN=PABRIK
+a,L1,mesin pengisi aseptik baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan berpendingin,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang dingin sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

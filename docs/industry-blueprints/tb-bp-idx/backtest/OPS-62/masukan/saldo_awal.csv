@@ -1,0 +1,92 @@
+id,indeks,nilai
+L1.15.KAS,,6000000000
+L1.14.PIUTANG,c=jasa limbah umum,4500000000
+L1.14.CKPN_SALDO,c=jasa limbah umum,90000000
+L1.14.PIUTANG,c=jasa limbah industri berbahaya,3400000000
+L1.14.CKPN_SALDO,c=jasa limbah industri berbahaya,34000000
+L1.14.PIUTANG,c=material pulihan dan energi,500000000
+L1.14.CKPN_SALDO,c=material pulihan dan energi,2500000
+L2.E5.STOK_UNIT,m=bahan kimia pengolahan,7700
+L2.E5.SALDO_BAHAN,m=bahan kimia pengolahan,138600000
+L2.E5.STOK_UNIT,m=solar alat berat,3700
+L2.E5.SALDO_BAHAN,m=solar alat berat,49950000
+L2.E5.ASET_KONTRAK,c=jasa limbah umum,470000000
+L2.E5.SALDO_MUKA,c=jasa limbah umum,0
+L2.E5.SALDO_DEPOSIT,c=jasa limbah umum,0
+L2.E5.SALDO_PUNGUT,c=jasa limbah umum,60000000
+L2.E5.ASET_KONTRAK,c=jasa limbah industri berbahaya,770000000
+L2.E5.SALDO_MUKA,c=jasa limbah industri berbahaya,1300000000
+L2.E5.SALDO_DEPOSIT,c=jasa limbah industri berbahaya,800000000
+L2.E5.SALDO_PUNGUT,c=jasa limbah industri berbahaya,0
+L2.E5.ASET_KONTRAK,c=material pulihan dan energi,0
+L2.E5.SALDO_MUKA,c=material pulihan dan energi,0
+L2.E5.SALDO_DEPOSIT,c=material pulihan dan energi,0
+L2.E5.SALDO_PUNGUT,c=material pulihan dan energi,0
+L2.E5.SALDO_PROVISI,o=penutupan lahan urug,6500000000
+L2.E5.SALDO_PROVISI,o=sanksi lingkungan,0
+L2.E6.UNIT_AKHIR,v=truk angkut limbah umum,18
+L2.E6.UNIT_KELOLA,v=truk angkut limbah umum,18
+L2.E6.ASET_UNIT_SALDO,v=truk angkut limbah umum,6480000000
+L2.E6.DOCKING_SALDO,v=truk angkut limbah umum,0
+L2.E6.UNIT_AKHIR,v=truk khusus limbah berbahaya,6
+L2.E6.UNIT_KELOLA,v=truk khusus limbah berbahaya,6
+L2.E6.ASET_UNIT_SALDO,v=truk khusus limbah berbahaya,4200000000
+L2.E6.DOCKING_SALDO,v=truk khusus limbah berbahaya,150000000
+L2.E6.STOK_UNIT,m=BBM,5200
+L2.E6.SALDO_BAHAN,m=BBM,64480000
+L2.E6.STOK_UNIT,m=ban dan pelumas,430
+L2.E6.SALDO_BAHAN,m=ban dan pelumas,105350000
+L2.E6.KASBON_SALDO,,25000000
+L2.E6.PIUTANG_KLAIM,,0
+L1.11.HARGA,a=sel penimbunan dan lahan urug,60000000000
+L1.11.AKUM,a=sel penimbunan dan lahan urug,30000000000
+L1.11.ADP,a=sel penimbunan dan lahan urug,0
+L1.11.HARGA,a=insinerator dan instalasi olah,36000000000
+L1.11.AKUM,a=insinerator dan instalasi olah,9280000000
+L1.11.ADP,a=insinerator dan instalasi olah,0
+L1.11.HARGA,a=alat berat baru,0
+L1.11.AKUM,a=alat berat baru,0
+L1.11.ADP,a=alat berat baru,0
+L1.11.HARGA,a=kendaraan operasional,900000000
+L1.11.AKUM,a=kendaraan operasional,400000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,600000000
+L1.11.AKUM,a=peralatan kantor,300000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,30000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=ekskavator sewa,0
+L1.12.LIAB_SEWA,l=ekskavator sewa,0
+L1.12.KAS_DIBATASI_LAIN,,1900000000
+L1.12.PREPAID_SALDO,,120000000
+L1.12.AKRUAL,,900000000
+L1.12.PROVISI,,150000000
+L1.14.UTANG_BAHAN,,950000000
+L1.14.UTANG_LAIN,,1100000000
+L1.9.UTANG_GAJI,k=LANGSUNG,50167742
+L1.9.UTANG_BPJS,k=LANGSUNG,16555355
+L1.9.UTANG_THR,k=LANGSUNG,291600000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,9032258
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,2980645
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,52500000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,10838710
+L1.9.UTANG_BPJS,k=STAF_PABRIK,3576774
+L1.9.UTANG_THR,k=STAF_PABRIK,63000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,4903226
+L1.9.UTANG_BPJS,k=JUAL,1618065
+L1.9.UTANG_THR,k=JUAL,28500000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,20903226
+L1.9.UTANG_BPJS,k=UMUM,6898065
+L1.9.UTANG_THR,k=UMUM,121500000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,3000000000
+L1.13.SALDO_PPN,,450000000
+L1.13.UTANG_PPH,,450000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,310000000
+L1.13.MODAL,,30000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,10232305934

@@ -1,0 +1,265 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.9.HC_DASAR,k=LANGSUNG,*,44
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4800000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,14
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,7
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,9
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,9000000
+L1.9.IMBALAN_KERJA,,2027-02,9000000
+L1.9.IMBALAN_KERJA,,2027-03,9000000
+L1.9.BAYAR_PESANGON,,2027-02,12000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,12000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,20000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2000000
+L1.8.PROMOSI_DASAR,,*,12000000
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini mesin kertas,*,PABRIK
+L1.11.UMUR,a=lini mesin kertas,*,240
+L1.11.TGL,a=lini mesin kertas,*,2019-01
+L1.11.HARGA_AWAL,a=lini mesin kertas,*,36000000000
+L1.11.AKUM_AWAL,a=lini mesin kertas,*,12000000000
+L1.11.TUJUAN,a=corrugator baru,*,PABRIK
+L1.11.UMUR,a=corrugator baru,*,120
+L1.11.NILAI_SISA,a=corrugator baru,*,100000000
+L1.11.TUJUAN,a=truk angkut,*,JUAL
+L1.11.UMUR,a=truk angkut,*,96
+L1.11.NILAI_SISA,a=truk angkut,*,120000000
+L1.11.TGL,a=truk angkut,*,2023-01
+L1.11.HARGA_AWAL,a=truk angkut,*,1200000000
+L1.11.AKUM_AWAL,a=truk angkut,*,500000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,150000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,70000000
+L1.11.BULAN_SIAP,a=corrugator baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk angkut,*,2027-03
+L1.11.HASIL_JUAL,a=truk angkut,2027-03,600000000
+L1.12.TUJUAN_SEWA,l=gudang roll sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang roll sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang roll sewaan,*,24
+L1.12.DISKONTO,l=gudang roll sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang roll sewaan,2027-02,45000000
+L1.12.BAYAR_SEWA,l=gudang roll sewaan,2027-03,45000000
+L1.12.PREPAID_BAYAR,,2027-01,48000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,250000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,250000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,250000000
+L1.12.PLAFON,f=rekening koran,*,6000000000
+L1.12.KAS_MIN,,*,1500000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,8000000
+L1.13.PPH25,,2027-01,150000000
+L1.15.PDPT_BUNGA,,2027-01,1500000
+L1.13.KOREKSI,,2027-02,8000000
+L1.13.PPH25,,2027-02,150000000
+L1.15.PDPT_BUNGA,,2027-02,1500000
+L1.13.KOREKSI,,2027-03,8000000
+L1.13.PPH25,,2027-03,150000000
+L1.15.PDPT_BUNGA,,2027-03,1500000
+L1.15.LAIN_LAIN,,2027-02,4000000
+L1.13.DIVIDEN,,2027-03,800000000
+L1.11.CAPEX,a=corrugator baru,2027-01,900000000
+L1.11.CAPEX,a=corrugator baru,2027-02,600000000
+L1.8.KIRIM_UNIT,c=pabrik karton dan konverter,*,180000
+L1.8.KOMISI_PCT,c=pabrik karton dan konverter,*,0.005
+L1.14.CKPN_PCT,c=pabrik karton dan konverter,*,0.01
+L1.14.DSO,c=pabrik karton dan konverter,*,45
+L1.13.PORSI_KENA_PPN,c=pabrik karton dan konverter,*,1
+L1.8.KIRIM_UNIT,c=pabrik pengguna kemasan,*,300000
+L1.14.CKPN_PCT,c=pabrik pengguna kemasan,*,0.015
+L1.14.DSO,c=pabrik pengguna kemasan,*,60
+L1.13.PORSI_KENA_PPN,c=pabrik pengguna kemasan,*,1
+L2.E3.VOL_JUAL,p=kertas kemasan|c=pabrik karton dan konverter,2027-01,820
+L2.E3.VOL_JUAL,p=kertas kemasan|c=pabrik karton dan konverter,2027-02,700
+L2.E3.VOL_JUAL,p=kertas kemasan|c=pabrik karton dan konverter,2027-03,1000
+L2.E3.VOL_JUAL,p=kertas kemasan|c=pabrik pengguna kemasan,2027-01,150
+L2.E3.VOL_JUAL,p=kertas kemasan|c=pabrik pengguna kemasan,2027-02,120
+L2.E3.VOL_JUAL,p=kertas kemasan|c=pabrik pengguna kemasan,2027-03,180
+L2.E3.VOL_JUAL,p=karton gelombang|c=pabrik pengguna kemasan,2027-01,260
+L2.E3.VOL_JUAL,p=karton gelombang|c=pabrik pengguna kemasan,2027-02,230
+L2.E3.VOL_JUAL,p=karton gelombang|c=pabrik pengguna kemasan,2027-03,390
+L3.PRD19.PORSI_GRADE_A,p=kertas kemasan,*,0.92
+L3.PRD19.DISKON_GRADE_B,p=kertas kemasan,*,0.1
+L3.PRD19.HARGA_DASAR,p=kertas kemasan|c=pabrik karton dan konverter,*,8400000
+L2.E3.DISKON_PCT,p=kertas kemasan|c=pabrik karton dan konverter,*,0.015
+L3.PRD19.HARGA_DASAR,p=kertas kemasan|c=pabrik pengguna kemasan,*,8700000
+L2.E3.DISKON_PCT,p=kertas kemasan|c=pabrik pengguna kemasan,*,0.01
+L2.E3.KLAIM_PCT,p=kertas kemasan|c=pabrik pengguna kemasan,*,0.004
+L2.E3.RETUR_PCT,p=kertas kemasan|c=pabrik pengguna kemasan,*,0.002
+L3.PRD19.PORSI_GRADE_A,p=karton gelombang,*,0.97
+L3.PRD19.DISKON_GRADE_B,p=karton gelombang,*,0.15
+L3.PRD19.HARGA_DASAR,p=karton gelombang|c=pabrik pengguna kemasan,*,13200000
+L2.E3.DISKON_PCT,p=karton gelombang|c=pabrik pengguna kemasan,*,0.01
+L2.E3.KLAIM_PCT,p=karton gelombang|c=pabrik pengguna kemasan,*,0.004
+L2.E3.RETUR_PCT,p=karton gelombang|c=pabrik pengguna kemasan,*,0.002
+L3.PRD19.HARGA_IKUTAN_L3,b=afal kertas dan trim,2027-01,2300000
+L3.PRD19.HARGA_IKUTAN_L3,b=afal kertas dan trim,2027-02,2300000
+L3.PRD19.HARGA_IKUTAN_L3,b=afal kertas dan trim,2027-03,2450000
+L3.PRD19.BIAYA_OLAH_IKUTAN,b=afal kertas dan trim,*,0.1
+L2.E3.DIO_IKUTAN,b=afal kertas dan trim,*,10
+L2.E3.LINI,s=pulping dan pembersihan stock,*,1
+L2.E3.SHIFT,s=pulping dan pembersihan stock,*,3
+L2.E3.JAM_SHIFT,s=pulping dan pembersihan stock,*,8
+L2.E3.BASIS_UPAH,s=pulping dan pembersihan stock,*,BULANAN
+L3.PRD19.HENTI_PULP,,*,0.06
+L3.PRD19.JAM_PULP,p=kertas kemasan,*,0.2
+L2.E3.KAP_JAM,s=pulping dan pembersihan stock,*,5
+L2.E3.ORANG_PER_LINI,s=pulping dan pembersihan stock,*,4
+L2.E3.LINI,s=mesin kertas,*,1
+L2.E3.SHIFT,s=mesin kertas,*,3
+L2.E3.JAM_SHIFT,s=mesin kertas,*,8
+L2.E3.BASIS_UPAH,s=mesin kertas,*,BULANAN
+L3.PRD19.HENTI_MESIN,,*,0.12
+L2.E3.KAP_JAM,s=mesin kertas,*,2.43
+L2.E3.ORANG_PER_LINI,s=mesin kertas,*,6
+L2.E3.LINI,s=rewinding dan potong,*,1
+L2.E3.SHIFT,s=rewinding dan potong,*,2
+L2.E3.JAM_SHIFT,s=rewinding dan potong,*,8
+L2.E3.BASIS_UPAH,s=rewinding dan potong,*,JAM
+L3.PRD19.HENTI_REWIND,,*,0.05
+L3.PRD19.JAM_REWIND,p=kertas kemasan,*,0.14
+L2.E3.KAP_JAM,s=rewinding dan potong,*,7.142857142857
+L2.E3.ORANG_PER_LINI,s=rewinding dan potong,*,4
+L2.E3.LINI,s=converting karton gelombang,*,1
+L2.E3.SHIFT,s=converting karton gelombang,*,2
+L2.E3.JAM_SHIFT,s=converting karton gelombang,*,8
+L2.E3.BASIS_UPAH,s=converting karton gelombang,*,JAM
+L3.PRD19.HENTI_CONV,,*,0.12
+L3.PRD19.JAM_CONV,p=karton gelombang,*,0.95
+L2.E3.KAP_JAM,s=converting karton gelombang,*,1.052631578947
+L2.E3.ORANG_PER_LINI,s=converting karton gelombang,*,10
+L3.PRD19.JAM_ORANG_TAHAP,p=kertas kemasan|s=pulping dan pembersihan stock,*,0.3
+L3.PRD19.JAM_ORANG_TAHAP,p=kertas kemasan|s=mesin kertas,*,0.5
+L3.PRD19.JAM_ORANG_TAHAP,p=kertas kemasan|s=rewinding dan potong,*,0.35
+L3.PRD19.JAM_ORANG_TAHAP,p=karton gelombang|s=converting karton gelombang,*,3.2
+L2.E3.TIDAK_LEWAT,p=karton gelombang|s=pulping dan pembersihan stock,*,YA
+L2.E3.TIDAK_LEWAT,p=karton gelombang|s=mesin kertas,*,YA
+L2.E3.TIDAK_LEWAT,p=karton gelombang|s=rewinding dan potong,*,YA
+L2.E3.TIDAK_LEWAT,p=kertas kemasan|s=converting karton gelombang,*,YA
+L2.E3.HC_HARIAN,,*,15
+L2.E3.SHIFT_CADANGAN,s=converting karton gelombang,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=converting karton gelombang,*,38000000
+L3.PRD19.KAP_NORMAL_L3,,*,0.85
+L3.PRD19.KECEPATAN,p=kertas kemasan,*,180
+L3.PRD19.LEBAR,p=kertas kemasan,*,1.8
+L3.PRD19.GSM,p=kertas kemasan,*,125
+L3.PRD19.FAKTOR_KAP,p=kertas kemasan,*,0.00006
+L3.PRD19.KADAR_AIR,p=kertas kemasan,*,0.1
+L3.PRD19.SAMPAH_PCT,p=kertas kemasan,*,0.08
+L3.PRD19.REND_MESIN,p=kertas kemasan,*,0.96
+L3.PRD19.REND_REWIND,p=kertas kemasan,*,0.97
+L3.PRD19.REND_CONV,p=karton gelombang,*,0.92
+L3.PRD19.BROKE_PCT,p=kertas kemasan,*,0.03
+L3.PRD19.TRIM_REWIND,p=kertas kemasan,*,0.02
+L3.PRD19.TRIM_CONV,p=karton gelombang,*,0.05
+L3.PRD19.RESEP_OCC,p=kertas kemasan,*,1
+L3.PRD19.PULP_TON,p=kertas kemasan,*,0.05
+L3.PRD19.KIMIA_TON,p=kertas kemasan,*,0.03
+L3.PRD19.UAP_TON,p=kertas kemasan,*,2.2
+L3.PRD19.M2_PCS,p=karton gelombang,*,1.25
+L3.PRD19.GSM_LAPIS,p=karton gelombang,*,560
+L3.PRD19.TAKE_UP,p=karton gelombang,*,1.2
+L3.PRD19.PCS_PER_UNIT,p=karton gelombang,*,1190
+L3.PRD19.LEM_TON,p=kertas kemasan,*,0.004
+L3.PRD19.LEM_TON,p=karton gelombang,*,0.04
+L3.PRD19.LISTRIK_PULP,p=kertas kemasan,*,60
+L3.PRD19.LISTRIK_MESIN,p=kertas kemasan,*,350
+L3.PRD19.LISTRIK_REWIND,p=kertas kemasan,*,20
+L3.PRD19.LISTRIK_CONV,p=karton gelombang,*,90
+L3.PRD19.HARI_STOK_JADI,p=kertas kemasan,*,14
+L3.PRD19.HARI_STOK_JADI,p=karton gelombang,*,7
+L3.PRD19.SUSUT_OPNAME,p=kertas kemasan,*,0.002
+L3.PRD19.SUSUT_OPNAME,p=karton gelombang,*,0.003
+L3.PRD19.RASIO_UAP,,*,5.5
+L3.PRD19.SUSUT_UAP,,*,0.08
+L3.PRD19.KG_PER_UNIT,,*,1000
+L2.E3.HARI_WIP,p=kertas kemasan,*,1
+L2.E3.LUAS_PRODUK,p=kertas kemasan,*,4000
+L2.E3.HARI_WIP,p=karton gelombang,*,2
+L2.E3.LUAS_PRODUK,p=karton gelombang,*,1500
+L3.PRD19.HARGA_OCC,,2027-01,3000000
+L3.PRD19.HARGA_OCC,,2027-02,3100000
+L3.PRD19.HARGA_OCC,,2027-03,2900000
+L3.PRD19.HARI_STOK_BAHAN,m=kertas bekas OCC,2027-01,20
+L3.PRD19.HARI_STOK_BAHAN,m=kertas bekas OCC,2027-02,20
+L3.PRD19.HARI_STOK_BAHAN,m=kertas bekas OCC,2027-03,28
+L3.PRD19.POTONGAN_LOT,m=kertas bekas OCC,*,0.02
+L3.PRD19.HARGA_PULP,,*,9000000
+L3.PRD19.HARI_STOK_BAHAN,m=pulp beli,*,30
+L3.PRD19.HARGA_KIMIA,,*,8000000
+L3.PRD19.HARI_STOK_BAHAN,m=pati dan bahan kimia,*,30
+L3.PRD19.HARGA_BBM,,*,1300000
+L3.PRD19.HARI_STOK_BAHAN,m=bahan bakar boiler,*,20
+L3.PRD19.HARGA_ROLL,,*,7800000
+L3.PRD19.HARI_STOK_BAHAN,m=kertas roll untuk converting,*,20
+L3.PRD19.HARGA_LEM,,*,12000000
+L3.PRD19.HARI_STOK_BAHAN,m=lem tinta dan kemasan,*,30
+L3.PRD19.HARGA_LISTRIK,,*,1450
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,60000000
+L2.E3.POOL_AIR_DASAR,,*,25000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,90000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,10000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,8000000
+L2.E3.POOL_MUTU_DASAR,,*,12000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,18000000
+L2.E3.POOL_LISTRIK_TARIF,,*,25000
+L2.E3.POOL_AIR_TARIF,,*,15000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,60000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

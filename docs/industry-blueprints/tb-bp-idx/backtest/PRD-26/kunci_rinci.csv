@@ -1,0 +1,637 @@
+id,indeks,periode,nilai
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-01,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=penerbit dan agen,2027-01,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=instansi dan lembaga,2027-01,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=daring,2027-01,1330.000000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=pelanggan merek dan korporasi,2027-01,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=penerbit dan agen,2027-01,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=instansi dan lembaga,2027-01,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=daring,2027-01,187.500000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-01,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=penerbit dan agen,2027-01,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=instansi dan lembaga,2027-01,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=daring,2027-01,14320.000000
+L3.PRD26.PLATE_PCS,p=kemasan karton lipat,2027-01,0.000530
+L3.PRD26.PLATE_PCS,p=label dan stiker,2027-01,0.000105
+L3.PRD26.PLATE_PCS,p=cetak komersial dan buku,2027-01,0.003400
+L3.PRD26.JAM_MESIN_CETAK,p=kemasan karton lipat,2027-01,0.000178
+L3.PRD26.JAM_MESIN_CETAK,p=label dan stiker,2027-01,0.000029
+L3.PRD26.JAM_MESIN_CETAK,p=cetak komersial dan buku,2027-01,0.001250
+L3.PRD26.HENTI_TOTAL,s=pra-cetak dan plate,2027-01,0.040000
+L3.PRD26.HENTI_TOTAL,s=potong plano,2027-01,0.076667
+L3.PRD26.HENTI_TOTAL,s=cetak,2027-01,0.082000
+L3.PRD26.HENTI_TOTAL,s=finishing,2027-01,0.110000
+L3.PRD26.HENTI_TOTAL,s=uji dan kemas,2027-01,0.030000
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=pra-cetak dan plate,2027-01,927470.661670
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=potong plano,2027-01,927470.661670
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=cetak,2027-01,922833.308361
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=finishing,2027-01,867463.309860
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=uji dan kemas,2027-01,850114.043662
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=pra-cetak dan plate,2027-01,2230836.338146
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=potong plano,2027-01,2230836.338146
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=cetak,2027-01,2219682.156455
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=finishing,2027-01,2064304.405503
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=uji dan kemas,2027-01,2023018.317393
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=pra-cetak dan plate,2027-01,41427.372573
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=potong plano,2027-01,41427.372573
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=cetak,2027-01,41220.235710
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=finishing,2027-01,39365.325103
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=uji dan kemas,2027-01,38774.845226
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=pra-cetak dan plate,2027-01,927470.661670
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=potong plano,2027-01,922833.308361
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=cetak,2027-01,867463.309860
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=finishing,2027-01,850114.043662
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=uji dan kemas,2027-01,841612.903226
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=pra-cetak dan plate,2027-01,2230836.338146
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=potong plano,2027-01,2219682.156455
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=cetak,2027-01,2064304.405503
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=finishing,2027-01,2023018.317393
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=uji dan kemas,2027-01,2012903.225806
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=pra-cetak dan plate,2027-01,41427.372573
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=potong plano,2027-01,41220.235710
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=cetak,2027-01,39365.325103
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=finishing,2027-01,38774.845226
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=uji dan kemas,2027-01,38387.096774
+L2.E2.INPUT_UNIT,p=kemasan karton lipat,2027-01,927470.661670
+L2.E2.INPUT_UNIT,p=label dan stiker,2027-01,2230836.338146
+L2.E2.INPUT_UNIT,p=cetak komersial dan buku,2027-01,41427.372573
+L2.E2.VOL_PROD,p=kemasan karton lipat,2027-01,841612.903226
+L2.E2.VOL_PROD,p=label dan stiker,2027-01,2012903.225806
+L2.E2.VOL_PROD,p=cetak komersial dan buku,2027-01,38387.096774
+L2.E2.STOK_JADI_UNIT,p=kemasan karton lipat,2027-01,171612.903226
+L2.E2.STOK_JADI_UNIT,p=label dan stiker,2027-01,612903.225806
+L2.E2.STOK_JADI_UNIT,p=cetak komersial dan buku,2027-01,18387.096774
+L2.E2.JAM_TERSEDIA,s=pra-cetak dan plate,2027-01,360.000000
+L2.E2.JAM_TERSEDIA,s=potong plano,2027-01,346.250000
+L2.E2.JAM_TERSEDIA,s=cetak,2027-01,344.250000
+L2.E2.JAM_TERSEDIA,s=finishing,2027-01,667.500000
+L2.E2.JAM_TERSEDIA,s=uji dan kemas,2027-01,363.750000
+L2.E2.JAM_MESIN,s=pra-cetak dan plate,2027-01,173.330067
+L2.E2.JAM_MESIN,s=potong plano,2027-01,194.375145
+L2.E2.JAM_MESIN,s=cetak,2027-01,279.004040
+L2.E2.JAM_MESIN,s=finishing,2027-01,307.354800
+L2.E2.JAM_MESIN,s=uji dan kemas,2027-01,0.000000
+L2.E2.JAM_MESIN_P,p=kemasan karton lipat,2027-01,537.885580
+L2.E2.JAM_MESIN_P,p=label dan stiker,2027-01,215.644066
+L2.E2.JAM_MESIN_P,p=cetak komersial dan buku,2027-01,200.534406
+L2.E2.JAM_ORANG_P,p=kemasan karton lipat,2027-01,1825.462614
+L2.E2.JAM_ORANG_P,p=label dan stiker,2027-01,734.363772
+L2.E2.JAM_ORANG_P,p=cetak komersial dan buku,2027-01,701.684983
+L2.E2.UTIL_PENENTU,,2027-01,0.810469
+L2.E2.FAKTOR_SERAP,,2027-01,0.953493
+L2.E2.SHIFT_AKTIF,s=pra-cetak dan plate,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=potong plano,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=cetak,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=finishing,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan kemas,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=pra-cetak dan plate,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=potong plano,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=cetak,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=finishing,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan kemas,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=kemasan karton lipat,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=label dan stiker,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=cetak komersial dan buku,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-01,1077300000.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=penerbit dan agen,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=instansi dan lembaga,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=daring,2027-01,119700000.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=pelanggan merek dan korporasi,2027-01,288750000.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=penerbit dan agen,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=instansi dan lembaga,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=daring,2027-01,123750000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=penerbit dan agen,2027-01,386640000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=instansi dan lembaga,2027-01,193320000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=daring,2027-01,64440000.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-01,1034369595.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=penerbit dan agen,2027-01,0.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=instansi dan lembaga,2027-01,0.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=daring,2027-01,112577850.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=pelanggan merek dan korporasi,2027-01,278100900.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=penerbit dan agen,2027-01,0.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=instansi dan lembaga,2027-01,0.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=daring,2027-01,116386875.000000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-01,0.000000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=penerbit dan agen,2027-01,318784680.000000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=instansi dan lembaga,2027-01,188506332.000000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=daring,2027-01,59993640.000000
+L2.E2.PDPT_GRADE2,p=kemasan karton lipat,2027-01,3090879.303978
+L2.E2.PDPT_GRADE2,p=label dan stiker,2027-01,348692.979743
+L2.E2.PDPT_GRADE2,p=cetak komersial dan buku,2027-01,1094499.287504
+L2.E2.PAKAI,p=kemasan karton lipat|m=kertas dan karton,2027-01,153001.743487
+L2.E2.PAKAI,p=kemasan karton lipat|m=plate,2027-01,454.975935
+L2.E2.PAKAI,p=kemasan karton lipat|m=tinta,2027-01,223.371802
+L2.E2.PAKAI,p=kemasan karton lipat|m=film dan varnish,2027-01,44240.628803
+L2.E2.PAKAI,p=kemasan karton lipat|m=lem dan bahan finishing,2027-01,346.744516
+L2.E2.PAKAI,p=kemasan karton lipat|m=jasa subkon,2027-01,0.000000
+L2.E2.PAKAI,p=kemasan karton lipat|m=karton kemas,2027-01,2125.072581
+L2.E2.PAKAI,p=label dan stiker|m=kertas dan karton,2027-01,56328.617538
+L2.E2.PAKAI,p=label dan stiker|m=plate,2027-01,215.581935
+L2.E2.PAKAI,p=label dan stiker|m=tinta,2027-01,63.787006
+L2.E2.PAKAI,p=label dan stiker|m=film dan varnish,2027-01,10527.952468
+L2.E2.PAKAI,p=label dan stiker|m=lem dan bahan finishing,2027-01,0.000000
+L2.E2.PAKAI,p=label dan stiker|m=jasa subkon,2027-01,0.000000
+L2.E2.PAKAI,p=label dan stiker|m=karton kemas,2027-01,508.258065
+L2.E2.PAKAI,p=cetak komersial dan buku|m=kertas dan karton,2027-01,81172.793819
+L2.E2.PAKAI,p=cetak komersial dan buku|m=plate,2027-01,133.126452
+L2.E2.PAKAI,p=cetak komersial dan buku|m=tinta,2027-01,121.638855
+L2.E2.PAKAI,p=cetak komersial dan buku|m=film dan varnish,2027-01,3212.210528
+L2.E2.PAKAI,p=cetak komersial dan buku|m=lem dan bahan finishing,2027-01,474.464516
+L2.E2.PAKAI,p=cetak komersial dan buku|m=jasa subkon,2027-01,9596.774194
+L2.E2.PAKAI,p=cetak komersial dan buku|m=karton kemas,2027-01,969.274194
+L2.E2.PAKAI_M,m=kertas dan karton,2027-01,290503.154844
+L2.E2.PAKAI_M,m=plate,2027-01,803.684323
+L2.E2.PAKAI_M,m=tinta,2027-01,408.797663
+L2.E2.PAKAI_M,m=film dan varnish,2027-01,57980.791799
+L2.E2.PAKAI_M,m=lem dan bahan finishing,2027-01,821.209032
+L2.E2.PAKAI_M,m=jasa subkon,2027-01,9596.774194
+L2.E2.PAKAI_M,m=karton kemas,2027-01,3602.604839
+L2.E2.BELI_RP,m=kertas dan karton,2027-01,757918374.214060
+L2.E2.BELI_RP,m=plate,2027-01,106098025.972945
+L2.E2.BELI_RP,m=tinta,2027-01,40597624.254571
+L2.E2.BELI_RP,m=film dan varnish,2027-01,66597150.501243
+L2.E2.BELI_RP,m=lem dan bahan finishing,2027-01,34239496.982310
+L2.E2.BELI_RP,m=jasa subkon,2027-01,43185483.870968
+L2.E2.BELI_RP,m=karton kemas,2027-01,23941523.245875
+L2.E2.HARGA_RATA,m=kertas dan karton,2027-01,2800.000000
+L2.E2.HARGA_RATA,m=plate,2027-01,140000.000000
+L2.E2.HARGA_RATA,m=tinta,2027-01,115000.000000
+L2.E2.HARGA_RATA,m=film dan varnish,2027-01,1400.000000
+L2.E2.HARGA_RATA,m=lem dan bahan finishing,2027-01,45000.000000
+L2.E2.HARGA_RATA,m=jasa subkon,2027-01,4500.000000
+L2.E2.HARGA_RATA,m=karton kemas,2027-01,7500.000000
+L2.E2.SALDO_BAHAN,m=kertas dan karton,2027-01,588509540.650488
+L2.E2.SALDO_BAHAN,m=plate,2027-01,119582220.811655
+L2.E2.SALDO_BAHAN,m=tinta,2027-01,51085893.011044
+L2.E2.SALDO_BAHAN,m=film dan varnish,2027-01,83424041.982204
+L2.E2.SALDO_BAHAN,m=lem dan bahan finishing,2027-01,42285090.530697
+L2.E2.SALDO_BAHAN,m=jasa subkon,2027-01,0.000000
+L2.E2.SALDO_BAHAN,m=karton kemas,2027-01,19421986.955552
+L2.E2.UPAH_VARIABEL,,2027-01,33366934.621468
+L2.E2.UPAH_VAR_PRODUK,p=kemasan karton lipat,2027-01,14904916.662167
+L2.E2.UPAH_VAR_PRODUK,p=label dan stiker,2027-01,12705222.539618
+L2.E2.UPAH_VAR_PRODUK,p=cetak komersial dan buku,2027-01,5756795.419682
+L2.E2.UPAH_PRODUK,p=kemasan karton lipat,2027-01,106525617.139908
+L2.E2.UPAH_PRODUK,p=label dan stiker,2027-01,49563234.660854
+L2.E2.UPAH_PRODUK,p=cetak komersial dan buku,2027-01,40974646.020705
+L2.E2.ENERGI,p=kemasan karton lipat,2027-01,29475850.524084
+L2.E2.ENERGI,p=label dan stiker,2027-01,12118204.720668
+L2.E2.ENERGI,p=cetak komersial dan buku,2027-01,9488205.925166
+L2.E2.POOL_LISTRIK_GERAK,,2027-01,19157606.157279
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-01,48098446.933333
+L2.E2.POOL_NILAI,g=staf pabrik,2027-01,57171453.333333
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-01,37500000.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-01,30120000.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-01,8032000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-01,25100000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-01,6024000.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-01,5020000.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-01,7028000.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-01,5020000.000000
+L2.E2.IDLE,,2027-01,9375963.529408
+L2.E2.OVH_GERAK,p=kemasan karton lipat,2027-01,21871503.442264
+L2.E2.OVH_GERAK,p=label dan stiker,2027-01,8768518.991937
+L2.E2.OVH_GERAK,p=cetak komersial dan buku,2027-01,8154130.034290
+L2.E2.OVH_PRODUK,p=kemasan karton lipat,2027-01,142844501.090479
+L2.E2.OVH_PRODUK,p=label dan stiker,2027-01,61342667.050689
+L2.E2.OVH_PRODUK,p=cetak komersial dan buku,2027-01,54344921.064582
+L2.E2.BIAYA_PROD,p=kemasan karton lipat,2027-01,890113666.653009
+L2.E2.BIAYA_PROD,p=label dan stiker,2027-01,336812281.151004
+L2.E2.BIAYA_PROD,p=cetak komersial dan buku,2027-01,441020805.493453
+L2.E2.SALDO_WIP,p=kemasan karton lipat,2027-01,57426688.171162
+L2.E2.SALDO_WIP,p=label dan stiker,2027-01,21729824.590387
+L2.E2.SALDO_WIP,p=cetak komersial dan buku,2027-01,56905910.386252
+L2.E2.HPP_UNIT,p=kemasan karton lipat,2027-01,1052.326801
+L2.E2.HPP_UNIT,p=label dan stiker,2027-01,156.095827
+L2.E2.HPP_UNIT,p=cetak komersial dan buku,2027-01,11147.614121
+L2.E2.HPP,p=kemasan karton lipat,2027-01,947094121.000709
+L2.E2.HPP,p=label dan stiker,2027-01,343410820.383418
+L2.E2.HPP,p=cetak komersial dan buku,2027-01,501642635.457784
+L2.E2.SALDO_JADI,p=kemasan karton lipat,2027-01,180592857.481139
+L2.E2.SALDO_JADI,p=label dan stiker,2027-01,95671636.177199
+L2.E2.SALDO_JADI,p=cetak komersial dan buku,2027-01,204972259.649417
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-02,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=penerbit dan agen,2027-02,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=instansi dan lembaga,2027-02,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=daring,2027-02,1330.000000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=pelanggan merek dan korporasi,2027-02,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=penerbit dan agen,2027-02,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=instansi dan lembaga,2027-02,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=daring,2027-02,187.500000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-02,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=penerbit dan agen,2027-02,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=instansi dan lembaga,2027-02,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=daring,2027-02,14320.000000
+L3.PRD26.PLATE_PCS,p=kemasan karton lipat,2027-02,0.000530
+L3.PRD26.PLATE_PCS,p=label dan stiker,2027-02,0.000105
+L3.PRD26.PLATE_PCS,p=cetak komersial dan buku,2027-02,0.003400
+L3.PRD26.JAM_MESIN_CETAK,p=kemasan karton lipat,2027-02,0.000178
+L3.PRD26.JAM_MESIN_CETAK,p=label dan stiker,2027-02,0.000029
+L3.PRD26.JAM_MESIN_CETAK,p=cetak komersial dan buku,2027-02,0.001250
+L3.PRD26.HENTI_TOTAL,s=pra-cetak dan plate,2027-02,0.040000
+L3.PRD26.HENTI_TOTAL,s=potong plano,2027-02,0.078986
+L3.PRD26.HENTI_TOTAL,s=cetak,2027-02,0.084783
+L3.PRD26.HENTI_TOTAL,s=finishing,2027-02,0.115217
+L3.PRD26.HENTI_TOTAL,s=uji dan kemas,2027-02,0.030000
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=pra-cetak dan plate,2027-02,956976.244237
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=potong plano,2027-02,956976.244237
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=cetak,2027-02,952191.363016
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=finishing,2027-02,895059.881235
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=uji dan kemas,2027-02,877158.683610
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=pra-cetak dan plate,2027-02,2495135.286175
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=potong plano,2027-02,2495135.286175
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=cetak,2027-02,2482659.609744
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=finishing,2027-02,2308873.437062
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=uji dan kemas,2027-02,2262695.968321
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=pra-cetak dan plate,2027-02,53542.268082
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=potong plano,2027-02,53542.268082
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=cetak,2027-02,53274.556741
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=finishing,2027-02,50877.201688
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=uji dan kemas,2027-02,50114.043662
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=pra-cetak dan plate,2027-02,956976.244237
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=potong plano,2027-02,952191.363016
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=cetak,2027-02,895059.881235
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=finishing,2027-02,877158.683610
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=uji dan kemas,2027-02,868387.096774
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=pra-cetak dan plate,2027-02,2495135.286175
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=potong plano,2027-02,2482659.609744
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=cetak,2027-02,2308873.437062
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=finishing,2027-02,2262695.968321
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=uji dan kemas,2027-02,2251382.488479
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=pra-cetak dan plate,2027-02,53542.268082
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=potong plano,2027-02,53274.556741
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=cetak,2027-02,50877.201688
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=finishing,2027-02,50114.043662
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=uji dan kemas,2027-02,49612.903226
+L2.E2.INPUT_UNIT,p=kemasan karton lipat,2027-02,956976.244237
+L2.E2.INPUT_UNIT,p=label dan stiker,2027-02,2495135.286175
+L2.E2.INPUT_UNIT,p=cetak komersial dan buku,2027-02,53542.268082
+L2.E2.VOL_PROD,p=kemasan karton lipat,2027-02,868387.096774
+L2.E2.VOL_PROD,p=label dan stiker,2027-02,2251382.488479
+L2.E2.VOL_PROD,p=cetak komersial dan buku,2027-02,49612.903226
+L2.E2.STOK_JADI_UNIT,p=kemasan karton lipat,2027-02,280000.000000
+L2.E2.STOK_JADI_UNIT,p=label dan stiker,2027-02,964285.714286
+L2.E2.STOK_JADI_UNIT,p=cetak komersial dan buku,2027-02,30000.000000
+L2.E2.JAM_TERSEDIA,s=pra-cetak dan plate,2027-02,331.200000
+L2.E2.JAM_TERSEDIA,s=potong plano,2027-02,317.750000
+L2.E2.JAM_TERSEDIA,s=cetak,2027-02,315.750000
+L2.E2.JAM_TERSEDIA,s=finishing,2027-02,610.500000
+L2.E2.JAM_TERSEDIA,s=uji dan kemas,2027-02,334.650000
+L2.E2.JAM_MESIN,s=pra-cetak dan plate,2027-02,190.246065
+L2.E2.JAM_MESIN,s=potong plano,2027-02,218.147363
+L2.E2.JAM_MESIN,s=cetak,2027-02,306.804792
+L2.E2.JAM_MESIN,s=finishing,2027-02,340.169726
+L2.E2.JAM_MESIN,s=uji dan kemas,2027-02,0.000000
+L2.E2.JAM_MESIN_P,p=kemasan karton lipat,2027-02,554.997310
+L2.E2.JAM_MESIN_P,p=label dan stiker,2027-02,241.192555
+L2.E2.JAM_MESIN_P,p=cetak komersial dan buku,2027-02,259.178082
+L2.E2.JAM_ORANG_P,p=kemasan karton lipat,2027-02,1883.535975
+L2.E2.JAM_ORANG_P,p=label dan stiker,2027-02,821.367721
+L2.E2.JAM_ORANG_P,p=cetak komersial dan buku,2027-02,906.883616
+L2.E2.UTIL_PENENTU,,2027-02,0.971670
+L2.E2.FAKTOR_SERAP,,2027-02,1.000000
+L2.E2.SHIFT_AKTIF,s=pra-cetak dan plate,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=potong plano,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=cetak,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=finishing,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan kemas,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=pra-cetak dan plate,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=potong plano,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=cetak,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=finishing,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan kemas,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=kemasan karton lipat,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=label dan stiker,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=cetak komersial dan buku,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-02,909720000.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=penerbit dan agen,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=instansi dan lembaga,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=daring,2027-02,101080000.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=pelanggan merek dan korporasi,2027-02,249375000.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=penerbit dan agen,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=instansi dan lembaga,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=daring,2027-02,106875000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=penerbit dan agen,2027-02,326496000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=instansi dan lembaga,2027-02,163248000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=daring,2027-02,54416000.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-02,873467658.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=penerbit dan agen,2027-02,0.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=instansi dan lembaga,2027-02,0.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=daring,2027-02,95065740.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=pelanggan merek dan korporasi,2027-02,240178050.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=penerbit dan agen,2027-02,0.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=instansi dan lembaga,2027-02,0.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=daring,2027-02,100515937.500000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-02,0.000000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=penerbit dan agen,2027-02,269195952.000000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=instansi dan lembaga,2027-02,159183124.800000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=daring,2027-02,50661296.000000
+L2.E2.PDPT_GRADE2,p=kemasan karton lipat,2027-02,3189209.308666
+L2.E2.PDPT_GRADE2,p=label dan stiker,2027-02,390004.476313
+L2.E2.PDPT_GRADE2,p=cetak komersial dan buku,2027-02,1414571.348051
+L2.E2.PAKAI,p=kemasan karton lipat|m=kertas dan karton,2027-02,157869.181091
+L2.E2.PAKAI,p=kemasan karton lipat|m=plate,2027-02,469.450065
+L2.E2.PAKAI,p=kemasan karton lipat|m=tinta,2027-02,230.477919
+L2.E2.PAKAI,p=kemasan karton lipat|m=film dan varnish,2027-02,45648.053943
+L2.E2.PAKAI,p=kemasan karton lipat|m=lem dan bahan finishing,2027-02,357.775484
+L2.E2.PAKAI,p=kemasan karton lipat|m=jasa subkon,2027-02,0.000000
+L2.E2.PAKAI,p=kemasan karton lipat|m=karton kemas,2027-02,2192.677419
+L2.E2.PAKAI,p=label dan stiker|m=kertas dan karton,2027-02,63002.165976
+L2.E2.PAKAI,p=label dan stiker|m=plate,2027-02,241.123065
+L2.E2.PAKAI,p=label dan stiker|m=tinta,2027-02,71.344189
+L2.E2.PAKAI,p=label dan stiker|m=film dan varnish,2027-02,11775.254529
+L2.E2.PAKAI,p=label dan stiker|m=lem dan bahan finishing,2027-02,0.000000
+L2.E2.PAKAI,p=label dan stiker|m=jasa subkon,2027-02,0.000000
+L2.E2.PAKAI,p=label dan stiker|m=karton kemas,2027-02,568.474078
+L2.E2.PAKAI,p=cetak komersial dan buku|m=kertas dan karton,2027-02,104910.720079
+L2.E2.PAKAI,p=cetak komersial dan buku|m=plate,2027-02,172.057548
+L2.E2.PAKAI,p=cetak komersial dan buku|m=tinta,2027-02,157.210553
+L2.E2.PAKAI,p=cetak komersial dan buku|m=film dan varnish,2027-02,4151.579658
+L2.E2.PAKAI,p=cetak komersial dan buku|m=lem dan bahan finishing,2027-02,613.215484
+L2.E2.PAKAI,p=cetak komersial dan buku|m=jasa subkon,2027-02,12403.225806
+L2.E2.PAKAI,p=cetak komersial dan buku|m=karton kemas,2027-02,1252.725806
+L2.E2.PAKAI_M,m=kertas dan karton,2027-02,325782.067146
+L2.E2.PAKAI_M,m=plate,2027-02,882.630677
+L2.E2.PAKAI_M,m=tinta,2027-02,459.032662
+L2.E2.PAKAI_M,m=film dan varnish,2027-02,61574.888130
+L2.E2.PAKAI_M,m=lem dan bahan finishing,2027-02,970.990968
+L2.E2.PAKAI_M,m=jasa subkon,2027-02,12403.225806
+L2.E2.PAKAI_M,m=karton kemas,2027-02,4013.877304
+L2.E2.BELI_RP,m=kertas dan karton,2027-02,1149968698.113562
+L2.E2.BELI_RP,m=plate,2027-02,162106885.317378
+L2.E2.BELI_RP,m=tinta,2027-02,68351923.057941
+L2.E2.BELI_RP,m=film dan varnish,2027-02,116070909.366200
+L2.E2.BELI_RP,m=lem dan bahan finishing,2027-02,54761129.745801
+L2.E2.BELI_RP,m=jasa subkon,2027-02,55814516.129032
+L2.E2.BELI_RP,m=karton kemas,2027-02,36173850.355178
+L2.E2.HARGA_RATA,m=kertas dan karton,2027-02,2897.454670
+L2.E2.HARGA_RATA,m=plate,2027-02,140000.000000
+L2.E2.HARGA_RATA,m=tinta,2027-02,115000.000000
+L2.E2.HARGA_RATA,m=film dan varnish,2027-02,1400.000000
+L2.E2.HARGA_RATA,m=lem dan bahan finishing,2027-02,45000.000000
+L2.E2.HARGA_RATA,m=jasa subkon,2027-02,4500.000000
+L2.E2.HARGA_RATA,m=karton kemas,2027-02,7500.000000
+L2.E2.SALDO_BAHAN,m=kertas dan karton,2027-02,794539467.030101
+L2.E2.SALDO_BAHAN,m=plate,2027-02,158120811.290323
+L2.E2.SALDO_BAHAN,m=tinta,2027-02,66649059.957573
+L2.E2.SALDO_BAHAN,m=film dan varnish,2027-02,113290107.966793
+L2.E2.SALDO_BAHAN,m=lem dan bahan finishing,2027-02,53351626.728111
+L2.E2.SALDO_BAHAN,m=jasa subkon,2027-02,0.000000
+L2.E2.SALDO_BAHAN,m=karton kemas,2027-02,25491757.529625
+L2.E2.UPAH_VARIABEL,,2027-02,37029858.634677
+L2.E2.UPAH_VAR_PRODUK,p=kemasan karton lipat,2027-02,15379086.107533
+L2.E2.UPAH_VAR_PRODUK,p=label dan stiker,2027-02,14210477.270445
+L2.E2.UPAH_VAR_PRODUK,p=cetak komersial dan buku,2027-02,7440295.256699
+L2.E2.UPAH_PRODUK,p=kemasan karton lipat,2027-02,100746340.339030
+L2.E2.UPAH_PRODUK,p=label dan stiker,2027-02,51437218.900979
+L2.E2.UPAH_PRODUK,p=cetak komersial dan buku,2027-02,48542862.594668
+L2.E2.ENERGI,p=kemasan karton lipat,2027-02,30535218.692709
+L2.E2.ENERGI,p=label dan stiker,2027-02,13608128.003543
+L2.E2.ENERGI,p=cetak komersial dan buku,2027-02,12311959.794754
+L2.E2.POOL_LISTRIK_GERAK,,2027-02,21276555.520109
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-02,48098446.933333
+L2.E2.POOL_NILAI,g=staf pabrik,2027-02,57171453.333333
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-02,53123743.898435
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-02,30240480.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-02,8064128.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-02,25200400.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-02,6048096.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-02,5040080.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-02,7056112.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-02,5040080.000000
+L2.E2.IDLE,,2027-02,0.000000
+L2.E2.OVH_GERAK,p=kemasan karton lipat,2027-02,22657569.802852
+L2.E2.OVH_GERAK,p=label dan stiker,2027-02,9846601.175194
+L2.E2.OVH_GERAK,p=cetak komersial dan buku,2027-02,10580853.950175
+L2.E2.OVH_PRODUK,p=kemasan karton lipat,2027-02,148822103.371879
+L2.E2.OVH_PRODUK,p=label dan stiker,2027-02,68960541.618662
+L2.E2.OVH_PRODUK,p=cetak komersial dan buku,2027-02,70385400.102782
+L2.E2.BIAYA_PROD,p=kemasan karton lipat,2027-02,926202681.051525
+L2.E2.BIAYA_PROD,p=label dan stiker,2027-02,379262531.246078
+L2.E2.BIAYA_PROD,p=cetak komersial dan buku,2027-02,575998416.645610
+L2.E2.SALDO_WIP,p=kemasan karton lipat,2027-02,66157334.360823
+L2.E2.SALDO_WIP,p=label dan stiker,2027-02,27090180.803291
+L2.E2.SALDO_WIP,p=cetak komersial dan buku,2027-02,82285488.092230
+L2.E2.HPP_UNIT,p=kemasan karton lipat,2027-02,1055.831627
+L2.E2.HPP_UNIT,p=label dan stiker,2027-02,163.940981
+L2.E2.HPP_UNIT,p=cetak komersial dan buku,2027-02,11111.633803
+L2.E2.HPP,p=kemasan karton lipat,2027-02,802432036.712194
+L2.E2.HPP,p=label dan stiker,2027-02,311487864.792916
+L2.E2.HPP,p=cetak komersial dan buku,2027-02,422242084.505645
+L2.E2.SALDO_JADI,p=kemasan karton lipat,2027-02,295632855.630808
+L2.E2.SALDO_JADI,p=label dan stiker,2027-02,158085946.417457
+L2.E2.SALDO_JADI,p=cetak komersial dan buku,2027-02,333349014.083404
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-03,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=penerbit dan agen,2027-03,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=instansi dan lembaga,2027-03,1330.000000
+L3.PRD26.HARGA_JOB,p=kemasan karton lipat|c=daring,2027-03,1330.000000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=pelanggan merek dan korporasi,2027-03,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=penerbit dan agen,2027-03,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=instansi dan lembaga,2027-03,187.500000
+L3.PRD26.HARGA_JOB,p=label dan stiker|c=daring,2027-03,187.500000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-03,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=penerbit dan agen,2027-03,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=instansi dan lembaga,2027-03,14320.000000
+L3.PRD26.HARGA_JOB,p=cetak komersial dan buku|c=daring,2027-03,14320.000000
+L3.PRD26.PLATE_PCS,p=kemasan karton lipat,2027-03,0.000530
+L3.PRD26.PLATE_PCS,p=label dan stiker,2027-03,0.000105
+L3.PRD26.PLATE_PCS,p=cetak komersial dan buku,2027-03,0.003400
+L3.PRD26.JAM_MESIN_CETAK,p=kemasan karton lipat,2027-03,0.000178
+L3.PRD26.JAM_MESIN_CETAK,p=label dan stiker,2027-03,0.000029
+L3.PRD26.JAM_MESIN_CETAK,p=cetak komersial dan buku,2027-03,0.001250
+L3.PRD26.HENTI_TOTAL,s=pra-cetak dan plate,2027-03,0.040000
+L3.PRD26.HENTI_TOTAL,s=potong plano,2027-03,0.075641
+L3.PRD26.HENTI_TOTAL,s=cetak,2027-03,0.080769
+L3.PRD26.HENTI_TOTAL,s=finishing,2027-03,0.107692
+L3.PRD26.HENTI_TOTAL,s=uji dan kemas,2027-03,0.030000
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=pra-cetak dan plate,2027-03,1204396.551068
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=potong plano,2027-03,1204396.551068
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=cetak,2027-03,1198374.568313
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=finishing,2027-03,1126472.094214
+L2.E2.INPUT_STASIUN,p=kemasan karton lipat|s=uji dan kemas,2027-03,1103942.652330
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=pra-cetak dan plate,2027-03,2888902.414543
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=potong plano,2027-03,2888902.414543
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=cetak,2027-03,2874457.902470
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=finishing,2027-03,2673245.849297
+L2.E2.INPUT_STASIUN,p=label dan stiker|s=uji dan kemas,2027-03,2619780.932311
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=pra-cetak dan plate,2027-03,57302.063239
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=potong plano,2027-03,57302.063239
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=cetak,2027-03,57015.552923
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=finishing,2027-03,54449.853042
+L2.E2.INPUT_STASIUN,p=cetak komersial dan buku|s=uji dan kemas,2027-03,53633.105246
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=pra-cetak dan plate,2027-03,1204396.551068
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=potong plano,2027-03,1198374.568313
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=cetak,2027-03,1126472.094214
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=finishing,2027-03,1103942.652330
+L2.E2.OUTPUT_STASIUN,p=kemasan karton lipat|s=uji dan kemas,2027-03,1092903.225806
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=pra-cetak dan plate,2027-03,2888902.414543
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=potong plano,2027-03,2874457.902470
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=cetak,2027-03,2673245.849297
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=finishing,2027-03,2619780.932311
+L2.E2.OUTPUT_STASIUN,p=label dan stiker|s=uji dan kemas,2027-03,2606682.027650
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=pra-cetak dan plate,2027-03,57302.063239
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=potong plano,2027-03,57015.552923
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=cetak,2027-03,54449.853042
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=finishing,2027-03,53633.105246
+L2.E2.OUTPUT_STASIUN,p=cetak komersial dan buku|s=uji dan kemas,2027-03,53096.774194
+L2.E2.INPUT_UNIT,p=kemasan karton lipat,2027-03,1204396.551068
+L2.E2.INPUT_UNIT,p=label dan stiker,2027-03,2888902.414543
+L2.E2.INPUT_UNIT,p=cetak komersial dan buku,2027-03,57302.063239
+L2.E2.VOL_PROD,p=kemasan karton lipat,2027-03,1092903.225806
+L2.E2.VOL_PROD,p=label dan stiker,2027-03,2606682.027650
+L2.E2.VOL_PROD,p=cetak komersial dan buku,2027-03,53096.774194
+L2.E2.STOK_JADI_UNIT,p=kemasan karton lipat,2027-03,252903.225806
+L2.E2.STOK_JADI_UNIT,p=label dan stiker,2027-03,870967.741935
+L2.E2.STOK_JADI_UNIT,p=cetak komersial dan buku,2027-03,27096.774194
+L2.E2.JAM_TERSEDIA,s=pra-cetak dan plate,2027-03,374.400000
+L2.E2.JAM_TERSEDIA,s=potong plano,2027-03,360.500000
+L2.E2.JAM_TERSEDIA,s=cetak,2027-03,358.500000
+L2.E2.JAM_TERSEDIA,s=finishing,2027-03,696.000000
+L2.E2.JAM_TERSEDIA,s=uji dan kemas,2027-03,378.300000
+L2.E2.JAM_MESIN,s=pra-cetak dan plate,2027-03,227.298388
+L2.E2.JAM_MESIN,s=potong plano,2027-03,256.940035
+L2.E2.JAM_MESIN,s=cetak,2027-03,366.441177
+L2.E2.JAM_MESIN,s=finishing,2027-03,404.442786
+L2.E2.JAM_MESIN,s=uji dan kemas,2027-03,0.000000
+L2.E2.JAM_MESIN_P,p=kemasan karton lipat,2027-03,698.488442
+L2.E2.JAM_MESIN_P,p=label dan stiker,2027-03,279.256103
+L2.E2.JAM_MESIN_P,p=cetak komersial dan buku,2027-03,277.377843
+L2.E2.JAM_ORANG_P,p=kemasan karton lipat,2027-03,2370.512586
+L2.E2.JAM_ORANG_P,p=label dan stiker,2027-03,950.990997
+L2.E2.JAM_ORANG_P,p=cetak komersial dan buku,2027-03,970.565951
+L2.E2.UTIL_PENENTU,,2027-03,1.022151
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=pra-cetak dan plate,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=potong plano,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=cetak,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=finishing,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan kemas,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=pra-cetak dan plate,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=potong plano,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=cetak,2027-03,37100000.000000
+L2.E2.BIAYA_SHIFT,s=finishing,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan kemas,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=kemasan karton lipat,2027-03,21569481.071099
+L2.E2.SHIFT_PRODUK,p=label dan stiker,2027-03,8314909.905701
+L2.E2.SHIFT_PRODUK,p=cetak komersial dan buku,2027-03,7215609.023200
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-03,1340640000.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=penerbit dan agen,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=instansi dan lembaga,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=kemasan karton lipat|c=daring,2027-03,148960000.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=pelanggan merek dan korporasi,2027-03,354375000.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=penerbit dan agen,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=instansi dan lembaga,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=label dan stiker|c=daring,2027-03,151875000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=penerbit dan agen,2027-03,481152000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=instansi dan lembaga,2027-03,240576000.000000
+L2.E2.PDPT_KOTOR,p=cetak komersial dan buku|c=daring,2027-03,80192000.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-03,1287215496.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=penerbit dan agen,2027-03,0.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=instansi dan lembaga,2027-03,0.000000
+L2.E2.PDPT_NETO,p=kemasan karton lipat|c=daring,2027-03,140096880.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=pelanggan merek dan korporasi,2027-03,341305650.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=penerbit dan agen,2027-03,0.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=instansi dan lembaga,2027-03,0.000000
+L2.E2.PDPT_NETO,p=label dan stiker|c=daring,2027-03,142838437.500000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=pelanggan merek dan korporasi,2027-03,0.000000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=penerbit dan agen,2027-03,396709824.000000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=instansi dan lembaga,2027-03,234585657.600000
+L2.E2.PDPT_NETO,p=cetak komersial dan buku|c=daring,2027-03,74658752.000000
+L2.E2.PDPT_GRADE2,p=kemasan karton lipat,2027-03,4013759.709421
+L2.E2.PDPT_GRADE2,p=label dan stiker,2027-03,451552.619029
+L2.E2.PDPT_GRADE2,p=cetak komersial dan buku,2027-03,1513904.056497
+L2.E2.PAKAI,p=kemasan karton lipat|m=kertas dan karton,2027-03,198685.284375
+L2.E2.PAKAI,p=kemasan karton lipat|m=plate,2027-03,590.823484
+L2.E2.PAKAI,p=kemasan karton lipat|m=tinta,2027-03,290.066564
+L2.E2.PAKAI,p=kemasan karton lipat|m=film dan varnish,2027-03,57450.076805
+L2.E2.PAKAI,p=kemasan karton lipat|m=lem dan bahan finishing,2027-03,450.276129
+L2.E2.PAKAI,p=kemasan karton lipat|m=jasa subkon,2027-03,0.000000
+L2.E2.PAKAI,p=kemasan karton lipat|m=karton kemas,2027-03,2759.580645
+L2.E2.PAKAI,p=label dan stiker|m=kertas dan karton,2027-03,72944.785967
+L2.E2.PAKAI,p=label dan stiker|m=plate,2027-03,279.175645
+L2.E2.PAKAI,p=label dan stiker|m=tinta,2027-03,82.603297
+L2.E2.PAKAI,p=label dan stiker|m=film dan varnish,2027-03,13633.553831
+L2.E2.PAKAI,p=label dan stiker|m=lem dan bahan finishing,2027-03,0.000000
+L2.E2.PAKAI,p=label dan stiker|m=jasa subkon,2027-03,0.000000
+L2.E2.PAKAI,p=label dan stiker|m=karton kemas,2027-03,658.187212
+L2.E2.PAKAI,p=cetak komersial dan buku|m=kertas dan karton,2027-03,112277.662711
+L2.E2.PAKAI,p=cetak komersial dan buku|m=plate,2027-03,184.139613
+L2.E2.PAKAI,p=cetak komersial dan buku|m=tinta,2027-03,168.250046
+L2.E2.PAKAI,p=cetak komersial dan buku|m=film dan varnish,2027-03,4443.108008
+L2.E2.PAKAI,p=cetak komersial dan buku|m=lem dan bahan finishing,2027-03,656.276129
+L2.E2.PAKAI,p=cetak komersial dan buku|m=jasa subkon,2027-03,13274.193548
+L2.E2.PAKAI,p=cetak komersial dan buku|m=karton kemas,2027-03,1340.693548
+L2.E2.PAKAI_M,m=kertas dan karton,2027-03,383907.733053
+L2.E2.PAKAI_M,m=plate,2027-03,1054.138742
+L2.E2.PAKAI_M,m=tinta,2027-03,540.919907
+L2.E2.PAKAI_M,m=film dan varnish,2027-03,75526.738645
+L2.E2.PAKAI_M,m=lem dan bahan finishing,2027-03,1106.552258
+L2.E2.PAKAI_M,m=jasa subkon,2027-03,13274.193548
+L2.E2.PAKAI_M,m=karton kemas,2027-03,4758.461406
+L2.E2.BELI_RP,m=kertas dan karton,2027-03,1036373963.237019
+L2.E2.BELI_RP,m=plate,2027-03,132277409.875130
+L2.E2.BELI_RP,m=tinta,2027-03,55755880.265583
+L2.E2.BELI_RP,m=film dan varnish,2027-03,94773875.266844
+L2.E2.BELI_RP,m=lem dan bahan finishing,2027-03,44631790.961796
+L2.E2.BELI_RP,m=jasa subkon,2027-03,59733870.967742
+L2.E2.BELI_RP,m=karton kemas,2027-03,33221516.264414
+L2.E2.HARGA_RATA,m=kertas dan karton,2027-03,2898.894885
+L2.E2.HARGA_RATA,m=plate,2027-03,140000.000000
+L2.E2.HARGA_RATA,m=tinta,2027-03,115000.000000
+L2.E2.HARGA_RATA,m=film dan varnish,2027-03,1400.000000
+L2.E2.HARGA_RATA,m=lem dan bahan finishing,2027-03,45000.000000
+L2.E2.HARGA_RATA,m=jasa subkon,2027-03,4500.000000
+L2.E2.HARGA_RATA,m=karton kemas,2027-03,7500.000000
+L2.E2.SALDO_BAHAN,m=kertas dan karton,2027-03,718005266.771420
+L2.E2.SALDO_BAHAN,m=plate,2027-03,142818797.294485
+L2.E2.SALDO_BAHAN,m=tinta,2027-03,60199150.929421
+L2.E2.SALDO_BAHAN,m=film dan varnish,2027-03,102326549.131297
+L2.E2.SALDO_BAHAN,m=lem dan bahan finishing,2027-03,48188566.077003
+L2.E2.SALDO_BAHAN,m=jasa subkon,2027-03,0.000000
+L2.E2.SALDO_BAHAN,m=karton kemas,2027-03,23024813.252564
+L2.E2.UPAH_VARIABEL,,2027-03,43771103.376624
+L2.E2.UPAH_VAR_PRODUK,p=kemasan karton lipat,2027-03,19355253.986747
+L2.E2.UPAH_VAR_PRODUK,p=label dan stiker,2027-03,16453088.666518
+L2.E2.UPAH_VAR_PRODUK,p=cetak komersial dan buku,2027-03,7962760.723359
+L2.E2.UPAH_PRODUK,p=kemasan karton lipat,2027-03,131334445.411434
+L2.E2.UPAH_PRODUK,p=label dan stiker,2027-03,61038137.393478
+L2.E2.UPAH_PRODUK,p=cetak komersial dan buku,2027-03,52195083.771711
+L2.E2.ENERGI,p=kemasan karton lipat,2027-03,38583630.837527
+L2.E2.ENERGI,p=label dan stiker,2027-03,15818703.010183
+L2.E2.ENERGI,p=cetak komersial dan buku,2027-03,13229224.814990
+L2.E2.POOL_LISTRIK_GERAK,,2027-03,25404883.639262
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-03,48098446.933333
+L2.E2.POOL_NILAI,g=staf pabrik,2027-03,57171453.333333
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-03,53123743.898435
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-03,30361441.920000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-03,8096384.512000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-03,25301201.600000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-03,6072288.384000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-03,5060240.320000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-03,7084336.448000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-03,5060240.320000
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.OVH_GERAK,p=kemasan karton lipat,2027-03,28629606.938347
+L2.E2.OVH_GERAK,p=label dan stiker,2027-03,11446134.222838
+L2.E2.OVH_GERAK,p=cetak komersial dan buku,2027-03,11369148.208320
+L2.E2.OVH_PRODUK,p=kemasan karton lipat,2027-03,162223262.382066
+L2.E2.OVH_PRODUK,p=label dan stiker,2027-03,69158760.342003
+L2.E2.OVH_PRODUK,p=cetak komersial dan buku,2027-03,65492644.314539
+L2.E2.BIAYA_PROD,p=kemasan karton lipat,2027-03,1145571423.948419
+L2.E2.BIAYA_PROD,p=label dan stiker,2027-03,430082216.544257
+L2.E2.BIAYA_PROD,p=cetak komersial dan buku,2027-03,607068245.670118
+L2.E2.SALDO_WIP,p=kemasan karton lipat,2027-03,73907833.803124
+L2.E2.SALDO_WIP,p=label dan stiker,2027-03,27747239.777049
+L2.E2.SALDO_WIP,p=cetak komersial dan buku,2027-03,78331386.538080
+L2.E2.HPP_UNIT,p=kemasan karton lipat,2027-03,1044.104022
+L2.E2.HPP_UNIT,p=label dan stiker,2027-03,164.524338
+L2.E2.HPP_UNIT,p=cetak komersial dan buku,2027-03,11364.717469
+L2.E2.HPP,p=kemasan karton lipat,2027-03,1169396504.848545
+L2.E2.HPP,p=label dan stiker,2027-03,444215712.771382
+L2.E2.HPP,p=cetak komersial dan buku,2027-03,636424178.272561
+L2.E2.SALDO_JADI,p=kemasan karton lipat,2027-03,264057275.288381
+L2.E2.SALDO_JADI,p=label dan stiker,2027-03,143295391.216575
+L2.E2.SALDO_JADI,p=cetak komersial dan buku,2027-03,307947183.035110

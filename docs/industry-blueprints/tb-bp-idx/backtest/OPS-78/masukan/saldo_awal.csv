@@ -1,0 +1,126 @@
+id,indeks,nilai
+L1.15.KAS,,32000000000
+L1.14.PIUTANG,c=ritel gas,19000000000
+L1.14.CKPN_SALDO,c=ritel gas,285000000
+L1.14.PIUTANG,c=ritel air,11000000000
+L1.14.CKPN_SALDO,c=ritel air,330000000
+L1.14.PIUTANG,c=pengguna transmisi pihak ketiga,4400000000
+L1.14.CKPN_SALDO,c=pengguna transmisi pihak ketiga,22000000
+L1.14.PIUTANG,c=penyewa terminal pihak ketiga,5800000000
+L1.14.CKPN_SALDO,c=penyewa terminal pihak ketiga,29000000
+L2.E3.STOK_UNIT,m=gas dari pemasok,0
+L2.E3.SALDO_BAHAN,m=gas dari pemasok,0
+L2.E3.STOK_UNIT,m=air baku,0
+L2.E3.SALDO_BAHAN,m=air baku,0
+L2.E3.STOK_UNIT,m=bahan kimia olah,70000
+L2.E3.SALDO_BAHAN,m=bahan kimia olah,665000000
+L2.E3.STOK_UNIT,m=material pipa dan meter,900
+L2.E3.SALDO_BAHAN,m=material pipa dan meter,378000000
+L2.E3.STOK_JADI_UNIT,p=gas bumi olahan,0
+L2.E3.SALDO_JADI,p=gas bumi olahan,0
+L2.E3.SALDO_WIP,p=gas bumi olahan,85000000
+L2.E3.STOK_JADI_UNIT,p=air bersih olahan,0
+L2.E3.SALDO_JADI,p=air bersih olahan,0
+L2.E3.SALDO_WIP,p=air bersih olahan,95000000
+L2.E3.STOK_JADI_UNIT,p=jasa transmisi gas per volume,0
+L2.E3.SALDO_JADI,p=jasa transmisi gas per volume,0
+L2.E3.SALDO_WIP,p=jasa transmisi gas per volume,0
+L2.E3.STOK_JADI_UNIT,p=jasa transmisi gas kapasitas dipesan,0
+L2.E3.SALDO_JADI,p=jasa transmisi gas kapasitas dipesan,0
+L2.E3.SALDO_WIP,p=jasa transmisi gas kapasitas dipesan,0
+L2.E3.STOK_JADI_UNIT,p=jasa sewa tangki,0
+L2.E3.SALDO_JADI,p=jasa sewa tangki,0
+L2.E3.SALDO_WIP,p=jasa sewa tangki,0
+L2.E3.STOK_JADI_UNIT,p=jasa lewat terminal,0
+L2.E3.SALDO_JADI,p=jasa lewat terminal,0
+L2.E3.SALDO_WIP,p=jasa lewat terminal,0
+L2.E3.STOK_IKUTAN_UNIT,b=produk ikutan olah tidak dipakai,0
+L2.E3.SALDO_IKUTAN,b=produk ikutan olah tidak dipakai,0
+L2.E3.SALDO_ASET_LAIN,,36000000000
+L2.E3.SALDO_PROVISI_LAIN,,6000000000
+L2.E3.SALDO_UTANG_ROYALTI,,380000000
+L2.E10.PEL_AKHIR,o=rumah tangga gas|c=ritel gas,45000
+L2.E10.ARPU_BP,o=rumah tangga gas|c=ritel gas,15000
+L2.E10.PEL_AKHIR,o=komersial dan industri gas|c=ritel gas,600
+L2.E10.ARPU_BP,o=komersial dan industri gas|c=ritel gas,250000
+L2.E10.PEL_AKHIR,o=rumah tangga air|c=ritel air,120000
+L2.E10.ARPU_BP,o=rumah tangga air|c=ritel air,10000
+L2.E10.PEL_AKHIR,o=niaga dan industri air|c=ritel air,6000
+L2.E10.ARPU_BP,o=niaga dan industri air|c=ritel air,40000
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=ritel gas,150000000
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=ritel gas,90000000
+L2.E10.SALDO_AKTIVASI,o=rumah tangga gas|c=ritel gas,2700000000
+L2.E10.SALDO_AKTIVASI,o=komersial dan industri gas|c=ritel gas,300000000
+L2.E10.SALDO_AKTIVASI,o=rumah tangga air|c=ritel air,4300000000
+L2.E10.SALDO_AKTIVASI,o=niaga dan industri air|c=ritel air,480000000
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=ritel air,380000000
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=ritel gas,1900000000
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=ritel gas,7500000000
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=ritel air,3300000000
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=ritel air,1500000000
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=ritel gas,260000000
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=ritel gas,700000000
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=ritel air,410000000
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=ritel air,60000000
+L2.E10.SALDO_PUNGUTAN,,60000000
+L2.E10.STOK_UNIT,v=meter pelanggan,2200
+L2.E10.SALDO_PERANGKAT,v=meter pelanggan,1496000000
+L2.E10.STOK_UNIT,v=pipa sambung pelanggan,1300
+L2.E10.SALDO_PERANGKAT,v=pipa sambung pelanggan,494000000
+L2.E10.ASET_PERANGKAT,v=meter pelanggan,95000000000
+L2.E10.ASET_PERANGKAT,v=pipa sambung pelanggan,140000000000
+L2.E10.ASET_PL_SIAP,,4800000000
+L2.E10.ASET_PL_DEV,,0
+L2.E10.SALDO_GARANSI,,45000000
+L2.E10.PROVISI_RUGI,,0
+L1.11.HARGA,a=instalasi pengolahan gas dan air,260000000000
+L1.11.AKUM,a=instalasi pengolahan gas dan air,95000000000
+L1.11.ADP,a=instalasi pengolahan gas dan air,0
+L1.11.HARGA,a=pipa transmisi dan jaringan distribusi,430000000000
+L1.11.AKUM,a=pipa transmisi dan jaringan distribusi,125000000000
+L1.11.ADP,a=pipa transmisi dan jaringan distribusi,0
+L1.11.HARGA,a=perluasan jaringan pipa,0
+L1.11.AKUM,a=perluasan jaringan pipa,0
+L1.11.ADP,a=perluasan jaringan pipa,0
+L1.11.HARGA,a=kendaraan operasional,3600000000
+L1.11.AKUM,a=kendaraan operasional,2200000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,2400000000
+L1.11.AKUM,a=peralatan kantor,1200000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,180000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=tangki terminal sewaan,0
+L1.12.LIAB_SEWA,l=tangki terminal sewaan,0
+L1.12.PREPAID_SALDO,,400000000
+L1.12.AKRUAL,,2600000000
+L1.12.PROVISI,,350000000
+L1.14.UTANG_BAHAN,,13000000000
+L1.14.UTANG_LAIN,,3600000000
+L1.9.UTANG_GAJI,k=LANGSUNG,238451613
+L1.9.UTANG_BPJS,k=LANGSUNG,78689032
+L1.9.UTANG_THR,k=LANGSUNG,1386000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,54193548
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,17883871
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,315000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,74838710
+L1.9.UTANG_BPJS,k=STAF_PABRIK,24696774
+L1.9.UTANG_THR,k=STAF_PABRIK,435000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,63870968
+L1.9.UTANG_BPJS,k=JUAL,21077419
+L1.9.UTANG_THR,k=JUAL,371250000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,144516129
+L1.9.UTANG_BPJS,k=UMUM,47690323
+L1.9.UTANG_THR,k=UMUM,840000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,9000000000
+L1.13.SALDO_PPN,,900000000
+L1.13.UTANG_PPH,,3000000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,1250000000
+L1.13.MODAL,,300000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,309458841613

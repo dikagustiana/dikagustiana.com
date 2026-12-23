@@ -1,0 +1,417 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.12.HARI_AKRUAL,,*,6
+L1.12.TUJUAN_SEWA,l=lahan situs sewa,*,PABRIK
+L1.12.DISKONTO,l=lahan situs sewa,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.1.KURS,,*,16200
+L1.9.HC_DASAR,k=LANGSUNG,*,180
+L1.9.GAJI_POKOK,k=LANGSUNG,*,9500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1500000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,60
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,7500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1000000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,40
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,16000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,3000000
+L1.9.HC_DASAR,k=JUAL,*,70
+L1.9.GAJI_POKOK,k=JUAL,*,12000000
+L1.9.TUNJANGAN,k=JUAL,*,3000000
+L1.9.HC_DASAR,k=UMUM,*,60
+L1.9.GAJI_POKOK,k=UMUM,*,16000000
+L1.9.TUNJANGAN,k=UMUM,*,4000000
+L1.9.TARIF_JAM_HARIAN,,*,32000
+L1.9.IMBALAN_KERJA,,2027-01,70000000
+L1.9.IMBALAN_KERJA,,2027-02,70000000
+L1.9.IMBALAN_KERJA,,2027-03,70000000
+L1.9.BAYAR_PESANGON,,2027-02,90000000
+L1.9.UKUR_ULANG,,2027-03,30000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,70000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,180000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,10000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,90000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,20000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,45000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,50000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,20000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,12000000
+L1.18.BIAYA_BERSAMA,,2027-01,400000000
+L1.18.BIAYA_BERSAMA,,2027-02,400000000
+L1.18.BIAYA_BERSAMA,,2027-03,400000000
+L1.12.PROVISI_BEBAN,,2027-02,60000000
+L1.12.PROVISI_PAKAI,,2027-03,20000000
+L1.15.LAIN_LAIN,,2027-03,35000000
+L1.15.PDPT_BUNGA,,2027-01,25000000
+L1.15.PDPT_BUNGA,,2027-02,25000000
+L1.15.PDPT_BUNGA,,2027-03,25000000
+L1.8.PROMOSI_DASAR,,2027-01,1500000000
+L1.8.PROMOSI_DASAR,,2027-02,1200000000
+L1.8.PROMOSI_DASAR,,2027-03,1700000000
+L1.14.CKPN_PCT,c=penjualan prabayar lewat distributor,*,0.005
+L1.14.DSO,c=penjualan prabayar lewat distributor,*,7
+L1.13.PORSI_KENA_PPN,c=penjualan prabayar lewat distributor,*,1
+L1.14.CKPN_PCT,c=langganan pascabayar,*,0.03
+L1.14.DSO,c=langganan pascabayar,*,30
+L1.13.PORSI_KENA_PPN,c=langganan pascabayar,*,1
+L1.14.CKPN_PCT,c=layanan fixed broadband,*,0.02
+L1.14.DSO,c=layanan fixed broadband,*,25
+L1.13.PORSI_KENA_PPN,c=layanan fixed broadband,*,1
+L1.14.CKPN_PCT,c=interkoneksi dan roaming,*,0.01
+L1.14.DSO,c=interkoneksi dan roaming,*,60
+L1.13.PORSI_KENA_PPN,c=interkoneksi dan roaming,*,1
+L1.14.CKPN_PCT,c=grosir dan korporasi kapasitas,*,0.01
+L1.14.DSO,c=grosir dan korporasi kapasitas,*,45
+L1.13.PORSI_KENA_PPN,c=grosir dan korporasi kapasitas,*,1
+L1.14.CKPN_PCT,c=penyewa menara dan serat,*,0.005
+L1.14.DSO,c=penyewa menara dan serat,*,45
+L1.13.PORSI_KENA_PPN,c=penyewa menara dan serat,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=serat optik dan transmisi,*,PABRIK
+L1.11.UMUR,a=serat optik dan transmisi,*,180
+L1.11.NILAI_SISA,a=serat optik dan transmisi,*,3000000000
+L1.11.TGL,a=serat optik dan transmisi,*,2020-01
+L1.11.HARGA_AWAL,a=serat optik dan transmisi,*,60000000000
+L1.11.AKUM_AWAL,a=serat optik dan transmisi,*,12000000000
+L1.11.TUJUAN,a=perangkat jaringan inti dan radio,*,PABRIK
+L1.11.UMUR,a=perangkat jaringan inti dan radio,*,96
+L1.11.NILAI_SISA,a=perangkat jaringan inti dan radio,*,4000000000
+L1.11.TGL,a=perangkat jaringan inti dan radio,*,2023-01
+L1.11.HARGA_AWAL,a=perangkat jaringan inti dan radio,*,120000000000
+L1.11.AKUM_AWAL,a=perangkat jaringan inti dan radio,*,45000000000
+L1.11.TUJUAN,a=perangkat radio baru,*,PABRIK
+L1.11.UMUR,a=perangkat radio baru,*,96
+L1.11.NILAI_SISA,a=perangkat radio baru,*,300000000
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,200000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,1800000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,900000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,1200000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,600000000
+L1.11.CAPEX,a=perangkat radio baru,2027-01,3000000000
+L1.11.CAPEX,a=perangkat radio baru,2027-02,2000000000
+L1.11.BULAN_SIAP,a=perangkat radio baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,950000000
+L1.12.PREPAID_BAYAR,,2027-01,960000000
+L1.12.MULAI_SEWA,l=lahan situs sewa,*,2027-02
+L1.12.MASA_SEWA,l=lahan situs sewa,*,60
+L1.12.BAYAR_SEWA,l=lahan situs sewa,2027-02,120000000
+L1.12.BAYAR_SEWA,l=lahan situs sewa,2027-03,120000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.ANGSURAN,f=kredit investasi,2027-01,1200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,1200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,1200000000
+L1.12.PLAFON,f=rekening koran,*,25000000000
+L1.12.KAS_MIN,,*,8000000000
+L1.13.PPH25,,2027-01,1800000000
+L1.13.KOREKSI,,2027-01,60000000
+L1.13.PPH25,,2027-02,1800000000
+L1.13.KOREKSI,,2027-02,60000000
+L1.13.PPH25,,2027-03,1800000000
+L1.13.KOREKSI,,2027-03,60000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,650000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,670000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,690000000
+L1.13.BAYAR_PPH29,,2027-03,1500000000
+L1.13.DIVIDEN,,2027-03,8000000000
+L3.OPS76.KAPASITAS_TERPASANG,,*,400
+L3.OPS76.KAPASITAS_DIPESAN,,2027-01,330
+L3.OPS76.KAPASITAS_DIPESAN,,2027-02,250
+L3.OPS76.KAPASITAS_DIPESAN,,2027-03,345
+L3.OPS76.TARIF_KAPASITAS,,*,9000000
+L3.OPS76.SITUS_MENARA,,2027-01,600
+L3.OPS76.SITUS_MENARA,,2027-02,600
+L3.OPS76.SITUS_MENARA,,2027-03,610
+L3.OPS76.SLOT_PER_SITUS,,*,3
+L3.OPS76.PENYEWA_PER_SITUS,,2027-01,1.75
+L3.OPS76.PENYEWA_PER_SITUS,,2027-02,1.75
+L3.OPS76.PENYEWA_PER_SITUS,,2027-03,1.76
+L3.OPS76.TARIF_SEWA_MENARA,,*,11000000
+L3.OPS76.HARI_TUTUP_E5,t=jalur sewa dan hak guna,2027-01,0
+L3.OPS76.HARI_TUTUP_E5,t=jalur sewa dan hak guna,2027-02,1
+L3.OPS76.HARI_TUTUP_E5,t=jalur sewa dan hak guna,2027-03,0
+L3.OPS76.UNIT_TUTUP_E5,t=slot menara dan serat,2027-03,30
+L3.OPS76.LUAS_UNIT_E5,t=jalur sewa dan hak guna,*,2
+L3.OPS76.LUAS_UNIT_E5,t=slot menara dan serat,*,15
+L3.OPS76.MIN_TAGIH_E5,t=jalur sewa dan hak guna|c=grosir dan korporasi kapasitas,*,280
+L3.OPS76.DISKON_PCT_E5,t=slot menara dan serat|c=penyewa menara dan serat,*,0.04
+L3.OPS76.KLAIM_PCT_E5,t=slot menara dan serat|c=penyewa menara dan serat,*,0.003
+L3.OPS76.TARIF_SELISIH_E5,t=slot menara dan serat|c=penyewa menara dan serat,*,350000
+L3.OPS76.TERIMA_MUKA_E5,c=grosir dan korporasi kapasitas,2027-01,1800000000
+L3.OPS76.TERIMA_MUKA_E5,c=grosir dan korporasi kapasitas,2027-02,0
+L3.OPS76.TERIMA_MUKA_E5,c=grosir dan korporasi kapasitas,2027-03,900000000
+L3.OPS76.MASA_MUKA_E5,c=grosir dan korporasi kapasitas,*,36
+L3.OPS76.DEPOSIT_TERIMA_E5,c=penyewa menara dan serat,2027-01,300000000
+L3.OPS76.DEPOSIT_KEMBALI_E5,c=penyewa menara dan serat,2027-03,100000000
+L3.OPS76.DEPOSIT_POTONG_E5,c=penyewa menara dan serat,2027-02,20000000
+L3.OPS76.PUNGUT_PCT_E5,c=penyewa menara dan serat,*,0.01
+L3.OPS76.HARI_BELUM_TAGIH_E5,c=grosir dan korporasi kapasitas,*,5
+L3.OPS76.HARI_BELUM_TAGIH_E5,c=penyewa menara dan serat,*,10
+L3.OPS76.INSENTIF_BAYAR_E5,c=penyewa menara dan serat,2027-02,240000000
+L3.OPS76.MASA_INSENTIF_E5,c=penyewa menara dan serat,*,24
+L3.OPS76.CAPEX_PROPERTI_E5,,2027-02,1500000000
+L3.OPS76.CAPEX_PROPERTI_E5,,2027-03,2000000000
+L3.OPS76.BEBAN_JUAL_LAIN_E5,c=grosir dan korporasi kapasitas,2027-01,40000000
+L3.OPS76.BEBAN_JUAL_LAIN_E5,c=grosir dan korporasi kapasitas,2027-02,35000000
+L3.OPS76.BEBAN_JUAL_LAIN_E5,c=grosir dan korporasi kapasitas,2027-03,45000000
+L3.OPS76.BEBAN_JUAL_LAIN_E5,c=penyewa menara dan serat,*,30000000
+L3.OPS76.JAM_ORANG_UNIT_E5,t=jalur sewa dan hak guna,*,1.5
+L3.OPS76.JAM_ORANG_UNIT_E5,t=slot menara dan serat,*,0.8
+L3.OPS76.BASIS_UPAH_E5,t=jalur sewa dan hak guna,*,BULANAN
+L3.OPS76.BASIS_UPAH_E5,t=slot menara dan serat,*,BORONG
+L3.OPS76.TARIF_BORONG_E5,t=slot menara dan serat,*,150000
+L3.OPS76.JAM_ORANG_HARI_E5,,*,8
+L3.OPS76.HC_HARIAN_E5,,*,10
+L3.OPS76.RESEP_UNIT_E5,t=jalur sewa dan hak guna|m=suku cadang situs,*,0.05
+L3.OPS76.RESEP_UNIT_E5,t=slot menara dan serat|m=suku cadang situs,*,0.1
+L3.OPS76.HARGA_LOKAL_E5,m=suku cadang situs,*,1200000
+L3.OPS76.HARGA_USD_E5,m=suku cadang situs,2027-01,40
+L3.OPS76.HARGA_USD_E5,m=suku cadang situs,2027-02,40
+L3.OPS76.HARGA_USD_E5,m=suku cadang situs,2027-03,42
+L3.OPS76.DIO_BAHAN_E5,m=suku cadang situs,*,60
+L3.OPS76.ENERGI_UNIT_E5,t=jalur sewa dan hak guna|j=listrik situs menara,*,120
+L3.OPS76.ENERGI_UNIT_E5,t=slot menara dan serat|j=listrik situs menara,*,450
+L3.OPS76.ENERGI_UNIT_E5,t=slot menara dan serat|j=bahan bakar genset,*,15
+L3.OPS76.HARGA_ENERGI_E5,j=listrik situs menara,*,1450
+L3.OPS76.HARGA_ENERGI_E5,j=bahan bakar genset,*,6800
+L3.OPS76.POOL_LISTRIK_DASAR_E5,,*,150000000
+L3.OPS76.POOL_AIR_DASAR_E5,,*,10000000
+L3.OPS76.POOL_PEML_ALAT_DASAR_E5,,*,250000000
+L3.OPS76.POOL_PEML_BANG_DASAR_E5,,*,180000000
+L3.OPS76.POOL_KEBERSIHAN_DASAR_E5,,*,120000000
+L3.OPS76.POOL_MUTU_DASAR_E5,,*,60000000
+L3.OPS76.POOL_ASURANSI_DASAR_E5,,*,80000000
+L3.OPS76.POOL_VAR_PCT_E5,g=upah tidak langsung situs,*,0.1
+L3.OPS76.POOL_VAR_PCT_E5,g=listrik situs,*,0.3
+L3.OPS76.POOL_VAR_PCT_E5,g=air situs,*,0.4
+L3.OPS76.POOL_VAR_PCT_E5,g=pemeliharaan alat situs,*,0.3
+L3.OPS76.OKUPANSI_NORMAL_E5,,*,0.61
+L3.OPS76.JAM_ALAT_UNIT_E5,t=jalur sewa dan hak guna,*,0.5
+L3.OPS76.JAM_ALAT_UNIT_E5,t=slot menara dan serat,*,0.3
+L3.OPS76.PORSI_BERSAMA_E5,,*,0.35
+L3.OPS76.MODE_KONSESI_E5,o=hak penggunaan frekuensi,*,ASET_TAKBERWUJUD
+L3.OPS76.KEWAJIBAN_KONSESI_E5,o=hak penggunaan frekuensi,2027-01,2400000000
+L3.OPS76.BAYAR_KONSESI_E5,o=hak penggunaan frekuensi,2027-03,2400000000
+L3.OPS76.TARIF_AKRESI_LIAB_E5,o=hak penggunaan frekuensi,*,0.08
+L3.OPS76.SISA_MASA_HAK,,2027-01,120
+L3.OPS76.SISA_MASA_HAK,,2027-02,119
+L3.OPS76.SISA_MASA_HAK,,2027-03,118
+L3.OPS76.PCT_BAGI_E5,o=pungutan regulator pendapatan grosir,*,0.0175
+L2.E5.PORSI_INTERNAL,c=grosir dan korporasi kapasitas,*,0.3
+L2.E5.POOL_LISTRIK_TARIF,,*,60000
+L2.E5.POOL_AIR_TARIF,,*,2000
+L2.E5.POOL_PEML_ALAT_TARIF,,*,90000
+L3.OPS76.PEL_BARU_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,14000
+L3.OPS76.PEL_BARU_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,12000
+L3.OPS76.PEL_BARU_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,15000
+L3.OPS76.PEL_BARU_E10,o=paket seluler pascabayar|c=langganan pascabayar,2027-01,900
+L3.OPS76.PEL_BARU_E10,o=paket seluler pascabayar|c=langganan pascabayar,2027-02,800
+L3.OPS76.PEL_BARU_E10,o=paket seluler pascabayar|c=langganan pascabayar,2027-03,1000
+L3.OPS76.PEL_BARU_E10,o=paket fixed broadband|c=layanan fixed broadband,2027-01,1200
+L3.OPS76.PEL_BARU_E10,o=paket fixed broadband|c=layanan fixed broadband,2027-02,1000
+L3.OPS76.PEL_BARU_E10,o=paket fixed broadband|c=layanan fixed broadband,2027-03,1400
+L3.OPS76.CHURN_PCT_E10,o=paket seluler prabayar,*,0.06
+L3.OPS76.CHURN_PCT_E10,o=paket seluler pascabayar,*,0.015
+L3.OPS76.CHURN_PCT_E10,o=paket fixed broadband,2027-01,0.018
+L3.OPS76.CHURN_PCT_E10,o=paket fixed broadband,2027-02,0.02
+L3.OPS76.CHURN_PCT_E10,o=paket fixed broadband,2027-03,0.018
+L3.OPS76.PORSI_AKTIF_BARU_E10,o=paket seluler prabayar,*,0.5
+L3.OPS76.PORSI_AKTIF_BARU_E10,o=paket seluler pascabayar,*,0.5
+L3.OPS76.PORSI_AKTIF_BARU_E10,o=paket fixed broadband,*,0.5
+L3.OPS76.ARPU_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-01,38000
+L3.OPS76.ARPU_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-02,38000
+L3.OPS76.ARPU_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,2027-03,39000
+L3.OPS76.ARPU_E10,o=paket seluler pascabayar|c=langganan pascabayar,*,145000
+L3.OPS76.ARPU_E10,o=paket fixed broadband|c=layanan fixed broadband,*,330000
+L3.OPS76.ARPU_E10,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,*,15000000
+L3.OPS76.VOL_PEL_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,*,12
+L3.OPS76.VOL_PEL_E10,o=paket seluler pascabayar|c=langganan pascabayar,*,25
+L3.OPS76.VOL_PEL_E10,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-01,400000
+L3.OPS76.VOL_PEL_E10,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-02,370000
+L3.OPS76.VOL_PEL_E10,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,2027-03,410000
+L3.OPS76.BATAS_ATAS_E10,o=paket seluler prabayar|t=jenjang dasar,*,10
+L3.OPS76.BATAS_BAWAH_E10,o=paket seluler prabayar|t=jenjang tambahan,*,10
+L3.OPS76.TARIF_JENJANG_E10,o=paket seluler prabayar|t=jenjang tambahan,*,4000
+L3.OPS76.BATAS_ATAS_E10,o=paket seluler pascabayar|t=jenjang dasar,*,20
+L3.OPS76.BATAS_BAWAH_E10,o=paket seluler pascabayar|t=jenjang tambahan,*,20
+L3.OPS76.TARIF_JENJANG_E10,o=paket seluler pascabayar|t=jenjang tambahan,*,3000
+L3.OPS76.BATAS_ATAS_E10,o=mitra interkoneksi dan roaming|t=jenjang dasar,*,300000
+L3.OPS76.TARIF_JENJANG_E10,o=mitra interkoneksi dan roaming|t=jenjang dasar,*,110
+L3.OPS76.BATAS_BAWAH_E10,o=mitra interkoneksi dan roaming|t=jenjang tambahan,*,300000
+L3.OPS76.TARIF_JENJANG_E10,o=mitra interkoneksi dan roaming|t=jenjang tambahan,*,90
+L3.OPS76.DISKON_PCT_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,*,0.08
+L3.OPS76.DISKON_PCT_E10,o=paket seluler pascabayar|c=langganan pascabayar,*,0.03
+L3.OPS76.DISKON_PCT_E10,o=paket fixed broadband|c=layanan fixed broadband,2027-01,0.05
+L3.OPS76.DISKON_PCT_E10,o=paket fixed broadband|c=layanan fixed broadband,2027-02,0.05
+L3.OPS76.DISKON_PCT_E10,o=paket fixed broadband|c=layanan fixed broadband,2027-03,0.07
+L3.OPS76.PERANGKAT_BARU_E10,o=paket seluler pascabayar|v=perangkat genggam bundel,*,0.3
+L3.OPS76.PERANGKAT_BARU_E10,o=paket fixed broadband|v=modem dan router pelanggan,*,1
+L3.OPS76.PORSI_DIJUAL_E10,v=perangkat genggam bundel,*,1
+L3.OPS76.PORSI_DIJUAL_E10,v=modem dan router pelanggan,*,0.2
+L3.OPS76.BAYAR_PERANGKAT_E10,o=paket seluler pascabayar|v=perangkat genggam bundel,*,1500000
+L3.OPS76.BAYAR_PERANGKAT_E10,o=paket fixed broadband|v=modem dan router pelanggan,*,200000
+L3.OPS76.SSP_PERANGKAT_E10,v=perangkat genggam bundel,*,4000000
+L3.OPS76.SSP_PERANGKAT_E10,v=modem dan router pelanggan,*,600000
+L3.OPS76.SSP_BERULANG_E10,o=paket seluler pascabayar,*,3480000
+L3.OPS76.SSP_BERULANG_E10,o=paket fixed broadband,*,3960000
+L3.OPS76.KOMITMEN_KONTRAK_E10,o=paket seluler pascabayar,*,3480000
+L3.OPS76.KOMITMEN_KONTRAK_E10,o=paket fixed broadband,*,3960000
+L3.OPS76.UMUR_PELANGGAN_E10,o=paket seluler prabayar,*,16
+L3.OPS76.UMUR_PELANGGAN_E10,o=paket seluler pascabayar,*,40
+L3.OPS76.UMUR_PELANGGAN_E10,o=paket fixed broadband,*,48
+L3.OPS76.UMUR_PELANGGAN_E10,o=mitra interkoneksi dan roaming,*,60
+L3.OPS76.BIAYA_AKTIVASI_E10,o=paket seluler pascabayar|c=langganan pascabayar,*,50000
+L3.OPS76.BIAYA_AKTIVASI_E10,o=paket fixed broadband|c=layanan fixed broadband,*,250000
+L3.OPS76.PORSI_PRABAYAR_E10,o=paket seluler prabayar,*,1
+L3.OPS76.PORSI_PRABAYAR_E10,o=paket fixed broadband,*,0.25
+L3.OPS76.HARI_MUKA_E10,o=paket seluler prabayar,*,25
+L3.OPS76.HARI_MUKA_E10,o=paket fixed broadband,*,30
+L3.OPS76.PORSI_KEDALUWARSA_E10,o=paket seluler prabayar,*,0.02
+L3.OPS76.HARI_BELUM_TAGIH_E10,o=paket seluler pascabayar,*,12
+L3.OPS76.HARI_BELUM_TAGIH_E10,o=paket fixed broadband,*,10
+L3.OPS76.HARI_BELUM_TAGIH_E10,o=mitra interkoneksi dan roaming,*,30
+L3.OPS76.PUNGUTAN_PCT_E10,c=penjualan prabayar lewat distributor,*,0.0175
+L3.OPS76.PUNGUTAN_PCT_E10,c=langganan pascabayar,*,0.0175
+L3.OPS76.PUNGUTAN_PCT_E10,c=layanan fixed broadband,*,0.0175
+L3.OPS76.PUNGUTAN_PCT_E10,c=interkoneksi dan roaming,*,0.0175
+L3.OPS76.HARI_BAYAR_PUNGUTAN_E10,,*,30
+L3.OPS76.HARGA_LOKAL_E10,v=perangkat genggam bundel,*,50000
+L3.OPS76.HARGA_USD_E10,v=perangkat genggam bundel,2027-01,210
+L3.OPS76.HARGA_USD_E10,v=perangkat genggam bundel,2027-02,210
+L3.OPS76.HARGA_USD_E10,v=perangkat genggam bundel,2027-03,205
+L3.OPS76.HARGA_LOKAL_E10,v=modem dan router pelanggan,*,20000
+L3.OPS76.HARGA_USD_E10,v=modem dan router pelanggan,*,25
+L3.OPS76.DIO_PERANGKAT_E10,v=perangkat genggam bundel,*,30
+L3.OPS76.DIO_PERANGKAT_E10,v=modem dan router pelanggan,*,45
+L3.OPS76.HARGA_PASANG_E10,v=modem dan router pelanggan,*,520000
+L3.OPS76.UMUR_PERANGKAT_E10,v=perangkat genggam bundel,*,24
+L3.OPS76.UMUR_PERANGKAT_E10,v=modem dan router pelanggan,*,48
+L3.OPS76.KOMISI_UNIT_E10,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,*,5000
+L3.OPS76.KOMISI_UNIT_E10,o=paket seluler pascabayar|c=langganan pascabayar,*,250000
+L3.OPS76.KOMISI_UNIT_E10,o=paket fixed broadband|c=layanan fixed broadband,*,300000
+L3.OPS76.HARGA_BIAYA_E10,y=interkoneksi menit keluar,*,150
+L3.OPS76.HARGA_BIAYA_E10,y=hak penggunaan frekuensi,*,25000000
+L3.OPS76.HARGA_BIAYA_E10,y=sewa situs pihak lain,*,8000000
+L3.OPS76.HARGA_BIAYA_E10,y=listrik situs,*,1450
+L3.OPS76.MENIT_KELUAR_MITRA,,*,350000
+L3.OPS76.LEBAR_PITA,,*,60
+L3.OPS76.PORSI_PITA,o=paket seluler prabayar,*,0.6
+L3.OPS76.PORSI_PITA,o=paket seluler pascabayar,*,0.15
+L3.OPS76.SITUS_DISEWA,,*,400
+L3.OPS76.KWH_SITUS,,2027-01,1500000
+L3.OPS76.KWH_SITUS,,2027-02,1380000
+L3.OPS76.KWH_SITUS,,2027-03,1520000
+L3.OPS76.PORSI_SITUS,o=paket seluler prabayar,*,0.6
+L3.OPS76.PORSI_SITUS,o=paket seluler pascabayar,*,0.2
+L3.OPS76.PORSI_SITUS,o=paket fixed broadband,*,0.2
+L3.OPS76.HARI_TEMPO_DISTRIBUTOR,,*,7
+L3.OPS76.MUATAN_PEL_E10,o=paket seluler prabayar,*,0.5
+L3.OPS76.MUATAN_PEL_E10,o=paket seluler pascabayar,*,0.8
+L3.OPS76.MUATAN_PEL_E10,o=paket fixed broadband,*,2.5
+L3.OPS76.PORSI_SEGMEN_E10,o=paket seluler prabayar|w=jaringan akses seluler,*,1
+L3.OPS76.PORSI_SEGMEN_E10,o=paket seluler pascabayar|w=jaringan akses seluler,*,1
+L3.OPS76.PORSI_SEGMEN_E10,o=paket fixed broadband|w=jaringan akses tetap,*,1
+L3.OPS76.PORSI_SEGMEN_E10,o=mitra interkoneksi dan roaming|w=jaringan akses seluler,*,1
+L3.OPS76.KAP_JARINGAN_E10,w=jaringan akses seluler,*,160000
+L3.OPS76.KAP_JARINGAN_E10,w=jaringan akses tetap,2027-01,100000
+L3.OPS76.KAP_JARINGAN_E10,w=jaringan akses tetap,2027-02,100000
+L3.OPS76.KAP_JARINGAN_E10,w=jaringan akses tetap,2027-03,125000
+L3.OPS76.POOL_PUSAT_DATA_DASAR_E10,,*,650000000
+L3.OPS76.POOL_KEAMANAN_DASAR_E10,,*,200000000
+L3.OPS76.POOL_PEML_PLATFORM_DASAR_E10,,*,900000000
+L3.OPS76.POOL_ASURANSI_DASAR_E10,,*,90000000
+L3.OPS76.POOL_VAR_PCT_E10,g=pusat data dan kolokasi,*,0.4
+L3.OPS76.POOL_VAR_PCT_E10,g=pemeliharaan jaringan dan platform,*,0.3
+L3.OPS76.POOL_VAR_PCT_E10,g=upah tidak langsung jaringan,*,0.1
+L3.OPS76.KAP_NORMAL_E10,,*,0.72
+L3.OPS76.JAM_ORANG_PLAN_E10,o=paket seluler prabayar,*,6000
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket seluler prabayar,2027-01,30000
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket seluler prabayar,2027-02,28000
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket seluler prabayar,2027-03,31000
+L3.OPS76.LUAS_PLAN_E10,o=paket seluler prabayar,*,600
+L3.OPS76.JAM_ORANG_PLAN_E10,o=paket seluler pascabayar,*,3000
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket seluler pascabayar,2027-01,9000
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket seluler pascabayar,2027-02,8500
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket seluler pascabayar,2027-03,9500
+L3.OPS76.LUAS_PLAN_E10,o=paket seluler pascabayar,*,300
+L3.OPS76.JAM_ORANG_PLAN_E10,o=paket fixed broadband,*,5000
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket fixed broadband,2027-01,20000
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket fixed broadband,2027-02,19000
+L3.OPS76.JAM_MESIN_PLAN_E10,o=paket fixed broadband,2027-03,21000
+L3.OPS76.LUAS_PLAN_E10,o=paket fixed broadband,*,900
+L3.OPS76.JAM_ORANG_PLAN_E10,o=mitra interkoneksi dan roaming,*,300
+L3.OPS76.JAM_MESIN_PLAN_E10,o=mitra interkoneksi dan roaming,2027-01,1500
+L3.OPS76.JAM_MESIN_PLAN_E10,o=mitra interkoneksi dan roaming,2027-02,1400
+L3.OPS76.JAM_MESIN_PLAN_E10,o=mitra interkoneksi dan roaming,2027-03,1500
+L3.OPS76.LUAS_PLAN_E10,o=mitra interkoneksi dan roaming,*,50
+L3.OPS76.PORSI_BERSAMA_E10,,*,0.65
+L2.E10.PAKAI_BIAYA,o=paket seluler prabayar|y=interkoneksi menit keluar,*,20
+L2.E10.PAKAI_BIAYA,o=paket seluler pascabayar|y=interkoneksi menit keluar,*,45
+L2.E10.MENIT_HENTI,o=paket fixed broadband,2027-02,300
+L2.E10.MENIT_TARGET,o=paket fixed broadband,*,60
+L2.E10.TARIF_KREDIT,o=paket fixed broadband,*,20
+L2.E10.GARANSI_PCT,o=paket seluler pascabayar,*,0.01
+L2.E10.PORSI_SELESAI_GARANSI,,*,0.2
+L2.E10.BEBAN_RUGI_KONTRAK,,2027-02,90000000
+L2.E10.PAKAI_RUGI_KONTRAK,,2027-03,30000000
+L2.E10.PORSI_PERPANJANG,o=paket seluler pascabayar,*,0.03
+L2.E10.KOMISI_PERP_UNIT,o=paket seluler pascabayar,*,50000
+L2.E10.TIKET_PER_PEL,o=paket seluler prabayar,*,0.01
+L2.E10.BIAYA_TIKET,o=paket seluler prabayar,*,15000
+L2.E10.TIKET_PER_PEL,o=paket seluler pascabayar,*,0.05
+L2.E10.BIAYA_TIKET,o=paket seluler pascabayar,*,30000
+L2.E10.TIKET_PER_PEL,o=paket fixed broadband,*,0.12
+L2.E10.BIAYA_TIKET,o=paket fixed broadband,*,60000
+L2.E10.JAM_OPERASI,,*,16000
+L2.E10.JAM_PRODUKTIF,,*,160
+L2.E10.UMUR_MANFAAT,,*,36
+L2.E10.POOL_PUSAT_DATA_TARIF,,*,8000
+L2.E10.POOL_PEML_PLATFORM_TARIF,,*,1000
+L2.E10.VOL_DISTRIBUSI,,2027-01,99
+L2.E10.VOL_DISTRIBUSI,,2027-02,84
+L2.E10.VOL_DISTRIBUSI,,2027-03,103.5
+L2.E10.BIAYA_PASOKAN_UNIT,,*,9000000

@@ -1,0 +1,34 @@
+nama,id,lama,baru
+umur sampai dilepas memakai angka yang lebih besar,L3.OPS41.UMUR_EFEKTIF,MIN(L3.OPS41.UMUR_LEPAS[v],MAKS(L3.OPS41.UMUR_LEPAS[v]
+hari siap memakai hari kalender bukan hari kerja,L2.E6.HARI_SIAP,L1.1.HARI_KERJA + ,L1.1.HARI_KAL + 
+unit dapat disewakan lupa porsi cadangan,L3.OPS41.UNIT_JUAL, * (L1.0.SATU - L3.OPS41.CADANGAN_PCT[v]),
+hari sewa memakai hari kerja bukan hari kalender,L3.OPS41.VOL_HARI_SEWA,"L3.OPS41.UNIT_TERSEWA[v,c] * L1.1.HARI_KAL","L3.OPS41.UNIT_TERSEWA[v,c] * L1.1.HARI_KERJA"
+tarif bulanan dibagi hari kerja bukan hari kalender,L3.OPS41.HARGA_HARI,"L3.OPS41.TARIF_BULAN[v,c] / L1.1.HARI_KAL","L3.OPS41.TARIF_BULAN[v,c] / L1.1.HARI_KERJA"
+klaim pelanggan dihitung setelah potongan,L2.E6.KLAIM,"L2.E6.PDPT_KOTOR[v,c] * L2.E6.KLAIM_PCT[v,c]","(L2.E6.PDPT_KOTOR[v,c] - L2.E6.DISKON[v,c]) * L2.E6.KLAIM_PCT[v,c]"
+pendapatan waktu lewat hanya dari volume armada sendiri,L2.E6.PDPT_LEWAT,"L2.E6.VOL_BP[v,c]","L2.E6.VOL_SENDIRI[v,c]"
+km kosong ditambahkan sebagai persen dari km bermuatan,L2.E6.JARAK_TOTAL,L2.E6.JARAK_MUAT[v] / (L1.0.SATU - L2.E6.KOSONG_PCT[v]),L2.E6.JARAK_MUAT[v] * (L1.0.SATU + L2.E6.KOSONG_PCT[v])
+km ditanggung lupa porsi yang ditanggung perusahaan,L3.OPS41.KM_DITANGGUNG, * L3.OPS41.PORSI_BBM_DITANGGUNG[c],
+muatan efektif memakai angka yang lebih besar,L2.E6.MUATAN_EFEKTIF,MIN(L2.E6.MUATAN_LAYANAN,MAKS(L2.E6.MUATAN_LAYANAN
+uang jalan lupa indeks inflasi,L2.E6.BEBAN_UJ, * L1.1.IDX_INFL,
+target stok memakai pemakaian bulan itu bukan bulan berikut,L2.E6.STOK_TARGET,BERIKUT(L2.E6.PAKAI_M[m]),L2.E6.PAKAI_M[m]
+beban input dinilai harga beli bulan itu bukan harga rata-rata,L2.E6.BIAYA_INPUT,L2.E6.HARGA_RATA[m],L2.E6.HARGA_INPUT[m]
+beban BBM mengambil kelompok perawatan,L2.E6.BEBAN_BBM,L2.E6.JENIS_INPUT=BBM,L2.E6.JENIS_INPUT=PERAWATAN
+amortisasi saldo pembuka perawatan besar dari sisa saldo bukan saldo pembuka,L2.E6.DOCKING_AMORT_BUKA,L2.E6.DOCKING_BUKA_ASAL[v] / L2.E6.DOCKING_SISA_UMUR[v],L2.E6.DOCKING_BUKA_AWAL[v] / L2.E6.DOCKING_SISA_UMUR[v]
+unit kelolaan dilepas tidak dibatasi unit kelolaan bulan lalu,L2.E6.LEPAS_KELOLA,"MIN(L2.E6.UNIT_LEPAS_KELOLA[v], AWAL(L2.E6.UNIT_KELOLA[v]))",L2.E6.UNIT_LEPAS_KELOLA[v]
+penyusutan saldo pembuka unit dari nilai buku bulan lalu bukan saldo pembuka,L2.E6.PENY_UNIT_BUKA,L2.E6.UNIT_BUKA_ASAL[v] / L2.E6.UNIT_SISA_UMUR[v],AWAL(L2.E6.ASET_UNIT_SALDO[v]) / L2.E6.UNIT_SISA_UMUR[v]
+pengeluaran aset engine tidak masuk dasar PPN masukan,L2.E6.IF_DASAR_PPN_MASUKAN,L2.E6.IF_CAPEX_LAIN,L1.0.NOL
+upah harian dan premi lupa indeks upah,L2.E6.UPAH_VARIABEL, * L1.1.IDX_UPAH * , * 
+asuransi armada lupa dibagi dua belas,L2.E6.POOL_ASURANSI, / L1.0.BULAN_PER_TAHUN,
+tarif bengkel dikali unit-hari terpakai bukan unit-hari siap,L2.E6.POOL_BENGKEL_GERAK,JUMLAH_v(L2.E6.UNIT_HARI_SIAP[v]),JUMLAH_v(L2.E6.HARI_JALAN[v])
+bagian bertarif bengkel dibagi ke kelas menurut orang-hari,L2.E6.OVH_GERAK,L2.E6.POOL_BENGKEL_GERAK * L2.E6.UNIT_HARI_SIAP[v] / JUMLAH_v(L2.E6.UNIT_HARI_SIAP[v]),L2.E6.POOL_BENGKEL_GERAK * L2.E6.HARI_ORANG[v] / JUMLAH_v(L2.E6.HARI_ORANG[v])
+bagian mengikuti kegiatan ikut nilai pool,L2.E6.POOL_NILAI,L2.E6.POOL_BENGKEL_POKOK,L2.E6.POOL_BENGKEL
+bagian mengikuti kegiatan tidak masuk overhead per kelas,L2.E6.OVH_ARMADA, + L2.E6.OVH_GERAK[v],
+utilisasi memakai seluruh volume termasuk pihak ketiga,L2.E6.HARI_JALAN,L2.E6.VOL_SENDIRI_V[v],L2.E6.VOL_JUAL_V[v]
+uang jalan ikut akrual utang lain dan PPN masukan,L2.E6.IF_OVH_TUNAI,L2.E6.BEBAN_RUTE[v] + ,L2.E6.BEBAN_UJ[v] + L2.E6.BEBAN_RUTE[v] + 
+biaya rute ikut dikeluarkan dari overhead tunai,L2.E6.IF_OVH_TUNAI,L2.E6.BEBAN_RUTE[v] + ,
+porsi unit dilepas dibagi seluruh armada bukan unit kelolaan,L2.E6.PORSI_LEPAS,L2.E6.LEPAS_KELOLA[v] / AWAL(L2.E6.UNIT_KELOLA[v]),L2.E6.LEPAS_KELOLA[v] / AWAL(L2.E6.UNIT_AKHIR[v])
+cicilan saldo pembuka unit tidak turun sesudah unit dilepas,L2.E6.UNIT_BUKA_ASAL, * (L1.0.SATU - L2.E6.PORSI_LEPAS[v]),
+cicilan pembelian tidak turun sesudah unit dilepas,L2.E6.CAPEX_SUSUT, - L2.E6.BRUTO_LEPAS[v],
+harga perolehan ikut dilepas dihitung dari nilai buku,L2.E6.BRUTO_LEPAS,AWAL(L2.E6.BRUTO_BARU[v]),AWAL(L2.E6.ASET_UNIT_SALDO[v])
+harga perolehan pembelian lupa ditambah pembelian bulan itu,L2.E6.BRUTO_BARU, + L2.E6.CAPEX_UNIT[v],
+piutang klaim memakai hari kerja bukan hari kalender,L2.E6.PIUTANG_KLAIM,"MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KAL) + JIKA","MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KERJA) + JIKA"

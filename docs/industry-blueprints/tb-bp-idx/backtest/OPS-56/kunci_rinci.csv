@@ -1,0 +1,424 @@
+id,indeks,periode,nilai
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa anchor,2027-01,91200.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa lini,2027-01,287583.333333
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa kantor,2027-01,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa anchor,2027-01,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa lini,2027-01,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa kantor,2027-01,144833.333333
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa anchor,2027-01,93120.000000
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa lini,2027-01,280140.000000
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa kantor,2027-01,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa anchor,2027-01,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa lini,2027-01,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa kantor,2027-01,142200.000000
+L3.OPS56.TOR_TARIF,c=penyewa anchor,2027-01,10800.000000
+L3.OPS56.TOR_TARIF,c=penyewa lini,2027-01,62416.666667
+L3.OPS56.TOR_TARIF,c=penyewa kantor,2027-01,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa anchor,2027-01,8000.000000
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa lini,2027-01,12174.193548
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa kantor,2027-01,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa anchor,2027-01,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa lini,2027-01,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa kantor,2027-01,6512.903226
+L2.E5.KAP_BULAN,t=zona ritel,2027-01,20000.000000
+L2.E5.KAP_BULAN,t=zona kantor,2027-01,8000.000000
+L2.E5.TERJUAL,t=zona ritel|c=penyewa anchor,2027-01,7930.924209
+L2.E5.TERJUAL,t=zona ritel|c=penyewa lini,2027-01,12069.075791
+L2.E5.TERJUAL,t=zona ritel|c=penyewa kantor,2027-01,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa anchor,2027-01,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa lini,2027-01,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa kantor,2027-01,6512.903226
+L2.E5.DITOLAK,t=zona ritel|c=penyewa anchor,2027-01,69.075791
+L2.E5.DITOLAK,t=zona ritel|c=penyewa lini,2027-01,105.117757
+L2.E5.DITOLAK,t=zona ritel|c=penyewa kantor,2027-01,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa anchor,2027-01,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa lini,2027-01,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa kantor,2027-01,0.000000
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.946889
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa anchor,2027-01,723300287.815798
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa lini,2027-01,3470865046.370323
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa kantor,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa anchor,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa lini,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa kantor,2027-01,943285483.870968
+L2.E5.DISKON,t=zona ritel|c=penyewa anchor,2027-01,0.000000
+L2.E5.DISKON,t=zona ritel|c=penyewa lini,2027-01,0.000000
+L2.E5.DISKON,t=zona ritel|c=penyewa kantor,2027-01,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa anchor,2027-01,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa lini,2027-01,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa kantor,2027-01,28298564.516129
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa anchor,2027-01,723300287.815798
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa lini,2027-01,3470865046.370323
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa kantor,2027-01,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa anchor,2027-01,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa lini,2027-01,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa kantor,2027-01,914986919.354839
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa anchor,2027-01,5551.646946
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa lini,2027-01,8448.353054
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa kantor,2027-01,6512.903226
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa anchor,2027-01,356891.589383
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa lini,2027-01,543108.410617
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa kantor,2027-01,162822.580645
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa anchor,2027-01,3965.462104
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa lini,2027-01,6034.537896
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa kantor,2027-01,0.000000
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa anchor,2027-01,31723.696834
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa lini,2027-01,48276.303166
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa kantor,2027-01,9769.354839
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa anchor,2027-01,9.517109
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa lini,2027-01,14.482891
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa kantor,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa anchor,2027-01,194307643.108411
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa lini,2027-01,549142948.512952
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa kantor,2027-01,488467741.935484
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa anchor,2027-01,588871122.481612
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa lini,2027-01,1031905980.172689
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa kantor,2027-01,293080645.161290
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa anchor,2027-01,42826990.725935
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa lini,2027-01,376655740.326191
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa kantor,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa anchor,2027-01,158618484.170131
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa lini,2027-01,241381515.829869
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa kantor,2027-01,39077419.354839
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa anchor,2027-01,95171090.502079
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa lini,2027-01,173794691.397506
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa kantor,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa anchor,2027-01,1803095618.803965
+L2.E5.PDPT_NETO_KANAL,c=penyewa lini,2027-01,5838745922.609530
+L2.E5.PDPT_NETO_KANAL,c=penyewa kantor,2027-01,1731446059.139785
+L2.E5.SELISIH_SEWA,c=penyewa anchor,2027-01,-15227374.480333
+L2.E5.SELISIH_SEWA,c=penyewa lini,2027-01,89834154.141350
+L2.E5.SELISIH_SEWA,c=penyewa kantor,2027-01,17150645.161290
+L2.E5.SALDO_SEWA_GL,c=penyewa anchor,2027-01,584772625.519667
+L2.E5.SALDO_SEWA_GL,c=penyewa lini,2027-01,339834154.141350
+L2.E5.SALDO_SEWA_GL,c=penyewa kantor,2027-01,137150645.161290
+L2.E5.INSENTIF_AMORT,c=penyewa anchor,2027-01,0.000000
+L2.E5.INSENTIF_AMORT,c=penyewa lini,2027-01,5000000.000000
+L2.E5.INSENTIF_AMORT,c=penyewa kantor,2027-01,4166666.666667
+L2.E5.SALDO_INSENTIF,c=penyewa anchor,2027-01,1200000000.000000
+L2.E5.SALDO_INSENTIF,c=penyewa lini,2027-01,1075000000.000000
+L2.E5.SALDO_INSENTIF,c=penyewa kantor,2027-01,545833333.333333
+L3.OPS56.MUKA_SEWA,c=penyewa anchor,2027-01,361650143.907899
+L3.OPS56.MUKA_SEWA,c=penyewa lini,2027-01,347086504.637032
+L3.OPS56.MUKA_SEWA,c=penyewa kantor,2027-01,282985645.161290
+L2.E5.DIAKUI_MUKA,c=penyewa anchor,2027-01,60275023.984650
+L2.E5.DIAKUI_MUKA,c=penyewa lini,2027-01,115695501.545677
+L2.E5.DIAKUI_MUKA,c=penyewa kantor,2027-01,94328548.387097
+L2.E5.SALDO_MUKA,c=penyewa anchor,2027-01,1801375119.923249
+L2.E5.SALDO_MUKA,c=penyewa lini,2027-01,231391003.091355
+L2.E5.SALDO_MUKA,c=penyewa kantor,2027-01,588657096.774194
+L3.OPS56.DEPOSIT_MASUK,c=penyewa anchor,2027-01,0.000000
+L3.OPS56.DEPOSIT_MASUK,c=penyewa lini,2027-01,517650000.000000
+L3.OPS56.DEPOSIT_MASUK,c=penyewa kantor,2027-01,130350000.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa anchor,2027-01,0.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa lini,2027-01,258825000.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa kantor,2027-01,43450000.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa anchor,2027-01,2200000000.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa lini,2027-01,10258825000.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa kantor,2027-01,2986900000.000000
+L2.E5.SALDO_PROPERTI,,2027-01,420000000000.000000
+L2.E5.ASET_KONTRAK,c=penyewa anchor,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=penyewa lini,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=penyewa kantor,2027-01,147578535.379813
+L3.OPS56.KOMISI_AGEN,c=penyewa anchor,2027-01,0.000000
+L3.OPS56.KOMISI_AGEN,c=penyewa lini,2027-01,186354000.000000
+L3.OPS56.KOMISI_AGEN,c=penyewa kantor,2027-01,78210000.000000
+L2.E5.UPAH_VARIABEL,,2027-01,62442338.709677
+L2.E5.UPAH_T,t=zona ritel,2027-01,142857687.109473
+L2.E5.UPAH_T,t=zona kantor,2027-01,29075571.600204
+L2.E5.PAKAI_M,m=bahan perawatan gedung,2027-01,1195.387097
+L2.E5.HARGA_RATA,m=bahan perawatan gedung,2027-01,150000.000000
+L2.E5.SALDO_BAHAN,m=bahan perawatan gedung,2027-01,137747695.852535
+L2.E5.ENERGI_T,t=zona ritel,2027-01,1382508000.000000
+L2.E5.ENERGI_T,t=zona kantor,2027-01,248807231.612903
+L2.E5.POOL_AIR_GERAK,,2027-01,26618954.838710
+L2.E5.FAKTOR_SERAP,,2027-01,1.000000
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.OVH_T,t=zona ritel,2027-01,2577262277.832869
+L2.E5.OVH_T,t=zona kantor,2027-01,680559353.995088
+L2.E5.HPP_T,t=zona ritel,2027-01,4252627964.942342
+L2.E5.HPP_T,t=zona kantor,2027-01,987750221.724325
+L3.OPS56.BIAYA_OPS_GEDUNG,,2027-01,4099609861.290323
+L3.OPS56.NOI_BULAN,,2027-01,5273677739.262958
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa anchor,2027-02,91200.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa lini,2027-02,288150.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa kantor,2027-02,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa anchor,2027-02,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa lini,2027-02,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa kantor,2027-02,144833.333333
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa anchor,2027-02,93120.000000
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa lini,2027-02,289845.000000
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa kantor,2027-02,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa anchor,2027-02,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa lini,2027-02,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa kantor,2027-02,148520.000000
+L3.OPS56.TOR_TARIF,c=penyewa anchor,2027-02,10800.000000
+L3.OPS56.TOR_TARIF,c=penyewa lini,2027-02,61850.000000
+L3.OPS56.TOR_TARIF,c=penyewa kantor,2027-02,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa anchor,2027-02,6392.857143
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa lini,2027-02,9821.428571
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa kantor,2027-02,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa anchor,2027-02,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa lini,2027-02,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa kantor,2027-02,4607.142857
+L2.E5.KAP_BULAN,t=zona ritel,2027-02,19500.000000
+L2.E5.KAP_BULAN,t=zona kantor,2027-02,8000.000000
+L2.E5.TERJUAL,t=zona ritel|c=penyewa anchor,2027-02,6392.857143
+L2.E5.TERJUAL,t=zona ritel|c=penyewa lini,2027-02,9821.428571
+L2.E5.TERJUAL,t=zona ritel|c=penyewa kantor,2027-02,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa anchor,2027-02,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa lini,2027-02,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa kantor,2027-02,4607.142857
+L2.E5.DITOLAK,t=zona ritel|c=penyewa anchor,2027-02,0.000000
+L2.E5.DITOLAK,t=zona ritel|c=penyewa lini,2027-02,0.000000
+L2.E5.DITOLAK,t=zona ritel|c=penyewa kantor,2027-02,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa anchor,2027-02,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa lini,2027-02,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa kantor,2027-02,0.000000
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.757143
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa anchor,2027-02,583028571.428571
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa lini,2027-02,2830044642.857143
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa kantor,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa anchor,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa lini,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa kantor,2027-02,667267857.142857
+L2.E5.DISKON,t=zona ritel|c=penyewa anchor,2027-02,0.000000
+L2.E5.DISKON,t=zona ritel|c=penyewa lini,2027-02,56600892.857143
+L2.E5.DISKON,t=zona ritel|c=penyewa kantor,2027-02,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa anchor,2027-02,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa lini,2027-02,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa kantor,2027-02,20018035.714286
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa anchor,2027-02,583028571.428571
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa lini,2027-02,2773443750.000000
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa kantor,2027-02,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa anchor,2027-02,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa lini,2027-02,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa kantor,2027-02,647249821.428571
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa anchor,2027-02,4475.000000
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa lini,2027-02,6875.000000
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa kantor,2027-02,4607.142857
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa anchor,2027-02,287678.571429
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa lini,2027-02,441964.285714
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa kantor,2027-02,115178.571429
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa anchor,2027-02,3196.428571
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa lini,2027-02,4910.714286
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa kantor,2027-02,0.000000
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa anchor,2027-02,25571.428571
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa lini,2027-02,39285.714286
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa kantor,2027-02,6910.714286
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa anchor,2027-02,7.096916
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa lini,2027-02,10.903084
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa kantor,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa anchor,2027-02,156625000.000000
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa lini,2027-02,446875000.000000
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa kantor,2027-02,345535714.285714
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa anchor,2027-02,474669642.857143
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa lini,2027-02,839732142.857143
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa kantor,2027-02,207321428.571429
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa anchor,2027-02,34521428.571429
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa lini,2027-02,303727678.571429
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa kantor,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa anchor,2027-02,127857142.857143
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa lini,2027-02,196428571.428571
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa kantor,2027-02,27642857.142857
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa anchor,2027-02,70969162.995595
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa lini,2027-02,130837004.405286
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa kantor,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa anchor,2027-02,1447670948.709880
+L2.E5.PDPT_NETO_KANAL,c=penyewa lini,2027-02,4682710813.929096
+L2.E5.PDPT_NETO_KANAL,c=penyewa kantor,2027-02,1221499821.428571
+L2.E5.SELISIH_SEWA,c=penyewa anchor,2027-02,-12274285.714286
+L2.E5.SELISIH_SEWA,c=penyewa lini,2027-02,-16647321.428571
+L2.E5.SELISIH_SEWA,c=penyewa kantor,2027-02,-16985000.000000
+L2.E5.SALDO_SEWA_GL,c=penyewa anchor,2027-02,572498339.805382
+L2.E5.SALDO_SEWA_GL,c=penyewa lini,2027-02,323186832.712778
+L2.E5.SALDO_SEWA_GL,c=penyewa kantor,2027-02,120165645.161290
+L2.E5.INSENTIF_AMORT,c=penyewa anchor,2027-02,0.000000
+L2.E5.INSENTIF_AMORT,c=penyewa lini,2027-02,8333333.333333
+L2.E5.INSENTIF_AMORT,c=penyewa kantor,2027-02,6250000.000000
+L2.E5.SALDO_INSENTIF,c=penyewa anchor,2027-02,1200000000.000000
+L2.E5.SALDO_INSENTIF,c=penyewa lini,2027-02,1186666666.666667
+L2.E5.SALDO_INSENTIF,c=penyewa kantor,2027-02,614583333.333333
+L3.OPS56.MUKA_SEWA,c=penyewa anchor,2027-02,291514285.714286
+L3.OPS56.MUKA_SEWA,c=penyewa lini,2027-02,283004464.285714
+L3.OPS56.MUKA_SEWA,c=penyewa kantor,2027-02,200180357.142857
+L2.E5.DIAKUI_MUKA,c=penyewa anchor,2027-02,108860738.270364
+L2.E5.DIAKUI_MUKA,c=penyewa lini,2027-02,210030322.974249
+L2.E5.DIAKUI_MUKA,c=penyewa kantor,2027-02,161055334.101382
+L2.E5.SALDO_MUKA,c=penyewa anchor,2027-02,1984028667.367171
+L2.E5.SALDO_MUKA,c=penyewa lini,2027-02,304365144.402820
+L2.E5.SALDO_MUKA,c=penyewa kantor,2027-02,627782119.815668
+L3.OPS56.DEPOSIT_MASUK,c=penyewa anchor,2027-02,0.000000
+L3.OPS56.DEPOSIT_MASUK,c=penyewa lini,2027-02,345780000.000000
+L3.OPS56.DEPOSIT_MASUK,c=penyewa kantor,2027-02,65175000.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa anchor,2027-02,136800000.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa lini,2027-02,518670000.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa kantor,2027-02,260700000.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa anchor,2027-02,2063200000.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa lini,2027-02,10085935000.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa kantor,2027-02,2791375000.000000
+L2.E5.SALDO_PROPERTI,,2027-02,420000000000.000000
+L2.E5.ASET_KONTRAK,c=penyewa anchor,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=penyewa lini,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=penyewa kantor,2027-02,115580325.255102
+L3.OPS56.KOMISI_AGEN,c=penyewa anchor,2027-02,0.000000
+L3.OPS56.KOMISI_AGEN,c=penyewa lini,2027-02,124480800.000000
+L3.OPS56.KOMISI_AGEN,c=penyewa kantor,2027-02,39105000.000000
+L2.E5.UPAH_VARIABEL,,2027-02,52385357.142857
+L2.E5.UPAH_T,t=zona ritel,2027-02,141183418.153018
+L2.E5.UPAH_T,t=zona kantor,2027-02,25072495.789839
+L2.E5.PAKAI_M,m=bahan perawatan gedung,2027-02,948.928571
+L2.E5.HARGA_RATA,m=bahan perawatan gedung,2027-02,150000.000000
+L2.E5.SALDO_BAHAN,m=bahan perawatan gedung,2027-02,182799539.170507
+L2.E5.ENERGI_T,t=zona ritel,2027-02,1124181442.671429
+L2.E5.ENERGI_T,t=zona kantor,2027-02,176531001.835714
+L2.E5.POOL_AIR_GERAK,,2027-02,20967428.428571
+L2.E5.FAKTOR_SERAP,,2027-02,0.841270
+L2.E5.IDLE,,2027-02,422848880.457389
+L2.E5.OVH_T,t=zona ritel,2027-02,2293995393.782607
+L2.E5.OVH_T,t=zona kantor,2027-02,554124874.003457
+L2.E5.HPP_T,t=zona ritel,2027-02,3680967397.464196
+L2.E5.HPP_T,t=zona kantor,2027-02,776460514.486153
+L3.OPS56.BIAYA_OPS_GEDUNG,,2027-02,3701096316.650000
+L3.OPS56.NOI_BULAN,,2027-02,3650785267.417548
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa anchor,2027-03,93575.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa lini,2027-03,289000.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona ritel|c=penyewa kantor,2027-03,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa anchor,2027-03,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa lini,2027-03,0.000000
+L3.OPS56.SEWA_EFEKTIF,t=zona kantor|c=penyewa kantor,2027-03,144833.333333
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa anchor,2027-03,95545.000000
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa lini,2027-03,284580.000000
+L3.OPS56.TARIF_TAGIH,t=zona ritel|c=penyewa kantor,2027-03,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa anchor,2027-03,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa lini,2027-03,0.000000
+L3.OPS56.TARIF_TAGIH,t=zona kantor|c=penyewa kantor,2027-03,139040.000000
+L3.OPS56.TOR_TARIF,c=penyewa anchor,2027-03,8425.000000
+L3.OPS56.TOR_TARIF,c=penyewa lini,2027-03,61000.000000
+L3.OPS56.TOR_TARIF,c=penyewa kantor,2027-03,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa anchor,2027-03,7838.709677
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa lini,2027-03,11319.354839
+L3.OPS56.M2_PERMINTAAN,t=zona ritel|c=penyewa kantor,2027-03,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa anchor,2027-03,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa lini,2027-03,0.000000
+L3.OPS56.M2_PERMINTAAN,t=zona kantor|c=penyewa kantor,2027-03,5983.870968
+L2.E5.KAP_BULAN,t=zona ritel,2027-03,19500.000000
+L2.E5.KAP_BULAN,t=zona kantor,2027-03,8000.000000
+L2.E5.TERJUAL,t=zona ritel|c=penyewa anchor,2027-03,7838.709677
+L2.E5.TERJUAL,t=zona ritel|c=penyewa lini,2027-03,11319.354839
+L2.E5.TERJUAL,t=zona ritel|c=penyewa kantor,2027-03,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa anchor,2027-03,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa lini,2027-03,0.000000
+L2.E5.TERJUAL,t=zona kantor|c=penyewa kantor,2027-03,5983.870968
+L2.E5.DITOLAK,t=zona ritel|c=penyewa anchor,2027-03,0.000000
+L2.E5.DITOLAK,t=zona ritel|c=penyewa lini,2027-03,0.000000
+L2.E5.DITOLAK,t=zona ritel|c=penyewa kantor,2027-03,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa anchor,2027-03,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa lini,2027-03,0.000000
+L2.E5.DITOLAK,t=zona kantor|c=penyewa kantor,2027-03,0.000000
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.914252
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa anchor,2027-03,733507258.064516
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa lini,2027-03,3271293548.387097
+L2.E5.PDPT_KOTOR,t=zona ritel|c=penyewa kantor,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa anchor,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa lini,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=zona kantor|c=penyewa kantor,2027-03,866663978.494624
+L2.E5.DISKON,t=zona ritel|c=penyewa anchor,2027-03,0.000000
+L2.E5.DISKON,t=zona ritel|c=penyewa lini,2027-03,0.000000
+L2.E5.DISKON,t=zona ritel|c=penyewa kantor,2027-03,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa anchor,2027-03,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa lini,2027-03,0.000000
+L2.E5.DISKON,t=zona kantor|c=penyewa kantor,2027-03,25999919.354839
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa anchor,2027-03,733507258.064516
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa lini,2027-03,3271293548.387097
+L2.E5.PDPT_NETO,t=zona ritel|c=penyewa kantor,2027-03,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa anchor,2027-03,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa lini,2027-03,0.000000
+L2.E5.PDPT_NETO,t=zona kantor|c=penyewa kantor,2027-03,840664059.139785
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa anchor,2027-03,5487.096774
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa lini,2027-03,7923.548387
+L2.E5.VOL_LAYANAN,q=service charge|c=penyewa kantor,2027-03,5983.870968
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa anchor,2027-03,352741.935484
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa lini,2027-03,509370.967742
+L2.E5.VOL_LAYANAN,q=pemulihan utilitas|c=penyewa kantor,2027-03,149596.774194
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa anchor,2027-03,3919.354839
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa lini,2027-03,5659.677419
+L2.E5.VOL_LAYANAN,q=sewa bagi hasil omzet|c=penyewa kantor,2027-03,0.000000
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa anchor,2027-03,31354.838710
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa lini,2027-03,45277.419355
+L2.E5.VOL_LAYANAN,q=parkir|c=penyewa kantor,2027-03,8975.806452
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa anchor,2027-03,10.638155
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa lini,2027-03,15.361845
+L2.E5.VOL_LAYANAN,q=area promosi|c=penyewa kantor,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa anchor,2027-03,192048387.096774
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa lini,2027-03,515030645.161290
+L2.E5.PDPT_LAYANAN,q=service charge|c=penyewa kantor,2027-03,448790322.580645
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa anchor,2027-03,582024193.548387
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa lini,2027-03,967804838.709677
+L2.E5.PDPT_LAYANAN,q=pemulihan utilitas|c=penyewa kantor,2027-03,269274193.548387
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa anchor,2027-03,33020564.516129
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa lini,2027-03,345240322.580645
+L2.E5.PDPT_LAYANAN,q=sewa bagi hasil omzet|c=penyewa kantor,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa anchor,2027-03,156774193.548387
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa lini,2027-03,226387096.774194
+L2.E5.PDPT_LAYANAN,q=parkir|c=penyewa kantor,2027-03,35903225.806452
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa anchor,2027-03,106381545.714767
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa lini,2027-03,184342145.142280
+L2.E5.PDPT_LAYANAN,q=area promosi|c=penyewa kantor,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=penyewa anchor,2027-03,1799589475.822294
+L2.E5.PDPT_NETO_KANAL,c=penyewa lini,2027-03,5494265263.421850
+L2.E5.PDPT_NETO_KANAL,c=penyewa kantor,2027-03,1577270689.964158
+L2.E5.SELISIH_SEWA,c=penyewa anchor,2027-03,-15442258.064516
+L2.E5.SELISIH_SEWA,c=penyewa lini,2027-03,50031548.387097
+L2.E5.SELISIH_SEWA,c=penyewa kantor,2027-03,34666559.139785
+L2.E5.SALDO_SEWA_GL,c=penyewa anchor,2027-03,557056081.740866
+L2.E5.SALDO_SEWA_GL,c=penyewa lini,2027-03,373218381.099875
+L2.E5.SALDO_SEWA_GL,c=penyewa kantor,2027-03,154832204.301075
+L2.E5.INSENTIF_AMORT,c=penyewa anchor,2027-03,4166666.666667
+L2.E5.INSENTIF_AMORT,c=penyewa lini,2027-03,15833333.333333
+L2.E5.INSENTIF_AMORT,c=penyewa kantor,2027-03,17361111.111111
+L2.E5.SALDO_INSENTIF,c=penyewa anchor,2027-03,1695833333.333333
+L2.E5.SALDO_INSENTIF,c=penyewa lini,2027-03,1440833333.333333
+L2.E5.SALDO_INSENTIF,c=penyewa kantor,2027-03,997222222.222222
+L3.OPS56.MUKA_SEWA,c=penyewa anchor,2027-03,366753629.032258
+L3.OPS56.MUKA_SEWA,c=penyewa lini,2027-03,327129354.838710
+L3.OPS56.MUKA_SEWA,c=penyewa kantor,2027-03,259999193.548387
+L2.E5.DIAKUI_MUKA,c=penyewa anchor,2027-03,169986343.109074
+L2.E5.DIAKUI_MUKA,c=penyewa lini,2027-03,319073441.253819
+L2.E5.DIAKUI_MUKA,c=penyewa kantor,2027-03,247721731.950845
+L2.E5.SALDO_MUKA,c=penyewa anchor,2027-03,2180795953.290355
+L2.E5.SALDO_MUKA,c=penyewa lini,2027-03,312421057.987711
+L2.E5.SALDO_MUKA,c=penyewa kantor,2027-03,640059581.413210
+L3.OPS56.DEPOSIT_MASUK,c=penyewa anchor,2027-03,140362500.000000
+L3.OPS56.DEPOSIT_MASUK,c=penyewa lini,2027-03,780300000.000000
+L3.OPS56.DEPOSIT_MASUK,c=penyewa kantor,2027-03,347600000.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa anchor,2027-03,0.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa lini,2027-03,86700000.000000
+L3.OPS56.DEPOSIT_KELUAR,c=penyewa kantor,2027-03,0.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa anchor,2027-03,2203562500.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa lini,2027-03,10779535000.000000
+L2.E5.SALDO_DEPOSIT,c=penyewa kantor,2027-03,3138975000.000000
+L2.E5.SALDO_PROPERTI,,2027-03,422500000000.000000
+L2.E5.ASET_KONTRAK,c=penyewa anchor,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=penyewa lini,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=penyewa kantor,2027-03,135590977.280610
+L3.OPS56.KOMISI_AGEN,c=penyewa anchor,2027-03,112290000.000000
+L3.OPS56.KOMISI_AGEN,c=penyewa lini,2027-03,280908000.000000
+L3.OPS56.KOMISI_AGEN,c=penyewa kantor,2027-03,208560000.000000
+L2.E5.UPAH_VARIABEL,,2027-03,62106870.967742
+L2.E5.UPAH_T,t=zona ritel,2027-03,147235098.668726
+L2.E5.UPAH_T,t=zona kantor,2027-03,28742329.099016
+L2.E5.PAKAI_M,m=bahan perawatan gedung,2027-03,1137.419355
+L2.E5.HARGA_RATA,m=bahan perawatan gedung,2027-03,152277.517564
+L2.E5.SALDO_BAHAN,m=bahan perawatan gedung,2027-03,167616189.468913
+L2.E5.ENERGI_T,t=zona ritel,2027-03,1334923208.519545
+L2.E5.ENERGI_T,t=zona kantor,2027-03,230429240.723274
+L2.E5.POOL_AIR_GERAK,,2027-03,25444821.889161
+L2.E5.FAKTOR_SERAP,,2027-03,1.000000
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.OVH_T,t=zona ritel,2027-03,2656021868.354958
+L2.E5.OVH_T,t=zona kantor,2027-03,685077605.074790
+L2.E5.HPP_T,t=zona ritel,2027-03,4284047300.835969
+L2.E5.HPP_T,t=zona kantor,2027-03,971585445.388883
+L3.OPS56.BIAYA_OPS_GEDUNG,,2027-03,4036884356.875563
+L3.OPS56.NOI_BULAN,,2027-03,4834241072.332738

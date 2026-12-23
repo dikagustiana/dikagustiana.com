@@ -1,0 +1,652 @@
+id,indeks,periode,nilai
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=pabrik,2027-01,3771.360000
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=pabrik,2027-01,1030071556.800000
+L2.E1.DISKON,p=bearing dan perkakas|c=pabrik,2027-01,20601431.136000
+L2.E1.RETUR,p=bearing dan perkakas|c=pabrik,2027-01,4037880.502656
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=pabrik,2027-01,1005432245.161344
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=pabrik,2027-01,4050.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=pabrik,2027-01,0.931200
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=pabrik,2027-01,273130.000000
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=proyek,2027-01,883.200000
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=proyek,2027-01,230094796.800000
+L2.E1.DISKON,p=bearing dan perkakas|c=proyek,2027-01,9203791.872000
+L2.E1.RETUR,p=bearing dan perkakas|c=proyek,2027-01,1325346.029568
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=proyek,2027-01,219565658.898432
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=proyek,2027-01,1000.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=proyek,2027-01,0.883200
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=proyek,2027-01,260524.000000
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=stockist dan reseller,2027-01,3283.200000
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=stockist dan reseller,2027-01,800168371.200000
+L2.E1.DISKON,p=bearing dan perkakas|c=stockist dan reseller,2027-01,24005051.136000
+L2.E1.RETUR,p=bearing dan perkakas|c=stockist dan reseller,2027-01,6209306.560512
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=stockist dan reseller,2027-01,769954013.503488
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=stockist dan reseller,2027-01,3600.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=stockist dan reseller,2027-01,0.912000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=stockist dan reseller,2027-01,243716.000000
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=terima,2027-01,6769.845124
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=simpan,2027-01,6793.170244
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=ambil dan kemas,2027-01,7937.760000
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=muat dan kirim,2027-01,7937.760000
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=retur,2027-01,46.650240
+L2.E1.STOK_TARGET,p=bearing dan perkakas,2027-01,17823.325935
+L2.E1.BELI_UNIT,p=bearing dan perkakas,2027-01,6769.845124
+L2.E1.STOK_UNIT,p=bearing dan perkakas,2027-01,17823.325935
+L2.E1.HARGA_BELI,p=bearing dan perkakas,2027-01,210100.000000
+L2.E1.BELI_RP,p=bearing dan perkakas,2027-01,1422344460.548154
+L2.E1.RABAT_BELI_RP,p=bearing dan perkakas,2027-01,19912822.447674
+L2.E1.KLAIM_TERIMA_RP,p=bearing dan perkakas,2027-01,5689377.842193
+L2.E1.PP_RP,p=bearing dan perkakas,2027-01,0.000000
+L2.E1.HPP_UNIT,p=bearing dan perkakas,2027-01,207000.068033
+L2.E1.HPP_BARANG,p=bearing dan perkakas,2027-01,1633460257.175731
+L2.E1.SALDO_DAGANG,p=bearing dan perkakas,2027-01,3689429681.219179
+L2.E1.PENYISIHAN_SALDO,p=bearing dan perkakas,2027-01,55341445.218288
+L2.E1.INSENTIF_RP,p=bearing dan perkakas,2027-01,23813280.000000
+L2.E1.KLAIM_BARANG,p=bearing dan perkakas,2027-01,1351924.399526
+L2.E1.OVH_GERAK,p=bearing dan perkakas,2027-01,1019698.603831
+L2.E1.OVH_PRODUK,p=bearing dan perkakas,2027-01,36281671.702269
+L2.E1.UPAH_PRODUK,p=bearing dan perkakas,2027-01,21426069.210659
+L3.OPS35.LANDED_ASUMSI,p=bearing dan perkakas,2027-01,210100.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=pabrik,2027-01,602.370000
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=pabrik,2027-01,628030962.000000
+L2.E1.DISKON,p=valve dan kabel|c=pabrik,2027-01,12560619.240000
+L2.E1.RETUR,p=valve dan kabel|c=pabrik,2027-01,3692822.056560
+L2.E1.PDPT_NETO,p=valve dan kabel|c=pabrik,2027-01,611777520.703440
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=pabrik,2027-01,675.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=pabrik,2027-01,0.892400
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=pabrik,2027-01,1042600.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=proyek,2027-01,507.840000
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=proyek,2027-01,505036723.200000
+L2.E1.DISKON,p=valve dan kabel|c=proyek,2027-01,20201468.928000
+L2.E1.RETUR,p=valve dan kabel|c=proyek,2027-01,4848352.542720
+L2.E1.PDPT_NETO,p=valve dan kabel|c=proyek,2027-01,479986901.729280
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=proyek,2027-01,600.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=proyek,2027-01,0.846400
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=proyek,2027-01,994480.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=stockist dan reseller,2027-01,419.520000
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=stockist dan reseller,2027-01,390287846.400000
+L2.E1.DISKON,p=valve dan kabel|c=stockist dan reseller,2027-01,11708635.392000
+L2.E1.RETUR,p=valve dan kabel|c=stockist dan reseller,2027-01,2271475.266048
+L2.E1.PDPT_NETO,p=valve dan kabel|c=stockist dan reseller,2027-01,376307735.741952
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=stockist dan reseller,2027-01,480.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=stockist dan reseller,2027-01,0.874000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=stockist dan reseller,2027-01,930320.000000
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=terima,2027-01,1973.971416
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=simpan,2027-01,1979.576286
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=ambil dan kemas,2027-01,1529.730000
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=muat dan kirim,2027-01,1529.730000
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=retur,2027-01,11.209740
+L2.E1.STOK_TARGET,p=valve dan kabel,2027-01,4439.071374
+L2.E1.BELI_UNIT,p=valve dan kabel,2027-01,1973.971416
+L2.E1.STOK_UNIT,p=valve dan kabel,2027-01,4439.071374
+L2.E1.HARGA_BELI,p=valve dan kabel,2027-01,802000.000000
+L2.E1.BELI_RP,p=valve dan kabel,2027-01,1583125075.517295
+L2.E1.RABAT_BELI_RP,p=valve dan kabel,2027-01,23746876.132759
+L2.E1.KLAIM_TERIMA_RP,p=valve dan kabel,2027-01,6332500.302069
+L2.E1.PP_RP,p=valve dan kabel,2027-01,0.000000
+L2.E1.HPP_UNIT,p=valve dan kabel,2027-01,789954.078729
+L2.E1.HPP_BARANG,p=valve dan kabel,2027-01,1199561273.019823
+L2.E1.SALDO_DAGANG,p=valve dan kabel,2027-01,3506662537.813930
+L2.E1.PENYISIHAN_SALDO,p=valve dan kabel,2027-01,105199876.134418
+L2.E1.INSENTIF_RP,p=valve dan kabel,2027-01,18356760.000000
+L2.E1.KLAIM_BARANG,p=valve dan kabel,2027-01,2833657.547038
+L2.E1.OVH_GERAK,p=valve dan kabel,2027-01,647637.447251
+L2.E1.OVH_PRODUK,p=valve dan kabel,2027-01,30023195.969745
+L2.E1.UPAH_PRODUK,p=valve dan kabel,2027-01,9648359.532817
+L3.OPS35.LANDED_ASUMSI,p=valve dan kabel,2027-01,802000.000000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=pabrik,2027-01,17110.800000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=pabrik,2027-01,1258122902.400000
+L2.E1.DISKON,p=bahan kimia|c=pabrik,2027-01,25162458.048000
+L2.E1.RETUR,p=bahan kimia|c=pabrik,2027-01,3698881.333056
+L2.E1.PDPT_NETO,p=bahan kimia|c=pabrik,2027-01,1229261563.018944
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=pabrik,2027-01,18000.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=pabrik,2027-01,0.950600
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=pabrik,2027-01,73528.000000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=proyek,2027-01,1803.200000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=proyek,2027-01,126466350.080000
+L2.E1.DISKON,p=bahan kimia|c=proyek,2027-01,5058654.003200
+L2.E1.RETUR,p=bahan kimia|c=proyek,2027-01,485630.784307
+L2.E1.PDPT_NETO,p=bahan kimia|c=proyek,2027-01,120922065.292493
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=proyek,2027-01,2000.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=proyek,2027-01,0.901600
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=proyek,2027-01,70134.400000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=stockist dan reseller,2027-01,8379.000000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=stockist dan reseller,2027-01,549742838.400000
+L2.E1.DISKON,p=bahan kimia|c=stockist dan reseller,2027-01,16492285.152000
+L2.E1.RETUR,p=bahan kimia|c=stockist dan reseller,2027-01,2666252.766240
+L2.E1.PDPT_NETO,p=bahan kimia|c=stockist dan reseller,2027-01,530584300.481760
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=stockist dan reseller,2027-01,9000.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=stockist dan reseller,2027-01,0.931000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=stockist dan reseller,2027-01,65609.600000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=terima,2027-01,10528.280834
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=simpan,2027-01,10578.500934
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=ambil dan kemas,2027-01,27293.000000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=muat dan kirim,2027-01,27293.000000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=retur,2027-01,100.440200
+L2.E1.STOK_TARGET,p=bahan kimia,2027-01,36995.802968
+L2.E1.BELI_UNIT,p=bahan kimia,2027-01,10528.280834
+L2.E1.STOK_UNIT,p=bahan kimia,2027-01,36995.802968
+L2.E1.HARGA_BELI,p=bahan kimia,2027-01,56560.000000
+L2.E1.BELI_RP,p=bahan kimia,2027-01,595479563.947114
+L2.E1.RABAT_BELI_RP,p=bahan kimia,2027-01,7443494.549339
+L2.E1.KLAIM_TERIMA_RP,p=bahan kimia,2027-01,4168356.947630
+L2.E1.PP_RP,p=bahan kimia,2027-01,0.000000
+L2.E1.HPP_UNIT,p=bahan kimia,2027-01,55734.061918
+L2.E1.HPP_BARANG,p=bahan kimia,2027-01,1515551811.602351
+L2.E1.SALDO_DAGANG,p=bahan kimia,2027-01,2061926373.310575
+L2.E1.PENYISIHAN_SALDO,p=bahan kimia,2027-01,41238527.466212
+L2.E1.INSENTIF_RP,p=bahan kimia,2027-01,0.000000
+L2.E1.KLAIM_BARANG,p=bahan kimia,2027-01,839691.048879
+L2.E1.OVH_GERAK,p=bahan kimia,2027-01,1069964.622367
+L2.E1.OVH_PRODUK,p=bahan kimia,2027-01,71291265.755872
+L2.E1.UPAH_PRODUK,p=bahan kimia,2027-01,43722617.494319
+L3.OPS35.LANDED_ASUMSI,p=bahan kimia,2027-01,56560.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=pabrik,2027-01,2488.050000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=pabrik,2027-01,473202229.500000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=pabrik,2027-01,9464044.590000
+L2.E1.RETUR,p=alat safety dan suku cadang|c=pabrik,2027-01,3709905.479280
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=pabrik,2027-01,460028279.430720
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=pabrik,2027-01,2700.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=pabrik,2027-01,0.921500
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=pabrik,2027-01,190190.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=proyek,2027-01,1092.500000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=proyek,2027-01,198192610.000000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=proyek,2027-01,7927704.400000
+L2.E1.RETUR,p=alat safety dan suku cadang|c=proyek,2027-01,1902649.056000
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=proyek,2027-01,188362256.544000
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=proyek,2027-01,1250.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=proyek,2027-01,0.874000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=proyek,2027-01,181412.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,2166.000000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,367587528.000000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,11027625.840000
+L2.E1.RETUR,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,4193144.449402
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,345235559.667398
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,2400.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,0.902500
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,169708.000000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=terima,2027-01,2530.241535
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=simpan,2027-01,2558.652235
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=ambil dan kemas,2027-01,5746.550000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=muat dan kirim,2027-01,5746.550000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=retur,2027-01,56.821400
+L2.E1.STOK_TARGET,p=alat safety dan suku cadang,2027-01,7780.345548
+L2.E1.BELI_UNIT,p=alat safety dan suku cadang,2027-01,2530.241535
+L2.E1.STOK_UNIT,p=alat safety dan suku cadang,2027-01,7780.345548
+L2.E1.HARGA_BELI,p=alat safety dan suku cadang,2027-01,146300.000000
+L2.E1.BELI_RP,p=alat safety dan suku cadang,2027-01,370174336.501036
+L2.E1.RABAT_BELI_RP,p=alat safety dan suku cadang,2027-01,3701743.365010
+L2.E1.KLAIM_TERIMA_RP,p=alat safety dan suku cadang,2027-01,1480697.346004
+L2.E1.PP_RP,p=alat safety dan suku cadang,2027-01,0.000000
+L2.E1.HPP_UNIT,p=alat safety dan suku cadang,2027-01,144241.161603
+L2.E1.HPP_BARANG,p=alat safety dan suku cadang,2027-01,820693062.466972
+L2.E1.SALDO_DAGANG,p=alat safety dan suku cadang,2027-01,1122246079.568203
+L2.E1.PENYISIHAN_SALDO,p=alat safety dan suku cadang,2027-01,47134335.341865
+L2.E1.INSENTIF_RP,p=alat safety dan suku cadang,2027-01,0.000000
+L2.E1.KLAIM_BARANG,p=alat safety dan suku cadang,2027-01,1229397.710982
+L2.E1.OVH_GERAK,p=alat safety dan suku cadang,2027-01,599191.254573
+L2.E1.OVH_PRODUK,p=alat safety dan suku cadang,2027-01,28978422.500136
+L2.E1.UPAH_PRODUK,p=alat safety dan suku cadang,2027-01,13978413.839959
+L3.OPS35.LANDED_ASUMSI,p=alat safety dan suku cadang,2027-01,146300.000000
+L2.E1.BIAYA_SALURAN,c=pabrik,2027-01,0.000000
+L2.E1.TRIP,c=pabrik,2027-01,26.636200
+L2.E1.BIAYA_KIRIM,c=pabrik,2027-01,17618350.411008
+L2.E1.BIAYA_SALURAN,c=proyek,2027-01,15132553.236963
+L2.E1.TRIP,c=proyek,2027-01,8.930708
+L2.E1.BIAYA_KIRIM,c=proyek,2027-01,11053241.919107
+L2.E1.BIAYA_SALURAN,c=stockist dan reseller,2027-01,0.000000
+L2.E1.TRIP,c=stockist dan reseller,2027-01,8.548632
+L2.E1.BIAYA_KIRIM,c=stockist dan reseller,2027-01,3685168.902620
+L2.E1.JAM_ORANG,s=terima,2027-01,76.680425
+L2.E1.UTILISASI,s=terima,2027-01,0.424368
+L2.E1.JAM_ORANG,s=simpan,2027-01,41.159604
+L2.E1.UTILISASI,s=simpan,2027-01,0.351120
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-01,221.948080
+L2.E1.UTILISASI,s=ambil dan kemas,2027-01,0.873337
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-01,406.352648
+L2.E1.UTILISASI,s=muat dan kirim,2027-01,0.717055
+L2.E1.JAM_ORANG,s=retur,2027-01,9.531957
+L2.E1.UTILISASI,s=retur,2027-01,0.051712
+L2.E1.KLAIM_TERHITUNG,r=pemasok impor,2027-01,99991714.029676
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok impor,2027-01,187726379.242812
+L2.E1.KLAIM_TERHITUNG,r=pemasok lokal,2027-01,20908865.609426
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok lokal,2027-01,19222666.769956
+L2.E1.UTIL_RUANG,,2027-01,0.102770
+L2.E1.SALDO_PEMBIAYAAN,,2027-01,3229103141.394636
+L2.E1.UPAH_VARIABEL,,2027-01,21212020.077754
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L3.OPS35.JAM_AWAK_UNIT,,2027-01,0.009560
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=pabrik,2027-02,3846.787200
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=pabrik,2027-02,1050672987.936000
+L2.E1.DISKON,p=bearing dan perkakas|c=pabrik,2027-02,21013459.758720
+L2.E1.RETUR,p=bearing dan perkakas|c=pabrik,2027-02,4118638.112709
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=pabrik,2027-02,1025540890.064571
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=pabrik,2027-02,4131.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=pabrik,2027-02,0.931200
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=pabrik,2027-02,273130.000000
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=proyek,2027-02,927.360000
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=proyek,2027-02,241599536.640000
+L2.E1.DISKON,p=bearing dan perkakas|c=proyek,2027-02,9663981.465600
+L2.E1.RETUR,p=bearing dan perkakas|c=proyek,2027-02,1391613.331046
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=proyek,2027-02,230543941.843354
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=proyek,2027-02,1050.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=proyek,2027-02,0.883200
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=proyek,2027-02,260524.000000
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=stockist dan reseller,2027-02,3119.040000
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=stockist dan reseller,2027-02,760159952.640000
+L2.E1.DISKON,p=bearing dan perkakas|c=stockist dan reseller,2027-02,22804798.579200
+L2.E1.RETUR,p=bearing dan perkakas|c=stockist dan reseller,2027-02,5898841.232486
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=stockist dan reseller,2027-02,731456312.828314
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=stockist dan reseller,2027-02,3420.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=stockist dan reseller,2027-02,0.912000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=stockist dan reseller,2027-02,243716.000000
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=terima,2027-02,6252.523783
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=simpan,2027-02,6275.475597
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=ambil dan kemas,2027-02,7893.187200
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=muat dan kirim,2027-02,7893.187200
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=retur,2027-02,45.903629
+L2.E1.STOK_TARGET,p=bearing dan perkakas,2027-02,16176.552000
+L2.E1.BELI_UNIT,p=bearing dan perkakas,2027-02,6252.523783
+L2.E1.STOK_UNIT,p=bearing dan perkakas,2027-02,16176.552000
+L2.E1.HARGA_BELI,p=bearing dan perkakas,2027-02,214510.000000
+L2.E1.BELI_RP,p=bearing dan perkakas,2027-02,1341228876.593037
+L2.E1.RABAT_BELI_RP,p=bearing dan perkakas,2027-02,18777204.272303
+L2.E1.KLAIM_TERIMA_RP,p=bearing dan perkakas,2027-02,5364915.506372
+L2.E1.PP_RP,p=bearing dan perkakas,2027-02,0.000000
+L2.E1.HPP_UNIT,p=bearing dan perkakas,2027-02,208163.894339
+L2.E1.HPP_BARANG,p=bearing dan perkakas,2027-02,1633521108.166348
+L2.E1.SALDO_DAGANG,p=bearing dan perkakas,2027-02,3367374061.303319
+L2.E1.PENYISIHAN_SALDO,p=bearing dan perkakas,2027-02,50510610.919550
+L2.E1.INSENTIF_RP,p=bearing dan perkakas,2027-02,23679561.600000
+L2.E1.KLAIM_BARANG,p=bearing dan perkakas,2027-02,1337766.938944
+L2.E1.OVH_GERAK,p=bearing dan perkakas,2027-02,991731.256623
+L2.E1.OVH_PRODUK,p=bearing dan perkakas,2027-02,35273826.614976
+L2.E1.UPAH_PRODUK,p=bearing dan perkakas,2027-02,21494846.619146
+L3.OPS35.LANDED_ASUMSI,p=bearing dan perkakas,2027-02,210100.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=pabrik,2027-02,614.417400
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=pabrik,2027-02,640591581.240000
+L2.E1.DISKON,p=valve dan kabel|c=pabrik,2027-02,12811831.624800
+L2.E1.RETUR,p=valve dan kabel|c=pabrik,2027-02,3766678.497691
+L2.E1.PDPT_NETO,p=valve dan kabel|c=pabrik,2027-02,624013071.117509
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=pabrik,2027-02,688.500000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=pabrik,2027-02,0.892400
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=pabrik,2027-02,1042600.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=proyek,2027-02,533.232000
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=proyek,2027-02,530288559.360000
+L2.E1.DISKON,p=valve dan kabel|c=proyek,2027-02,21211542.374400
+L2.E1.RETUR,p=valve dan kabel|c=proyek,2027-02,5090770.169856
+L2.E1.PDPT_NETO,p=valve dan kabel|c=proyek,2027-02,503986246.815744
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=proyek,2027-02,630.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=proyek,2027-02,0.846400
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=proyek,2027-02,994480.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=stockist dan reseller,2027-02,398.544000
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=stockist dan reseller,2027-02,370773454.080000
+L2.E1.DISKON,p=valve dan kabel|c=stockist dan reseller,2027-02,11123203.622400
+L2.E1.RETUR,p=valve dan kabel|c=stockist dan reseller,2027-02,2157901.502746
+L2.E1.PDPT_NETO,p=valve dan kabel|c=stockist dan reseller,2027-02,357492348.954854
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=stockist dan reseller,2027-02,456.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=stockist dan reseller,2027-02,0.874000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=stockist dan reseller,2027-02,930320.000000
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=terima,2027-02,1273.155789
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=simpan,2027-02,1278.860833
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=ambil dan kemas,2027-02,1546.193400
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=muat dan kirim,2027-02,1546.193400
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=retur,2027-02,11.410088
+L2.E1.STOK_TARGET,p=valve dan kabel,2027-02,4163.348121
+L2.E1.BELI_UNIT,p=valve dan kabel,2027-02,1273.155789
+L2.E1.STOK_UNIT,p=valve dan kabel,2027-02,4163.348121
+L2.E1.HARGA_BELI,p=valve dan kabel,2027-02,818931.250000
+L2.E1.BELI_RP,p=valve dan kabel,2027-02,1042627061.504574
+L2.E1.RABAT_BELI_RP,p=valve dan kabel,2027-02,15639405.922569
+L2.E1.KLAIM_TERIMA_RP,p=valve dan kabel,2027-02,4170508.246018
+L2.E1.PP_RP,p=valve dan kabel,2027-02,0.000000
+L2.E1.HPP_UNIT,p=valve dan kabel,2027-02,793652.165302
+L2.E1.HPP_BARANG,p=valve dan kabel,2027-02,1218084098.520006
+L2.E1.SALDO_DAGANG,p=valve dan kabel,2027-02,3304250251.475877
+L2.E1.PENYISIHAN_SALDO,p=valve dan kabel,2027-02,99127507.544276
+L2.E1.INSENTIF_RP,p=valve dan kabel,2027-02,18554320.800000
+L2.E1.KLAIM_BARANG,p=valve dan kabel,2027-02,2897805.236781
+L2.E1.OVH_GERAK,p=valve dan kabel,2027-02,530545.708724
+L2.E1.OVH_PRODUK,p=valve dan kabel,2027-02,27348719.388935
+L2.E1.UPAH_PRODUK,p=valve dan kabel,2027-02,8406140.687492
+L3.OPS35.LANDED_ASUMSI,p=valve dan kabel,2027-02,802000.000000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=pabrik,2027-02,17453.016000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=pabrik,2027-02,1283285360.448000
+L2.E1.DISKON,p=bahan kimia|c=pabrik,2027-02,25665707.208960
+L2.E1.RETUR,p=bahan kimia|c=pabrik,2027-02,3772858.959717
+L2.E1.PDPT_NETO,p=bahan kimia|c=pabrik,2027-02,1253846794.279323
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=pabrik,2027-02,18360.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=pabrik,2027-02,0.950600
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=pabrik,2027-02,73528.000000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=proyek,2027-02,1893.360000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=proyek,2027-02,132789667.584000
+L2.E1.DISKON,p=bahan kimia|c=proyek,2027-02,5311586.703360
+L2.E1.RETUR,p=bahan kimia|c=proyek,2027-02,509912.323523
+L2.E1.PDPT_NETO,p=bahan kimia|c=proyek,2027-02,126968168.557117
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=proyek,2027-02,2100.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=proyek,2027-02,0.901600
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=proyek,2027-02,70134.400000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=stockist dan reseller,2027-02,7960.050000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=stockist dan reseller,2027-02,522255696.480000
+L2.E1.DISKON,p=bahan kimia|c=stockist dan reseller,2027-02,15667670.894400
+L2.E1.RETUR,p=bahan kimia|c=stockist dan reseller,2027-02,2532940.127928
+L2.E1.PDPT_NETO,p=bahan kimia|c=stockist dan reseller,2027-02,504055085.457672
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=stockist dan reseller,2027-02,8550.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=stockist dan reseller,2027-02,0.931000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=stockist dan reseller,2027-02,65609.600000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=terima,2027-02,23663.792422
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=simpan,2027-02,23713.658791
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=ambil dan kemas,2027-02,27306.426000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=muat dan kirim,2027-02,27306.426000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=retur,2027-02,99.732738
+L2.E1.STOK_TARGET,p=bahan kimia,2027-02,33089.406000
+L2.E1.BELI_UNIT,p=bahan kimia,2027-02,23663.792422
+L2.E1.STOK_UNIT,p=bahan kimia,2027-02,33089.406000
+L2.E1.HARGA_BELI,p=bahan kimia,2027-02,57736.000000
+L2.E1.BELI_RP,p=bahan kimia,2027-02,1366252719.281420
+L2.E1.RABAT_BELI_RP,p=bahan kimia,2027-02,17078158.991018
+L2.E1.KLAIM_TERIMA_RP,p=bahan kimia,2027-02,9563769.034970
+L2.E1.PP_RP,p=bahan kimia,2027-02,0.000000
+L2.E1.HPP_UNIT,p=bahan kimia,2027-02,56229.378800
+L2.E1.HPP_BARANG,p=bahan kimia,2027-02,1529815461.311990
+L2.E1.SALDO_DAGANG,p=bahan kimia,2027-02,1860596744.225893
+L2.E1.PENYISIHAN_SALDO,p=bahan kimia,2027-02,37211934.884518
+L2.E1.INSENTIF_RP,p=bahan kimia,2027-02,0.000000
+L2.E1.KLAIM_BARANG,p=bahan kimia,2027-02,841186.485558
+L2.E1.OVH_GERAK,p=bahan kimia,2027-02,1413100.636284
+L2.E1.OVH_PRODUK,p=bahan kimia,2027-02,78156576.076631
+L2.E1.UPAH_PRODUK,p=bahan kimia,2027-02,48971545.221469
+L3.OPS35.LANDED_ASUMSI,p=bahan kimia,2027-02,56560.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=pabrik,2027-02,2537.811000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=pabrik,2027-02,482666274.090000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=pabrik,2027-02,9653325.481800
+L2.E1.RETUR,p=alat safety dan suku cadang|c=pabrik,2027-02,3784103.588866
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=pabrik,2027-02,469228845.019334
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=pabrik,2027-02,2754.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=pabrik,2027-02,0.921500
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=pabrik,2027-02,190190.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=proyek,2027-02,1147.125000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=proyek,2027-02,208102240.500000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=proyek,2027-02,8324089.620000
+L2.E1.RETUR,p=alat safety dan suku cadang|c=proyek,2027-02,1997781.508800
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=proyek,2027-02,197780369.371200
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=proyek,2027-02,1312.500000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=proyek,2027-02,0.874000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=proyek,2027-02,181412.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,2057.700000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,349208151.600000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,10476244.548000
+L2.E1.RETUR,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,3983487.226932
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,327973781.684028
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,2280.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,0.902500
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,169708.000000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=terima,2027-02,4865.874690
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=simpan,2027-02,4894.107759
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=ambil dan kemas,2027-02,5742.636000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=muat dan kirim,2027-02,5742.636000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=retur,2027-02,56.466138
+L2.E1.STOK_TARGET,p=alat safety dan suku cadang,2027-02,6900.306000
+L2.E1.BELI_UNIT,p=alat safety dan suku cadang,2027-02,4865.874690
+L2.E1.STOK_UNIT,p=alat safety dan suku cadang,2027-02,6900.306000
+L2.E1.HARGA_BELI,p=alat safety dan suku cadang,2027-02,149380.000000
+L2.E1.BELI_RP,p=alat safety dan suku cadang,2027-02,726864361.254901
+L2.E1.RABAT_BELI_RP,p=alat safety dan suku cadang,2027-02,7268643.612549
+L2.E1.KLAIM_TERIMA_RP,p=alat safety dan suku cadang,2027-02,2907457.445020
+L2.E1.PP_RP,p=alat safety dan suku cadang,2027-02,0.000000
+L2.E1.HPP_UNIT,p=alat safety dan suku cadang,2027-02,145637.900343
+L2.E1.HPP_BARANG,p=alat safety dan suku cadang,2027-02,828121839.696918
+L2.E1.SALDO_DAGANG,p=alat safety dan suku cadang,2027-02,1004946077.566137
+L2.E1.PENYISIHAN_SALDO,p=alat safety dan suku cadang,2027-02,42207735.257778
+L2.E1.INSENTIF_RP,p=alat safety dan suku cadang,2027-02,0.000000
+L2.E1.KLAIM_BARANG,p=alat safety dan suku cadang,2027-02,1233541.466822
+L2.E1.OVH_GERAK,p=alat safety dan suku cadang,2027-02,740478.715573
+L2.E1.OVH_PRODUK,p=alat safety dan suku cadang,2027-02,31980171.569995
+L2.E1.UPAH_PRODUK,p=alat safety dan suku cadang,2027-02,16006679.427385
+L3.OPS35.LANDED_ASUMSI,p=alat safety dan suku cadang,2027-02,146300.000000
+L2.E1.BIAYA_SALURAN,c=pabrik,2027-02,0.000000
+L2.E1.TRIP,c=pabrik,2027-02,27.168924
+L2.E1.BIAYA_KIRIM,c=pabrik,2027-02,17990514.409984
+L2.E1.BIAYA_SALURAN,c=proyek,2027-02,15889180.898811
+L2.E1.TRIP,c=proyek,2027-02,9.377244
+L2.E1.BIAYA_KIRIM,c=proyek,2027-02,11619275.976652
+L2.E1.BIAYA_SALURAN,c=stockist dan reseller,2027-02,0.000000
+L2.E1.TRIP,c=stockist dan reseller,2027-02,8.121200
+L2.E1.BIAYA_KIRIM,c=stockist dan reseller,2027-02,3505348.671418
+L2.E1.JAM_ORANG,s=terima,2027-02,95.247152
+L2.E1.UTILISASI,s=terima,2027-02,0.760276
+L2.E1.JAM_ORANG,s=simpan,2027-02,53.725991
+L2.E1.UTILISASI,s=simpan,2027-02,0.627814
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-02,221.929732
+L2.E1.UTILISASI,s=ambil dan kemas,2027-02,0.945701
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-02,412.639600
+L2.E1.UTILISASI,s=muat dan kirim,2027-02,0.776470
+L2.E1.JAM_ORANG,s=retur,2027-02,9.479681
+L2.E1.UTILISASI,s=retur,2027-02,0.055602
+L2.E1.KLAIM_TERHITUNG,r=pemasok impor,2027-02,97111955.115612
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok impor,2027-02,201854135.276023
+L2.E1.KLAIM_TERHITUNG,r=pemasok lokal,2027-02,32202290.443311
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok lokal,2027-02,32777331.344084
+L2.E1.UTIL_RUANG,,2027-02,0.093514
+L2.E1.SALDO_PEMBIAYAAN,,2027-02,2999074750.259266
+L2.E1.UPAH_VARIABEL,,2027-02,27315771.955491
+L2.E1.FAKTOR_SERAP,,2027-02,1.000000
+L2.E1.IDLE,,2027-02,0.000000
+L3.OPS35.JAM_AWAK_UNIT,,2027-02,0.009712
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=pabrik,2027-03,2941.660800
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=pabrik,2027-03,803455814.304000
+L2.E1.DISKON,p=bearing dan perkakas|c=pabrik,2027-03,16069116.286080
+L2.E1.RETUR,p=bearing dan perkakas|c=pabrik,2027-03,3149546.792072
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=pabrik,2027-03,784237151.225848
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=pabrik,2027-03,3159.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=pabrik,2027-03,0.931200
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=pabrik,2027-03,273130.000000
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=proyek,2027-03,574.080000
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=proyek,2027-03,149561617.920000
+L2.E1.DISKON,p=bearing dan perkakas|c=proyek,2027-03,5982464.716800
+L2.E1.RETUR,p=bearing dan perkakas|c=proyek,2027-03,861474.919219
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=proyek,2027-03,142717678.283981
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=proyek,2027-03,650.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=proyek,2027-03,0.883200
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=proyek,2027-03,260524.000000
+L2.E1.VOL_JUAL_BP,p=bearing dan perkakas|c=stockist dan reseller,2027-03,2954.880000
+L2.E1.PDPT_KOTOR,p=bearing dan perkakas|c=stockist dan reseller,2027-03,720151534.080000
+L2.E1.DISKON,p=bearing dan perkakas|c=stockist dan reseller,2027-03,21604546.022400
+L2.E1.RETUR,p=bearing dan perkakas|c=stockist dan reseller,2027-03,5588375.904461
+L2.E1.PDPT_NETO,p=bearing dan perkakas|c=stockist dan reseller,2027-03,692958612.153139
+L3.OPS35.VOLUME_RFQ,p=bearing dan perkakas|c=stockist dan reseller,2027-03,3240.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bearing dan perkakas|c=stockist dan reseller,2027-03,0.912000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bearing dan perkakas|c=stockist dan reseller,2027-03,243716.000000
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=terima,2027-03,4909.883983
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=simpan,2027-03,4929.309065
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=ambil dan kemas,2027-03,6470.620800
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=muat dan kirim,2027-03,6470.620800
+L2.E1.UNIT_AKTIVITAS,p=bearing dan perkakas|s=retur,2027-03,38.850163
+L2.E1.STOK_TARGET,p=bearing dan perkakas,2027-03,14611.079226
+L2.E1.BELI_UNIT,p=bearing dan perkakas,2027-03,4909.883983
+L2.E1.STOK_UNIT,p=bearing dan perkakas,2027-03,14611.079226
+L2.E1.HARGA_BELI,p=bearing dan perkakas,2027-03,212620.000000
+L2.E1.BELI_RP,p=bearing dan perkakas,2027-03,1043939532.503555
+L2.E1.RABAT_BELI_RP,p=bearing dan perkakas,2027-03,14615153.455050
+L2.E1.KLAIM_TERIMA_RP,p=bearing dan perkakas,2027-03,4175758.130014
+L2.E1.PP_RP,p=bearing dan perkakas,2027-03,0.000000
+L2.E1.HPP_UNIT,p=bearing dan perkakas,2027-03,208504.539037
+L2.E1.HPP_BARANG,p=bearing dan perkakas,2027-03,1341053371.818422
+L2.E1.SALDO_DAGANG,p=bearing dan perkakas,2027-03,3046476338.811511
+L2.E1.PENYISIHAN_SALDO,p=bearing dan perkakas,2027-03,45697145.082173
+L2.E1.INSENTIF_RP,p=bearing dan perkakas,2027-03,19411862.400000
+L2.E1.KLAIM_BARANG,p=bearing dan perkakas,2027-03,1134060.951735
+L2.E1.OVH_GERAK,p=bearing dan perkakas,2027-03,804258.882294
+L2.E1.OVH_PRODUK,p=bearing dan perkakas,2027-03,31131994.933396
+L2.E1.UPAH_PRODUK,p=bearing dan perkakas,2027-03,20828779.308279
+L3.OPS35.LANDED_ASUMSI,p=bearing dan perkakas,2027-03,210100.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=pabrik,2027-03,469.848600
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=pabrik,2027-03,489864150.360000
+L2.E1.DISKON,p=valve dan kabel|c=pabrik,2027-03,9797283.007200
+L2.E1.RETUR,p=valve dan kabel|c=pabrik,2027-03,2880401.204117
+L2.E1.PDPT_NETO,p=valve dan kabel|c=pabrik,2027-03,477186466.148683
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=pabrik,2027-03,526.500000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=pabrik,2027-03,0.892400
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=pabrik,2027-03,1042600.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=proyek,2027-03,330.096000
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=proyek,2027-03,328273870.080000
+L2.E1.DISKON,p=valve dan kabel|c=proyek,2027-03,13130954.803200
+L2.E1.RETUR,p=valve dan kabel|c=proyek,2027-03,3151429.152768
+L2.E1.PDPT_NETO,p=valve dan kabel|c=proyek,2027-03,311991486.124032
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=proyek,2027-03,390.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=proyek,2027-03,0.846400
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=proyek,2027-03,994480.000000
+L2.E1.VOL_JUAL_BP,p=valve dan kabel|c=stockist dan reseller,2027-03,377.568000
+L2.E1.PDPT_KOTOR,p=valve dan kabel|c=stockist dan reseller,2027-03,351259061.760000
+L2.E1.DISKON,p=valve dan kabel|c=stockist dan reseller,2027-03,10537771.852800
+L2.E1.RETUR,p=valve dan kabel|c=stockist dan reseller,2027-03,2044327.739443
+L2.E1.PDPT_NETO,p=valve dan kabel|c=stockist dan reseller,2027-03,338676962.167757
+L3.OPS35.VOLUME_RFQ,p=valve dan kabel|c=stockist dan reseller,2027-03,432.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=valve dan kabel|c=stockist dan reseller,2027-03,0.874000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=valve dan kabel|c=stockist dan reseller,2027-03,930320.000000
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=terima,2027-03,395.479158
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=simpan,2027-03,399.671888
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=ambil dan kemas,2027-03,1177.512600
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=muat dan kirim,2027-03,1177.512600
+L2.E1.UNIT_AKTIVITAS,p=valve dan kabel|s=retur,2027-03,8.385460
+L2.E1.STOK_TARGET,p=valve dan kabel,2027-03,3380.600690
+L2.E1.BELI_UNIT,p=valve dan kabel,2027-03,395.479158
+L2.E1.STOK_UNIT,p=valve dan kabel,2027-03,3380.600690
+L2.E1.HARGA_BELI,p=valve dan kabel,2027-03,811675.000000
+L2.E1.BELI_RP,p=valve dan kabel,2027-03,321000545.477919
+L2.E1.RABAT_BELI_RP,p=valve dan kabel,2027-03,4815008.182169
+L2.E1.KLAIM_TERIMA_RP,p=valve dan kabel,2027-03,1284002.181912
+L2.E1.PP_RP,p=valve dan kabel,2027-03,0.000000
+L2.E1.HPP_UNIT,p=valve dan kabel,2027-03,794153.375244
+L2.E1.HPP_BARANG,p=valve dan kabel,2027-03,928466264.637806
+L2.E1.SALDO_DAGANG,p=valve dan kabel,2027-03,2684715448.571238
+L2.E1.PENYISIHAN_SALDO,p=valve dan kabel,2027-03,80541463.457137
+L2.E1.INSENTIF_RP,p=valve dan kabel,2027-03,14130151.200000
+L2.E1.KLAIM_BARANG,p=valve dan kabel,2027-03,2130989.134179
+L2.E1.OVH_GERAK,p=valve dan kabel,2027-03,303778.007918
+L2.E1.OVH_PRODUK,p=valve dan kabel,2027-03,20381795.625171
+L2.E1.UPAH_PRODUK,p=valve dan kabel,2027-03,6217120.660595
+L3.OPS35.LANDED_ASUMSI,p=valve dan kabel,2027-03,802000.000000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=pabrik,2027-03,13346.424000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=pabrik,2027-03,981335863.872000
+L2.E1.DISKON,p=bahan kimia|c=pabrik,2027-03,19626717.277440
+L2.E1.RETUR,p=bahan kimia|c=pabrik,2027-03,2885127.439784
+L2.E1.PDPT_NETO,p=bahan kimia|c=pabrik,2027-03,958824019.154776
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=pabrik,2027-03,14040.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=pabrik,2027-03,0.950600
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=pabrik,2027-03,73528.000000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=proyek,2027-03,1172.080000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=proyek,2027-03,82203127.552000
+L2.E1.DISKON,p=bahan kimia|c=proyek,2027-03,3288125.102080
+L2.E1.RETUR,p=bahan kimia|c=proyek,2027-03,315660.009800
+L2.E1.PDPT_NETO,p=bahan kimia|c=proyek,2027-03,78599342.440120
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=proyek,2027-03,1300.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=proyek,2027-03,0.901600
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=proyek,2027-03,70134.400000
+L2.E1.VOL_JUAL_BP,p=bahan kimia|c=stockist dan reseller,2027-03,7541.100000
+L2.E1.PDPT_KOTOR,p=bahan kimia|c=stockist dan reseller,2027-03,494768554.560000
+L2.E1.DISKON,p=bahan kimia|c=stockist dan reseller,2027-03,14843056.636800
+L2.E1.RETUR,p=bahan kimia|c=stockist dan reseller,2027-03,2399627.489616
+L2.E1.PDPT_NETO,p=bahan kimia|c=stockist dan reseller,2027-03,477525870.433584
+L3.OPS35.VOLUME_RFQ,p=bahan kimia|c=stockist dan reseller,2027-03,8100.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=bahan kimia|c=stockist dan reseller,2027-03,0.931000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=bahan kimia|c=stockist dan reseller,2027-03,65609.600000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=terima,2027-03,19082.119333
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=simpan,2027-03,19123.335879
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=ambil dan kemas,2027-03,22059.604000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=muat dan kirim,2027-03,22059.604000
+L2.E1.UNIT_AKTIVITAS,p=bahan kimia|s=retur,2027-03,82.433092
+L2.E1.STOK_TARGET,p=bahan kimia,2027-03,29887.205419
+L2.E1.BELI_UNIT,p=bahan kimia,2027-03,19082.119333
+L2.E1.STOK_UNIT,p=bahan kimia,2027-03,29887.205419
+L2.E1.HARGA_BELI,p=bahan kimia,2027-03,57232.000000
+L2.E1.BELI_RP,p=bahan kimia,2027-03,1092107853.648149
+L2.E1.RABAT_BELI_RP,p=bahan kimia,2027-03,13651348.170602
+L2.E1.KLAIM_TERIMA_RP,p=bahan kimia,2027-03,7644754.975537
+L2.E1.PP_RP,p=bahan kimia,2027-03,0.000000
+L2.E1.HPP_UNIT,p=bahan kimia,2027-03,56332.128124
+L2.E1.HPP_BARANG,p=bahan kimia,2027-03,1238020807.392730
+L2.E1.SALDO_DAGANG,p=bahan kimia,2027-03,1683609884.951714
+L2.E1.PENYISIHAN_SALDO,p=bahan kimia,2027-03,33672197.699034
+L2.E1.INSENTIF_RP,p=bahan kimia,2027-03,0.000000
+L2.E1.KLAIM_BARANG,p=bahan kimia,2027-03,696544.725030
+L2.E1.OVH_GERAK,p=bahan kimia,2027-03,1146401.367882
+L2.E1.OVH_PRODUK,p=bahan kimia,2027-03,67463974.662264
+L2.E1.UPAH_PRODUK,p=bahan kimia,2027-03,46495924.324853
+L3.OPS35.LANDED_ASUMSI,p=bahan kimia,2027-03,56560.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=pabrik,2027-03,1940.679000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=pabrik,2027-03,369097739.010000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=pabrik,2027-03,7381954.780200
+L2.E1.RETUR,p=alat safety dan suku cadang|c=pabrik,2027-03,2893726.273838
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=pabrik,2027-03,358822057.955962
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=pabrik,2027-03,2106.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=pabrik,2027-03,0.921500
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=pabrik,2027-03,190190.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=proyek,2027-03,710.125000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=proyek,2027-03,128825196.500000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=proyek,2027-03,5153007.860000
+L2.E1.RETUR,p=alat safety dan suku cadang|c=proyek,2027-03,1236721.886400
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=proyek,2027-03,122435466.753600
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=proyek,2027-03,812.500000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=proyek,2027-03,0.874000
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=proyek,2027-03,181412.000000
+L2.E1.VOL_JUAL_BP,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,1949.400000
+L2.E1.PDPT_KOTOR,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,330828775.200000
+L2.E1.DISKON,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,9924863.256000
+L2.E1.RETUR,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,3773830.004461
+L2.E1.PDPT_NETO,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,310712003.700659
+L3.OPS35.VOLUME_RFQ,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,2160.000000
+L3.OPS35.PEMENUHAN_GABUNG,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,0.902500
+L3.OPS35.HARGA_JUAL_PENAWARAN,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,169708.000000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=terima,2027-03,3936.666398
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=simpan,2027-03,3959.676139
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=ambil dan kemas,2027-03,4600.204000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=muat dan kirim,2027-03,4600.204000
+L2.E1.UNIT_AKTIVITAS,p=alat safety dan suku cadang|s=retur,2027-03,46.019482
+L2.E1.STOK_TARGET,p=alat safety dan suku cadang,2027-03,6232.534452
+L2.E1.BELI_UNIT,p=alat safety dan suku cadang,2027-03,3936.666398
+L2.E1.STOK_UNIT,p=alat safety dan suku cadang,2027-03,6232.534452
+L2.E1.HARGA_BELI,p=alat safety dan suku cadang,2027-03,148060.000000
+L2.E1.BELI_RP,p=alat safety dan suku cadang,2027-03,582862826.858878
+L2.E1.RABAT_BELI_RP,p=alat safety dan suku cadang,2027-03,5828628.268589
+L2.E1.KLAIM_TERIMA_RP,p=alat safety dan suku cadang,2027-03,2331451.307436
+L2.E1.PP_RP,p=alat safety dan suku cadang,2027-03,55202448.000000
+L2.E1.HPP_UNIT,p=alat safety dan suku cadang,2027-03,140875.573117
+L2.E1.HPP_BARANG,p=alat safety dan suku cadang,2027-03,641573354.051743
+L2.E1.SALDO_DAGANG,p=alat safety dan suku cadang,2027-03,878011862.839575
+L2.E1.PENYISIHAN_SALDO,p=alat safety dan suku cadang,2027-03,36876498.239262
+L2.E1.INSENTIF_RP,p=alat safety dan suku cadang,2027-03,0.000000
+L2.E1.KLAIM_BARANG,p=alat safety dan suku cadang,2027-03,972453.135191
+L2.E1.OVH_GERAK,p=alat safety dan suku cadang,2027-03,598446.678171
+L2.E1.OVH_PRODUK,p=alat safety dan suku cadang,2027-03,27781356.533175
+L2.E1.UPAH_PRODUK,p=alat safety dan suku cadang,2027-03,15337692.708721
+L3.OPS35.LANDED_ASUMSI,p=alat safety dan suku cadang,2027-03,146300.000000
+L2.E1.BIAYA_SALURAN,c=pabrik,2027-03,0.000000
+L2.E1.TRIP,c=pabrik,2027-03,20.776236
+L2.E1.BIAYA_KIRIM,c=pabrik,2027-03,13770143.619649
+L2.E1.BIAYA_SALURAN,c=proyek,2027-03,9836159.604026
+L2.E1.TRIP,c=proyek,2027-03,5.804960
+L2.E1.BIAYA_KIRIM,c=proyek,2027-03,7199824.751963
+L2.E1.BIAYA_SALURAN,c=stockist dan reseller,2027-03,0.000000
+L2.E1.TRIP,c=stockist dan reseller,2027-03,7.693769
+L2.E1.BIAYA_KIRIM,c=stockist dan reseller,2027-03,3324381.512301
+L2.E1.JAM_ORANG,s=terima,2027-03,68.755130
+L2.E1.UTILISASI,s=terima,2027-03,0.551311
+L2.E1.JAM_ORANG,s=simpan,2027-03,39.299338
+L2.E1.UTILISASI,s=simpan,2027-03,0.455320
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-03,178.295662
+L2.E1.UTILISASI,s=ambil dan kemas,2027-03,0.704880
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-03,312.390839
+L2.E1.UTILISASI,s=muat dan kirim,2027-03,0.578744
+L2.E1.JAM_ORANG,s=retur,2027-03,7.722730
+L2.E1.UTILISASI,s=retur,2027-03,0.042233
+L2.E1.KLAIM_TERHITUNG,r=pemasok impor,2027-03,67026229.026346
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok impor,2027-03,125836339.655915
+L2.E1.KLAIM_TERHITUNG,r=pemasok lokal,2027-03,80998385.191097
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok lokal,2027-03,74466257.353105
+L2.E1.UTIL_RUANG,,2027-03,0.081615
+L2.E1.SALDO_PEMBIAYAAN,,2027-03,2560948259.810224
+L2.E1.UPAH_VARIABEL,,2027-03,21316077.002448
+L2.E1.FAKTOR_SERAP,,2027-03,0.829271
+L2.E1.IDLE,,2027-03,25606460.715590
+L3.OPS35.JAM_AWAK_UNIT,,2027-03,0.009105

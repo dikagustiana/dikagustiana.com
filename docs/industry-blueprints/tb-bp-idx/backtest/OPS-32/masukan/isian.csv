@@ -1,0 +1,481 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,18000
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.GAJI_POKOK,k=JUAL,*,4500000
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,6000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,2000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1500000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,10000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,4000000
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,12000000
+L1.14.UM_PEMASOK,,2027-02,12000000
+L1.14.UM_PEMASOK,,2027-03,8000000
+L1.11.UMUR,a=rak dan alat angkut gudang,*,120
+L1.11.TGL,a=rak dan alat angkut gudang,*,2022-01
+L1.11.HARGA_AWAL,a=rak dan alat angkut gudang,*,720000000
+L1.11.AKUM_AWAL,a=rak dan alat angkut gudang,*,360000000
+L1.11.UMUR,a=perlengkapan toko baru,*,60
+L1.11.NILAI_SISA,a=perlengkapan toko baru,*,30000000
+L1.11.UMUR,a=kendaraan operasional lama,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional lama,*,48000000
+L1.11.TGL,a=kendaraan operasional lama,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional lama,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan operasional lama,*,96000000
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=perlengkapan toko baru,2027-01,100000000
+L1.11.CAPEX,a=perlengkapan toko baru,2027-02,250000000
+L1.11.BULAN_SIAP,a=perlengkapan toko baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional lama,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional lama,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=toko baru,*,JUAL
+L1.12.MULAI_SEWA,l=toko baru,*,2027-02
+L1.12.MASA_SEWA,l=toko baru,*,24
+L1.12.DISKONTO,l=toko baru,*,0.12
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,2000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,10000000
+L1.12.PLAFON,f=rekening koran,*,500000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,10000000
+L1.13.KOREKSI,,2027-02,2000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,2000000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,9000000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.9.HC_DASAR,k=LANGSUNG,*,10
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,3
+L1.9.HC_DASAR,k=STAF_PABRIK,*,4
+L1.9.HC_DASAR,k=JUAL,*,66
+L1.9.HC_DASAR,k=UMUM,*,8
+L1.11.TUJUAN,a=rak dan alat angkut gudang,*,PABRIK
+L1.11.TUJUAN,a=perlengkapan toko baru,*,JUAL
+L1.11.TUJUAN,a=kendaraan operasional lama,*,JUAL
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.12.BAYAR_SEWA,l=toko baru,2027-02,25000000
+L1.12.BAYAR_SEWA,l=toko baru,2027-03,25000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,20000000
+L1.13.PPH25,,2027-01,60000000
+L1.13.PPH25,,2027-02,60000000
+L1.13.PPH25,,2027-03,60000000
+L1.13.DIVIDEN,,2027-03,400000000
+L1.8.PROMOSI_DASAR,,*,90000000
+L1.14.DPO_BAHAN,,*,30
+L1.12.KAS_MIN,,*,1500000000
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.14.DSO,c=tunai dan kartu,*,2
+L1.14.DSO,c=cicilan lewat pembiayaan,*,14
+L1.14.DSO,c=cicilan kartu bank,*,5
+L1.14.CKPN_PCT,c=cicilan lewat pembiayaan,*,0.003
+L1.14.UM_PELANGGAN,c=tunai dan kartu,2027-01,40000000
+L1.14.UM_PELANGGAN,c=tunai dan kartu,2027-02,70000000
+L1.14.UM_PELANGGAN,c=tunai dan kartu,2027-03,30000000
+L1.13.PORSI_KENA_PPN,c=tunai dan kartu,*,1
+L1.13.PORSI_KENA_PPN,c=cicilan lewat pembiayaan,*,1
+L1.13.PORSI_KENA_PPN,c=cicilan kartu bank,*,1
+L2.E1.PEMENUHAN,p=ponsel|c=tunai dan kartu,*,0.98
+L2.E1.PEMENUHAN,p=ponsel|c=cicilan lewat pembiayaan,*,0.97
+L2.E1.PEMENUHAN,p=ponsel|c=cicilan kartu bank,*,0.97
+L2.E1.PEMENUHAN,p=televisi dan audio|c=tunai dan kartu,*,0.96
+L2.E1.PEMENUHAN,p=televisi dan audio|c=cicilan lewat pembiayaan,*,0.95
+L2.E1.PEMENUHAN,p=televisi dan audio|c=cicilan kartu bank,*,0.95
+L2.E1.PEMENUHAN,p=peralatan rumah tangga|c=tunai dan kartu,*,0.97
+L2.E1.PEMENUHAN,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,*,0.96
+L2.E1.PEMENUHAN,p=peralatan rumah tangga|c=cicilan kartu bank,*,0.96
+L2.E1.PEMENUHAN,p=komputer dan aksesoris|c=tunai dan kartu,*,0.95
+L2.E1.PEMENUHAN,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,*,0.94
+L2.E1.PEMENUHAN,p=komputer dan aksesoris|c=cicilan kartu bank,*,0.95
+L2.E1.PROMO_PCT,p=ponsel|c=tunai dan kartu,*,0.02
+L2.E1.PROMO_PCT,p=komputer dan aksesoris|c=cicilan kartu bank,*,0.015
+L2.E1.PROMO_PCT,p=televisi dan audio|c=tunai dan kartu,*,0.01
+L2.E1.RETUR_PCT,p=ponsel|c=tunai dan kartu,*,0.01
+L2.E1.RETUR_PCT,p=ponsel|c=cicilan lewat pembiayaan,*,0.005
+L2.E1.RETUR_PCT,p=ponsel|c=cicilan kartu bank,*,0.008
+L2.E1.RETUR_PCT,p=televisi dan audio|c=tunai dan kartu,*,0.006
+L2.E1.RETUR_PCT,p=televisi dan audio|c=cicilan lewat pembiayaan,*,0.004
+L2.E1.RETUR_PCT,p=televisi dan audio|c=cicilan kartu bank,*,0.005
+L2.E1.RETUR_PCT,p=peralatan rumah tangga|c=tunai dan kartu,*,0.008
+L2.E1.RETUR_PCT,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,*,0.006
+L2.E1.RETUR_PCT,p=peralatan rumah tangga|c=cicilan kartu bank,*,0.006
+L2.E1.RETUR_PCT,p=komputer dan aksesoris|c=tunai dan kartu,*,0.012
+L2.E1.RETUR_PCT,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,*,0.008
+L2.E1.RETUR_PCT,p=komputer dan aksesoris|c=cicilan kartu bank,*,0.01
+L2.E1.LAYAK_PCT,p=ponsel,*,0.6
+L2.E1.LAYAK_PCT,p=televisi dan audio,*,0.5
+L2.E1.LAYAK_PCT,p=peralatan rumah tangga,*,0.6
+L2.E1.LAYAK_PCT,p=komputer dan aksesoris,*,0.7
+L2.E1.UKURAN_DROP,c=tunai dan kartu,*,2.5
+L2.E1.PORSI_SENDIRI,c=tunai dan kartu,*,0.7
+L2.E1.DROP_TRIP,c=tunai dan kartu,*,10
+L2.E1.KM_TRIP,c=tunai dan kartu,*,25
+L2.E1.LITER_KM,c=tunai dan kartu,*,0.12
+L2.E1.PERAWATAN_KM,c=tunai dan kartu,*,900
+L2.E1.TOL_TRIP,c=tunai dan kartu,*,5000
+L2.E1.TARIF_ANGKUT,c=tunai dan kartu,*,35000
+L2.E1.KAP_MUAT,c=tunai dan kartu,*,40
+L2.E1.UKURAN_DROP,c=cicilan lewat pembiayaan,*,2
+L2.E1.PORSI_SENDIRI,c=cicilan lewat pembiayaan,*,0.7
+L2.E1.DROP_TRIP,c=cicilan lewat pembiayaan,*,10
+L2.E1.KM_TRIP,c=cicilan lewat pembiayaan,*,30
+L2.E1.LITER_KM,c=cicilan lewat pembiayaan,*,0.12
+L2.E1.PERAWATAN_KM,c=cicilan lewat pembiayaan,*,900
+L2.E1.TOL_TRIP,c=cicilan lewat pembiayaan,*,5000
+L2.E1.TARIF_ANGKUT,c=cicilan lewat pembiayaan,*,35000
+L2.E1.KAP_MUAT,c=cicilan lewat pembiayaan,*,40
+L2.E1.UKURAN_DROP,c=cicilan kartu bank,*,2.5
+L2.E1.PORSI_SENDIRI,c=cicilan kartu bank,*,0.6
+L2.E1.DROP_TRIP,c=cicilan kartu bank,*,10
+L2.E1.KM_TRIP,c=cicilan kartu bank,*,25
+L2.E1.LITER_KM,c=cicilan kartu bank,*,0.12
+L2.E1.PERAWATAN_KM,c=cicilan kartu bank,*,900
+L2.E1.TOL_TRIP,c=cicilan kartu bank,*,5000
+L2.E1.TARIF_ANGKUT,c=cicilan kartu bank,*,35000
+L2.E1.KAP_MUAT,c=cicilan kartu bank,*,40
+L2.E1.HARGA_BBM,,*,10000
+L2.E1.SHIFT,s=terima,*,1
+L2.E1.JAM_SHIFT,s=terima,*,8
+L2.E1.LINI,s=terima,*,1
+L2.E1.KAP_JAM,s=terima,*,16
+L2.E1.ORANG_PER_LINI,s=terima,*,2
+L2.E1.BASIS_UPAH,s=terima,*,BORONG
+L2.E1.HENTI_PCT,s=terima,*,0.05
+L2.E1.SHIFT,s=simpan,*,1
+L2.E1.JAM_SHIFT,s=simpan,*,8
+L2.E1.LINI,s=simpan,*,1
+L2.E1.KAP_JAM,s=simpan,*,20
+L2.E1.ORANG_PER_LINI,s=simpan,*,2
+L2.E1.BASIS_UPAH,s=simpan,*,BULANAN
+L2.E1.SHIFT,s=ambil dan kemas,*,1
+L2.E1.JAM_SHIFT,s=ambil dan kemas,*,8
+L2.E1.LINI,s=ambil dan kemas,*,2
+L2.E1.KAP_JAM,s=ambil dan kemas,*,7.7
+L2.E1.ORANG_PER_LINI,s=ambil dan kemas,*,2
+L2.E1.BASIS_UPAH,s=ambil dan kemas,*,JAM
+L2.E1.HENTI_PCT,s=ambil dan kemas,*,0.1
+L2.E1.SHIFT,s=muat dan kirim,*,1
+L2.E1.JAM_SHIFT,s=muat dan kirim,*,8
+L2.E1.LINI,s=muat dan kirim,*,1
+L2.E1.KAP_JAM,s=muat dan kirim,*,16
+L2.E1.ORANG_PER_LINI,s=muat dan kirim,*,2
+L2.E1.BASIS_UPAH,s=muat dan kirim,*,BULANAN
+L2.E1.HENTI_PCT,s=muat dan kirim,*,0.05
+L2.E1.SHIFT,s=retur,*,1
+L2.E1.JAM_SHIFT,s=retur,*,8
+L2.E1.LINI,s=retur,*,1
+L2.E1.KAP_JAM,s=retur,*,2
+L2.E1.ORANG_PER_LINI,s=retur,*,1
+L2.E1.BASIS_UPAH,s=retur,*,JAM
+L2.E1.BOBOT_MASUK,s=terima,*,1
+L2.E1.BOBOT_MASUK,s=simpan,*,1
+L2.E1.BOBOT_KELUAR,s=ambil dan kemas,*,1
+L2.E1.BOBOT_KELUAR,s=muat dan kirim,*,1
+L2.E1.BOBOT_RETUR,s=retur,*,1
+L2.E1.BOBOT_RETUR,s=simpan,*,0.5
+L2.E1.TARIF_BORONG,s=terima,*,2500
+L2.E1.JAM_MESIN_UNIT,p=ponsel|s=terima,*,0.01
+L2.E1.JAM_MESIN_UNIT,p=televisi dan audio|s=terima,*,0.04
+L2.E1.JAM_MESIN_UNIT,p=peralatan rumah tangga|s=terima,*,0.05
+L2.E1.JAM_MESIN_UNIT,p=komputer dan aksesoris|s=terima,*,0.02
+L2.E1.JAM_MESIN_UNIT,p=ponsel|s=simpan,*,0.005
+L2.E1.JAM_MESIN_UNIT,p=televisi dan audio|s=simpan,*,0.03
+L2.E1.JAM_MESIN_UNIT,p=peralatan rumah tangga|s=simpan,*,0.04
+L2.E1.JAM_MESIN_UNIT,p=komputer dan aksesoris|s=simpan,*,0.01
+L2.E1.JAM_MESIN_UNIT,p=ponsel|s=ambil dan kemas,*,0.02
+L2.E1.JAM_MESIN_UNIT,p=televisi dan audio|s=ambil dan kemas,*,0.06
+L2.E1.JAM_MESIN_UNIT,p=peralatan rumah tangga|s=ambil dan kemas,*,0.07
+L2.E1.JAM_MESIN_UNIT,p=komputer dan aksesoris|s=ambil dan kemas,*,0.03
+L2.E1.JAM_MESIN_UNIT,p=ponsel|s=muat dan kirim,*,0.01
+L2.E1.JAM_MESIN_UNIT,p=televisi dan audio|s=muat dan kirim,*,0.05
+L2.E1.JAM_MESIN_UNIT,p=peralatan rumah tangga|s=muat dan kirim,*,0.06
+L2.E1.JAM_MESIN_UNIT,p=komputer dan aksesoris|s=muat dan kirim,*,0.02
+L2.E1.JAM_ORANG_UNIT,p=ponsel|s=terima,*,0.03
+L2.E1.JAM_ORANG_UNIT,p=televisi dan audio|s=terima,*,0.12
+L2.E1.JAM_ORANG_UNIT,p=peralatan rumah tangga|s=terima,*,0.14
+L2.E1.JAM_ORANG_UNIT,p=komputer dan aksesoris|s=terima,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=ponsel|s=simpan,*,0.01
+L2.E1.JAM_ORANG_UNIT,p=televisi dan audio|s=simpan,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=peralatan rumah tangga|s=simpan,*,0.06
+L2.E1.JAM_ORANG_UNIT,p=komputer dan aksesoris|s=simpan,*,0.02
+L2.E1.JAM_ORANG_UNIT,p=ponsel|s=ambil dan kemas,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=televisi dan audio|s=ambil dan kemas,*,0.15
+L2.E1.JAM_ORANG_UNIT,p=peralatan rumah tangga|s=ambil dan kemas,*,0.18
+L2.E1.JAM_ORANG_UNIT,p=komputer dan aksesoris|s=ambil dan kemas,*,0.08
+L2.E1.JAM_ORANG_UNIT,p=ponsel|s=muat dan kirim,*,0.03
+L2.E1.JAM_ORANG_UNIT,p=televisi dan audio|s=muat dan kirim,*,0.12
+L2.E1.JAM_ORANG_UNIT,p=peralatan rumah tangga|s=muat dan kirim,*,0.14
+L2.E1.JAM_ORANG_UNIT,p=komputer dan aksesoris|s=muat dan kirim,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=ponsel|s=retur,*,0.3
+L2.E1.JAM_ORANG_UNIT,p=televisi dan audio|s=retur,*,0.6
+L2.E1.JAM_ORANG_UNIT,p=peralatan rumah tangga|s=retur,*,0.6
+L2.E1.JAM_ORANG_UNIT,p=komputer dan aksesoris|s=retur,*,0.4
+L2.E1.HC_HARIAN,,*,4
+L2.E1.RUANG_UNIT,p=ponsel,*,0.004
+L2.E1.RUANG_UNIT,p=televisi dan audio,*,0.35
+L2.E1.RUANG_UNIT,p=peralatan rumah tangga,*,0.4
+L2.E1.RUANG_UNIT,p=komputer dan aksesoris,*,0.06
+L2.E1.KAP_RUANG,,*,900
+L2.E1.KAP_NORMAL,,*,0.85
+L2.E1.HARGA_LOKAL,p=ponsel,2027-01,2550000
+L2.E1.HARGA_LOKAL,p=ponsel,2027-02,2400000
+L2.E1.HARGA_LOKAL,p=ponsel,2027-03,2400000
+L2.E1.HARGA_LOKAL,p=televisi dan audio,2027-01,4600000
+L2.E1.HARGA_LOKAL,p=televisi dan audio,2027-02,4600000
+L2.E1.HARGA_LOKAL,p=televisi dan audio,2027-03,4650000
+L2.E1.HARGA_LOKAL,p=peralatan rumah tangga,*,2650000
+L2.E1.HARGA_LOKAL,p=komputer dan aksesoris,*,6100000
+L2.E1.ONGKOS_MASUK,p=ponsel,*,5000
+L2.E1.ONGKOS_MASUK,p=televisi dan audio,*,40000
+L2.E1.ONGKOS_MASUK,p=peralatan rumah tangga,*,35000
+L2.E1.ONGKOS_MASUK,p=komputer dan aksesoris,*,15000
+L2.E1.HAPUS_PCT,p=komputer dan aksesoris,*,0.002
+L2.E1.HAPUS_PCT,p=ponsel,*,0.001
+L2.E1.PORSI_PRINSIPAL,p=ponsel|r=distributor utama,*,0.8
+L2.E1.PORSI_PRINSIPAL,p=ponsel|r=distributor pendukung,*,0.2
+L2.E1.PORSI_PRINSIPAL,p=televisi dan audio|r=distributor utama,*,1
+L2.E1.PORSI_PRINSIPAL,p=peralatan rumah tangga|r=distributor utama,*,0.6
+L2.E1.PORSI_PRINSIPAL,p=peralatan rumah tangga|r=distributor pendukung,*,0.4
+L2.E1.PORSI_PRINSIPAL,p=komputer dan aksesoris|r=distributor pendukung,*,1
+L2.E1.KLAIM_RUSAK_PCT,p=ponsel,*,0.8
+L2.E1.KLAIM_RUSAK_PCT,p=televisi dan audio,*,0.9
+L2.E1.KLAIM_RUSAK_PCT,p=peralatan rumah tangga,*,0.7
+L2.E1.KLAIM_RUSAK_PCT,p=komputer dan aksesoris,*,0.6
+L2.E1.TOLAK_PCT,r=distributor utama,*,0.02
+L2.E1.TOLAK_PCT,r=distributor pendukung,*,0.06
+L2.E1.UM_PRINSIPAL,r=distributor utama,2027-01,150000000
+L2.E1.UM_PRINSIPAL,r=distributor utama,2027-02,250000000
+L2.E1.UM_PRINSIPAL,r=distributor utama,2027-03,100000000
+L2.E1.PORSI_DIBIAYAI,p=televisi dan audio,*,0.3
+L2.E1.PORSI_DIBIAYAI,p=peralatan rumah tangga,*,0.3
+L2.E1.BUNGA_STOK_PCT,,*,0.1
+L2.E1.LUAS_PRODUK,p=ponsel,*,200
+L2.E1.LUAS_PRODUK,p=televisi dan audio,*,900
+L2.E1.LUAS_PRODUK,p=peralatan rumah tangga,*,1000
+L2.E1.LUAS_PRODUK,p=komputer dan aksesoris,*,300
+L2.E1.PORSI_BERSAMA,,*,1
+L2.E1.POOL_LISTRIK_DASAR,,*,18000000
+L2.E1.POOL_AIR_DASAR,,*,3000000
+L2.E1.POOL_PEML_ALAT_DASAR,,*,5000000
+L2.E1.POOL_PEML_BANG_DASAR,,*,6000000
+L2.E1.POOL_KEAMANAN_DASAR,,*,15000000
+L2.E1.POOL_MUTU_DASAR,,*,4000000
+L2.E1.POOL_ASURANSI_STOK_DASAR,,*,12000000
+L2.E1.POOL_LISTRIK_TARIF,,*,9000
+L2.E1.POOL_AIR_TARIF,,*,1500
+L2.E1.POOL_PEML_ALAT_TARIF,,*,4000
+L2.E1.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E1.POOL_VAR_PCT,g=listrik,*,0.4
+L2.E1.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E1.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L3.OPS32.JUMLAH_TOKO,,2027-01,8
+L3.OPS32.JUMLAH_TOKO,,2027-02,9
+L3.OPS32.JUMLAH_TOKO,,2027-03,9
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=tunai dan kartu,2027-01,95
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=tunai dan kartu,2027-02,88
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=tunai dan kartu,2027-03,78
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=cicilan lewat pembiayaan,2027-01,42
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=cicilan lewat pembiayaan,2027-02,39
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=cicilan lewat pembiayaan,2027-03,34
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=cicilan kartu bank,2027-01,30
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=cicilan kartu bank,2027-02,28
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=ponsel|c=cicilan kartu bank,2027-03,25
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=tunai dan kartu,2027-01,24
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=tunai dan kartu,2027-02,22
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=tunai dan kartu,2027-03,20
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,20
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,19
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,16
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=cicilan kartu bank,2027-01,12
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=cicilan kartu bank,2027-02,11
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=televisi dan audio|c=cicilan kartu bank,2027-03,10
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=tunai dan kartu,2027-01,34
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=tunai dan kartu,2027-02,32
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=tunai dan kartu,2027-03,28
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-01,26
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-02,24
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,2027-03,21
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=cicilan kartu bank,2027-01,10
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=cicilan kartu bank,2027-02,9
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=peralatan rumah tangga|c=cicilan kartu bank,2027-03,8
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=tunai dan kartu,2027-01,12
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=tunai dan kartu,2027-02,11
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=tunai dan kartu,2027-03,10
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-01,7
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-02,7
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,2027-03,6
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=cicilan kartu bank,2027-01,11
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=cicilan kartu bank,2027-02,10
+L3.OPS32.UNIT_PER_TOKO_MODEL,p=komputer dan aksesoris|c=cicilan kartu bank,2027-03,9
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=tunai dan kartu,2027-01,3000000
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=tunai dan kartu,2027-02,2800000
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=tunai dan kartu,2027-03,2800000
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=cicilan lewat pembiayaan,2027-01,3150000
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=cicilan lewat pembiayaan,2027-02,2950000
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=cicilan lewat pembiayaan,2027-03,2950000
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=cicilan kartu bank,2027-01,3100000
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=cicilan kartu bank,2027-02,2900000
+L3.OPS32.HARGA_DAFTAR,p=ponsel|c=cicilan kartu bank,2027-03,2900000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=tunai dan kartu,2027-01,5400000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=tunai dan kartu,2027-02,5400000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=tunai dan kartu,2027-03,5100000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-01,5650000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-02,5650000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=cicilan lewat pembiayaan,2027-03,5350000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=cicilan kartu bank,2027-01,5600000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=cicilan kartu bank,2027-02,5600000
+L3.OPS32.HARGA_DAFTAR,p=televisi dan audio|c=cicilan kartu bank,2027-03,5300000
+L3.OPS32.HARGA_DAFTAR,p=peralatan rumah tangga|c=tunai dan kartu,*,3150000
+L3.OPS32.HARGA_DAFTAR,p=peralatan rumah tangga|c=cicilan lewat pembiayaan,*,3300000
+L3.OPS32.HARGA_DAFTAR,p=peralatan rumah tangga|c=cicilan kartu bank,*,3250000
+L3.OPS32.HARGA_DAFTAR,p=komputer dan aksesoris|c=tunai dan kartu,*,6950000
+L3.OPS32.HARGA_DAFTAR,p=komputer dan aksesoris|c=cicilan lewat pembiayaan,*,7250000
+L3.OPS32.HARGA_DAFTAR,p=komputer dan aksesoris|c=cicilan kartu bank,*,7200000
+L3.OPS32.DISKON_PELANGGAN,p=ponsel|c=tunai dan kartu,*,0.03
+L3.OPS32.DISKON_PELANGGAN,p=ponsel|c=cicilan kartu bank,*,0.01
+L3.OPS32.DISKON_PELANGGAN,p=televisi dan audio|c=tunai dan kartu,*,0.03
+L3.OPS32.DISKON_PELANGGAN,p=televisi dan audio|c=cicilan kartu bank,*,0.01
+L3.OPS32.DISKON_PELANGGAN,p=peralatan rumah tangga|c=tunai dan kartu,*,0.03
+L3.OPS32.DISKON_PELANGGAN,p=peralatan rumah tangga|c=cicilan kartu bank,*,0.01
+L3.OPS32.DISKON_PELANGGAN,p=komputer dan aksesoris|c=tunai dan kartu,*,0.03
+L3.OPS32.DISKON_PELANGGAN,p=komputer dan aksesoris|c=cicilan kartu bank,*,0.01
+L3.OPS32.LEAD_TIME_PRINSIPAL,p=ponsel,*,5
+L3.OPS32.SIKLUS_PESAN_SKU,p=ponsel,*,7
+L3.OPS32.HARI_PENGAMAN_DASAR,p=ponsel,*,5
+L3.OPS32.HARI_STOK_TAMBAH,p=ponsel,2027-02,3
+L3.OPS32.RUSAK_TERIMA_PCT,p=ponsel,*,0.002
+L3.OPS32.KURANG_TERIMA_PCT,p=ponsel,*,0.001
+L3.OPS32.SELISIH_OPNAME_PCT,p=ponsel,*,0.002
+L3.OPS32.PORSI_UMUR_LAMA,p=ponsel,*,0.08
+L3.OPS32.LEAD_TIME_PRINSIPAL,p=televisi dan audio,*,10
+L3.OPS32.SIKLUS_PESAN_SKU,p=televisi dan audio,*,14
+L3.OPS32.HARI_PENGAMAN_DASAR,p=televisi dan audio,*,7
+L3.OPS32.RUSAK_TERIMA_PCT,p=televisi dan audio,*,0.004
+L3.OPS32.KURANG_TERIMA_PCT,p=televisi dan audio,*,0.001
+L3.OPS32.SELISIH_OPNAME_PCT,p=televisi dan audio,*,0.001
+L3.OPS32.PORSI_UMUR_LAMA,p=televisi dan audio,*,0.06
+L3.OPS32.LEAD_TIME_PRINSIPAL,p=peralatan rumah tangga,*,10
+L3.OPS32.SIKLUS_PESAN_SKU,p=peralatan rumah tangga,*,14
+L3.OPS32.HARI_PENGAMAN_DASAR,p=peralatan rumah tangga,*,7
+L3.OPS32.HARI_STOK_TAMBAH,p=peralatan rumah tangga,2027-02,2
+L3.OPS32.RUSAK_TERIMA_PCT,p=peralatan rumah tangga,*,0.005
+L3.OPS32.KURANG_TERIMA_PCT,p=peralatan rumah tangga,*,0.002
+L3.OPS32.SELISIH_OPNAME_PCT,p=peralatan rumah tangga,*,0.001
+L3.OPS32.PORSI_UMUR_LAMA,p=peralatan rumah tangga,*,0.04
+L3.OPS32.LEAD_TIME_PRINSIPAL,p=komputer dan aksesoris,*,14
+L3.OPS32.SIKLUS_PESAN_SKU,p=komputer dan aksesoris,*,14
+L3.OPS32.HARI_PENGAMAN_DASAR,p=komputer dan aksesoris,*,7
+L3.OPS32.RUSAK_TERIMA_PCT,p=komputer dan aksesoris,*,0.002
+L3.OPS32.KURANG_TERIMA_PCT,p=komputer dan aksesoris,*,0.001
+L3.OPS32.SELISIH_OPNAME_PCT,p=komputer dan aksesoris,*,0.003
+L3.OPS32.PORSI_UMUR_LAMA,p=komputer dan aksesoris,*,0.12
+L3.OPS32.PENURUNAN_HARGA_UNIT,p=ponsel,2027-02,200000
+L3.OPS32.PENURUNAN_HARGA_UNIT,p=ponsel,2027-03,200000
+L3.OPS32.PP_DITERIMA_UNIT,p=ponsel,2027-02,150000
+L3.OPS32.PENURUNAN_HARGA_UNIT,p=televisi dan audio,2027-03,300000
+L3.OPS32.PP_DITERIMA_UNIT,p=televisi dan audio,2027-03,300000
+L3.OPS32.PENURUNAN_HARGA_UNIT,p=komputer dan aksesoris,*,400000
+L3.OPS32.CAPAI_TARGET,r=distributor utama,*,1.05
+L3.OPS32.TARIF_RABAT_TARGET,r=distributor utama,*,0.02
+L3.OPS32.HARI_TAGIH,r=distributor utama,*,45
+L3.OPS32.CAPAI_TARGET,r=distributor pendukung,*,0.9
+L3.OPS32.TARIF_RABAT_TARGET,r=distributor pendukung,*,0.01
+L3.OPS32.HARI_TAGIH,r=distributor pendukung,*,30
+L3.OPS32.INSENTIF_TARGET_UNIT,p=ponsel,*,30000
+L3.OPS32.INSENTIF_TARGET_UNIT,p=televisi dan audio,*,60000
+L3.OPS32.INSENTIF_TARGET_UNIT,p=peralatan rumah tangga,*,25000
+L3.OPS32.INSENTIF_TARGET_UNIT,p=komputer dan aksesoris,*,50000
+L3.OPS32.ATTACH_RATE,v=servis berbayar,*,0.04
+L3.OPS32.TARIF_PAKET,v=servis berbayar,*,250000
+L3.OPS32.JAM_TEKNISI,v=servis berbayar,*,2
+L3.OPS32.SUKU_CADANG_UNIT,v=servis berbayar,*,90000
+L3.OPS32.ATTACH_RATE,v=garansi tambahan,*,0.15
+L3.OPS32.TARIF_PAKET,v=garansi tambahan,*,350000
+L3.OPS32.JAM_TEKNISI,v=garansi tambahan,*,0.3
+L3.OPS32.SUKU_CADANG_UNIT,v=garansi tambahan,*,60000
+L3.OPS32.ATTACH_RATE,v=pemasangan dan aksesoris,*,0.2
+L3.OPS32.TARIF_PAKET,v=pemasangan dan aksesoris,*,150000
+L3.OPS32.JAM_TEKNISI,v=pemasangan dan aksesoris,*,1
+L3.OPS32.SUKU_CADANG_UNIT,v=pemasangan dan aksesoris,*,70000
+L3.OPS32.JAM_TEKNISI_BULAN,,*,173
+L3.OPS32.UNIT_SERVIS_GARANSI,p=ponsel,2027-01,25
+L3.OPS32.UNIT_SERVIS_GARANSI,p=ponsel,2027-02,28
+L3.OPS32.UNIT_SERVIS_GARANSI,p=ponsel,2027-03,22
+L3.OPS32.KIRIM_SERVIS_UNIT,p=ponsel,*,75000
+L3.OPS32.UNIT_SERVIS_GARANSI,p=televisi dan audio,2027-01,10
+L3.OPS32.UNIT_SERVIS_GARANSI,p=televisi dan audio,2027-02,11
+L3.OPS32.UNIT_SERVIS_GARANSI,p=televisi dan audio,2027-03,9
+L3.OPS32.KIRIM_SERVIS_UNIT,p=televisi dan audio,*,250000
+L3.OPS32.UNIT_SERVIS_GARANSI,p=peralatan rumah tangga,2027-01,12
+L3.OPS32.UNIT_SERVIS_GARANSI,p=peralatan rumah tangga,2027-02,13
+L3.OPS32.UNIT_SERVIS_GARANSI,p=peralatan rumah tangga,2027-03,10
+L3.OPS32.KIRIM_SERVIS_UNIT,p=peralatan rumah tangga,*,200000
+L3.OPS32.UNIT_SERVIS_GARANSI,p=komputer dan aksesoris,2027-01,8
+L3.OPS32.UNIT_SERVIS_GARANSI,p=komputer dan aksesoris,2027-02,8
+L3.OPS32.UNIT_SERVIS_GARANSI,p=komputer dan aksesoris,2027-03,7
+L3.OPS32.KIRIM_SERVIS_UNIT,p=komputer dan aksesoris,*,100000
+L3.OPS32.MDR_PCT,c=tunai dan kartu,*,0.007
+L3.OPS32.SUBSIDI_CICILAN_UNIT,c=cicilan lewat pembiayaan,*,150000
+L3.OPS32.UANG_MUKA_PCT,c=cicilan lewat pembiayaan,*,0.2
+L3.OPS32.MDR_PCT,c=cicilan kartu bank,*,0.025
+L3.OPS32.SUBSIDI_CICILAN_UNIT,c=cicilan kartu bank,*,100000

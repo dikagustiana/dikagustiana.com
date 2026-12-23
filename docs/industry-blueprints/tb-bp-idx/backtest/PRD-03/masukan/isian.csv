@@ -1,0 +1,252 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L2.E2.VOL_JUAL,p=roti tawar|c=ritel modern,2027-01,12000
+L2.E2.VOL_JUAL,p=roti tawar|c=ritel modern,2027-02,10800
+L2.E2.VOL_JUAL,p=roti tawar|c=ritel modern,2027-03,13200
+L2.E2.VOL_JUAL,p=roti tawar|c=pasar tradisional,2027-01,18000
+L2.E2.VOL_JUAL,p=roti tawar|c=pasar tradisional,2027-02,16200
+L2.E2.VOL_JUAL,p=roti tawar|c=pasar tradisional,2027-03,19800
+L2.E2.VOL_JUAL,p=makanan ringan goreng|c=ritel modern,2027-01,15000
+L2.E2.VOL_JUAL,p=makanan ringan goreng|c=ritel modern,2027-02,13500
+L2.E2.VOL_JUAL,p=makanan ringan goreng|c=ritel modern,2027-03,16500
+L2.E2.VOL_JUAL,p=makanan ringan goreng|c=pasar tradisional,2027-01,9000
+L2.E2.VOL_JUAL,p=makanan ringan goreng|c=pasar tradisional,2027-02,8100
+L2.E2.VOL_JUAL,p=makanan ringan goreng|c=pasar tradisional,2027-03,9900
+L2.E2.HARGA,p=roti tawar|c=ritel modern,*,15000
+L2.E2.HARGA,p=roti tawar|c=pasar tradisional,*,14000
+L2.E2.HARGA,p=makanan ringan goreng|c=ritel modern,*,10000
+L2.E2.HARGA,p=makanan ringan goreng|c=pasar tradisional,*,9500
+L3.PRD03.TRADE_SPEND,c=ritel modern,*,0.1
+L3.PRD03.TRADE_SPEND,c=pasar tradisional,*,0.05
+L2.E2.KLAIM_PCT,p=roti tawar|c=ritel modern,*,0.01
+L2.E2.KLAIM_PCT,p=makanan ringan goreng|c=ritel modern,*,0.005
+L3.PRD03.RETUR_PASAR,p=roti tawar|c=ritel modern,*,0.05
+L3.PRD03.RETUR_PASAR,p=roti tawar|c=pasar tradisional,*,0.04
+L3.PRD03.RETUR_PASAR,p=makanan ringan goreng|c=ritel modern,*,0.02
+L3.PRD03.RETUR_PASAR,p=makanan ringan goreng|c=pasar tradisional,*,0.01
+L3.PRD03.BIAYA_RETUR_PAK,c=ritel modern,*,500
+L3.PRD03.BIAYA_RETUR_PAK,c=pasar tradisional,*,300
+L2.E2.GRADE2_PCT,p=roti tawar,*,0.5
+L2.E2.NRV_GRADE2,p=roti tawar,*,3000
+L2.E2.GRADE2_PCT,p=makanan ringan goreng,*,0.4
+L2.E2.NRV_GRADE2,p=makanan ringan goreng,*,2000
+L2.E2.LINI,s=campur,*,1
+L2.E2.SHIFT,s=campur,*,2
+L2.E2.JAM_SHIFT,s=campur,*,8
+L2.E2.BASIS_UPAH,s=campur,*,BULANAN
+L2.E2.LINI,s=oven,*,1
+L2.E2.SHIFT,s=oven,*,2
+L2.E2.JAM_SHIFT,s=oven,*,8
+L2.E2.BASIS_UPAH,s=oven,*,JAM
+L2.E2.LINI,s=kemas,*,1
+L2.E2.SHIFT,s=kemas,*,2
+L2.E2.JAM_SHIFT,s=kemas,*,8
+L2.E2.BASIS_UPAH,s=kemas,*,BORONG
+L2.E2.HENTI_PCT,s=oven,*,0.1
+L2.E2.JAM_MESIN_UNIT,p=roti tawar|s=campur,*,0.0007
+L2.E2.JAM_MESIN_UNIT,p=roti tawar|s=oven,*,0.005
+L2.E2.JAM_MESIN_UNIT,p=roti tawar|s=kemas,*,0.0007
+L2.E2.JAM_MESIN_UNIT,p=makanan ringan goreng|s=campur,*,0.0004
+L2.E2.JAM_MESIN_UNIT,p=makanan ringan goreng|s=oven,*,0.006
+L2.E2.JAM_MESIN_UNIT,p=makanan ringan goreng|s=kemas,*,0.0007
+L2.E2.JAM_ORANG_UNIT,p=roti tawar|s=campur,*,0.002
+L2.E2.JAM_ORANG_UNIT,p=roti tawar|s=oven,*,0.004
+L2.E2.JAM_ORANG_UNIT,p=roti tawar|s=kemas,*,0.006
+L2.E2.JAM_ORANG_UNIT,p=makanan ringan goreng|s=campur,*,0.0015
+L2.E2.JAM_ORANG_UNIT,p=makanan ringan goreng|s=oven,*,0.005
+L2.E2.JAM_ORANG_UNIT,p=makanan ringan goreng|s=kemas,*,0.007
+L2.E2.KAP_NORMAL,,*,0.9
+L2.E2.TARIF_BORONG,s=kemas,*,150
+L1.9.TARIF_JAM_HARIAN,,*,20000
+L3.PRD03.BERAT_PAK,p=roti tawar,*,400
+L3.PRD03.OVERWEIGHT,p=roti tawar,*,0.02
+L3.PRD03.SUSUT_MASAK,p=roti tawar,*,0.1
+L3.PRD03.BERAT_ADONAN_BATCH,p=roti tawar,*,102
+L3.PRD03.TRIM_PCT,p=roti tawar,*,0.02
+L3.PRD03.REWORK_KEMAS,p=roti tawar,*,0.01
+L3.PRD03.KEMASAN_PAK,p=roti tawar,*,1.02
+L2.E2.RESEP,p=roti tawar|m=karton,*,0.05
+L3.PRD03.BERAT_PAK,p=makanan ringan goreng,*,100
+L3.PRD03.OVERWEIGHT,p=makanan ringan goreng,*,0.03
+L3.PRD03.SUSUT_MASAK,p=makanan ringan goreng,*,0.2
+L3.PRD03.BERAT_ADONAN_BATCH,p=makanan ringan goreng,*,103
+L3.PRD03.TRIM_PCT,p=makanan ringan goreng,*,0.01
+L3.PRD03.REWORK_KEMAS,p=makanan ringan goreng,*,0.02
+L3.PRD03.KEMASAN_PAK,p=makanan ringan goreng,*,1.05
+L2.E2.RESEP,p=makanan ringan goreng|m=karton,*,0.025
+L3.PRD03.TAKARAN_BATCH,p=roti tawar|m=tepung terigu,*,63
+L3.PRD03.TAKARAN_BATCH,p=roti tawar|m=gula,*,6.75
+L3.PRD03.TAKARAN_BATCH,p=makanan ringan goreng|m=tepung terigu,*,64
+L3.PRD03.TAKARAN_BATCH,p=makanan ringan goreng|m=gula,*,8
+L3.PRD03.KELOMPOK_BAHAN,m=tepung terigu,*,ADONAN
+L3.PRD03.KELOMPOK_BAHAN,m=gula,*,ADONAN
+L3.PRD03.KELOMPOK_BAHAN,m=minyak goreng,*,MINYAK
+L3.PRD03.KELOMPOK_BAHAN,m=kemasan primer,*,KEMASAN
+L3.PRD03.KELOMPOK_BAHAN,m=karton,*,KEMASAN
+L3.PRD03.OIL_UPTAKE,p=makanan ringan goreng,*,0.25
+L2.E2.SELISIH_PAKAI,m=tepung terigu,*,0.01
+L2.E2.SELISIH_PAKAI,m=minyak goreng,*,0.02
+L2.E2.HARGA_LOKAL,m=tepung terigu,2027-01,10000
+L2.E2.HARGA_LOKAL,m=tepung terigu,2027-02,10500
+L2.E2.HARGA_LOKAL,m=tepung terigu,2027-03,10500
+L2.E2.DIO_BAHAN,m=tepung terigu,*,10
+L2.E2.HARGA_LOKAL,m=gula,*,15000
+L2.E2.DIO_BAHAN,m=gula,*,15
+L2.E2.HARGA_LOKAL,m=minyak goreng,*,20000
+L2.E2.DIO_BAHAN,m=minyak goreng,*,7
+L2.E2.HARGA_LOKAL,m=kemasan primer,*,500
+L2.E2.DIO_BAHAN,m=kemasan primer,*,20
+L2.E2.HARGA_LOKAL,m=karton,*,4000
+L2.E2.DIO_BAHAN,m=karton,*,20
+L3.PRD03.REJECT_OVEN,p=roti tawar,*,0.04
+L3.PRD03.REJECT_KEMAS,p=roti tawar,*,0.02
+L3.PRD03.GAS_UNIT,p=roti tawar,*,0.1
+L3.PRD03.LISTRIK_UNIT,p=roti tawar,*,0.05
+L2.E2.HARI_WIP,p=roti tawar,*,1
+L2.E2.DIO_JADI,p=roti tawar,*,3
+L3.PRD03.KEDALUWARSA,p=roti tawar,*,0.1
+L2.E2.LUAS_PRODUK,p=roti tawar,*,300
+L3.PRD03.REJECT_OVEN,p=makanan ringan goreng,*,0.05
+L3.PRD03.REJECT_KEMAS,p=makanan ringan goreng,*,0.03
+L3.PRD03.GAS_UNIT,p=makanan ringan goreng,*,0.3
+L3.PRD03.LISTRIK_UNIT,p=makanan ringan goreng,*,0.08
+L2.E2.HARI_WIP,p=makanan ringan goreng,*,2
+L2.E2.DIO_JADI,p=makanan ringan goreng,*,10
+L3.PRD03.KEDALUWARSA,p=makanan ringan goreng,*,0.02
+L2.E2.LUAS_PRODUK,p=makanan ringan goreng,*,200
+L2.E2.HARGA_ENERGI,j=gas,*,5000
+L2.E2.HARGA_ENERGI,j=listrik,*,1500
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,20000000
+L2.E2.POOL_AIR_DASAR,,*,5000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,8000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,3000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,2000000
+L2.E2.POOL_MUTU_DASAR,,*,4000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,1500000
+L2.E2.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E2.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E2.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L1.9.HC_DASAR,k=LANGSUNG,*,6
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,4
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3800000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,3
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,5
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,4
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,3000000
+L1.9.IMBALAN_KERJA,,2027-02,3000000
+L1.9.IMBALAN_KERJA,,2027-03,3000000
+L1.9.BAYAR_PESANGON,,2027-02,5000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,6000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,10000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1000000
+L1.8.KIRIM_UNIT,c=ritel modern,*,300
+L1.8.KIRIM_UNIT,c=pasar tradisional,*,200
+L1.8.KOMISI_PCT,c=pasar tradisional,*,0.02
+L1.8.PROMOSI_DASAR,,*,15000000
+L1.8.LISTING,c=ritel modern,2027-01,5000000
+L1.8.LISTING,c=ritel modern,2027-02,5000000
+L1.8.LISTING,c=ritel modern,2027-03,5000000
+L1.14.CKPN_PCT,c=ritel modern,*,0.02
+L1.14.DSO,c=ritel modern,*,45
+L1.14.CKPN_PCT,c=pasar tradisional,*,0.03
+L1.14.DSO,c=pasar tradisional,*,15
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=oven lini 1,*,PABRIK
+L1.11.UMUR,a=oven lini 1,*,120
+L1.11.TGL,a=oven lini 1,*,2022-01
+L1.11.HARGA_AWAL,a=oven lini 1,*,600000000
+L1.11.AKUM_AWAL,a=oven lini 1,*,300000000
+L1.11.TUJUAN,a=mesin kemas baru,*,PABRIK
+L1.11.UMUR,a=mesin kemas baru,*,60
+L1.11.NILAI_SISA,a=mesin kemas baru,*,30000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,48000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=mesin kemas baru,2027-01,100000000
+L1.11.CAPEX,a=mesin kemas baru,2027-02,50000000
+L1.11.BULAN_SIAP,a=mesin kemas baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi,*,2027-02
+L1.12.MASA_SEWA,l=gudang barang jadi,*,24
+L1.12.DISKONTO,l=gudang barang jadi,*,0.12
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-02,10000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-03,10000000
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,10000000
+L1.12.PLAFON,f=rekening koran,*,200000000
+L1.12.KAS_MIN,,*,150000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_KENA_PPN,c=ritel modern,*,1
+L1.13.PORSI_KENA_PPN,c=pasar tradisional,*,0.8
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.13.PPH25,,2027-01,5000000
+L1.15.PDPT_BUNGA,,2027-01,200000
+L1.13.KOREKSI,,2027-02,2000000
+L1.13.PPH25,,2027-02,5000000
+L1.15.PDPT_BUNGA,,2027-02,200000
+L1.13.KOREKSI,,2027-03,2000000
+L1.13.PPH25,,2027-03,5000000
+L1.15.PDPT_BUNGA,,2027-03,200000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.13.DIVIDEN,,2027-03,250000000

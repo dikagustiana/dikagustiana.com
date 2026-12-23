@@ -1,0 +1,50 @@
+dimensi,lingkup,anggota,atribut
+p,E8,uji air dan lingkungan,
+p,E8,uji pangan dan pakan,
+p,E8,uji mikrobiologi,
+p,E8,kalibrasi alat,
+p,E8,pemeriksaan klinik rujukan,
+c,E8,kontrak korporasi,
+c,E8,pelanggan per order,
+c,E8,instansi pemerintah,
+c,E8,klinik mitra,
+r,E8,analis laboratorium,
+r,E8,petugas sampling,
+r,E8,penyelia mutu,
+s,E8,kromatograf gas,
+s,E8,kromatograf cair,
+s,E8,spektrometer serapan atom,
+s,E8,spektrometer plasma,
+s,E8,inkubator mikrobiologi,
+m,E8,reagen kimia,
+m,E8,standar acuan,
+m,E8,gas instrumen,
+m,E8,kolom dan filter,
+g,E8,upah tidak langsung,
+g,E8,gaji staf penyelia,
+g,E8,penyusutan peralatan layanan,
+g,E8,pemeliharaan dan kalibrasi peralatan,
+g,E8,kendaraan operasional,
+g,E8,akreditasi dan lisensi layanan,
+g,E8,utilitas operasi,
+g,E8,asuransi operasi dan tanggung gugat,
+g,E8,pelatihan dan sertifikasi personel,
+g,E8,pemeliharaan fasilitas operasi,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+a,L1,peralatan uji lama,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasi,L1.11.TUJUAN=PABRIK
+a,L1,peralatan laboratorium baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gedung laboratorium,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

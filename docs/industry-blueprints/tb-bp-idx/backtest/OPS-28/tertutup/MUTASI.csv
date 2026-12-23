@@ -1,0 +1,25 @@
+nama,id,lama,baru
+pesanan dari kunjungan lupa effective call,L3.OPS28.PESANAN_DARI_CALL, * L3.OPS28.EFFECTIVE_CALL[c],
+pemenuhan mengabaikan unit tidak terkirim,L3.OPS28.PEMENUHAN_KIRIM,"L1.0.SATU - L3.OPS28.TIDAK_TERKIRIM_PCT[p,c]",L1.0.SATU
+tingkat retur lupa alasan kelebihan stok pelanggan,L3.OPS28.RETUR_TOTAL," + L3.OPS28.RETUR_ALASAN_3[p,c]",
+retur dihitung dari pendapatan kotor bukan setelah potongan dan promo,L2.E1.RETUR,"(L2.E1.PDPT_KOTOR[p,c] - L2.E1.DISKON[p,c] - L2.E1.PROMO[p,c]) * ","L2.E1.PDPT_KOTOR[p,c] * "
+biaya saluran dari pendapatan kotor bukan neto,L2.E1.BIAYA_SALURAN,"L2.E1.PDPT_NETO[p,c]","L2.E1.PDPT_KOTOR[p,c]"
+trip memakai hitungan yang lebih kecil,L2.E1.TRIP,MAKS(JIKA(L2.E1.DROP_TRIP,MIN(JIKA(L2.E1.DROP_TRIP
+trip titik antar tanpa porsi armada sendiri,L2.E1.TRIP,L2.E1.DROP[c] * L2.E1.PORSI_SENDIRI[c] / L2.E1.DROP_TRIP[c],L2.E1.DROP[c] / L2.E1.DROP_TRIP[c]
+BBM armada lupa indeks inflasi,L2.E1.BIAYA_BBM, * L1.1.IDX_INFL,
+jasa angkut pihak ketiga untuk seluruh unit kanal,L2.E1.BIAYA_ANGKUT, * (L1.0.SATU - L2.E1.PORSI_SENDIRI[c]),
+jam awak per unit lupa jam per trip,L3.OPS28.JAM_AWAK_UNIT,L2.E1.TRIP[c] * L3.OPS28.JAM_TRIP[c],L2.E1.TRIP[c]
+jam awak per unit dibagi unit terkirim bukan unit berbobot muat dan kirim,L3.OPS28.JAM_AWAK_UNIT," / JUMLAH_p(L2.E1.UNIT_AKTIVITAS[p,s=muat dan kirim])", / JUMLAH_c(L2.E1.UNIT_KANAL[c])
+salesman tidak masuk jumlah orang penjualan,L3.OPS28.HC_SALESMAN_TOTAL,JUMLAH_c(L3.OPS28.JUMLAH_SALESMAN[c]),L1.0.NOL
+target stok memakai penjualan bulan itu bukan bulan berikut,L2.E1.STOK_TARGET,BERIKUT(L2.E1.VOL_JUAL_P[p]),L2.E1.VOL_JUAL_P[p]
+hari pengaman lupa hari stok tambahan,L3.OPS28.PENGAMAN_TOTAL, + L3.OPS28.HARI_STOK_TAMBAH[p],
+kebutuhan beli lupa retur layak kembali ke stok,L2.E1.KEBUTUHAN,L2.E1.VOL_JUAL_P[p] - L2.E1.UNIT_RETUR_LAYAK[p] + ,L2.E1.VOL_JUAL_P[p] + 
+selisih terima lupa unit kurang terima,L3.OPS28.SELISIH_TERIMA, + L3.OPS28.KURANG_TERIMA_PCT[p],
+harga perolehan lupa ongkos masuk,L2.E1.HARGA_BELI, + L2.E1.ONGKOS_MASUK[p],
+persen rabat tanpa pencapaian target,L3.OPS28.RABAT_PCT,L3.OPS28.CAPAI_TARGET[r] * ,
+beban pokok barang tidak dikurangi unit retur,L2.E1.HPP_BARANG,(L2.E1.VOL_JUAL_P[p] - L2.E1.UNIT_RETUR[p]),L2.E1.VOL_JUAL_P[p]
+insentif prinsipal dari unit dibeli bukan unit terjual,L2.E1.INSENTIF_RP,L2.E1.VOL_JUAL_P[p],L2.E1.BELI_UNIT[p]
+klaim barang rusak dari beban susut bukan barang rusak retur,L2.E1.KLAIM_BARANG,L2.E1.RUSAK_RETUR[p],L2.E1.SUSUT_RP[p]
+piutang prinsipal tidak dikurangi klaim ditolak,L2.E1.PIUTANG_PRINSIPAL,(L2.E1.KLAIM_TERHITUNG[r] - L2.E1.KLAIM_DITOLAK[r]),L2.E1.KLAIM_TERHITUNG[r]
+upah harian dan borongan lupa indeks upah,L2.E1.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+tarif listrik lupa indeks inflasi,L2.E1.POOL_LISTRIK_GERAK,JUMLAH_p(L2.E1.JAM_MESIN_P[p]) * L1.1.IDX_INFL,JUMLAH_p(L2.E1.JAM_MESIN_P[p])

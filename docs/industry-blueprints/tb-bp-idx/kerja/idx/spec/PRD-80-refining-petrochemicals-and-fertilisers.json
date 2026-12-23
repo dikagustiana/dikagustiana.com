@@ -1,0 +1,1210 @@
+{
+ "slug": "prd80",
+ "file_code": "PRD-80-refining-petrochemicals-and-fertilisers",
+ "title": "Kilang, petrokimia, dan pupuk (Refining, petrochemicals, and fertilisers)",
+ "summary": {
+  "ringkasan": "Perusahaan pengolah umpan menjadi produk massal: kilang minyak, petrokimia (olefin, aromatik, polimer), kimia dasar, dan pupuk (amonia-urea, majemuk), termasuk penugasan bersubsidi dan jasa olah. Siklus dari rencana produksi dan kontrak umpan sampai pendapatan diakui dan klaim subsidi ditagih. Satuan penggerak: ton atau barel umpan olah dan ton produk.",
+  "batas": "Mulai dari rencana produksi dan kontrak bahan baku; berhenti saat pendapatan diakui di titik serah dan klaim subsidi terbit. Bukan bagian siklus ini: eksplorasi dan produksi minyak dan gas hulu (paket migas hulu), pembelian umum (P2P), penagihan dan kas (R2C), aset tetap umum (FA), pajak penghasilan (TAX), pendanaan (TRS). Perusahaan yang mata uang fungsionalnya USD dinyatakan di luar templat Rupiah. Bagian penyulingan (A111) dan industri kimia dasar serta pupuk (B111, B112) ada di sini; pabrik yang hanya mengantongi atau meracik tanpa proses kimia bukan bagian paket.",
+  "varian": "kilang minyak · petrokimia (olefin, aromatik, polimer) · kimia dasar · pupuk (amonia-urea, majemuk) tanpa penugasan bersubsidi · pupuk dengan penugasan bersubsidi · jasa olah (tolling)",
+  "sumber": "Engine E3 konversi yield. Rujukan standar: PSAK 202 (persediaan, alokasi biaya gabungan dan nilai realisasi neto), PSAK 115 (pendapatan, imbalan variabel dan harga sementara), PSAK 216 (aset tetap, komponen inspeksi besar dan katalis), PSAK 237 (provisi pembongkaran), PSAK 109 (instrumen keuangan dan lindung nilai harga), PSAK 223 (biaya pinjaman), PSAK 220 (hibah pemerintah, bila kompensasi subsidi bersifat hibah). Tidak ada angka benchmark.",
+  "cara_baca": "Engine final: E3 sebagai pemilik seluruh kanal pendapatan paket ini (komersial, jasa olah, produk ikutan, dan kanal pemerintah untuk subsidi); tidak ada engine pendamping. Produk gabungan dari satu umpan ditulis di PR-E3 sebagai alokasi biaya gabungan menurut nilai jual relatif dengan neraca massa gabungan (umpan = Σ produk + ikutan + loss), dan produk ikutan dikredit menurut nilai realisasi neto; engine E3 harus memuat penutup massa gabungan dan alokasi, bukan hanya yield per produk. Subsidi pupuk dimodelkan sebagai kanal 'pemerintah' di E3 dengan hari tagih dan porsi PPN sendiri, tanpa aset khusus. PR-E1 sampai E2 adalah rencana dan bahan baku; PR-E3 sampai E5 proses, utilitas, dan persediaan; PR-E6 turnaround; PR-E7 pendapatan; PR-E8 distribusi dan provisi. Batas HPP untuk pohon: umpan, energi, katalis dan kimia, konversi dan penyusutan, turnaround, kapasitas menganggur, penurunan nilai, susut, lingkungan; di luar HPP: distribusi, selisih kurs, akresi. Usul tambahan lapis 1: aset hak ambil-atau-bayar, aset katalis dan logam mulia, aset turnaround, piutang subsidi pemerintah (kanal pemerintah, dengan PPN sendiri), provisi pembongkaran dengan akresi. Bahan baku yang memiliki utang valas memakai kurs penutup dan selisih kurs di luar HPP."
+ },
+ "connections": [
+  "P2P umpan, gas, katalis, dan bahan kimia dibeli -> PR-E2, PR-E4",
+  "FA kapitalisasi turnaround, katalis, dan provisi pembongkaran -> PR-E4, PR-E6, PR-E8",
+  "R2C faktur penjualan dan tagihan subsidi -> PR-E7",
+  "INV persediaan tangki dan gudang -> PR-E5, PR-E8",
+  "TAX PPN keluaran dan masukan atas penjualan komersial dan subsidi -> PR-E7"
+ ],
+ "pages": [
+  {
+   "pid": "PR-E1",
+   "name": "Rencana produksi dan kontrak bahan baku",
+   "varian": "semua varian; ambil-atau-bayar untuk pupuk dan kimia berbasis gas",
+   "tujuan": "Menetapkan campuran umpan, rencana olah, kontrak pasok, dan alokasi produksi penugasan sebelum bahan baku dibeli",
+   "pemicu": "Siklus anggaran tahunan dan revisi bulanan",
+   "frek": "Tahunan; revisi bulanan",
+   "ue_ringkas": "Selisih harga produk terhadap umpan dan utilisasi menentukan margin per ton umpan; volume minimum kontrak gas menentukan biaya tetap yang harus dibayar walau tidak diambil.",
+   "start": "Rencana penjualan dan harga acuan tersedia",
+   "end": "Rencana produksi dan kontrak pasok disetujui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana produksi",
+     "text": "Menyusun campuran umpan (minyak mentah, nafta, gas alam) dan target olah per unit dengan model optimasi linear atas harga umpan, harga produk, dan kapasitas unit.",
+     "doc": "Rencana olah bulanan",
+     "data": "campuran umpan, barel atau ton olah rencana, margin marginal per produk",
+     "ue": "margin per ton umpan = Σ(yield × harga produk) − biaya umpan",
+     "sistem": "Model optimasi linear",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Inisiasi",
+     "actor": "Perencana pasok",
+     "text": "Menetapkan volume gas dan umpan berkontrak: perjanjian pasok dengan volume minimum ambil-atau-bayar, harga gas khusus untuk industri tertentu, dan klausul gas susulan.",
+     "doc": "Perjanjian pasok, matriks komitmen",
+     "data": "volume harian kontrak, volume minimum (%), harga gas (USD/MMBtu)",
+     "ue": "biaya tetap komitmen = volume minimum × harga × (1 − % ambil aktual)",
+     "sistem": "Register kontrak pasok",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Inisiasi",
+     "actor": "Perencana produksi",
+     "text": "Memisahkan alokasi produksi penugasan bersubsidi dari produksi komersial menurut kuota penugasan per periode dan per wilayah.",
+     "doc": "Surat penugasan, kuota alokasi",
+     "data": "kuota penugasan (ton), sisa produksi komersial (ton)",
+     "ue": "porsi penugasan = kuota ÷ produksi total",
+     "sistem": "Lembar rencana alokasi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Inisiasi",
+     "actor": "Pembelian",
+     "text": "Menetapkan rumus harga umpan (acuan ± premi), jadwal kedatangan, dan lindung nilai harga serta kurs atas umpan impor.",
+     "doc": "Pesanan pembelian, dokumen lindung nilai",
+     "data": "rumus harga, jadwal kapal atau aliran pipa, nosional lindung nilai",
+     "ue": "biaya umpan per ton = acuan + premi + angkut",
+     "sistem": "Sistem pengadaan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Controller",
+     "text": "Menyusun anggaran biaya konversi, energi, katalis, dan kalender turnaround; menghitung kapasitas normal sebagai dasar pembebanan biaya tetap.",
+     "doc": "Anggaran produksi tahunan",
+     "data": "kapasitas normal (ton), biaya tetap anggaran, hari henti rencana",
+     "ue": "biaya tetap per ton = biaya tetap ÷ kapasitas normal",
+     "sistem": "Model anggaran",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Direksi operasi",
+     "text": "Menyetujui rencana produksi, kontrak pasok, dan kalender turnaround; hasilnya menjadi acuan varian bulanan.",
+     "doc": "Berita acara persetujuan",
+     "data": "rencana final, batas utilisasi minimum",
+     "ue": "utilisasi rencana = olah rencana ÷ kapasitas terpasang",
+     "sistem": "Sistem anggaran",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E2",
+   "name": "Penerimaan dan persediaan bahan baku",
+   "varian": "semua varian",
+   "tujuan": "Menerima umpan, menguji mutu, mengakui persediaan dan utang, serta mencatat hak ambil-atau-bayar",
+   "pemicu": "Kedatangan kapal atau aliran pipa; penyerahan gas harian",
+   "frek": "Per pengiriman; gas harian",
+   "ue_ringkas": "Biaya pendaratan, bea, dan kurs masuk ke biaya umpan per ton; volume gas di bawah minimum menjadi aset hak ambil-atau-bayar yang dapat dipulihkan atau dibebankan.",
+   "start": "Umpan tiba di titik terima",
+   "end": "Umpan masuk persediaan dan dipakai ke unit proses",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "Petugas terima",
+     "text": "Menerima dan mengukur volume umpan dari tangki kapal atau meter pipa (tinggi, suhu, densitas) dan mengakui persediaan beserta utang kepada pemasok.",
+     "doc": "Berita acara terima, sertifikat kuantitas",
+     "data": "volume terima (ton atau bbl), densitas",
+     "ue": "biaya umpan per ton = nilai tagihan ÷ volume terima",
+     "sistem": "Tangki dan meter fiskal",
+     "fsli": "Persediaan bahan baku; Utang usaha",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Laboratorium",
+     "text": "Menguji mutu umpan (API, sulfur, kadar metana) dan membandingkan dengan spesifikasi kontrak; selisih mutu menjadi dasar klaim ke pemasok.",
+     "doc": "Sertifikat mutu",
+     "data": "API, sulfur (%), kadar air",
+     "ue": "penyesuaian harga mutu per ton",
+     "sistem": "Sistem laboratorium",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntan biaya",
+     "text": "Menambahkan biaya pendaratan, bea masuk, asuransi, dan ongkos angkut ke biaya umpan; pajak yang dapat dikreditkan tidak dikapitalisasi.",
+     "doc": "Dokumen impor, tagihan angkut",
+     "data": "biaya pendaratan, bea (Rp), volume",
+     "ue": "biaya pendaratan per ton",
+     "sistem": "ERP biaya",
+     "fsli": "Persediaan bahan baku",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan treasuri",
+     "text": "Menjabarkan utang pemasok valas pada kurs penutup dan mencatat selisih kurs; umpan dalam perjalanan diakui saat risiko berpindah menurut syarat serah.",
+     "doc": "Daftar utang valas, dokumen serah",
+     "data": "utang valas (USD), kurs transaksi dan penutup",
+     "ue": "selisih kurs per ton umpan",
+     "sistem": "ERP kas dan utang",
+     "fsli": "Selisih kurs utang bahan baku",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntan biaya",
+     "text": "Menghitung volume gas yang diambil terhadap minimum kontrak; volume tidak diambil yang sudah dibayar dicatat sebagai aset hak ambil-atau-bayar bila dapat diambil kemudian, selebihnya dibebankan.",
+     "doc": "Laporan ambil-atau-bayar bulanan",
+     "data": "volume ambil, volume minimum, volume kekurangan, masa pulih",
+     "ue": "aset hak = kekurangan × harga × peluang diambil",
+     "sistem": "Register kontrak pasok",
+     "fsli": "Aset hak ambil-atau-bayar",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Membebankan umpan yang dimasukkan ke unit proses dengan metode biaya rata-rata bergerak dan memindahkannya ke barang dalam proses.",
+     "doc": "Laporan pemakaian umpan",
+     "data": "umpan masuk unit (ton), biaya rata-rata",
+     "ue": "biaya umpan per ton olah",
+     "sistem": "ERP biaya",
+     "fsli": "Beban pokok bahan baku; Persediaan barang dalam proses",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E3",
+   "name": "Proses kontinu dan neraca massa",
+   "varian": "kilang, petrokimia, kimia dasar, pupuk, jasa olah",
+   "tujuan": "Mengubah umpan menjadi produk, ikutan, dan loss; mengalokasikan biaya gabungan dan menutup neraca massa",
+   "pemicu": "Operasi unit kontinu; tutup buku bulanan",
+   "frek": "Harian; tutup bulanan",
+   "ue_ringkas": "Yield produk bernilai tinggi, loss, dan energi spesifik per ton menentukan biaya per ton produk; alokasi gabungan tidak mengubah laba total, hanya sebaran antarproduk.",
+   "start": "Umpan masuk unit proses",
+   "end": "Biaya produk dan neraca massa bulan ditutup",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pemrosesan",
+     "actor": "Operator unit proses",
+     "text": "Mencatat umpan masuk per unit dari meter umpan dan jam operasi; menetapkan faktor operasi dan utilisasi.",
+     "doc": "Lembar operasi unit",
+     "data": "umpan (ton), jam operasi, faktor operasi (%)",
+     "ue": "utilisasi = umpan ÷ kapasitas terpasang",
+     "sistem": "Sistem kontrol proses",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Operator unit proses",
+     "text": "Mencatat keluaran tiap produk (utama, ikutan, bahan antara) dari meter produk dan opname tangki penerima.",
+     "doc": "Laporan neraca massa harian",
+     "data": "keluaran per produk (ton), produk ikutan (ton)",
+     "ue": "yield produk = keluaran ÷ umpan",
+     "sistem": "Sistem kontrol proses",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "actor": "Akuntan biaya",
+     "text": "Mengalokasikan biaya gabungan (umpan, energi, katalis, konversi) sampai titik pisah ke produk utama menurut nilai jual relatif di titik pisah; produk yang diolah lanjut memakai nilai jual dikurangi biaya olah lanjut.",
+     "doc": "Lembar alokasi biaya gabungan",
+     "data": "biaya gabungan (Rp), nilai jual relatif per produk",
+     "ue": "biaya per ton produk = biaya gabungan × bobot nilai relatif ÷ keluaran",
+     "sistem": "ERP biaya",
+     "fsli": "Persediaan barang dalam proses; Persediaan produk",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "Akuntan biaya",
+     "text": "Mengkredit produk ikutan menurut nilai realisasi neto (harga jual dikurangi biaya penyelesaian dan penjualan) terhadap biaya gabungan sebelum alokasi ke produk utama.",
+     "doc": "Lembar nilai realisasi neto produk ikutan",
+     "data": "volume ikutan (ton), harga jual, biaya jual, nilai realisasi neto",
+     "ue": "kredit ikutan per ton umpan = nilai realisasi neto ÷ umpan",
+     "sistem": "ERP biaya",
+     "fsli": "Persediaan produk; Kredit produk ikutan atas beban pokok",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Insinyur proses",
+     "text": "Menutup neraca massa gabungan: umpan = Σ produk utama + produk ikutan + loss; loss dan gas suar bakar di atas toleransi diselidiki, loss normal masuk biaya umpan.",
+     "doc": "Laporan neraca massa bulanan",
+     "data": "umpan, Σ produk, Σ ikutan, loss, suar bakar",
+     "ue": "loss (%) = (umpan − Σ produk − Σ ikutan) ÷ umpan",
+     "sistem": "Sistem kontrol proses dan ERP",
+     "fsli": "Beban pokok bahan baku",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "Insinyur energi",
+     "text": "Menghitung konsumsi energi spesifik per ton produk (uap, listrik, gas bakar) dari meter dan membandingkannya dengan acuan desain.",
+     "doc": "Laporan konsumsi energi",
+     "data": "energi (GJ), produk (ton)",
+     "ue": "energi spesifik = energi ÷ produk [GJ/ton]",
+     "sistem": "Meter energi dan historian",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pelaporan",
+     "actor": "Akuntan biaya",
+     "text": "Menghitung biaya konversi (tenaga kerja, pemeliharaan rutin, penyusutan unit) per ton dan memindahkan biaya bagian barang dalam proses ke produk jadi.",
+     "doc": "Laporan biaya konversi bulanan",
+     "data": "biaya konversi (Rp), produk (ton)",
+     "ue": "biaya konversi per ton",
+     "sistem": "ERP biaya",
+     "fsli": "Beban pokok konversi dan penyusutan; Persediaan barang dalam proses",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E4",
+   "name": "Utilitas, katalis, dan bahan kimia",
+   "varian": "semua varian; katalis berbeda per proses",
+   "tujuan": "Mencatat biaya energi dan utilitas, mengamortisasi katalis menurut umur pakai, dan memakai bahan penolong",
+   "pemicu": "Operasi unit utilitas; penggantian katalis terjadwal",
+   "frek": "Harian; per penggantian katalis",
+   "ue_ringkas": "Harga gas dan konsumsi spesifik adalah komponen biaya terbesar di pupuk; umur pakai katalis menentukan beban per ton.",
+   "start": "Utilitas dan katalis dibutuhkan unit proses",
+   "end": "Biaya energi, katalis, dan kimia diakui ke produk",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pemrosesan",
+     "actor": "Operator utilitas",
+     "text": "Menghasilkan uap dan listrik sendiri dari gas atau bahan bakar lain; biaya bahan bakar dan pemeliharaan utilitas dibagi ke unit menurut konsumsi terukur.",
+     "doc": "Laporan produksi utilitas",
+     "data": "uap (ton), listrik (kWh), bahan bakar (GJ)",
+     "ue": "biaya energi per ton produk",
+     "sistem": "Meter utilitas dan ERP biaya",
+     "fsli": "Beban pokok energi dan utilitas",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Pembelian",
+     "text": "Membeli kekurangan listrik, gas, dan air dari luar menurut tarif atau harga khusus; tagihan dicocokkan dengan meter terima sebelum diakui.",
+     "doc": "Tagihan pemasok energi, berita acara meter",
+     "data": "volume tagihan, harga satuan",
+     "ue": "harga energi rata-rata tertimbang",
+     "sistem": "Sistem pengadaan dan utang",
+     "fsli": "Beban pokok energi dan utilitas; Utang usaha",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntan aset",
+     "text": "Mengkapitalisasi katalis isian awal dan pengganti sebagai aset yang dipakai lebih dari satu periode, dikeluarkan dari persediaan saat dimuat ke reaktor.",
+     "doc": "Dokumen muat katalis",
+     "data": "biaya katalis (Rp), umur pakai rencana (jam atau ton)",
+     "ue": "amortisasi per ton = biaya ÷ umur pakai",
+     "sistem": "Register aset katalis",
+     "fsli": "Aset katalis dalam unit",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "Akuntan biaya",
+     "text": "Mengamortisasi katalis menurut pemakaian (jam operasi atau ton umpan) dan membebankan bahan kimia penolong yang terpakai.",
+     "doc": "Jurnal amortisasi katalis",
+     "data": "jam atau ton terpakai, biaya amortisasi",
+     "ue": "beban katalis per ton produk",
+     "sistem": "ERP biaya",
+     "fsli": "Beban pokok katalis dan bahan kimia; Aset katalis dalam unit",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Akuntan aset",
+     "text": "Mencatat logam mulia dalam katalis menurut berat dan nilai terpisah; nilai pulih saat regenerasi atau penjualan kembali dikurangkan dari aset, dan selisih harga logam diperhitungkan.",
+     "doc": "Lembar berat dan nilai logam, sertifikat pemulihan",
+     "data": "berat logam (kg), harga logam, nilai pulih",
+     "ue": "nilai pulih logam per siklus",
+     "sistem": "Register aset katalis",
+     "fsli": "Aset katalis dalam unit",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntan biaya",
+     "text": "Membebankan bahan kimia dan bahan penolong yang dipakai dari gudang ke biaya produk dan memantau stok minimum.",
+     "doc": "Laporan pemakaian bahan penolong",
+     "data": "pemakaian (satuan), biaya",
+     "ue": "bahan kimia per ton produk",
+     "sistem": "ERP persediaan",
+     "fsli": "Beban pokok katalis dan bahan kimia; Persediaan katalis dan suku cadang",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E5",
+   "name": "Tangki, gudang, blending, dan mutu",
+   "varian": "semua varian",
+   "tujuan": "Menjaga kuantitas dan mutu persediaan produk, mengakui susut, dan menilai persediaan terendah antara biaya dan nilai realisasi neto",
+   "pemicu": "Opname berkala; perubahan harga komoditas",
+   "frek": "Harian ukur tangki; bulanan opname dan penilaian",
+   "ue_ringkas": "Susut dan penurunan nilai langsung mengurangi laba kotor per ton; harga turun mendadak adalah risiko penilaian terbesar.",
+   "start": "Produk masuk tangki atau gudang",
+   "end": "Persediaan produk dinilai dan direkonsiliasi ke GL",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "Petugas tangki",
+     "text": "Mengukur tinggi, suhu, dan densitas tiap tangki curah dan menghitung stok gudang kantong; membandingkan hasil opname dengan buku persediaan.",
+     "doc": "Berita acara opname tangki dan gudang",
+     "data": "tinggi cairan, suhu, densitas, jumlah kantong",
+     "ue": "stok fisik = volume terkoreksi suhu × densitas",
+     "sistem": "Sistem manajemen tangki",
+     "fsli": "Persediaan produk",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Insinyur mutu",
+     "text": "Melakukan blending untuk memenuhi spesifikasi; produk di luar spesifikasi diturunkan kelas atau diolah ulang dan biayanya dicatat.",
+     "doc": "Catatan blending, sertifikat mutu",
+     "data": "volume blending, parameter mutu, volume off-spec",
+     "ue": "kerugian turun kelas per ton",
+     "sistem": "Sistem laboratorium dan blending",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "actor": "Akuntan persediaan",
+     "text": "Membebankan susut penyimpanan dan selisih opname di luar toleransi sebagai beban periode; susut dalam toleransi sudah ada di biaya produk.",
+     "doc": "Laporan selisih opname",
+     "data": "stok buku, stok fisik, toleransi (%)",
+     "ue": "susut (%) = (buku − fisik) ÷ buku",
+     "sistem": "ERP persediaan",
+     "fsli": "Beban susut dan selisih opname",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "Akuntan persediaan",
+     "text": "Membandingkan biaya persediaan dengan nilai realisasi neto per kelompok produk pada akhir bulan; selisih ke bawah diakui sebagai penurunan nilai.",
+     "doc": "Lembar uji nilai realisasi neto",
+     "data": "biaya per ton, harga jual terbaru, biaya jual",
+     "ue": "penurunan nilai = max(0; biaya − nilai realisasi neto) × stok",
+     "sistem": "ERP persediaan",
+     "fsli": "Penurunan nilai persediaan; Persediaan produk",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntan persediaan",
+     "text": "Memulihkan penurunan nilai bila nilai realisasi neto naik, paling banyak sampai nilai penurunan yang pernah diakui.",
+     "doc": "Lembar pemulihan penurunan nilai",
+     "data": "penurunan nilai awal, nilai realisasi neto baru",
+     "ue": "pemulihan = min(penurunan awal; kenaikan nilai)",
+     "sistem": "ERP persediaan",
+     "fsli": "Penurunan nilai persediaan",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntan persediaan",
+     "text": "Merekonsiliasi buku tangki dan gudang ke buku besar persediaan serta mengusulkan jurnal penyesuaian atas selisih yang disetujui.",
+     "doc": "Rekonsiliasi persediaan bulanan",
+     "data": "saldo buku tangki, saldo buku besar",
+     "ue": "selisih rekonsiliasi = buku tangki − buku besar",
+     "sistem": "ERP persediaan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E6",
+   "name": "Turnaround dan pemeliharaan besar",
+   "varian": "semua varian; siklus 2 sampai 5 tahun",
+   "tujuan": "Mengelola henti terencana: kapitalisasi komponen inspeksi besar, amortisasi, dan biaya tetap tak terserap saat henti",
+   "pemicu": "Jadwal henti besar; inspeksi wajib",
+   "frek": "Per siklus turnaround; bulanan untuk amortisasi",
+   "ue_ringkas": "Hari henti dan biaya turnaround per ton menentukan beban per ton; kapasitas menganggur adalah biaya periode yang tidak boleh masuk persediaan.",
+   "start": "Jadwal henti besar ditetapkan",
+   "end": "Biaya turnaround diamortisasi dan kapasitas menganggur dibebankan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana turnaround",
+     "text": "Menyusun lingkup, anggaran, dan hari henti turnaround serta interval ke turnaround berikutnya bersama jadwal inspeksi wajib.",
+     "doc": "Rencana turnaround",
+     "data": "hari henti rencana, anggaran (Rp), interval (bulan)",
+     "ue": "biaya turnaround per ton = anggaran ÷ produksi interval",
+     "sistem": "Sistem perencanaan pemeliharaan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Akuntan aset",
+     "text": "Memisahkan biaya turnaround menjadi komponen inspeksi besar yang dikapitalisasi dan perawatan rutin yang dibebankan; tagihan kontraktor diakui sesuai kemajuan.",
+     "doc": "Rekap biaya turnaround, tagihan kontraktor",
+     "data": "biaya dikapitalisasi, biaya dibebankan",
+     "ue": "porsi kapitalisasi = biaya inspeksi besar ÷ total biaya",
+     "sistem": "ERP proyek dan aset",
+     "fsli": "Aset turnaround dikapitalisasi; Utang usaha",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "actor": "Akuntan aset",
+     "text": "Mengamortisasi aset turnaround garis lurus sampai turnaround berikutnya, dimulai saat unit beroperasi kembali.",
+     "doc": "Jadwal amortisasi turnaround",
+     "data": "saldo kapitalisasi, interval (bulan)",
+     "ue": "amortisasi per bulan = saldo ÷ interval",
+     "sistem": "Register aset",
+     "fsli": "Beban pokok turnaround (amortisasi); Aset turnaround dikapitalisasi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "Akuntan biaya",
+     "text": "Menghitung biaya tetap tak terserap pada bulan henti sebagai kapasitas normal dikurangi produksi aktual kali biaya tetap per ton; porsi ini dibebankan pada periode, bukan ke persediaan.",
+     "doc": "Lembar kapasitas menganggur",
+     "data": "kapasitas normal, produksi aktual, biaya tetap",
+     "ue": "tak terserap = (kapasitas normal − aktual) × biaya tetap per ton",
+     "sistem": "ERP biaya",
+     "fsli": "Beban kapasitas menganggur",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Pengelola suku cadang",
+     "text": "Mengklasifikasikan suku cadang kritis: dipakai lebih dari satu periode dan terkait aset tertentu menjadi aset tetap, selainnya persediaan dan dibebankan saat dipakai.",
+     "doc": "Daftar suku cadang kritis",
+     "data": "nilai suku cadang, umur pakai",
+     "ue": "nilai suku cadang kritis per unit",
+     "sistem": "ERP persediaan",
+     "fsli": "Persediaan katalis dan suku cadang",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntan aset",
+     "text": "Menghapus nilai tercatat komponen inspeksi lama yang sisa saat turnaround baru dikapitalisasi dan membebankan sisanya.",
+     "doc": "Jurnal penghapusan komponen",
+     "data": "nilai tercatat tersisa",
+     "ue": "sisa nilai dihapus",
+     "sistem": "Register aset",
+     "fsli": "Beban pokok turnaround (amortisasi)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E7",
+   "name": "Penjualan dan pengakuan pendapatan",
+   "varian": "komersial, penugasan bersubsidi, jasa olah",
+   "tujuan": "Menjual produk, mengakui pendapatan menurut kanal, dan menagih pelanggan serta pemerintah",
+   "pemicu": "Pesanan, penugasan, atau pengiriman produk",
+   "frek": "Per pengiriman; bulanan untuk klaim subsidi",
+   "ue_ringkas": "Harga realisasi dan yield produk menentukan pendapatan per ton umpan; pendapatan subsidi adalah selisih harga pokok ditambah margin terhadap harga eceran tertinggi, ditagih ke kanal pemerintah dengan hari tagih dan PPN sendiri.",
+   "start": "Pesanan atau penugasan diterima",
+   "end": "Pendapatan diakui dan tagihan terbit",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf penjualan",
+     "text": "Menjual produk komersial menurut harga rumus (acuan + premi) dan syarat serah; pendapatan diakui saat pengendalian berpindah dan piutang dicatat.",
+     "doc": "Kontrak penjualan, nota pengiriman",
+     "data": "volume (ton), harga rumus, syarat serah",
+     "ue": "harga realisasi per ton",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan komersial; Piutang usaha",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pelaporan",
+     "actor": "Akuntan pendapatan",
+     "text": "Mengestimasi harga sementara dan penyesuaian akhir (formula harga setelah serah) sebagai imbalan variabel yang dibatasi; selisih dengan harga akhir diakui pada saat ditetapkan.",
+     "doc": "Lembar harga sementara dan akhir",
+     "data": "harga sementara, harga akhir, volume",
+     "ue": "penyesuaian harga per ton",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan komersial",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "actor": "Akuntan pendapatan",
+     "text": "Mengurangkan potongan volume dan klaim mutu dari pendapatan, sebesar yang kemungkinan besar terjadi.",
+     "doc": "Nota klaim mutu, perjanjian potongan",
+     "data": "potongan (Rp), klaim (Rp)",
+     "ue": "potongan per ton",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan komersial",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "Akuntan pendapatan",
+     "text": "Menjual volume penugasan pada harga eceran tertinggi; menghitung klaim subsidi sebesar harga pokok ditambah margin yang ditetapkan dikurangi harga eceran tertinggi; menagih lewat kanal pemerintah dengan hari tagih dan PPN sendiri.",
+     "doc": "Rekap penyaluran penugasan, tagihan subsidi",
+     "data": "volume penugasan, harga pokok, margin, harga eceran tertinggi, hari tagih",
+     "ue": "subsidi per ton = harga pokok + margin − harga eceran tertinggi",
+     "sistem": "ERP penjualan kanal pemerintah",
+     "fsli": "Pendapatan subsidi atau kompensasi; Piutang subsidi pemerintah",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntan pendapatan",
+     "text": "Mencocokkan klaim dengan berita acara verifikasi independen; koreksi hasil audit mengubah piutang dan pendapatan pada periode koreksi, dan pembayaran mengurangi piutang.",
+     "doc": "Berita acara verifikasi, surat koreksi",
+     "data": "klaim diajukan, klaim disetujui, koreksi, pembayaran",
+     "ue": "koreksi verifikasi (%) = (diajukan − disetujui) ÷ diajukan",
+     "sistem": "ERP penjualan kanal pemerintah",
+     "fsli": "Piutang subsidi pemerintah; Pendapatan subsidi atau kompensasi",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntan pendapatan",
+     "text": "Mengakui pendapatan jasa olah (tolling) sebesar tarif per ton umpan pelanggan yang diolah; umpan dan produk milik pelanggan tidak diakui sebagai persediaan.",
+     "doc": "Perjanjian jasa olah, laporan olah pelanggan",
+     "data": "umpan pelanggan (ton), tarif olah",
+     "ue": "pendapatan olah per ton",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan jasa olah",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pelaporan",
+     "actor": "Akuntan pendapatan",
+     "text": "Menjual produk ikutan kepada pembeli lokal dan mengakui pendapatannya; biaya yang melekat sebesar nilai realisasi neto yang sebelumnya dikreditkan.",
+     "doc": "Faktur produk ikutan",
+     "data": "volume ikutan, harga jual",
+     "ue": "pendapatan ikutan per ton umpan",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan produk ikutan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E8",
+   "name": "Distribusi, lingkungan, dan provisi",
+   "varian": "semua varian; distribusi pupuk bersubsidi lebih berlapis",
+   "tujuan": "Mengelola distribusi, stok wajib, pengelolaan limbah, dan provisi pembongkaran serta pemulihan lokasi",
+   "pemicu": "Pengiriman ke gudang lini; jadwal pemantauan lingkungan; revisi estimasi tahunan",
+   "frek": "Harian distribusi; tahunan provisi",
+   "ue_ringkas": "Biaya distribusi per ton dan susut menambah beban penjualan di luar laba kotor; provisi pembongkaran menambah aset dan bertambah dengan akresi.",
+   "start": "Produk siap dikirim ke gudang lini",
+   "end": "Provisi dan beban lingkungan tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "Pengelola gudang lini",
+     "text": "Mengelola gudang lini dan stok wajib (cadangan operasional yang harus dijaga): mencatat penerimaan, mutasi, dan stok minimum menurut aturan stok wajib.",
+     "doc": "Laporan stok gudang lini",
+     "data": "stok (ton), stok minimum wajib (ton)",
+     "ue": "hari cakupan stok = stok ÷ penjualan harian",
+     "sistem": "Sistem gudang",
+     "fsli": "Persediaan produk",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Pengelola logistik",
+     "text": "Membayar pengantongan, angkutan laut atau darat, dan mencatat susut distribusi; tagihan pengangkut diakui sebagai beban penjualan.",
+     "doc": "Tagihan angkutan, bukti serah",
+     "data": "biaya angkut (Rp), volume, susut (%)",
+     "ue": "biaya distribusi per ton",
+     "sistem": "Sistem logistik dan utang",
+     "fsli": "Beban distribusi; Utang usaha",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Pengelola lingkungan",
+     "text": "Mengolah limbah dan memantau emisi menurut izin lingkungan; biaya pengolahan dan pemantauan dibebankan ke biaya pabrik.",
+     "doc": "Laporan pemantauan, tagihan pengolahan limbah",
+     "data": "volume limbah, biaya olah",
+     "ue": "biaya lingkungan per ton produk",
+     "sistem": "ERP biaya",
+     "fsli": "Beban pengelolaan lingkungan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "Akuntan aset",
+     "text": "Mengakui provisi pembongkaran dan pemulihan lokasi sebesar nilai kini estimasi biaya kewajiban saat pabrik beroperasi; lawannya menambah nilai tercatat aset tetap terkait.",
+     "doc": "Estimasi biaya pembongkaran, perhitungan nilai kini",
+     "data": "estimasi biaya, tingkat diskonto, tahun tersisa",
+     "ue": "provisi = estimasi ÷ (1 + diskonto)^tahun",
+     "sistem": "Model provisi",
+     "fsli": "Provisi pembongkaran",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntan aset",
+     "text": "Membebankan akresi tahunan atas provisi sebagai beban keuangan.",
+     "doc": "Jadwal akresi provisi",
+     "data": "saldo provisi, tingkat diskonto",
+     "ue": "akresi = saldo awal × diskonto",
+     "sistem": "Model provisi",
+     "fsli": "Beban keuangan akresi; Provisi pembongkaran",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntan aset",
+     "text": "Meninjau estimasi biaya, diskonto, dan waktu pembongkaran setiap akhir tahun; perubahan estimasi menyesuaikan provisi dan nilai tercatat aset terkait.",
+     "doc": "Berita acara tinjauan provisi",
+     "data": "estimasi baru, diskonto baru",
+     "ue": "selisih provisi = provisi baru − saldo",
+     "sistem": "Model provisi",
+     "fsli": "Provisi pembongkaran",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor per ton umpan = pendapatan per ton umpan (yield × harga realisasi + subsidi + fee olah) − HPP per ton umpan (umpan ÷ yield + energi spesifik × harga energi + katalis dan kimia + konversi + penyusutan + turnaround + kapasitas menganggur + penurunan nilai − kredit ikutan)",
+  "nodes": [
+   {
+    "id": "gp",
+    "parent": null,
+    "label": "Laba kotor per ton umpan olah",
+    "formula": "pendapatan per ton umpan − HPP per ton umpan; HPP = umpan, energi, katalis dan kimia, konversi dan penyusutan, turnaround, kapasitas menganggur, penurunan nilai, susut, lingkungan; di luar HPP: distribusi, kurs, akresi",
+    "unit": "Rp/ton umpan",
+    "lever": "hasil",
+    "steps": "PR-E7.1",
+    "fsli": "Laba kotor",
+    "_t": "N",
+    "i": "gp"
+   },
+   {
+    "id": "rev",
+    "parent": "gp",
+    "label": "Pendapatan per ton umpan",
+    "formula": "Σ(yield produk × harga realisasi) + subsidi per ton umpan + fee olah",
+    "unit": "Rp/ton umpan",
+    "lever": "harga",
+    "steps": "PR-E7.1; PR-E7.4",
+    "fsli": "Pendapatan usaha",
+    "_t": "N",
+    "i": "rev"
+   },
+   {
+    "id": "px",
+    "parent": "rev",
+    "label": "Harga realisasi komersial per ton produk",
+    "formula": "acuan ± premi ± penyesuaian harga akhir − potongan",
+    "unit": "Rp/ton",
+    "lever": "harga",
+    "steps": "PR-E7.1; PR-E7.2; PR-E7.3",
+    "fsli": "Pendapatan komersial",
+    "_t": "N",
+    "i": "px"
+   },
+   {
+    "id": "spr",
+    "parent": "px",
+    "label": "Selisih harga produk terhadap umpan",
+    "formula": "harga produk terbobot yield − harga umpan",
+    "unit": "Rp/ton",
+    "lever": "harga",
+    "steps": "PR-E1.1; PR-E7.1",
+    "fsli": null,
+    "_t": "N",
+    "i": "spr"
+   },
+   {
+    "id": "yld",
+    "parent": "rev",
+    "label": "Yield produk bernilai tinggi",
+    "formula": "keluaran produk bernilai tinggi ÷ umpan",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E3.2",
+    "fsli": null,
+    "_t": "N",
+    "i": "yld"
+   },
+   {
+    "id": "sub",
+    "parent": "rev",
+    "label": "Subsidi per ton penugasan",
+    "formula": "harga pokok + margin − harga eceran tertinggi",
+    "unit": "Rp/ton",
+    "lever": "harga",
+    "steps": "PR-E7.4; PR-E7.5",
+    "fsli": "Pendapatan subsidi atau kompensasi",
+    "_t": "N",
+    "i": "sub"
+   },
+   {
+    "id": "toll",
+    "parent": "rev",
+    "label": "Fee olah per ton umpan pelanggan",
+    "formula": "tarif olah × volume olah pelanggan ÷ umpan",
+    "unit": "Rp/ton",
+    "lever": "harga",
+    "steps": "PR-E7.6",
+    "fsli": "Pendapatan jasa olah",
+    "_t": "N",
+    "i": "toll"
+   },
+   {
+    "id": "cogs",
+    "parent": "gp",
+    "label": "HPP per ton umpan",
+    "formula": "bahan baku + energi + katalis dan kimia + konversi + turnaround + menganggur + penurunan nilai − kredit ikutan",
+    "unit": "Rp/ton umpan",
+    "lever": "biaya",
+    "steps": "PR-E3.7",
+    "fsli": "Beban pokok pendapatan",
+    "_t": "N",
+    "i": "cogs"
+   },
+   {
+    "id": "feed",
+    "parent": "cogs",
+    "label": "Biaya umpan per ton umpan",
+    "formula": "biaya umpan terima per ton ÷ (1 − loss normal)",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "PR-E2.3; PR-E2.6",
+    "fsli": "Beban pokok bahan baku",
+    "_t": "N",
+    "i": "feed"
+   },
+   {
+    "id": "loss",
+    "parent": "feed",
+    "label": "Loss dan suar bakar",
+    "formula": "(umpan − Σ produk − Σ ikutan) ÷ umpan",
+    "unit": "%",
+    "lever": "biaya",
+    "steps": "PR-E3.5",
+    "fsli": null,
+    "_t": "N",
+    "i": "loss"
+   },
+   {
+    "id": "en",
+    "parent": "cogs",
+    "label": "Biaya energi dan utilitas per ton",
+    "formula": "energi spesifik × harga energi",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "PR-E4.1; PR-E4.2",
+    "fsli": "Beban pokok energi dan utilitas",
+    "_t": "N",
+    "i": "en"
+   },
+   {
+    "id": "gas",
+    "parent": "en",
+    "label": "Konsumsi gas per ton produk",
+    "formula": "gas (MMBtu) ÷ produk (ton)",
+    "unit": "MMBtu/ton",
+    "lever": "biaya",
+    "steps": "PR-E3.6; PR-E2.5",
+    "fsli": null,
+    "_t": "N",
+    "i": "gas"
+   },
+   {
+    "id": "cat",
+    "parent": "cogs",
+    "label": "Katalis dan bahan kimia per ton",
+    "formula": "amortisasi katalis + bahan kimia ÷ produk",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "PR-E4.4; PR-E4.6",
+    "fsli": "Beban pokok katalis dan bahan kimia",
+    "_t": "N",
+    "i": "cat"
+   },
+   {
+    "id": "conv",
+    "parent": "cogs",
+    "label": "Konversi dan penyusutan per ton",
+    "formula": "(tenaga kerja + pemeliharaan rutin + penyusutan unit + lingkungan) ÷ produk",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "PR-E3.7; PR-E8.3",
+    "fsli": "Beban pokok konversi dan penyusutan",
+    "_t": "N",
+    "i": "conv"
+   },
+   {
+    "id": "util",
+    "parent": "conv",
+    "label": "Utilisasi dan faktor operasi",
+    "formula": "umpan ÷ kapasitas terpasang",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E3.1; PR-E1.5",
+    "fsli": null,
+    "_t": "N",
+    "i": "util"
+   },
+   {
+    "id": "ta",
+    "parent": "cogs",
+    "label": "Turnaround per ton",
+    "formula": "amortisasi turnaround ÷ produk",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "PR-E6.3",
+    "fsli": "Beban pokok turnaround (amortisasi)",
+    "_t": "N",
+    "i": "ta"
+   },
+   {
+    "id": "hari",
+    "parent": "ta",
+    "label": "Hari henti turnaround",
+    "formula": "hari henti aktual ÷ hari rencana",
+    "unit": "hari",
+    "lever": "biaya",
+    "steps": "PR-E6.1; PR-E6.4",
+    "fsli": null,
+    "_t": "N",
+    "i": "hari"
+   },
+   {
+    "id": "idle",
+    "parent": "cogs",
+    "label": "Kapasitas menganggur per ton",
+    "formula": "(kapasitas normal − produksi aktual) × biaya tetap per ton ÷ umpan",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "PR-E6.4",
+    "fsli": "Beban kapasitas menganggur",
+    "_t": "N",
+    "i": "idle"
+   },
+   {
+    "id": "nrv",
+    "parent": "cogs",
+    "label": "Penurunan nilai persediaan per ton",
+    "formula": "max(0; biaya − nilai realisasi neto) × stok ÷ umpan",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "PR-E5.4; PR-E5.5",
+    "fsli": "Penurunan nilai persediaan",
+    "_t": "N",
+    "i": "nrv"
+   },
+   {
+    "id": "by",
+    "parent": "cogs",
+    "label": "Kredit produk ikutan per ton umpan",
+    "formula": "− nilai realisasi neto ikutan ÷ umpan",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "PR-E3.4",
+    "fsli": "Kredit produk ikutan atas beban pokok",
+    "_t": "N",
+    "i": "by"
+   }
+  ]
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Persediaan bahan baku",
+    "lk": "BS",
+    "steps": "PR-E2.1, PR-E2.3",
+    "driver": "stok awal + terima + biaya pendaratan − pemakaian ke unit",
+    "var": "stok umpan akhir"
+   },
+   {
+    "fsli": "Persediaan barang dalam proses",
+    "lk": "BS",
+    "steps": "PR-E2.6, PR-E3.3, PR-E3.7",
+    "driver": "umpan masuk + biaya gabungan − dipindah ke produk",
+    "var": "stok antara unit"
+   },
+   {
+    "fsli": "Persediaan produk",
+    "lk": "BS",
+    "steps": "PR-E3.3, PR-E3.4, PR-E5.1, PR-E5.4, PR-E8.1",
+    "driver": "produksi + ikutan nilai realisasi neto − penjualan − susut − penurunan nilai",
+    "var": "stok tangki dan gudang"
+   },
+   {
+    "fsli": "Persediaan katalis dan suku cadang",
+    "lk": "BS",
+    "steps": "PR-E4.6, PR-E6.5",
+    "driver": "stok awal + beli − dipakai",
+    "var": "stok suku cadang"
+   },
+   {
+    "fsli": "Aset katalis dalam unit",
+    "lk": "BS",
+    "steps": "PR-E4.3, PR-E4.4, PR-E4.5",
+    "driver": "isian katalis + logam mulia − amortisasi − pemulihan",
+    "var": "umur pakai katalis"
+   },
+   {
+    "fsli": "Aset hak ambil-atau-bayar",
+    "lk": "BS",
+    "steps": "PR-E2.5",
+    "driver": "kekurangan volume dibayar × harga × peluang diambil kemudian",
+    "var": "% ambil aktual"
+   },
+   {
+    "fsli": "Beban pokok bahan baku",
+    "lk": "P&L",
+    "steps": "PR-E2.6, PR-E3.5",
+    "driver": "umpan dipakai × biaya rata-rata + loss normal",
+    "var": "biaya umpan per ton, loss (%)"
+   },
+   {
+    "fsli": "Beban pokok energi dan utilitas",
+    "lk": "P&L",
+    "steps": "PR-E4.1, PR-E4.2",
+    "driver": "energi spesifik × produk × harga energi",
+    "var": "konsumsi gas per ton"
+   },
+   {
+    "fsli": "Beban pokok katalis dan bahan kimia",
+    "lk": "P&L",
+    "steps": "PR-E4.4, PR-E4.6",
+    "driver": "amortisasi katalis + bahan kimia terpakai",
+    "var": "umur pakai katalis"
+   },
+   {
+    "fsli": "Beban pokok konversi dan penyusutan",
+    "lk": "P&L",
+    "steps": "PR-E3.7",
+    "driver": "tenaga kerja + pemeliharaan rutin + penyusutan unit",
+    "var": "biaya konversi per ton"
+   },
+   {
+    "fsli": "Beban pokok turnaround (amortisasi)",
+    "lk": "P&L",
+    "steps": "PR-E6.3, PR-E6.6",
+    "driver": "saldo kapitalisasi ÷ interval",
+    "var": "hari henti dan biaya turnaround"
+   },
+   {
+    "fsli": "Aset turnaround dikapitalisasi",
+    "lk": "BS",
+    "steps": "PR-E6.2, PR-E6.3",
+    "driver": "biaya inspeksi besar − amortisasi",
+    "var": "porsi kapitalisasi"
+   },
+   {
+    "fsli": "Beban kapasitas menganggur",
+    "lk": "P&L",
+    "steps": "PR-E6.4",
+    "driver": "(kapasitas normal − aktual) × biaya tetap per ton",
+    "var": "hari henti, utilisasi"
+   },
+   {
+    "fsli": "Penurunan nilai persediaan",
+    "lk": "P&L",
+    "steps": "PR-E5.4, PR-E5.5",
+    "driver": "max(0; biaya − nilai realisasi neto) × stok, dipulihkan bila naik",
+    "var": "harga produk akhir bulan"
+   },
+   {
+    "fsli": "Beban susut dan selisih opname",
+    "lk": "P&L",
+    "steps": "PR-E5.3",
+    "driver": "selisih buku dan fisik di luar toleransi",
+    "var": "susut (%)"
+   },
+   {
+    "fsli": "Kredit produk ikutan atas beban pokok",
+    "lk": "P&L",
+    "steps": "PR-E3.4",
+    "driver": "− nilai realisasi neto produk ikutan",
+    "var": "volume dan harga ikutan"
+   },
+   {
+    "fsli": "Selisih kurs utang bahan baku",
+    "lk": "P&L",
+    "steps": "PR-E2.4",
+    "driver": "utang valas × (kurs penutup − kurs transaksi)",
+    "var": "kurs"
+   },
+   {
+    "fsli": "Pendapatan komersial",
+    "lk": "P&L",
+    "steps": "PR-E7.1, PR-E7.2, PR-E7.3",
+    "driver": "volume × harga realisasi ± penyesuaian − potongan",
+    "var": "harga realisasi, yield"
+   },
+   {
+    "fsli": "Pendapatan subsidi atau kompensasi",
+    "lk": "P&L",
+    "steps": "PR-E7.4, PR-E7.5",
+    "driver": "volume penugasan × (harga pokok + margin − harga eceran tertinggi) ± koreksi verifikasi",
+    "var": "volume penugasan, margin"
+   },
+   {
+    "fsli": "Piutang subsidi pemerintah",
+    "lk": "BS",
+    "steps": "PR-E7.4, PR-E7.5",
+    "driver": "klaim diajukan + PPN − koreksi − pembayaran",
+    "var": "hari tagih kanal pemerintah"
+   },
+   {
+    "fsli": "Pendapatan jasa olah",
+    "lk": "P&L",
+    "steps": "PR-E7.6",
+    "driver": "umpan pelanggan × tarif olah",
+    "var": "tarif olah"
+   },
+   {
+    "fsli": "Pendapatan produk ikutan",
+    "lk": "P&L",
+    "steps": "PR-E7.7",
+    "driver": "volume ikutan terjual × harga",
+    "var": "harga ikutan"
+   },
+   {
+    "fsli": "Beban distribusi",
+    "lk": "P&L",
+    "steps": "PR-E8.2",
+    "driver": "volume × biaya angkut + susut distribusi",
+    "var": "biaya angkut per ton"
+   },
+   {
+    "fsli": "Beban pengelolaan lingkungan",
+    "lk": "P&L",
+    "steps": "PR-E8.3",
+    "driver": "volume limbah × biaya olah + pemantauan",
+    "var": "biaya lingkungan per ton"
+   },
+   {
+    "fsli": "Provisi pembongkaran",
+    "lk": "BS",
+    "steps": "PR-E8.4, PR-E8.5, PR-E8.6",
+    "driver": "estimasi biaya didiskontokan + akresi ± revisi estimasi",
+    "var": "estimasi biaya dan diskonto"
+   },
+   {
+    "fsli": "Beban keuangan akresi",
+    "lk": "P&L",
+    "steps": "PR-E8.5",
+    "driver": "saldo awal provisi × diskonto",
+    "var": "tingkat diskonto"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "PR-E7.1",
+    "driver": "penjualan komersial + PPN − penerimaan",
+    "var": "hari tagih"
+   },
+   {
+    "fsli": "Utang usaha",
+    "lk": "BS",
+    "steps": "PR-E2.1, PR-E4.2, PR-E6.2, PR-E8.2",
+    "driver": "tagihan pemasok − pembayaran",
+    "var": "hari bayar"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Neraca massa: umpan = produk + ikutan + loss terukur",
+    "model": "Umpan model (PR-E3.1) dan keluaran model per produk (PR-E3.2)",
+    "lapor": "Meter umpan, meter produk, dan opname tangki penerima dari sistem kontrol proses",
+    "selisih": "Loss terukur di luar toleransi disebabkan oleh meter tidak terkalibrasi, produk dalam proses, atau suar bakar",
+    "status": "Selisih di atas toleransi (%) dijelaskan dalam laporan neraca massa; belum cocok bila ada selisih tanpa penjelasan"
+   },
+   {
+    "cek": "Opname tangki dan gudang lawan buku dan GL",
+    "model": "Saldo persediaan produk model (PR-E5.1)",
+    "lapor": "Berita acara opname fisik tangki dan gudang, serta saldo akun persediaan di buku besar",
+    "selisih": "Selisih fisik dalam toleransi susut; di luar toleransi menjadi beban selisih opname",
+    "status": "Selisih berita acara opname lawan GL setelah jurnal penyesuaian sama dengan nol"
+   },
+   {
+    "cek": "Konsumsi gas dan umpan model lawan tagihan pemasok",
+    "model": "Volume gas dan umpan model = produksi × konsumsi spesifik (PR-E2.1, PR-E4.2)",
+    "lapor": "Volume dan nilai pada tagihan pemasok serta meter fiskal terima",
+    "selisih": "Selisih volume tagihan dan model akibat meter, koreksi kalor, atau ambil-atau-bayar",
+    "status": "Selisih volume dan nilai dijelaskan per tagihan; tagihan belum diterima diakru"
+   },
+   {
+    "cek": "Pendapatan model lawan GL",
+    "model": "Pendapatan model per kanal: volume × harga realisasi (PR-E7.1 sampai PR-E7.7)",
+    "lapor": "Saldo akun pendapatan di buku besar per kanal dan faktur",
+    "selisih": "Selisih waktu pengakuan, harga sementara, dan koreksi harga akhir",
+    "status": "Selisih model lawan GL per kanal setelah rekonsiliasi faktur sama dengan nol"
+   },
+   {
+    "cek": "Klaim subsidi model lawan berita acara verifikasi",
+    "model": "Klaim subsidi model: volume penugasan × (harga pokok + margin − harga eceran tertinggi) (PR-E7.4)",
+    "lapor": "Berita acara verifikasi independen dan surat persetujuan klaim",
+    "selisih": "Koreksi hasil audit pada volume, harga pokok, atau margin yang ditolak",
+    "status": "Selisih klaim diajukan dan disetujui diakui sebagai koreksi pada periode terjadi"
+   },
+   {
+    "cek": "Energi model lawan meter",
+    "model": "Energi spesifik × produk model (PR-E3.6, PR-E4.1)",
+    "lapor": "Meter uap, listrik, dan gas bakar serta tagihan energi pihak luar",
+    "selisih": "Selisih pembacaan meter dan alokasi antarunit",
+    "status": "Selisih meter lawan model dalam toleransi; di luar itu diselidiki dan dikoreksi"
+   }
+  ],
+  "catatan": "Pos subsidi hanya berlaku untuk varian penugasan bersubsidi; jasa olah hanya untuk varian tolling. Beban distribusi, selisih kurs, dan akresi berada di bawah laba kotor. Bila umpan dibeli dalam valas, kurs penutup dan lindung nilai harga mengikuti PSAK 109 dan tidak dimodelkan di lapis 3. Aset hak ambil-atau-bayar dipulihkan atau dibebankan menurut peluang diambil pada masa pulih kontrak."
+ }
+}

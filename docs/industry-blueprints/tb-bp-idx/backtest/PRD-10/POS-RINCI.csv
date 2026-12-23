@@ -1,0 +1,40 @@
+id,dimensi,satuan,label_id
+L2.E4.POP,h,ekor,Populasi hidup akhir bulan
+L2.E4.EKOR_HARI,h,ekor-hari,Ekor-hari terisi
+L2.E4.UMUR,h,hari,Umur kohort akhir bulan
+L2.E4.BOBOT,h,kg/ekor,Bobot rata-rata per ekor akhir bulan
+L2.E4.PANEN_KG,h,kg,Bobot hidup dipanen atau diafkir
+L2.E4.HASIL_KG,h,kg,Hasil berulang dalam kg
+L2.E4.UTIL_RATA,-,%,Utilisasi kandang rata-rata
+L2.E4.JAM_KURANG,s,jam,Jam orang kurang dibayar harian
+L3.PRD10.TARIF_UPAH_POPULASI,s,Rp/populasi-hari,Upah borongan dan premi per populasi-hari
+L2.E4.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E4.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E4.BELI_MASUK,h,Rp,Pembelian ternak masuk
+L2.E4.UPAH_H,h,Rp,Upah langsung per kohort
+L2.E4.OVH_H,h,Rp,Overhead per kohort
+L2.E4.BIAYA_PERIODE,h,Rp,Biaya kohort bulan ini
+L2.E4.KEMATIAN_RP,h,Rp,Beban kematian dan culling
+L2.E4.AMORT,h,Rp,Amortisasi aset biologis ke biaya hasil
+L2.E4.BIO_BIAYA,h,Rp,Aset biologis menurut biaya akumulasi
+L2.E4.JUAL_P,p,kg,Volume penjualan per produk
+L2.E4.HPP_KG,p,Rp/kg,Biaya rata-rata per kg produk
+L2.E4.SALDO_HASIL,p,Rp,Saldo persediaan produk
+L2.E4.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E3.VOL_PROD,p,unit,Produksi barang bagus
+L2.E3.INPUT_STASIUN,"p,s",unit,Unit masuk tahap
+L2.E3.UTIL_PENENTU,-,%,Utilisasi tahap penentu
+L2.E3.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E3.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E3.HARGA_BAHAN,m,Rp/satuan,"Harga bahan setelah refaksi, kurs, dan skenario"
+L2.E3.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E3.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E3.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E3.KREDIT_IKUTAN,p,Rp,Kredit produk ikutan ke biaya produk utama
+L2.E3.PDPT_IKUTAN,b,Rp,Penjualan produk ikutan
+L2.E3.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E3.BIAYA_PROD,p,Rp,Biaya produksi setelah kredit produk ikutan
+L2.E3.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E3.SALDO_JADI,p,Rp,Saldo barang jadi
+L2.E3.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.IF.PDPT_INTERNAL,-,Rp,Antarmuka: penjualan ke engine lain dalam paket

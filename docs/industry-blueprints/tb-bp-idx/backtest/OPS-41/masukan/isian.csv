@@ -1,0 +1,352 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L3.OPS41.PEMBELIAN_UNIT,v=mobil penumpang,2027-01,12
+L3.OPS41.PEMBELIAN_UNIT,v=minibus dan van,2027-02,2
+L3.OPS41.UMUR_LEPAS,v=mobil penumpang,*,60
+L3.OPS41.UMUR_LEPAS,v=minibus dan van,*,72
+L3.OPS41.UMUR_LEPAS,v=bus pariwisata,*,120
+L3.OPS41.KM_LEPAS,v=mobil penumpang,*,150000
+L3.OPS41.KM_LEPAS,v=minibus dan van,*,300000
+L3.OPS41.KM_LEPAS,v=bus pariwisata,*,600000
+L3.OPS41.KM_ODO_BULAN,v=mobil penumpang,*,3000
+L3.OPS41.KM_ODO_BULAN,v=minibus dan van,*,3000
+L3.OPS41.KM_ODO_BULAN,v=bus pariwisata,*,4000
+L3.OPS41.HARI_SERVIS,v=mobil penumpang,*,1
+L3.OPS41.HARI_SERVIS,v=minibus dan van,*,2
+L3.OPS41.HARI_SERVIS,v=bus pariwisata,*,2
+L3.OPS41.HARI_LIBUR_OPERASI,v=mobil penumpang,*,4
+L3.OPS41.HARI_LIBUR_OPERASI,v=minibus dan van,*,2
+L3.OPS41.HARI_LIBUR_OPERASI,v=bus pariwisata,*,3
+L3.OPS41.SOPIR_PER_UNIT,v=mobil penumpang,*,0.3
+L3.OPS41.SOPIR_PER_UNIT,v=minibus dan van,*,0.8
+L3.OPS41.SOPIR_PER_UNIT,v=bus pariwisata,*,2
+L2.E6.LAYANAN_HARI,v=mobil penumpang,*,1
+L2.E6.LAYANAN_HARI,v=minibus dan van,*,1
+L2.E6.LAYANAN_HARI,v=bus pariwisata,*,1
+L3.OPS41.KURSI_UNIT,v=mobil penumpang,*,5
+L3.OPS41.KURSI_UNIT,v=minibus dan van,*,14
+L3.OPS41.KURSI_UNIT,v=bus pariwisata,*,40
+L3.OPS41.CADANGAN_PCT,v=mobil penumpang,*,0.05
+L3.OPS41.CADANGAN_PCT,v=minibus dan van,*,0.1
+L3.OPS41.PORSI_UNIT,v=mobil penumpang|c=kontrak korporat,*,0.5
+L3.OPS41.PORSI_UNIT,v=mobil penumpang|c=sewa harian,*,0.25
+L3.OPS41.PORSI_UNIT,v=mobil penumpang|c=sewa dengan sopir,*,0.15
+L3.OPS41.PORSI_UNIT,v=minibus dan van|c=kontrak korporat,*,0.3
+L3.OPS41.PORSI_UNIT,v=minibus dan van|c=sewa harian,*,0.1
+L3.OPS41.PORSI_UNIT,v=minibus dan van|c=sewa dengan sopir,*,0.2
+L3.OPS41.PORSI_UNIT,v=minibus dan van|c=shuttle karyawan,*,0.4
+L3.OPS41.PORSI_UNIT,v=bus pariwisata|c=sewa dengan sopir,*,0.6
+L3.OPS41.PORSI_UNIT,v=bus pariwisata|c=shuttle karyawan,*,0.3
+L3.OPS41.DURASI_KONTRAK,c=kontrak korporat,*,12
+L3.OPS41.DURASI_KONTRAK,c=sewa harian,*,0.25
+L3.OPS41.DURASI_KONTRAK,c=sewa dengan sopir,*,0.5
+L3.OPS41.DURASI_KONTRAK,c=shuttle karyawan,*,24
+L3.OPS41.HARI_JEDA,c=kontrak korporat,*,6
+L3.OPS41.HARI_JEDA,c=sewa harian,*,2
+L3.OPS41.HARI_JEDA,c=sewa dengan sopir,*,3
+L2.E6.SUBKON_PCT,v=minibus dan van|c=shuttle karyawan,*,0.2
+L2.E6.SUBKON_PCT,v=bus pariwisata|c=sewa dengan sopir,*,0.1
+L3.OPS41.TARIF_BULAN,v=mobil penumpang|c=kontrak korporat,*,9800000
+L3.OPS41.TARIF_BULAN,v=minibus dan van|c=kontrak korporat,*,14800000
+L3.OPS41.TARIF_BULAN,v=minibus dan van|c=shuttle karyawan,*,17000000
+L3.OPS41.TARIF_BULAN,v=bus pariwisata|c=shuttle karyawan,*,51000000
+L3.OPS41.TARIF_HARI,v=mobil penumpang|c=sewa harian,*,480000
+L3.OPS41.TARIF_HARI,v=mobil penumpang|c=sewa dengan sopir,*,690000
+L3.OPS41.TARIF_HARI,v=minibus dan van|c=sewa harian,*,740000
+L3.OPS41.TARIF_HARI,v=minibus dan van|c=sewa dengan sopir,*,1000000
+L3.OPS41.TARIF_HARI,v=bus pariwisata|c=sewa dengan sopir,*,3500000
+L2.E6.TAMBAHAN_UNIT,v=mobil penumpang|c=sewa dengan sopir,*,40000
+L2.E6.TAMBAHAN_UNIT,v=minibus dan van|c=sewa dengan sopir,*,50000
+L2.E6.TAMBAHAN_UNIT,v=bus pariwisata|c=sewa dengan sopir,*,150000
+L2.E6.JAM_LEWAT,v=mobil penumpang|c=sewa harian,*,0.5
+L2.E6.JAM_LEWAT,v=bus pariwisata|c=sewa dengan sopir,*,1
+L2.E6.TARIF_JAM_LEWAT,v=mobil penumpang|c=sewa harian,*,40000
+L2.E6.TARIF_JAM_LEWAT,v=bus pariwisata|c=sewa dengan sopir,*,150000
+L2.E6.DISKON_PCT,v=mobil penumpang|c=kontrak korporat,*,0.05
+L2.E6.DISKON_PCT,v=minibus dan van|c=kontrak korporat,*,0.04
+L2.E6.KLAIM_PCT,v=mobil penumpang|c=kontrak korporat,*,0.01
+L2.E6.KLAIM_PCT,v=minibus dan van|c=shuttle karyawan,*,0.005
+L2.E6.BEBAN_JUAL_LAIN,c=sewa harian,2027-01,6000000
+L2.E6.BEBAN_JUAL_LAIN,c=sewa harian,2027-02,6000000
+L2.E6.BEBAN_JUAL_LAIN,c=sewa harian,2027-03,7500000
+L2.E6.BEBAN_JUAL_LAIN,c=sewa dengan sopir,2027-01,4000000
+L2.E6.BEBAN_JUAL_LAIN,c=sewa dengan sopir,2027-03,4000000
+L3.OPS41.KM_PER_HARI,v=mobil penumpang|c=kontrak korporat,*,80
+L3.OPS41.KM_PER_HARI,v=mobil penumpang|c=sewa harian,*,100
+L3.OPS41.KM_PER_HARI,v=mobil penumpang|c=sewa dengan sopir,*,150
+L3.OPS41.KM_PER_HARI,v=minibus dan van|c=kontrak korporat,*,90
+L3.OPS41.KM_PER_HARI,v=minibus dan van|c=sewa harian,*,110
+L3.OPS41.KM_PER_HARI,v=minibus dan van|c=sewa dengan sopir,*,160
+L3.OPS41.KM_PER_HARI,v=minibus dan van|c=shuttle karyawan,*,120
+L3.OPS41.KM_PER_HARI,v=bus pariwisata|c=sewa dengan sopir,*,220
+L3.OPS41.KM_PER_HARI,v=bus pariwisata|c=shuttle karyawan,*,100
+L3.OPS41.PORSI_BBM_DITANGGUNG,c=kontrak korporat,*,0.3
+L3.OPS41.PORSI_BBM_DITANGGUNG,c=sewa dengan sopir,*,1
+L3.OPS41.PORSI_BBM_DITANGGUNG,c=shuttle karyawan,*,1
+L2.E6.KOSONG_PCT,v=mobil penumpang,*,0.05
+L2.E6.KOSONG_PCT,v=minibus dan van,*,0.08
+L2.E6.KOSONG_PCT,v=bus pariwisata,*,0.12
+L3.OPS41.LITER_PER_KM,v=mobil penumpang,*,0.08
+L3.OPS41.LITER_PER_KM,v=minibus dan van,*,0.11
+L3.OPS41.LITER_PER_KM,v=bus pariwisata,*,0.28
+L2.E6.STANDAR,v=mobil penumpang|m=ban,*,0.0001
+L2.E6.STANDAR,v=minibus dan van|m=ban,*,0.0001
+L2.E6.STANDAR,v=bus pariwisata|m=ban,*,0.00015
+L2.E6.STANDAR,v=mobil penumpang|m=pelumas,*,0.0005
+L2.E6.STANDAR,v=minibus dan van|m=pelumas,*,0.0007
+L2.E6.STANDAR,v=bus pariwisata|m=pelumas,*,0.002
+L2.E6.SELISIH_PAKAI,m=bahan bakar,*,0.03
+L2.E6.SELISIH_PAKAI,m=pelumas,*,0.02
+L3.OPS41.HARGA_BBM,,2027-01,10000
+L3.OPS41.HARGA_BBM,,2027-02,10000
+L3.OPS41.HARGA_BBM,,2027-03,10400
+L2.E6.HARGA_LOKAL,m=ban,*,1200000
+L2.E6.HARGA_LOKAL,m=pelumas,2027-01,60000
+L2.E6.HARGA_LOKAL,m=pelumas,2027-02,62000
+L2.E6.HARGA_LOKAL,m=pelumas,2027-03,62000
+L2.E6.PORSI_ENERGI,m=bahan bakar,*,1
+L2.E6.DIO_INPUT,m=bahan bakar,*,5
+L2.E6.DIO_INPUT,m=ban,*,30
+L2.E6.DIO_INPUT,m=pelumas,*,20
+L3.OPS41.UJ_HARI,v=mobil penumpang|c=sewa dengan sopir,*,60000
+L3.OPS41.UJ_HARI,v=minibus dan van|c=sewa dengan sopir,*,75000
+L3.OPS41.UJ_HARI,v=minibus dan van|c=shuttle karyawan,*,50000
+L3.OPS41.UJ_HARI,v=bus pariwisata|c=sewa dengan sopir,*,250000
+L3.OPS41.UJ_HARI,v=bus pariwisata|c=shuttle karyawan,*,100000
+L2.E6.RUTE_LAYANAN,v=minibus dan van|c=shuttle karyawan,*,10000
+L2.E6.RUTE_LAYANAN,v=bus pariwisata|c=sewa dengan sopir,*,50000
+L3.OPS41.PENUMPANG_RATA,v=mobil penumpang|c=kontrak korporat,*,2
+L3.OPS41.PENUMPANG_RATA,v=mobil penumpang|c=sewa harian,*,3
+L3.OPS41.PENUMPANG_RATA,v=mobil penumpang|c=sewa dengan sopir,*,3
+L3.OPS41.PENUMPANG_RATA,v=minibus dan van|c=kontrak korporat,*,8
+L3.OPS41.PENUMPANG_RATA,v=minibus dan van|c=sewa harian,*,9
+L3.OPS41.PENUMPANG_RATA,v=minibus dan van|c=sewa dengan sopir,*,10
+L3.OPS41.PENUMPANG_RATA,v=minibus dan van|c=shuttle karyawan,*,16
+L3.OPS41.PENUMPANG_RATA,v=bus pariwisata|c=sewa dengan sopir,*,30
+L3.OPS41.PENUMPANG_RATA,v=bus pariwisata|c=shuttle karyawan,*,32
+L2.E6.TARIF_TANGANI,v=minibus dan van|c=shuttle karyawan,*,1500
+L2.E6.TARIF_TANGANI,v=bus pariwisata|c=sewa dengan sopir,*,2000
+L2.E6.TARIF_TANGANI,v=bus pariwisata|c=shuttle karyawan,*,1500
+L2.E6.HARI_KASBON,,*,3
+L2.E6.TARIF_VENDOR,v=minibus dan van|c=shuttle karyawan,*,550000
+L2.E6.TARIF_VENDOR,v=bus pariwisata|c=sewa dengan sopir,*,2800000
+L2.E6.SERVIS_KM,v=mobil penumpang,*,150
+L2.E6.SERVIS_KM,v=minibus dan van,*,200
+L2.E6.SERVIS_KM,v=bus pariwisata,*,400
+L3.OPS41.SERVIS_UNIT_BULAN,v=mobil penumpang,*,300000
+L3.OPS41.SERVIS_UNIT_BULAN,v=minibus dan van,*,400000
+L3.OPS41.SERVIS_UNIT_BULAN,v=bus pariwisata,*,1000000
+L3.OPS41.KERUSAKAN,v=mobil penumpang,2027-01,30000000
+L3.OPS41.KERUSAKAN,v=bus pariwisata,2027-02,45000000
+L3.OPS41.KERUSAKAN,v=mobil penumpang,2027-03,18000000
+L3.OPS41.KERUSAKAN,v=minibus dan van,2027-03,12000000
+L3.OPS41.KLAIM_PULIH_L3,v=mobil penumpang,*,0.6
+L3.OPS41.KLAIM_PULIH_L3,v=minibus dan van,*,0.5
+L3.OPS41.KLAIM_PULIH_L3,v=bus pariwisata,*,0.8
+L3.OPS41.HARI_KLAIM_L3,,*,20
+L2.E6.DOCKING_BAYAR,v=mobil penumpang,2027-01,36000000
+L2.E6.DOCKING_BAYAR,v=bus pariwisata,2027-02,120000000
+L2.E6.INTERVAL_DOCKING,v=mobil penumpang,*,12
+L2.E6.INTERVAL_DOCKING,v=bus pariwisata,*,24
+L2.E6.DOCKING_SISA_UMUR,v=minibus dan van,*,2.5
+L2.E6.DOCKING_SISA_UMUR,v=bus pariwisata,*,16
+L3.OPS41.HARGA_BELI_UNIT,v=mobil penumpang,*,280000000
+L3.OPS41.HARGA_BELI_UNIT,v=minibus dan van,*,450000000
+L3.OPS41.UMUR_EKONOMIS,v=mobil penumpang,*,60
+L3.OPS41.UMUR_EKONOMIS,v=minibus dan van,*,72
+L2.E6.UNIT_SISA_UMUR,v=mobil penumpang,*,48
+L2.E6.UNIT_LEPAS_KELOLA,v=mobil penumpang,2027-02,2
+L2.E6.UNIT_LEPAS_KELOLA,v=bus pariwisata,2027-03,1
+L3.OPS41.HARGA_JUAL_LEPAS,v=mobil penumpang,*,200000000
+L3.OPS41.HARGA_JUAL_LEPAS,v=bus pariwisata,*,900000000
+L2.E6.JAM_ORANG_LAYANAN,v=bus pariwisata|c=sewa dengan sopir,*,2
+L2.E6.JAM_ORANG_LAYANAN,v=bus pariwisata|c=shuttle karyawan,*,1
+L2.E6.PREMI_LAYANAN,v=mobil penumpang|c=sewa dengan sopir,*,50000
+L2.E6.PREMI_LAYANAN,v=minibus dan van|c=sewa dengan sopir,*,60000
+L2.E6.PREMI_LAYANAN,v=minibus dan van|c=shuttle karyawan,*,40000
+L2.E6.PREMI_LAYANAN,v=bus pariwisata|c=sewa dengan sopir,*,100000
+L1.9.TARIF_JAM_HARIAN,,*,20000
+L3.OPS41.PREMI_UNIT,v=mobil penumpang,*,6000000
+L3.OPS41.PREMI_UNIT,v=minibus dan van,*,9000000
+L3.OPS41.PREMI_UNIT,v=bus pariwisata,*,24000000
+L2.E6.PORSI_BERSAMA,,*,1
+L2.E6.POOL_IZIN_DASAR,,*,30000000
+L2.E6.POOL_BENGKEL_DASAR,,*,40000000
+L2.E6.POOL_TELEMATIKA_DASAR,,*,12000000
+L2.E6.POOL_UTILITAS_DASAR,,*,15000000
+L2.E6.POOL_RT_DASAR,,*,8000000
+L2.E6.POOL_BENGKEL_TARIF,,*,5000
+L2.E6.POOL_UTILITAS_TARIF,,2027-01,2000
+L2.E6.POOL_UTILITAS_TARIF,,2027-02,2000
+L2.E6.POOL_VAR_PCT,g=sdm tidak langsung,*,0.2
+L2.E6.POOL_VAR_PCT,g=pemeliharaan pool,*,0.4
+L2.E6.POOL_VAR_PCT,g=utilitas pool,*,0.5
+L2.E6.KAP_NORMAL,,*,0.84
+L1.9.HC_DASAR,k=LANGSUNG,*,120
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,6
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,9
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,9
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,12000000
+L1.9.IMBALAN_KERJA,,2027-02,12000000
+L1.9.IMBALAN_KERJA,,2027-03,12000000
+L1.9.BAYAR_PESANGON,,2027-02,30000000
+L1.9.UKUR_ULANG,,2027-03,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,20000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,6000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,4000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,2500000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,15000000
+L1.10.TI_DASAR,d=keuangan,*,9000000
+L1.10.TI_DASAR,d=SDM dan umum,*,3000000
+L1.10.BANK_DASAR,d=keuangan,*,1500000
+L1.18.BIAYA_BERSAMA,,2027-01,20000000
+L1.18.BIAYA_BERSAMA,,2027-02,20000000
+L1.18.BIAYA_BERSAMA,,2027-03,20000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.PROMOSI_DASAR,,*,30000000
+L1.8.LISTING,c=sewa harian,2027-01,5000000
+L1.8.LISTING,c=sewa harian,2027-02,5000000
+L1.8.LISTING,c=sewa harian,2027-03,5000000
+L1.8.KIRIM_UNIT,c=sewa harian,*,10000
+L1.8.KOMISI_PCT,c=sewa harian,*,0.03
+L1.8.KOMISI_PCT,c=sewa dengan sopir,*,0.02
+L1.14.CKPN_PCT,c=kontrak korporat,*,0.01
+L1.14.DSO,c=kontrak korporat,*,30
+L1.14.DSO,c=sewa harian,*,2
+L1.14.CKPN_PCT,c=sewa dengan sopir,*,0.005
+L1.14.DSO,c=sewa dengan sopir,*,7
+L1.14.DSO,c=shuttle karyawan,*,30
+L1.14.DPO_BAHAN,,*,14
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PELANGGAN,c=sewa harian,2027-01,18000000
+L1.14.UM_PELANGGAN,c=sewa harian,2027-02,22000000
+L1.14.UM_PELANGGAN,c=sewa harian,2027-03,16000000
+L1.14.UM_PEMASOK,,2027-01,25000000
+L1.14.UM_PEMASOK,,2027-02,25000000
+L1.14.UM_PEMASOK,,2027-03,15000000
+L1.11.TUJUAN,a=armada lama mobil penumpang,*,PABRIK
+L1.11.UMUR,a=armada lama mobil penumpang,*,96
+L1.11.NILAI_SISA,a=armada lama mobil penumpang,*,7920000000
+L1.11.TGL,a=armada lama mobil penumpang,*,2024-01
+L1.11.HARGA_AWAL,a=armada lama mobil penumpang,*,26400000000
+L1.11.AKUM_AWAL,a=armada lama mobil penumpang,*,6930000000
+L1.11.TUJUAN,a=armada lama minibus dan van,*,PABRIK
+L1.11.UMUR,a=armada lama minibus dan van,*,120
+L1.11.NILAI_SISA,a=armada lama minibus dan van,*,6840000000
+L1.11.TGL,a=armada lama minibus dan van,*,2023-07
+L1.11.HARGA_AWAL,a=armada lama minibus dan van,*,22800000000
+L1.11.AKUM_AWAL,a=armada lama minibus dan van,*,5586000000
+L1.11.TUJUAN,a=armada lama bus pariwisata,*,PABRIK
+L1.11.UMUR,a=armada lama bus pariwisata,*,144
+L1.11.NILAI_SISA,a=armada lama bus pariwisata,*,6720000000
+L1.11.TGL,a=armada lama bus pariwisata,*,2022-01
+L1.11.HARGA_AWAL,a=armada lama bus pariwisata,*,33600000000
+L1.11.AKUM_AWAL,a=armada lama bus pariwisata,*,11200000000
+L1.11.TUJUAN,a=peralatan bengkel baru,*,PABRIK
+L1.11.UMUR,a=peralatan bengkel baru,*,60
+L1.11.NILAI_SISA,a=peralatan bengkel baru,*,24000000
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=peralatan bengkel baru,2027-01,84000000
+L1.11.CAPEX,a=peralatan bengkel baru,2027-02,180000000
+L1.11.BULAN_SIAP,a=peralatan bengkel baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=lahan pool,*,PABRIK
+L1.12.MULAI_SEWA,l=lahan pool,*,2027-02
+L1.12.MASA_SEWA,l=lahan pool,*,36
+L1.12.DISKONTO,l=lahan pool,*,0.12
+L1.12.BAYAR_SEWA,l=lahan pool,2027-02,25000000
+L1.12.BAYAR_SEWA,l=lahan pool,2027-03,25000000
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,2
+L1.12.PROVISI_BEBAN,,2027-01,3000000
+L1.12.PROVISI_BEBAN,,2027-02,40000000
+L1.12.PROVISI_BEBAN,,2027-03,3000000
+L1.12.PROVISI_PAKAI,,2027-03,5000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.CAIR,f=kredit investasi,2027-01,1500000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,125000000
+L1.12.PLAFON,f=rekening koran,*,1200000000
+L1.12.KAS_MIN,,*,1000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_KENA_PPN,c=kontrak korporat,*,1
+L1.13.PORSI_KENA_PPN,c=sewa harian,*,1
+L1.13.PORSI_KENA_PPN,c=sewa dengan sopir,*,1
+L1.13.PORSI_KENA_PPN,c=shuttle karyawan,*,0.9
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.RUGI_FISKAL_AWAL,,*,60000000
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,30000000
+L1.15.PDPT_BUNGA,,2027-01,1500000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,6000000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,30000000
+L1.15.PDPT_BUNGA,,2027-02,1500000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,2000000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,30000000
+L1.15.PDPT_BUNGA,,2027-03,1500000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,-3000000
+L1.13.BAYAR_PPH29,,2027-03,25000000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,600000000
+L1.13.SETOR_MODAL,,2027-02,1500000000

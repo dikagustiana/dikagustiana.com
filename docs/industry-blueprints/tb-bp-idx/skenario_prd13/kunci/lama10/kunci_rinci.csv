@@ -1,0 +1,577 @@
+id,indeks,periode,nilai
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=kios tani,2027-01,29400.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=kios tani,2027-01,529200000.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=kios tani,2027-01,10584000.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=kios tani,2027-01,15558480.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=kios tani,2027-01,503057520.000000
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=distributor cabang,2027-01,43650.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=distributor cabang,2027-01,720225000.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=distributor cabang,2027-01,36011250.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=distributor cabang,2027-01,13684275.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=distributor cabang,2027-01,670529475.000000
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=kios tani,2027-01,7760.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=kios tani,2027-01,248320000.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=kios tani,2027-01,4966400.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=kios tani,2027-01,7300608.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=kios tani,2027-01,236052992.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=distributor cabang,2027-01,9600.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=distributor cabang,2027-01,283200000.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=distributor cabang,2027-01,14160000.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=distributor cabang,2027-01,5380800.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=distributor cabang,2027-01,263659200.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=kios tani,2027-01,0.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=kios tani,2027-01,0.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=kios tani,2027-01,0.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=kios tani,2027-01,0.000000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=kios tani,2027-01,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=distributor cabang,2027-01,0.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=distributor cabang,2027-01,0.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=distributor cabang,2027-01,0.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=distributor cabang,2027-01,0.000000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=distributor cabang,2027-01,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-01,148500.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-01,1158300000.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-01,5791500.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-01,5762542.500000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-01,1146745957.500000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=kios tani,2027-01,1960.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=kios tani,2027-01,94080000.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=kios tani,2027-01,1881600.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=kios tani,2027-01,1843968.000000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=kios tani,2027-01,90354432.000000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=distributor cabang,2027-01,1470.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=distributor cabang,2027-01,64680000.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=distributor cabang,2027-01,3234000.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=distributor cabang,2027-01,614460.000000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=distributor cabang,2027-01,60831540.000000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.BIAYA_SALURAN,c=kios tani,2027-01,0.000000
+L2.E1.TRIP,c=kios tani,2027-01,19.560000
+L2.E1.BIAYA_KIRIM,c=kios tani,2027-01,3358139.040000
+L2.E1.BIAYA_SALURAN,c=distributor cabang,2027-01,19900404.300000
+L2.E1.TRIP,c=distributor cabang,2027-01,9.120000
+L2.E1.BIAYA_KIRIM,c=distributor cabang,2027-01,9771168.000000
+L2.E1.BIAYA_SALURAN,c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.TRIP,c=pabrik pakan dan industri,2027-01,0.000000
+L2.E1.BIAYA_KIRIM,c=pabrik pakan dan industri,2027-01,17820000.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=terima,2027-01,94208.122752
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=simpan,2027-01,95085.622752
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=ambil dan kemas,2027-01,73050.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=muat dan kirim,2027-01,73050.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=retur,2027-01,1755.000000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=terima,2027-01,22131.559656
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=simpan,2027-01,22343.959656
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=ambil dan kemas,2027-01,17360.000000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=muat dan kirim,2027-01,17360.000000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=retur,2027-01,424.800000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=terima,2027-01,172825.024438
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=simpan,2027-01,173196.274438
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=ambil dan kemas,2027-01,148500.000000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=muat dan kirim,2027-01,148500.000000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=retur,2027-01,742.500000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=terima,2027-01,3099.620474
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=simpan,2027-01,3126.570474
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=ambil dan kemas,2027-01,3430.000000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=muat dan kirim,2027-01,3430.000000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=retur,2027-01,53.900000
+L2.E1.JAM_MESIN,s=terima,2027-01,309.874418
+L2.E1.UTILISASI,s=terima,2027-01,0.870041
+L2.E1.JAM_MESIN,s=simpan,2027-01,132.103639
+L2.E1.UTILISASI,s=simpan,2027-01,0.855922
+L2.E1.JAM_MESIN,s=ambil dan kemas,2027-01,254.532000
+L2.E1.UTILISASI,s=ambil dan kemas,2027-01,0.863034
+L2.E1.JAM_MESIN,s=muat dan kirim,2027-01,229.912000
+L2.E1.UTILISASI,s=muat dan kirim,2027-01,0.876012
+L2.E1.JAM_MESIN,s=retur,2027-01,0.000000
+L2.E1.UTILISASI,s=retur,2027-01,0.559663
+L2.E1.STOK_TARGET,p=benih padi dan jagung,2027-01,63344.516129
+L2.E1.FAKTOR_TERIMA,p=benih padi dan jagung,2027-01,0.782454
+L2.E1.BELI_UNIT,p=benih padi dan jagung,2027-01,94208.122752
+L2.E1.STOK_UNIT,p=benih padi dan jagung,2027-01,63344.516129
+L2.E1.HARGA_BELI,p=benih padi dan jagung,2027-01,8721.969389
+L2.E1.BELI_RP,p=benih padi dan jagung,2027-01,755734676.960765
+L2.E1.PROSES_KAP,p=benih padi dan jagung,2027-01,65945685.926712
+L2.E1.KLAIM_TERIMA_RP,p=benih padi dan jagung,2027-01,6573442.903100
+L2.E1.HPP_UNIT,p=benih padi dan jagung,2027-01,11214.114580
+L2.E1.HPP_BARANG,p=benih padi dan jagung,2027-01,799510299.011953
+L2.E1.SALDO_DAGANG,p=benih padi dan jagung,2027-01,710352661.913038
+L2.E1.PENYISIHAN_SALDO,p=benih padi dan jagung,2027-01,14833834.998772
+L2.E1.STOK_TARGET,p=benih kedelai dan hortikultura,2027-01,23645.806452
+L2.E1.FAKTOR_TERIMA,p=benih kedelai dan hortikultura,2027-01,0.767474
+L2.E1.BELI_UNIT,p=benih kedelai dan hortikultura,2027-01,22131.559656
+L2.E1.STOK_UNIT,p=benih kedelai dan hortikultura,2027-01,23645.806452
+L2.E1.HARGA_BELI,p=benih kedelai dan hortikultura,2027-01,13975.327275
+L2.E1.BELI_RP,p=benih kedelai dan hortikultura,2027-01,287164229.647332
+L2.E1.PROSES_KAP,p=benih kedelai dan hortikultura,2027-01,22131559.655916
+L2.E1.KLAIM_TERIMA_RP,p=benih kedelai dan hortikultura,2027-01,2783662.103729
+L2.E1.HPP_UNIT,p=benih kedelai dan hortikultura,2027-01,18663.036271
+L2.E1.HPP_BARANG,p=benih kedelai dan hortikultura,2027-01,316062251.861345
+L2.E1.SALDO_DAGANG,p=benih kedelai dan hortikultura,2027-01,441302543.470068
+L2.E1.PENYISIHAN_SALDO,p=benih kedelai dan hortikultura,2027-01,19858614.456153
+L2.E1.STOK_TARGET,p=komoditas kering asalan,2027-01,40238.709677
+L2.E1.FAKTOR_TERIMA,p=komoditas kering asalan,2027-01,0.847324
+L2.E1.BELI_UNIT,p=komoditas kering asalan,2027-01,172825.024438
+L2.E1.STOK_UNIT,p=komoditas kering asalan,2027-01,40238.709677
+L2.E1.HARGA_BELI,p=komoditas kering asalan,2027-01,4920.000000
+L2.E1.BELI_RP,p=komoditas kering asalan,2027-01,819190615.835777
+L2.E1.PROSES_KAP,p=komoditas kering asalan,2027-01,31108504.398827
+L2.E1.KLAIM_TERIMA_RP,p=komoditas kering asalan,2027-01,8502991.202346
+L2.E1.HPP_UNIT,p=komoditas kering asalan,2027-01,5893.672966
+L2.E1.HPP_BARANG,p=komoditas kering asalan,2027-01,870834383.319638
+L2.E1.SALDO_DAGANG,p=komoditas kering asalan,2027-01,237153795.425027
+L2.E1.PENYISIHAN_SALDO,p=komoditas kering asalan,2027-01,0.000000
+L2.E1.STOK_TARGET,p=produk kemasan eceran,2027-01,2282.451613
+L2.E1.FAKTOR_TERIMA,p=produk kemasan eceran,2027-01,0.997000
+L2.E1.BELI_UNIT,p=produk kemasan eceran,2027-01,3099.620474
+L2.E1.STOK_UNIT,p=produk kemasan eceran,2027-01,2282.451613
+L2.E1.HARGA_BELI,p=produk kemasan eceran,2027-01,22900.000000
+L2.E1.BELI_RP,p=produk kemasan eceran,2027-01,70981308.862070
+L2.E1.PROSES_KAP,p=produk kemasan eceran,2027-01,0.000000
+L2.E1.KLAIM_TERIMA_RP,p=produk kemasan eceran,2027-01,212943.926586
+L2.E1.HPP_UNIT,p=produk kemasan eceran,2027-01,23128.458089
+L2.E1.HPP_BARANG,p=produk kemasan eceran,2027-01,78083987.353395
+L2.E1.SALDO_DAGANG,p=produk kemasan eceran,2027-01,52789586.468609
+L2.E1.PENYISIHAN_SALDO,p=produk kemasan eceran,2027-01,1055791.729372
+L2.E1.UPAH_VARIABEL,,2027-01,33415589.455300
+L2.E1.POOL_LISTRIK_GERAK,,2027-01,2790383.235562
+L2.E1.POOL_AIR_GERAK,,2027-01,279038.323556
+L2.E1.POOL_PEML_ALAT_GERAK,,2027-01,1395191.617781
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L2.E1.OVH_GERAK,p=benih padi dan jagung,2027-01,1503020.512270
+L2.E1.OVH_PRODUK,p=benih padi dan jagung,2027-01,45532774.352067
+L2.E1.UPAH_PRODUK,p=benih padi dan jagung,2027-01,43984568.348492
+L2.E1.BIAYA_LAYAN,p=benih padi dan jagung,2027-01,89517342.700559
+L2.E1.OVH_GERAK,p=benih kedelai dan hortikultura,2027-01,412414.622206
+L2.E1.OVH_PRODUK,p=benih kedelai dan hortikultura,2027-01,13874924.871416
+L2.E1.UPAH_PRODUK,p=benih kedelai dan hortikultura,2027-01,12499407.692702
+L2.E1.BIAYA_LAYAN,p=benih kedelai dan hortikultura,2027-01,26374332.564118
+L2.E1.OVH_GERAK,p=komoditas kering asalan,2027-01,2454917.512080
+L2.E1.OVH_PRODUK,p=komoditas kering asalan,2027-01,73442792.928061
+L2.E1.UPAH_PRODUK,p=komoditas kering asalan,2027-01,64681052.171009
+L2.E1.BIAYA_LAYAN,p=komoditas kering asalan,2027-01,138123845.099070
+L2.E1.OVH_GERAK,p=produk kemasan eceran,2027-01,94260.530343
+L2.E1.OVH_PRODUK,p=produk kemasan eceran,2027-01,3417121.025355
+L2.E1.UPAH_PRODUK,p=produk kemasan eceran,2027-01,2814321.243096
+L2.E1.BIAYA_LAYAN,p=produk kemasan eceran,2027-01,6231442.268451
+L3.PRD13.PORSI_KONTRAK,p=benih padi dan jagung,2027-01,0.689962
+L3.PRD13.FAKTOR_KERING,p=benih padi dan jagung,2027-01,0.886364
+L3.PRD13.HARGA_BELI_BASAH,p=benih padi dan jagung,2027-01,7551.969389
+L3.PRD13.SUSUT_PROSES_HITUNG,p=benih padi dan jagung,2027-01,0.211236
+L3.PRD13.PORSI_BERISIKO,p=benih padi dan jagung,2027-01,0.041765
+L3.PRD13.PORSI_KONTRAK,p=benih kedelai dan hortikultura,2027-01,0.325327
+L3.PRD13.FAKTOR_KERING,p=benih kedelai dan hortikultura,2027-01,0.921348
+L3.PRD13.HARGA_BELI_BASAH,p=benih kedelai dan hortikultura,2027-01,12325.327275
+L3.PRD13.SUSUT_PROSES_HITUNG,p=benih kedelai dan hortikultura,2027-01,0.225556
+L3.PRD13.PORSI_BERISIKO,p=benih kedelai dan hortikultura,2027-01,0.075000
+L3.PRD13.PORSI_KONTRAK,p=komoditas kering asalan,2027-01,0.000000
+L3.PRD13.FAKTOR_KERING,p=komoditas kering asalan,2027-01,0.882353
+L3.PRD13.HARGA_BELI_BASAH,p=komoditas kering asalan,2027-01,4600.000000
+L3.PRD13.SUSUT_PROSES_HITUNG,p=komoditas kering asalan,2027-01,0.144118
+L3.PRD13.PORSI_BERISIKO,p=komoditas kering asalan,2027-01,0.000000
+L3.PRD13.PORSI_KONTRAK,p=produk kemasan eceran,2027-01,0.000000
+L3.PRD13.FAKTOR_KERING,p=produk kemasan eceran,2027-01,1.000000
+L3.PRD13.HARGA_BELI_BASAH,p=produk kemasan eceran,2027-01,21000.000000
+L3.PRD13.SUSUT_PROSES_HITUNG,p=produk kemasan eceran,2027-01,0.000000
+L3.PRD13.PORSI_BERISIKO,p=produk kemasan eceran,2027-01,0.040000
+L3.PRD13.UANG_MUKA_PENANGKAR,r=penangkar kontrak,2027-01,274000000.000000
+L3.PRD13.UANG_MUKA_PENANGKAR,r=petani dan pengepul,2027-01,20000000.000000
+L3.PRD13.BIAYA_PROSES_RP,,2027-01,119185749.981454
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=kios tani,2027-02,33320.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=kios tani,2027-02,599760000.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=kios tani,2027-02,11995200.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=kios tani,2027-02,17632944.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=kios tani,2027-02,570131856.000000
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=distributor cabang,2027-02,48500.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=distributor cabang,2027-02,800250000.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=distributor cabang,2027-02,40012500.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=distributor cabang,2027-02,15204750.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=distributor cabang,2027-02,745032750.000000
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=kios tani,2027-02,8730.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=kios tani,2027-02,279360000.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=kios tani,2027-02,5587200.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=kios tani,2027-02,8213184.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=kios tani,2027-02,265559616.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=distributor cabang,2027-02,10560.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=distributor cabang,2027-02,311520000.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=distributor cabang,2027-02,15576000.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=distributor cabang,2027-02,5918880.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=distributor cabang,2027-02,290025120.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=kios tani,2027-02,0.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=kios tani,2027-02,0.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=kios tani,2027-02,0.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=kios tani,2027-02,0.000000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=kios tani,2027-02,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=distributor cabang,2027-02,0.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=distributor cabang,2027-02,0.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=distributor cabang,2027-02,0.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=distributor cabang,2027-02,0.000000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=distributor cabang,2027-02,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-02,138600.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-02,1108800000.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-02,5544000.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-02,5516280.000000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-02,1097739720.000000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=kios tani,2027-02,2156.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=kios tani,2027-02,103488000.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=kios tani,2027-02,2069760.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=kios tani,2027-02,2028364.800000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=kios tani,2027-02,99389875.200000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=distributor cabang,2027-02,1568.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=distributor cabang,2027-02,68992000.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=distributor cabang,2027-02,3449600.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=distributor cabang,2027-02,655424.000000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=distributor cabang,2027-02,64886976.000000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.BIAYA_SALURAN,c=kios tani,2027-02,0.000000
+L2.E1.TRIP,c=kios tani,2027-02,22.103000
+L2.E1.BIAYA_KIRIM,c=kios tani,2027-02,3817499.840712
+L2.E1.BIAYA_SALURAN,c=distributor cabang,2027-02,21998896.920000
+L2.E1.TRIP,c=distributor cabang,2027-02,10.104667
+L2.E1.BIAYA_KIRIM,c=distributor cabang,2027-02,10847444.545867
+L2.E1.BIAYA_SALURAN,c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.TRIP,c=pabrik pakan dan industri,2027-02,0.000000
+L2.E1.BIAYA_KIRIM,c=pabrik pakan dan industri,2027-02,16632000.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=terima,2027-02,80604.295645
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=simpan,2027-02,81589.095645
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=ambil dan kemas,2027-02,81820.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=muat dan kirim,2027-02,81820.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=retur,2027-02,1969.600000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=terima,2027-02,18188.166340
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=simpan,2027-02,18424.716340
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=ambil dan kemas,2027-02,19290.000000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=muat dan kirim,2027-02,19290.000000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=retur,2027-02,473.100000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=terima,2027-02,172095.662502
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=simpan,2027-02,172442.162502
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=ambil dan kemas,2027-02,138600.000000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=muat dan kirim,2027-02,138600.000000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=retur,2027-02,693.000000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=terima,2027-02,3285.940920
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=simpan,2027-02,3315.340920
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=ambil dan kemas,2027-02,3724.000000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=muat dan kirim,2027-02,3724.000000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=retur,2027-02,58.800000
+L2.E1.JAM_MESIN,s=terima,2027-02,289.333915
+L2.E1.UTILISASI,s=terima,2027-02,0.884204
+L2.E1.JAM_MESIN,s=simpan,2027-02,122.815447
+L2.E1.UTILISASI,s=simpan,2027-02,0.870490
+L2.E1.JAM_MESIN,s=ambil dan kemas,2027-02,259.612400
+L2.E1.UTILISASI,s=ambil dan kemas,2027-02,0.939174
+L2.E1.JAM_MESIN,s=muat dan kirim,2027-02,232.247800
+L2.E1.UTILISASI,s=muat dan kirim,2027-02,0.953297
+L2.E1.JAM_MESIN,s=retur,2027-02,0.000000
+L2.E1.UTILISASI,s=retur,2027-02,0.657130
+L2.E1.STOK_TARGET,p=benih padi dan jagung,2027-02,45395.357143
+L2.E1.FAKTOR_TERIMA,p=benih padi dan jagung,2027-02,0.782454
+L2.E1.BELI_UNIT,p=benih padi dan jagung,2027-02,80604.295645
+L2.E1.STOK_UNIT,p=benih padi dan jagung,2027-02,45395.357143
+L2.E1.HARGA_BELI,p=benih padi dan jagung,2027-02,8965.501761
+L2.E1.BELI_RP,p=benih padi dan jagung,2027-02,666234947.596990
+L2.E1.PROSES_KAP,p=benih padi dan jagung,2027-02,56423006.951485
+L2.E1.KLAIM_TERIMA_RP,p=benih padi dan jagung,2027-02,5781263.636388
+L2.E1.HPP_UNIT,p=benih padi dan jagung,2027-02,11290.150961
+L2.E1.HPP_BARANG,p=benih padi dan jagung,2027-02,901523070.312987
+L2.E1.SALDO_DAGANG,p=benih padi dan jagung,2027-02,512520435.080891
+L2.E1.PENYISIHAN_SALDO,p=benih padi dan jagung,2027-02,10702632.614924
+L2.E1.STOK_TARGET,p=benih kedelai dan hortikultura,2027-02,18362.142857
+L2.E1.FAKTOR_TERIMA,p=benih kedelai dan hortikultura,2027-02,0.767474
+L2.E1.BELI_UNIT,p=benih kedelai dan hortikultura,2027-02,18188.166340
+L2.E1.STOK_UNIT,p=benih kedelai dan hortikultura,2027-02,18362.142857
+L2.E1.HARGA_BELI,p=benih kedelai dan hortikultura,2027-02,14144.827232
+L2.E1.BELI_RP,p=benih kedelai dan hortikultura,2027-02,239080304.199157
+L2.E1.PROSES_KAP,p=benih kedelai dan hortikultura,2027-02,18188166.339854
+L2.E1.KLAIM_TERIMA_RP,p=benih kedelai dan hortikultura,2027-02,2315416.234851
+L2.E1.HPP_UNIT,p=benih kedelai dan hortikultura,2027-02,18515.092519
+L2.E1.HPP_BARANG,p=benih kedelai dan hortikultura,2027-02,348396644.429723
+L2.E1.SALDO_DAGANG,p=benih kedelai dan hortikultura,2027-02,339976773.855830
+L2.E1.PENYISIHAN_SALDO,p=benih kedelai dan hortikultura,2027-02,15298954.823512
+L2.E1.STOK_TARGET,p=komoditas kering asalan,2027-02,47732.142857
+L2.E1.FAKTOR_TERIMA,p=komoditas kering asalan,2027-02,0.847324
+L2.E1.BELI_UNIT,p=komoditas kering asalan,2027-02,172095.662502
+L2.E1.STOK_UNIT,p=komoditas kering asalan,2027-02,47732.142857
+L2.E1.HARGA_BELI,p=komoditas kering asalan,2027-02,5120.000000
+L2.E1.BELI_RP,p=komoditas kering asalan,2027-02,850152572.758801
+L2.E1.PROSES_KAP,p=komoditas kering asalan,2027-02,30977219.250321
+L2.E1.KLAIM_TERIMA_RP,p=komoditas kering asalan,2027-02,8811297.920091
+L2.E1.HPP_UNIT,p=komoditas kering asalan,2027-02,5963.000026
+L2.E1.HPP_BARANG,p=komoditas kering asalan,2027-02,822339444.614285
+L2.E1.SALDO_DAGANG,p=komoditas kering asalan,2027-02,284626769.108113
+L2.E1.PENYISIHAN_SALDO,p=komoditas kering asalan,2027-02,0.000000
+L2.E1.STOK_TARGET,p=produk kemasan eceran,2027-02,1862.000000
+L2.E1.FAKTOR_TERIMA,p=produk kemasan eceran,2027-02,0.997000
+L2.E1.BELI_UNIT,p=produk kemasan eceran,2027-02,3285.940920
+L2.E1.STOK_UNIT,p=produk kemasan eceran,2027-02,1862.000000
+L2.E1.HARGA_BELI,p=produk kemasan eceran,2027-02,22900.000000
+L2.E1.BELI_RP,p=produk kemasan eceran,2027-02,75248047.057301
+L2.E1.PROSES_KAP,p=produk kemasan eceran,2027-02,0.000000
+L2.E1.KLAIM_TERIMA_RP,p=produk kemasan eceran,2027-02,225744.141172
+L2.E1.HPP_UNIT,p=produk kemasan eceran,2027-02,22993.809711
+L2.E1.HPP_BARANG,p=produk kemasan eceran,2027-02,84276911.351720
+L2.E1.SALDO_DAGANG,p=produk kemasan eceran,2027-02,42814473.681355
+L2.E1.PENYISIHAN_SALDO,p=produk kemasan eceran,2027-02,856289.473627
+L2.E1.UPAH_VARIABEL,,2027-02,33788334.910147
+L2.E1.POOL_LISTRIK_GERAK,,2027-02,2739214.063097
+L2.E1.POOL_AIR_GERAK,,2027-02,273921.406310
+L2.E1.POOL_PEML_ALAT_GERAK,,2027-02,1369607.031549
+L2.E1.FAKTOR_SERAP,,2027-02,1.000000
+L2.E1.IDLE,,2027-02,0.000000
+L2.E1.OVH_GERAK,p=benih padi dan jagung,2027-02,1500313.597828
+L2.E1.OVH_PRODUK,p=benih padi dan jagung,2027-02,49426745.641080
+L2.E1.UPAH_PRODUK,p=benih padi dan jagung,2027-02,45259471.498261
+L2.E1.BIAYA_LAYAN,p=benih padi dan jagung,2027-02,94686217.139340
+L2.E1.OVH_GERAK,p=benih kedelai dan hortikultura,2027-02,402027.267326
+L2.E1.OVH_PRODUK,p=benih kedelai dan hortikultura,2027-02,14713826.026578
+L2.E1.UPAH_PRODUK,p=benih kedelai dan hortikultura,2027-02,12640228.674974
+L2.E1.BIAYA_LAYAN,p=benih kedelai dan hortikultura,2027-02,27354054.701553
+L2.E1.OVH_GERAK,p=komoditas kering asalan,2027-02,2378255.164983
+L2.E1.OVH_PRODUK,p=komoditas kering asalan,2027-02,76373218.465004
+L2.E1.UPAH_PRODUK,p=komoditas kering asalan,2027-02,63356782.949549
+L2.E1.BIAYA_LAYAN,p=komoditas kering asalan,2027-02,139730001.414553
+L2.E1.OVH_GERAK,p=produk kemasan eceran,2027-02,102146.470819
+L2.E1.OVH_PRODUK,p=produk kemasan eceran,2027-02,3854677.701627
+L2.E1.UPAH_PRODUK,p=produk kemasan eceran,2027-02,3095611.787363
+L2.E1.BIAYA_LAYAN,p=produk kemasan eceran,2027-02,6950289.488990
+L3.PRD13.PORSI_KONTRAK,p=benih padi dan jagung,2027-02,0.992503
+L3.PRD13.FAKTOR_KERING,p=benih padi dan jagung,2027-02,0.886364
+L3.PRD13.HARGA_BELI_BASAH,p=benih padi dan jagung,2027-02,7795.501761
+L3.PRD13.SUSUT_PROSES_HITUNG,p=benih padi dan jagung,2027-02,0.211236
+L3.PRD13.PORSI_BERISIKO,p=benih padi dan jagung,2027-02,0.041765
+L3.PRD13.PORSI_KONTRAK,p=benih kedelai dan hortikultura,2027-02,0.494827
+L3.PRD13.FAKTOR_KERING,p=benih kedelai dan hortikultura,2027-02,0.921348
+L3.PRD13.HARGA_BELI_BASAH,p=benih kedelai dan hortikultura,2027-02,12494.827232
+L3.PRD13.SUSUT_PROSES_HITUNG,p=benih kedelai dan hortikultura,2027-02,0.225556
+L3.PRD13.PORSI_BERISIKO,p=benih kedelai dan hortikultura,2027-02,0.075000
+L3.PRD13.PORSI_KONTRAK,p=komoditas kering asalan,2027-02,0.000000
+L3.PRD13.FAKTOR_KERING,p=komoditas kering asalan,2027-02,0.882353
+L3.PRD13.HARGA_BELI_BASAH,p=komoditas kering asalan,2027-02,4800.000000
+L3.PRD13.SUSUT_PROSES_HITUNG,p=komoditas kering asalan,2027-02,0.144118
+L3.PRD13.PORSI_BERISIKO,p=komoditas kering asalan,2027-02,0.000000
+L3.PRD13.PORSI_KONTRAK,p=produk kemasan eceran,2027-02,0.000000
+L3.PRD13.FAKTOR_KERING,p=produk kemasan eceran,2027-02,1.000000
+L3.PRD13.HARGA_BELI_BASAH,p=produk kemasan eceran,2027-02,21000.000000
+L3.PRD13.SUSUT_PROSES_HITUNG,p=produk kemasan eceran,2027-02,0.000000
+L3.PRD13.PORSI_BERISIKO,p=produk kemasan eceran,2027-02,0.040000
+L3.PRD13.UANG_MUKA_PENANGKAR,r=penangkar kontrak,2027-02,330000000.000000
+L3.PRD13.UANG_MUKA_PENANGKAR,r=petani dan pengepul,2027-02,20000000.000000
+L3.PRD13.BIAYA_PROSES_RP,,2027-02,105588392.541660
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=kios tani,2027-03,17640.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=kios tani,2027-03,317520000.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=kios tani,2027-03,6350400.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=kios tani,2027-03,9335088.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=kios tani,2027-03,301834512.000000
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=distributor cabang,2027-03,26190.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=distributor cabang,2027-03,432135000.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=distributor cabang,2027-03,21606750.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=distributor cabang,2027-03,8210565.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=distributor cabang,2027-03,402317685.000000
+L2.E1.VOL_JUAL_BP,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.PDPT_KOTOR,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.DISKON,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.RETUR,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.PDPT_NETO,p=benih padi dan jagung|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=kios tani,2027-03,5820.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=kios tani,2027-03,186240000.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=kios tani,2027-03,3724800.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=kios tani,2027-03,5475456.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=kios tani,2027-03,177039744.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=distributor cabang,2027-03,6720.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=distributor cabang,2027-03,198240000.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=distributor cabang,2027-03,9912000.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=distributor cabang,2027-03,3766560.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=distributor cabang,2027-03,184561440.000000
+L2.E1.VOL_JUAL_BP,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.PDPT_KOTOR,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.DISKON,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.RETUR,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.PDPT_NETO,p=benih kedelai dan hortikultura|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=kios tani,2027-03,0.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=kios tani,2027-03,0.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=kios tani,2027-03,0.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=kios tani,2027-03,0.000000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=kios tani,2027-03,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=distributor cabang,2027-03,0.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=distributor cabang,2027-03,0.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=distributor cabang,2027-03,0.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=distributor cabang,2027-03,0.000000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=distributor cabang,2027-03,0.000000
+L2.E1.VOL_JUAL_BP,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-03,148500.000000
+L2.E1.PDPT_KOTOR,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-03,1143450000.000000
+L2.E1.DISKON,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-03,5717250.000000
+L2.E1.RETUR,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-03,5688663.750000
+L2.E1.PDPT_NETO,p=komoditas kering asalan|c=pabrik pakan dan industri,2027-03,1132044086.250000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=kios tani,2027-03,1568.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=kios tani,2027-03,75264000.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=kios tani,2027-03,1505280.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=kios tani,2027-03,1475174.400000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=kios tani,2027-03,72283545.600000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=distributor cabang,2027-03,1176.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=distributor cabang,2027-03,51744000.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=distributor cabang,2027-03,2587200.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=distributor cabang,2027-03,491568.000000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=distributor cabang,2027-03,48665232.000000
+L2.E1.VOL_JUAL_BP,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.PDPT_KOTOR,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.DISKON,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.RETUR,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.PDPT_NETO,p=produk kemasan eceran|c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.BIAYA_SALURAN,c=kios tani,2027-03,0.000000
+L2.E1.TRIP,c=kios tani,2027-03,12.514000
+L2.E1.BIAYA_KIRIM,c=kios tani,2027-03,2172151.018943
+L2.E1.BIAYA_SALURAN,c=distributor cabang,2027-03,12710887.140000
+L2.E1.TRIP,c=distributor cabang,2027-03,5.681000
+L2.E1.BIAYA_KIRIM,c=distributor cabang,2027-03,6108642.626502
+L2.E1.BIAYA_SALURAN,c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.TRIP,c=pabrik pakan dan industri,2027-03,0.000000
+L2.E1.BIAYA_KIRIM,c=pabrik pakan dan industri,2027-03,17820000.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=terima,2027-03,40907.351721
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=simpan,2027-03,41433.851721
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=ambil dan kemas,2027-03,43830.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=muat dan kirim,2027-03,43830.000000
+L2.E1.UNIT_AKTIVITAS,p=benih padi dan jagung|s=retur,2027-03,1053.000000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=terima,2027-03,12432.814223
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=simpan,2027-03,12587.314223
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=ambil dan kemas,2027-03,12540.000000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=muat dan kirim,2027-03,12540.000000
+L2.E1.UNIT_AKTIVITAS,p=benih kedelai dan hortikultura|s=retur,2027-03,309.000000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=terima,2027-03,169499.465533
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=simpan,2027-03,169870.715533
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=ambil dan kemas,2027-03,148500.000000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=muat dan kirim,2027-03,148500.000000
+L2.E1.UNIT_AKTIVITAS,p=komoditas kering asalan|s=retur,2027-03,742.500000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=terima,2027-03,2552.451807
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=simpan,2027-03,2574.011807
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=ambil dan kemas,2027-03,2744.000000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=muat dan kirim,2027-03,2744.000000
+L2.E1.UNIT_AKTIVITAS,p=produk kemasan eceran|s=retur,2027-03,43.120000
+L2.E1.JAM_MESIN,s=terima,2027-03,234.488889
+L2.E1.UTILISASI,s=terima,2027-03,0.670970
+L2.E1.JAM_MESIN,s=simpan,2027-03,97.762008
+L2.E1.UTILISASI,s=simpan,2027-03,0.659866
+L2.E1.JAM_MESIN,s=ambil dan kemas,2027-03,210.936400
+L2.E1.UTILISASI,s=ambil dan kemas,2027-03,0.739366
+L2.E1.JAM_MESIN,s=muat dan kirim,2027-03,194.566800
+L2.E1.UTILISASI,s=muat dan kirim,2027-03,0.750484
+L2.E1.JAM_MESIN,s=retur,2027-03,0.000000
+L2.E1.UTILISASI,s=retur,2027-03,0.394236
+L2.E1.STOK_TARGET,p=benih padi dan jagung,2027-03,33932.903226
+L2.E1.FAKTOR_TERIMA,p=benih padi dan jagung,2027-03,0.782454
+L2.E1.BELI_UNIT,p=benih padi dan jagung,2027-03,40907.351721
+L2.E1.STOK_UNIT,p=benih padi dan jagung,2027-03,33932.903226
+L2.E1.HARGA_BELI,p=benih padi dan jagung,2027-03,8970.000000
+L2.E1.BELI_RP,p=benih padi dan jagung,2027-03,338303798.733749
+L2.E1.PROSES_KAP,p=benih padi dan jagung,2027-03,28635146.204791
+L2.E1.KLAIM_TERIMA_RP,p=benih padi dan jagung,2027-03,2935511.559508
+L2.E1.HPP_UNIT,p=benih padi dan jagung,2027-03,11324.089316
+L2.E1.HPP_BARANG,p=benih padi dan jagung,2027-03,484410568.679579
+L2.E1.SALDO_DAGANG,p=benih padi dan jagung,2027-03,384259226.887393
+L2.E1.PENYISIHAN_SALDO,p=benih padi dan jagung,2027-03,8024236.796766
+L2.E1.STOK_TARGET,p=benih kedelai dan hortikultura,2027-03,15371.612903
+L2.E1.FAKTOR_TERIMA,p=benih kedelai dan hortikultura,2027-03,0.767474
+L2.E1.BELI_UNIT,p=benih kedelai dan hortikultura,2027-03,12432.814223
+L2.E1.STOK_UNIT,p=benih kedelai dan hortikultura,2027-03,15371.612903
+L2.E1.HARGA_BELI,p=benih kedelai dan hortikultura,2027-03,14084.334488
+L2.E1.BELI_RP,p=benih kedelai dan hortikultura,2027-03,162675099.925271
+L2.E1.PROSES_KAP,p=benih kedelai dan hortikultura,2027-03,12432814.223342
+L2.E1.KLAIM_TERIMA_RP,p=benih kedelai dan hortikultura,2027-03,1575971.227338
+L2.E1.HPP_UNIT,p=benih kedelai dan hortikultura,2027-03,18402.685346
+L2.E1.HPP_BARANG,p=benih kedelai dan hortikultura,2027-03,225083244.470178
+L2.E1.SALDO_DAGANG,p=benih kedelai dan hortikultura,2027-03,282878955.522665
+L2.E1.PENYISIHAN_SALDO,p=benih kedelai dan hortikultura,2027-03,12729552.998520
+L2.E1.STOK_TARGET,p=komoditas kering asalan,2027-03,43112.903226
+L2.E1.FAKTOR_TERIMA,p=komoditas kering asalan,2027-03,0.847324
+L2.E1.BELI_UNIT,p=komoditas kering asalan,2027-03,169499.465533
+L2.E1.STOK_UNIT,p=komoditas kering asalan,2027-03,43112.903226
+L2.E1.HARGA_BELI,p=komoditas kering asalan,2027-03,4820.000000
+L2.E1.BELI_RP,p=komoditas kering asalan,2027-03,786477520.072212
+L2.E1.PROSES_KAP,p=komoditas kering asalan,2027-03,30509903.795905
+L2.E1.KLAIM_TERIMA_RP,p=komoditas kering asalan,2027-03,8169874.238681
+L2.E1.HPP_UNIT,p=komoditas kering asalan,2027-03,5714.277578
+L2.E1.HPP_BARANG,p=komoditas kering asalan,2027-03,844327369.281080
+L2.E1.SALDO_DAGANG,p=komoditas kering asalan,2027-03,246359096.240224
+L2.E1.PENYISIHAN_SALDO,p=komoditas kering asalan,2027-03,0.000000
+L2.E1.STOK_TARGET,p=produk kemasan eceran,2027-03,1681.806452
+L2.E1.FAKTOR_TERIMA,p=produk kemasan eceran,2027-03,0.997000
+L2.E1.BELI_UNIT,p=produk kemasan eceran,2027-03,2552.451807
+L2.E1.STOK_UNIT,p=produk kemasan eceran,2027-03,1681.806452
+L2.E1.HARGA_BELI,p=produk kemasan eceran,2027-03,22900.000000
+L2.E1.BELI_RP,p=produk kemasan eceran,2027-03,58451146.381079
+L2.E1.PROSES_KAP,p=produk kemasan eceran,2027-03,0.000000
+L2.E1.KLAIM_TERIMA_RP,p=produk kemasan eceran,2027-03,175353.439143
+L2.E1.HPP_UNIT,p=produk kemasan eceran,2027-03,22939.637356
+L2.E1.HPP_BARANG,p=produk kemasan eceran,2027-03,61957207.742599
+L2.E1.SALDO_DAGANG,p=produk kemasan eceran,2027-03,38580030.103309
+L2.E1.PENYISIHAN_SALDO,p=produk kemasan eceran,2027-03,771600.602066
+L2.E1.UPAH_VARIABEL,,2027-03,27258788.391728
+L2.E1.POOL_LISTRIK_GERAK,,2027-03,2246625.270292
+L2.E1.POOL_AIR_GERAK,,2027-03,224662.527029
+L2.E1.POOL_PEML_ALAT_GERAK,,2027-03,1123312.635146
+L2.E1.FAKTOR_SERAP,,2027-03,0.882923
+L2.E1.IDLE,,2027-03,14377916.516837
+L2.E1.OVH_GERAK,p=benih padi dan jagung,2027-03,790008.700018
+L2.E1.OVH_PRODUK,p=benih padi dan jagung,2027-03,30455797.130666
+L2.E1.UPAH_PRODUK,p=benih padi dan jagung,2027-03,28063105.971617
+L2.E1.BIAYA_LAYAN,p=benih padi dan jagung,2027-03,58518903.102283
+L2.E1.OVH_GERAK,p=benih kedelai dan hortikultura,2027-03,268296.499925
+L2.E1.OVH_PRODUK,p=benih kedelai dan hortikultura,2027-03,11219635.944623
+L2.E1.UPAH_PRODUK,p=benih kedelai dan hortikultura,2027-03,9869713.237952
+L2.E1.BIAYA_LAYAN,p=benih kedelai dan hortikultura,2027-03,21089349.182575
+L2.E1.OVH_GERAK,p=komoditas kering asalan,2027-03,2459310.623642
+L2.E1.OVH_PRODUK,p=komoditas kering asalan,2027-03,84568260.765254
+L2.E1.UPAH_PRODUK,p=komoditas kering asalan,2027-03,77158694.920594
+L2.E1.BIAYA_LAYAN,p=komoditas kering asalan,2027-03,161726955.685848
+L2.E1.OVH_GERAK,p=produk kemasan eceran,2027-03,76984.608882
+L2.E1.OVH_PRODUK,p=produk kemasan eceran,2027-03,3251622.368420
+L2.E1.UPAH_PRODUK,p=produk kemasan eceran,2027-03,2731034.261565
+L2.E1.BIAYA_LAYAN,p=produk kemasan eceran,2027-03,5982656.629985
+L3.PRD13.PORSI_KONTRAK,p=benih padi dan jagung,2027-03,1.000000
+L3.PRD13.FAKTOR_KERING,p=benih padi dan jagung,2027-03,0.886364
+L3.PRD13.HARGA_BELI_BASAH,p=benih padi dan jagung,2027-03,7800.000000
+L3.PRD13.SUSUT_PROSES_HITUNG,p=benih padi dan jagung,2027-03,0.211236
+L3.PRD13.PORSI_BERISIKO,p=benih padi dan jagung,2027-03,0.041765
+L3.PRD13.PORSI_KONTRAK,p=benih kedelai dan hortikultura,2027-03,0.434334
+L3.PRD13.FAKTOR_KERING,p=benih kedelai dan hortikultura,2027-03,0.921348
+L3.PRD13.HARGA_BELI_BASAH,p=benih kedelai dan hortikultura,2027-03,12434.334488
+L3.PRD13.SUSUT_PROSES_HITUNG,p=benih kedelai dan hortikultura,2027-03,0.225556
+L3.PRD13.PORSI_BERISIKO,p=benih kedelai dan hortikultura,2027-03,0.075000
+L3.PRD13.PORSI_KONTRAK,p=komoditas kering asalan,2027-03,0.000000
+L3.PRD13.FAKTOR_KERING,p=komoditas kering asalan,2027-03,0.882353
+L3.PRD13.HARGA_BELI_BASAH,p=komoditas kering asalan,2027-03,4500.000000
+L3.PRD13.SUSUT_PROSES_HITUNG,p=komoditas kering asalan,2027-03,0.144118
+L3.PRD13.PORSI_BERISIKO,p=komoditas kering asalan,2027-03,0.000000
+L3.PRD13.PORSI_KONTRAK,p=produk kemasan eceran,2027-03,0.000000
+L3.PRD13.FAKTOR_KERING,p=produk kemasan eceran,2027-03,1.000000
+L3.PRD13.HARGA_BELI_BASAH,p=produk kemasan eceran,2027-03,21000.000000
+L3.PRD13.SUSUT_PROSES_HITUNG,p=produk kemasan eceran,2027-03,0.000000
+L3.PRD13.PORSI_BERISIKO,p=produk kemasan eceran,2027-03,0.040000
+L3.PRD13.UANG_MUKA_PENANGKAR,r=penangkar kontrak,2027-03,162000000.000000
+L3.PRD13.UANG_MUKA_PENANGKAR,r=petani dan pengepul,2027-03,20000000.000000
+L3.PRD13.BIAYA_PROSES_RP,,2027-03,71577864.224038

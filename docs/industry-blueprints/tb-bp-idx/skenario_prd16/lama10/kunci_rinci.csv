@@ -1,0 +1,370 @@
+id,indeks,periode,nilai
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=pemanasan ulang billet,2027-01,199.575272
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=rolling mill,2027-01,195.583767
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=slitting dan shearing,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=fabrikasi struktur,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=pemanasan ulang billet,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=rolling mill,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=slitting dan shearing,2027-01,179.823589
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=fabrikasi struktur,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=pemanasan ulang billet,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=rolling mill,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=slitting dan shearing,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=fabrikasi struktur,2027-01,50.946704
+L2.E3.INPUT_UNIT,p=baja batang dan profil,2027-01,199.575272
+L2.E3.INPUT_UNIT,p=lembaran slitting,2027-01,179.823589
+L2.E3.INPUT_UNIT,p=baja struktur fabrikasi,2027-01,50.946704
+L2.E3.VOL_PROD,p=baja batang dan profil,2027-01,181.892903
+L2.E3.VOL_PROD,p=lembaran slitting,2027-01,172.630645
+L2.E3.VOL_PROD,p=baja struktur fabrikasi,2027-01,46.870968
+L2.E3.JAM_MESIN,s=pemanasan ulang billet,2027-01,179.617745
+L2.E3.JAM_TERSEDIA,s=pemanasan ulang billet,2027-01,380.000000
+L2.E3.SHIFT_AKTIF,s=pemanasan ulang billet,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pemanasan ulang billet,2027-01,0.000000
+L2.E3.JAM_MESIN,s=rolling mill,2027-01,244.479709
+L2.E3.JAM_TERSEDIA,s=rolling mill,2027-01,352.000000
+L2.E3.SHIFT_AKTIF,s=rolling mill,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=rolling mill,2027-01,0.000000
+L2.E3.JAM_MESIN,s=slitting dan shearing,2027-01,143.858871
+L2.E3.JAM_TERSEDIA,s=slitting dan shearing,2027-01,376.000000
+L2.E3.SHIFT_AKTIF,s=slitting dan shearing,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=slitting dan shearing,2027-01,0.000000
+L2.E3.JAM_MESIN,s=fabrikasi struktur,2027-01,458.520337
+L2.E3.JAM_TERSEDIA,s=fabrikasi struktur,2027-01,1080.000000
+L2.E3.SHIFT_AKTIF,s=fabrikasi struktur,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=fabrikasi struktur,2027-01,0.000000
+L2.E3.UTIL_PENENTU,,2027-01,0.694545
+L2.E3.JAM_MESIN_P,p=baja batang dan profil,2027-01,424.097454
+L2.E3.JAM_ORANG_P,p=baja batang dan profil,2027-01,432.679190
+L2.E3.JAM_MESIN_P,p=lembaran slitting,2027-01,143.858871
+L2.E3.JAM_ORANG_P,p=lembaran slitting,2027-01,179.823589
+L2.E3.JAM_MESIN_P,p=baja struktur fabrikasi,2027-01,458.520337
+L2.E3.JAM_ORANG_P,p=baja struktur fabrikasi,2027-01,713.253857
+L2.E3.VOL_IKUTAN,b=scrap mill dan afal,2027-01,18.151897
+L2.E3.VOL_JUAL_IKUTAN,b=scrap mill dan afal,2027-01,31.484733
+L2.E3.PDPT_IKUTAN,b=scrap mill dan afal,2027-01,170017558.150085
+L2.E3.HPP_IKUTAN,b=scrap mill dan afal,2027-01,155350170.354866
+L2.E3.SALDO_IKUTAN,b=scrap mill dan afal,2027-01,23028455.728641
+L2.E3.PAKAI_M,m=billet,2027-01,199.575272
+L2.E3.HARGA_BAHAN,m=billet,2027-01,9090909.090909
+L2.E3.BELI_RP,m=billet,2027-01,1688135750.475493
+L2.E3.SALDO_BAHAN,m=billet,2027-01,1947874707.777328
+L2.E3.PAKAI_M,m=hot rolled coil,2027-01,179.823589
+L2.E3.HARGA_BAHAN,m=hot rolled coil,2027-01,9648241.206030
+L2.E3.BELI_RP,m=hot rolled coil,2027-01,1615230829.336216
+L2.E3.SALDO_BAHAN,m=hot rolled coil,2027-01,1612744086.742702
+L2.E3.PAKAI_M,m=plat dan profil baja,2027-01,49.418303
+L2.E3.HARGA_BAHAN,m=plat dan profil baja,2027-01,10900000.000000
+L2.E3.BELI_RP,m=plat dan profil baja,2027-01,419789366.504870
+L2.E3.SALDO_BAHAN,m=plat dan profil baja,2027-01,317129864.401083
+L2.E3.PAKAI_M,m=kawat las dan cat,2027-01,1.171774
+L2.E3.HARGA_BAHAN,m=kawat las dan cat,2027-01,34000000.000000
+L2.E3.BELI_RP,m=kawat las dan cat,2027-01,34223650.958823
+L2.E3.SALDO_BAHAN,m=kawat las dan cat,2027-01,35183328.378177
+L2.E3.PAKAI_M,m=kemasan dan pengikat,2027-01,1.857097
+L2.E3.HARGA_BAHAN,m=kemasan dan pengikat,2027-01,14000000.000000
+L2.E3.BELI_RP,m=kemasan dan pengikat,2027-01,18909151.175858
+L2.E3.SALDO_BAHAN,m=kemasan dan pengikat,2027-01,27909787.304891
+L2.E3.UPAH_VARIABEL,,2027-01,36143360.383065
+L2.E3.POOL_GERAK_TOTAL,,2027-01,74275851.213941
+L2.E3.FAKTOR_SERAP,,2027-01,0.817111
+L2.E3.IDLE,,2027-01,44994402.805021
+L2.E3.KREDIT_IKUTAN,p=baja batang dan profil,2027-01,43724706.930281
+L2.E3.ENERGI,p=baja batang dan profil,2027-01,69259913.983945
+L2.E3.UPAH_PRODUK,p=baja batang dan profil,2027-01,68094457.336812
+L2.E3.OVH_PRODUK,p=baja batang dan profil,2027-01,132608558.723087
+L2.E3.BIAYA_PROD,p=baja batang dan profil,2027-01,2035185268.392373
+L2.E3.SALDO_WIP,p=baja batang dan profil,2027-01,65651137.690077
+L2.E3.HPP_UNIT,p=baja batang dan profil,2027-01,11110944.338507
+L2.E3.HPP,p=baja batang dan profil,2027-01,2777736084.626704
+L2.E3.AFKIR,p=baja batang dan profil,2027-01,3111064.414782
+L2.E3.SALDO_JADI,p=baja batang dan profil,2027-01,795686981.660811
+L3.PRD16.GAS_EFEKTIF,p=baja batang dan profil,2027-01,1.260000
+L2.E3.PDPT_NETO,p=baja batang dan profil|c=distributor dan toko besi,2027-01,2393548826.760000
+L3.PRD16.HARGA_DAFTAR,p=baja batang dan profil|c=distributor dan toko besi,2027-01,12893400.000000
+L2.E3.PDPT_NETO,p=baja batang dan profil|c=proyek dan kontraktor,2027-01,773678100.000000
+L3.PRD16.HARGA_DAFTAR,p=baja batang dan profil|c=proyek dan kontraktor,2027-01,13091000.000000
+L2.E3.KREDIT_IKUTAN,p=lembaran slitting,2027-01,31267725.604839
+L2.E3.ENERGI,p=lembaran slitting,2027-01,6551198.116179
+L2.E3.UPAH_PRODUK,p=lembaran slitting,2027-01,28300389.663454
+L2.E3.OVH_PRODUK,p=lembaran slitting,2027-01,50173589.289443
+L2.E3.BIAYA_PROD,p=lembaran slitting,2027-01,1798745168.251300
+L2.E3.SALDO_WIP,p=lembaran slitting,2027-01,58024037.685526
+L2.E3.HPP_UNIT,p=lembaran slitting,2027-01,10446545.348152
+L2.E3.HPP,p=lembaran slitting,2027-01,1880378162.667375
+L2.E3.AFKIR,p=lembaran slitting,2027-01,522327.267408
+L2.E3.SALDO_JADI,p=lembaran slitting,2027-01,444820640.630992
+L3.PRD16.GAS_EFEKTIF,p=lembaran slitting,2027-01,0.000000
+L2.E3.PDPT_NETO,p=lembaran slitting|c=distributor dan toko besi,2027-01,1760950352.700000
+L3.PRD16.HARGA_DAFTAR,p=lembaran slitting|c=distributor dan toko besi,2027-01,12015300.000000
+L2.E3.PDPT_NETO,p=lembaran slitting|c=proyek dan kontraktor,2027-01,359453587.500000
+L3.PRD16.HARGA_DAFTAR,p=lembaran slitting|c=proyek dan kontraktor,2027-01,12164250.000000
+L2.E3.KREDIT_IKUTAN,p=baja struktur fabrikasi,2027-01,15186193.548387
+L2.E3.ENERGI,p=baja struktur fabrikasi,2027-01,13363575.210379
+L2.E3.UPAH_PRODUK,p=baja struktur fabrikasi,2027-01,112250913.382798
+L2.E3.OVH_PRODUK,p=baja struktur fabrikasi,2027-01,155816455.063056
+L2.E3.BIAYA_PROD,p=baja struktur fabrikasi,2027-01,846056961.889052
+L2.E3.SALDO_WIP,p=baja struktur fabrikasi,2027-01,163752960.365623
+L2.E3.HPP_UNIT,p=baja struktur fabrikasi,2027-01,17732539.830365
+L2.E3.HPP,p=baja struktur fabrikasi,2027-01,851161911.857502
+L2.E3.AFKIR,p=baja struktur fabrikasi,2027-01,0.000000
+L2.E3.SALDO_JADI,p=baja struktur fabrikasi,2027-01,68642089.665928
+L3.PRD16.GAS_EFEKTIF,p=baja struktur fabrikasi,2027-01,0.000000
+L2.E3.PDPT_NETO,p=baja struktur fabrikasi|c=distributor dan toko besi,2027-01,0.000000
+L3.PRD16.HARGA_DAFTAR,p=baja struktur fabrikasi|c=distributor dan toko besi,2027-01,22954000.000000
+L2.E3.PDPT_NETO,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-01,1108857840.000000
+L3.PRD16.HARGA_DAFTAR,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-01,23453000.000000
+L2.E3.TERMIN_BULAN,c=distributor dan toko besi,2027-01,0.000000
+L2.E3.PDPT_PROGRES,c=distributor dan toko besi,2027-01,0.000000
+L2.E3.SALDO_ASET_KONTRAK,c=distributor dan toko besi,2027-01,0.000000
+L2.E3.SALDO_LIAB_KONTRAK,c=distributor dan toko besi,2027-01,0.000000
+L2.E3.TERMIN_BULAN,c=proyek dan kontraktor,2027-01,2241989527.500000
+L2.E3.PDPT_PROGRES,c=proyek dan kontraktor,2027-01,-291989527.500000
+L2.E3.SALDO_ASET_KONTRAK,c=proyek dan kontraktor,2027-01,0.000000
+L2.E3.SALDO_LIAB_KONTRAK,c=proyek dan kontraktor,2027-01,441989527.500000
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=pemanasan ulang billet,2027-02,267.988379
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=rolling mill,2027-02,262.628611
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=slitting dan shearing,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=fabrikasi struktur,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=pemanasan ulang billet,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=rolling mill,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=slitting dan shearing,2027-02,173.174635
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=fabrikasi struktur,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=pemanasan ulang billet,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=rolling mill,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=slitting dan shearing,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=fabrikasi struktur,2027-02,46.491184
+L2.E3.INPUT_UNIT,p=baja batang dan profil,2027-02,267.988379
+L2.E3.INPUT_UNIT,p=lembaran slitting,2027-02,173.174635
+L2.E3.INPUT_UNIT,p=baja struktur fabrikasi,2027-02,46.491184
+L2.E3.VOL_PROD,p=baja batang dan profil,2027-02,244.244608
+L2.E3.VOL_PROD,p=lembaran slitting,2027-02,166.247650
+L2.E3.VOL_PROD,p=baja struktur fabrikasi,2027-02,42.771889
+L2.E3.JAM_MESIN,s=pemanasan ulang billet,2027-02,241.189541
+L2.E3.JAM_TERSEDIA,s=pemanasan ulang billet,2027-02,349.600000
+L2.E3.SHIFT_AKTIF,s=pemanasan ulang billet,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pemanasan ulang billet,2027-02,0.000000
+L2.E3.JAM_MESIN,s=rolling mill,2027-02,328.285764
+L2.E3.JAM_TERSEDIA,s=rolling mill,2027-02,323.840000
+L2.E3.SHIFT_AKTIF,s=rolling mill,2027-02,1.000000
+L2.E3.BIAYA_SHIFT,s=rolling mill,2027-02,47250000.000000
+L2.E3.JAM_MESIN,s=slitting dan shearing,2027-02,138.539708
+L2.E3.JAM_TERSEDIA,s=slitting dan shearing,2027-02,345.920000
+L2.E3.SHIFT_AKTIF,s=slitting dan shearing,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=slitting dan shearing,2027-02,0.000000
+L2.E3.JAM_MESIN,s=fabrikasi struktur,2027-02,418.420657
+L2.E3.JAM_TERSEDIA,s=fabrikasi struktur,2027-02,993.600000
+L2.E3.SHIFT_AKTIF,s=fabrikasi struktur,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=fabrikasi struktur,2027-02,0.000000
+L2.E3.UTIL_PENENTU,,2027-02,1.013728
+L2.E3.JAM_MESIN_P,p=baja batang dan profil,2027-02,569.475305
+L2.E3.JAM_ORANG_P,p=baja batang dan profil,2027-02,580.998805
+L2.E3.JAM_MESIN_P,p=lembaran slitting,2027-02,138.539708
+L2.E3.JAM_ORANG_P,p=lembaran slitting,2027-02,173.174635
+L2.E3.JAM_MESIN_P,p=baja struktur fabrikasi,2027-02,418.420657
+L2.E3.JAM_ORANG_P,p=baja struktur fabrikasi,2027-02,650.876578
+L2.E3.VOL_IKUTAN,b=scrap mill dan afal,2027-02,20.668871
+L2.E3.VOL_JUAL_IKUTAN,b=scrap mill dan afal,2027-02,18.903384
+L2.E3.PDPT_IKUTAN,b=scrap mill dan afal,2027-02,100187934.301991
+L2.E3.HPP_IKUTAN,b=scrap mill dan afal,2027-02,92375364.743325
+L2.E3.SALDO_IKUTAN,b=scrap mill dan afal,2027-02,31434504.894996
+L2.E3.PAKAI_M,m=billet,2027-02,267.988379
+L2.E3.HARGA_BAHAN,m=billet,2027-02,8989898.989899
+L2.E3.BELI_RP,m=billet,2027-02,3043324048.289239
+L2.E3.SALDO_BAHAN,m=billet,2027-02,2579603734.379204
+L2.E3.PAKAI_M,m=hot rolled coil,2027-02,173.174635
+L2.E3.HARGA_BAHAN,m=hot rolled coil,2027-02,9648241.206030
+L2.E3.BELI_RP,m=hot rolled coil,2027-02,2289855158.535996
+L2.E3.SALDO_BAHAN,m=hot rolled coil,2027-02,2233560034.630449
+L2.E3.PAKAI_M,m=plat dan profil baja,2027-02,45.096449
+L2.E3.HARGA_BAHAN,m=plat dan profil baja,2027-02,10900000.000000
+L2.E3.BELI_RP,m=plat dan profil baja,2027-02,678093064.728493
+L2.E3.SALDO_BAHAN,m=plat dan profil baja,2027-02,503671639.307897
+L2.E3.PAKAI_M,m=kawat las dan cat,2027-02,1.069297
+L2.E3.HARGA_BAHAN,m=kawat las dan cat,2027-02,34000000.000000
+L2.E3.BELI_RP,m=kawat las dan cat,2027-02,57051604.143218
+L2.E3.SALDO_BAHAN,m=kawat las dan cat,2027-02,55878826.530612
+L2.E3.PAKAI_M,m=kemasan dan pengikat,2027-02,2.060008
+L2.E3.HARGA_BAHAN,m=kemasan dan pengikat,2027-02,14000000.000000
+L2.E3.BELI_RP,m=kemasan dan pengikat,2027-02,39015871.980824
+L2.E3.SALDO_BAHAN,m=kemasan dan pengikat,2027-02,38085545.737327
+L2.E3.UPAH_VARIABEL,,2027-02,33192148.588710
+L2.E3.POOL_GERAK_TOTAL,,2027-02,81916429.502237
+L2.E3.FAKTOR_SERAP,,2027-02,1.000000
+L2.E3.IDLE,,2027-02,0.000000
+L2.E3.KREDIT_IKUTAN,p=baja batang dan profil,2027-02,57625969.840939
+L2.E3.ENERGI,p=baja batang dan profil,2027-02,94928415.971616
+L2.E3.UPAH_PRODUK,p=baja batang dan profil,2027-02,104594483.158334
+L2.E3.OVH_PRODUK,p=baja batang dan profil,2027-02,206991450.064336
+L2.E3.BIAYA_PROD,p=baja batang dan profil,2027-02,2774161099.105226
+L2.E3.SALDO_WIP,p=baja batang dan profil,2027-02,99077182.110901
+L2.E3.HPP_UNIT,p=baja batang dan profil,2027-02,11196257.512822
+L2.E3.HPP,p=baja batang dan profil,2027-02,2071307639.872009
+L2.E3.AFKIR,p=baja batang dan profil,2027-02,1603593.011514
+L2.E3.SALDO_JADI,p=baja batang dan profil,2027-02,1463510803.461689
+L3.PRD16.GAS_EFEKTIF,p=baja batang dan profil,2027-02,1.296000
+L2.E3.PDPT_NETO,p=baja batang dan profil|c=distributor dan toko besi,2027-02,1750152862.640000
+L3.PRD16.HARGA_DAFTAR,p=baja batang dan profil|c=distributor dan toko besi,2027-02,12794600.000000
+L2.E3.PDPT_NETO,p=baja batang dan profil|c=proyek dan kontraktor,2027-02,575879265.000000
+L3.PRD16.HARGA_DAFTAR,p=baja batang dan profil|c=proyek dan kontraktor,2027-02,12992200.000000
+L2.E3.KREDIT_IKUTAN,p=lembaran slitting,2027-02,29553983.239247
+L2.E3.ENERGI,p=lembaran slitting,2027-02,6340513.269918
+L2.E3.UPAH_PRODUK,p=lembaran slitting,2027-02,31175815.354106
+L2.E3.OVH_PRODUK,p=lembaran slitting,2027-02,56165243.196739
+L2.E3.BIAYA_PROD,p=lembaran slitting,2027-02,1747131601.810410
+L2.E3.SALDO_WIP,p=lembaran slitting,2027-02,62397557.207515
+L2.E3.HPP_UNIT,p=lembaran slitting,2027-02,10475490.036652
+L2.E3.HPP,p=lembaran slitting,2027-02,1382764684.838064
+L2.E3.AFKIR,p=lembaran slitting,2027-02,446053.124141
+L2.E3.SALDO_JADI,p=lembaran slitting,2027-02,804367984.957207
+L3.PRD16.GAS_EFEKTIF,p=lembaran slitting,2027-02,0.000000
+L2.E3.PDPT_NETO,p=lembaran slitting|c=distributor dan toko besi,2027-02,1291363591.980000
+L3.PRD16.HARGA_DAFTAR,p=lembaran slitting|c=distributor dan toko besi,2027-02,12015300.000000
+L2.E3.PDPT_NETO,p=lembaran slitting|c=proyek dan kontraktor,2027-02,263599297.500000
+L3.PRD16.HARGA_DAFTAR,p=lembaran slitting|c=proyek dan kontraktor,2027-02,12164250.000000
+L2.E3.KREDIT_IKUTAN,p=baja struktur fabrikasi,2027-02,13601460.829493
+L2.E3.ENERGI,p=baja struktur fabrikasi,2027-02,12255844.403864
+L2.E3.UPAH_PRODUK,p=baja struktur fabrikasi,2027-02,117174250.076270
+L2.E3.OVH_PRODUK,p=baja struktur fabrikasi,2027-02,166325155.056043
+L2.E3.BIAYA_PROD,p=baja struktur fabrikasi,2027-02,811258797.422373
+L2.E3.SALDO_WIP,p=baja struktur fabrikasi,2027-02,173841170.876223
+L2.E3.HPP_UNIT,p=baja struktur fabrikasi,2027-02,18648357.537654
+L2.E3.HPP,p=baja struktur fabrikasi,2027-02,745934301.506144
+L2.E3.AFKIR,p=baja struktur fabrikasi,2027-02,0.000000
+L2.E3.SALDO_JADI,p=baja struktur fabrikasi,2027-02,123878375.071556
+L3.PRD16.GAS_EFEKTIF,p=baja struktur fabrikasi,2027-02,0.000000
+L2.E3.PDPT_NETO,p=baja struktur fabrikasi|c=distributor dan toko besi,2027-02,0.000000
+L3.PRD16.HARGA_DAFTAR,p=baja struktur fabrikasi|c=distributor dan toko besi,2027-02,22954000.000000
+L2.E3.PDPT_NETO,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-02,924048200.000000
+L3.PRD16.HARGA_DAFTAR,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-02,23453000.000000
+L2.E3.TERMIN_BULAN,c=distributor dan toko besi,2027-02,0.000000
+L2.E3.PDPT_PROGRES,c=distributor dan toko besi,2027-02,0.000000
+L2.E3.SALDO_ASET_KONTRAK,c=distributor dan toko besi,2027-02,0.000000
+L2.E3.SALDO_LIAB_KONTRAK,c=distributor dan toko besi,2027-02,0.000000
+L2.E3.TERMIN_BULAN,c=proyek dan kontraktor,2027-02,1763526762.500000
+L2.E3.PDPT_PROGRES,c=proyek dan kontraktor,2027-02,336473237.500000
+L2.E3.SALDO_ASET_KONTRAK,c=proyek dan kontraktor,2027-02,0.000000
+L2.E3.SALDO_LIAB_KONTRAK,c=proyek dan kontraktor,2027-02,105516290.000000
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=pemanasan ulang billet,2027-03,321.057339
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=rolling mill,2027-03,314.636192
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=slitting dan shearing,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=baja batang dan profil|s=fabrikasi struktur,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=pemanasan ulang billet,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=rolling mill,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=slitting dan shearing,2027-03,216.297823
+L2.E3.INPUT_STASIUN,p=lembaran slitting|s=fabrikasi struktur,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=pemanasan ulang billet,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=rolling mill,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=slitting dan shearing,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=baja struktur fabrikasi|s=fabrikasi struktur,2027-03,66.692547
+L2.E3.INPUT_UNIT,p=baja batang dan profil,2027-03,321.057339
+L2.E3.INPUT_UNIT,p=lembaran slitting,2027-03,216.297823
+L2.E3.INPUT_UNIT,p=baja struktur fabrikasi,2027-03,66.692547
+L2.E3.VOL_PROD,p=baja batang dan profil,2027-03,292.611659
+L2.E3.VOL_PROD,p=lembaran slitting,2027-03,207.645910
+L2.E3.VOL_PROD,p=baja struktur fabrikasi,2027-03,61.357143
+L2.E3.JAM_MESIN,s=pemanasan ulang billet,2027-03,288.951605
+L2.E3.JAM_TERSEDIA,s=pemanasan ulang billet,2027-03,395.200000
+L2.E3.SHIFT_AKTIF,s=pemanasan ulang billet,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=pemanasan ulang billet,2027-03,0.000000
+L2.E3.JAM_MESIN,s=rolling mill,2027-03,393.295241
+L2.E3.JAM_TERSEDIA,s=rolling mill,2027-03,366.080000
+L2.E3.SHIFT_AKTIF,s=rolling mill,2027-03,1.000000
+L2.E3.BIAYA_SHIFT,s=rolling mill,2027-03,47250000.000000
+L2.E3.JAM_MESIN,s=slitting dan shearing,2027-03,173.038258
+L2.E3.JAM_TERSEDIA,s=slitting dan shearing,2027-03,391.040000
+L2.E3.SHIFT_AKTIF,s=slitting dan shearing,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=slitting dan shearing,2027-03,0.000000
+L2.E3.JAM_MESIN,s=fabrikasi struktur,2027-03,600.232919
+L2.E3.JAM_TERSEDIA,s=fabrikasi struktur,2027-03,1123.200000
+L2.E3.SHIFT_AKTIF,s=fabrikasi struktur,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=fabrikasi struktur,2027-03,0.000000
+L2.E3.UTIL_PENENTU,,2027-03,1.074342
+L2.E3.JAM_MESIN_P,p=baja batang dan profil,2027-03,682.246846
+L2.E3.JAM_ORANG_P,p=baja batang dan profil,2027-03,696.052311
+L2.E3.JAM_MESIN_P,p=lembaran slitting,2027-03,173.038258
+L2.E3.JAM_ORANG_P,p=lembaran slitting,2027-03,216.297823
+L2.E3.JAM_MESIN_P,p=baja struktur fabrikasi,2027-03,600.232919
+L2.E3.JAM_ORANG_P,p=baja struktur fabrikasi,2027-03,933.695652
+L2.E3.VOL_IKUTAN,b=scrap mill dan afal,2027-03,25.730605
+L2.E3.VOL_JUAL_IKUTAN,b=scrap mill dan afal,2027-03,26.353120
+L2.E3.PDPT_IKUTAN,b=scrap mill dan afal,2027-03,147577471.474890
+L2.E3.HPP_IKUTAN,b=scrap mill dan afal,2027-03,134373032.693677
+L2.E3.SALDO_IKUTAN,b=scrap mill dan afal,2027-03,29625550.515141
+L2.E3.PAKAI_M,m=billet,2027-03,321.057339
+L2.E3.HARGA_BAHAN,m=billet,2027-03,9393939.393939
+L2.E3.BELI_RP,m=billet,2027-03,3241845211.188597
+L2.E3.SALDO_BAHAN,m=billet,2027-03,2863007678.148099
+L2.E3.PAKAI_M,m=hot rolled coil,2027-03,216.297823
+L2.E3.HARGA_BAHAN,m=hot rolled coil,2027-03,9648241.206030
+L2.E3.BELI_RP,m=hot rolled coil,2027-03,1870510595.460686
+L2.E3.SALDO_BAHAN,m=hot rolled coil,2027-03,2018395391.848099
+L2.E3.PAKAI_M,m=plat dan profil baja,2027-03,64.691770
+L2.E3.HARGA_BAHAN,m=plat dan profil baja,2027-03,10900000.000000
+L2.E3.BELI_RP,m=plat dan profil baja,2027-03,656397878.323840
+L2.E3.SALDO_BAHAN,m=plat dan profil baja,2027-03,454929222.600681
+L2.E3.PAKAI_M,m=kawat las dan cat,2027-03,1.533929
+L2.E3.HARGA_BAHAN,m=kawat las dan cat,2027-03,34000000.000000
+L2.E3.BELI_RP,m=kawat las dan cat,2027-03,46745943.054641
+L2.E3.SALDO_BAHAN,m=kawat las dan cat,2027-03,50471198.156682
+L2.E3.PAKAI_M,m=kemasan dan pengikat,2027-03,2.539036
+L2.E3.HARGA_BAHAN,m=kemasan dan pengikat,2027-03,14000000.000000
+L2.E3.BELI_RP,m=kemasan dan pengikat,2027-03,31860811.380259
+L2.E3.SALDO_BAHAN,m=kemasan dan pengikat,2027-03,34399847.762747
+L2.E3.UPAH_VARIABEL,,2027-03,46872729.712702
+L2.E3.POOL_GERAK_TOTAL,,2027-03,106377130.061299
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.KREDIT_IKUTAN,p=baja batang dan profil,2027-03,72945254.859521
+L2.E3.ENERGI,p=baja batang dan profil,2027-03,111948987.968750
+L2.E3.UPAH_PRODUK,p=baja batang dan profil,2027-03,100531113.134151
+L2.E3.OVH_PRODUK,p=baja batang dan profil,2027-03,203502328.777612
+L2.E3.BIAYA_PROD,p=baja batang dan profil,2027-03,3317864695.343920
+L2.E3.SALDO_WIP,p=baja batang dan profil,2027-03,107027893.398191
+L2.E3.HPP_UNIT,p=baja batang dan profil,2027-03,11276003.390002
+L2.E3.HPP,p=baja batang dan profil,2027-03,3439181033.950699
+L2.E3.AFKIR,p=baja batang dan profil,2027-03,2947869.457672
+L2.E3.SALDO_JADI,p=baja batang dan profil,2027-03,1331295884.109948
+L3.PRD16.GAS_EFEKTIF,p=baja batang dan profil,2027-03,1.248000
+L2.E3.PDPT_NETO,p=baja batang dan profil|c=distributor dan toko besi,2027-03,2986264688.680000
+L3.PRD16.HARGA_DAFTAR,p=baja batang dan profil|c=distributor dan toko besi,2027-03,13288600.000000
+L2.E3.PDPT_NETO,p=baja batang dan profil|c=proyek dan kontraktor,2027-03,996293025.000000
+L3.PRD16.HARGA_DAFTAR,p=baja batang dan profil|c=proyek dan kontraktor,2027-03,13486200.000000
+L2.E3.KREDIT_IKUTAN,p=lembaran slitting,2027-03,39002823.454301
+L2.E3.ENERGI,p=lembaran slitting,2027-03,7958997.067045
+L2.E3.UPAH_PRODUK,p=lembaran slitting,2027-03,31239980.906862
+L2.E3.OVH_PRODUK,p=lembaran slitting,2027-03,57304612.623858
+L2.E3.BIAYA_PROD,p=lembaran slitting,2027-03,2160618261.838112
+L2.E3.SALDO_WIP,p=lembaran slitting,2027-03,69697363.285100
+L2.E3.HPP_UNIT,p=lembaran slitting,2027-03,10398585.061375
+L2.E3.HPP,p=lembaran slitting,2027-03,2235695788.195690
+L2.E3.AFKIR,p=lembaran slitting,2027-03,798462.781498
+L2.E3.SALDO_JADI,p=lembaran slitting,2027-03,721192189.740545
+L3.PRD16.GAS_EFEKTIF,p=lembaran slitting,2027-03,0.000000
+L2.E3.PDPT_NETO,p=lembaran slitting|c=distributor dan toko besi,2027-03,2105378658.600000
+L3.PRD16.HARGA_DAFTAR,p=lembaran slitting|c=distributor dan toko besi,2027-03,12313200.000000
+L2.E3.PDPT_NETO,p=lembaran slitting|c=proyek dan kontraktor,2027-03,491008710.000000
+L3.PRD16.HARGA_DAFTAR,p=lembaran slitting|c=proyek dan kontraktor,2027-03,12462150.000000
+L2.E3.KREDIT_IKUTAN,p=baja struktur fabrikasi,2027-03,20616000.000000
+L2.E3.ENERGI,p=baja struktur fabrikasi,2027-03,17669163.660705
+L2.E3.UPAH_PRODUK,p=baja struktur fabrikasi,2027-03,134854035.671689
+L2.E3.OVH_PRODUK,p=baja struktur fabrikasi,2027-03,193847675.099710
+L2.E3.BIAYA_PROD,p=baja struktur fabrikasi,2027-03,1084766740.891731
+L2.E3.SALDO_WIP,p=baja struktur fabrikasi,2027-03,209954853.075819
+L2.E3.HPP_UNIT,p=baja struktur fabrikasi,2027-03,17243109.320054
+L2.E3.HPP,p=baja struktur fabrikasi,2027-03,1069072777.843365
+L2.E3.AFKIR,p=baja struktur fabrikasi,2027-03,0.000000
+L2.E3.SALDO_JADI,p=baja struktur fabrikasi,2027-03,103458655.920326
+L3.PRD16.GAS_EFEKTIF,p=baja struktur fabrikasi,2027-03,0.000000
+L2.E3.PDPT_NETO,p=baja struktur fabrikasi|c=distributor dan toko besi,2027-03,0.000000
+L3.PRD16.HARGA_DAFTAR,p=baja struktur fabrikasi|c=distributor dan toko besi,2027-03,22954000.000000
+L2.E3.PDPT_NETO,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-03,1432274710.000000
+L3.PRD16.HARGA_DAFTAR,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-03,23453000.000000
+L2.E3.TERMIN_BULAN,c=distributor dan toko besi,2027-03,0.000000
+L2.E3.PDPT_PROGRES,c=distributor dan toko besi,2027-03,0.000000
+L2.E3.SALDO_ASET_KONTRAK,c=distributor dan toko besi,2027-03,0.000000
+L2.E3.SALDO_LIAB_KONTRAK,c=distributor dan toko besi,2027-03,0.000000
+L2.E3.TERMIN_BULAN,c=proyek dan kontraktor,2027-03,2919576445.000000
+L2.E3.PDPT_PROGRES,c=proyek dan kontraktor,2027-03,380423555.000000
+L2.E3.SALDO_ASET_KONTRAK,c=proyek dan kontraktor,2027-03,274907265.000000
+L2.E3.SALDO_LIAB_KONTRAK,c=proyek dan kontraktor,2027-03,0.000000

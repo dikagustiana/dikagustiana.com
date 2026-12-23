@@ -1,0 +1,55 @@
+dimensi,lingkup,anggota,atribut
+r,E7,gedung dan perumahan,L3.OPS46.PEMILIK_PROYEK=pengembang properti
+r,E7,sipil jalan dan jembatan,L3.OPS46.PEMILIK_PROYEK=pemilik pemerintah
+r,E7,MEP dan interior,L3.OPS46.PEMILIK_PROYEK=kontraktor utama pemberi subkon
+r,E7,design and build,L3.OPS46.PEMILIK_PROYEK=pemilik swasta
+i,E7,persiapan dan tanah,L3.OPS46.BASIS_UPAH_ITEM=BORONG
+i,E7,pondasi dan struktur,L3.OPS46.BASIS_UPAH_ITEM=JAM
+i,E7,arsitektur dan finishing,L3.OPS46.BASIS_UPAH_ITEM=BORONG
+i,E7,mekanikal dan elektrikal,L3.OPS46.BASIS_UPAH_ITEM=BULANAN
+i,E7,pekerjaan luar dan sipil,L3.OPS46.BASIS_UPAH_ITEM=JAM
+c,E7,pemilik swasta,
+c,E7,pemilik pemerintah,
+c,E7,pengembang properti,
+c,E7,kontraktor utama pemberi subkon,
+m,E7,semen dan beton siap pakai,
+m,E7,baja tulangan,
+m,E7,kayu dan bekisting,
+m,E7,bata dan blok,
+m,E7,keramik dan lapisan akhir,
+m,E7,kabel dan pipa,
+m,E7,aspal dan agregat,
+m,E7,cat dan pelapis,
+s,E7,alat gali dan angkut,
+s,E7,alat angkat,
+s,E7,perancah dan bekisting,
+s,E7,regu tukang,
+g,E7,sdm tidak langsung,
+g,E7,staf proyek,
+g,E7,penyusutan alat,
+g,E7,kantor lapangan,
+g,E7,utilitas lapangan,
+g,E7,pemeliharaan alat,
+g,E7,keselamatan kerja,
+g,E7,asuransi konstruksi,
+g,E7,pengamanan lokasi,
+g,E7,uji mutu,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+a,L1,alat berat lama,L1.11.TUJUAN=PABRIK
+a,L1,perancah baja,L1.11.TUJUAN=PABRIK
+a,L1,alat angkat baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional lapangan,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang dan base camp,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

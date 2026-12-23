@@ -1,0 +1,350 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,11
+L1.1.HARI_LIBUR,,2027-02,9
+L1.1.HARI_LIBUR,,2027-03,9
+L1.1.INFLASI,,2027-01,0.003
+L1.1.INFLASI,,2027-02,0.004
+L1.1.INFLASI,,2027-03,0.003
+L1.1.NAIK_UPAH,,2027-01,0.07
+L1.9.TARIF_JAM_HARIAN,,*,120000
+L1.9.HC_DASAR,k=LANGSUNG,*,130
+L1.9.GAJI_POKOK,k=LANGSUNG,*,13500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,2500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,14
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,7000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1000000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,12
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,22000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,3000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,0.5
+L1.9.HC_DASAR,k=JUAL,*,8
+L1.9.GAJI_POKOK,k=JUAL,*,12000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,0.5
+L1.9.HC_DASAR,k=UMUM,*,16
+L1.9.GAJI_POKOK,k=UMUM,*,14000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,0.5
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,25000000
+L1.9.BAYAR_PESANGON,,2027-02,40000000
+L1.9.UKUR_ULANG,,2027-03,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,60000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,15000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,20000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,5000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,35000000
+L1.10.TI_DASAR,d=keuangan,*,25000000
+L1.10.TI_DASAR,d=SDM dan umum,*,10000000
+L1.10.BANK_DASAR,d=keuangan,*,3000000
+L1.18.BIAYA_BERSAMA,,*,20000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.PROMOSI_DASAR,,*,40000000
+L1.8.LISTING,c=perangkat dan lisensi pihak ketiga,*,4000000
+L1.8.KIRIM_UNIT,c=perangkat dan lisensi pihak ketiga,*,75000
+L1.8.KOMISI_PCT,c=perangkat dan lisensi pihak ketiga,*,0.02
+L1.8.KOMISI_PCT,c=jam orang (T&M),*,0.01
+L1.14.CKPN_PCT,c=jam orang (T&M),*,0.01
+L1.14.DSO,c=jam orang (T&M),*,40
+L1.13.PORSI_KENA_PPN,c=jam orang (T&M),*,1
+L1.14.CKPN_PCT,c=perangkat dan lisensi pihak ketiga,*,0.015
+L1.14.DSO,c=perangkat dan lisensi pihak ketiga,*,30
+L1.13.PORSI_KENA_PPN,c=perangkat dan lisensi pihak ketiga,*,1
+L1.14.CKPN_PCT,c=proyek harga tetap dan milestone,*,0.005
+L1.14.DSO,c=proyek harga tetap dan milestone,*,45
+L1.13.PORSI_KENA_PPN,c=proyek harga tetap dan milestone,*,1
+L1.14.CKPN_PCT,c=layanan terkelola berlangganan,*,0.005
+L1.14.DSO,c=layanan terkelola berlangganan,*,30
+L1.13.PORSI_KENA_PPN,c=layanan terkelola berlangganan,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,20000000
+L1.14.UM_PEMASOK,,2027-02,20000000
+L1.14.UM_PEMASOK,,2027-03,15000000
+L1.11.TUJUAN,a=server dan perangkat jaringan,*,PABRIK
+L1.11.UMUR,a=server dan perangkat jaringan,*,60
+L1.11.TGL,a=server dan perangkat jaringan,*,2024-01
+L1.11.HARGA_AWAL,a=server dan perangkat jaringan,*,3600000000
+L1.11.AKUM_AWAL,a=server dan perangkat jaringan,*,2160000000
+L1.11.TUJUAN,a=laptop konsultan,*,PABRIK
+L1.11.UMUR,a=laptop konsultan,*,36
+L1.11.TGL,a=laptop konsultan,*,2025-07
+L1.11.HARGA_AWAL,a=laptop konsultan,*,2400000000
+L1.11.AKUM_AWAL,a=laptop konsultan,*,1200000000
+L1.11.TUJUAN,a=perangkat lab pengujian baru,*,PABRIK
+L1.11.UMUR,a=perangkat lab pengujian baru,*,48
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,80000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,400000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,160000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2024-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,300000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,112500000
+L1.11.CAPEX,a=perangkat lab pengujian baru,2027-01,400000000
+L1.11.CAPEX,a=perangkat lab pengujian baru,2027-02,200000000
+L1.11.BULAN_SIAP,a=perangkat lab pengujian baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,260000000
+L1.12.TUJUAN_SEWA,l=ruang kantor proyek,*,PABRIK
+L1.12.MULAI_SEWA,l=ruang kantor proyek,*,2027-02
+L1.12.MASA_SEWA,l=ruang kantor proyek,*,24
+L1.12.DISKONTO,l=ruang kantor proyek,*,0.11
+L1.12.BAYAR_SEWA,l=ruang kantor proyek,2027-02,45000000
+L1.12.BAYAR_SEWA,l=ruang kantor proyek,2027-03,45000000
+L1.12.PREPAID_BAYAR,,2027-01,120000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,3
+L1.12.PROVISI_BEBAN,,2027-01,5000000
+L1.12.PROVISI_BEBAN,,2027-02,5000000
+L1.12.PROVISI_BEBAN,,2027-03,8000000
+L1.12.PROVISI_PAKAI,,2027-02,6000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.ANGSURAN,f=kredit investasi,*,100000000
+L1.12.PLAFON,f=rekening koran,*,3000000000
+L1.12.KAS_MIN,,*,2000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,*,10000000
+L1.13.PPH25,,*,230000000
+L1.15.PDPT_BUNGA,,*,3000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,40000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,42000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,45000000
+L1.13.BAYAR_PPH29,,2027-03,150000000
+L1.15.LAIN_LAIN,,2027-02,5000000
+L1.13.DIVIDEN,,2027-03,1000000000
+L3.OPS63.PORSI_BERSAMA_E8,,*,0.65
+L3.OPS63.PORSI_BERSAMA_E7,,*,0.35
+L3.OPS63.PORSI_PERAN_E8,r=konsultan senior,*,0.13
+L3.OPS63.JAM_HARI_E8,r=konsultan senior,*,8
+L3.OPS63.HARI_ABSEN_E8,r=konsultan senior,*,1.5
+L3.OPS63.JAM_LEMBUR_E8,r=konsultan senior,*,40
+L3.OPS63.PORSI_PERAN_E8,r=konsultan menengah,*,0.22
+L3.OPS63.JAM_HARI_E8,r=konsultan menengah,*,8
+L3.OPS63.HARI_ABSEN_E8,r=konsultan menengah,*,1
+L3.OPS63.JAM_LEMBUR_E8,r=konsultan menengah,*,80
+L3.OPS63.PORSI_PERAN_E8,r=konsultan junior,*,0.3
+L3.OPS63.JAM_HARI_E8,r=konsultan junior,*,8
+L3.OPS63.HARI_ABSEN_E8,r=konsultan junior,*,1
+L3.OPS63.JAM_LEMBUR_E8,r=konsultan junior,*,120
+L3.OPS63.HC_HARIAN_E8,r=konsultan junior,*,3
+L3.OPS63.UNIT_ALAT_E8,s=lingkungan pengembangan dan uji internal,*,4
+L3.OPS63.JAM_OPERASI_ALAT_E8,s=lingkungan pengembangan dan uji internal,*,22
+L3.OPS63.HENTI_ALAT_E8,s=lingkungan pengembangan dan uji internal,*,0.05
+L3.OPS63.JAM_ALAT_UNIT_E8,p=jam konsultasi dan implementasi|s=lingkungan pengembangan dan uji internal,*,0.15
+L3.OPS63.JAM_ALAT_UNIT_E8,p=perangkat keras pihak ketiga|s=lingkungan pengembangan dan uji internal,*,2
+L3.OPS63.JAM_UNIT_E8,p=jam konsultasi dan implementasi|r=konsultan senior,*,0.2
+L3.OPS63.JAM_UNIT_E8,p=jam konsultasi dan implementasi|r=konsultan menengah,*,0.35
+L3.OPS63.JAM_UNIT_E8,p=jam konsultasi dan implementasi|r=konsultan junior,*,0.45
+L3.OPS63.JAM_UNIT_E8,p=perangkat keras pihak ketiga|r=konsultan menengah,*,1
+L3.OPS63.JAM_UNIT_E8,p=perangkat keras pihak ketiga|r=konsultan junior,*,3
+L3.OPS63.JAM_UNIT_E8,p=lisensi pihak ketiga|r=konsultan junior,*,0.5
+L3.OPS63.ULANG_PCT_E8,p=jam konsultasi dan implementasi,*,0.03
+L3.OPS63.ULANG_PCT_E8,p=perangkat keras pihak ketiga,*,0.02
+L3.OPS63.QC_PCT_E8,p=jam konsultasi dan implementasi,*,0.04
+L3.OPS63.TUNGGU_PCT_E8,p=jam konsultasi dan implementasi,*,0.05
+L3.OPS63.PERMINTAAN_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-01,9800
+L3.OPS63.PERMINTAAN_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-02,7000
+L3.OPS63.PERMINTAAN_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-03,10600
+L3.OPS63.PERMINTAAN_E8,p=perangkat keras pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-01,20
+L3.OPS63.PERMINTAAN_E8,p=perangkat keras pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-02,12
+L3.OPS63.PERMINTAAN_E8,p=perangkat keras pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-03,26
+L3.OPS63.PERMINTAAN_E8,p=lisensi pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-01,300
+L3.OPS63.PERMINTAAN_E8,p=lisensi pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-02,220
+L3.OPS63.PERMINTAAN_E8,p=lisensi pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-03,380
+L3.OPS63.TOLAK_UNIT_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-03,200
+L3.OPS63.VOL_TAK_TAGIH_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-01,150
+L3.OPS63.VOL_TAK_TAGIH_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-02,120
+L3.OPS63.VOL_TAK_TAGIH_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-03,180
+L3.OPS63.TARIF_JAM_E8,,*,420000
+L3.OPS63.DISKON_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),*,0.05
+L3.OPS63.DISKON_E8,p=perangkat keras pihak ketiga|c=perangkat dan lisensi pihak ketiga,*,0.02
+L3.OPS63.SLA_E8,p=jam konsultasi dan implementasi|c=jam orang (T&M),*,0.01
+L3.OPS63.HARI_WIP_E8,c=jam orang (T&M),*,12
+L3.OPS63.HARI_WIP_E8,c=perangkat dan lisensi pihak ketiga,*,3
+L3.OPS63.UM_KLIEN_E8,c=jam orang (T&M),2027-01,600000000
+L3.OPS63.UM_KLIEN_E8,c=jam orang (T&M),2027-03,400000000
+L3.OPS63.DINAS_UNIT_E8,p=jam konsultasi dan implementasi,*,0.01
+L3.OPS63.TARIF_DINAS_E8,p=jam konsultasi dan implementasi,*,1500000
+L3.OPS63.DINAS_UNIT_E8,p=perangkat keras pihak ketiga,*,0.2
+L3.OPS63.TARIF_DINAS_E8,p=perangkat keras pihak ketiga,*,1200000
+L3.OPS63.TAGIH_DINAS_E8,p=jam konsultasi dan implementasi,*,0.7
+L3.OPS63.HARI_UM_DINAS_E8,,*,5
+L3.OPS63.SUBKON_UNIT_E8,p=perangkat keras pihak ketiga,*,1500000
+L3.OPS63.HARGA_JUAL_HW,,*,80000000
+L3.OPS63.HARGA_BELI_HW,,2027-01,68000000
+L3.OPS63.HARGA_BELI_HW,,2027-02,68000000
+L3.OPS63.HARGA_BELI_HW,,2027-03,69500000
+L3.OPS63.PRINSIPAL_HW,,*,0.8
+L3.OPS63.HARGA_JUAL_LIS,,*,4000000
+L3.OPS63.HARGA_BELI_LIS,,*,3400000
+L3.OPS63.PRINSIPAL_LIS,,*,0.25
+L3.OPS63.SELISIH_PAKAI_E8,m=perangkat keras untuk dijual kembali,*,0.01
+L3.OPS63.DIO_BAHAN_E8,m=perangkat keras untuk dijual kembali,*,15
+L3.OPS63.DIO_BAHAN_E8,m=lisensi untuk dijual kembali,*,5
+L3.OPS63.PEML_ALAT_E8,,*,25000000
+L3.OPS63.KENDARAAN_E8,,*,12000000
+L3.OPS63.LISENSI_E8,,*,60000000
+L3.OPS63.UTIL_E8,,*,30000000
+L3.OPS63.ASURANSI_E8,,*,15000000
+L3.OPS63.PELATIHAN_E8,,*,45000000
+L3.OPS63.FASILITAS_E8,,*,20000000
+L3.OPS63.KAP_NORMAL_E8,,*,0.75
+L3.OPS63.PORSI_INTERNAL_E8,c=jam orang (T&M),*,0.1
+L3.OPS63.PORSI_KAPITAL_E8,,*,0.15
+L3.OPS63.MASA_AMORT_E8,,*,36
+L2.E8.BEBAN_JUAL_LAIN,c=perangkat dan lisensi pihak ketiga,*,5000000
+L2.E8.BIAYA_LAIN,p=jam konsultasi dan implementasi,2027-02,20000000
+L2.E8.LUAS_JASA,p=jam konsultasi dan implementasi,*,600
+L2.E8.LUAS_JASA,p=perangkat keras pihak ketiga,*,80
+L2.E8.LUAS_JASA,p=lisensi pihak ketiga,*,20
+L2.E8.POOL_PEML_ALAT_TARIF,,*,5000
+L2.E8.POOL_KENDARAAN_TARIF,,*,1000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-01,3000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-02,3000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-03,3200
+L2.E8.POOL_VAR_PCT,g=upah tidak langsung,*,0.2
+L2.E8.POOL_VAR_PCT,g=pemeliharaan perangkat,*,0.4
+L2.E8.POOL_VAR_PCT,g=kendaraan operasional,*,0.5
+L2.E8.POOL_VAR_PCT,g=utilitas operasi,*,0.5
+L3.OPS63.PEMILIK_PROYEK,,*,proyek harga tetap dan milestone
+L3.OPS63.PEMILIK_LAYANAN,,*,layanan terkelola berlangganan
+L3.OPS63.BULAN_TTD_E7,r=proyek harga tetap per milestone,*,2026-10
+L3.OPS63.BULAN_SERAH_E7,r=proyek harga tetap per milestone,*,2027-09
+L3.OPS63.BULAN_TTD_E7,r=layanan terkelola berlangganan,*,2027-01
+L3.OPS63.BULAN_SERAH_E7,r=layanan terkelola berlangganan,*,2028-08
+L3.OPS63.HARGA_KONTRAK_E7,r=proyek harga tetap per milestone,*,14000000000
+L3.OPS63.OVH_ANGGARAN_E7,r=proyek harga tetap per milestone,*,1000000000
+L3.OPS63.TERMIN_E7,r=proyek harga tetap per milestone,2027-02,0.15
+L3.OPS63.TERMIN_E7,r=proyek harga tetap per milestone,2027-03,0.1
+L3.OPS63.UM_E7,r=proyek harga tetap per milestone,*,0.1
+L3.OPS63.RETENSI_E7,r=proyek harga tetap per milestone,*,0.05
+L3.OPS63.GARANSI_E7,r=proyek harga tetap per milestone,*,0.01
+L3.OPS63.OVERRUN_E7,r=proyek harga tetap per milestone,*,0.03
+L3.OPS63.HARGA_KONTRAK_E7,r=layanan terkelola berlangganan,*,7000000000
+L3.OPS63.OVH_ANGGARAN_E7,r=layanan terkelola berlangganan,*,800000000
+L3.OPS63.TERMIN_E7,r=layanan terkelola berlangganan,*,0.05
+L3.OPS63.UM_E7,r=layanan terkelola berlangganan,*,0.15
+L3.OPS63.BIAYA_PERBAIKAN_E7,r=proyek harga tetap per milestone,2027-03,15000000
+L3.OPS63.VOL_ITEM_E7,r=proyek harga tetap per milestone|i=analisis dan desain,*,1000
+L3.OPS63.UPAH_ANGGARAN_E7,r=proyek harga tetap per milestone|i=analisis dan desain,*,1500000
+L3.OPS63.ALAT_ANGGARAN_E7,r=proyek harga tetap per milestone|i=analisis dan desain,*,100000
+L3.OPS63.VOL_ITEM_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,*,3600
+L3.OPS63.UPAH_ANGGARAN_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,*,2070000
+L3.OPS63.ALAT_ANGGARAN_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,*,100000
+L3.OPS63.VOL_ITEM_E7,r=proyek harga tetap per milestone|i=operasi dan dukungan,*,300
+L3.OPS63.UPAH_ANGGARAN_E7,r=proyek harga tetap per milestone|i=operasi dan dukungan,*,1500000
+L3.OPS63.ALAT_ANGGARAN_E7,r=proyek harga tetap per milestone|i=operasi dan dukungan,*,100000
+L3.OPS63.VOL_ITEM_E7,r=layanan terkelola berlangganan|i=analisis dan desain,*,80
+L3.OPS63.UPAH_ANGGARAN_E7,r=layanan terkelola berlangganan|i=analisis dan desain,*,1500000
+L3.OPS63.ALAT_ANGGARAN_E7,r=layanan terkelola berlangganan|i=analisis dan desain,*,100000
+L3.OPS63.VOL_ITEM_E7,r=layanan terkelola berlangganan|i=operasi dan dukungan,*,1200
+L3.OPS63.UPAH_ANGGARAN_E7,r=layanan terkelola berlangganan|i=operasi dan dukungan,*,1500000
+L3.OPS63.ALAT_ANGGARAN_E7,r=layanan terkelola berlangganan|i=operasi dan dukungan,*,100000
+L3.OPS63.KURVA_E7,r=proyek harga tetap per milestone|i=analisis dan desain,2027-01,0.2
+L3.OPS63.KURVA_E7,r=proyek harga tetap per milestone|i=analisis dan desain,2027-02,0.2
+L3.OPS63.KURVA_E7,r=proyek harga tetap per milestone|i=analisis dan desain,2027-03,0.15
+L3.OPS63.KURVA_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-01,0.11
+L3.OPS63.KURVA_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-02,0.07
+L3.OPS63.KURVA_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-03,0.13
+L3.OPS63.KURVA_E7,r=proyek harga tetap per milestone|i=operasi dan dukungan,2027-03,0.05
+L3.OPS63.KURVA_E7,r=layanan terkelola berlangganan|i=analisis dan desain,2027-01,0.6
+L3.OPS63.KURVA_E7,r=layanan terkelola berlangganan|i=analisis dan desain,2027-02,0.4
+L3.OPS63.KURVA_E7,r=layanan terkelola berlangganan|i=operasi dan dukungan,*,0.05
+L3.OPS63.KOEF_E7,i=pembangunan dan integrasi|m=lisensi dan layanan cloud proyek,*,0.1
+L3.OPS63.KOEF_E7,i=operasi dan dukungan|m=lisensi dan layanan cloud proyek,*,0.5
+L3.OPS63.HARGA_ANGGARAN_E7,m=lisensi dan layanan cloud proyek,*,1500000
+L3.OPS63.HARGA_LOKAL_E7,m=lisensi dan layanan cloud proyek,2027-01,1550000
+L3.OPS63.HARGA_LOKAL_E7,m=lisensi dan layanan cloud proyek,2027-02,1550000
+L3.OPS63.HARGA_LOKAL_E7,m=lisensi dan layanan cloud proyek,2027-03,1580000
+L3.OPS63.SELISIH_PAKAI_E7,m=lisensi dan layanan cloud proyek,*,0.02
+L3.OPS63.DIO_E7,m=lisensi dan layanan cloud proyek,*,10
+L3.OPS63.USANG_E7,m=lisensi dan layanan cloud proyek,*,0.01
+L3.OPS63.PORSI_SUBKON_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-01,0.3
+L3.OPS63.PORSI_SUBKON_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-02,0.35
+L3.OPS63.PORSI_SUBKON_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-03,0.25
+L3.OPS63.UNIT_SD_E7,s=lingkungan pengembangan dan uji proyek,*,6
+L3.OPS63.SHIFT_E7,s=lingkungan pengembangan dan uji proyek,*,1
+L3.OPS63.JAM_SHIFT_E7,s=lingkungan pengembangan dan uji proyek,*,24
+L3.OPS63.HENTI_E7,s=lingkungan pengembangan dan uji proyek,*,0.05
+L3.OPS63.JAM_SD_E7,i=analisis dan desain|s=lingkungan pengembangan dan uji proyek,*,1
+L3.OPS63.JAM_SD_E7,i=pembangunan dan integrasi|s=lingkungan pengembangan dan uji proyek,*,6
+L3.OPS63.JAM_SD_E7,i=operasi dan dukungan|s=lingkungan pengembangan dan uji proyek,*,4
+L3.OPS63.JAM_HARI_E7,,*,8
+L3.OPS63.JAM_ORANG_E7,i=analisis dan desain,*,8
+L3.OPS63.JAM_ORANG_E7,i=pembangunan dan integrasi,*,8
+L3.OPS63.JAM_ORANG_E7,i=operasi dan dukungan,*,8
+L3.OPS63.KANTOR_E7,,*,40000000
+L3.OPS63.UTIL_E7,,*,25000000
+L3.OPS63.PEML_E7,,*,15000000
+L3.OPS63.KESELAMATAN_E7,,*,20000000
+L3.OPS63.ASURANSI_E7,,*,8000000
+L3.OPS63.PENGAMANAN_E7,,*,10000000
+L3.OPS63.UJI_MUTU_E7,,*,12000000
+L3.OPS63.KAP_NORMAL_E7,,*,0.85
+L2.E7.BASIS_UPAH,i=analisis dan desain,*,BULANAN
+L2.E7.BASIS_UPAH,i=pembangunan dan integrasi,*,BULANAN
+L2.E7.BASIS_UPAH,i=operasi dan dukungan,*,BULANAN
+L2.E7.VOL_VO,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-03,60
+L2.E7.HARGA_VO,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,*,4000000
+L2.E7.VO_SAH_PCT,r=proyek harga tetap per milestone,2027-03,0.8
+L2.E7.MOBIL_DEMOB,r=layanan terkelola berlangganan,2027-01,45000000
+L2.E7.OVH_TUNDA,r=proyek harga tetap per milestone,2027-03,30000000
+L2.E7.NILAI_DITAWAR,c=proyek harga tetap dan milestone,2027-02,18000000000
+L2.E7.NILAI_DILEWATI,c=proyek harga tetap dan milestone,2027-01,6000000000
+L2.E7.WIN_RATE,c=proyek harga tetap dan milestone,*,0.3
+L2.E7.TARIF_TELAAH,c=proyek harga tetap dan milestone,*,0.0005
+L2.E7.TARIF_AWAL,c=proyek harga tetap dan milestone,*,0.004
+L2.E7.NILAI_DITAWAR,c=layanan terkelola berlangganan,2027-01,5000000000
+L2.E7.NILAI_DITAWAR,c=layanan terkelola berlangganan,2027-03,8000000000
+L2.E7.NILAI_DILEWATI,c=layanan terkelola berlangganan,2027-02,3000000000
+L2.E7.WIN_RATE,c=layanan terkelola berlangganan,*,0.4
+L2.E7.TARIF_TELAAH,c=layanan terkelola berlangganan,*,0.0003
+L2.E7.TARIF_AWAL,c=layanan terkelola berlangganan,*,0.003
+L2.E7.PORSI_SEWA,s=lingkungan pengembangan dan uji proyek,2027-01,0.15
+L2.E7.PORSI_SEWA,s=lingkungan pengembangan dan uji proyek,2027-02,0.15
+L2.E7.PORSI_SEWA,s=lingkungan pengembangan dan uji proyek,2027-03,0.25
+L2.E7.TARIF_SEWA,s=lingkungan pengembangan dan uji proyek,*,60000
+L2.E7.POOL_UTIL_LAP_TARIF,,*,8000
+L2.E7.POOL_PEML_ALAT_TARIF,,*,3000
+L2.E7.POOL_UJI_MUTU_TARIF,,2027-01,0.002
+L2.E7.POOL_UJI_MUTU_TARIF,,2027-02,0.002
+L2.E7.POOL_UJI_MUTU_TARIF,,2027-03,0.0025
+L2.E7.POOL_VAR_PCT,g=sdm tidak langsung proyek,*,0.2
+L2.E7.POOL_VAR_PCT,g=utilitas dan cloud dasar,*,0.5
+L2.E7.POOL_VAR_PCT,g=pemeliharaan perangkat proyek,*,0.4
+L2.E7.POOL_VAR_PCT,g=uji mutu dan pengujian,*,0.5
+L2.E7.LUAS_LOKASI,r=proyek harga tetap per milestone,*,300
+L2.E7.LUAS_LOKASI,r=layanan terkelola berlangganan,*,120
+L3.OPS63.HARGA_SUBKON_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-01,3258500.000000
+L3.OPS63.HARGA_SUBKON_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-02,3135000.000000
+L3.OPS63.HARGA_SUBKON_E7,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,2027-03,3112200.000000

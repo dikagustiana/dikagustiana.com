@@ -1,0 +1,46 @@
+# CATATAN PENULIS KEBIJAKAN PRD-04 (tertutup; boleh memuat potongan rumus)
+
+Ditulis paling akhir. Registry `paket/` dibangun ulang 20 Des 2026 01:31; registry L1, L2-E2, dan L2-E3 paket ini sama persis dengan PRD-24 (E2), PRD-11 dan OPS-78 (E3, L1). Masukan tidak diubah. Mesin tidak dijalankan.
+
+## Cara memeriksa kalimat sendiri
+- `hitung_tangan.py` menghitung ulang kedua engine, SDM lapis umum, penyusutan pabrik, ekspor ke lapis umum, pendapatan dan beban pokok laporan, piutang, dan utang usaha **menurut kalimat KEBIJAKAN**, lalu membandingkannya dengan keluaran mesin lama `/tmp/p04/hasil.csv` (19 Des 16:03, sesudah pencabutan pengganjal rute AMDK, sebelum registry dibangun ulang 20 Des). Hasil: **1.335 sel dibandingkan, 0 beda**, termasuk L1.15.PENDAPATAN, L1.15.HPP, L1.14.UTANG_BAHAN, L1.14.PIUTANG, L1.9.BIAYA_SDM, dan semua 40 pos rinci.
+- Lapis umum selain itu (pajak, kas, revolver, sewa, prepaid, arus kas) tidak dihitung ulang. Kalimatnya disalin dari OPS-78 dan PRD-24 yang registry L1-nya identik, lalu disesuaikan untuk aliran E3 + E2 (tanda †).
+- Pembangunan ulang 20 Des mengubah `HC_STASIUN` kedua engine (kebutuhan operator kini × (shift + shift tambahan dibuka)). Keluaran lama masih memakai rumus lama (perlakuan panas Maret 4, bukan 6). Pos ini memo dan tidak dibandingkan; `L1.9.CEK_HC` tetap 0 dengan kedua rumus (HC langsung 34 + harian 9 jauh di atas kebutuhan 24–28). Penjaga pembagi baru tidak menyentuh baris yang dibandingkan.
+- `periksa_penulis.py`: semua id di KEBIJAKAN ada di DAFTAR-INPUT/POS-SALDO/POS-RINCI, semua input engine dan L3 disebut di baris Input, tidak ada fungsi rumus, tidak ada rujukan K tanpa definisi, POS-RINCI cocok registry, MUTASI terbaca parser.
+- `bukti_mutasi.py`: tiap mutasi dipetakan ke saklar di `hitung_tangan.py`; 24 dari 24 mengubah angka, dan `lama` muncul tepat sekali di rumusnya.
+
+## Lima keraguan terpenting
+1. **Eliminasi penjualan internal tanpa sisi pembeli.** `L1.15.HPP = L2.IF.HPP - L2.IF.PDPT_INTERNAL` dan `L1.14.UTANG_BAHAN`/`L1.13.PPN_MASUKAN` memakai `(L2.IF.BELI - L2.IF.PDPT_INTERNAL)`. Rumus ini menganggap engine pembeli sudah mencatat pembelian internal sebesar nilai jual. Di paket ini tidak ada bahan E2 yang menerima susu, dan `L2.E2.BELI_RP` tidak memuatnya. Akibatnya laba kotor gabungan lebih tinggi sebesar penjualan internal (82,2 / 57,5 / 91,8 juta), dan utang usaha bahan serta PPN masukan lebih rendah. Kebijakan menuliskan rumus apa adanya (K-142, K-81, K-91) dan menyebut tidak adanya pasangan pembelian. Bila pemilik memperbaiki registry, K-142 harus ditulis ulang.
+2. **Pembagian upah langsung asimetris.** E2 menelusuri upah harian dan shift miliknya sendiri, lalu membagi sisa `BIAYA_SDM[LANGSUNG] * 0,45 - L2.E2.IF_UPAH_VARIABEL` menurut jam orang. E3 membagi seluruh `BIAYA_SDM[LANGSUNG] * 0,55` menurut jam orang. Karena biaya SDM LANGSUNG memuat upah harian dan shift kedua engine, 55% upah harian dan shift E2 dipikul produk susu, dan 45% upah harian dan shift E3 masuk sisa E2. Jumlah tetap utuh (cek biaya bersama 0), tetapi biaya per produk bergantung pada asimetri ini. Ditulis apa adanya di K-33 dan K-133.
+3. **Batch disetel ulang mengurangi semua bahan E2, termasuk kemasan dan karton.** `BASIS_PAKAI` kosong, jadi semua bahan E2 berbasis MASUK, `INPUT_UNIT * (1 - REWORK_PCT)`. Secara bisnis setel ulang menggantikan sirup, bukan kemasan baru. Kemasan per liter masuk juga ikut reject semua stasiun (label L3 memang "termasuk rusak"). Ditulis apa adanya di K-124.
+4. **Dasar energi berbeda antar-engine.** E3 memakai liter masuk tahap (`INPUT_STASIUN`), E2 memakai liter keluar stasiun (`OUTPUT_STASIUN`). Label lapis khusus konsisten dengan ini ("per liter masuk" untuk susu, "per unit keluar" untuk minuman). Kebijakan menegaskan beda ini di K-128 karena mudah tertukar.
+5. **Peta FSLI lapis khusus hanya menghitung E3.** `L3.PRD04.FSLI_1` sampai `FSLI_8` berbentuk `JUMLAH_p(E3 ...) + JUMLAH_p(E2 ...)`. Mesin mengikat huruf `p`/`m` ke satu lingkup per baris (E3), jadi suku E2 bernilai 0. Contoh Januari: FSLI_2 = 179,6 juta = saldo bahan E3 saja (bahan E2 529,4 juta tidak ikut); FSLI_8 = afkir E3 saja. Baris ini memo dan tidak masuk POS. Kebijakan hanya menyebutnya penjumlah ulang (O.3) tanpa menjanjikan angka gabungan.
+
+## Kemungkinan celah registry lain
+- `L3.PRD04.CEK_PADATAN` −677 / −577 / −799 kg: padatan produk, krim, dan susut rekaan tidak menutup neraca padatan. Ini memo.
+- Penghapusan (kedaluwarsa) dihitung dari stok barang jadi **awal**, bukan dari arus. Pada produk berumur simpan pendek (pasteurisasi 14 hari) persen 1,2% atas stok awal kecil. Ini wajar sebagai rumus, tetapi patut dicatat.
+- Pembagi tanpa penjaga yang tersisa: `L2.E3/E2.FAKTOR_SERAP` (÷ KAP_NORMAL), `L2.E3/E2.UPAH_PRODUK` (÷ jumlah jam orang), `VARIANS_P` (÷ jumlah biaya produksi), dan `HPP_VAR` (memo, ÷ VOL_PROD). Tidak ada yang nol di masukan ini.
+- `L2.E2.SHIFT_PRODUK` dijaga oleh `JAM_MESIN[s]`. Bila suatu stasiun membuka shift tetapi jam mesinnya nol (tidak mungkin, karena shift hanya dibuka bila jam mesin melebihi jam tersedia), biaya shift akan hilang dari produk tetapi tetap ada di SDM.
+
+## Mutasi yang hanya tertangkap kunci rinci
+- `air minum dalam kemasan dihitung masuk pencampuran sirup` (L2.E2.INPUT_STASIUN): AMDK tidak punya jam, energi, reject, atau borongan di pencampuran sirup, jadi hanya pos rinci `L2.E2.INPUT_STASIUN` (dan cek kapasitas memo) yang berubah.
+- Semua 23 mutasi lain mengubah pos laporan atau akun TB: beban pokok, persediaan, piutang, utang usaha, pendapatan, atau beban SDM. Tiga mutasi lapis umum (eliminasi beban pokok, dasar piutang tanpa porsi internal, pembelian bersih tanpa internal) tidak mengubah pos rinci; tertangkap lewat laporan saja.
+
+## Cabang tak teruji (rumus hidup yang tidak disentuh masukan ini)
+- **E3:** penanda tidak melalui tahap (kedua produk lewat semua tahap), proses ulang, harga USD, tarif borongan per produk, pool tanpa basis ke kapasitas menganggur, batas `MIN(SHIFT_CADANGAN, ...)` (shift dibutuhkan 1 = cadangan, batas tidak mengikat), jaga jam per shift nol, `MAKS(0, ...)` penjualan krim dan volume produksi (tidak pernah mengikat), varians bulan aktual, serta blok kontrak, royalti, cukai/pita/pajak rokok, PPN harga eceran, cadangan NRV, kemasan beredar, aset dan provisi engine, beban penjualan khusus.
+- **E2:** basis pakai BAGUS dan PROSES, stasiun titik pakai, tarif borongan per produk, produk KW, porsi penjualan internal E2, **beban kapasitas menganggur E2** (faktor serap E2 = 1 di ketiga bulan; cabang serap < 1 hanya teruji di E3), kapitalisasi dan amortisasi pengembangan, garansi, royalti, PPnBM, liabilitas rabat/retur dan hak pengembalian, cukai, cadangan NRV dan usang, harga USD, beban penjualan khusus, jaga harga landed bila susut 100%.
+- **Lapis khusus:** semua cek berbasis isian aktual (liter filler, faktur, stok fisik); cek umur simpan selalu 0.
+- **Lapis umum:** valas, derivatif, kas dibatasi, provisi umum, talangan, uang muka pelanggan/pemasok, PPh final, rugi fiskal, pajak tangguhan (saldo kosong), setoran modal, pencairan pinjaman, penarikan revolver (hanya pelunasan Januari 300 juta), PPN dan PPh lebih bayar (saldo selalu positif), pengukuran kembali imbalan kerja, sisa masa prepaid saldo awal, alokasi biaya bersama antarentitas (tanpa anggota entitas), BPJS dengan batas JHT/JKK/JKM.
+
+## Hal yang belum dikerjakan
+- Lapis umum di luar daftar di atas tidak dihitung ulang dengan tangan oleh penulis; ia bersandar pada kalimat paket lain yang registry L1-nya identik.
+- Mutasi belum diuji dengan `uji_mutasi_kunci.py` karena kunci belum ada (tugas mandor sesudah penyusun kunci selesai).
+
+## Revisi 11 (tahap b, akun TB)
+
+Jenis paket `tb`. Registry: baris baru `L2.E3.BIAYA_KONVERSI[p]` dan `L2.E2.BIAYA_KONVERSI[p]` = `UPAH_PRODUK + ENERGI + OVH_PRODUK` (akun `BIAYA_DISERAP`), dibaca `BIAYA_PROD`; `L2.E2.KAPITAL_SDM_TL` dan `KAPITAL_STAF` (nol); blok `HAK_BAHAN` E3 (kosong).
+- **Kebijakan.** K-34 dan K-134 (istilah biaya konversi), K-17 (blok hak bahan), O.2 (isi `BIAYA_DISERAP`, tiga akun nol, hubungan kontrol TB). Kalimat lama bahwa TB tidak seimbang menurut fungsi dicabut.
+- **Mutasi.** Semua baris lama masih terpasang tepat satu kali. Ditambah dua, satu per engine: energi E3 dan overhead E2 tidak ikut biaya konversi. Keduanya juga mengubah beban pokok dan persediaan, karena `BIAYA_PROD` membaca baris yang sama. `hitung_tangan.py` mendapat dua saklar dan `bukti_mutasi.py` dua baris peta; hitungan dasarnya tidak berubah. Mutasi belum dijalankan dengan mesin (tugas mandor).
+- **Pemeriksaan.** `periksa_rev11.py` LULUS: semua sel lama `hasil.csv` dan `tb_akhir.csv` sama (batas 1e-6); `BIAYA_DISERAP` cocok di tiga bulan lewat dua jalan (komponen; biaya menurut sifat dikurangi kapasitas menganggur), dan juga dari hitung tangan penuh atas masukan; akun neraca nol; akun laba rugi + laba kumulatif = `IDLE`.
+- **Rakitan.** `bangun_kebijakan.py` hanya membaca `tertutup/` paket ini. Sebelum disunting hasilnya sama byte demi byte dengan KEBIJAKAN lama (disimpan di `KEBIJAKAN-sebelum-revisi11.md`).
+- **Keraguan baru.** Hubungan kontrol belum teruji untuk bulan AKTUAL dengan varians. `IDLE` masih mencatat ulang biaya; menunggu keputusan pemilik.

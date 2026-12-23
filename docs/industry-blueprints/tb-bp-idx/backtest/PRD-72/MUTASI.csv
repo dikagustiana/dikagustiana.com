@@ -1,0 +1,29 @@
+nama,id,lama,baru
+uang muka cicilan memakai stok PPJB akhir bulan,L2.E11.PEN_UM,"AWAL(L2.E11.STOK_PPJB[r,y]) * L2.E11.ANGSURAN[r,y]","L2.E11.STOK_PPJB[r,y] * L2.E11.ANGSURAN[r,y]"
+akresi tanpa porsi uang muka jangka panjang,L2.E11.AKRESI, * L2.E11.PORSI_UM_PANJANG[r],
+pendapatan sepanjang waktu atas unit diserahkan bukan terjual,L2.E11.KUM_PDPT_WAKTU,"L2.E11.KUM_JUAL[r,y] * L2.E11.HARGA_BP[r,y]","L2.E11.KUM_SERAH[r,y] * L2.E11.HARGA_BP[r,y]"
+persentase penyelesaian tanpa nilai kontrak prasarana,L2.E11.PCT_SELESAI,"MIN(L1.0.SATU, L2.E11.KUM_TAGIH_K[r] / (L2.E11.NILAI_KONTRAK_B[r] + L2.E11.NILAI_KONTRAK_P[r]))","MIN(L1.0.SATU, L2.E11.KUM_TAGIH_K[r] / L2.E11.NILAI_KONTRAK_B[r])"
+beban pokok sepanjang waktu tanpa persentase penyelesaian,L2.E11.KUM_HPP_WAKTU,L2.E11.SEPANJANG[r] * L2.E11.PCT_SELESAI[r] * ,L2.E11.SEPANJANG[r] * 
+biaya proyek dialokasi menurut jumlah unit bukan nilai jual,L2.E11.BIAYA_ALOKASI,"L2.E11.NILAI_JUAL_REL[r,y] / JUMLAH_y(L2.E11.NILAI_JUAL_REL[r,y])","L2.E11.UNIT_RENCANA[r,y] / JUMLAH_y(L2.E11.UNIT_RENCANA[r,y])"
+estimasi biaya tanpa sisa biaya sampai selesai,L2.E11.EST_BIAYA, + L2.E11.SISA_BIAYA[r],
+biaya proyek terkumpul tanpa bunga dikapitalisasi,L2.E11.BIAYA_TERJADI, + L2.E11.BUNGA_KAP_R[r],
+dasar bunga tanpa pengurang porsi terjual sepanjang waktu,L2.E11.DASAR_BUNGA, * (L1.0.SATU - L2.E11.SEPANJANG[r] * L2.E11.PCT_TERJUAL[r]),
+komisi diamortisasi hanya saat serah,L2.E11.AMORT_KOMISI,"(L2.E11.R_SERAH[r,y] + L2.E11.R_BATAL[r,y])","L2.E11.R_SERAH[r,y]"
+penurunan nilai atas semua unit selesai belum serah,L2.E11.CAD_TARGET,"L2.E11.UNIT_JADI_BLM[r,y]","L2.E11.STOK_SELESAI[r,y]"
+garansi atas unit dipesan bukan diserahkan,L2.E11.BEBAN_GARANSI,"L2.E11.SERAH_UNIT[r,y] * L2.E11.GARANSI_UNIT[y]","L2.E11.PESAN_EF[r,y] * L2.E11.GARANSI_UNIT[y]"
+kas diterima tanpa pelepasan dana KPR ditahan,L2.E11.KAS_DITERIMA," + L2.E11.PELEPASAN_TAHAN[r,y]",
+PPh final atas pembatalan tidak dibebankan,L2.E11.IF_PPH_FINAL_BEBAN," + JUMLAH_r(JUMLAH_y(L2.E11.PPH_FINAL_BATAL[r,y]))",
+koreksi fiskal final tanpa beban pokok,L2.E11.KOREKSI_R," - L2.E11.HPP_PROPERTI[r,y]",
+faktor serap proyek tidak dibatasi satu,L2.E11.FAKTOR_SERAP,"MIN(L1.0.SATU, JUMLAH_r(L2.E11.LUAS_LOKASI[r]) / L2.E11.KAP_NORMAL_M2)",JUMLAH_r(L2.E11.LUAS_LOKASI[r]) / L2.E11.KAP_NORMAL_M2
+iuran pengelolaan hanya atas serah bulan itu,L2.E11.PDPT_IURAN,"(AWAL(L2.E11.KUM_SERAH[r,y]) + L2.E11.SERAH_UNIT[r,y])","L2.E11.SERAH_UNIT[r,y]"
+tanah pindah ke real estat tanpa biaya prasarana,L2.E11.KE_RE_RP,L2.E11.KE_KEMBANG_RP[r] + L2.E11.TAGIHAN_P[r]) /,L2.E11.KE_KEMBANG_RP[r]) /
+utang kontraktor tanpa PPN,L2.E11.UTANG_KONTRAKTOR,(L1.0.SATU + L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN),L1.0.SATU
+pengembalian pembeli tanpa porsi hangus,L2.E11.REFUND,(L1.0.SATU - L2.E11.HANGUS_PCT[y]),L1.0.SATU
+selisih sewa garis lurus tidak mengurangi dasar tagihan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.SELISIH_SEWA[c],
+amortisasi insentif penyewa tidak mengurangi pendapatan,L2.E5.PDPT_NETO_KANAL, - L2.E5.INSENTIF_AMORT[c],
+perolehan properti investasi tanpa PPN masukan,L2.E5.IF_DASAR_PPN_MASUKAN,L2.E5.CAPEX_PROPERTI + ,
+permintaan sewa memakai hari jual bukan hari kalender,L3.PRD72.PERMINTAAN_SEWA,L1.1.HARI_KAL,L2.E5.HARI_JUAL[t]
+porsi biaya bersama sewa sama dengan porsi penjualan unit,L3.PRD72.PORSI_E5,L1.0.SATU - L3.PRD72.PORSI_E11,L3.PRD72.PORSI_E11
+pendapatan internal tidak dieliminasi dari beban pokok,L1.15.HPP, - L2.IF.PDPT_INTERNAL,
+pengurang overhead dikapitalisasi tanpa proyek sepanjang waktu,L2.E11.OVH_KAP_PENGURANG,JUMLAH_r(L2.E11.OVH_KAPITAL[r]),JUMLAH_r(L2.E11.OVH_KAPITAL[r] * (L1.0.SATU - L2.E11.SEPANJANG[r]))
+pengurang bunga dikapitalisasi tanpa proyek sepanjang waktu,L2.E11.BUNGA_KAP_PENGURANG,L2.E11.BUNGA_KAP_TOTAL,JUMLAH_r(L2.E11.BUNGA_KAP_R[r] * (L1.0.SATU - L2.E11.SEPANJANG[r]))

@@ -1,0 +1,26 @@
+nama,id,lama,baru
+ekor-hari lupa porsi bulan atas mutasi bersih,L2.E4.EKOR_HARI, * L2.E4.PORSI_BULAN[h]) * L1.1.HARI_KAL,) * L1.1.HARI_KAL
+ekor dipanen dari ekor tersedia bukan ekor hidup sebelum panen,L2.E4.PANEN,L2.E4.SISA_HIDUP[h],L2.E4.TERSEDIA[h]
+umur bulan masuk lupa porsi bulan,L2.E4.UMUR,L2.E4.UMUR_MASUK[h] + L1.1.HARI_KAL * L2.E4.PORSI_BULAN[h],L2.E4.UMUR_MASUK[h] + L1.1.HARI_KAL
+bobot bulan masuk lupa porsi bulan,L2.E4.BOBOT,L2.E4.ADG[h] * L1.1.HARI_KAL * L2.E4.PORSI_BULAN[h],L2.E4.ADG[h] * L1.1.HARI_KAL
+dosis vaksin dari ekor masuk hidup bukan ekor masuk bruto,L2.E4.PAKAI_STD,"L2.E4.MASUK[h] * L2.E4.DOSIS_MASUK[h,m]","L2.E4.MASUK_BERSIH[h] * L2.E4.DOSIS_MASUK[h,m]"
+pemakaian rencana lupa selisih pemakaian,L2.E4.PAKAI, * (L1.0.SATU + L2.E4.SELISIH_PAKAI[m]),
+stok target bahan memakai pemakaian bulan itu bukan bulan berikut,L2.E4.STOK_TARGET,BERIKUT(L2.E4.PAKAI_M[m]),L2.E4.PAKAI_M[m]
+jam orang tersedia memakai hari kalender bukan hari kerja,L2.E4.JAM_ORANG_TERSEDIA,L1.1.HARI_KERJA,L1.1.HARI_KAL
+upah harian dan borongan lupa indeks upah,L2.E4.UPAH_VARIABEL, * L1.1.IDX_UPAH * , * 
+tarif listrik kandang lupa indeks inflasi,L2.E4.POOL_LISTRIK_GERAK,JUMLAH_h(L2.E4.EKOR_HARI[h]) * L1.1.IDX_INFL,JUMLAH_h(L2.E4.EKOR_HARI[h])
+bagian bertarif listrik dibagi ke flok menurut jam orang,L2.E4.OVH_GERAK,L2.E4.POOL_LISTRIK_GERAK * L2.E4.EKOR_HARI[h] / JUMLAH_h(L2.E4.EKOR_HARI[h]),L2.E4.POOL_LISTRIK_GERAK * L2.E4.JAM_ORANG_H[h] / JUMLAH_h(L2.E4.JAM_ORANG_H[h])
+bagian mengikuti kegiatan ikut nilai pool,L2.E4.POOL_NILAI,L2.E4.POOL_LISTRIK_POKOK,L2.E4.POOL_LISTRIK
+faktor serap lupa utilisasi kandang normal,L2.E4.FAKTOR_SERAP,L2.E4.UTIL_RATA / L2.E4.KAP_NORMAL,L2.E4.UTIL_RATA
+upah langsung dibagi ke flok menurut ekor-hari bukan jam orang,L2.E4.UPAH_H,L2.E4.JAM_ORANG_H[h] / JUMLAH_h(L2.E4.JAM_ORANG_H[h]),L2.E4.EKOR_HARI[h] / JUMLAH_h(L2.E4.EKOR_HARI[h])
+biaya per ekor dibagi ekor tersedia bukan populasi awal tambah ekor masuk bruto,L2.E4.BIAYA_EKOR,(AWAL(L2.E4.POP[h]) + L2.E4.MASUK[h]),L2.E4.TERSEDIA[h]
+beban kematian lupa ekor culling,L2.E4.KEMATIAN_RP,(L2.E4.MATI[h] + L2.E4.CULL[h]),L2.E4.MATI[h]
+sisa hari produksi lupa menambah hari bulan itu,L2.E4.SISA_HARI_PRODUKSI,L2.E4.UMUR_AFKIR[h] - L2.E4.UMUR[h] + L1.1.HARI_KAL,L2.E4.UMUR_AFKIR[h] - L2.E4.UMUR[h]
+porsi amortisasi lupa porsi fase produksi,L2.E4.AMORT_PCT,L2.E4.PORSI_PRODUKTIF[h] * L1.1.HARI_KAL / L2.E4.SISA_HARI_PRODUKSI[h],L1.1.HARI_KAL / L2.E4.SISA_HARI_PRODUKSI[h]
+nilai wajar lupa biaya untuk menjual,L2.E4.NW_UKUR, * (L1.0.SATU - L2.E4.BIAYA_JUAL_NW[h]),
+penyesuaian dilepas saat panen lupa dikurangi biaya akumulasi ayam dipanen,L2.E4.ADJ_LEPAS, - L2.E4.PANEN_RP[h]),)
+stok target produk memakai produk jadi bulan berikut,L2.E4.STOK_TARGET_P,L2.E4.PROD_KG_P[p] * L2.E4.DIO_STOK[p],BERIKUT(L2.E4.PROD_KG_P[p]) * L2.E4.DIO_STOK[p]
+retur dihitung dari pendapatan kotor bukan setelah potongan,L2.E4.RETUR,"(L2.E4.PDPT_KOTOR[p,c] - L2.E4.DISKON[p,c])","L2.E4.PDPT_KOTOR[p,c]"
+penjualan ekor culling memakai ekor dipanen,L2.E4.PDPT_AFKIR,L2.E4.CULL[h] * L2.E4.BOBOT[h],L2.E4.PANEN[h] * L2.E4.BOBOT[h]
+OVK per ekor-hari ikut dibagi gram per kg,L3.PRD06.KONS_BAHAN,"L3.PRD06.OVK_EKOR_HARI[h,m]","L3.PRD06.OVK_EKOR_HARI[h,m] / L1.0.GRAM_PER_KG"
+overhead tidak ikut biaya konversi diserap flok,L2.E4.BIAYA_KONVERSI, + L2.E4.OVH_H[h],

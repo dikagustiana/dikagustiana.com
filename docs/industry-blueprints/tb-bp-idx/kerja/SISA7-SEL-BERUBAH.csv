@@ -1,0 +1,160 @@
+paket,id,indeks,periode,nilai_lama,nilai_baru,sebab
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=menu makanan utama,2027-01,15118.22286057483237883405202,15868.22286057483237883405202,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=menu minuman,2027-01,630.805358023578168020173172,3870.805358023578168020173172,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=camilan dan dessert,2027-01,2790.998630605624056955488094,4200.998630605624056955488094,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=menu makanan utama,2027-01,0.3369330983999078073584466147,0.3536480143083721029195163693,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=menu minuman,2027-01,0.03146106776538900799804374569,0.1930542728060638752116706941,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=camilan dan dessert,2027-01,0.1118636725693636896575345929,0.1683766986214678980743682603,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_TEORETIS,,2027-01,292701646.7538390549156254576,370678246.7538390549156254576,D turunan food cost teoretis
+OPS-33,L3.OPS33.SELISIH_FOOD_COST,,2027-01,30004810.6497234127044279565,-47971789.3502765872955720435,D turunan food cost teoretis
+OPS-33,L3.OPS33.CEK_FOOD_COST,,2027-01,292701646.7538390549156254576,370678246.7538390549156254576,D turunan food cost teoretis
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=menu makanan utama,2027-02,15284.93027383829409079328076,16034.93027383829409079328076,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=menu minuman,2027-02,637.2682178430797366352346358,3877.268217843079736635234636,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=camilan dan dessert,2027-02,2900.749236310127103058000418,4310.749236310127103058000418,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=menu makanan utama,2027-02,0.3406444078886628806045191824,0.3573591263295956932755895813,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=menu minuman,2027-02,0.03177962256466064259202631715,0.1933536258281573279754053858,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=camilan dan dessert,2027-02,0.1162581723313098283259775451,0.1727690974865173115660477182,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_TEORETIS,,2027-02,262398611.1958438931974079836,331358036.1958438931974079836,D turunan food cost teoretis
+OPS-33,L3.OPS33.SELISIH_FOOD_COST,,2027-02,26459557.1664532465855654477,-42499867.8335467534144345523,D turunan food cost teoretis
+OPS-33,L3.OPS33.CEK_FOOD_COST,,2027-02,262398611.1958438931974079836,331358036.1958438931974079836,D turunan food cost teoretis
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=menu makanan utama,2027-03,15503.73640989509725539298674,16253.73640989509725539298674,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=menu minuman,2027-03,639.0155358510701393334114316,3999.015535851070139333411432,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.BIAYA_RESEP_PORSI,p=camilan dan dessert,2027-03,2828.202015030685535076421502,4268.202015030685535076421502,D biaya resep memuat bahan beli langsung
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=menu makanan utama,2027-03,0.3455284005009007395613063825,0.3622434873370183959989672113,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=menu minuman,2027-03,0.03187082664345977647019971729,0.1994504417140117664031782854,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_PCT_TEORETIS,p=camilan dan dessert,2027-03,0.1133557582178752560793298322,0.1710716819624417575467658472,D turunan biaya resep
+OPS-33,L3.OPS33.FOOD_COST_TEORETIS,,2027-03,329468654.8470690122041106058,417717404.8470690122041106058,D turunan food cost teoretis
+OPS-33,L3.OPS33.SELISIH_FOOD_COST,,2027-03,21521050.2489243261548999492,-66727699.7510756738451000508,D turunan food cost teoretis
+OPS-33,L3.OPS33.CEK_FOOD_COST,,2027-03,329468654.8470690122041106058,417717404.8470690122041106058,D turunan food cost teoretis
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk engkel,2027-01,GALAT,-0.12,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk tronton,2027-01,GALAT,-0.3,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=trailer kontainer,2027-01,GALAT,-0.38,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk tangki,2027-01,GALAT,-0.28,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk engkel,2027-02,GALAT,-0.12,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk tronton,2027-02,GALAT,-0.3,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=trailer kontainer,2027-02,GALAT,-0.38,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk tangki,2027-02,GALAT,-0.28,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk engkel,2027-03,GALAT,-0.12,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk tronton,2027-03,GALAT,-0.3,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=trailer kontainer,2027-03,GALAT,-0.38,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+OPS-37,L3.OPS37.CEK_BBM_KM,v=truk tangki,2027-03,GALAT,-0.28,"C penjaga baku di CEK: pembagi km nol, cek = minus standar solar"
+PRD-02,L2.E3.IF_HC_BUTUH,,2027-03,28,30,A jumlah kebutuhan operator engine
+PRD-02,L2.E3.HC_STASIUN,s=pemasakan,2027-03,4,6,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-02,L2.IF.HC_BUTUH,,2027-03,28,30,A kebutuhan operator lapis umum
+PRD-04,L2.E2.IF_HC_BUTUH,,2027-02,10,14,A jumlah kebutuhan operator engine
+PRD-04,L2.E2.HC_STASIUN,s=pengisian minuman,2027-02,4,8,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-04,L2.IF.HC_BUTUH,,2027-02,24,28,A kebutuhan operator lapis umum
+PRD-04,L2.E2.IF_HC_BUTUH,,2027-03,10,14,A jumlah kebutuhan operator engine
+PRD-04,L2.E2.HC_STASIUN,s=pengisian minuman,2027-03,4,8,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-04,L2.E3.IF_HC_BUTUH,,2027-03,14,16,A jumlah kebutuhan operator engine
+PRD-04,L2.E3.HC_STASIUN,s=perlakuan panas,2027-03,4,6,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-04,L2.IF.HC_BUTUH,,2027-03,24,30,A kebutuhan operator lapis umum
+PRD-08,L1.9.CEK_HC,,2027-02,0,-3,A cek operator dengan kebutuhan baru
+PRD-08,L2.E3.IF_HC_BUTUH,,2027-02,144,148,A jumlah kebutuhan operator engine
+PRD-08,L2.E3.HC_STASIUN,s=pembekuan,2027-02,8,12,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-08,L2.IF.HC_BUTUH,,2027-02,160,164,A kebutuhan operator lapis umum
+PRD-11,L1.9.CEK_HC,,2027-03,0,-2,A cek operator dengan kebutuhan baru
+PRD-11,L2.E3.IF_HC_BUTUH,,2027-03,32,34,A jumlah kebutuhan operator engine
+PRD-11,L2.E3.HC_STASIUN,s=pembersihan dan pengeringan,2027-03,4,6,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-11,L2.IF.HC_BUTUH,,2027-03,32,34,A kebutuhan operator lapis umum
+PRD-12,L1.9.CEK_HC,,2027-03,0,-4,A cek operator dengan kebutuhan baru
+PRD-12,L2.E3.IF_HC_BUTUH,,2027-03,32,38,A jumlah kebutuhan operator engine
+PRD-12,L2.E3.HC_STASIUN,s=ekstraksi atau pengepresan,2027-03,12,18,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-12,L2.IF.HC_BUTUH,,2027-03,32,38,A kebutuhan operator lapis umum
+PRD-14,L1.9.CEK_HC,,2027-03,0,-1,A cek operator dengan kebutuhan baru
+PRD-14,L2.E3.IF_HC_BUTUH,,2027-03,70,76,A jumlah kebutuhan operator engine
+PRD-14,L2.E3.HC_STASIUN,s=pengantongan atau curah,2027-03,12,18,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-14,L2.IF.HC_BUTUH,,2027-03,70,76,A kebutuhan operator lapis umum
+PRD-15,L1.9.CEK_HC,,2027-02,0,-1,A cek operator dengan kebutuhan baru
+PRD-15,L2.E2.IF_HC_BUTUH,,2027-02,43,48,A jumlah kebutuhan operator engine
+PRD-15,L2.E2.HC_STASIUN,s=sortir sanitasi,2027-02,5,10,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-15,L2.E3.IF_HC_BUTUH,,2027-02,33,35,A jumlah kebutuhan operator engine
+PRD-15,L2.E3.HC_STASIUN,s=press,2027-02,4,6,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-15,L2.IF.HC_BUTUH,,2027-02,76,83,A kebutuhan operator lapis umum
+PRD-15,L2.E2.IF_HC_BUTUH,,2027-03,43,48,A jumlah kebutuhan operator engine
+PRD-15,L2.E2.HC_STASIUN,s=sortir sanitasi,2027-03,5,10,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-15,L2.IF.HC_BUTUH,,2027-03,76,81,A kebutuhan operator lapis umum
+PRD-16,L1.9.CEK_HC,,2027-02,0,-3,A cek operator dengan kebutuhan baru
+PRD-16,L2.E3.IF_HC_BUTUH,,2027-02,34,39,A jumlah kebutuhan operator engine
+PRD-16,L2.E3.HC_STASIUN,s=rolling mill,2027-02,10,15,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-16,L2.IF.HC_BUTUH,,2027-02,34,39,A kebutuhan operator lapis umum
+PRD-16,L1.9.CEK_HC,,2027-03,0,-3,A cek operator dengan kebutuhan baru
+PRD-16,L2.E3.IF_HC_BUTUH,,2027-03,34,39,A jumlah kebutuhan operator engine
+PRD-16,L2.E3.HC_STASIUN,s=rolling mill,2027-03,10,15,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-16,L2.IF.HC_BUTUH,,2027-03,34,39,A kebutuhan operator lapis umum
+PRD-17,L1.9.CEK_HC,,2027-02,0,-6,A cek operator dengan kebutuhan baru
+PRD-17,L2.E2.IF_HC_BUTUH,,2027-02,44,50,A jumlah kebutuhan operator engine
+PRD-17,L2.E2.HC_STASIUN,s=molding,2027-02,12,18,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-17,L2.IF.HC_BUTUH,,2027-02,44,50,A kebutuhan operator lapis umum
+PRD-17,L1.9.CEK_HC,,2027-03,0,-6,A cek operator dengan kebutuhan baru
+PRD-17,L2.E2.IF_HC_BUTUH,,2027-03,44,50,A jumlah kebutuhan operator engine
+PRD-17,L2.E2.HC_STASIUN,s=molding,2027-03,12,18,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-17,L2.IF.HC_BUTUH,,2027-03,44,50,A kebutuhan operator lapis umum
+PRD-18,L2.E2.IF_HC_BUTUH,,2027-02,24,26,A jumlah kebutuhan operator engine
+PRD-18,L2.E2.HC_STASIUN,s=dispersi dan penggilingan,2027-02,4,6,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-18,L2.IF.HC_BUTUH,,2027-02,24,26,A kebutuhan operator lapis umum
+PRD-18,L2.E2.IF_HC_BUTUH,,2027-03,24,26,A jumlah kebutuhan operator engine
+PRD-18,L2.E2.HC_STASIUN,s=dispersi dan penggilingan,2027-03,4,6,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-18,L2.IF.HC_BUTUH,,2027-03,24,26,A kebutuhan operator lapis umum
+PRD-19,L3.PRD19.CEK_PCS,p=kertas kemasan,2027-01,GALAT,641.722580645161290322580645,"C penjaga baku di CEK: pcs per unit kosong, cek = volume produksi"
+PRD-19,L3.PRD19.CEK_PCS,p=kertas kemasan,2027-02,GALAT,1040.418064516129032258064516,"C penjaga baku di CEK: pcs per unit kosong, cek = volume produksi"
+PRD-19,L1.9.CEK_HC,,2027-03,0,-9,A cek operator dengan kebutuhan baru
+PRD-19,L2.E3.IF_HC_BUTUH,,2027-03,58,68,A jumlah kebutuhan operator engine
+PRD-19,L2.E3.HC_STASIUN,s=converting karton gelombang,2027-03,20,30,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-19,L2.IF.HC_BUTUH,,2027-03,58,68,A kebutuhan operator lapis umum
+PRD-19,L3.PRD19.CEK_PCS,p=kertas kemasan,2027-03,GALAT,1124.083225806451612903225806,"C penjaga baku di CEK: pcs per unit kosong, cek = volume produksi"
+PRD-20,L1.9.CEK_HC,,2027-02,0,-9,A cek operator dengan kebutuhan baru
+PRD-20,L2.E2.IF_HC_BUTUH,,2027-02,110,134,A jumlah kebutuhan operator engine
+PRD-20,L2.E2.HC_STASIUN,s=komponen,2027-02,48,72,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-20,L2.IF.HC_BUTUH,,2027-02,139,163,A kebutuhan operator lapis umum
+PRD-20,L1.9.CEK_HC,,2027-03,0,-9,A cek operator dengan kebutuhan baru
+PRD-20,L2.E2.IF_HC_BUTUH,,2027-03,110,134,A jumlah kebutuhan operator engine
+PRD-20,L2.E2.HC_STASIUN,s=komponen,2027-03,48,72,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-20,L2.IF.HC_BUTUH,,2027-03,139,163,A kebutuhan operator lapis umum
+PRD-21,L1.9.CEK_HC,,2027-03,0,-113,A cek operator dengan kebutuhan baru
+PRD-21,L2.E2.IF_HC_BUTUH,,2027-03,203,323,A jumlah kebutuhan operator engine
+PRD-21,L2.E2.HC_STASIUN,s=jahit,2027-03,120,240,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-21,L2.IF.HC_BUTUH,,2027-03,203,323,A kebutuhan operator lapis umum
+PRD-22,L2.E2.IF_HC_BUTUH,,2027-03,96,109,A jumlah kebutuhan operator engine
+PRD-22,L2.E2.HC_STASIUN,s=curing,2027-03,26,39,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-22,L2.IF.HC_BUTUH,,2027-03,96,109,A kebutuhan operator lapis umum
+PRD-23,L2.E2.IF_HC_BUTUH,,2027-03,79,88,A jumlah kebutuhan operator engine
+PRD-23,L2.E2.HC_STASIUN,s=stranding dan ekstrusi,2027-03,27,36,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-23,L2.IF.HC_BUTUH,,2027-03,79,88,A kebutuhan operator lapis umum
+PRD-24,L1.9.CEK_HC,,2027-02,0,-11,A cek operator dengan kebutuhan baru
+PRD-24,L2.E2.IF_HC_BUTUH,,2027-02,83,95,A jumlah kebutuhan operator engine
+PRD-24,L2.E2.HC_STASIUN,s=lini celup,2027-02,24,36,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-24,L2.IF.HC_BUTUH,,2027-02,83,95,A kebutuhan operator lapis umum
+PRD-25,L1.9.CEK_HC,,2027-02,0,-1,A cek operator dengan kebutuhan baru
+PRD-25,L2.E2.IF_HC_BUTUH,,2027-02,55,61,A jumlah kebutuhan operator engine
+PRD-25,L2.E2.HC_STASIUN,s=filling dan capping,2027-02,12,18,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-25,L2.IF.HC_BUTUH,,2027-02,55,61,A kebutuhan operator lapis umum
+PRD-26,L1.9.CEK_HC,,2027-03,0,-3,A cek operator dengan kebutuhan baru
+PRD-26,L2.E2.IF_HC_BUTUH,,2027-03,40,43,A jumlah kebutuhan operator engine
+PRD-26,L2.E2.HC_STASIUN,s=cetak,2027-03,6,9,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-26,L2.IF.HC_BUTUH,,2027-03,40,43,A kebutuhan operator lapis umum
+PRD-45,L2.E3.IF_HC_BUTUH,,2027-02,27,33,A jumlah kebutuhan operator engine
+PRD-45,L2.E3.HC_STASIUN,s=crushing screening dan blending,2027-02,6,12,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-45,L2.IF.HC_BUTUH,,2027-02,27,33,A kebutuhan operator lapis umum
+PRD-45,L2.E3.IF_HC_BUTUH,,2027-03,27,33,A jumlah kebutuhan operator engine
+PRD-45,L2.E3.HC_STASIUN,s=crushing screening dan blending,2027-03,6,12,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-45,L2.IF.HC_BUTUH,,2027-03,27,33,A kebutuhan operator lapis umum
+PRD-47,L2.E2.IF_HC_BUTUH,,2027-02,39,51,A jumlah kebutuhan operator engine
+PRD-47,L2.E2.HC_STASIUN,s=pencetakan precast,2027-02,24,36,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-47,L2.IF.HC_BUTUH,,2027-02,50.89891304347826086956521739,62.89891304347826086956521739,A kebutuhan operator lapis umum
+PRD-59,L1.9.CEK_HC,,2027-03,0,-11,A cek operator dengan kebutuhan baru
+PRD-59,L2.E3.IF_HC_BUTUH,,2027-03,54,66,A jumlah kebutuhan operator engine
+PRD-59,L2.E3.HC_STASIUN,s=pengolahan log menjadi chip,2027-03,24,36,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-59,L2.IF.HC_BUTUH,,2027-03,314,326,A kebutuhan operator lapis umum
+PRD-61,L1.9.CEK_HC,,2027-02,0,-24,A cek operator dengan kebutuhan baru
+PRD-61,L2.E2.IF_HC_BUTUH,,2027-02,88,114,A jumlah kebutuhan operator engine
+PRD-61,L2.E2.HC_STASIUN,s=rakit dan uji akhir,2027-02,52,78,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-61,L2.IF.HC_BUTUH,,2027-02,88,114,A kebutuhan operator lapis umum
+PRD-61,L1.9.CEK_HC,,2027-03,0,-24,A cek operator dengan kebutuhan baru
+PRD-61,L2.E2.IF_HC_BUTUH,,2027-03,88,114,A jumlah kebutuhan operator engine
+PRD-61,L2.E2.HC_STASIUN,s=rakit dan uji akhir,2027-03,52,78,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-61,L2.IF.HC_BUTUH,,2027-03,88,114,A kebutuhan operator lapis umum
+PRD-66,L1.9.CEK_HC,,2027-02,0,-4,A cek operator dengan kebutuhan baru
+PRD-66,L2.E2.IF_HC_BUTUH,,2027-02,108,116,A jumlah kebutuhan operator engine
+PRD-66,L2.E2.HC_STASIUN,s=kemas dan pita,2027-02,16,24,A shift tambahan terbuka (SHIFT_AKTIF 1)
+PRD-66,L2.IF.HC_BUTUH,,2027-02,108,116,A kebutuhan operator lapis umum

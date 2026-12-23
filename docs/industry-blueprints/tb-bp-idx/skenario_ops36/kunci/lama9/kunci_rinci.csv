@@ -1,0 +1,598 @@
+id,indeks,periode,nilai
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=reseller,2027-01,893.855000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=reseller,2027-01,8581008000.000000
+L2.E1.DISKON,p=laptop dan desktop|c=reseller,2027-01,257430240.000000
+L2.E1.RETUR,p=laptop dan desktop|c=reseller,2027-01,82819598.712000
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=reseller,2027-01,8199140272.488000
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=reseller,2027-01,0.940900
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=proyek special bid,2027-01,336.105000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=proyek special bid,2027-01,3092166000.000000
+L2.E1.DISKON,p=laptop dan desktop|c=proyek special bid,2027-01,30921660.000000
+L2.E1.RETUR,p=laptop dan desktop|c=proyek special bid,2027-01,15306221.700000
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=proyek special bid,2027-01,3045938118.300000
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=proyek special bid,2027-01,0.960300
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=system integrator,2027-01,237.650000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=system integrator,2027-01,2257675000.000000
+L2.E1.DISKON,p=laptop dan desktop|c=system integrator,2027-01,90307000.000000
+L2.E1.RETUR,p=laptop dan desktop|c=system integrator,2027-01,17338944.000000
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=system integrator,2027-01,2150029056.000000
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=system integrator,2027-01,0.950600
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=reseller,2027-01,13.822500
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=reseller,2027-01,1741635000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=reseller,2027-01,34832700.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=reseller,2027-01,6827209.200000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=reseller,2027-01,1699975090.800000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=reseller,2027-01,0.921500
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=proyek special bid,2027-01,23.512500
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=proyek special bid,2027-01,2868525000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=proyek special bid,2027-01,28685250.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=proyek special bid,2027-01,5679679.500000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=proyek special bid,2027-01,2834160070.500000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=proyek special bid,2027-01,0.940500
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=system integrator,2027-01,20.482000
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=system integrator,2027-01,2539768000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=system integrator,2027-01,76193040.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=system integrator,2027-01,7390724.880000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=system integrator,2027-01,2456184235.120000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=system integrator,2027-01,0.931000
+L2.E1.VOL_JUAL_BP,p=komponen|c=reseller,2027-01,5893.720000
+L2.E1.PDPT_KOTOR,p=komponen|c=reseller,2027-01,3889855200.000000
+L2.E1.DISKON,p=komponen|c=reseller,2027-01,77797104.000000
+L2.E1.RETUR,p=komponen|c=reseller,2027-01,57180871.440000
+L2.E1.PDPT_NETO,p=komponen|c=reseller,2027-01,3754877224.560000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=reseller,2027-01,0.950600
+L2.E1.VOL_JUAL_BP,p=komponen|c=proyek special bid,2027-01,0.000000
+L2.E1.PDPT_KOTOR,p=komponen|c=proyek special bid,2027-01,0.000000
+L2.E1.DISKON,p=komponen|c=proyek special bid,2027-01,0.000000
+L2.E1.RETUR,p=komponen|c=proyek special bid,2027-01,0.000000
+L2.E1.PDPT_NETO,p=komponen|c=proyek special bid,2027-01,0.000000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=proyek special bid,2027-01,0.970200
+L2.E1.VOL_JUAL_BP,p=komponen|c=system integrator,2027-01,1728.720000
+L2.E1.PDPT_KOTOR,p=komponen|c=system integrator,2027-01,1123668000.000000
+L2.E1.DISKON,p=komponen|c=system integrator,2027-01,33710040.000000
+L2.E1.RETUR,p=komponen|c=system integrator,2027-01,10899579.600000
+L2.E1.PDPT_NETO,p=komponen|c=system integrator,2027-01,1079058380.400000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=system integrator,2027-01,0.960400
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=reseller,2027-01,651.840000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=reseller,2027-01,1792560000.000000
+L2.E1.DISKON,p=perangkat jaringan|c=reseller,2027-01,53776800.000000
+L2.E1.RETUR,p=perangkat jaringan|c=reseller,2027-01,17387832.000000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=reseller,2027-01,1721395368.000000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=reseller,2027-01,0.931200
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=proyek special bid,2027-01,190.080000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=proyek special bid,2027-01,503712000.000000
+L2.E1.DISKON,p=perangkat jaringan|c=proyek special bid,2027-01,5037120.000000
+L2.E1.RETUR,p=perangkat jaringan|c=proyek special bid,2027-01,2493374.400000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=proyek special bid,2027-01,496181505.600000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=proyek special bid,2027-01,0.950400
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=system integrator,2027-01,301.056000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=system integrator,2027-01,812851200.000000
+L2.E1.DISKON,p=perangkat jaringan|c=system integrator,2027-01,24385536.000000
+L2.E1.RETUR,p=perangkat jaringan|c=system integrator,2027-01,6307725.312000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=system integrator,2027-01,782157938.688000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=system integrator,2027-01,0.940800
+L2.E1.BIAYA_SALURAN,c=reseller,2027-01,46126163.867544
+L2.E1.TRIP,c=reseller,2027-01,32.607914
+L2.E1.BIAYA_KIRIM,c=reseller,2027-01,63713963.502563
+L3.OPS36.KIRIM_PER_UNIT,c=reseller,2027-01,8548.495000
+L2.E1.BIAYA_SALURAN,c=proyek special bid,2027-01,31881398.472000
+L2.E1.TRIP,c=proyek special bid,2027-01,9.161625
+L2.E1.BIAYA_KIRIM,c=proyek special bid,2027-01,1672253.088000
+L3.OPS36.KIRIM_PER_UNIT,c=proyek special bid,2027-01,3042.133333
+L2.E1.BIAYA_SALURAN,c=system integrator,2027-01,25869718.440832
+L2.E1.TRIP,c=system integrator,2027-01,24.404352
+L2.E1.BIAYA_KIRIM,c=system integrator,2027-01,18707741.730048
+L3.OPS36.KIRIM_PER_UNIT,c=system integrator,2027-01,8176.789333
+L3.OPS36.JAM_AWAK_UNIT,,2027-01,0.047291
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=terima,2027-01,1505.897329
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=terima,2027-01,56.128258
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=terima,2027-01,7852.548770
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=terima,2027-01,1190.590049
+L2.E1.JAM_ORANG,s=terima,2027-01,142.694638
+L2.E1.UTILISASI,s=terima,2027-01,0.894498
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=simpan,2027-01,1512.157466
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=simpan,2027-01,56.210139
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=simpan,2027-01,7905.395270
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=simpan,2027-01,1195.528673
+L2.E1.JAM_ORANG,s=simpan,2027-01,42.531022
+L2.E1.UTILISASI,s=simpan,2027-01,0.641183
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=ambil dan kemas,2027-01,1467.610000
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=ambil dan kemas,2027-01,57.817000
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=ambil dan kemas,2027-01,7622.440000
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=ambil dan kemas,2027-01,1142.976000
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-01,228.047560
+L2.E1.UTILISASI,s=ambil dan kemas,2027-01,0.867986
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=muat dan kirim,2027-01,1467.610000
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=muat dan kirim,2027-01,57.817000
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=muat dan kirim,2027-01,7622.440000
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=muat dan kirim,2027-01,1142.976000
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-01,486.663527
+L2.E1.UTILISASI,s=muat dan kirim,2027-01,0.801218
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=retur,2027-01,12.520275
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=retur,2027-01,0.163761
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=retur,2027-01,105.693000
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=retur,2027-01,9.877248
+L2.E1.JAM_ORANG,s=retur,2027-01,10.767961
+L2.E1.UTILISASI,s=retur,2027-01,0.102768
+L2.E1.BEBAN_GARANSI,p=laptop dan desktop,2027-01,26790214.893576
+L2.E1.STOK_TARGET,p=laptop dan desktop,2027-01,2588.754774
+L2.E1.BELI_UNIT,p=laptop dan desktop,2027-01,1505.897329
+L2.E1.STOK_UNIT,p=laptop dan desktop,2027-01,2588.754774
+L2.E1.HARGA_BELI,p=laptop dan desktop,2027-01,8546400.000000
+L2.E1.BELI_RP,p=laptop dan desktop,2027-01,12870000929.827224
+L2.E1.RABAT_BELI_RP,p=laptop dan desktop,2027-01,269135522.459670
+L2.E1.KLAIM_TERIMA_RP,p=laptop dan desktop,2027-01,38610002.789482
+L2.E1.PP_RP,p=laptop dan desktop,2027-01,0.000000
+L2.E1.HPP_UNIT,p=laptop dan desktop,2027-01,8482235.309013
+L2.E1.HPP_BARANG,p=laptop dan desktop,2027-01,12342413443.176943
+L2.E1.SALDO_DAGANG,p=laptop dan desktop,2027-01,21958427152.040362
+L2.E1.PENYISIHAN_SALDO,p=laptop dan desktop,2027-01,263501125.824484
+L2.E1.INSENTIF_RP,p=laptop dan desktop,2027-01,146761000.000000
+L2.E1.KLAIM_BARANG,p=laptop dan desktop,2027-01,47789963.407598
+L2.E1.OVH_GERAK,p=laptop dan desktop,2027-01,1870849.728046
+L2.E1.OVH_PRODUK,p=laptop dan desktop,2027-01,113491901.821449
+L2.E1.UPAH_PRODUK,p=laptop dan desktop,2027-01,37550625.286982
+L2.E1.BEBAN_GARANSI,p=server dan penyimpanan,2027-01,20970958.189260
+L2.E1.STOK_TARGET,p=server dan penyimpanan,2027-01,138.297323
+L2.E1.BELI_UNIT,p=server dan penyimpanan,2027-01,56.128258
+L2.E1.STOK_UNIT,p=server dan penyimpanan,2027-01,138.297323
+L2.E1.HARGA_BELI,p=server dan penyimpanan,2027-01,113920000.000000
+L2.E1.BELI_RP,p=server dan penyimpanan,2027-01,6394131193.305054
+L2.E1.RABAT_BELI_RP,p=server dan penyimpanan,2027-01,133713109.172940
+L2.E1.KLAIM_TERIMA_RP,p=server dan penyimpanan,2027-01,9591196.789958
+L2.E1.PP_RP,p=server dan penyimpanan,2027-01,0.000000
+L2.E1.HPP_UNIT,p=server dan penyimpanan,2027-01,113223661.100426
+L2.E1.HPP_BARANG,p=server dan penyimpanan,2027-01,6527710793.877874
+L2.E1.SALDO_DAGANG,p=server dan penyimpanan,2027-01,15658529182.967285
+L2.E1.PENYISIHAN_SALDO,p=server dan penyimpanan,2027-01,313170583.659346
+L2.E1.INSENTIF_RP,p=server dan penyimpanan,2027-01,115634000.000000
+L2.E1.KLAIM_BARANG,p=server dan penyimpanan,2027-01,7416647.986187
+L2.E1.OVH_GERAK,p=server dan penyimpanan,2027-01,718417.145351
+L2.E1.OVH_PRODUK,p=server dan penyimpanan,2027-01,45709133.572176
+L2.E1.UPAH_PRODUK,p=server dan penyimpanan,2027-01,9866556.922329
+L2.E1.BEBAN_GARANSI,p=komponen,2027-01,4833935.604960
+L2.E1.STOK_TARGET,p=komponen,2027-01,13692.623226
+L2.E1.BELI_UNIT,p=komponen,2027-01,7852.548770
+L2.E1.STOK_UNIT,p=komponen,2027-01,13692.623226
+L2.E1.HARGA_BELI,p=komponen,2027-01,593000.000000
+L2.E1.BELI_RP,p=komponen,2027-01,4656561420.405252
+L2.E1.RABAT_BELI_RP,p=komponen,2027-01,106451163.033156
+L2.E1.KLAIM_TERIMA_RP,p=komponen,2027-01,23282807.102026
+L2.E1.PP_RP,p=komponen,2027-01,0.000000
+L2.E1.HPP_UNIT,p=komponen,2027-01,588005.408227
+L2.E1.HPP_BARANG,p=komponen,2027-01,4419887888.276523
+L2.E1.SALDO_DAGANG,p=komponen,2027-01,8051336509.593278
+L2.E1.PENYISIHAN_SALDO,p=komponen,2027-01,362310142.931698
+L2.E1.INSENTIF_RP,p=komponen,2027-01,22867320.000000
+L2.E1.KLAIM_BARANG,p=komponen,2027-01,29831066.693650
+L2.E1.OVH_GERAK,p=komponen,2027-01,1032016.422584
+L2.E1.OVH_PRODUK,p=komponen,2027-01,101936716.213884
+L2.E1.UPAH_PRODUK,p=komponen,2027-01,97281991.765031
+L2.E1.BEBAN_GARANSI,p=perangkat jaringan,2027-01,5999469.624576
+L2.E1.STOK_TARGET,p=perangkat jaringan,2027-01,2246.780903
+L2.E1.BELI_UNIT,p=perangkat jaringan,2027-01,1190.590049
+L2.E1.STOK_UNIT,p=perangkat jaringan,2027-01,2246.780903
+L2.E1.HARGA_BELI,p=perangkat jaringan,2027-01,2475000.000000
+L2.E1.BELI_RP,p=perangkat jaringan,2027-01,2946710372.200472
+L2.E1.RABAT_BELI_RP,p=perangkat jaringan,2027-01,75976183.396604
+L2.E1.KLAIM_TERIMA_RP,p=perangkat jaringan,2027-01,8840131.116601
+L2.E1.PP_RP,p=perangkat jaringan,2027-01,0.000000
+L2.E1.HPP_UNIT,p=perangkat jaringan,2027-01,2452568.416485
+L2.E1.HPP_BARANG,p=perangkat jaringan,2027-01,2779002211.913998
+L2.E1.SALDO_DAGANG,p=perangkat jaringan,2027-01,5510383882.013706
+L2.E1.PENYISIHAN_SALDO,p=perangkat jaringan,2027-01,66124606.584164
+L2.E1.INSENTIF_RP,p=perangkat jaringan,2027-01,40004160.000000
+L2.E1.KLAIM_BARANG,p=perangkat jaringan,2027-01,10901081.918966
+L2.E1.OVH_GERAK,p=perangkat jaringan,2027-01,445527.896344
+L2.E1.OVH_PRODUK,p=perangkat jaringan,2027-01,32804969.584817
+L2.E1.UPAH_PRODUK,p=perangkat jaringan,2027-01,20634310.689529
+L2.E1.KLAIM_TERHITUNG,r=prinsipal perangkat,2027-01,872666545.839055
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal perangkat,2027-01,1241438537.790397
+L3.OPS36.PENCAPAIAN_TARGET,r=prinsipal perangkat,2027-01,1.045592
+L3.OPS36.REBATE_RATE,r=prinsipal perangkat,2027-01,0.020912
+L2.E1.KLAIM_TERHITUNG,r=prinsipal jaringan,2027-01,214138810.027783
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal jaringan,2027-01,397883724.438719
+L3.OPS36.PENCAPAIAN_TARGET,r=prinsipal jaringan,2027-01,1.031336
+L3.OPS36.REBATE_RATE,r=prinsipal jaringan,2027-01,0.025783
+L2.E1.SALDO_PEMBIAYAAN,,2027-01,22570173801.004588
+L2.E1.UPAH_VARIABEL,,2027-01,10081324.663870
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=reseller,2027-02,922.082000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=reseller,2027-02,8575362600.000000
+L2.E1.DISKON,p=laptop dan desktop|c=reseller,2027-02,257260878.000000
+L2.E1.RETUR,p=laptop dan desktop|c=reseller,2027-02,82765112.133900
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=reseller,2027-02,8193746101.256100
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=reseller,2027-02,0.940900
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=proyek special bid,2027-02,316.899000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=proyek special bid,2027-02,2820401100.000000
+L2.E1.DISKON,p=laptop dan desktop|c=proyek special bid,2027-02,28204011.000000
+L2.E1.RETUR,p=laptop dan desktop|c=proyek special bid,2027-02,13960985.445000
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=proyek special bid,2027-02,2778236103.555000
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=proyek special bid,2027-02,0.960300
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=system integrator,2027-02,247.156000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=system integrator,2027-02,2273835200.000000
+L2.E1.DISKON,p=laptop dan desktop|c=system integrator,2027-02,90953408.000000
+L2.E1.RETUR,p=laptop dan desktop|c=system integrator,2027-02,17463054.336000
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=system integrator,2027-02,2165418737.664000
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=system integrator,2027-02,0.950600
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=reseller,2027-02,14.744000
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=reseller,2027-02,1857744000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=reseller,2027-02,37154880.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=reseller,2027-02,7282356.480000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=reseller,2027-02,1813306763.520000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=reseller,2027-02,0.921500
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=proyek special bid,2027-02,22.572000
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=proyek special bid,2027-02,2753784000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=proyek special bid,2027-02,27537840.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=proyek special bid,2027-02,5452492.320000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=proyek special bid,2027-02,2720793667.680000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=proyek special bid,2027-02,0.940500
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=system integrator,2027-02,21.413000
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=system integrator,2027-02,2655212000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=system integrator,2027-02,79656360.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=system integrator,2027-02,7726666.920000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=system integrator,2027-02,2567828973.080000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=system integrator,2027-02,0.931000
+L2.E1.VOL_JUAL_BP,p=komponen|c=reseller,2027-02,6083.840000
+L2.E1.PDPT_KOTOR,p=komponen|c=reseller,2027-02,4015334400.000000
+L2.E1.DISKON,p=komponen|c=reseller,2027-02,80306688.000000
+L2.E1.RETUR,p=komponen|c=reseller,2027-02,59025415.680000
+L2.E1.PDPT_NETO,p=komponen|c=reseller,2027-02,3876002296.320000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=reseller,2027-02,0.950600
+L2.E1.VOL_JUAL_BP,p=komponen|c=proyek special bid,2027-02,0.000000
+L2.E1.PDPT_KOTOR,p=komponen|c=proyek special bid,2027-02,0.000000
+L2.E1.DISKON,p=komponen|c=proyek special bid,2027-02,0.000000
+L2.E1.RETUR,p=komponen|c=proyek special bid,2027-02,0.000000
+L2.E1.PDPT_NETO,p=komponen|c=proyek special bid,2027-02,0.000000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=proyek special bid,2027-02,0.970200
+L2.E1.VOL_JUAL_BP,p=komponen|c=system integrator,2027-02,1776.740000
+L2.E1.PDPT_KOTOR,p=komponen|c=system integrator,2027-02,1154881000.000000
+L2.E1.DISKON,p=komponen|c=system integrator,2027-02,34646430.000000
+L2.E1.RETUR,p=komponen|c=system integrator,2027-02,11202345.700000
+L2.E1.PDPT_NETO,p=komponen|c=system integrator,2027-02,1109032224.300000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=system integrator,2027-02,0.960400
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=reseller,2027-02,670.464000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=reseller,2027-02,1843776000.000000
+L2.E1.DISKON,p=perangkat jaringan|c=reseller,2027-02,55313280.000000
+L2.E1.RETUR,p=perangkat jaringan|c=reseller,2027-02,17884627.200000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=reseller,2027-02,1770578092.800000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=reseller,2027-02,0.931200
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=proyek special bid,2027-02,199.584000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=proyek special bid,2027-02,528897600.000000
+L2.E1.DISKON,p=perangkat jaringan|c=proyek special bid,2027-02,5288976.000000
+L2.E1.RETUR,p=perangkat jaringan|c=proyek special bid,2027-02,2618043.120000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=proyek special bid,2027-02,520990580.880000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=proyek special bid,2027-02,0.950400
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=system integrator,2027-02,310.464000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=system integrator,2027-02,838252800.000000
+L2.E1.DISKON,p=perangkat jaringan|c=system integrator,2027-02,25147584.000000
+L2.E1.RETUR,p=perangkat jaringan|c=system integrator,2027-02,6504841.728000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=system integrator,2027-02,806600374.272000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=system integrator,2027-02,0.940800
+L2.E1.BIAYA_SALURAN,c=reseller,2027-02,46960899.761688
+L2.E1.TRIP,c=reseller,2027-02,33.648694
+L2.E1.BIAYA_KIRIM,c=reseller,2027-02,65780829.105259
+L3.OPS36.KIRIM_PER_UNIT,c=reseller,2027-02,8552.817220
+L2.E1.BIAYA_SALURAN,c=proyek special bid,2027-02,30100101.760575
+L2.E1.TRIP,c=proyek special bid,2027-02,8.984250
+L2.E1.BIAYA_KIRIM,c=proyek special bid,2027-02,1647021.172104
+L3.OPS36.KIRIM_PER_UNIT,c=proyek special bid,2027-02,3055.386133
+L2.E1.BIAYA_SALURAN,c=system integrator,2027-02,26595521.237264
+L2.E1.TRIP,c=system integrator,2027-02,25.128245
+L2.E1.BIAYA_KIRIM,c=system integrator,2027-02,19284381.499064
+L3.OPS36.KIRIM_PER_UNIT,c=system integrator,2027-02,8186.010069
+L3.OPS36.JAM_AWAK_UNIT,,2027-02,0.047137
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=terima,2027-02,1196.479188
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=terima,2027-02,41.981937
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=terima,2027-02,6047.853913
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=terima,2027-02,1120.846137
+L2.E1.JAM_ORANG,s=terima,2027-02,113.684480
+L2.E1.UTILISASI,s=terima,2027-02,0.768198
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=simpan,2027-02,1202.870469
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=simpan,2027-02,42.066117
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=simpan,2027-02,6102.366413
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=simpan,2027-02,1125.939273
+L2.E1.JAM_ORANG,s=simpan,2027-02,34.069746
+L2.E1.UTILISASI,s=simpan,2027-02,0.551643
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=ambil dan kemas,2027-02,1486.137000
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=ambil dan kemas,2027-02,58.729000
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=ambil dan kemas,2027-02,7860.580000
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=ambil dan kemas,2027-02,1180.512000
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-02,233.413670
+L2.E1.UTILISASI,s=ambil dan kemas,2027-02,0.967284
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=muat dan kirim,2027-02,1486.137000
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=muat dan kirim,2027-02,58.729000
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=muat dan kirim,2027-02,7860.580000
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=muat dan kirim,2027-02,1180.512000
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-02,498.992767
+L2.E1.UTILISASI,s=muat dan kirim,2027-02,0.892878
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=retur,2027-02,12.782563
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=retur,2027-02,0.168359
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=retur,2027-02,109.025000
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=retur,2027-02,10.186272
+L2.E1.JAM_ORANG,s=retur,2027-02,11.066498
+L2.E1.UTILISASI,s=retur,2027-02,0.114724
+L2.E1.BEBAN_GARANSI,p=laptop dan desktop,2027-02,26274801.884950
+L2.E1.STOK_TARGET,p=laptop dan desktop,2027-02,2300.604429
+L2.E1.BELI_UNIT,p=laptop dan desktop,2027-02,1196.479188
+L2.E1.STOK_UNIT,p=laptop dan desktop,2027-02,2300.604429
+L2.E1.HARGA_BELI,p=laptop dan desktop,2027-02,8380650.000000
+L2.E1.BELI_RP,p=laptop dan desktop,2027-02,10027273305.474603
+L2.E1.RABAT_BELI_RP,p=laptop dan desktop,2027-02,162681595.467711
+L2.E1.KLAIM_TERIMA_RP,p=laptop dan desktop,2027-02,30081819.916424
+L2.E1.PP_RP,p=laptop dan desktop,2027-02,600591107.612903
+L2.E1.HPP_UNIT,p=laptop dan desktop,2027-02,8248354.844771
+L2.E1.HPP_BARANG,p=laptop dan desktop,2027-02,12152750208.493302
+L2.E1.SALDO_DAGANG,p=laptop dan desktop,2027-02,18976201684.307985
+L2.E1.PENYISIHAN_SALDO,p=laptop dan desktop,2027-02,227714420.211696
+L2.E1.INSENTIF_RP,p=laptop dan desktop,2027-02,148613700.000000
+L2.E1.KLAIM_BARANG,p=laptop dan desktop,2027-02,47445801.952336
+L2.E1.OVH_GERAK,p=laptop dan desktop,2027-02,1716763.233837
+L2.E1.OVH_PRODUK,p=laptop dan desktop,2027-02,117951248.756902
+L2.E1.UPAH_PRODUK,p=laptop dan desktop,2027-02,36151734.918820
+L2.E1.BEBAN_GARANSI,p=server dan penyimpanan,2027-02,21305788.212840
+L2.E1.STOK_TARGET,p=server dan penyimpanan,2027-02,121.560643
+L2.E1.BELI_UNIT,p=server dan penyimpanan,2027-02,41.981937
+L2.E1.STOK_UNIT,p=server dan penyimpanan,2027-02,121.560643
+L2.E1.HARGA_BELI,p=server dan penyimpanan,2027-02,115687500.000000
+L2.E1.BELI_RP,p=server dan penyimpanan,2027-02,4856785365.248910
+L2.E1.RABAT_BELI_RP,p=server dan penyimpanan,2027-02,78796056.314885
+L2.E1.KLAIM_TERIMA_RP,p=server dan penyimpanan,2027-02,7285178.047873
+L2.E1.PP_RP,p=server dan penyimpanan,2027-02,0.000000
+L2.E1.HPP_UNIT,p=server dan penyimpanan,2027-02,113359528.502183
+L2.E1.HPP_BARANG,p=server dan penyimpanan,2027-02,6638406652.545621
+L2.E1.SALDO_DAGANG,p=server dan penyimpanan,2027-02,13780057158.708004
+L2.E1.PENYISIHAN_SALDO,p=server dan penyimpanan,2027-02,275601143.174160
+L2.E1.INSENTIF_RP,p=server dan penyimpanan,2027-02,117458000.000000
+L2.E1.KLAIM_BARANG,p=server dan penyimpanan,2027-02,7634038.743640
+L2.E1.OVH_GERAK,p=server dan penyimpanan,2027-02,647590.364711
+L2.E1.OVH_PRODUK,p=server dan penyimpanan,2027-02,46948784.865837
+L2.E1.UPAH_PRODUK,p=server dan penyimpanan,2027-02,9066926.818179
+L2.E1.BEBAN_GARANSI,p=komponen,2027-02,4985034.520620
+L2.E1.STOK_TARGET,p=komponen,2027-02,11852.190000
+L2.E1.BELI_UNIT,p=komponen,2027-02,6047.853913
+L2.E1.STOK_UNIT,p=komponen,2027-02,11852.190000
+L2.E1.HARGA_BELI,p=komponen,2027-02,602187.500000
+L2.E1.BELI_RP,p=komponen,2027-02,3641942028.498541
+L2.E1.RABAT_BELI_RP,p=komponen,2027-02,66148189.155281
+L2.E1.KLAIM_TERIMA_RP,p=komponen,2027-02,18209710.142493
+L2.E1.PP_RP,p=komponen,2027-02,0.000000
+L2.E1.HPP_UNIT,p=komponen,2027-02,588979.225697
+L2.E1.HPP_BARANG,p=komponen,2027-02,4565504861.850758
+L2.E1.SALDO_DAGANG,p=komponen,2027-02,6980693689.018388
+L2.E1.PENYISIHAN_SALDO,p=komponen,2027-02,314131216.005827
+L2.E1.INSENTIF_RP,p=komponen,2027-02,23581740.000000
+L2.E1.KLAIM_BARANG,p=komponen,2027-02,30822460.839196
+L2.E1.OVH_GERAK,p=komponen,2027-02,952621.801491
+L2.E1.OVH_PRODUK,p=komponen,2027-02,105627142.042831
+L2.E1.UPAH_PRODUK,p=komponen,2027-02,97863265.292796
+L2.E1.BEBAN_GARANSI,p=perangkat jaringan,2027-02,6196338.095904
+L2.E1.STOK_TARGET,p=perangkat jaringan,2027-02,2186.598857
+L2.E1.BELI_UNIT,p=perangkat jaringan,2027-02,1120.846137
+L2.E1.STOK_UNIT,p=perangkat jaringan,2027-02,2186.598857
+L2.E1.HARGA_BELI,p=perangkat jaringan,2027-02,2513437.500000
+L2.E1.BELI_RP,p=perangkat jaringan,2027-02,2817176713.048986
+L2.E1.RABAT_BELI_RP,p=perangkat jaringan,2027-02,59361731.668243
+L2.E1.KLAIM_TERIMA_RP,p=perangkat jaringan,2027-02,8451530.139147
+L2.E1.PP_RP,p=perangkat jaringan,2027-02,0.000000
+L2.E1.HPP_UNIT,p=perangkat jaringan,2027-02,2455142.075848
+L2.E1.HPP_BARANG,p=perangkat jaringan,2027-02,2873315937.260292
+L2.E1.SALDO_DAGANG,p=perangkat jaringan,2027-02,5368410857.172672
+L2.E1.PENYISIHAN_SALDO,p=perangkat jaringan,2027-02,64420930.286072
+L2.E1.INSENTIF_RP,p=perangkat jaringan,2027-02,41317920.000000
+L2.E1.KLAIM_BARANG,p=perangkat jaringan,2027-02,11253935.242455
+L2.E1.OVH_GERAK,p=perangkat jaringan,2027-02,442032.079137
+L2.E1.OVH_PRODUK,p=perangkat jaringan,2027-02,35406920.480274
+L2.E1.UPAH_PRODUK,p=perangkat jaringan,2027-02,21204667.766451
+L2.E1.KLAIM_TERHITUNG,r=prinsipal perangkat,2027-02,1279607571.908416
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal perangkat,2027-02,2015381925.755755
+L3.OPS36.PENCAPAIAN_TARGET,r=prinsipal perangkat,2027-02,0.811196
+L3.OPS36.REBATE_RATE,r=prinsipal perangkat,2027-02,0.016224
+L2.E1.KLAIM_TERHITUNG,r=prinsipal jaringan,2027-02,180126943.334171
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal jaringan,2027-02,370546854.858867
+L3.OPS36.PENCAPAIAN_TARGET,r=prinsipal jaringan,2027-02,0.842854
+L3.OPS36.REBATE_RATE,r=prinsipal jaringan,2027-02,0.021071
+L2.E1.SALDO_PEMBIAYAAN,,2027-02,19653755305.809594
+L2.E1.UPAH_VARIABEL,,2027-02,9034434.796246
+L2.E1.FAKTOR_SERAP,,2027-02,1.000000
+L2.E1.IDLE,,2027-02,0.000000
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=reseller,2027-03,733.902000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=reseller,2027-03,6825288600.000000
+L2.E1.DISKON,p=laptop dan desktop|c=reseller,2027-03,204758658.000000
+L2.E1.RETUR,p=laptop dan desktop|c=reseller,2027-03,65874272.922900
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=reseller,2027-03,6521553019.367100
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=reseller,2027-03,0.940900
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=proyek special bid,2027-03,268.884000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=proyek special bid,2027-03,2393067600.000000
+L2.E1.DISKON,p=laptop dan desktop|c=proyek special bid,2027-03,23930676.000000
+L2.E1.RETUR,p=laptop dan desktop|c=proyek special bid,2027-03,11845684.620000
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=proyek special bid,2027-03,2357291239.380000
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=proyek special bid,2027-03,0.960300
+L2.E1.VOL_JUAL_BP,p=laptop dan desktop|c=system integrator,2027-03,190.120000
+L2.E1.PDPT_KOTOR,p=laptop dan desktop|c=system integrator,2027-03,1749104000.000000
+L2.E1.DISKON,p=laptop dan desktop|c=system integrator,2027-03,69964160.000000
+L2.E1.RETUR,p=laptop dan desktop|c=system integrator,2027-03,13433118.720000
+L2.E1.PDPT_NETO,p=laptop dan desktop|c=system integrator,2027-03,1665706721.280000
+L3.OPS36.PEMENUHAN_GABUNG,p=laptop dan desktop|c=system integrator,2027-03,0.950600
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=reseller,2027-03,11.058000
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=reseller,2027-03,1393308000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=reseller,2027-03,27866160.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=reseller,2027-03,5461767.360000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=reseller,2027-03,1359980072.640000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=reseller,2027-03,0.921500
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=proyek special bid,2027-03,18.810000
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=proyek special bid,2027-03,2294820000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=proyek special bid,2027-03,22948200.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=proyek special bid,2027-03,4543743.600000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=proyek special bid,2027-03,2267328056.400000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=proyek special bid,2027-03,0.940500
+L2.E1.VOL_JUAL_BP,p=server dan penyimpanan|c=system integrator,2027-03,16.758000
+L2.E1.PDPT_KOTOR,p=server dan penyimpanan|c=system integrator,2027-03,2077992000.000000
+L2.E1.DISKON,p=server dan penyimpanan|c=system integrator,2027-03,62339760.000000
+L2.E1.RETUR,p=server dan penyimpanan|c=system integrator,2027-03,6046956.720000
+L2.E1.PDPT_NETO,p=server dan penyimpanan|c=system integrator,2027-03,2009605283.280000
+L3.OPS36.PEMENUHAN_GABUNG,p=server dan penyimpanan|c=system integrator,2027-03,0.931000
+L2.E1.VOL_JUAL_BP,p=komponen|c=reseller,2027-03,4753.000000
+L2.E1.PDPT_KOTOR,p=komponen|c=reseller,2027-03,3136980000.000000
+L2.E1.DISKON,p=komponen|c=reseller,2027-03,62739600.000000
+L2.E1.RETUR,p=komponen|c=reseller,2027-03,46113606.000000
+L2.E1.PDPT_NETO,p=komponen|c=reseller,2027-03,3028126794.000000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=reseller,2027-03,0.950600
+L2.E1.VOL_JUAL_BP,p=komponen|c=proyek special bid,2027-03,0.000000
+L2.E1.PDPT_KOTOR,p=komponen|c=proyek special bid,2027-03,0.000000
+L2.E1.DISKON,p=komponen|c=proyek special bid,2027-03,0.000000
+L2.E1.RETUR,p=komponen|c=proyek special bid,2027-03,0.000000
+L2.E1.PDPT_NETO,p=komponen|c=proyek special bid,2027-03,0.000000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=proyek special bid,2027-03,0.970200
+L2.E1.VOL_JUAL_BP,p=komponen|c=system integrator,2027-03,1392.580000
+L2.E1.PDPT_KOTOR,p=komponen|c=system integrator,2027-03,905177000.000000
+L2.E1.DISKON,p=komponen|c=system integrator,2027-03,27155310.000000
+L2.E1.RETUR,p=komponen|c=system integrator,2027-03,8780216.900000
+L2.E1.PDPT_NETO,p=komponen|c=system integrator,2027-03,869241473.100000
+L3.OPS36.PEMENUHAN_GABUNG,p=komponen|c=system integrator,2027-03,0.960400
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=reseller,2027-03,521.472000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=reseller,2027-03,1434048000.000000
+L2.E1.DISKON,p=perangkat jaringan|c=reseller,2027-03,43021440.000000
+L2.E1.RETUR,p=perangkat jaringan|c=reseller,2027-03,13910265.600000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=reseller,2027-03,1377116294.400000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=reseller,2027-03,0.931200
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=proyek special bid,2027-03,161.568000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=proyek special bid,2027-03,428155200.000000
+L2.E1.DISKON,p=perangkat jaringan|c=proyek special bid,2027-03,4281552.000000
+L2.E1.RETUR,p=perangkat jaringan|c=proyek special bid,2027-03,2119368.240000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=proyek special bid,2027-03,421754279.760000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=proyek special bid,2027-03,0.950400
+L2.E1.VOL_JUAL_BP,p=perangkat jaringan|c=system integrator,2027-03,244.608000
+L2.E1.PDPT_KOTOR,p=perangkat jaringan|c=system integrator,2027-03,660441600.000000
+L2.E1.DISKON,p=perangkat jaringan|c=system integrator,2027-03,19813248.000000
+L2.E1.RETUR,p=perangkat jaringan|c=system integrator,2027-03,5125026.816000
+L2.E1.PDPT_NETO,p=perangkat jaringan|c=system integrator,2027-03,635503325.184000
+L3.OPS36.PEMENUHAN_GABUNG,p=perangkat jaringan|c=system integrator,2027-03,0.940800
+L2.E1.BIAYA_SALURAN,c=reseller,2027-03,36860328.541221
+L2.E1.TRIP,c=reseller,2027-03,26.335015
+L2.E1.BIAYA_KIRIM,c=reseller,2027-03,51504912.841915
+L3.OPS36.KIRIM_PER_UNIT,c=reseller,2027-03,8556.440681
+L2.E1.BIAYA_SALURAN,c=proyek special bid,2027-03,25231867.877700
+L2.E1.TRIP,c=proyek special bid,2027-03,7.487700
+L2.E1.BIAYA_KIRIM,c=proyek special bid,2027-03,1377660.304459
+L3.OPS36.KIRIM_PER_UNIT,c=proyek special bid,2027-03,3066.496397
+L2.E1.BIAYA_SALURAN,c=system integrator,2027-03,20720227.211376
+L2.E1.TRIP,c=system integrator,2027-03,19.670037
+L2.E1.BIAYA_KIRIM,c=system integrator,2027-03,15109797.567538
+L3.OPS36.KIRIM_PER_UNIT,c=system integrator,2027-03,8193.740120
+L3.OPS36.JAM_AWAK_UNIT,,2027-03,0.047312
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=terima,2027-03,969.222632
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=terima,2027-03,34.859392
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=terima,2027-03,5025.188061
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=terima,2027-03,506.288508
+L2.E1.JAM_ORANG,s=terima,2027-03,87.330329
+L2.E1.UTILISASI,s=terima,2027-03,0.551245
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=simpan,2027-03,974.324832
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=simpan,2027-03,34.925455
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=simpan,2027-03,5067.798461
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=simpan,2027-03,510.278220
+L2.E1.JAM_ORANG,s=simpan,2027-03,25.922782
+L2.E1.UTILISASI,s=simpan,2027-03,0.395873
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=ambil dan kemas,2027-03,1192.906000
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=ambil dan kemas,2027-03,46.626000
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=ambil dan kemas,2027-03,6145.580000
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=ambil dan kemas,2027-03,927.648000
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-03,184.534700
+L2.E1.UTILISASI,s=ambil dan kemas,2027-03,0.701144
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=muat dan kirim,2027-03,1192.906000
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=muat dan kirim,2027-03,46.626000
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=muat dan kirim,2027-03,6145.580000
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=muat dan kirim,2027-03,927.648000
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-03,393.296581
+L2.E1.UTILISASI,s=muat dan kirim,2027-03,0.647210
+L2.E1.UNIT_AKTIVITAS,p=laptop dan desktop|s=retur,2027-03,10.204400
+L2.E1.UNIT_AKTIVITAS,p=server dan penyimpanan|s=retur,2027-03,0.132126
+L2.E1.UNIT_AKTIVITAS,p=komponen|s=retur,2027-03,85.220800
+L2.E1.UNIT_AKTIVITAS,p=perangkat jaringan|s=retur,2027-03,7.979424
+L2.E1.JAM_ORANG,s=retur,2027-03,8.717463
+L2.E1.UTILISASI,s=retur,2027-03,0.082962
+L2.E1.BEBAN_GARANSI,p=laptop dan desktop,2027-03,21089101.960054
+L2.E1.STOK_TARGET,p=laptop dan desktop,2027-03,2077.965290
+L2.E1.BELI_UNIT,p=laptop dan desktop,2027-03,969.222632
+L2.E1.STOK_UNIT,p=laptop dan desktop,2027-03,2077.965290
+L2.E1.HARGA_BELI,p=laptop dan desktop,2027-03,8329446.000000
+L2.E1.BELI_RP,p=laptop dan desktop,2027-03,8073087574.064253
+L2.E1.RABAT_BELI_RP,p=laptop dan desktop,2027-03,108157706.968635
+L2.E1.KLAIM_TERIMA_RP,p=laptop dan desktop,2027-03,24219262.722193
+L2.E1.PP_RP,p=laptop dan desktop,2027-03,0.000000
+L2.E1.HPP_UNIT,p=laptop dan desktop,2027-03,8239233.679953
+L2.E1.HPP_BARANG,p=laptop dan desktop,2027-03,9744554856.054325
+L2.E1.SALDO_DAGANG,p=laptop dan desktop,2027-03,17120841605.799162
+L2.E1.PENYISIHAN_SALDO,p=laptop dan desktop,2027-03,205450099.269590
+L2.E1.INSENTIF_RP,p=laptop dan desktop,2027-03,119290600.000000
+L2.E1.KLAIM_BARANG,p=laptop dan desktop,2027-03,37834396.273671
+L2.E1.OVH_GERAK,p=laptop dan desktop,2027-03,1390016.130496
+L2.E1.OVH_PRODUK,p=laptop dan desktop,2027-03,102012463.329993
+L2.E1.UPAH_PRODUK,p=laptop dan desktop,2027-03,36643946.076265
+L2.E1.BEBAN_GARANSI,p=server dan penyimpanan,2027-03,16910740.236960
+L2.E1.STOK_TARGET,p=server dan penyimpanan,2027-03,109.796710
+L2.E1.BELI_UNIT,p=server dan penyimpanan,2027-03,34.859392
+L2.E1.STOK_UNIT,p=server dan penyimpanan,2027-03,109.796710
+L2.E1.HARGA_BELI,p=server dan penyimpanan,2027-03,114980500.000000
+L2.E1.BELI_RP,p=server dan penyimpanan,2027-03,4008150372.160450
+L2.E1.RABAT_BELI_RP,p=server dan penyimpanan,2027-03,53698457.927183
+L2.E1.KLAIM_TERIMA_RP,p=server dan penyimpanan,2027-03,6012225.558241
+L2.E1.PP_RP,p=server dan penyimpanan,2027-03,0.000000
+L2.E1.HPP_UNIT,p=server dan penyimpanan,2027-03,113376941.712957
+L2.E1.HPP_BARANG,p=server dan penyimpanan,2027-03,5271333242.507555
+L2.E1.SALDO_DAGANG,p=server dan penyimpanan,2027-03,12448415153.371208
+L2.E1.PENYISIHAN_SALDO,p=server dan penyimpanan,2027-03,248968303.067424
+L2.E1.INSENTIF_RP,p=server dan penyimpanan,2027-03,93252000.000000
+L2.E1.KLAIM_BARANG,p=server dan penyimpanan,2027-03,5992016.720306
+L2.E1.OVH_GERAK,p=server dan penyimpanan,2027-03,525550.460369
+L2.E1.OVH_PRODUK,p=server dan penyimpanan,2027-03,40475709.870051
+L2.E1.UPAH_PRODUK,p=server dan penyimpanan,2027-03,9201835.580232
+L2.E1.BEBAN_GARANSI,p=komponen,2027-03,3897368.267100
+L2.E1.STOK_TARGET,p=komponen,2027-03,10705.203871
+L2.E1.BELI_UNIT,p=komponen,2027-03,5025.188061
+L2.E1.STOK_UNIT,p=komponen,2027-03,10705.203871
+L2.E1.HARGA_BELI,p=komponen,2027-03,598512.500000
+L2.E1.BELI_RP,p=komponen,2027-03,3007637869.523322
+L2.E1.RABAT_BELI_RP,p=komponen,2027-03,42196353.090201
+L2.E1.KLAIM_TERIMA_RP,p=komponen,2027-03,15038189.347617
+L2.E1.PP_RP,p=komponen,2027-03,237043800.000000
+L2.E1.HPP_UNIT,p=komponen,2027-03,575237.846344
+L2.E1.HPP_BARANG,p=komponen,2027-03,3486147974.276279
+L2.E1.SALDO_DAGANG,p=komponen,2027-03,6158038419.404046
+L2.E1.PENYISIHAN_SALDO,p=komponen,2027-03,277111728.873182
+L2.E1.INSENTIF_RP,p=komponen,2027-03,18436740.000000
+L2.E1.KLAIM_BARANG,p=komponen,2027-03,23530670.138723
+L2.E1.OVH_GERAK,p=komponen,2027-03,765679.947462
+L2.E1.OVH_PRODUK,p=komponen,2027-03,90023547.791582
+L2.E1.UPAH_PRODUK,p=komponen,2027-03,97221950.606044
+L2.E1.BEBAN_GARANSI,p=perangkat jaringan,2027-03,4868747.798688
+L2.E1.STOK_TARGET,p=perangkat jaringan,2027-03,1765.523613
+L2.E1.BELI_UNIT,p=perangkat jaringan,2027-03,506.288508
+L2.E1.STOK_UNIT,p=perangkat jaringan,2027-03,1765.523613
+L2.E1.HARGA_BELI,p=perangkat jaringan,2027-03,2498062.500000
+L2.E1.BELI_RP,p=perangkat jaringan,2027-03,1264740336.370318
+L2.E1.RABAT_BELI_RP,p=perangkat jaringan,2027-03,18943730.438475
+L2.E1.KLAIM_TERIMA_RP,p=perangkat jaringan,2027-03,3794221.009111
+L2.E1.PP_RP,p=perangkat jaringan,2027-03,0.000000
+L2.E1.HPP_UNIT,p=perangkat jaringan,2027-03,2456153.158768
+L2.E1.HPP_BARANG,p=perangkat jaringan,2027-03,2258846877.962165
+L2.E1.SALDO_DAGANG,p=perangkat jaringan,2027-03,4336396398.711934
+L2.E1.PENYISIHAN_SALDO,p=perangkat jaringan,2027-03,52036756.784543
+L2.E1.INSENTIF_RP,p=perangkat jaringan,2027-03,32467680.000000
+L2.E1.KLAIM_BARANG,p=perangkat jaringan,2027-03,8819409.358238
+L2.E1.OVH_GERAK,p=perangkat jaringan,2027-03,276862.638294
+L2.E1.OVH_PRODUK,p=perangkat jaringan,2027-03,26910639.433150
+L2.E1.UPAH_PRODUK,p=perangkat jaringan,2027-03,19268061.872299
+L2.E1.KLAIM_TERHITUNG,r=prinsipal perangkat,2027-03,649062871.200286
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal perangkat,2027-03,923344278.062343
+L3.OPS36.PENCAPAIAN_TARGET,r=prinsipal perangkat,2027-03,0.669866
+L3.OPS36.REBATE_RATE,r=prinsipal perangkat,2027-03,0.013397
+L2.E1.KLAIM_TERHITUNG,r=prinsipal jaringan,2027-03,199664588.352307
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal jaringan,2027-03,370989686.744932
+L3.OPS36.PENCAPAIAN_TARGET,r=prinsipal jaringan,2027-03,0.599134
+L3.OPS36.REBATE_RATE,r=prinsipal jaringan,2027-03,0.014978
+L2.E1.SALDO_PEMBIAYAAN,,2027-03,17741554055.502222
+L2.E1.UPAH_VARIABEL,,2027-03,7083634.134840
+L2.E1.FAKTOR_SERAP,,2027-03,0.824875
+L2.E1.IDLE,,2027-03,46660259.978511

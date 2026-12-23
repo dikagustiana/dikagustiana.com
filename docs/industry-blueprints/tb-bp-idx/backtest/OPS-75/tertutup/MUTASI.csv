@@ -1,0 +1,27 @@
+nama,id,lama,baru
+tarif usulan diabaikan,L3.OPS75.TARIF_BERLAKU,"JIKA(KOSONG(L3.OPS75.TARIF_USUL[t,c]), L3.OPS75.TARIF_LAMA[t,c], L3.OPS75.TARIF_USUL[t,c])","L3.OPS75.TARIF_LAMA[t,c]"
+lajur tutup tidak mengurangi kapasitas,L2.E5.UNIT_TERSEDIA, - L2.E5.UNIT_TUTUP[t],
+minimum tagihan kontrak diabaikan,L2.E5.TAGIH,"MAKS(L2.E5.TERJUAL[t,c], L2.E5.MIN_TAGIH[t,c])","L2.E5.TERJUAL[t,c]"
+transaksi tak terbayar dihitung sebelum potongan,L2.E5.KLAIM," - L2.E5.DISKON[t,c]",
+omzet penyewa dari ruang ditagih,L2.E5.VOL_LAYANAN,"L2.E5.TERJUAL[t,c]","L2.E5.TAGIH[t,c]"
+dasar tagihan tidak dikurangi penerimaan di muka yang diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+aset kontrak termasuk bagi hasil omzet,L2.E5.ASET_KONTRAK,"JUMLAH_t(L2.E5.PDPT_NETO[t,c])",L2.E5.PDPT_NETO_KANAL[c]
+bagian mengikuti kegiatan tidak masuk overhead per tipe,L2.E5.OVH_T, + L2.E5.OVH_GERAK[t],
+faktor serap tanpa utilisasi normal,L2.E5.FAKTOR_SERAP,L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL,L2.E5.OKUPANSI_TOTAL
+pendapatan konstruksi tanpa margin,L2.E5.PDPT_KONSTRUKSI, * (L1.0.SATU + L2.E5.MARGIN_KONSTRUKSI[o]),
+utang kontraktor tanpa PPN,L2.E5.UTANG_KONTRAKTOR,"MIN(AWAL(L2.E5.UTANG_KONTRAKTOR[o]) + L2.E5.BIAYA_KONSTRUKSI[o] * (L1.0.SATU + L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN), L2.E5.BIAYA_KONSTRUKSI[o] * (L1.0.SATU + L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN) * L2.E5.HARI_BAYAR_KONTRAKTOR / L1.1.HARI_KAL)","MIN(AWAL(L2.E5.UTANG_KONTRAKTOR[o]) + L2.E5.BIAYA_KONSTRUKSI[o], L2.E5.BIAYA_KONSTRUKSI[o] * L2.E5.HARI_BAYAR_KONTRAKTOR / L1.1.HARI_KAL)"
+utang kontraktor tanpa batas tagihan,L2.E5.UTANG_KONTRAKTOR,"MIN(AWAL(L2.E5.UTANG_KONTRAKTOR[o]) + L2.E5.BIAYA_KONSTRUKSI[o] * (L1.0.SATU + L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN), L2.E5.BIAYA_KONSTRUKSI[o] * (L1.0.SATU + L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN) * L2.E5.HARI_BAYAR_KONTRAKTOR / L1.1.HARI_KAL)",L2.E5.BIAYA_KONSTRUKSI[o] * (L1.0.SATU + L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN) * L2.E5.HARI_BAYAR_KONTRAKTOR / L1.1.HARI_KAL
+batas utang kontraktor tanpa saldo bulan lalu,L2.E5.UTANG_KONTRAKTOR,AWAL(L2.E5.UTANG_KONTRAKTOR[o]) + ,
+bunga dikapitalisasi setahun penuh dalam sebulan,L2.E5.BUNGA_KAPITAL, / L1.0.BULAN_PER_TAHUN,
+bagian dijamin ikut menjadi hak konsesi,L2.E5.TAMBAH_HAK, * (L1.0.SATU - L2.E5.PORSI_DIJAMIN[o]),
+lalu lintas konsesi tanpa ruang komersial,L2.E5.LALIN_PERIODE,"JUMLAH_t(JUMLAH_c(L2.E5.TERJUAL[t,c]))","(JUMLAH_t(JUMLAH_c(L2.E5.TERJUAL[t,c])) - JUMLAH_c(L2.E5.TERJUAL[t=ruang komersial,c]))"
+amortisasi tanpa penambahan hak bulan itu,L2.E5.AMORT_HAK,(AWAL(L2.E5.SALDO_HAK[o]) + L2.E5.TAMBAH_HAK[o]),AWAL(L2.E5.SALDO_HAK[o])
+bunga efektif atas saldo sesudah penambahan,L2.E5.BUNGA_EFEKTIF,AWAL(L2.E5.SALDO_PIUT_KONS[o]),(AWAL(L2.E5.SALDO_PIUT_KONS[o]) + L2.E5.TAMBAH_PIUT[o])
+bagi hasil termasuk pendapatan konstruksi dan kompensasi,L2.E5.BAGI_HASIL,L2.E5.PDPT_NETO_KANAL[c],L2.E5.IF_PDPT_NETO[c]
+bagi hasil disetor bulan itu juga,L2.E5.SETOR_BAGI,AWAL(L2.E5.SALDO_UTANG_BAGI[o]),L2.E5.BAGI_HASIL[o]
+akresi termasuk kewajiban baru,L2.E5.AKRESI_LIAB,AWAL(L2.E5.SALDO_LIAB_KONS[o]),(AWAL(L2.E5.SALDO_LIAB_KONS[o]) + L2.E5.KEWAJIBAN_KONSESI[o])
+akresi provisi tidak masuk beban keuangan,L2.E5.BLOK_BEBAN_KEU, + L2.E5.AKRESI_PROVISI[o],
+denda pelayanan tidak mengurangi laba lain,L2.E5.BLOK_PL_LAIN, - JUMLAH_o(L2.E5.BEBAN_DENDA[o]),
+biaya layanan pembayaran atas pendapatan kotor,L2.E5.BIAYA_PEMBAYARAN,"L2.E5.PDPT_NETO[t,c]","L2.E5.PDPT_KOTOR[t,c]"
+biaya layanan pembayaran tidak masuk biaya operasi tunai,L2.E5.BLOK_OVH_TUNAI,JUMLAH_c(L2.E5.BIAYA_PEMBAYARAN[c]),L1.0.NOL
+PPN masukan tanpa pekerjaan pemeliharaan besar,L2.E5.BLOK_PPN_MASUKAN, + L2.E5.PAKAI_PROVISI[o],
