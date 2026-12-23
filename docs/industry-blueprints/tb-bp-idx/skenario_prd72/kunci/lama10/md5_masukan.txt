@@ -1,0 +1,5 @@
+13133f7fe892524b2d3afd8f7e58781b  ../../backtest/PRD-72/masukan/anggota.csv
+edbae9e0075907510eb70029e6e9acc0  ../../backtest/PRD-72/masukan/isian.csv
+8bebc78d0ab49635eadbc0e1015b3705  ../../backtest/PRD-72/masukan/periode.csv
+7de9df49fb2cba55aa0341c0f229bb25  ../../backtest/PRD-72/masukan/saldo_awal.csv
+1e6b125c6102f7439e8654f73ac85557  ../../backtest/PRD-72/masukan/tb_awal.csv

@@ -1,0 +1,466 @@
+id,indeks,periode,nilai
+L2.E2.AFKIR,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.AFKIR,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.AFKIR,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.AFKIR,p=obat lisensi prinsipal,2027-01,10733919.694855
+L2.E2.AFKIR,p=obat lisensi prinsipal,2027-02,10252309.468115
+L2.E2.AFKIR,p=obat lisensi prinsipal,2027-03,12820121.888534
+L2.E2.AFKIR,p=obat produksi sendiri,2027-01,10202124.879516
+L2.E2.AFKIR,p=obat produksi sendiri,2027-02,11372286.918500
+L2.E2.AFKIR,p=obat produksi sendiri,2027-03,14072551.273552
+L2.E2.AMORT_PENGEMBANGAN,,2027-01,152308387.312500
+L2.E2.AMORT_PENGEMBANGAN,,2027-02,154616774.625000
+L2.E2.AMORT_PENGEMBANGAN,,2027-03,156925161.937500
+L2.E2.ASET_HAK,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.ASET_HAK,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.ASET_HAK,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.ASET_HAK,p=obat lisensi prinsipal,2027-01,8115362.672521
+L2.E2.ASET_HAK,p=obat lisensi prinsipal,2027-02,10556892.854205
+L2.E2.ASET_HAK,p=obat lisensi prinsipal,2027-03,10677785.285268
+L2.E2.ASET_HAK,p=obat produksi sendiri,2027-01,15179774.518312
+L2.E2.ASET_HAK,p=obat produksi sendiri,2027-02,19248048.463197
+L2.E2.ASET_HAK,p=obat produksi sendiri,2027-03,19253879.940456
+L2.E2.BEBAN_HAK_KEMBALI,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.BEBAN_HAK_KEMBALI,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.BEBAN_HAK_KEMBALI,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.BEBAN_HAK_KEMBALI,p=obat lisensi prinsipal,2027-01,3884637.327479
+L2.E2.BEBAN_HAK_KEMBALI,p=obat lisensi prinsipal,2027-02,-2441530.181684
+L2.E2.BEBAN_HAK_KEMBALI,p=obat lisensi prinsipal,2027-03,-120892.431062
+L2.E2.BEBAN_HAK_KEMBALI,p=obat produksi sendiri,2027-01,-6179774.518312
+L2.E2.BEBAN_HAK_KEMBALI,p=obat produksi sendiri,2027-02,-4068273.944885
+L2.E2.BEBAN_HAK_KEMBALI,p=obat produksi sendiri,2027-03,-5831.477259
+L2.E2.BEBAN_ROYALTI,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.BEBAN_ROYALTI,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.BEBAN_ROYALTI,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.BEBAN_ROYALTI,p=obat lisensi prinsipal,2027-01,450000000.000000
+L2.E2.BEBAN_ROYALTI,p=obat lisensi prinsipal,2027-02,523120788.000000
+L2.E2.BEBAN_ROYALTI,p=obat lisensi prinsipal,2027-03,569904060.000000
+L2.E2.BEBAN_ROYALTI,p=obat produksi sendiri,2027-01,0.000000
+L2.E2.BEBAN_ROYALTI,p=obat produksi sendiri,2027-02,0.000000
+L2.E2.BEBAN_ROYALTI,p=obat produksi sendiri,2027-03,0.000000
+L2.E2.BEBAN_USANG,,2027-01,31332253.195047
+L2.E2.BEBAN_USANG,,2027-02,-5518268.997043
+L2.E2.BEBAN_USANG,,2027-03,-16837985.897874
+L2.E2.BELI_RP,m=bahan aktif impor,2027-01,4422824286.179562
+L2.E2.BELI_RP,m=bahan aktif impor,2027-02,2341206281.555121
+L2.E2.BELI_RP,m=bahan aktif impor,2027-03,2218401805.589111
+L2.E2.BELI_RP,m=eksipien dan bahan pembantu,2027-01,399685333.015428
+L2.E2.BELI_RP,m=eksipien dan bahan pembantu,2027-02,325049630.989527
+L2.E2.BELI_RP,m=eksipien dan bahan pembantu,2027-03,261560218.092306
+L2.E2.BELI_RP,m=kemasan primer dan sekunder,2027-01,1322498808.069939
+L2.E2.BELI_RP,m=kemasan primer dan sekunder,2027-02,1358783336.371387
+L2.E2.BELI_RP,m=kemasan primer dan sekunder,2027-03,1144188524.271713
+L2.E2.BIAYA_PROD,p=jasa produksi maklon,2027-01,940898003.888827
+L2.E2.BIAYA_PROD,p=jasa produksi maklon,2027-02,1042437165.612054
+L2.E2.BIAYA_PROD,p=jasa produksi maklon,2027-03,1239272030.061454
+L2.E2.BIAYA_PROD,p=obat lisensi prinsipal,2027-01,1973696908.624397
+L2.E2.BIAYA_PROD,p=obat lisensi prinsipal,2027-02,3028134969.553487
+L2.E2.BIAYA_PROD,p=obat lisensi prinsipal,2027-03,2270610303.756270
+L2.E2.BIAYA_PROD,p=obat produksi sendiri,2027-01,5181723625.207855
+L2.E2.BIAYA_PROD,p=obat produksi sendiri,2027-02,6014228457.211482
+L2.E2.BIAYA_PROD,p=obat produksi sendiri,2027-03,5120770561.921158
+L2.E2.CAD_USANG_BAHAN,m=bahan aktif impor,2027-01,95853411.666718
+L2.E2.CAD_USANG_BAHAN,m=bahan aktif impor,2027-02,79534730.366217
+L2.E2.CAD_USANG_BAHAN,m=bahan aktif impor,2027-03,71970812.562812
+L2.E2.CAD_USANG_BAHAN,m=eksipien dan bahan pembantu,2027-01,1858151.044474
+L2.E2.CAD_USANG_BAHAN,m=eksipien dan bahan pembantu,2027-02,1563309.786798
+L2.E2.CAD_USANG_BAHAN,m=eksipien dan bahan pembantu,2027-03,1412021.742915
+L2.E2.CAD_USANG_BAHAN,m=kemasan primer dan sekunder,2027-01,29952996.864409
+L2.E2.CAD_USANG_BAHAN,m=kemasan primer dan sekunder,2027-02,26002406.191120
+L2.E2.CAD_USANG_BAHAN,m=kemasan primer dan sekunder,2027-03,24042381.972076
+L2.E2.CAD_USANG_JADI,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.CAD_USANG_JADI,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.CAD_USANG_JADI,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.CAD_USANG_JADI,p=obat lisensi prinsipal,2027-01,54535237.159343
+L2.E2.CAD_USANG_JADI,p=obat lisensi prinsipal,2027-02,61821164.554227
+L2.E2.CAD_USANG_JADI,p=obat lisensi prinsipal,2027-03,57897324.657896
+L2.E2.CAD_USANG_JADI,p=obat produksi sendiri,2027-01,59032456.460103
+L2.E2.CAD_USANG_JADI,p=obat produksi sendiri,2027-02,66792373.299641
+L2.E2.CAD_USANG_JADI,p=obat produksi sendiri,2027-03,63553457.364430
+L2.E2.DISKON,p=jasa produksi maklon|c=apotek dan klinik,2027-01,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=apotek dan klinik,2027-02,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=apotek dan klinik,2027-03,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=distributor,2027-01,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=distributor,2027-02,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=distributor,2027-03,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=pemberi maklon,2027-01,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=pemberi maklon,2027-02,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=pemberi maklon,2027-03,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-01,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-02,0.000000
+L2.E2.DISKON,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-03,0.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=apotek dan klinik,2027-01,38640000.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=apotek dan klinik,2027-02,49680000.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=apotek dan klinik,2027-03,55200000.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=distributor,2027-01,326400000.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=distributor,2027-02,408000000.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=distributor,2027-03,435200000.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=pemberi maklon,2027-01,0.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=pemberi maklon,2027-02,0.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=pemberi maklon,2027-03,0.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-01,109200000.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-02,132600000.000000
+L2.E2.DISKON,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-03,148200000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=apotek dan klinik,2027-01,59400000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=apotek dan klinik,2027-02,70200000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=apotek dan klinik,2027-03,77700000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=distributor,2027-01,672000000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=distributor,2027-02,640000000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=distributor,2027-03,665600000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=pemberi maklon,2027-01,0.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=pemberi maklon,2027-02,0.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=pemberi maklon,2027-03,0.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-01,112000000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-02,133000000.000000
+L2.E2.DISKON,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-03,147000000.000000
+L2.E2.ENERGI,p=jasa produksi maklon,2027-01,42480259.410532
+L2.E2.ENERGI,p=jasa produksi maklon,2027-02,51148261.521243
+L2.E2.ENERGI,p=jasa produksi maklon,2027-03,51352581.928770
+L2.E2.ENERGI,p=obat lisensi prinsipal,2027-01,25676354.777612
+L2.E2.ENERGI,p=obat lisensi prinsipal,2027-02,40397753.415432
+L2.E2.ENERGI,p=obat lisensi prinsipal,2027-03,28759793.941217
+L2.E2.ENERGI,p=obat produksi sendiri,2027-01,112765272.649603
+L2.E2.ENERGI,p=obat produksi sendiri,2027-02,136091986.148905
+L2.E2.ENERGI,p=obat produksi sendiri,2027-03,106437984.187637
+L2.E2.FAKTOR_SERAP,,2027-01,0.872370
+L2.E2.FAKTOR_SERAP,,2027-02,1.000000
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.HARGA_BAHAN,m=bahan aktif impor,2027-01,1360800.000000
+L2.E2.HARGA_BAHAN,m=bahan aktif impor,2027-02,1373400.000000
+L2.E2.HARGA_BAHAN,m=bahan aktif impor,2027-03,1369200.000000
+L2.E2.HARGA_BAHAN,m=eksipien dan bahan pembantu,2027-01,90000.000000
+L2.E2.HARGA_BAHAN,m=eksipien dan bahan pembantu,2027-02,90000.000000
+L2.E2.HARGA_BAHAN,m=eksipien dan bahan pembantu,2027-03,90000.000000
+L2.E2.HARGA_BAHAN,m=kemasan primer dan sekunder,2027-01,2200.000000
+L2.E2.HARGA_BAHAN,m=kemasan primer dan sekunder,2027-02,2200.000000
+L2.E2.HARGA_BAHAN,m=kemasan primer dan sekunder,2027-03,2300.000000
+L2.E2.HARGA_RATA,m=bahan aktif impor,2027-01,1353794.719417
+L2.E2.HARGA_RATA,m=bahan aktif impor,2027-02,1357598.999369
+L2.E2.HARGA_RATA,m=bahan aktif impor,2027-03,1360112.288926
+L2.E2.HARGA_RATA,m=eksipien dan bahan pembantu,2027-01,90000.000000
+L2.E2.HARGA_RATA,m=eksipien dan bahan pembantu,2027-02,90000.000000
+L2.E2.HARGA_RATA,m=eksipien dan bahan pembantu,2027-03,90000.000000
+L2.E2.HARGA_RATA,m=kemasan primer dan sekunder,2027-01,2174.023604
+L2.E2.HARGA_RATA,m=kemasan primer dan sekunder,2027-02,2186.303446
+L2.E2.HARGA_RATA,m=kemasan primer dan sekunder,2027-03,2238.092626
+L2.E2.HPP,p=jasa produksi maklon,2027-01,896600631.122700
+L2.E2.HPP,p=jasa produksi maklon,2027-02,1003143366.342317
+L2.E2.HPP,p=jasa produksi maklon,2027-03,1221511977.698175
+L2.E2.HPP,p=obat lisensi prinsipal,2027-01,2012609942.785267
+L2.E2.HPP,p=obat lisensi prinsipal,2027-02,2354234026.011617
+L2.E2.HPP,p=obat lisensi prinsipal,2027-03,2658988243.547811
+L2.E2.HPP,p=obat produksi sendiri,2027-01,4399666354.291265
+L2.E2.HPP,p=obat produksi sendiri,2027-02,5036298492.478645
+L2.E2.HPP,p=obat produksi sendiri,2027-03,5629020509.420983
+L2.E2.HPP_UNIT,p=jasa produksi maklon,2027-01,5977.337541
+L2.E2.HPP_UNIT,p=jasa produksi maklon,2027-02,5573.018702
+L2.E2.HPP_UNIT,p=jasa produksi maklon,2027-03,6429.010409
+L2.E2.HPP_UNIT,p=obat lisensi prinsipal,2027-01,22362.332698
+L2.E2.HPP_UNIT,p=obat lisensi prinsipal,2027-02,21019.946661
+L2.E2.HPP_UNIT,p=obat lisensi prinsipal,2027-03,21794.985603
+L2.E2.HPP_UNIT,p=obat produksi sendiri,2027-01,12752.656099
+L2.E2.HPP_UNIT,p=obat produksi sendiri,2027-02,12283.654860
+L2.E2.HPP_UNIT,p=obat produksi sendiri,2027-03,12940.277033
+L2.E2.IDLE,,2027-01,355483218.631236
+L2.E2.IDLE,,2027-02,0.000000
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=granulasi dan pencampuran,2027-01,157185.703448
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=granulasi dan pencampuran,2027-02,188693.016327
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=granulasi dan pencampuran,2027-03,188880.142164
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=kemas,2027-01,155226.776619
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=kemas,2027-02,186341.429611
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=kemas,2027-03,186526.223393
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=kompresi dan pengisian,2027-01,156399.774931
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=kompresi dan pengisian,2027-02,187749.551245
+L2.E2.INPUT_STASIUN,p=jasa produksi maklon|s=kompresi dan pengisian,2027-03,187935.741453
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=granulasi dan pencampuran,2027-01,95911.692144
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=granulasi dan pencampuran,2027-02,150450.787853
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=granulasi dan pencampuran,2027-03,106787.910643
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=kemas,2027-01,93528.286594
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=kemas,2027-02,146712.085774
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=kemas,2027-03,104134.231063
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=kompresi dan pengisian,2027-01,94952.575223
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=kompresi dan pengisian,2027-02,148946.279974
+L2.E2.INPUT_STASIUN,p=obat lisensi prinsipal|s=kompresi dan pengisian,2027-03,105720.031536
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=granulasi dan pencampuran,2027-01,421224.438149
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=granulasi dan pencampuran,2027-02,506838.742392
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=granulasi dan pencampuran,2027-03,395214.582123
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=kemas,2027-01,410757.010861
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=kemas,2027-02,494243.799643
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=kemas,2027-03,385393.499757
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=kompresi dan pengisian,2027-01,417012.193767
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=kompresi dan pengisian,2027-02,501770.354968
+L2.E2.INPUT_STASIUN,p=obat produksi sendiri|s=kompresi dan pengisian,2027-03,391262.436301
+L2.E2.INPUT_UNIT,p=jasa produksi maklon,2027-01,157185.703448
+L2.E2.INPUT_UNIT,p=jasa produksi maklon,2027-02,188693.016327
+L2.E2.INPUT_UNIT,p=jasa produksi maklon,2027-03,188880.142164
+L2.E2.INPUT_UNIT,p=obat lisensi prinsipal,2027-01,95911.692144
+L2.E2.INPUT_UNIT,p=obat lisensi prinsipal,2027-02,150450.787853
+L2.E2.INPUT_UNIT,p=obat lisensi prinsipal,2027-03,106787.910643
+L2.E2.INPUT_UNIT,p=obat produksi sendiri,2027-01,421224.438149
+L2.E2.INPUT_UNIT,p=obat produksi sendiri,2027-02,506838.742392
+L2.E2.INPUT_UNIT,p=obat produksi sendiri,2027-03,395214.582123
+L2.E2.JAM_MESIN_P,p=jasa produksi maklon,2027-01,234.210235
+L2.E2.JAM_MESIN_P,p=jasa produksi maklon,2027-02,281.156840
+L2.E2.JAM_MESIN_P,p=jasa produksi maklon,2027-03,281.435662
+L2.E2.JAM_MESIN_P,p=obat lisensi prinsipal,2027-01,141.957936
+L2.E2.JAM_MESIN_P,p=obat lisensi prinsipal,2027-02,222.680707
+L2.E2.JAM_MESIN_P,p=obat lisensi prinsipal,2027-03,158.055719
+L2.E2.JAM_MESIN_P,p=obat produksi sendiri,2027-01,623.450079
+L2.E2.JAM_MESIN_P,p=obat produksi sendiri,2027-02,750.166954
+L2.E2.JAM_MESIN_P,p=obat produksi sendiri,2027-03,584.953151
+L2.E2.JAM_ORANG_P,p=jasa produksi maklon,2027-01,1231.185316
+L2.E2.JAM_ORANG_P,p=jasa produksi maklon,2027-02,1477.972015
+L2.E2.JAM_ORANG_P,p=jasa produksi maklon,2027-03,1479.437712
+L2.E2.JAM_ORANG_P,p=obat lisensi prinsipal,2027-01,744.823346
+L2.E2.JAM_ORANG_P,p=obat lisensi prinsipal,2027-02,1168.358692
+L2.E2.JAM_ORANG_P,p=obat lisensi prinsipal,2027-03,829.285013
+L2.E2.JAM_ORANG_P,p=obat produksi sendiri,2027-01,3271.111044
+L2.E2.JAM_ORANG_P,p=obat produksi sendiri,2027-02,3935.967759
+L2.E2.JAM_ORANG_P,p=obat produksi sendiri,2027-03,3069.125785
+L2.E2.KAPITAL_PENGEMBANGAN,,2027-01,138503238.750000
+L2.E2.KAPITAL_PENGEMBANGAN,,2027-02,138503238.750000
+L2.E2.KAPITAL_PENGEMBANGAN,,2027-03,138503238.750000
+L2.E2.LIAB_DISKON,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.LIAB_DISKON,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.LIAB_DISKON,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.LIAB_DISKON,p=obat lisensi prinsipal,2027-01,917883870.967742
+L2.E2.LIAB_DISKON,p=obat lisensi prinsipal,2027-02,1264885714.285714
+L2.E2.LIAB_DISKON,p=obat lisensi prinsipal,2027-03,1236000000.000000
+L2.E2.LIAB_DISKON,p=obat produksi sendiri,2027-01,1632387096.774194
+L2.E2.LIAB_DISKON,p=obat produksi sendiri,2027-02,1806857142.857143
+L2.E2.LIAB_DISKON,p=obat produksi sendiri,2027-03,1723161290.322581
+L2.E2.LIAB_RETUR,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.LIAB_RETUR,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.LIAB_RETUR,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.LIAB_RETUR,p=obat lisensi prinsipal,2027-01,114926516.129032
+L2.E2.LIAB_RETUR,p=obat lisensi prinsipal,2027-02,159171750.000000
+L2.E2.LIAB_RETUR,p=obat lisensi prinsipal,2027-03,155321129.032258
+L2.E2.LIAB_RETUR,p=obat produksi sendiri,2027-01,175015161.290323
+L2.E2.LIAB_RETUR,p=obat produksi sendiri,2027-02,234213750.000000
+L2.E2.LIAB_RETUR,p=obat produksi sendiri,2027-03,223409032.258065
+L2.E2.OVH_PRODUK,p=jasa produksi maklon,2027-01,681624805.946720
+L2.E2.OVH_PRODUK,p=jasa produksi maklon,2027-02,762127545.921385
+L2.E2.OVH_PRODUK,p=jasa produksi maklon,2027-03,928142009.634937
+L2.E2.OVH_PRODUK,p=obat lisensi prinsipal,2027-01,419315376.049986
+L2.E2.OVH_PRODUK,p=obat lisensi prinsipal,2027-02,607766688.252295
+L2.E2.OVH_PRODUK,p=obat lisensi prinsipal,2027-03,528928350.292441
+L2.E2.OVH_PRODUK,p=obat produksi sendiri,2027-01,1802188125.408825
+L2.E2.OVH_PRODUK,p=obat produksi sendiri,2027-02,2019482057.952031
+L2.E2.OVH_PRODUK,p=obat produksi sendiri,2027-03,1923849892.731318
+L2.E2.PAKAI_M,m=bahan aktif impor,2027-01,2169.814284
+L2.E2.PAKAI_M,m=bahan aktif impor,2027-02,2926.544888
+L2.E2.PAKAI_M,m=bahan aktif impor,2027-03,2187.167641
+L2.E2.PAKAI_M,m=eksipien dan bahan pembantu,2027-01,3311.723601
+L2.E2.PAKAI_M,m=eksipien dan bahan pembantu,2027-02,4266.865361
+L2.E2.PAKAI_M,m=eksipien dan bahan pembantu,2027-03,3242.420299
+L2.E2.PAKAI_M,m=kemasan primer dan sekunder,2027-01,562251.929003
+L2.E2.PAKAI_M,m=kemasan primer dan sekunder,2027-02,711846.689275
+L2.E2.PAKAI_M,m=kemasan primer dan sekunder,2027-03,555021.593309
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=apotek dan klinik,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=apotek dan klinik,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=apotek dan klinik,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=distributor,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=distributor,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=distributor,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=pemberi maklon,2027-01,1200000000.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=pemberi maklon,2027-02,1440000000.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=pemberi maklon,2027-03,1520000000.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=apotek dan klinik,2027-01,1288000000.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=apotek dan klinik,2027-02,1656000000.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=apotek dan klinik,2027-03,1840000000.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=distributor,2027-01,4080000000.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=distributor,2027-02,5100000000.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=distributor,2027-03,5440000000.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=pemberi maklon,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=pemberi maklon,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=pemberi maklon,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-01,2184000000.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-02,2652000000.000000
+L2.E2.PDPT_KOTOR,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-03,2964000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=apotek dan klinik,2027-01,1980000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=apotek dan klinik,2027-02,2340000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=apotek dan klinik,2027-03,2590000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=distributor,2027-01,6720000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=distributor,2027-02,8000000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=distributor,2027-03,8320000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=pemberi maklon,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=pemberi maklon,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=pemberi maklon,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-01,2240000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-02,2660000000.000000
+L2.E2.PDPT_KOTOR,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-03,2940000000.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=apotek dan klinik,2027-01,0.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=apotek dan klinik,2027-02,0.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=apotek dan klinik,2027-03,0.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=distributor,2027-01,0.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=distributor,2027-02,0.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=distributor,2027-03,0.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=pemberi maklon,2027-01,1200000000.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=pemberi maklon,2027-02,1440000000.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=pemberi maklon,2027-03,1520000000.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-01,0.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-02,0.000000
+L2.E2.PDPT_NETO,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-03,0.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=apotek dan klinik,2027-01,1236866400.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=apotek dan klinik,2027-02,1590256800.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=apotek dan klinik,2027-03,1766952000.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=distributor,2027-01,3697296000.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=distributor,2027-02,4621620000.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=distributor,2027-03,4929728000.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=pemberi maklon,2027-01,0.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=pemberi maklon,2027-02,0.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=pemberi maklon,2027-03,0.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-01,2064426000.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-02,2506803000.000000
+L2.E2.PDPT_NETO,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-03,2801721000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=apotek dan klinik,2027-01,1901394000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=apotek dan klinik,2027-02,2247102000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=apotek dan klinik,2027-03,2487177000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=distributor,2027-01,5957280000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=distributor,2027-02,7249600000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=distributor,2027-03,7539584000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=pemberi maklon,2027-01,0.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=pemberi maklon,2027-02,0.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=pemberi maklon,2027-03,0.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-01,2117360000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-02,2514365000.000000
+L2.E2.PDPT_NETO,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-03,2779035000.000000
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-01,323136229.500000
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-02,323136229.500000
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-03,323136229.500000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-01,70210000.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-02,70420630.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-03,70631891.890000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-01,90270000.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-02,90540810.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-03,90812432.430000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-01,451350000.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-02,452704050.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-03,454062162.150000
+L2.E2.POOL_NILAI,g=mutu dan laboratorium,2027-01,651950000.000000
+L2.E2.POOL_NILAI,g=mutu dan laboratorium,2027-02,653905850.000000
+L2.E2.POOL_NILAI,g=mutu dan laboratorium,2027-03,655867567.550000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-01,60180000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-02,60360540.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-03,60541621.620000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-01,220660000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-02,221321980.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-03,221985945.940000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-01,633333333.333333
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-02,706114274.049920
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-03,739447607.383253
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-01,90270000.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-02,90540810.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-03,90812432.430000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-01,461715456.750000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-02,461715456.750000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-03,461715456.750000
+L2.E2.RETUR,p=jasa produksi maklon|c=apotek dan klinik,2027-01,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=apotek dan klinik,2027-02,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=apotek dan klinik,2027-03,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=distributor,2027-01,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=distributor,2027-02,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=distributor,2027-03,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=pemberi maklon,2027-01,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=pemberi maklon,2027-02,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=pemberi maklon,2027-03,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-01,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-02,0.000000
+L2.E2.RETUR,p=jasa produksi maklon|c=rumah sakit dan program jaminan,2027-03,0.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=apotek dan klinik,2027-01,12493600.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=apotek dan klinik,2027-02,16063200.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=apotek dan klinik,2027-03,17848000.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=distributor,2027-01,56304000.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=distributor,2027-02,70380000.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=distributor,2027-03,75072000.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=pemberi maklon,2027-01,0.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=pemberi maklon,2027-02,0.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=pemberi maklon,2027-03,0.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-01,10374000.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-02,12597000.000000
+L2.E2.RETUR,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-03,14079000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=apotek dan klinik,2027-01,19206000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=apotek dan klinik,2027-02,22698000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=apotek dan klinik,2027-03,25123000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=distributor,2027-01,90720000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=distributor,2027-02,110400000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=distributor,2027-03,114816000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=pemberi maklon,2027-01,0.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=pemberi maklon,2027-02,0.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=pemberi maklon,2027-03,0.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-01,10640000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-02,12635000.000000
+L2.E2.RETUR,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-03,13965000.000000
+L2.E2.SALDO_BAHAN,m=bahan aktif impor,2027-01,9585341166.671776
+L2.E2.SALDO_BAHAN,m=bahan aktif impor,2027-02,7953473036.621712
+L2.E2.SALDO_BAHAN,m=bahan aktif impor,2027-03,7197081256.281242
+L2.E2.SALDO_BAHAN,m=eksipien dan bahan pembantu,2027-01,371630208.894892
+L2.E2.SALDO_BAHAN,m=eksipien dan bahan pembantu,2027-02,312661957.359697
+L2.E2.SALDO_BAHAN,m=eksipien dan bahan pembantu,2027-03,282404348.582952
+L2.E2.SALDO_BAHAN,m=kemasan primer dan sekunder,2027-01,1497649843.220459
+L2.E2.SALDO_BAHAN,m=kemasan primer dan sekunder,2027-02,1300120309.556023
+L2.E2.SALDO_BAHAN,m=kemasan primer dan sekunder,2027-03,1202119098.603805
+L2.E2.SALDO_JADI,p=jasa produksi maklon,2027-01,208242727.228498
+L2.E2.SALDO_JADI,p=jasa produksi maklon,2027-02,226901475.720286
+L2.E2.SALDO_JADI,p=jasa produksi maklon,2027-03,236421673.102873
+L2.E2.SALDO_JADI,p=obat lisensi prinsipal,2027-01,3635682477.289515
+L2.E2.SALDO_JADI,p=obat lisensi prinsipal,2027-02,4121410970.281817
+L2.E2.SALDO_JADI,p=obat lisensi prinsipal,2027-03,3859821643.859726
+L2.E2.SALDO_JADI,p=obat produksi sendiri,2027-01,5903245646.010253
+L2.E2.SALDO_JADI,p=obat produksi sendiri,2027-02,6679237329.964056
+L2.E2.SALDO_JADI,p=obat produksi sendiri,2027-03,6355345736.443045
+L2.E2.SALDO_PENGEMBANGAN,,2027-01,5986194851.437500
+L2.E2.SALDO_PENGEMBANGAN,,2027-02,5970081315.562500
+L2.E2.SALDO_PENGEMBANGAN,,2027-03,5951659392.375000
+L2.E2.SALDO_UTANG_ROYALTI,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.SALDO_UTANG_ROYALTI,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.SALDO_UTANG_ROYALTI,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.SALDO_UTANG_ROYALTI,p=obat lisensi prinsipal,2027-01,653225806.451613
+L2.E2.SALDO_UTANG_ROYALTI,p=obat lisensi prinsipal,2027-02,840729837.857143
+L2.E2.SALDO_UTANG_ROYALTI,p=obat lisensi prinsipal,2027-03,827280087.096774
+L2.E2.SALDO_UTANG_ROYALTI,p=obat produksi sendiri,2027-01,0.000000
+L2.E2.SALDO_UTANG_ROYALTI,p=obat produksi sendiri,2027-02,0.000000
+L2.E2.SALDO_UTANG_ROYALTI,p=obat produksi sendiri,2027-03,0.000000
+L2.E2.SALDO_WIP,p=jasa produksi maklon,2027-01,91054645.537628
+L2.E2.SALDO_WIP,p=jasa produksi maklon,2027-02,111689696.315577
+L2.E2.SALDO_WIP,p=jasa produksi maklon,2027-03,119929551.296270
+L2.E2.SALDO_WIP,p=obat lisensi prinsipal,2027-01,254670568.854761
+L2.E2.SALDO_WIP,p=obat lisensi prinsipal,2027-02,432590709.936212
+L2.E2.SALDO_WIP,p=obat lisensi prinsipal,2027-03,292981974.678228
+L2.E2.SALDO_WIP,p=obat produksi sendiri,2027-01,668609500.026820
+L2.E2.SALDO_WIP,p=obat produksi sendiri,2027-02,859175493.887355
+L2.E2.SALDO_WIP,p=obat produksi sendiri,2027-03,660744588.634988
+L2.E2.UNIT_HAPUS,p=jasa produksi maklon,2027-01,0.000000
+L2.E2.UNIT_HAPUS,p=jasa produksi maklon,2027-02,0.000000
+L2.E2.UNIT_HAPUS,p=jasa produksi maklon,2027-03,0.000000
+L2.E2.UNIT_HAPUS,p=obat lisensi prinsipal,2027-01,480.000000
+L2.E2.UNIT_HAPUS,p=obat lisensi prinsipal,2027-02,487.741935
+L2.E2.UNIT_HAPUS,p=obat lisensi prinsipal,2027-03,588.214286
+L2.E2.UNIT_HAPUS,p=obat produksi sendiri,2027-01,800.000000
+L2.E2.UNIT_HAPUS,p=obat produksi sendiri,2027-02,925.806452
+L2.E2.UNIT_HAPUS,p=obat produksi sendiri,2027-03,1087.500000
+L2.E2.UPAH_PRODUK,p=jasa produksi maklon,2027-01,130080110.808080
+L2.E2.UPAH_PRODUK,p=jasa produksi maklon,2027-02,124479284.475298
+L2.E2.UPAH_PRODUK,p=jasa produksi maklon,2027-03,152509382.956464
+L2.E2.UPAH_PRODUK,p=obat lisensi prinsipal,2027-01,78693842.539402
+L2.E2.UPAH_PRODUK,p=obat lisensi prinsipal,2027-02,98402711.643211
+L2.E2.UPAH_PRODUK,p=obat lisensi prinsipal,2027-03,85487712.442673
+L2.E2.UPAH_PRODUK,p=obat produksi sendiri,2027-01,345607181.652518
+L2.E2.UPAH_PRODUK,p=obat produksi sendiri,2027-02,331499138.881491
+L2.E2.UPAH_PRODUK,p=obat produksi sendiri,2027-03,316384039.600863
+L2.E2.UTIL_PENENTU,,2027-01,0.697896
+L2.E2.UTIL_PENENTU,,2027-02,0.919219
+L2.E2.UTIL_PENENTU,,2027-03,0.834635
+L2.E2.VOL_PROD,p=jasa produksi maklon,2027-01,154838.709677
+L2.E2.VOL_PROD,p=jasa produksi maklon,2027-02,185875.576037
+L2.E2.VOL_PROD,p=jasa produksi maklon,2027-03,186059.907834
+L2.E2.VOL_PROD,p=obat lisensi prinsipal,2027-01,93060.645161
+L2.E2.VOL_PROD,p=obat lisensi prinsipal,2027-02,145978.525346
+L2.E2.VOL_PROD,p=obat lisensi prinsipal,2027-03,103613.559908
+L2.E2.VOL_PROD,p=obat produksi sendiri,2027-01,408703.225806
+L2.E2.VOL_PROD,p=obat produksi sendiri,2027-02,491772.580645
+L2.E2.VOL_PROD,p=obat produksi sendiri,2027-03,383466.532258

@@ -1,0 +1,320 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,9
+L1.1.HARI_LIBUR,,2027-02,8
+L1.1.HARI_LIBUR,,2027-03,11
+L1.1.INFLASI,,2027-01,0.003
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.003
+L1.1.NAIK_UPAH,,2027-01,0.06
+L3.PRD66.VOL_PAK,p=kretek mesin|c=distributor wilayah,2027-01,231000
+L3.PRD66.VOL_PAK,p=kretek mesin|c=distributor wilayah,2027-02,336000
+L3.PRD66.VOL_PAK,p=kretek mesin|c=distributor wilayah,2027-03,301000
+L3.PRD66.VOL_PAK,p=kretek mesin|c=grosir dan pengecer besar,2027-01,99000
+L3.PRD66.VOL_PAK,p=kretek mesin|c=grosir dan pengecer besar,2027-02,144000
+L3.PRD66.VOL_PAK,p=kretek mesin|c=grosir dan pengecer besar,2027-03,129000
+L3.PRD66.VOL_PAK,p=kretek lintingan tangan|c=distributor wilayah,2027-01,117000
+L3.PRD66.VOL_PAK,p=kretek lintingan tangan|c=distributor wilayah,2027-02,159000
+L3.PRD66.VOL_PAK,p=kretek lintingan tangan|c=distributor wilayah,2027-03,141000
+L3.PRD66.VOL_PAK,p=kretek lintingan tangan|c=grosir dan pengecer besar,2027-01,78000
+L3.PRD66.VOL_PAK,p=kretek lintingan tangan|c=grosir dan pengecer besar,2027-02,106000
+L3.PRD66.VOL_PAK,p=kretek lintingan tangan|c=grosir dan pengecer besar,2027-03,94000
+L3.PRD66.VOL_PAK,p=rokok putih mesin|c=distributor wilayah,2027-01,48000
+L3.PRD66.VOL_PAK,p=rokok putih mesin|c=distributor wilayah,2027-02,65600
+L3.PRD66.VOL_PAK,p=rokok putih mesin|c=distributor wilayah,2027-03,60800
+L3.PRD66.VOL_PAK,p=rokok putih mesin|c=grosir dan pengecer besar,2027-01,12000
+L3.PRD66.VOL_PAK,p=rokok putih mesin|c=grosir dan pengecer besar,2027-02,16400
+L3.PRD66.VOL_PAK,p=rokok putih mesin|c=grosir dan pengecer besar,2027-03,15200
+L3.PRD66.HARGA_PAK,p=kretek mesin|c=distributor wilayah,*,13400
+L3.PRD66.HARGA_PAK,p=kretek mesin|c=grosir dan pengecer besar,*,13800
+L3.PRD66.HARGA_PAK,p=kretek lintingan tangan|c=distributor wilayah,*,8600
+L3.PRD66.HARGA_PAK,p=kretek lintingan tangan|c=grosir dan pengecer besar,*,8900
+L3.PRD66.HARGA_PAK,p=rokok putih mesin|c=distributor wilayah,*,16800
+L3.PRD66.HARGA_PAK,p=rokok putih mesin|c=grosir dan pengecer besar,*,17100
+L3.PRD66.HARGA_PAK,p=kretek mesin|c=grosir dan pengecer besar,2027-03,14000
+L3.PRD66.DISKON_KANAL,c=distributor wilayah,*,0.02
+L3.PRD66.DISKON_KANAL,c=grosir dan pengecer besar,*,0.01
+L3.PRD66.RETUR_PAK,p=kretek mesin|c=distributor wilayah,*,0.002
+L3.PRD66.RETUR_PAK,p=kretek mesin|c=grosir dan pengecer besar,*,0.003
+L3.PRD66.RETUR_PAK,p=kretek lintingan tangan|c=distributor wilayah,*,0.003
+L3.PRD66.RETUR_PAK,p=kretek lintingan tangan|c=grosir dan pengecer besar,*,0.004
+L3.PRD66.RETUR_PAK,p=rokok putih mesin|c=distributor wilayah,*,0.004
+L3.PRD66.ISI_PAK,p=kretek mesin,*,12
+L3.PRD66.ISI_PAK,p=kretek lintingan tangan,*,12
+L3.PRD66.ISI_PAK,p=rokok putih mesin,*,16
+L3.PRD66.TARIF_BATANG,p=kretek mesin,*,720
+L3.PRD66.TARIF_BATANG,p=kretek lintingan tangan,*,250
+L3.PRD66.TARIF_BATANG,p=rokok putih mesin,*,760
+L3.PRD66.PAJAK_ROKOK_PCT,p=kretek mesin,*,0.1
+L3.PRD66.PAJAK_ROKOK_PCT,p=kretek lintingan tangan,*,0.1
+L3.PRD66.PAJAK_ROKOK_PCT,p=rokok putih mesin,*,0.1
+L3.PRD66.PORSI_LUNAS_KELUAR,p=rokok putih mesin,*,0.2
+L3.PRD66.PITA_RUSAK,p=kretek mesin,*,0.003
+L3.PRD66.PITA_RUSAK,p=kretek lintingan tangan,*,0.005
+L3.PRD66.PITA_RUSAK,p=rokok putih mesin,*,0.003
+L3.PRD66.HARI_PITA,p=kretek mesin,*,20
+L3.PRD66.HARI_PITA,p=kretek lintingan tangan,*,20
+L3.PRD66.HARI_PITA,p=rokok putih mesin,*,25
+L3.PRD66.TUNDA_PCT,p=kretek mesin,*,0.8
+L3.PRD66.TUNDA_PCT,p=kretek lintingan tangan,*,0.5
+L3.PRD66.TUNDA_PCT,p=rokok putih mesin,*,0.8
+L3.PRD66.HARI_TUNDA,p=kretek mesin,*,60
+L3.PRD66.HARI_TUNDA,p=kretek lintingan tangan,*,60
+L3.PRD66.HARI_TUNDA,p=rokok putih mesin,*,60
+L3.PRD66.JAMINAN_PCT,,*,0.015
+L3.PRD66.REFUND_PCT,p=kretek mesin,*,0.5
+L3.PRD66.REFUND_PCT,p=kretek lintingan tangan,*,0.5
+L3.PRD66.REFUND_PCT,p=rokok putih mesin,*,0.5
+L3.PRD66.HJE_BATANG,p=kretek mesin,*,1250
+L3.PRD66.HJE_BATANG,p=kretek lintingan tangan,*,900
+L3.PRD66.HJE_BATANG,p=rokok putih mesin,*,1000
+L3.PRD66.TARIF_PPN_HT,p=kretek mesin,*,0.099
+L3.PRD66.TARIF_PPN_HT,p=kretek lintingan tangan,*,0.099
+L3.PRD66.TARIF_PPN_HT,p=rokok putih mesin,*,0.099
+L3.PRD66.NRV_PAK,p=rokok putih mesin,*,12800
+L3.PRD66.NRV_PAK,p=kretek mesin,*,13300
+L3.PRD66.NRV_PAK,p=kretek lintingan tangan,*,8300
+L3.PRD66.GRAM_BATANG,p=kretek mesin,*,0.85
+L3.PRD66.GRAM_BATANG,p=kretek lintingan tangan,*,1.1
+L3.PRD66.GRAM_BATANG,p=rokok putih mesin,*,0.7
+L3.PRD66.PORSI_CENGKEH,p=kretek mesin,*,0.25
+L3.PRD66.PORSI_CENGKEH,p=kretek lintingan tangan,*,0.3
+L3.PRD66.SAUS_PAK,p=kretek mesin,*,0.0003
+L3.PRD66.SAUS_PAK,p=kretek lintingan tangan,*,0.0002
+L3.PRD66.SAUS_PAK,p=rokok putih mesin,*,0.0004
+L3.PRD66.KERTAS_PAK,p=kretek mesin,*,12
+L3.PRD66.KERTAS_PAK,p=kretek lintingan tangan,*,12
+L3.PRD66.KERTAS_PAK,p=rokok putih mesin,*,16
+L3.PRD66.KEMASAN_PAK,p=kretek mesin,*,1.02
+L3.PRD66.KEMASAN_PAK,p=kretek lintingan tangan,*,1.02
+L3.PRD66.KEMASAN_PAK,p=rokok putih mesin,*,1.02
+L3.PRD66.SUSUT_RACIK,p=kretek mesin,*,0.03
+L3.PRD66.SUSUT_RACIK,p=kretek lintingan tangan,*,0.04
+L3.PRD66.SUSUT_RACIK,p=rokok putih mesin,*,0.03
+L3.PRD66.REJECT_LINTING,p=kretek mesin,*,0.01
+L3.PRD66.REJECT_LINTING,p=kretek lintingan tangan,*,0.02
+L3.PRD66.REJECT_LINTING,p=rokok putih mesin,*,0.01
+L3.PRD66.REJECT_KEMAS,p=kretek mesin,*,0.005
+L3.PRD66.REJECT_KEMAS,p=kretek lintingan tangan,*,0.01
+L3.PRD66.REJECT_KEMAS,p=rokok putih mesin,*,0.005
+L3.PRD66.SELISIH_GRAM,,*,0.01
+L3.PRD66.SUSUT_SIMPAN_DAUN,,*,0.015
+L3.PRD66.SUSUT_SIMPAN_CENGKEH,,*,0.005
+L2.E2.BASIS_PAKAI,m=tembakau daun,*,MASUK
+L2.E2.BASIS_PAKAI,m=cengkeh,*,MASUK
+L2.E2.BASIS_PAKAI,m=saus dan perisa,*,MASUK
+L2.E2.BASIS_PAKAI,m=kertas rokok dan filter,*,PROSES
+L2.E2.BASIS_PAKAI,m=kemasan pak dan karton,*,BAGUS
+L2.E2.STASIUN_PROSES,s=linting,*,YA
+L3.PRD66.HARGA_DAUN,,2027-01,70000
+L3.PRD66.HARGA_DAUN,,2027-02,72000
+L3.PRD66.HARGA_DAUN,,2027-03,72000
+L3.PRD66.HARGA_CENGKEH,,*,120000
+L3.PRD66.HARGA_SAUS,,*,250000
+L3.PRD66.HARGA_KERTAS,,*,22
+L3.PRD66.HARGA_KEMASAN,,*,450
+L3.PRD66.HARI_SIMPAN_DAUN,,*,150
+L3.PRD66.HARI_MATANG,,*,90
+L3.PRD66.HARI_CENGKEH,,*,60
+L3.PRD66.HARI_SAUS,,*,30
+L3.PRD66.HARI_KERTAS,,*,30
+L3.PRD66.HARI_KEMASAN,,*,20
+L3.PRD66.HARI_BDP,p=kretek mesin,*,2
+L3.PRD66.HARI_BDP,p=kretek lintingan tangan,*,2
+L3.PRD66.HARI_BDP,p=rokok putih mesin,*,2
+L3.PRD66.HARI_JADI,p=kretek mesin,*,10
+L3.PRD66.HARI_JADI,p=kretek lintingan tangan,*,12
+L3.PRD66.HARI_JADI,p=rokok putih mesin,*,20
+L3.PRD66.AFKIR_PCT,p=kretek mesin,*,0.001
+L3.PRD66.AFKIR_PCT,p=kretek lintingan tangan,*,0.002
+L3.PRD66.AFKIR_PCT,p=rokok putih mesin,*,0.004
+L3.PRD66.BASIS_UPAH_ST,s=racik dan saus,*,BULANAN
+L3.PRD66.LINI_ST,s=racik dan saus,*,1
+L3.PRD66.SHIFT_ST,s=racik dan saus,*,2
+L3.PRD66.JAM_SHIFT_ST,s=racik dan saus,*,7
+L3.PRD66.HENTI_ST,s=racik dan saus,*,0.08
+L3.PRD66.ORANG_STASIUN,s=racik dan saus,*,4
+L3.PRD66.BASIS_UPAH_ST,s=linting,*,BORONG
+L3.PRD66.LINI_ST,s=linting,*,3
+L3.PRD66.SHIFT_ST,s=linting,*,2
+L3.PRD66.JAM_SHIFT_ST,s=linting,*,7
+L3.PRD66.HENTI_ST,s=linting,*,0.1
+L3.PRD66.ORANG_STASIUN,s=linting,*,14
+L3.PRD66.BASIS_UPAH_ST,s=kemas dan pita,*,BULANAN
+L3.PRD66.LINI_ST,s=kemas dan pita,*,1
+L3.PRD66.SHIFT_ST,s=kemas dan pita,*,2
+L3.PRD66.JAM_SHIFT_ST,s=kemas dan pita,*,7
+L3.PRD66.HENTI_ST,s=kemas dan pita,*,0.1
+L3.PRD66.ORANG_STASIUN,s=kemas dan pita,*,8
+L3.PRD66.KAP_JAM_RACIK,,*,6000
+L3.PRD66.KAP_JAM_KEMAS,,*,3000
+L3.PRD66.BATANG_PER_JAM,,*,60000
+L3.PRD66.ISI_PAK_STD,,*,12
+L2.E2.SHIFT_CADANGAN,s=kemas dan pita,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=kemas dan pita,*,60000000
+L2.E2.HC_HARIAN,,*,72
+L3.PRD66.KAP_NORMAL_PABRIK,,*,0.85
+L3.PRD66.PORSI_BERSAMA_PABRIK,,*,1
+L3.PRD66.JAM_MESIN_PAK,p=kretek mesin|s=racik dan saus,*,0.000153846154
+L3.PRD66.JAM_MESIN_PAK,p=kretek lintingan tangan|s=racik dan saus,*,0.0002
+L3.PRD66.JAM_MESIN_PAK,p=rokok putih mesin|s=racik dan saus,*,0.000153846154
+L3.PRD66.JAM_MESIN_PAK,p=kretek mesin|s=linting,*,0.0002
+L3.PRD66.JAM_MESIN_PAK,p=rokok putih mesin|s=linting,*,0.000266666667
+L3.PRD66.JAM_MESIN_PAK,p=kretek mesin|s=kemas dan pita,*,0.000333333333
+L3.PRD66.JAM_MESIN_PAK,p=kretek lintingan tangan|s=kemas dan pita,*,0.000333333333
+L3.PRD66.JAM_MESIN_PAK,p=rokok putih mesin|s=kemas dan pita,*,0.00037037037
+L3.PRD66.JAM_ORANG_PAK,p=kretek mesin|s=racik dan saus,*,0.0003
+L3.PRD66.JAM_ORANG_PAK,p=kretek lintingan tangan|s=racik dan saus,*,0.0004
+L3.PRD66.JAM_ORANG_PAK,p=rokok putih mesin|s=racik dan saus,*,0.0003
+L3.PRD66.JAM_ORANG_PAK,p=kretek mesin|s=linting,*,0.0008
+L3.PRD66.JAM_ORANG_PAK,p=kretek lintingan tangan|s=linting,*,0.04
+L3.PRD66.JAM_ORANG_PAK,p=rokok putih mesin|s=linting,*,0.001
+L3.PRD66.JAM_ORANG_PAK,p=kretek mesin|s=kemas dan pita,*,0.002
+L3.PRD66.JAM_ORANG_PAK,p=kretek lintingan tangan|s=kemas dan pita,*,0.003
+L3.PRD66.JAM_ORANG_PAK,p=rokok putih mesin|s=kemas dan pita,*,0.002
+L3.PRD66.TARIF_SATUAN_BORONG,p=kretek lintingan tangan,*,55000
+L3.PRD66.BATANG_PER_SATUAN,p=kretek lintingan tangan,*,1000
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L3.PRD66.ENERGI_PAK,p=kretek mesin|s=racik dan saus,*,0.01
+L3.PRD66.ENERGI_PAK,p=kretek lintingan tangan|s=racik dan saus,*,0.01
+L3.PRD66.ENERGI_PAK,p=rokok putih mesin|s=racik dan saus,*,0.01
+L3.PRD66.ENERGI_PAK,p=kretek mesin|s=linting,*,0.02
+L3.PRD66.ENERGI_PAK,p=rokok putih mesin|s=linting,*,0.025
+L3.PRD66.ENERGI_PAK,p=kretek mesin|s=kemas dan pita,*,0.015
+L3.PRD66.ENERGI_PAK,p=kretek lintingan tangan|s=kemas dan pita,*,0.015
+L3.PRD66.ENERGI_PAK,p=rokok putih mesin|s=kemas dan pita,*,0.018
+L3.PRD66.HARGA_LISTRIK,,*,1450
+L3.PRD66.LISTRIK_PABRIK,,*,45000000
+L3.PRD66.PEML_MESIN,,*,40000000
+L3.PRD66.MUTU_PABRIK,,*,35000000
+L2.E2.POOL_AIR_DASAR,,*,10000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,12000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,12000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,10000000
+L2.E2.POOL_LISTRIK_TARIF,,*,20000
+L2.E2.POOL_AIR_TARIF,,*,3000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,15000
+L2.E2.POOL_VAR_PCT,g=listrik pabrik,*,0.5
+L2.E2.POOL_VAR_PCT,g=air dan utilitas,*,0.4
+L2.E2.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.3
+L2.E2.LUAS_PRODUK,p=kretek mesin,*,900
+L2.E2.LUAS_PRODUK,p=kretek lintingan tangan,*,700
+L2.E2.LUAS_PRODUK,p=rokok putih mesin,*,200
+L1.9.HC_DASAR,k=LANGSUNG,*,40
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3900000
+L1.9.TUNJANGAN,k=LANGSUNG,*,350000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.06
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,18
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.04
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,10
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1200000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,14
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,10000000
+L1.9.BAYAR_PESANGON,,2027-02,12000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,10000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,25000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,3000000
+L1.8.KIRIM_UNIT,c=distributor wilayah,*,120
+L1.8.KIRIM_UNIT,c=grosir dan pengecer besar,*,200
+L1.8.KOMISI_PCT,c=grosir dan pengecer besar,*,0.005
+L1.8.PROMOSI_DASAR,,*,90000000
+L1.8.LISTING,c=grosir dan pengecer besar,*,15000000
+L1.14.DSO,c=distributor wilayah,*,21
+L1.13.PORSI_KENA_PPN,c=distributor wilayah,*,1
+L1.14.CKPN_PCT,c=distributor wilayah,*,0.005
+L1.14.DSO,c=grosir dan pengecer besar,*,14
+L1.13.PORSI_KENA_PPN,c=grosir dan pengecer besar,*,1
+L1.14.CKPN_PCT,c=grosir dan pengecer besar,*,0.01
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,300000000
+L1.14.UM_PEMASOK,,2027-02,300000000
+L1.14.UM_PEMASOK,,2027-03,450000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,60000000
+L1.15.PDPT_BUNGA,,2027-01,800000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,60000000
+L1.15.PDPT_BUNGA,,2027-02,800000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,60000000
+L1.15.PDPT_BUNGA,,2027-03,800000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,600000000
+L1.11.TUJUAN,a=mesin linting dan kemas,*,PABRIK
+L1.11.UMUR,a=mesin linting dan kemas,*,120
+L1.11.TGL,a=mesin linting dan kemas,*,2021-01
+L1.11.HARGA_AWAL,a=mesin linting dan kemas,*,6000000000
+L1.11.AKUM_AWAL,a=mesin linting dan kemas,*,3600000000
+L1.11.TUJUAN,a=gudang daun dan ruang racik,*,PABRIK
+L1.11.UMUR,a=gudang daun dan ruang racik,*,240
+L1.11.TGL,a=gudang daun dan ruang racik,*,2019-01
+L1.11.HARGA_AWAL,a=gudang daun dan ruang racik,*,3000000000
+L1.11.AKUM_AWAL,a=gudang daun dan ruang racik,*,1200000000
+L1.11.TUJUAN,a=mesin kemas tambahan,*,PABRIK
+L1.11.UMUR,a=mesin kemas tambahan,*,96
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,120000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,600000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,240000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,90000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,45000000
+L1.11.CAPEX,a=mesin kemas tambahan,2027-02,500000000
+L1.11.BULAN_SIAP,a=mesin kemas tambahan,*,2027-03
+L1.12.TUJUAN_SEWA,l=gudang pematangan daun,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang pematangan daun,*,2027-01
+L1.12.MASA_SEWA,l=gudang pematangan daun,*,36
+L1.12.DISKONTO,l=gudang pematangan daun,*,0.12
+L1.12.BAYAR_SEWA,l=gudang pematangan daun,2027-01,20000000
+L1.12.BAYAR_SEWA,l=gudang pematangan daun,2027-02,20000000
+L1.12.BAYAR_SEWA,l=gudang pematangan daun,2027-03,20000000
+L1.12.PREPAID_BAYAR,,2027-01,48000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.135
+L1.12.CAIR,f=kredit investasi,2027-02,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,60000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,60000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,60000000
+L1.12.PLAFON,f=rekening koran,*,5000000000
+L1.12.KAS_MIN,,*,1000000000

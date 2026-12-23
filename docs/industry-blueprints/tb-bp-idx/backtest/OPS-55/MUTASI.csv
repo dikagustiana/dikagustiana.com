@@ -1,0 +1,27 @@
+nama,id,lama,baru
+harga tiket tanpa premi musim,L3.OPS55.HARGA_EFEKTIF, * (L1.0.SATU + L3.OPS55.PREMI_MUSIM[c]),
+kapasitas memakai hari kalender tanpa hari tutup,L2.E5.KAP_BULAN,L2.E5.HARI_JUAL[t],L1.1.HARI_KAL
+terjual tidak dibatasi kapasitas,L2.E5.TERJUAL," * MIN(L1.0.SATU, JIKA(JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L2.E5.KAP_BULAN[t] / JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L1.0.NOL))",
+jam henti dibagi hari kalender,L3.OPS55.RASIO_HENTI,/ (L3.OPS55.JAM_OPERASI_WAHANA * L2.E5.HARI_JUAL[t=kuota pengunjung]),/ (L3.OPS55.JAM_OPERASI_WAHANA * L1.1.HARI_KAL)
+seluruh tiket dikompensasi selama henti,L3.OPS55.KLAIM_HENTI,L3.OPS55.KOMPENSASI_PCT[c] * ,
+kompensasi dihitung sebelum diskon,L2.E5.KLAIM," - L2.E5.DISKON[t,c]",
+uang muka hanya dari tiket,L3.OPS55.MUKA_TERIMA,"L2.E5.PDPT_KOTOR[t,c]","L2.E5.PDPT_KOTOR[t=kuota pengunjung,c]"
+tiket hangus termasuk venue,L3.OPS55.TIKET_HANGUS,"L2.E5.PDPT_KOTOR[t=kuota pengunjung,c]","L2.E5.PDPT_KOTOR[t,c]"
+pungutan dari pendapatan kotor sebelum diskon,L2.E5.PUNGUT," - L2.E5.DISKON[t,c]",
+pungutan disetor bulan itu juga,L2.E5.SETOR_PUNGUT,AWAL(L2.E5.SALDO_PUNGUT[c]),L2.E5.PUNGUT[c]
+utang pungutan tidak masuk liabilitas modal kerja,L2.E5.IF_LIAB_OPS_LAIN, + JUMLAH_c(L2.E5.SALDO_PUNGUT[c]),
+dasar tagihan tidak dikurangi pembayaran di muka yang diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+aset kontrak termasuk layanan,L2.E5.ASET_KONTRAK,"JUMLAH_t(L2.E5.PDPT_NETO[t,c])",L2.E5.PDPT_NETO_KANAL[c]
+tiket hangus tidak masuk pendapatan lain,L2.E5.IF_PL_LAIN,JUMLAH_c(L2.E5.PDPT_DEPOSIT[c]),L1.0.NOL
+upah harian untuk semua tipe,L2.E5.UPAH_VARIABEL,L2.E5.JAM_ORANG_T[t: L2.E5.BASIS_UPAH=JAM],L2.E5.JAM_ORANG_T[t]
+upah harian tanpa indeks upah,L2.E5.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+upah langsung dibagi menurut jam alat,L2.E5.UPAH_T,L2.E5.JAM_ORANG_T[t] / JUMLAH_t(L2.E5.JAM_ORANG_T[t]),L2.E5.JAM_MESIN_T[t] / JUMLAH_t(L2.E5.JAM_MESIN_T[t])
+target stok bahan memakai bulan berjalan,L2.E5.STOK_TARGET,BERIKUT(L2.E5.PAKAI_M[m]),L2.E5.PAKAI_M[m]
+energi langsung tanpa indeks inflasi,L2.E5.ENERGI_T, * L1.1.IDX_INFL,
+tarif air memakai jam alat,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+bagian listrik mengikuti kegiatan ikut nilai pool,L2.E5.POOL_NILAI,L2.E5.POOL_LISTRIK_POKOK,L2.E5.POOL_LISTRIK
+bagian mengikuti kegiatan tidak masuk overhead per tipe,L2.E5.OVH_T, + L2.E5.OVH_GERAK[t],
+faktor serap tanpa okupansi normal,L2.E5.FAKTOR_SERAP,L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL,L2.E5.OKUPANSI_TOTAL
+beban kapasitas menganggur tidak masuk beban pokok,L2.E5.IF_HPP, + L2.E5.IDLE,
+bahan kimia kolam tidak menjadi beban,L2.E5.BIAYA_BAHAN_T,"L2.E5.PAKAI_UNIT[t,m]",L1.0.NOL
+bahan belanja pengunjung dinilai harga beli,L2.E5.BIAYA_BAHAN_Q,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]

@@ -1,0 +1,571 @@
+id,indeks,periode,nilai
+L2.E7.BEBAN_JUAL_LAIN,c=pemilik swasta,2027-01,40000000.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pemilik pemerintah,2027-01,50000000.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pengembang properti,2027-01,0.000000
+L2.E7.BEBAN_JUAL_LAIN,c=kontraktor utama pemberi subkon,2027-01,0.000000
+L2.E7.RAP_TOTAL,r=gedung dan perumahan,2027-01,33991000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=gedung dan perumahan,2027-01,37467352272.727272
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=persiapan dan tanah,2027-01,164271.785808
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=persiapan dan tanah,2027-01,160.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=pondasi dan struktur,2027-01,5859027.027157
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=pondasi dan struktur,2027-01,215.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=arsitektur dan finishing,2027-01,546355.791317
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=arsitektur dan finishing,2027-01,2700.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-01,122534.583932
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-01,2000.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-01,341928.680090
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-01,300.000000
+L2.E7.NILAI_VO_SAH,r=gedung dan perumahan,2027-01,117180540.543134
+L2.E7.NILAI_EFEKTIF,r=gedung dan perumahan,2027-01,37884532813.270409
+L2.E7.EV_BULAN,r=gedung dan perumahan,2027-01,2554825000.000000
+L2.E7.PROGRES_KUM,r=gedung dan perumahan,2027-01,0.609316
+L2.E7.BIAYA_KUM,r=gedung dan perumahan,2027-01,22105276858.072144
+L2.E7.EAC,r=gedung dan perumahan,2027-01,38627560391.428131
+L2.E7.POC_KUM,r=gedung dan perumahan,2027-01,0.572267
+L2.E7.PDPT_POC,r=gedung dan perumahan,2027-01,3150066718.940393
+L2.E7.TERMIN_BRUTO,r=gedung dan perumahan,2027-01,2273071968.796225
+L2.E7.POTONG_UM,r=gedung dan perumahan,2027-01,150000000.000000
+L2.E7.UM_SALDO,r=gedung dan perumahan,2027-01,0.000000
+L2.E7.RETENSI_CAIR,r=gedung dan perumahan,2027-01,0.000000
+L2.E7.RETENSI_SALDO,r=gedung dan perumahan,2027-01,1001653598.439811
+L2.E7.TAGIH_PIUTANG,r=gedung dan perumahan,2027-01,2009418370.356413
+L2.E7.ASET_KONTRAK,r=gedung dan perumahan,2027-01,1646994750.144169
+L2.E7.LIAB_KONTRAK,r=gedung dan perumahan,2027-01,0.000000
+L2.E7.PROVISI_PEML,r=gedung dan perumahan,2027-01,211500667.189404
+L2.E7.BEBAN_RUGI,r=gedung dan perumahan,2027-01,-170182560.974030
+L2.E7.BIAYA_BAHAN_R,r=gedung dan perumahan,2027-01,1919434902.656291
+L2.E7.BIAYA_SUBKON_SEWA,r=gedung dan perumahan,2027-01,174502500.000000
+L2.E7.UPAH_PROYEK,r=gedung dan perumahan,2027-01,472346918.176373
+L2.E7.OVH_GERAK,r=gedung dan perumahan,2027-01,82985720.400000
+L2.E7.OVH_PROYEK,r=gedung dan perumahan,2027-01,538992537.239481
+L2.E7.BIAYA_KONTRAK,r=gedung dan perumahan,2027-01,3105276858.072144
+L2.E7.RAP_TOTAL,r=sipil jalan dan jembatan,2027-01,32563900000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=sipil jalan dan jembatan,2027-01,34500000000.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=persiapan dan tanah,2027-01,163673.484078
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=persiapan dan tanah,2027-01,600.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=pondasi dan struktur,2027-01,5435088.454026
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=pondasi dan struktur,2027-01,30.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=arsitektur dan finishing,2027-01,506823.409316
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=arsitektur dan finishing,2027-01,0.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,2027-01,113668.412735
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,2027-01,100.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,2027-01,326218.185506
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,2027-01,1200.000000
+L2.E7.NILAI_VO_SAH,r=sipil jalan dan jembatan,2027-01,0.000000
+L2.E7.NILAI_EFEKTIF,r=sipil jalan dan jembatan,2027-01,34500000000.000000
+L2.E7.EV_BULAN,r=sipil jalan dan jembatan,2027-01,588320000.000000
+L2.E7.PROGRES_KUM,r=sipil jalan dan jembatan,2027-01,0.977896
+L2.E7.BIAYA_KUM,r=sipil jalan dan jembatan,2027-01,28768757605.768154
+L2.E7.EAC,r=sipil jalan dan jembatan,2027-01,29488545314.862869
+L2.E7.POC_KUM,r=sipil jalan dan jembatan,2027-01,0.975591
+L2.E7.PDPT_POC,r=sipil jalan dan jembatan,2027-01,735887386.487949
+L2.E7.TERMIN_BRUTO,r=sipil jalan dan jembatan,2027-01,1380000000.000000
+L2.E7.POTONG_UM,r=sipil jalan dan jembatan,2027-01,0.000000
+L2.E7.UM_SALDO,r=sipil jalan dan jembatan,2027-01,0.000000
+L2.E7.RETENSI_CAIR,r=sipil jalan dan jembatan,2027-01,0.000000
+L2.E7.RETENSI_SALDO,r=sipil jalan dan jembatan,2027-01,1621500000.000000
+L2.E7.TAGIH_PIUTANG,r=sipil jalan dan jembatan,2027-01,1311000000.000000
+L2.E7.ASET_KONTRAK,r=sipil jalan dan jembatan,2027-01,1227887386.487949
+L2.E7.LIAB_KONTRAK,r=sipil jalan dan jembatan,2027-01,0.000000
+L2.E7.PROVISI_PEML,r=sipil jalan dan jembatan,2027-01,461038310.797319
+L2.E7.BEBAN_RUGI,r=sipil jalan dan jembatan,2027-01,0.000000
+L2.E7.BIAYA_BAHAN_R,r=sipil jalan dan jembatan,2027-01,387214790.501395
+L2.E7.BIAYA_SUBKON_SEWA,r=sipil jalan dan jembatan,2027-01,80220000.000000
+L2.E7.UPAH_PROYEK,r=sipil jalan dan jembatan,2027-01,69791211.314476
+L2.E7.OVH_GERAK,r=sipil jalan dan jembatan,2027-01,15379272.000000
+L2.E7.OVH_PROYEK,r=sipil jalan dan jembatan,2027-01,131531603.952282
+L2.E7.BIAYA_KONTRAK,r=sipil jalan dan jembatan,2027-01,668757605.768153
+L2.E7.RAP_TOTAL,r=MEP dan interior,2027-01,14123000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=MEP dan interior,2027-01,16878707317.073172
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=persiapan dan tanah,2027-01,177698.314576
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=persiapan dan tanah,2027-01,0.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=pondasi dan struktur,2027-01,6403720.743785
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=pondasi dan struktur,2027-01,40.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=arsitektur dan finishing,2027-01,591011.431441
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=arsitektur dan finishing,2027-01,360.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=mekanikal dan elektrikal,2027-01,141763.766517
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=mekanikal dan elektrikal,2027-01,3000.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=pekerjaan luar dan sipil,2027-01,369875.751080
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=pekerjaan luar dan sipil,2027-01,0.000000
+L2.E7.NILAI_VO_SAH,r=MEP dan interior,2027-01,0.000000
+L2.E7.NILAI_EFEKTIF,r=MEP dan interior,2027-01,16878707317.073172
+L2.E7.EV_BULAN,r=MEP dan interior,2027-01,679340000.000000
+L2.E7.PROGRES_KUM,r=MEP dan interior,2027-01,0.052978
+L2.E7.BIAYA_KUM,r=MEP dan interior,2027-01,829503609.197029
+L2.E7.EAC,r=MEP dan interior,2027-01,14568601694.309717
+L2.E7.POC_KUM,r=MEP dan interior,2027-01,0.056938
+L2.E7.PDPT_POC,r=MEP dan interior,2027-01,961035858.613738
+L2.E7.TERMIN_BRUTO,r=MEP dan interior,2027-01,0.000000
+L2.E7.POTONG_UM,r=MEP dan interior,2027-01,0.000000
+L2.E7.UM_SALDO,r=MEP dan interior,2027-01,3375741463.414634
+L2.E7.RETENSI_CAIR,r=MEP dan interior,2027-01,0.000000
+L2.E7.RETENSI_SALDO,r=MEP dan interior,2027-01,0.000000
+L2.E7.TAGIH_PIUTANG,r=MEP dan interior,2027-01,0.000000
+L2.E7.ASET_KONTRAK,r=MEP dan interior,2027-01,961035858.613738
+L2.E7.LIAB_KONTRAK,r=MEP dan interior,2027-01,0.000000
+L2.E7.PROVISI_PEML,r=MEP dan interior,2027-01,9610358.586137
+L2.E7.BEBAN_RUGI,r=MEP dan interior,2027-01,0.000000
+L2.E7.BIAYA_BAHAN_R,r=MEP dan interior,2027-01,438436955.602746
+L2.E7.BIAYA_SUBKON_SEWA,r=MEP dan interior,2027-01,106560000.000000
+L2.E7.UPAH_PROYEK,r=MEP dan interior,2027-01,128974158.509151
+L2.E7.OVH_GERAK,r=MEP dan interior,2027-01,24985544.000000
+L2.E7.OVH_PROYEK,r=MEP dan interior,2027-01,155532495.085132
+L2.E7.BIAYA_KONTRAK,r=MEP dan interior,2027-01,829503609.197029
+L2.E7.RAP_TOTAL,r=design and build,2027-01,18024600000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=design and build,2027-01,21500000000.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=persiapan dan tanah,2027-01,180004.465227
+L2.E7.VOL_TERPASANG,r=design and build|i=persiapan dan tanah,2027-01,0.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=pondasi dan struktur,2027-01,6420159.259765
+L2.E7.VOL_TERPASANG,r=design and build|i=pondasi dan struktur,2027-01,0.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=arsitektur dan finishing,2027-01,598681.517681
+L2.E7.VOL_TERPASANG,r=design and build|i=arsitektur dan finishing,2027-01,0.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=mekanikal dan elektrikal,2027-01,134269.997395
+L2.E7.VOL_TERPASANG,r=design and build|i=mekanikal dan elektrikal,2027-01,0.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=pekerjaan luar dan sipil,2027-01,374675.960954
+L2.E7.VOL_TERPASANG,r=design and build|i=pekerjaan luar dan sipil,2027-01,0.000000
+L2.E7.NILAI_VO_SAH,r=design and build,2027-01,0.000000
+L2.E7.NILAI_EFEKTIF,r=design and build,2027-01,21500000000.000000
+L2.E7.EV_BULAN,r=design and build,2027-01,0.000000
+L2.E7.PROGRES_KUM,r=design and build,2027-01,0.000000
+L2.E7.BIAYA_KUM,r=design and build,2027-01,0.000000
+L2.E7.EAC,r=design and build,2027-01,18024600000.000000
+L2.E7.POC_KUM,r=design and build,2027-01,0.000000
+L2.E7.PDPT_POC,r=design and build,2027-01,0.000000
+L2.E7.TERMIN_BRUTO,r=design and build,2027-01,0.000000
+L2.E7.POTONG_UM,r=design and build,2027-01,0.000000
+L2.E7.UM_SALDO,r=design and build,2027-01,0.000000
+L2.E7.RETENSI_CAIR,r=design and build,2027-01,0.000000
+L2.E7.RETENSI_SALDO,r=design and build,2027-01,0.000000
+L2.E7.TAGIH_PIUTANG,r=design and build,2027-01,0.000000
+L2.E7.ASET_KONTRAK,r=design and build,2027-01,0.000000
+L2.E7.LIAB_KONTRAK,r=design and build,2027-01,0.000000
+L2.E7.PROVISI_PEML,r=design and build,2027-01,0.000000
+L2.E7.BEBAN_RUGI,r=design and build,2027-01,0.000000
+L2.E7.BIAYA_BAHAN_R,r=design and build,2027-01,0.000000
+L2.E7.BIAYA_SUBKON_SEWA,r=design and build,2027-01,0.000000
+L2.E7.UPAH_PROYEK,r=design and build,2027-01,0.000000
+L2.E7.OVH_GERAK,r=design and build,2027-01,0.000000
+L2.E7.OVH_PROYEK,r=design and build,2027-01,0.000000
+L2.E7.BIAYA_KONTRAK,r=design and build,2027-01,0.000000
+L2.E7.PAKAI_M,m=semen dan beton siap pakai,2027-01,495.687500
+L2.E7.BELI_RP,m=semen dan beton siap pakai,2027-01,545050522.177419
+L2.E7.HARGA_RATA,m=semen dan beton siap pakai,2027-01,1135857.561503
+L2.E7.SALDO_MATERIAL,m=semen dan beton siap pakai,2027-01,111620127.159728
+L2.E7.PAKAI_M,m=baja tulangan,2027-01,39060.000000
+L2.E7.BELI_RP,m=baja tulangan,2027-01,618048467.741935
+L2.E7.HARGA_RATA,m=baja tulangan,2027-01,14276.443651
+L2.E7.SALDO_MATERIAL,m=baja tulangan,2027-01,336410578.726845
+L2.E7.PAKAI_M,m=kayu dan bekisting,2027-01,1786.000000
+L2.E7.BELI_RP,m=kayu dan bekisting,2027-01,303461290.322581
+L2.E7.HARGA_RATA,m=kayu dan bekisting,2027-01,173421.508223
+L2.E7.SALDO_MATERIAL,m=kayu dan bekisting,2027-01,129730476.635529
+L2.E7.PAKAI_M,m=bata dan blok,2027-01,3182.400000
+L2.E7.BELI_RP,m=bata dan blok,2027-01,278631070.967742
+L2.E7.HARGA_RATA,m=bata dan blok,2027-01,95927.782861
+L2.E7.SALDO_MATERIAL,m=bata dan blok,2027-01,111350494.789772
+L2.E7.PAKAI_M,m=keramik dan lapisan akhir,2027-01,3373.650000
+L2.E7.BELI_RP,m=keramik dan lapisan akhir,2027-01,716014500.000000
+L2.E7.HARGA_RATA,m=keramik dan lapisan akhir,2027-01,154425.226618
+L2.E7.SALDO_MATERIAL,m=keramik dan lapisan akhir,2027-01,285037834.219133
+L2.E7.PAKAI_M,m=kabel dan pipa,2027-01,5722.200000
+L2.E7.BELI_RP,m=kabel dan pipa,2027-01,410665683.870968
+L2.E7.HARGA_RATA,m=kabel dan pipa,2027-01,46233.231262
+L2.E7.SALDO_MATERIAL,m=kabel dan pipa,2027-01,278109887.941273
+L2.E7.PAKAI_M,m=aspal dan agregat,2027-01,183.600000
+L2.E7.BELI_RP,m=aspal dan agregat,2027-01,0.000000
+L2.E7.HARGA_RATA,m=aspal dan agregat,2027-01,880000.000000
+L2.E7.SALDO_MATERIAL,m=aspal dan agregat,2027-01,190432000.000000
+L2.E7.PAKAI_M,m=cat dan pelapis,2027-01,1020.000000
+L2.E7.BELI_RP,m=cat dan pelapis,2027-01,104492000.000000
+L2.E7.HARGA_RATA,m=cat dan pelapis,2027-01,61084.816816
+L2.E7.SALDO_MATERIAL,m=cat dan pelapis,2027-01,71185486.847932
+L2.E7.UTILISASI,s=alat gali dan angkut,2027-01,0.520000
+L2.E7.UTILISASI,s=alat angkat,2027-01,0.607895
+L2.E7.UTILISASI,s=perancah dan bekisting,2027-01,0.768857
+L2.E7.UTILISASI,s=regu tukang,2027-01,0.684417
+L2.E7.BEBAN_USANG,,2027-01,3610233.568735
+L2.E7.UPAH_VARIABEL,,2027-01,299174400.000000
+L2.E7.POOL_UTIL_LAP_GERAK,,2027-01,80446002.000000
+L2.E7.POOL_UJI_MUTU_GERAK,,2027-01,0.000000
+L2.E7.FAKTOR_SERAP,,2027-01,0.904538
+L2.E7.IDLE,,2027-01,64287632.923106
+L2.E7.BEBAN_JUAL_LAIN,c=pemilik swasta,2027-02,30250000.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pemilik pemerintah,2027-02,4800000.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pengembang properti,2027-02,0.000000
+L2.E7.BEBAN_JUAL_LAIN,c=kontraktor utama pemberi subkon,2027-02,0.000000
+L2.E7.RAP_TOTAL,r=gedung dan perumahan,2027-02,33991000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=gedung dan perumahan,2027-02,37467352272.727272
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=persiapan dan tanah,2027-02,164271.785808
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=persiapan dan tanah,2027-02,160.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=pondasi dan struktur,2027-02,5859027.027157
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=pondasi dan struktur,2027-02,230.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=arsitektur dan finishing,2027-02,546355.791317
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=arsitektur dan finishing,2027-02,2500.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-02,122534.583932
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-02,2250.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-02,341928.680090
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-02,360.000000
+L2.E7.NILAI_VO_SAH,r=gedung dan perumahan,2027-02,-97407084.844007
+L2.E7.NILAI_EFEKTIF,r=gedung dan perumahan,2027-02,37787125728.426399
+L2.E7.EV_BULAN,r=gedung dan perumahan,2027-02,2579285000.000000
+L2.E7.PROGRES_KUM,r=gedung dan perumahan,2027-02,0.693569
+L2.E7.BIAYA_KUM,r=gedung dan perumahan,2027-02,25239732843.139225
+L2.E7.EAC,r=gedung dan perumahan,2027-02,38168237694.994400
+L2.E7.POC_KUM,r=gedung dan perumahan,2027-02,0.661276
+L2.E7.PDPT_POC,r=gedung dan perumahan,2027-02,3307645994.362937
+L2.E7.TERMIN_BRUTO,r=gedung dan perumahan,2027-02,2645098800.989848
+L2.E7.POTONG_UM,r=gedung dan perumahan,2027-02,0.000000
+L2.E7.UM_SALDO,r=gedung dan perumahan,2027-02,0.000000
+L2.E7.RETENSI_CAIR,r=gedung dan perumahan,2027-02,0.000000
+L2.E7.RETENSI_SALDO,r=gedung dan perumahan,2027-02,1133908538.489304
+L2.E7.TAGIH_PIUTANG,r=gedung dan perumahan,2027-02,2512843860.940356
+L2.E7.ASET_KONTRAK,r=gedung dan perumahan,2027-02,2309541943.517258
+L2.E7.LIAB_KONTRAK,r=gedung dan perumahan,2027-02,0.000000
+L2.E7.PROVISI_PEML,r=gedung dan perumahan,2027-02,244577127.133033
+L2.E7.BEBAN_RUGI,r=gedung dan perumahan,2027-02,-188725602.293863
+L2.E7.BIAYA_BAHAN_R,r=gedung dan perumahan,2027-02,1960174183.455153
+L2.E7.BIAYA_SUBKON_SEWA,r=gedung dan perumahan,2027-02,169885000.000000
+L2.E7.UPAH_PROYEK,r=gedung dan perumahan,2027-02,413157611.212855
+L2.E7.OVH_GERAK,r=gedung dan perumahan,2027-02,87850387.554040
+L2.E7.OVH_PROYEK,r=gedung dan perumahan,2027-02,501239190.399074
+L2.E7.BIAYA_KONTRAK,r=gedung dan perumahan,2027-02,3134455985.067082
+L2.E7.RAP_TOTAL,r=sipil jalan dan jembatan,2027-02,32563900000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=sipil jalan dan jembatan,2027-02,34500000000.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=persiapan dan tanah,2027-02,163673.484078
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=persiapan dan tanah,2027-02,400.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=pondasi dan struktur,2027-02,5435088.454026
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=pondasi dan struktur,2027-02,22.500000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=arsitektur dan finishing,2027-02,506823.409316
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=arsitektur dan finishing,2027-02,0.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,2027-02,113668.412735
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,2027-02,60.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,2027-02,326218.185506
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,2027-02,1200.000000
+L2.E7.NILAI_VO_SAH,r=sipil jalan dan jembatan,2027-02,0.000000
+L2.E7.NILAI_EFEKTIF,r=sipil jalan dan jembatan,2027-02,34500000000.000000
+L2.E7.EV_BULAN,r=sipil jalan dan jembatan,2027-02,519179500.000000
+L2.E7.PROGRES_KUM,r=sipil jalan dan jembatan,2027-02,0.994883
+L2.E7.BIAYA_KUM,r=sipil jalan dan jembatan,2027-02,29352318988.200294
+L2.E7.EAC,r=sipil jalan dan jembatan,2027-02,29518953816.934521
+L2.E7.POC_KUM,r=sipil jalan dan jembatan,2027-02,0.994355
+L2.E7.PDPT_POC,r=sipil jalan dan jembatan,2027-02,647359722.641212
+L2.E7.TERMIN_BRUTO,r=sipil jalan dan jembatan,2027-02,0.000000
+L2.E7.POTONG_UM,r=sipil jalan dan jembatan,2027-02,0.000000
+L2.E7.UM_SALDO,r=sipil jalan dan jembatan,2027-02,0.000000
+L2.E7.RETENSI_CAIR,r=sipil jalan dan jembatan,2027-02,0.000000
+L2.E7.RETENSI_SALDO,r=sipil jalan dan jembatan,2027-02,1621500000.000000
+L2.E7.TAGIH_PIUTANG,r=sipil jalan dan jembatan,2027-02,0.000000
+L2.E7.ASET_KONTRAK,r=sipil jalan dan jembatan,2027-02,1875247109.129161
+L2.E7.LIAB_KONTRAK,r=sipil jalan dan jembatan,2027-02,0.000000
+L2.E7.PROVISI_PEML,r=sipil jalan dan jembatan,2027-02,440748706.636937
+L2.E7.BEBAN_RUGI,r=sipil jalan dan jembatan,2027-02,0.000000
+L2.E7.BIAYA_BAHAN_R,r=sipil jalan dan jembatan,2027-02,348973296.575095
+L2.E7.BIAYA_SUBKON_SEWA,r=sipil jalan dan jembatan,2027-02,72288000.000000
+L2.E7.UPAH_PROYEK,r=sipil jalan dan jembatan,2027-02,50644348.959055
+L2.E7.OVH_GERAK,r=sipil jalan dan jembatan,2027-02,14776802.449908
+L2.E7.OVH_PROYEK,r=sipil jalan dan jembatan,2027-02,111655736.897991
+L2.E7.BIAYA_KONTRAK,r=sipil jalan dan jembatan,2027-02,583561382.432141
+L2.E7.RAP_TOTAL,r=MEP dan interior,2027-02,14123000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=MEP dan interior,2027-02,16878707317.073172
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=persiapan dan tanah,2027-02,177698.314576
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=persiapan dan tanah,2027-02,0.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=pondasi dan struktur,2027-02,6403720.743785
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=pondasi dan struktur,2027-02,60.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=arsitektur dan finishing,2027-02,591011.431441
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=arsitektur dan finishing,2027-02,960.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=mekanikal dan elektrikal,2027-02,141763.766517
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=mekanikal dan elektrikal,2027-02,6000.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=pekerjaan luar dan sipil,2027-02,369875.751080
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=pekerjaan luar dan sipil,2027-02,0.000000
+L2.E7.NILAI_VO_SAH,r=MEP dan interior,2027-02,0.000000
+L2.E7.NILAI_EFEKTIF,r=MEP dan interior,2027-02,16878707317.073172
+L2.E7.EV_BULAN,r=MEP dan interior,2027-02,1369140000.000000
+L2.E7.PROGRES_KUM,r=MEP dan interior,2027-02,0.159750
+L2.E7.BIAYA_KUM,r=MEP dan interior,2027-02,2452993890.522180
+L2.E7.EAC,r=MEP dan interior,2027-02,14643073907.585270
+L2.E7.POC_KUM,r=MEP dan interior,2027-02,0.167519
+L2.E7.PDPT_POC,r=MEP dan interior,2027-02,1866469226.042368
+L2.E7.TERMIN_BRUTO,r=MEP dan interior,2027-02,1350296585.365854
+L2.E7.POTONG_UM,r=MEP dan interior,2027-02,270059317.073171
+L2.E7.UM_SALDO,r=MEP dan interior,2027-02,3105682146.341464
+L2.E7.RETENSI_CAIR,r=MEP dan interior,2027-02,0.000000
+L2.E7.RETENSI_SALDO,r=MEP dan interior,2027-02,67514829.268293
+L2.E7.TAGIH_PIUTANG,r=MEP dan interior,2027-02,1012722439.024390
+L2.E7.ASET_KONTRAK,r=MEP dan interior,2027-02,1477208499.290252
+L2.E7.LIAB_KONTRAK,r=MEP dan interior,2027-02,0.000000
+L2.E7.PROVISI_PEML,r=MEP dan interior,2027-02,28275050.846561
+L2.E7.BEBAN_RUGI,r=MEP dan interior,2027-02,0.000000
+L2.E7.BIAYA_BAHAN_R,r=MEP dan interior,2027-02,882257370.387551
+L2.E7.BIAYA_SUBKON_SEWA,r=MEP dan interior,2027-02,220170000.000000
+L2.E7.UPAH_PROYEK,r=MEP dan interior,2027-02,231406830.084213
+L2.E7.OVH_GERAK,r=MEP dan interior,2027-02,55426222.443360
+L2.E7.OVH_PROYEK,r=MEP dan interior,2027-02,289656080.853387
+L2.E7.BIAYA_KONTRAK,r=MEP dan interior,2027-02,1623490281.325151
+L2.E7.RAP_TOTAL,r=design and build,2027-02,18024600000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=design and build,2027-02,21500000000.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=persiapan dan tanah,2027-02,180004.465227
+L2.E7.VOL_TERPASANG,r=design and build|i=persiapan dan tanah,2027-02,1000.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=pondasi dan struktur,2027-02,6420159.259765
+L2.E7.VOL_TERPASANG,r=design and build|i=pondasi dan struktur,2027-02,48.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=arsitektur dan finishing,2027-02,598681.517681
+L2.E7.VOL_TERPASANG,r=design and build|i=arsitektur dan finishing,2027-02,0.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=mekanikal dan elektrikal,2027-02,134269.997395
+L2.E7.VOL_TERPASANG,r=design and build|i=mekanikal dan elektrikal,2027-02,0.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=pekerjaan luar dan sipil,2027-02,374675.960954
+L2.E7.VOL_TERPASANG,r=design and build|i=pekerjaan luar dan sipil,2027-02,0.000000
+L2.E7.NILAI_VO_SAH,r=design and build,2027-02,0.000000
+L2.E7.NILAI_EFEKTIF,r=design and build,2027-02,21500000000.000000
+L2.E7.EV_BULAN,r=design and build,2027-02,366120000.000000
+L2.E7.PROGRES_KUM,r=design and build,2027-02,0.022706
+L2.E7.BIAYA_KUM,r=design and build,2027-02,746354105.003765
+L2.E7.EAC,r=design and build,2027-02,18361693313.914375
+L2.E7.POC_KUM,r=design and build,2027-02,0.040647
+L2.E7.PDPT_POC,r=design and build,2027-02,873917943.364239
+L2.E7.TERMIN_BRUTO,r=design and build,2027-02,0.000000
+L2.E7.POTONG_UM,r=design and build,2027-02,0.000000
+L2.E7.UM_SALDO,r=design and build,2027-02,3225000000.000000
+L2.E7.RETENSI_CAIR,r=design and build,2027-02,0.000000
+L2.E7.RETENSI_SALDO,r=design and build,2027-02,0.000000
+L2.E7.TAGIH_PIUTANG,r=design and build,2027-02,0.000000
+L2.E7.ASET_KONTRAK,r=design and build,2027-02,873917943.364239
+L2.E7.LIAB_KONTRAK,r=design and build,2027-02,0.000000
+L2.E7.PROVISI_PEML,r=design and build,2027-02,0.000000
+L2.E7.BEBAN_RUGI,r=design and build,2027-02,0.000000
+L2.E7.BIAYA_BAHAN_R,r=design and build,2027-02,238632303.246597
+L2.E7.BIAYA_SUBKON_SEWA,r=design and build,2027-02,32544000.000000
+L2.E7.UPAH_PROYEK,r=design and build,2027-02,51873697.743878
+L2.E7.OVH_GERAK,r=design and build,2027-02,9232930.503680
+L2.E7.OVH_PROYEK,r=design and build,2027-02,73304104.013291
+L2.E7.BIAYA_KONTRAK,r=design and build,2027-02,746354105.003765
+L2.E7.PAKAI_M,m=semen dan beton siap pakai,2027-02,609.270750
+L2.E7.BELI_RP,m=semen dan beton siap pakai,2027-02,692225893.894009
+L2.E7.HARGA_RATA,m=semen dan beton siap pakai,2027-02,1148015.195626
+L2.E7.SALDO_MATERIAL,m=semen dan beton siap pakai,2027-02,104393941.803382
+L2.E7.PAKAI_M,m=baja tulangan,2027-02,48699.000000
+L2.E7.BELI_RP,m=baja tulangan,2027-02,672475529.032258
+L2.E7.HARGA_RATA,m=baja tulangan,2027-02,14490.493332
+L2.E7.SALDO_MATERIAL,m=baja tulangan,2027-02,303213572.975687
+L2.E7.PAKAI_M,m=kayu dan bekisting,2027-02,2319.000000
+L2.E7.BELI_RP,m=kayu dan bekisting,2027-02,399788709.677419
+L2.E7.HARGA_RATA,m=kayu dan bekisting,2027-02,174610.622960
+L2.E7.SALDO_MATERIAL,m=kayu dan bekisting,2027-02,124597151.669172
+L2.E7.PAKAI_M,m=bata dan blok,2027-02,3598.400000
+L2.E7.BELI_RP,m=bata dan blok,2027-02,395043329.032258
+L2.E7.HARGA_RATA,m=bata dan blok,2027-02,97536.699615
+L2.E7.SALDO_MATERIAL,m=bata dan blok,2027-02,155417763.928782
+L2.E7.PAKAI_M,m=keramik dan lapisan akhir,2027-02,3814.650000
+L2.E7.BELI_RP,m=keramik dan lapisan akhir,2027-02,697908093.750000
+L2.E7.HARGA_RATA,m=keramik dan lapisan akhir,2027-02,154832.885363
+L2.E7.SALDO_MATERIAL,m=keramik dan lapisan akhir,2027-02,392312661.817365
+L2.E7.PAKAI_M,m=kabel dan pipa,2027-02,9323.820000
+L2.E7.BELI_RP,m=kabel dan pipa,2027-02,686980641.843318
+L2.E7.HARGA_RATA,m=kabel dan pipa,2027-02,46776.444308
+L2.E7.SALDO_MATERIAL,m=kabel dan pipa,2027-02,528955382.817766
+L2.E7.PAKAI_M,m=aspal dan agregat,2027-02,190.944000
+L2.E7.BELI_RP,m=aspal dan agregat,2027-02,0.000000
+L2.E7.HARGA_RATA,m=aspal dan agregat,2027-02,880000.000000
+L2.E7.SALDO_MATERIAL,m=aspal dan agregat,2027-02,22401280.000000
+L2.E7.PAKAI_M,m=cat dan pelapis,2027-02,1204.200000
+L2.E7.BELI_RP,m=cat dan pelapis,2027-02,106648114.285714
+L2.E7.HARGA_RATA,m=cat dan pelapis,2027-02,61630.386958
+L2.E7.SALDO_MATERIAL,m=cat dan pelapis,2027-02,103618289.158640
+L2.E7.UTILISASI,s=alat gali dan angkut,2027-02,0.720600
+L2.E7.UTILISASI,s=alat angkat,2027-02,0.910240
+L2.E7.UTILISASI,s=perancah dan bekisting,2027-02,0.980590
+L2.E7.UTILISASI,s=regu tukang,2027-02,0.973777
+L2.E7.BEBAN_USANG,,2027-02,391989.797896
+L2.E7.UPAH_VARIABEL,,2027-02,375144600.000000
+L2.E7.POOL_UTIL_LAP_GERAK,,2027-02,102750721.173000
+L2.E7.POOL_UJI_MUTU_GERAK,,2027-02,9735237.152388
+L2.E7.FAKTOR_SERAP,,2027-02,1.000000
+L2.E7.IDLE,,2027-02,0.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pemilik swasta,2027-03,46750000.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pemilik pemerintah,2027-03,28800000.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pengembang properti,2027-03,0.000000
+L2.E7.BEBAN_JUAL_LAIN,c=kontraktor utama pemberi subkon,2027-03,0.000000
+L2.E7.RAP_TOTAL,r=gedung dan perumahan,2027-03,33991000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=gedung dan perumahan,2027-03,37467352272.727272
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=persiapan dan tanah,2027-03,164271.785808
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=persiapan dan tanah,2027-03,120.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=pondasi dan struktur,2027-03,5859027.027157
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=pondasi dan struktur,2027-03,150.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=arsitektur dan finishing,2027-03,546355.791317
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=arsitektur dan finishing,2027-03,2400.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-03,122534.583932
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-03,1750.000000
+L2.E7.HARGA_KONTRAK,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-03,341928.680090
+L2.E7.VOL_TERPASANG,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-03,240.000000
+L2.E7.NILAI_VO_SAH,r=gedung dan perumahan,2027-03,0.000000
+L2.E7.NILAI_EFEKTIF,r=gedung dan perumahan,2027-03,37787125728.426399
+L2.E7.EV_BULAN,r=gedung dan perumahan,2027-03,2059715000.000000
+L2.E7.PROGRES_KUM,r=gedung dan perumahan,2027-03,0.759601
+L2.E7.BIAYA_KUM,r=gedung dan perumahan,2027-03,27657970725.417667
+L2.E7.EAC,r=gedung dan perumahan,2027-03,37800527873.912338
+L2.E7.POC_KUM,r=gedung dan perumahan,2027-03,0.731682
+L2.E7.PDPT_POC,r=gedung dan perumahan,2027-03,2660451901.767301
+L2.E7.TERMIN_BRUTO,r=gedung dan perumahan,2027-03,2267227543.705584
+L2.E7.POTONG_UM,r=gedung dan perumahan,2027-03,0.000000
+L2.E7.UM_SALDO,r=gedung dan perumahan,2027-03,0.000000
+L2.E7.RETENSI_CAIR,r=gedung dan perumahan,2027-03,0.000000
+L2.E7.RETENSI_SALDO,r=gedung dan perumahan,2027-03,1247269915.674583
+L2.E7.TAGIH_PIUTANG,r=gedung dan perumahan,2027-03,2153866166.520305
+L2.E7.ASET_KONTRAK,r=gedung dan perumahan,2027-03,2702766301.578975
+L2.E7.LIAB_KONTRAK,r=gedung dan perumahan,2027-03,0.000000
+L2.E7.PROVISI_PEML,r=gedung dan perumahan,2027-03,271181646.150706
+L2.E7.BEBAN_RUGI,r=gedung dan perumahan,2027-03,-125495801.593208
+L2.E7.BIAYA_BAHAN_R,r=gedung dan perumahan,2027-03,1561865748.378369
+L2.E7.BIAYA_SUBKON_SEWA,r=gedung dan perumahan,2027-03,148515000.000000
+L2.E7.UPAH_PROYEK,r=gedung dan perumahan,2027-03,302906831.646578
+L2.E7.OVH_GERAK,r=gedung dan perumahan,2027-03,53901310.150894
+L2.E7.OVH_PROYEK,r=gedung dan perumahan,2027-03,359950302.253495
+L2.E7.BIAYA_KONTRAK,r=gedung dan perumahan,2027-03,2418237882.278441
+L2.E7.RAP_TOTAL,r=sipil jalan dan jembatan,2027-03,32563900000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=sipil jalan dan jembatan,2027-03,34500000000.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=persiapan dan tanah,2027-03,163673.484078
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=persiapan dan tanah,2027-03,0.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=pondasi dan struktur,2027-03,5435088.454026
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=pondasi dan struktur,2027-03,0.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=arsitektur dan finishing,2027-03,506823.409316
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=arsitektur dan finishing,2027-03,0.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,2027-03,113668.412735
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,2027-03,0.000000
+L2.E7.HARGA_KONTRAK,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,2027-03,326218.185506
+L2.E7.VOL_TERPASANG,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,2027-03,0.000000
+L2.E7.NILAI_VO_SAH,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.NILAI_EFEKTIF,r=sipil jalan dan jembatan,2027-03,34500000000.000000
+L2.E7.EV_BULAN,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.PROGRES_KUM,r=sipil jalan dan jembatan,2027-03,0.994883
+L2.E7.BIAYA_KUM,r=sipil jalan dan jembatan,2027-03,29529920271.654839
+L2.E7.EAC,r=sipil jalan dan jembatan,2027-03,29696555100.389065
+L2.E7.POC_KUM,r=sipil jalan dan jembatan,2027-03,0.994389
+L2.E7.PDPT_POC,r=sipil jalan dan jembatan,2027-03,1164726.455921
+L2.E7.TERMIN_BRUTO,r=sipil jalan dan jembatan,2027-03,2070000000.000000
+L2.E7.POTONG_UM,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.UM_SALDO,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.RETENSI_CAIR,r=sipil jalan dan jembatan,2027-03,1725000000.000000
+L2.E7.RETENSI_SALDO,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.TAGIH_PIUTANG,r=sipil jalan dan jembatan,2027-03,3691500000.000000
+L2.E7.ASET_KONTRAK,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.LIAB_KONTRAK,r=sipil jalan dan jembatan,2027-03,193588164.414918
+L2.E7.PROVISI_PEML,r=sipil jalan dan jembatan,2027-03,420766177.533776
+L2.E7.BEBAN_RUGI,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.BIAYA_BAHAN_R,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.BIAYA_SUBKON_SEWA,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.UPAH_PROYEK,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.OVH_GERAK,r=sipil jalan dan jembatan,2027-03,0.000000
+L2.E7.OVH_PROYEK,r=sipil jalan dan jembatan,2027-03,27601283.454545
+L2.E7.BIAYA_KONTRAK,r=sipil jalan dan jembatan,2027-03,177601283.454545
+L2.E7.RAP_TOTAL,r=MEP dan interior,2027-03,14123000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=MEP dan interior,2027-03,16878707317.073172
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=persiapan dan tanah,2027-03,177698.314576
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=persiapan dan tanah,2027-03,0.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=pondasi dan struktur,2027-03,6403720.743785
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=pondasi dan struktur,2027-03,60.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=arsitektur dan finishing,2027-03,591011.431441
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=arsitektur dan finishing,2027-03,1440.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=mekanikal dan elektrikal,2027-03,141763.766517
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=mekanikal dan elektrikal,2027-03,12000.000000
+L2.E7.HARGA_KONTRAK,r=MEP dan interior|i=pekerjaan luar dan sipil,2027-03,369875.751080
+L2.E7.VOL_TERPASANG,r=MEP dan interior|i=pekerjaan luar dan sipil,2027-03,0.000000
+L2.E7.NILAI_VO_SAH,r=MEP dan interior,2027-03,360000000.000000
+L2.E7.NILAI_EFEKTIF,r=MEP dan interior,2027-03,17238707317.073170
+L2.E7.EV_BULAN,r=MEP dan interior,2027-03,2230860000.000000
+L2.E7.PROGRES_KUM,r=MEP dan interior,2027-03,0.325522
+L2.E7.BIAYA_KUM,r=MEP dan interior,2027-03,4990866137.404580
+L2.E7.EAC,r=MEP dan interior,2027-03,15000450808.529856
+L2.E7.POC_KUM,r=MEP dan interior,2027-03,0.332714
+L2.E7.PDPT_POC,r=MEP dan interior,2027-03,2908061245.956137
+L2.E7.TERMIN_BRUTO,r=MEP dan interior,2027-03,1723870731.707317
+L2.E7.POTONG_UM,r=MEP dan interior,2027-03,344774146.341463
+L2.E7.UM_SALDO,r=MEP dan interior,2027-03,2760908000.000000
+L2.E7.RETENSI_CAIR,r=MEP dan interior,2027-03,0.000000
+L2.E7.RETENSI_SALDO,r=MEP dan interior,2027-03,153708365.853659
+L2.E7.TAGIH_PIUTANG,r=MEP dan interior,2027-03,1292903048.780488
+L2.E7.ASET_KONTRAK,r=MEP dan interior,2027-03,2661399013.539073
+L2.E7.LIAB_KONTRAK,r=MEP dan interior,2027-03,0.000000
+L2.E7.PROVISI_PEML,r=MEP dan interior,2027-03,57355663.306122
+L2.E7.BEBAN_RUGI,r=MEP dan interior,2027-03,0.000000
+L2.E7.BIAYA_BAHAN_R,r=MEP dan interior,2027-03,1370209634.506766
+L2.E7.BIAYA_SUBKON_SEWA,r=MEP dan interior,2027-03,414690000.000000
+L2.E7.UPAH_PROYEK,r=MEP dan interior,2027-03,348907009.518407
+L2.E7.OVH_GERAK,r=MEP dan interior,2027-03,69087544.357959
+L2.E7.OVH_PROYEK,r=MEP dan interior,2027-03,404065602.857227
+L2.E7.BIAYA_KONTRAK,r=MEP dan interior,2027-03,2537872246.882400
+L2.E7.RAP_TOTAL,r=design and build,2027-03,18024600000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=design and build,2027-03,21500000000.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=persiapan dan tanah,2027-03,180004.465227
+L2.E7.VOL_TERPASANG,r=design and build|i=persiapan dan tanah,2027-03,1500.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=pondasi dan struktur,2027-03,6420159.259765
+L2.E7.VOL_TERPASANG,r=design and build|i=pondasi dan struktur,2027-03,96.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=arsitektur dan finishing,2027-03,598681.517681
+L2.E7.VOL_TERPASANG,r=design and build|i=arsitektur dan finishing,2027-03,450.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=mekanikal dan elektrikal,2027-03,134269.997395
+L2.E7.VOL_TERPASANG,r=design and build|i=mekanikal dan elektrikal,2027-03,360.000000
+L2.E7.HARGA_KONTRAK,r=design and build|i=pekerjaan luar dan sipil,2027-03,374675.960954
+L2.E7.VOL_TERPASANG,r=design and build|i=pekerjaan luar dan sipil,2027-03,0.000000
+L2.E7.NILAI_VO_SAH,r=design and build,2027-03,0.000000
+L2.E7.NILAI_EFEKTIF,r=design and build,2027-03,21500000000.000000
+L2.E7.EV_BULAN,r=design and build,2027-03,903042000.000000
+L2.E7.PROGRES_KUM,r=design and build,2027-03,0.078710
+L2.E7.BIAYA_KUM,r=design and build,2027-03,1733170651.423843
+L2.E7.EAC,r=design and build,2027-03,18339060271.929157
+L2.E7.POC_KUM,r=design and build,2027-03,0.094507
+L2.E7.PDPT_POC,r=design and build,2027-03,1157983825.487560
+L2.E7.TERMIN_BRUTO,r=design and build,2027-03,1075000000.000000
+L2.E7.POTONG_UM,r=design and build,2027-03,161250000.000000
+L2.E7.UM_SALDO,r=design and build,2027-03,3063750000.000000
+L2.E7.RETENSI_CAIR,r=design and build,2027-03,0.000000
+L2.E7.RETENSI_SALDO,r=design and build,2027-03,53750000.000000
+L2.E7.TAGIH_PIUTANG,r=design and build,2027-03,860000000.000000
+L2.E7.ASET_KONTRAK,r=design and build,2027-03,956901768.851799
+L2.E7.LIAB_KONTRAK,r=design and build,2027-03,0.000000
+L2.E7.PROVISI_PEML,r=design and build,2027-03,0.000000
+L2.E7.BEBAN_RUGI,r=design and build,2027-03,0.000000
+L2.E7.BIAYA_BAHAN_R,r=design and build,2027-03,629107015.366598
+L2.E7.BIAYA_SUBKON_SEWA,r=design and build,2027-03,52911000.000000
+L2.E7.UPAH_PROYEK,r=design and build,2027-03,143859046.835015
+L2.E7.OVH_GERAK,r=design and build,2027-03,19840985.262123
+L2.E7.OVH_PROYEK,r=design and build,2027-03,160939484.218464
+L2.E7.BIAYA_KONTRAK,r=design and build,2027-03,986816546.420077
+L2.E7.PAKAI_M,m=semen dan beton siap pakai,2027-03,509.232000
+L2.E7.BELI_RP,m=semen dan beton siap pakai,2027-03,590509651.244240
+L2.E7.HARGA_RATA,m=semen dan beton siap pakai,2027-03,1175081.701708
+L2.E7.SALDO_MATERIAL,m=semen dan beton siap pakai,2027-03,96514387.923281
+L2.E7.PAKAI_M,m=baja tulangan,2027-03,39060.000000
+L2.E7.BELI_RP,m=baja tulangan,2027-03,540711000.000000
+L2.E7.HARGA_RATA,m=baja tulangan,2027-03,14560.465372
+L2.E7.SALDO_MATERIAL,m=baja tulangan,2027-03,275192795.535550
+L2.E7.PAKAI_M,m=kayu dan bekisting,2027-03,1998.000000
+L2.E7.BELI_RP,m=kayu dan bekisting,2027-03,337565322.580645
+L2.E7.HARGA_RATA,m=kayu dan bekisting,2027-03,174894.854632
+L2.E7.SALDO_MATERIAL,m=kayu dan bekisting,2027-03,112722554.695077
+L2.E7.PAKAI_M,m=bata dan blok,2027-03,4461.600000
+L2.E7.BELI_RP,m=bata dan blok,2027-03,422124929.032258
+L2.E7.HARGA_RATA,m=bata dan blok,2027-03,97874.892753
+L2.E7.SALDO_MATERIAL,m=bata dan blok,2027-03,140864071.453912
+L2.E7.PAKAI_M,m=keramik dan lapisan akhir,2027-03,4729.725000
+L2.E7.BELI_RP,m=keramik dan lapisan akhir,2027-03,708554217.338710
+L2.E7.HARGA_RATA,m=keramik dan lapisan akhir,2027-03,156856.592930
+L2.E7.SALDO_MATERIAL,m=keramik dan lapisan akhir,2027-03,358978330.159590
+L2.E7.PAKAI_M,m=kabel dan pipa,2027-03,15831.420000
+L2.E7.BELI_RP,m=kabel dan pipa,2027-03,692642863.963134
+L2.E7.HARGA_RATA,m=kabel dan pipa,2027-03,46902.938005
+L2.E7.SALDO_MATERIAL,m=kabel dan pipa,2027-03,479058135.992510
+L2.E7.PAKAI_M,m=aspal dan agregat,2027-03,29.376000
+L2.E7.BELI_RP,m=aspal dan agregat,2027-03,10131158.709677
+L2.E7.HARGA_RATA,m=aspal dan agregat,2027-03,903445.705768
+L2.E7.SALDO_MATERIAL,m=aspal dan agregat,2027-03,5992817.657046
+L2.E7.PAKAI_M,m=cat dan pelapis,2027-03,1569.200000
+L2.E7.BELI_RP,m=cat dan pelapis,2027-03,87202685.714286
+L2.E7.HARGA_RATA,m=cat dan pelapis,2027-03,61798.746997
+L2.E7.SALDO_MATERIAL,m=cat dan pelapis,2027-03,93846381.085046
+L2.E7.UTILISASI,s=alat gali dan angkut,2027-03,0.346857
+L2.E7.UTILISASI,s=alat angkat,2027-03,0.970789
+L2.E7.UTILISASI,s=perancah dan bekisting,2027-03,0.997714
+L2.E7.UTILISASI,s=regu tukang,2027-03,1.174042
+L2.E7.BEBAN_USANG,,2027-03,-789168.010177
+L2.E7.UPAH_VARIABEL,,2027-03,423735000.000000
+L2.E7.POOL_UTIL_LAP_GERAK,,2027-03,129689377.731936
+L2.E7.POOL_UJI_MUTU_GERAK,,2027-03,13140462.039040
+L2.E7.FAKTOR_SERAP,,2027-03,1.000000
+L2.E7.IDLE,,2027-03,0.000000

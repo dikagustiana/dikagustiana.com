@@ -1,0 +1,247 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,7
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L3.OPS64.DASAR_FEE,c=jasa manajemen ke entitas anak,2027-01,20000000000
+L3.OPS64.DASAR_FEE,c=jasa manajemen ke entitas anak,2027-02,18500000000
+L3.OPS64.DASAR_FEE,c=jasa manajemen ke entitas anak,2027-03,21000000000
+L3.OPS64.DASAR_FEE,c=jasa pendukung ke pihak berelasi lain,2027-01,3000000000
+L3.OPS64.DASAR_FEE,c=jasa pendukung ke pihak berelasi lain,2027-02,3400000000
+L3.OPS64.DASAR_FEE,c=jasa pendukung ke pihak berelasi lain,2027-03,3200000000
+L3.OPS64.PERSEN_FEE,c=jasa manajemen ke entitas anak,*,0.025
+L3.OPS64.PERSEN_FEE,c=jasa pendukung ke pihak berelasi lain,*,0.05
+L2.E9.BIAYA_PENDUKUNG_DASAR,,*,25000000
+L3.OPS64.LEMBAR_BEREDAR,b=entitas anak operasi,*,10000000
+L3.OPS64.LEMBAR_BEREDAR,b=entitas anak jasa,*,5000000
+L3.OPS64.LEMBAR_BEREDAR,b=asosiasi,*,8000000
+L3.OPS64.LEMBAR_BEREDAR,b=ventura bersama,*,4000000
+L3.OPS64.LEMBAR_BEREDAR,b=saham tercatat nilai wajar laba rugi,*,500000000
+L3.OPS64.LEMBAR_BEREDAR,b=saham tercatat nilai wajar OCI,*,800000000
+L3.OPS64.LEMBAR_BEREDAR,b=obligasi tercatat nilai wajar,*,50000000
+L3.OPS64.ANGGARAN_INVESTASI,b=asosiasi,2027-01,600000000
+L3.OPS64.ANGGARAN_INVESTASI,b=saham tercatat nilai wajar laba rugi,2027-01,520000000
+L3.OPS64.ANGGARAN_INVESTASI,b=entitas anak operasi,2027-02,2000000000
+L3.OPS64.ANGGARAN_INVESTASI,b=saham tercatat nilai wajar OCI,2027-02,310000000
+L2.E9.HARGA_BELI,b=asosiasi,2027-01,3000
+L2.E9.HARGA_BELI,b=saham tercatat nilai wajar laba rugi,2027-01,5200
+L2.E9.HARGA_BELI,b=entitas anak operasi,2027-02,2000
+L2.E9.HARGA_BELI,b=saham tercatat nilai wajar OCI,2027-02,3100
+L3.OPS64.BIAYA_TRANS_PCT,b=asosiasi,*,0.004
+L3.OPS64.BIAYA_TRANS_PCT,b=saham tercatat nilai wajar laba rugi,*,0.003
+L3.OPS64.BIAYA_TRANS_PCT,b=entitas anak operasi,*,0.005
+L3.OPS64.BIAYA_TRANS_PCT,b=saham tercatat nilai wajar OCI,*,0.0035
+L2.E9.LEMBAR_JUAL,b=saham tercatat nilai wajar laba rugi,2027-01,300000
+L2.E9.LEMBAR_JUAL,b=ventura bersama,2027-02,500000
+L2.E9.LEMBAR_JUAL,b=saham tercatat nilai wajar OCI,2027-03,600000
+L2.E9.HARGA_JUAL,b=saham tercatat nilai wajar laba rugi,2027-01,5300
+L2.E9.HARGA_JUAL,b=ventura bersama,2027-02,1800
+L2.E9.HARGA_JUAL,b=saham tercatat nilai wajar OCI,2027-03,3250
+L2.E9.PORSI_BURSA,b=saham tercatat nilai wajar laba rugi,*,1
+L2.E9.PORSI_BURSA,b=saham tercatat nilai wajar OCI,*,1
+L2.E9.LABA_INVESTEE,b=entitas anak operasi,2027-01,1100000000
+L2.E9.LABA_INVESTEE,b=entitas anak operasi,2027-02,1000000000
+L2.E9.LABA_INVESTEE,b=entitas anak operasi,2027-03,1200000000
+L2.E9.LABA_INVESTEE,b=entitas anak jasa,2027-01,400000000
+L2.E9.LABA_INVESTEE,b=entitas anak jasa,2027-02,380000000
+L2.E9.LABA_INVESTEE,b=entitas anak jasa,2027-03,450000000
+L2.E9.LABA_INVESTEE,b=asosiasi,2027-01,800000000
+L2.E9.LABA_INVESTEE,b=asosiasi,2027-02,900000000
+L2.E9.LABA_INVESTEE,b=asosiasi,2027-03,-300000000
+L2.E9.LABA_INVESTEE,b=ventura bersama,2027-01,200000000
+L2.E9.LABA_INVESTEE,b=ventura bersama,2027-02,240000000
+L2.E9.LABA_INVESTEE,b=ventura bersama,2027-03,260000000
+L2.E9.LABA_INVESTEE,b=saham tercatat nilai wajar laba rugi,2027-01,45000000000
+L2.E9.LABA_INVESTEE,b=saham tercatat nilai wajar laba rugi,2027-02,48000000000
+L2.E9.LABA_INVESTEE,b=saham tercatat nilai wajar laba rugi,2027-03,50000000000
+L2.E9.LABA_INVESTEE,b=saham tercatat nilai wajar OCI,2027-01,55000000000
+L2.E9.LABA_INVESTEE,b=saham tercatat nilai wajar OCI,2027-02,60000000000
+L2.E9.LABA_INVESTEE,b=saham tercatat nilai wajar OCI,2027-03,58000000000
+L3.OPS64.PAYOUT_INVESTEE,b=entitas anak operasi,2027-02,0.4
+L3.OPS64.PAYOUT_INVESTEE,b=entitas anak jasa,2027-01,0.6
+L3.OPS64.PAYOUT_INVESTEE,b=entitas anak jasa,2027-03,0.6
+L3.OPS64.PAYOUT_INVESTEE,b=asosiasi,2027-01,0.5
+L3.OPS64.PAYOUT_INVESTEE,b=ventura bersama,2027-03,0.5
+L3.OPS64.PAYOUT_INVESTEE,b=saham tercatat nilai wajar laba rugi,2027-03,0.4
+L3.OPS64.PAYOUT_INVESTEE,b=saham tercatat nilai wajar OCI,2027-02,0.3
+L2.E9.HARI_KAS_DIV,b=entitas anak operasi,*,10
+L2.E9.HARI_KAS_DIV,b=entitas anak jasa,*,45
+L2.E9.HARI_KAS_DIV,b=asosiasi,*,15
+L2.E9.HARI_KAS_DIV,b=ventura bersama,*,20
+L2.E9.HARI_KAS_DIV,b=saham tercatat nilai wajar laba rugi,*,12
+L2.E9.HARI_KAS_DIV,b=saham tercatat nilai wajar OCI,*,7
+L2.E9.HARGA_AKHIR,b=saham tercatat nilai wajar laba rugi,2027-01,5400
+L2.E9.HARGA_AKHIR,b=saham tercatat nilai wajar laba rugi,2027-02,5100
+L2.E9.HARGA_AKHIR,b=saham tercatat nilai wajar laba rugi,2027-03,5250
+L2.E9.HARGA_AKHIR,b=saham tercatat nilai wajar OCI,2027-01,2950
+L2.E9.HARGA_AKHIR,b=saham tercatat nilai wajar OCI,2027-02,3150
+L2.E9.HARGA_AKHIR,b=saham tercatat nilai wajar OCI,2027-03,3050
+L2.E9.HARGA_AKHIR,b=obligasi tercatat nilai wajar,2027-01,1015
+L2.E9.HARGA_AKHIR,b=obligasi tercatat nilai wajar,2027-02,1005
+L2.E9.HARGA_AKHIR,b=obligasi tercatat nilai wajar,2027-03,1012
+L2.E9.KUPON_PCT,b=obligasi tercatat nilai wajar,*,0.08
+L3.OPS64.TERPULIHKAN,b=asosiasi,2027-03,8300000000
+L3.OPS64.TERPULIHKAN,b=entitas anak operasi,2027-02,20000000000
+L2.E9.CAIR,q=pinjaman modal kerja ke entitas anak,2027-02,1000000000
+L2.E9.LUNAS,q=pinjaman investasi ke entitas anak,2027-01,500000000
+L2.E9.LUNAS,q=pinjaman investasi ke entitas anak,2027-03,500000000
+L3.OPS64.ACUAN_BUNGA,q=pinjaman modal kerja ke entitas anak,*,0.06
+L3.OPS64.ACUAN_BUNGA,q=pinjaman investasi ke entitas anak,*,0.06
+L3.OPS64.MARGIN_BUNGA,q=pinjaman modal kerja ke entitas anak,*,0.03
+L3.OPS64.MARGIN_BUNGA,q=pinjaman investasi ke entitas anak,*,0.04
+L2.E9.CKPN_PCT,q=pinjaman modal kerja ke entitas anak,*,0.02
+L2.E9.CKPN_PCT,q=pinjaman investasi ke entitas anak,*,0.015
+L2.E9.TITIPAN_TERIMA,,2027-01,250000000
+L2.E9.TITIPAN_KEMBALI,,2027-02,300000000
+L2.E9.TITIPAN_KEMBALI,,2027-03,100000000
+L2.E9.TARIF_FINAL_BUNGA,,*,0.1
+L2.E9.TARIF_FINAL_SAHAM,,*,0.001
+L2.E9.POSISI_USAHA,,2027-01,1
+L2.E9.POSISI_USAHA,,2027-02,0.6
+L2.E9.POSISI_USAHA,,2027-03,0.75
+L2.E9.PORSI_BERSAMA,,*,1
+L1.9.HC_DASAR,k=LANGSUNG,*,6
+L1.9.GAJI_POKOK,k=LANGSUNG,*,20000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,4000000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,2
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,2
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,10000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1500000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.03
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,3
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,12000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,2000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,2
+L1.9.GAJI_POKOK,k=JUAL,*,10000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,5
+L1.9.GAJI_POKOK,k=UMUM,*,15000000
+L1.9.TUNJANGAN,k=UMUM,*,3000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,6000000
+L1.9.IMBALAN_KERJA,,2027-02,6000000
+L1.9.IMBALAN_KERJA,,2027-03,6000000
+L1.9.BAYAR_PESANGON,,2027-02,20000000
+L1.9.UKUR_ULANG,,2027-03,8000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,10000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan,*,4000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan,*,3000000
+L1.10.ATK_DASAR,d=keuangan,*,1500000
+L1.10.PERJALANAN_DASAR,d=direksi,*,8000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,20000000
+L1.10.TI_DASAR,d=keuangan,*,6000000
+L1.10.REPRESENTASI_DASAR,d=direksi,*,5000000
+L1.10.BANK_DASAR,d=keuangan,*,1000000
+L1.18.BIAYA_BERSAMA,,2027-01,12000000
+L1.18.BIAYA_BERSAMA,,2027-02,12000000
+L1.18.BIAYA_BERSAMA,,2027-03,12000000
+L1.18.PORSI_ENTITAS,,*,0.5
+L1.8.PROMOSI_DASAR,,*,5000000
+L1.8.LISTING,c=jasa pendukung ke pihak berelasi lain,2027-01,1500000
+L1.8.LISTING,c=jasa pendukung ke pihak berelasi lain,2027-02,1500000
+L1.8.LISTING,c=jasa pendukung ke pihak berelasi lain,2027-03,1500000
+L1.8.KOMISI_PCT,c=jasa pendukung ke pihak berelasi lain,*,0.02
+L1.14.CKPN_PCT,c=jasa manajemen ke entitas anak,*,0.01
+L1.14.DSO,c=jasa manajemen ke entitas anak,*,30
+L1.13.PORSI_KENA_PPN,c=jasa manajemen ke entitas anak,*,1
+L1.14.CKPN_PCT,c=jasa pendukung ke pihak berelasi lain,*,0.02
+L1.14.DSO,c=jasa pendukung ke pihak berelasi lain,*,20
+L1.13.PORSI_KENA_PPN,c=jasa pendukung ke pihak berelasi lain,*,0.6
+L1.14.DPO_BAHAN,,*,14
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PELANGGAN,c=jasa pendukung ke pihak berelasi lain,2027-01,10000000
+L1.14.UM_PELANGGAN,c=jasa pendukung ke pihak berelasi lain,2027-02,12000000
+L1.14.UM_PELANGGAN,c=jasa pendukung ke pihak berelasi lain,2027-03,8000000
+L1.14.UM_PEMASOK,,2027-01,5000000
+L1.14.UM_PEMASOK,,2027-02,5000000
+L1.14.UM_PEMASOK,,2027-03,3000000
+L1.11.TUJUAN,a=peralatan unit investasi,*,PABRIK
+L1.11.UMUR,a=peralatan unit investasi,*,60
+L1.11.TGL,a=peralatan unit investasi,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan unit investasi,*,600000000
+L1.11.AKUM_AWAL,a=peralatan unit investasi,*,240000000
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,60
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,30000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-07
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,330000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,210000000
+L1.11.TUJUAN,a=kendaraan direksi,*,UMUM
+L1.11.UMUR,a=kendaraan direksi,*,96
+L1.11.NILAI_SISA,a=kendaraan direksi,*,80000000
+L1.11.TGL,a=kendaraan direksi,*,2024-01
+L1.11.HARGA_AWAL,a=kendaraan direksi,*,880000000
+L1.11.AKUM_AWAL,a=kendaraan direksi,*,300000000
+L1.11.TUJUAN,a=perangkat TI kantor,*,UMUM
+L1.11.UMUR,a=perangkat TI kantor,*,48
+L1.11.CAPEX,a=perangkat TI kantor,2027-01,120000000
+L1.11.BULAN_SIAP,a=perangkat TI kantor,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,100000000
+L1.12.TUJUAN_SEWA,l=ruang kerja unit investasi,*,PABRIK
+L1.12.MULAI_SEWA,l=ruang kerja unit investasi,*,2027-02
+L1.12.MASA_SEWA,l=ruang kerja unit investasi,*,24
+L1.12.DISKONTO,l=ruang kerja unit investasi,*,0.1
+L1.12.BAYAR_SEWA,l=ruang kerja unit investasi,2027-02,15000000
+L1.12.BAYAR_SEWA,l=ruang kerja unit investasi,2027-03,15000000
+L1.12.PREPAID_BAYAR,,2027-01,18000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,3
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,2000000
+L1.12.PROVISI_PAKAI,,2027-02,4000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.CAIR,f=kredit investasi,2027-02,800000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,100000000
+L1.12.PLAFON,f=rekening koran,*,1000000000
+L1.12.KAS_MIN,,*,500000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.RUGI_FISKAL_AWAL,,*,30000000
+L1.13.KOREKSI,,2027-01,8000000
+L1.13.PPH25,,2027-01,20000000
+L1.15.PDPT_BUNGA,,2027-01,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,4000000
+L1.13.KOREKSI,,2027-02,8000000
+L1.13.PPH25,,2027-02,20000000
+L1.15.PDPT_BUNGA,,2027-02,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,2000000
+L1.13.KOREKSI,,2027-03,8000000
+L1.13.PPH25,,2027-03,20000000
+L1.15.PDPT_BUNGA,,2027-03,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,-1000000
+L1.13.BAYAR_PPH29,,2027-03,10000000
+L1.15.LAIN_LAIN,,2027-02,1500000
+L1.13.DIVIDEN,,2027-03,300000000

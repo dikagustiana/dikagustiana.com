@@ -1,0 +1,140 @@
+kunci,nama,lapis,jenis
+KAS,Kas dan bank,1,aset
+PIUTANG_TALANGAN,Piutang dana talangan pelanggan,1,aset
+PIUTANG,Piutang usaha,1,aset
+CKPN,Cadangan kerugian piutang,1,aset
+UM_BELI,Uang muka pembelian,1,aset
+PREPAID,Biaya dibayar di muka,1,aset
+PPH25,Pajak dibayar di muka – PPh 25,1,aset
+PPN_MASUK,PPN masukan,1,aset
+ASET_TETAP,Aset tetap – harga perolehan per kelas,1,aset
+AKUM,Akumulasi penyusutan per kelas,1,aset
+ADP,Aset dalam penyelesaian,1,aset
+ROU,Aset hak guna,1,aset
+UTANG_USAHA,Utang usaha,1,liabilitas
+UTANG_LAIN,Utang lain-lain dan utang capex,1,liabilitas
+UM_JUAL,Uang muka pelanggan,1,liabilitas
+AKRUAL,Beban akrual,1,liabilitas
+UTANG_THR,Utang THR,1,liabilitas
+UTANG_GAJI,Utang gaji dan upah,1,liabilitas
+UTANG_BPJS,Utang iuran BPJS,1,liabilitas
+ASET_PAJAK_TANGGUHAN,Aset (liabilitas) pajak tangguhan neto,1,aset
+UTANG_BONUS,Utang bonus,1,liabilitas
+LIAB_IMBALAN,Liabilitas imbalan kerja,1,liabilitas
+UTANG_PPH,Utang PPh badan,1,liabilitas
+UTANG_PPN,Utang PPN (PPN keluaran),1,liabilitas
+UTANG_BANK,Utang bank,1,liabilitas
+LIAB_SEWA,Liabilitas sewa,1,liabilitas
+PROVISI,Provisi,1,liabilitas
+MODAL,Modal disetor,1,ekuitas
+AKUM_OCI,Penghasilan komprehensif lain – akumulasi,1,ekuitas
+UTANG_PPH_FINAL,Utang (dibayar di muka) PPh final,1,liabilitas
+PPH_FINAL,Beban pajak final,1,beban
+SELISIH_KURS,Laba (rugi) selisih kurs,1,pendapatan
+DERIVATIF,Aset (liabilitas) derivatif neto,1,aset
+DERIVATIF_LR,Laba (rugi) perubahan nilai wajar derivatif,1,pendapatan
+KAS_DIBATASI_LAIN,Kas dibatasi lain,1,aset
+SALDO_LABA,Saldo laba,1,ekuitas
+GAJI_POKOK,"Beban gaji per kelompok – gaji, tunjangan, lembur",1,beban
+UPAH_HARIAN,Beban gaji – upah harian dan borongan,1,beban
+THR,Beban gaji per kelompok – THR,1,beban
+BONUS,Beban gaji per kelompok – bonus,1,beban
+BPJS_KES,Beban gaji per kelompok – BPJS Kesehatan,1,beban
+BPJS_JHT,Beban gaji per kelompok – BPJS TK JHT,1,beban
+BPJS_JKK,Beban gaji per kelompok – BPJS TK JKK,1,beban
+BPJS_JKM,Beban gaji per kelompok – BPJS TK JKM,1,beban
+BPJS_JP,Beban gaji per kelompok – BPJS TK JP,1,beban
+IMBALAN,Beban imbalan kerja,1,beban
+KIRIM,Beban penjualan – pengiriman,1,beban
+KOMISI,Beban penjualan – komisi,1,beban
+PROMOSI,Beban penjualan – iklan dan promosi,1,beban
+LISTING,Beban penjualan – program dagang,1,beban
+CKPN_BEBAN,Beban kerugian piutang,1,beban
+PENY,Beban penyusutan,1,beban
+PENY_ROU,Beban penyusutan aset hak guna,1,beban
+BUNGA_SEWA,Beban bunga sewa,1,beban
+BUNGA_BANK,Beban bunga pinjaman bank,1,beban
+PDPT_BUNGA,Pendapatan bunga,1,pendapatan
+LABA_JUAL_ASET,Laba rugi pelepasan aset tetap,1,pendapatan
+LAIN_LAIN,Pendapatan (beban) lain-lain,1,pendapatan
+PROVISI_BEBAN,Beban provisi,1,beban
+PAJAK_KINI,Beban pajak kini,1,beban
+PAJAK_TANGGUHAN,Beban (manfaat) pajak tangguhan,1,beban
+JASA_MANAJEMEN,Beban jasa manajemen antarperusahaan,1,beban
+ELIMINASI,Eliminasi antarperusahaan,1,memo
+MAP,Akun menurut pemetaan GL,1,memo
+AMORT_PREPAID,Beban amortisasi biaya dibayar di muka,1,beban
+PENJUALAN,Penjualan – per produk,2,pendapatan
+POTONGAN,Potongan penjualan,2,pendapatan
+KLAIM,Klaim pelanggan,2,pendapatan
+RETUR,Retur penjualan,2,pendapatan
+PDPT_SAMPINGAN,Penjualan produk sampingan dan produk KW,2,pendapatan
+PERS_BAHAN,Persediaan bahan baku dan kemasan,2,aset
+PERS_WIP,Persediaan barang dalam proses,2,aset
+PERS_JADI,Persediaan barang jadi,2,aset
+HPP,Beban pokok penjualan – per produk,2,beban
+IDLE,Beban kapasitas menganggur,2,beban
+VARIANS,Varians produksi,2,beban
+AFKIR,Beban pokok – afkir dan kedaluwarsa,2,beban
+ENERGI,Overhead – energi proses,2,beban
+JUAL_KHUSUS,Beban penjualan khusus engine,2,beban
+GA_SEWA_KANTOR,Beban umum – sewa kantor jangka pendek,1,beban
+GA_UTIL_KANTOR,Beban umum – listrik dan air kantor,1,beban
+GA_KOMUNIKASI,Beban umum – telepon dan internet,1,beban
+GA_ATK,Beban umum – alat tulis dan cetakan,1,beban
+GA_PERJALANAN,Beban umum – perjalanan dinas,1,beban
+GA_PROFESIONAL,Beban umum – jasa profesional,1,beban
+GA_IZIN,Beban umum – perizinan dan retribusi,1,beban
+GA_ASURANSI,Beban umum – asuransi non-pabrik,1,beban
+GA_TI,Beban umum – langganan perangkat lunak dan ti,1,beban
+GA_PEML_KANTOR,Beban umum – pemeliharaan kantor dan kendaraan,1,beban
+GA_REPRESENTASI,Beban umum – jamuan dan representasi,1,beban
+GA_SUMBANGAN,Beban umum – sumbangan dan csr,1,beban
+GA_BANK,Beban umum – biaya administrasi bank,1,beban
+GA_LAIN_UMUM,Beban umum – beban umum lainnya,1,beban
+OVH_LISTRIK,Overhead pabrik – listrik pabrik,2,beban
+OVH_AIR,Overhead pabrik – air dan utilitas pabrik,2,beban
+OVH_PEML_MESIN,Overhead pabrik – pemeliharaan mesin,2,beban
+OVH_PEML_BANG,Overhead pabrik – pemeliharaan bangunan pabrik,2,beban
+OVH_RT_PABRIK,Overhead pabrik – rumah tangga pabrik,2,beban
+OVH_MUTU,"Overhead pabrik – mutu, laboratorium, sanitasi",2,beban
+OVH_ASURANSI_PABRIK,Overhead pabrik – asuransi pabrik,2,beban
+PENYISIHAN_PERS,Penyisihan penurunan nilai persediaan,2,aset
+BEBAN_NRV,Beban pokok – penurunan nilai persediaan,2,beban
+K18_PERS_PITA,Persediaan pita cukai,2,aset
+K18_UTANG_CUKAI,Utang cukai,2,liabilitas
+K18_UTANG_PAJAK_ROKOK,Utang pajak rokok,2,liabilitas
+K18_BEBAN_CUKAI,Beban pokok – cukai dan pajak rokok,2,beban
+K18_BEBAN_JAMINAN_CUKAI,Beban keuangan – jaminan penundaan cukai,2,beban
+K18_BEBAN_GARANSI,Beban pokok – garansi produk,2,beban
+K18_PROVISI_GARANSI,Provisi garansi produk,2,liabilitas
+K18_ASET_PENGEMBANGAN,Aset pengembangan produk – nilai tercatat neto,2,aset
+K18_BEBAN_AMORT_PENGEMBANGAN,Beban pokok – amortisasi pengembangan produk,2,beban
+K18_KEMASAN_BEREDAR,Kemasan beredar – nilai tercatat neto,2,aset
+K18_BEBAN_PENY_KEMASAN,Beban pokok – penyusutan kemasan beredar,2,beban
+K18_BEBAN_HAPUS_KEMASAN,Beban pokok – penghapusan kemasan beredar,2,beban
+K18_JAMINAN_KEMASAN,Jaminan kemasan dari distributor,2,liabilitas
+K18_PDPT_JAMINAN_HANGUS,Pendapatan – jaminan kemasan hangus,2,pendapatan
+K20_LIAB_DISKON,"Liabilitas rabat, insentif, dan potongan dagang terutang",2,liabilitas
+K20_LIAB_RETUR,Liabilitas pengembalian dan retur terutang,2,liabilitas
+K20_PIUTANG_BRUTO,Piutang usaha – tagihan bruto atas rabat dan retur terutang,2,aset
+K20_ASET_HAK_KEMBALI,Aset hak pengembalian barang,2,aset
+K20_BEBAN_HAK_KEMBALI,Beban pokok – penyesuaian hak pengembalian barang,2,beban
+K20_UTANG_PPNBM,Utang PPnBM dipungut dari pembeli,2,liabilitas
+K20_PIUTANG_PPNBM,Piutang PPnBM dari pembeli,2,aset
+PERS_IKUTAN,Persediaan produk ikutan,2,aset
+HPP_IKUTAN,Beban pokok – produk ikutan,2,beban
+K3_ASET_ENGINE,Aset tetap yang dikelola engine,2,aset
+K3_DEPLESI,Beban pokok – deplesi dan amortisasi aset engine,2,beban
+K3_BEBAN_PROVISI,Beban pokok – penambahan provisi engine,2,beban
+K3_AKRESI,Beban keuangan – akresi provisi engine,2,beban
+K3_PROVISI_ENGINE,Provisi yang dikelola engine,2,liabilitas
+K3_ROYALTI,Beban pokok – royalti dan iuran atas penjualan,2,beban
+K3_ASET_KONTRAK,Aset kontrak,2,aset
+K3_PDPT_PROGRES,Pendapatan – kontrak menurut progres,2,pendapatan
+K3_LIAB_KONTRAK,Liabilitas kontrak,2,liabilitas
+K3_UTANG_ROYALTI,Utang royalti dan iuran,2,liabilitas
+K3_HAK_BAHAN,Uang muka – hak ambil-atau-bayar bahan,2,aset
+K3_BEBAN_HAK_BAHAN,Beban pokok – ambil-atau-bayar bahan,2,beban
+KAPITALISASI_BIAYA,Pengurang beban – biaya dikapitalisasi ke aset,2,beban
+BIAYA_DISERAP,Pengurang beban – biaya konversi diserap ke persediaan dan aset biologis,2,beban

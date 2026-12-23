@@ -1,0 +1,323 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L3.OPS67.PERAN_KANAL,c=tiket pesawat,*,AGEN
+L3.OPS67.PERAN_KANAL,c=hotel dan akomodasi darat,*,AGEN
+L3.OPS67.PERAN_KANAL,c=paket tur grup,*,PRINSIPAL
+L3.OPS67.PERAN_KANAL,c=visa dan dokumen perjalanan,*,AGEN
+L3.OPS67.PERAN_KANAL,c=perjalanan ibadah,*,PRINSIPAL
+L3.OPS67.PERAN_KANAL,c=korporat berkredit,*,AGEN
+L3.OPS67.PELANGGAN_KONTRAK_KANAL,c=tiket pesawat,*,PENGGUNA
+L3.OPS67.PELANGGAN_KONTRAK_KANAL,c=hotel dan akomodasi darat,*,MERCHANT
+L3.OPS67.PELANGGAN_KONTRAK_KANAL,c=paket tur grup,*,PENGGUNA
+L3.OPS67.PELANGGAN_KONTRAK_KANAL,c=visa dan dokumen perjalanan,*,PENGGUNA
+L3.OPS67.PELANGGAN_KONTRAK_KANAL,c=perjalanan ibadah,*,PENGGUNA
+L3.OPS67.PELANGGAN_KONTRAK_KANAL,c=korporat berkredit,*,MERCHANT
+L3.OPS67.VOL_PESANAN,c=tiket pesawat,2027-01,4000
+L3.OPS67.VOL_PESANAN,c=tiket pesawat,2027-02,3500
+L3.OPS67.VOL_PESANAN,c=tiket pesawat,2027-03,4200
+L3.OPS67.VOL_PESANAN,c=hotel dan akomodasi darat,2027-01,2500
+L3.OPS67.VOL_PESANAN,c=hotel dan akomodasi darat,2027-02,2200
+L3.OPS67.VOL_PESANAN,c=hotel dan akomodasi darat,2027-03,2800
+L3.OPS67.VOL_PESANAN,c=paket tur grup,2027-01,300
+L3.OPS67.VOL_PESANAN,c=paket tur grup,2027-02,360
+L3.OPS67.VOL_PESANAN,c=paket tur grup,2027-03,420
+L3.OPS67.VOL_PESANAN,c=visa dan dokumen perjalanan,2027-01,600
+L3.OPS67.VOL_PESANAN,c=visa dan dokumen perjalanan,2027-02,500
+L3.OPS67.VOL_PESANAN,c=visa dan dokumen perjalanan,2027-03,700
+L3.OPS67.VOL_PESANAN,c=perjalanan ibadah,2027-01,100
+L3.OPS67.VOL_PESANAN,c=perjalanan ibadah,2027-02,80
+L3.OPS67.VOL_PESANAN,c=perjalanan ibadah,2027-03,150
+L3.OPS67.VOL_PESANAN,c=korporat berkredit,2027-01,1200
+L3.OPS67.VOL_PESANAN,c=korporat berkredit,2027-02,1100
+L3.OPS67.VOL_PESANAN,c=korporat berkredit,2027-03,1300
+L3.OPS67.HARGA_JUAL_UNIT,c=tiket pesawat,2027-01,1500000
+L3.OPS67.HARGA_JUAL_UNIT,c=tiket pesawat,2027-02,1400000
+L3.OPS67.HARGA_JUAL_UNIT,c=tiket pesawat,2027-03,1600000
+L3.OPS67.HARGA_JUAL_UNIT,c=hotel dan akomodasi darat,*,900000
+L3.OPS67.HARGA_JUAL_UNIT,c=paket tur grup,*,9000000
+L3.OPS67.HARGA_JUAL_UNIT,c=visa dan dokumen perjalanan,*,800000
+L3.OPS67.HARGA_JUAL_UNIT,c=perjalanan ibadah,*,30000000
+L3.OPS67.HARGA_JUAL_UNIT,c=korporat berkredit,*,2000000
+L3.OPS67.TAKE_RATE_KONTRAK,c=tiket pesawat,*,0.02
+L3.OPS67.TAKE_RATE_KONTRAK,c=hotel dan akomodasi darat,*,0.12
+L3.OPS67.TAKE_RATE_KONTRAK,c=paket tur grup,*,0.05
+L3.OPS67.TAKE_RATE_KONTRAK,c=visa dan dokumen perjalanan,*,0.04
+L3.OPS67.TAKE_RATE_KONTRAK,c=korporat berkredit,*,0.03
+L3.OPS67.INSENTIF_VOLUME_PCT,c=tiket pesawat,*,0.005
+L3.OPS67.INSENTIF_VOLUME_PCT,c=hotel dan akomodasi darat,*,0.01
+L3.OPS67.INSENTIF_VOLUME_PCT,c=korporat berkredit,*,0.004
+L3.OPS67.BIAYA_LAYANAN_UNIT,c=tiket pesawat,*,25000
+L3.OPS67.BIAYA_LAYANAN_UNIT,c=korporat berkredit,*,40000
+L3.OPS67.TINGKAT_BATAL,c=tiket pesawat,*,0.04
+L3.OPS67.TINGKAT_BATAL,c=hotel dan akomodasi darat,*,0.05
+L3.OPS67.TINGKAT_BATAL,c=paket tur grup,*,0.03
+L3.OPS67.TINGKAT_BATAL,c=perjalanan ibadah,*,0.02
+L3.OPS67.TINGKAT_BATAL,c=korporat berkredit,*,0.03
+L3.OPS67.PORSI_KOMISI_DIBALIK,c=tiket pesawat,*,0.5
+L3.OPS67.PORSI_KOMISI_DIBALIK,c=hotel dan akomodasi darat,*,0.8
+L3.OPS67.PORSI_KOMISI_DIBALIK,c=korporat berkredit,*,0.6
+L3.OPS67.POIN_TERBIT_PCT,c=tiket pesawat,*,0.005
+L3.OPS67.POIN_TERBIT_PCT,c=paket tur grup,*,0.004
+L3.OPS67.TEBUS_POIN_L3,c=tiket pesawat,*,0.2
+L3.OPS67.TEBUS_POIN_L3,c=paket tur grup,*,0.15
+L3.OPS67.HANGUS_POIN_L3,c=tiket pesawat,*,0.05
+L3.OPS67.HANGUS_POIN_L3,c=paket tur grup,*,0.05
+L3.OPS67.PROMO_PENGGUNA_PCT,c=tiket pesawat,*,0.01
+L3.OPS67.PROMO_PENGGUNA_PCT,c=hotel dan akomodasi darat,*,0.02
+L3.OPS67.PROMO_PENGGUNA_PCT,c=paket tur grup,*,0.02
+L3.OPS67.PROMO_PENGGUNA_PCT,c=visa dan dokumen perjalanan,2027-01,0.03
+L3.OPS67.PROMO_PENGGUNA_PCT,c=visa dan dokumen perjalanan,2027-02,0.06
+L3.OPS67.PROMO_PENGGUNA_PCT,c=visa dan dokumen perjalanan,2027-03,0.03
+L3.OPS67.INSENTIF_MITRA_L3,c=hotel dan akomodasi darat,*,0.015
+L3.OPS67.INSENTIF_MITRA_L3,c=paket tur grup,*,0.01
+L3.OPS67.INSENTIF_MITRA_L3,c=korporat berkredit,*,0.005
+L2.E12.BEBAN_JUAL_LAIN,c=tiket pesawat,2027-01,5000000
+L2.E12.BEBAN_JUAL_LAIN,c=tiket pesawat,2027-03,5000000
+L2.E12.BEBAN_JUAL_LAIN,c=hotel dan akomodasi darat,2027-01,8000000
+L2.E12.BEBAN_JUAL_LAIN,c=hotel dan akomodasi darat,2027-02,8000000
+L2.E12.BEBAN_JUAL_LAIN,c=hotel dan akomodasi darat,2027-03,8000000
+L3.OPS67.KUOTA_BLOK,c=paket tur grup,*,500
+L3.OPS67.KUOTA_BLOK,c=perjalanan ibadah,*,200
+L3.OPS67.PORSI_KREDIT_KORPORAT,c=korporat berkredit,*,0.7
+L3.OPS67.HARI_REFUND_PEMASOK,c=tiket pesawat,*,20
+L3.OPS67.HARI_REFUND_PEMASOK,c=hotel dan akomodasi darat,*,14
+L3.OPS67.HARI_REFUND_PEMASOK,c=visa dan dokumen perjalanan,*,10
+L3.OPS67.HARI_REFUND_PEMASOK,c=korporat berkredit,*,20
+L3.OPS67.HARI_TITIP_L3,c=tiket pesawat,*,3
+L3.OPS67.HARI_TITIP_L3,c=hotel dan akomodasi darat,*,7
+L3.OPS67.HARI_TITIP_L3,c=visa dan dokumen perjalanan,*,5
+L3.OPS67.HARI_TITIP_L3,c=korporat berkredit,*,3
+L3.OPS67.HARI_UTANG_PEMASOK_L3,c=tiket pesawat,*,15
+L3.OPS67.HARI_UTANG_PEMASOK_L3,c=hotel dan akomodasi darat,*,10
+L3.OPS67.HARI_UTANG_PEMASOK_L3,c=visa dan dokumen perjalanan,*,10
+L3.OPS67.HARI_UTANG_PEMASOK_L3,c=korporat berkredit,*,14
+L3.OPS67.PORSI_PENAMPUNG_L3,c=tiket pesawat,*,1
+L3.OPS67.PORSI_PENAMPUNG_L3,c=perjalanan ibadah,*,1
+L3.OPS67.PORSI_PENAMPUNG_L3,c=korporat berkredit,*,1
+L2.E12.SETORAN_JAMAAH,c=perjalanan ibadah,2027-01,800000000
+L2.E12.SETORAN_JAMAAH,c=perjalanan ibadah,2027-02,900000000
+L2.E12.SETORAN_JAMAAH,c=perjalanan ibadah,2027-03,1000000000
+L3.OPS67.PORSI_JAMAAH_L3,c=perjalanan ibadah,*,0.5
+L3.OPS67.HARI_MUKA_BAYAR,c=paket tur grup,*,20
+L3.OPS67.HARI_MUKA_BAYAR,c=perjalanan ibadah,*,45
+L3.OPS67.DOMPET_PCT_L3,c=tiket pesawat,*,0.1
+L3.OPS67.DOMPET_PCT_L3,c=hotel dan akomodasi darat,*,0.05
+L3.OPS67.HARI_DOMPET_L3,c=tiket pesawat,*,10
+L3.OPS67.HARI_DOMPET_L3,c=hotel dan akomodasi darat,*,7
+L3.OPS67.PUNGUTAN_TIKET_PCT,c=tiket pesawat,*,0.1
+L3.OPS67.HARI_SETOR_PUNGUTAN_L3,c=tiket pesawat,*,15
+L3.OPS67.HANGUS_BLOK_PCT,c=tiket pesawat,*,0.1
+L3.OPS67.HANGUS_BLOK_PCT,c=paket tur grup,*,0.02
+L3.OPS67.HANGUS_BLOK_PCT,c=perjalanan ibadah,*,0.01
+L3.OPS67.HANGUS_BLOK_PCT,c=korporat berkredit,*,0.05
+L3.OPS67.HARI_STOK_BLOK_L3,c=paket tur grup,*,15
+L3.OPS67.HARI_STOK_BLOK_L3,c=perjalanan ibadah,*,30
+L3.OPS67.HARGA_BELI_NET,c=paket tur grup,*,3000000
+L3.OPS67.HARGA_BELI_NET,c=perjalanan ibadah,*,12000000
+L2.E12.DEPOSIT_BAYAR,c=paket tur grup,2027-02,200000000
+L3.OPS67.PORSI_DEPOSIT_BLOK,c=paket tur grup,*,0.3
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=hotel dan akomodasi darat|m=akomodasi dan hotel,*,50000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=paket tur grup|m=akomodasi dan hotel,*,1200000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=paket tur grup|m=transportasi darat,*,600000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=paket tur grup|m=makan dan tiket masuk,*,700000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=paket tur grup|m=pemandu dan tip,*,200000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=paket tur grup|m=transfer dan perlengkapan,*,100000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=perjalanan ibadah|m=akomodasi dan hotel,*,5000000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=perjalanan ibadah|m=transportasi darat,*,1500000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=perjalanan ibadah|m=makan dan tiket masuk,*,2000000
+L3.OPS67.BIAYA_TUR_KOMPONEN,c=perjalanan ibadah|m=pemandu dan tip,*,500000
+L3.OPS67.PIHAK3_PER_UNIT,c=paket tur grup,*,100000
+L3.OPS67.PIHAK3_PER_UNIT,c=visa dan dokumen perjalanan,*,40000
+L3.OPS67.PIHAK3_PER_UNIT,c=perjalanan ibadah,*,2500000
+L3.OPS67.BIAYA_KARTU_PCT,c=tiket pesawat,*,0.01
+L3.OPS67.BIAYA_KARTU_PCT,c=hotel dan akomodasi darat,*,0.01
+L3.OPS67.BIAYA_KARTU_PCT,c=korporat berkredit,*,0.012
+L3.OPS67.KOMP_KELUHAN_PCT,c=hotel dan akomodasi darat,*,0.002
+L3.OPS67.KOMP_KELUHAN_PCT,c=paket tur grup,*,0.003
+L3.OPS67.SELISIH_TARIF_L3,c=tiket pesawat,*,0.002
+L3.OPS67.FRAUD_PCT_L3,c=tiket pesawat,*,0.001
+L3.OPS67.FRAUD_PCT_L3,c=korporat berkredit,*,0.0005
+L3.OPS67.HARI_KASBON_L3,c=paket tur grup,*,5
+L3.OPS67.HARI_KASBON_L3,c=perjalanan ibadah,*,5
+L3.OPS67.HARI_UTANG_BIAYA_L3,c=paket tur grup,*,20
+L3.OPS67.HARI_UTANG_BIAYA_L3,c=perjalanan ibadah,*,25
+L3.OPS67.JAM_LAYANAN_PENAWARAN,c=tiket pesawat,*,0.25
+L3.OPS67.JAM_LAYANAN_PENAWARAN,c=hotel dan akomodasi darat,*,0.3
+L3.OPS67.JAM_LAYANAN_PENAWARAN,c=paket tur grup,*,3
+L3.OPS67.JAM_LAYANAN_PENAWARAN,c=visa dan dokumen perjalanan,*,1
+L3.OPS67.JAM_LAYANAN_PENAWARAN,c=perjalanan ibadah,*,4
+L3.OPS67.JAM_LAYANAN_PENAWARAN,c=korporat berkredit,*,0.5
+L2.E12.JAM_KERJA_ORANG,,*,8
+L3.OPS67.PEMANDU_HARIAN,,*,6
+L2.E12.PORSI_BERSAMA,,*,1
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L2.E12.POOL_SISTEM_DASAR,,*,60000000
+L2.E12.POOL_PUSAT_LAYANAN_DASAR,,*,40000000
+L2.E12.POOL_GATEWAY_DASAR,,*,15000000
+L2.E12.POOL_PLATFORM_DASAR,,*,25000000
+L2.E12.POOL_JAMINAN_DASAR,,*,10000000
+L2.E12.POOL_RUANG_DASAR,,*,20000000
+L2.E12.POOL_SISTEM_TARIF,,*,3000
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,,2027-01,8000
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,,2027-02,8000
+L2.E12.POOL_VAR_PCT,g=upah tidak langsung,*,0.3
+L2.E12.POOL_VAR_PCT,g=sistem reservasi dan distribusi,*,0.5
+L2.E12.POOL_VAR_PCT,g=pusat layanan pelanggan,*,0.4
+L2.E12.KAP_NORMAL,,*,0.85
+L2.E12.JAM_SISTEM_UNIT,c=tiket pesawat,*,0.02
+L2.E12.JAM_SISTEM_UNIT,c=hotel dan akomodasi darat,*,0.03
+L2.E12.JAM_SISTEM_UNIT,c=paket tur grup,*,0.1
+L2.E12.JAM_SISTEM_UNIT,c=visa dan dokumen perjalanan,*,0.05
+L2.E12.JAM_SISTEM_UNIT,c=perjalanan ibadah,*,0.2
+L2.E12.JAM_SISTEM_UNIT,c=korporat berkredit,*,0.04
+L2.E12.LUAS_KANAL,c=tiket pesawat,*,40
+L2.E12.LUAS_KANAL,c=hotel dan akomodasi darat,*,30
+L2.E12.LUAS_KANAL,c=paket tur grup,*,60
+L2.E12.LUAS_KANAL,c=visa dan dokumen perjalanan,*,20
+L2.E12.LUAS_KANAL,c=perjalanan ibadah,*,80
+L2.E12.LUAS_KANAL,c=korporat berkredit,*,50
+L1.9.HC_DASAR,k=LANGSUNG,*,20
+L1.9.GAJI_POKOK,k=LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,3
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,7000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1000000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,6
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,6000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,500000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,12000000
+L1.9.IMBALAN_KERJA,,2027-02,12000000
+L1.9.IMBALAN_KERJA,,2027-03,12000000
+L1.9.BAYAR_PESANGON,,2027-02,30000000
+L1.9.UKUR_ULANG,,2027-03,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,20000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,6000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,4000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,2500000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,15000000
+L1.10.TI_DASAR,d=keuangan,*,9000000
+L1.10.TI_DASAR,d=SDM dan umum,*,3000000
+L1.10.BANK_DASAR,d=keuangan,*,1500000
+L1.18.BIAYA_BERSAMA,,2027-01,20000000
+L1.18.BIAYA_BERSAMA,,2027-02,20000000
+L1.18.BIAYA_BERSAMA,,2027-03,20000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.PROMOSI_DASAR,,*,50000000
+L1.8.LISTING,c=hotel dan akomodasi darat,2027-01,10000000
+L1.8.LISTING,c=hotel dan akomodasi darat,2027-02,10000000
+L1.8.LISTING,c=hotel dan akomodasi darat,2027-03,10000000
+L1.8.KIRIM_UNIT,c=visa dan dokumen perjalanan,*,15000
+L1.8.KOMISI_PCT,c=paket tur grup,*,0.03
+L1.8.KOMISI_PCT,c=perjalanan ibadah,*,0.02
+L1.14.CKPN_PCT,c=korporat berkredit,*,0.01
+L1.14.DSO,c=korporat berkredit,*,30
+L1.14.DPO_BAHAN,,*,14
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=renovasi ruang layanan,*,PABRIK
+L1.11.UMUR,a=renovasi ruang layanan,*,96
+L1.11.TGL,a=renovasi ruang layanan,*,2024-01
+L1.11.HARGA_AWAL,a=renovasi ruang layanan,*,960000000
+L1.11.AKUM_AWAL,a=renovasi ruang layanan,*,360000000
+L1.11.TUJUAN,a=perangkat layanan baru,*,PABRIK
+L1.11.UMUR,a=perangkat layanan baru,*,48
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=perangkat layanan baru,2027-01,120000000
+L1.11.CAPEX,a=perangkat layanan baru,2027-02,72000000
+L1.11.BULAN_SIAP,a=perangkat layanan baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=kantor layanan,*,PABRIK
+L1.12.MULAI_SEWA,l=kantor layanan,*,2027-02
+L1.12.MASA_SEWA,l=kantor layanan,*,36
+L1.12.DISKONTO,l=kantor layanan,*,0.12
+L1.12.BAYAR_SEWA,l=kantor layanan,2027-02,30000000
+L1.12.BAYAR_SEWA,l=kantor layanan,2027-03,30000000
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,2
+L1.12.PROVISI_BEBAN,,2027-01,3000000
+L1.12.PROVISI_BEBAN,,2027-02,10000000
+L1.12.PROVISI_BEBAN,,2027-03,3000000
+L1.12.PROVISI_PAKAI,,2027-03,5000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.CAIR,f=kredit investasi,2027-03,500000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,50000000
+L1.12.PLAFON,f=rekening koran,*,1500000000
+L1.12.KAS_MIN,,*,1500000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_KENA_PPN,c=tiket pesawat,*,1
+L1.13.PORSI_KENA_PPN,c=hotel dan akomodasi darat,*,1
+L1.13.PORSI_KENA_PPN,c=paket tur grup,*,1
+L1.13.PORSI_KENA_PPN,c=visa dan dokumen perjalanan,*,1
+L1.13.PORSI_KENA_PPN,c=perjalanan ibadah,*,0.5
+L1.13.PORSI_KENA_PPN,c=korporat berkredit,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.RUGI_FISKAL_AWAL,,*,100000000
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,60000000
+L1.15.PDPT_BUNGA,,2027-01,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,6000000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,60000000
+L1.15.PDPT_BUNGA,,2027-02,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,2000000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,60000000
+L1.15.PDPT_BUNGA,,2027-03,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,-3000000
+L1.13.BAYAR_PPH29,,2027-03,25000000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,1500000000

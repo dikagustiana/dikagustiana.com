@@ -1,0 +1,63 @@
+dimensi,lingkup,anggota,atribut
+c,L1,kebun tanam sendiri,
+c,L1,pabrik pulp dan pembeli chip,
+c,L1,pabrik chip sendiri,
+c,L1,pembeli log pihak ketiga,
+h,E4,blok tanam muda,
+h,E4,blok tanam menengah,
+h,E4,blok tanam siap tebang,
+s,E4,hamparan tanam dan pemeliharaan,
+s,E4,hamparan tebang,
+m,E4,pupuk,
+m,E4,herbisida dan pestisida,
+p,E4,kayu bulat hasil tebang,
+c,E4,pabrik chip sendiri,
+c,E4,pembeli log pihak ketiga,
+g,E4,SDM tidak langsung,
+g,E4,staf kebun,
+g,E4,penyusutan kebun dan pabrik,
+g,E4,listrik dan air kebun,
+g,E4,pemeliharaan jalan dan alat kebun,
+g,E4,perlindungan hutan,
+g,E4,kamp dan logistik,
+g,E4,inventarisasi dan plot ukur,
+g,E4,asuransi tanaman,
+p,E3,bibit siap tanam,
+p,E3,chip kayu,
+c,E3,kebun tanam sendiri,
+c,E3,pabrik pulp dan pembeli chip,
+s,E3,pembibitan,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pengolahan log menjadi chip,L2.E3.BASIS_UPAH=JAM
+m,E3,media tanam dan bahan bibit,
+m,E3,kayu bulat kebun sendiri,
+m,E3,jasa angkut dan penimbunan kayu,
+m,E3,bahan penolong pabrik chip,
+b,E3,kulit kayu dan limbah,
+j,E3,listrik dan solar pabrik chip,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan kebun dan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan alat,
+g,E3,pemeliharaan bangunan,
+g,E3,"rumah tangga, izin, dan keamanan",
+g,E3,mutu dan uji kadar air,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,mesin chipper dan konveyor,L1.11.TUJUAN=PABRIK
+a,L1,bangunan pembibitan dan pabrik chip,L1.11.TUJUAN=PABRIK
+a,L1,alat berat kebun baru,L1.11.TUJUAN=PABRIK
+a,L1,truk pengangkut chip,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,lapangan penimbunan sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

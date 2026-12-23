@@ -1,0 +1,26 @@
+nama,id,lama,baru
+jam henti karena pelanggan ikut mengurangi kapasitas,L3.OPS43.JAM_HILANG_TERMINAL, * (L1.0.SATU - L3.OPS43.PORSI_HENTI_PELANGGAN[t]),
+kapasitas memakai hari kalender tanpa hari tutup,L2.E5.KAP_BULAN,L2.E5.HARI_JUAL[t],L1.1.HARI_KAL
+terjual tidak dibatasi kapasitas,L2.E5.TERJUAL," * MIN(L1.0.SATU, JIKA(JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L2.E5.KAP_BULAN[t] / JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L1.0.NOL))",
+tarif dermaga tidak dibagi jam etmal,L3.OPS43.TARIF_DERMAGA, / L3.OPS43.JAM_ETMAL,
+tarif tumpuk lupa hari bebas,L3.OPS43.TARIF_TUMPUK_EFEKTIF,(L1.0.SATU - L3.OPS43.PORSI_HARI_BEBAS[c]) * ,
+tarif tumpuk lanjut diabaikan,L3.OPS43.TARIF_TUMPUK_EFEKTIF,"L3.OPS43.TARIF_TUMPUK_LANJUT[t,c]","L3.OPS43.TARIF_TUMPUK_DASAR[t,c]"
+truk hanya dari jam alat,L3.OPS43.TRUK_PER_M2_HARI,L3.OPS43.KEPADATAN_TUMPUK / (,L1.0.NOL / (
+klaim dari pendapatan kotor sebelum diskon,L2.E5.KLAIM,"(L2.E5.PDPT_KOTOR[t,c] - L2.E5.DISKON[t,c])","L2.E5.PDPT_KOTOR[t,c]"
+dasar tagihan tidak dikurangi pembayaran di muka yang diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+pembayaran di muka diterima tanpa PPN keluaran,L2.E5.IF_DASAR_PPN, + L2.E5.TERIMA_MUKA[c],
+aset kontrak termasuk layanan,L2.E5.ASET_KONTRAK,"JUMLAH_t(L2.E5.PDPT_NETO[t,c])",L2.E5.PDPT_NETO_KANAL[c]
+uang jaminan dipotong tidak masuk pendapatan lain,L2.E5.IF_PL_LAIN,JUMLAH_c(L2.E5.PDPT_DEPOSIT[c]),L1.0.NOL
+jam orang alat tanpa jam mekanik,L3.OPS43.JAM_ORANG_ALAT, + L3.OPS43.JAM_MEKANIK_PER_JAM,
+upah TKBM terlupa,L2.E5.UPAH_VARIABEL, + JUMLAH_q(L2.E5.VOL_LAYANAN_Q[q] * L2.E5.TARIF_BORONG_Q[q]),
+upah harian dan TKBM tanpa indeks upah,L2.E5.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+upah harian untuk semua tipe,L2.E5.UPAH_VARIABEL,L2.E5.JAM_ORANG_T[t: L2.E5.BASIS_UPAH=JAM],L2.E5.JAM_ORANG_T[t]
+upah langsung dibagi menurut jam alat,L2.E5.UPAH_T,L2.E5.JAM_ORANG_T[t] / JUMLAH_t(L2.E5.JAM_ORANG_T[t]),L2.E5.JAM_MESIN_T[t] / JUMLAH_t(L2.E5.JAM_MESIN_T[t])
+target stok bahan memakai bulan berjalan,L2.E5.STOK_TARGET,BERIKUT(L2.E5.PAKAI_M[m]),L2.E5.PAKAI_M[m]
+solar tanpa indeks inflasi,L2.E5.ENERGI_T, * L1.1.IDX_INFL,
+tarif air memakai jam alat,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+bagian listrik mengikuti kegiatan ikut nilai pool,L2.E5.POOL_NILAI,L2.E5.POOL_LISTRIK_POKOK,L2.E5.POOL_LISTRIK
+bagian mengikuti kegiatan tidak masuk overhead per tipe,L2.E5.OVH_T, + L2.E5.OVH_GERAK[t],
+faktor serap tanpa okupansi normal,L2.E5.FAKTOR_SERAP,L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL,L2.E5.OKUPANSI_TOTAL
+beban kapasitas menganggur tidak masuk beban pokok,L2.E5.IF_HPP, + L2.E5.IDLE,
+bahan layanan dinilai dengan harga beli,L2.E5.BIAYA_BAHAN_Q,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]

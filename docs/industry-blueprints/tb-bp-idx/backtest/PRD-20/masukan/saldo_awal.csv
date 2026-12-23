@@ -1,0 +1,90 @@
+id,indeks,nilai
+L1.15.KAS,,1900000000
+L1.14.PIUTANG,c=penjualan kayu olahan ke pihak luar,1700000000
+L1.14.CKPN_SALDO,c=penjualan kayu olahan ke pihak luar,17000000
+L1.14.PIUTANG,c=transfer ke produksi mebel,0
+L1.14.CKPN_SALDO,c=transfer ke produksi mebel,0
+L1.14.PIUTANG,c=ekspor per kontainer,3600000000
+L1.14.CKPN_SALDO,c=ekspor per kontainer,18000000
+L1.14.PIUTANG,c=pembeli lokal dan toko mebel,2100000000
+L1.14.CKPN_SALDO,c=pembeli lokal dan toko mebel,31500000
+L1.14.PIUTANG,c=proyek dan institusi,1300000000
+L1.14.CKPN_SALDO,c=proyek dan institusi,26000000
+L2.E3.STOK_UNIT,m=kayu bulat,750
+L2.E3.SALDO_BAHAN,m=kayu bulat,1890000000
+L2.E3.STOK_UNIT,m=bahan penolong penggergajian,1100
+L2.E3.SALDO_BAHAN,m=bahan penolong penggergajian,46200000
+L2.E3.SALDO_WIP,p=papan kayu kering,620000000
+L2.E3.STOK_JADI_UNIT,p=papan kayu kering,120
+L2.E3.SALDO_JADI,p=papan kayu kering,708000000
+L2.E2.STOK_UNIT,m=papan kayu kering,170
+L2.E2.SALDO_BAHAN,m=papan kayu kering,1003000000
+L2.E2.STOK_UNIT,m=hardware dan fitting,52000
+L2.E2.SALDO_BAHAN,m=hardware dan fitting,338000000
+L2.E2.STOK_UNIT,m=lem,450
+L2.E2.SALDO_BAHAN,m=lem,17730000
+L2.E2.STOK_UNIT,m=cat dan bahan finishing,2400
+L2.E2.SALDO_BAHAN,m=cat dan bahan finishing,208800000
+L2.E2.STOK_UNIT,m=amplas dan thinner,3500
+L2.E2.SALDO_BAHAN,m=amplas dan thinner,42000000
+L2.E2.STOK_UNIT,m=kemasan dan karton mebel,900
+L2.E2.SALDO_BAHAN,m=kemasan dan karton mebel,60750000
+L2.E2.SALDO_WIP,p=mebel ruang makan,330000000
+L2.E2.STOK_JADI_UNIT,p=mebel ruang makan,330
+L2.E2.SALDO_JADI,p=mebel ruang makan,709500000
+L2.E2.SALDO_WIP,p=mebel ruang tidur,300000000
+L2.E2.STOK_JADI_UNIT,p=mebel ruang tidur,230
+L2.E2.SALDO_JADI,p=mebel ruang tidur,632500000
+L2.E2.SALDO_WIP,p=lemari dan rak,230000000
+L2.E2.STOK_JADI_UNIT,p=lemari dan rak,230
+L2.E2.SALDO_JADI,p=lemari dan rak,379500000
+L2.E3.STOK_IKUTAN_UNIT,b=sebetan dan serbuk,90
+L2.E3.SALDO_IKUTAN,b=sebetan dan serbuk,12240000
+L1.11.HARGA,a=lini gergaji dan kiln,14000000000
+L1.11.AKUM,a=lini gergaji dan kiln,4600000000
+L1.11.ADP,a=lini gergaji dan kiln,0
+L1.11.HARGA,a=mesin komponen CNC baru,0
+L1.11.AKUM,a=mesin komponen CNC baru,0
+L1.11.ADP,a=mesin komponen CNC baru,0
+L1.11.HARGA,a=truk angkut,900000000
+L1.11.AKUM,a=truk angkut,360000000
+L1.11.ADP,a=truk angkut,0
+L1.11.HARGA,a=peralatan kantor,90000000
+L1.11.AKUM,a=peralatan kantor,45000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,6000000000
+L1.12.PINJAMAN,f=rekening koran,600000000
+L1.12.ROU,l=gudang kontainer sewaan,0
+L1.12.LIAB_SEWA,l=gudang kontainer sewaan,0
+L1.12.PREPAID_SALDO,,24000000
+L1.12.AKRUAL,,160000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,1300000000
+L1.14.UTANG_LAIN,,950000000
+L1.9.UTANG_GAJI,k=LANGSUNG,85000000
+L1.9.UTANG_BPJS,k=LANGSUNG,9000000
+L1.9.UTANG_THR,k=LANGSUNG,300000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,13000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,2500000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,45000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,16000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,2600000
+L1.9.UTANG_THR,k=STAF_PABRIK,60000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,10000000
+L1.9.UTANG_BPJS,k=JUAL,2000000
+L1.9.UTANG_THR,k=JUAL,40000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,17000000
+L1.9.UTANG_BPJS,k=UMUM,3200000
+L1.9.UTANG_THR,k=UMUM,70000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,620000000
+L1.13.SALDO_PPN,,200000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,8000000000
+L1.13.SALDO_LABA,,9539420000
+L1.13.AKUM_OCI,,0

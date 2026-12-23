@@ -1,0 +1,83 @@
+dimensi,lingkup,anggota,atribut
+c,L1,dine-in,
+c,L1,take-away,
+c,L1,delivery online,
+c,L1,dapur outlet,
+p,E1,daging dan ayam beku,
+p,E1,sayur dan buah segar,
+p,E1,bahan kering dan bumbu,
+c,E1,dapur outlet,
+r,E1,pemasok bahan segar,
+r,E1,pemasok bahan kering,
+s,E1,terima dan periksa,L2.E1.BASIS_UPAH=BULANAN
+s,E1,simpan dan opname,L2.E1.BASIS_UPAH=BULANAN
+s,E1,keluarkan ke dapur,L2.E1.BASIS_UPAH=BULANAN
+g,E1,SDM tidak langsung,
+g,E1,staf gudang,
+g,E1,penyusutan gudang,
+g,E1,listrik,
+g,E1,air dan utilitas,
+g,E1,pemeliharaan alat,
+g,E1,pemeliharaan bangunan,
+g,E1,keamanan dan kebersihan,
+g,E1,mutu dan opname,
+g,E1,asuransi persediaan,
+p,E2,menu makanan utama,
+p,E2,menu minuman,
+p,E2,camilan dan dessert,
+c,E2,dine-in,
+c,E2,take-away,
+c,E2,delivery online,
+s,E2,persiapan dapur sentral,L2.E2.BASIS_UPAH=BULANAN
+s,E2,masak dapur outlet,L2.E2.BASIS_UPAH=BULANAN
+s,E2,rakit dan kemas,L2.E2.BASIS_UPAH=BULANAN
+m,E2,protein,L3.OPS33.ASAL_BAHAN=INTERNAL
+m,E2,sayur dan buah,L3.OPS33.ASAL_BAHAN=INTERNAL
+m,E2,bahan kering dan bumbu,L3.OPS33.ASAL_BAHAN=INTERNAL
+m,E2,susu dan minuman dasar,L3.OPS33.ASAL_BAHAN=BELI
+m,E2,kemasan,L3.OPS33.ASAL_BAHAN=BELI
+j,E2,gas dapur,
+j,E2,listrik dapur,
+g,E2,SDM tidak langsung,
+g,E2,staf dapur,
+g,E2,penyusutan dapur,
+g,E2,listrik dapur,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan alat dapur,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga dapur,
+g,E2,mutu dan higiene,
+g,E2,asuransi dapur,
+t,E5,area duduk utama,L2.E5.BASIS_UPAH=BULANAN
+t,E5,teras dan area luar,L2.E5.BASIS_UPAH=BULANAN
+c,E5,dine-in,
+m,E5,perlengkapan meja dan kebersihan,
+j,E5,listrik ruang makan,
+g,E5,SDM tidak langsung,
+g,E5,staf ruang makan,
+g,E5,penyusutan ruang makan,
+g,E5,listrik ruang makan,
+g,E5,air dan utilitas,
+g,E5,pemeliharaan peralatan,
+g,E5,pemeliharaan bangunan,
+g,E5,kebersihan dan keamanan,
+g,E5,keselamatan dan mutu,
+g,E5,asuransi ruang makan,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,peralatan dapur sentral,L1.11.TUJUAN=PABRIK
+a,L1,renovasi dan interior outlet,L1.11.TUJUAN=PABRIK
+a,L1,ruang dingin dan rak gudang,L1.11.TUJUAN=PABRIK
+a,L1,oven kombinasi baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan belanja dan antar,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor dan kasir,L1.11.TUJUAN=UMUM
+l,L1,sewa ruko outlet kedua,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

@@ -1,0 +1,41 @@
+dimensi,lingkup,anggota,atribut
+p,E2,unit rakitan,
+p,E2,suku cadang purna jual,
+c,E2,dealer resmi,
+c,E2,penjualan armada,
+s,E2,press dan las,
+s,E2,cat,
+s,E2,rakit dan uji akhir,
+m,E2,komponen lokal,
+m,E2,kit terurai impor,
+m,E2,suku cadang beli jadi,
+m,E2,cat dan bahan habis,
+j,E2,listrik pabrik,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan uji tipe,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,"lini press, las, dan cat",L1.11.TUJUAN=PABRIK
+a,L1,lini rakit dan fasilitas uji,L1.11.TUJUAN=PABRIK
+a,L1,perkakas dan cetakan model berjalan,L1.11.TUJUAN=PABRIK
+a,L1,perkakas dan cetakan model baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang suku cadang,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

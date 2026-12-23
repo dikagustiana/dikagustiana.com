@@ -1,0 +1,290 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.12.HARI_AKRUAL,,*,6
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.12.TUJUAN_SEWA,l=kendaraan patroli sewa,*,PABRIK
+L1.12.MULAI_SEWA,l=kendaraan patroli sewa,*,2027-02
+L1.12.MASA_SEWA,l=kendaraan patroli sewa,*,24
+L1.12.DISKONTO,l=kendaraan patroli sewa,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.9.HC_DASAR,k=LANGSUNG,*,90
+L1.9.GAJI_POKOK,k=LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,600000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,60
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,500000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,25
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,11000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,2000000
+L1.9.HC_DASAR,k=JUAL,*,8
+L1.9.GAJI_POKOK,k=JUAL,*,9000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.HC_DASAR,k=UMUM,*,30
+L1.9.GAJI_POKOK,k=UMUM,*,14000000
+L1.9.TUNJANGAN,k=UMUM,*,4000000
+L1.9.TARIF_JAM_HARIAN,,*,30000
+L1.9.IMBALAN_KERJA,,2027-01,90000000
+L1.9.IMBALAN_KERJA,,2027-02,90000000
+L1.9.IMBALAN_KERJA,,2027-03,90000000
+L1.9.BAYAR_PESANGON,,2027-02,60000000
+L1.9.UKUR_ULANG,,2027-03,40000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,45000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,350000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,25000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,220000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,40000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,60000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,50000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,30000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,15000000
+L1.18.BIAYA_BERSAMA,,2027-01,600000000
+L1.18.BIAYA_BERSAMA,,2027-02,600000000
+L1.18.BIAYA_BERSAMA,,2027-03,600000000
+L1.12.PROVISI_BEBAN,,2027-01,250000000
+L1.12.PROVISI_PAKAI,,2027-03,90000000
+L1.15.LAIN_LAIN,,2027-02,120000000
+L1.15.PDPT_BUNGA,,2027-01,150000000
+L1.15.PDPT_BUNGA,,2027-02,150000000
+L1.15.PDPT_BUNGA,,2027-03,150000000
+L1.8.KOMISI_PCT,c=pengguna uang elektronik,*,0.002
+L1.8.PROMOSI_DASAR,,2027-01,300000000
+L1.8.PROMOSI_DASAR,,2027-02,200000000
+L1.8.PROMOSI_DASAR,,2027-03,250000000
+L1.14.DSO,c=pengguna tunai,*,1
+L1.13.PORSI_KENA_PPN,c=pengguna tunai,*,1
+L1.14.DSO,c=pengguna uang elektronik,*,2
+L1.13.PORSI_KENA_PPN,c=pengguna uang elektronik,*,1
+L1.14.CKPN_PCT,c=maskapai dan operator kereta,*,0.01
+L1.14.DSO,c=maskapai dan operator kereta,*,30
+L1.13.PORSI_KENA_PPN,c=maskapai dan operator kereta,*,1
+L1.14.CKPN_PCT,c=penyewa komersial,*,0.02
+L1.14.DSO,c=penyewa komersial,*,15
+L1.13.PORSI_KENA_PPN,c=penyewa komersial,*,1
+L1.13.PORSI_KENA_PPN,c=pemberi konsesi,*,0
+L1.13.PORSI_KENA_PPN,c=konstruksi,*,0
+L1.13.PORSI_PPN_MASUKAN,,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=gedung kantor dan gerbang,*,PABRIK
+L1.11.UMUR,a=gedung kantor dan gerbang,*,240
+L1.11.TGL,a=gedung kantor dan gerbang,*,2017-01
+L1.11.HARGA_AWAL,a=gedung kantor dan gerbang,*,180000000000
+L1.11.AKUM_AWAL,a=gedung kantor dan gerbang,*,72000000000
+L1.11.TUJUAN,a=peralatan tol dan sistem,*,PABRIK
+L1.11.UMUR,a=peralatan tol dan sistem,*,96
+L1.11.NILAI_SISA,a=peralatan tol dan sistem,*,5000000000
+L1.11.TGL,a=peralatan tol dan sistem,*,2021-01
+L1.11.HARGA_AWAL,a=peralatan tol dan sistem,*,95000000000
+L1.11.AKUM_AWAL,a=peralatan tol dan sistem,*,54000000000
+L1.11.TUJUAN,a=peralatan gerbang baru,*,PABRIK
+L1.11.UMUR,a=peralatan gerbang baru,*,96
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,300000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,6000000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,2850000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2024-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,4000000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,2500000000
+L1.11.CAPEX,a=peralatan gerbang baru,2027-01,4000000000
+L1.11.CAPEX,a=peralatan gerbang baru,2027-02,3000000000
+L1.11.BULAN_SIAP,a=peralatan gerbang baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,3500000000
+L1.12.PREPAID_BAYAR,,2027-01,1800000000
+L1.12.BAYAR_SEWA,l=kendaraan patroli sewa,2027-02,180000000
+L1.12.BAYAR_SEWA,l=kendaraan patroli sewa,2027-03,180000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.ANGSURAN,f=kredit investasi,2027-01,15000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,15000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,15000000000
+L1.12.PLAFON,f=rekening koran,*,150000000000
+L1.12.KAS_MIN,,*,40000000000
+L1.13.PPH25,,2027-01,2800000000
+L1.13.KOREKSI,,2027-01,150000000
+L1.13.PPH25,,2027-02,2800000000
+L1.13.KOREKSI,,2027-02,150000000
+L1.13.PPH25,,2027-03,2800000000
+L1.13.KOREKSI,,2027-03,150000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,210000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,230000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,240000000
+L1.13.BAYAR_PPH29,,2027-03,4000000000
+L2.E5.BASIS_UPAH,t=kapasitas lajur jalan atau rel,*,BULANAN
+L2.E5.BASIS_UPAH,t=kapasitas terminal dan landasan,*,JAM
+L2.E5.BASIS_UPAH,t=ruang komersial,*,BULANAN
+L2.E5.LUAS_UNIT,t=kapasitas lajur jalan atau rel,*,3500
+L2.E5.LUAS_UNIT,t=kapasitas terminal dan landasan,*,2000
+L2.E5.LUAS_UNIT,t=ruang komersial,*,1
+L2.E5.UNIT_TUTUP,t=kapasitas lajur jalan atau rel,2027-02,12
+L2.E5.JAM_ORANG_HARI,,*,8
+L2.E5.DIO_BAHAN,m=material pemeliharaan jalan dan rel,*,20
+L2.E5.PORSI_BERSAMA,,*,1
+L2.E5.POOL_LISTRIK_TARIF,,*,120000
+L2.E5.POOL_AIR_TARIF,,*,15
+L2.E5.POOL_PEML_ALAT_TARIF,,*,90000
+L2.E5.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E5.POOL_VAR_PCT,g=listrik fasilitas,*,0.5
+L2.E5.POOL_VAR_PCT,g=air dan utilitas,*,0.4
+L2.E5.POOL_VAR_PCT,g=pemeliharaan peralatan,*,0.3
+L3.OPS75.LAJUR_KM,,*,160
+L3.OPS75.KAP_TERMINAL,,*,10
+L3.OPS75.RUANG_SEWA,,*,12000
+L3.OPS75.PUTARAN_HARI,t=kapasitas lajur jalan atau rel,*,500
+L3.OPS75.PUTARAN_HARI,t=kapasitas terminal dan landasan,*,900
+L3.OPS75.PUTARAN_HARI,t=ruang komersial,*,1
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-01,420000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-02,300000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-03,400000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-01,1750000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-02,1300000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-03,1720000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-01,30000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-02,27000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,2027-03,30000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-01,230000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-02,160000
+L3.OPS75.LALIN_DIMINTA,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,2027-03,210000
+L3.OPS75.LALIN_DIMINTA,t=ruang komersial|c=penyewa komersial,2027-01,294500
+L3.OPS75.LALIN_DIMINTA,t=ruang komersial|c=penyewa komersial,2027-02,252000
+L3.OPS75.LALIN_DIMINTA,t=ruang komersial|c=penyewa komersial,2027-03,303800
+L3.OPS75.TARIF_LAMA,t=kapasitas lajur jalan atau rel|c=pengguna tunai,*,12000
+L3.OPS75.TARIF_LAMA,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,*,12000
+L3.OPS75.TARIF_LAMA,t=kapasitas lajur jalan atau rel|c=maskapai dan operator kereta,*,35000
+L3.OPS75.TARIF_LAMA,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,*,50000
+L3.OPS75.TARIF_LAMA,t=ruang komersial|c=penyewa komersial,*,7000
+L3.OPS75.TARIF_USUL,t=kapasitas lajur jalan atau rel|c=pengguna tunai,2027-03,12600
+L3.OPS75.TARIF_USUL,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,2027-03,12600
+L3.OPS75.DISKON_LANGGANAN,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,*,0.02
+L3.OPS75.DISKON_LANGGANAN,t=kapasitas terminal dan landasan|c=maskapai dan operator kereta,*,0.03
+L3.OPS75.KEBOCORAN_PCT,t=kapasitas lajur jalan atau rel|c=pengguna tunai,*,0.004
+L3.OPS75.KEBOCORAN_PCT,t=kapasitas lajur jalan atau rel|c=pengguna uang elektronik,*,0.006
+L3.OPS75.MIN_TAGIH_KONTRAK,t=ruang komersial|c=penyewa komersial,2027-01,290000
+L3.OPS75.MIN_TAGIH_KONTRAK,t=ruang komersial|c=penyewa komersial,2027-02,270000
+L3.OPS75.MIN_TAGIH_KONTRAK,t=ruang komersial|c=penyewa komersial,2027-03,290000
+L3.OPS75.OMZET_PER_RUANG,,*,30000
+L3.OPS75.PERSEN_OMZET,,*,0.07
+L3.OPS75.TERIMA_MUKA_KANAL,c=penyewa komersial,2027-01,2400000000
+L3.OPS75.TERIMA_MUKA_KANAL,c=pengguna uang elektronik,2027-01,300000000
+L3.OPS75.MASA_MUKA_KANAL,c=penyewa komersial,*,6
+L3.OPS75.MASA_MUKA_KANAL,c=pengguna uang elektronik,*,3
+L3.OPS75.JAMINAN_TERIMA,c=penyewa komersial,2027-01,500000000
+L3.OPS75.JAMINAN_TERIMA,c=penyewa komersial,2027-03,200000000
+L3.OPS75.JAMINAN_KEMBALI,c=penyewa komersial,2027-02,150000000
+L3.OPS75.HARI_TAGIH_KOMERSIAL,c=penyewa komersial,*,5
+L3.OPS75.HARI_TAGIH_KOMERSIAL,c=maskapai dan operator kereta,*,10
+L3.OPS75.JAM_ORANG_UNIT,t=kapasitas lajur jalan atau rel,*,0.004
+L3.OPS75.JAM_ORANG_UNIT,t=kapasitas terminal dan landasan,*,0.02
+L3.OPS75.JAM_ORANG_UNIT,t=ruang komersial,*,0.002
+L3.OPS75.JAM_ALAT_UNIT,t=kapasitas lajur jalan atau rel,*,0.0005
+L3.OPS75.JAM_ALAT_UNIT,t=kapasitas terminal dan landasan,*,0.002
+L3.OPS75.PAKAI_MATERIAL,t=kapasitas lajur jalan atau rel|m=material pemeliharaan jalan dan rel,*,0.01
+L3.OPS75.PAKAI_MATERIAL,t=kapasitas terminal dan landasan|m=material pemeliharaan jalan dan rel,*,0.002
+L3.OPS75.HARGA_MATERIAL,m=material pemeliharaan jalan dan rel,2027-01,15000
+L3.OPS75.HARGA_MATERIAL,m=material pemeliharaan jalan dan rel,2027-02,15000
+L3.OPS75.HARGA_MATERIAL,m=material pemeliharaan jalan dan rel,2027-03,15500
+L3.OPS75.ENERGI_PER_UNIT,t=kapasitas lajur jalan atau rel|j=listrik dan bahan bakar operasi,*,0.05
+L3.OPS75.ENERGI_PER_UNIT,t=kapasitas terminal dan landasan|j=listrik dan bahan bakar operasi,*,1.5
+L3.OPS75.ENERGI_PER_UNIT,t=ruang komersial|j=listrik dan bahan bakar operasi,*,0.3
+L3.OPS75.HARGA_ENERGI_OPS,j=listrik dan bahan bakar operasi,*,1500
+L3.OPS75.LISTRIK_FASILITAS,,*,400000000
+L3.OPS75.AIR_FASILITAS,,*,120000000
+L3.OPS75.PEML_ALAT_RUTIN,,*,350000000
+L3.OPS75.PEML_JALAN_REL,,*,900000000
+L3.OPS75.KEAMANAN_KEBERSIHAN,,*,750000000
+L3.OPS75.KESELAMATAN_LAYANAN,,*,200000000
+L3.OPS75.ASURANSI_ASET,,*,450000000
+L3.OPS75.UTIL_NORMAL,,*,0.8
+L3.OPS75.MODE_AKUNTANSI,o=konsesi jalan tol,*,ASET_TAKBERWUJUD
+L3.OPS75.MODE_AKUNTANSI,o=konsesi jalur rel,*,ASET_KEUANGAN
+L3.OPS75.MODE_AKUNTANSI,o=konsesi bandara,*,CAMPURAN
+L3.OPS75.PORSI_JAMINAN,o=konsesi jalur rel,*,1
+L3.OPS75.PORSI_JAMINAN,o=konsesi bandara,*,0.4
+L3.OPS75.BIAYA_SERTIFIKAT,o=konsesi jalan tol,2027-03,5000000000
+L3.OPS75.BIAYA_SERTIFIKAT,o=konsesi jalur rel,2027-01,8000000000
+L3.OPS75.BIAYA_SERTIFIKAT,o=konsesi jalur rel,2027-02,6000000000
+L3.OPS75.BIAYA_SERTIFIKAT,o=konsesi jalur rel,2027-03,9000000000
+L3.OPS75.BIAYA_SERTIFIKAT,o=konsesi bandara,2027-01,12000000000
+L3.OPS75.BIAYA_SERTIFIKAT,o=konsesi bandara,2027-02,10000000000
+L3.OPS75.BIAYA_SERTIFIKAT,o=konsesi bandara,2027-03,14000000000
+L3.OPS75.MARGIN_KONSTR,o=konsesi jalan tol,*,0.03
+L3.OPS75.MARGIN_KONSTR,o=konsesi jalur rel,*,0.05
+L3.OPS75.MARGIN_KONSTR,o=konsesi bandara,*,0.04
+L3.OPS75.PORSI_KANAL_KONSTRUKSI,c=konstruksi,*,1
+L3.OPS75.HARI_UTANG_KONTRAKTOR,,*,45
+L3.OPS75.TARIF_BUNGA_KAPITAL,o=konsesi bandara,*,0.095
+L3.OPS75.PORSI_LALIN_KONSESI,o=konsesi jalan tol,*,0.8
+L3.OPS75.PORSI_LALIN_KONSESI,o=konsesi jalur rel,*,0.05
+L3.OPS75.PORSI_LALIN_KONSESI,o=konsesi bandara,*,0.15
+L3.OPS75.SISA_LALIN_PROYEKSI,o=konsesi jalan tol,2027-01,1100000000
+L3.OPS75.SISA_LALIN_PROYEKSI,o=konsesi jalan tol,2027-02,1097820000
+L3.OPS75.SISA_LALIN_PROYEKSI,o=konsesi jalan tol,2027-03,1096200000
+L3.OPS75.SISA_BULAN_MASA,o=konsesi jalan tol,2027-01,300
+L3.OPS75.SISA_BULAN_MASA,o=konsesi jalan tol,2027-02,299
+L3.OPS75.SISA_BULAN_MASA,o=konsesi jalan tol,2027-03,298
+L3.OPS75.SISA_BULAN_MASA,o=konsesi jalur rel,2027-01,360
+L3.OPS75.SISA_BULAN_MASA,o=konsesi jalur rel,2027-02,359
+L3.OPS75.SISA_BULAN_MASA,o=konsesi jalur rel,2027-03,358
+L3.OPS75.SISA_BULAN_MASA,o=konsesi bandara,2027-01,420
+L3.OPS75.SISA_BULAN_MASA,o=konsesi bandara,2027-02,419
+L3.OPS75.SISA_BULAN_MASA,o=konsesi bandara,2027-03,418
+L3.OPS75.SUKU_EFEKTIF,o=konsesi jalur rel,*,0.09
+L3.OPS75.SUKU_EFEKTIF,o=konsesi bandara,*,0.09
+L3.OPS75.PEMBAYARAN_KETERSEDIAAN,o=konsesi jalur rel,2027-03,5000000000
+L3.OPS75.PERSEN_BAGI_HASIL,o=konsesi jalan tol,*,0.01
+L3.OPS75.PERSEN_BAGI_HASIL,o=konsesi bandara,*,0.05
+L3.OPS75.KEWAJIBAN_TETAP,o=konsesi bandara,2027-02,10000000000
+L3.OPS75.TARIF_AKRESI,o=konsesi bandara,*,0.085
+L3.OPS75.BAYAR_TETAP,o=konsesi bandara,2027-03,3000000000
+L3.OPS75.KLAIM_KOMP,o=konsesi jalur rel,*,1500000000
+L3.OPS75.KLAIM_KOMP,o=konsesi jalan tol,2027-02,2000000000
+L3.OPS75.PORSI_KANAL_KOMPENSASI,c=pemberi konsesi,*,1
+L3.OPS75.TERIMA_KOMP,o=konsesi jalur rel,2027-03,3000000000
+L3.OPS75.ESTIMASI_BESAR,o=konsesi jalan tol,*,60000000000
+L3.OPS75.ESTIMASI_BESAR,o=konsesi bandara,*,24000000000
+L3.OPS75.SIKLUS_PEML,o=konsesi jalan tol,*,60
+L3.OPS75.SIKLUS_PEML,o=konsesi bandara,*,96
+L3.OPS75.DISKONTO_PEML,o=konsesi jalan tol,*,0.08
+L3.OPS75.DISKONTO_PEML,o=konsesi bandara,*,0.08
+L3.OPS75.PEKERJAAN_BESAR,o=konsesi jalan tol,2027-02,6000000000
+L3.OPS75.HARI_LANGGAR,o=konsesi jalan tol,2027-02,3
+L3.OPS75.DENDA_PER_HARI,o=konsesi jalan tol,*,25000000
+L3.OPS75.PERSEN_BIAYA_PENERBIT,c=pengguna uang elektronik,*,0.01

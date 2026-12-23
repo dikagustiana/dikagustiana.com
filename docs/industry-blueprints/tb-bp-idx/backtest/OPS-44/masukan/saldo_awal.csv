@@ -1,0 +1,153 @@
+id,indeks,nilai
+L1.15.KAS,,9000000000
+L1.14.PIUTANG,c=pemilik tambang swasta,19000000000
+L1.14.CKPN_SALDO,c=pemilik tambang swasta,95000000
+L1.14.UM_PELANGGAN,c=pemilik tambang swasta,0
+L1.14.PIUTANG,c=pemilik tambang badan usaha,1400000000
+L1.14.CKPN_SALDO,c=pemilik tambang badan usaha,2800000
+L1.14.UM_PELANGGAN,c=pemilik tambang badan usaha,0
+L2.E6.UNIT_AKHIR,v=excavator,6
+L2.E6.UNIT_KELOLA,v=excavator,0
+L2.E6.ASET_UNIT_SALDO,v=excavator,0
+L2.E6.DOCKING_SALDO,v=excavator,0
+L2.E6.UNIT_AKHIR,v=dump truck,36
+L2.E6.UNIT_KELOLA,v=dump truck,0
+L2.E6.ASET_UNIT_SALDO,v=dump truck,0
+L2.E6.DOCKING_SALDO,v=dump truck,0
+L2.E6.UNIT_AKHIR,v=alat bantu,6
+L2.E6.UNIT_KELOLA,v=alat bantu,0
+L2.E6.ASET_UNIT_SALDO,v=alat bantu,0
+L2.E6.DOCKING_SALDO,v=alat bantu,0
+L2.E6.STOK_UNIT,m=solar,90000
+L2.E6.SALDO_BAHAN,m=solar,1197000000
+L2.E6.STOK_UNIT,m=ban,30
+L2.E6.SALDO_BAHAN,m=ban,525000000
+L2.E6.STOK_UNIT,m=pelumas,2500
+L2.E6.SALDO_BAHAN,m=pelumas,110000000
+L2.E6.KASBON_SALDO,,0
+L2.E6.PIUTANG_KLAIM,,0
+L2.E7.VO_SAH_KUM,r=kontrak pengupasan dan penambangan,0
+L2.E7.BUKU_PESANAN,r=kontrak pengupasan dan penambangan,194913472529
+L2.E7.EV_KUM,r=kontrak pengupasan dan penambangan,80928000000
+L2.E7.BIAYA_KUM,r=kontrak pengupasan dan penambangan,83355840000
+L2.E7.PDPT_KUM,r=kontrak pengupasan dan penambangan,107636527471
+L2.E7.TERMIN_KUM,r=kontrak pengupasan dan penambangan,104407431647
+L2.E7.UM_SALDO,r=kontrak pengupasan dan penambangan,9907128418
+L2.E7.RETENSI_SALDO,r=kontrak pengupasan dan penambangan,5220371582
+L2.E7.NETO_KONTRAK,r=kontrak pengupasan dan penambangan,3229095824
+L2.E7.ASET_KONTRAK,r=kontrak pengupasan dan penambangan,3229095824
+L2.E7.LIAB_KONTRAK,r=kontrak pengupasan dan penambangan,0
+L2.E7.PROVISI_PEML,r=kontrak pengupasan dan penambangan,0
+L2.E7.RUGI_KONTRAK_SALDO,r=kontrak pengupasan dan penambangan,0
+L3.OPS44.MOBIL_SISA,r=kontrak pengupasan dan penambangan,0
+L2.E7.VO_SAH_KUM,r=kontrak hauling,0
+L2.E7.BUKU_PESANAN,r=kontrak hauling,0
+L2.E7.EV_KUM,r=kontrak hauling,0
+L2.E7.BIAYA_KUM,r=kontrak hauling,0
+L2.E7.PDPT_KUM,r=kontrak hauling,0
+L2.E7.TERMIN_KUM,r=kontrak hauling,0
+L2.E7.UM_SALDO,r=kontrak hauling,0
+L2.E7.RETENSI_SALDO,r=kontrak hauling,0
+L2.E7.NETO_KONTRAK,r=kontrak hauling,0
+L2.E7.ASET_KONTRAK,r=kontrak hauling,0
+L2.E7.LIAB_KONTRAK,r=kontrak hauling,0
+L2.E7.PROVISI_PEML,r=kontrak hauling,0
+L2.E7.RUGI_KONTRAK_SALDO,r=kontrak hauling,0
+L3.OPS44.MOBIL_SISA,r=kontrak hauling,0
+L2.E7.VO_SAH_KUM,r=kontrak sewa alat,0
+L2.E7.BUKU_PESANAN,r=kontrak sewa alat,4801451097
+L2.E7.EV_KUM,r=kontrak sewa alat,16605000000
+L2.E7.BIAYA_KUM,r=kontrak sewa alat,16771050000
+L2.E7.PDPT_KUM,r=kontrak sewa alat,21611748903
+L2.E7.TERMIN_KUM,r=kontrak sewa alat,21395631414
+L2.E7.UM_SALDO,r=kontrak sewa alat,0
+L2.E7.RETENSI_SALDO,r=kontrak sewa alat,1069781571
+L2.E7.NETO_KONTRAK,r=kontrak sewa alat,216117489
+L2.E7.ASET_KONTRAK,r=kontrak sewa alat,216117489
+L2.E7.LIAB_KONTRAK,r=kontrak sewa alat,0
+L2.E7.PROVISI_PEML,r=kontrak sewa alat,108058745
+L2.E7.RUGI_KONTRAK_SALDO,r=kontrak sewa alat,0
+L3.OPS44.MOBIL_SISA,r=kontrak sewa alat,0
+L2.E7.KURVA_S_KUM,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,0.36
+L2.E7.VOL_VO_KUM,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,0
+L2.E7.KURVA_S_KUM,r=kontrak pengupasan dan penambangan|i=coal getting,0.37
+L2.E7.VOL_VO_KUM,r=kontrak pengupasan dan penambangan|i=coal getting,0
+L2.E7.KURVA_S_KUM,r=kontrak pengupasan dan penambangan|i=hauling batubara,0
+L2.E7.VOL_VO_KUM,r=kontrak pengupasan dan penambangan|i=hauling batubara,0
+L2.E7.KURVA_S_KUM,r=kontrak pengupasan dan penambangan|i=mobilisasi,0
+L2.E7.VOL_VO_KUM,r=kontrak pengupasan dan penambangan|i=mobilisasi,0
+L2.E7.KURVA_S_KUM,r=kontrak hauling|i=pengupasan overburden,0
+L2.E7.VOL_VO_KUM,r=kontrak hauling|i=pengupasan overburden,0
+L2.E7.KURVA_S_KUM,r=kontrak hauling|i=coal getting,0
+L2.E7.VOL_VO_KUM,r=kontrak hauling|i=coal getting,0
+L2.E7.KURVA_S_KUM,r=kontrak hauling|i=hauling batubara,0
+L2.E7.VOL_VO_KUM,r=kontrak hauling|i=hauling batubara,0
+L2.E7.KURVA_S_KUM,r=kontrak hauling|i=mobilisasi,0
+L2.E7.VOL_VO_KUM,r=kontrak hauling|i=mobilisasi,0
+L2.E7.KURVA_S_KUM,r=kontrak sewa alat|i=pengupasan overburden,0.82
+L2.E7.VOL_VO_KUM,r=kontrak sewa alat|i=pengupasan overburden,0
+L2.E7.KURVA_S_KUM,r=kontrak sewa alat|i=coal getting,0
+L2.E7.VOL_VO_KUM,r=kontrak sewa alat|i=coal getting,0
+L2.E7.KURVA_S_KUM,r=kontrak sewa alat|i=hauling batubara,0
+L2.E7.VOL_VO_KUM,r=kontrak sewa alat|i=hauling batubara,0
+L2.E7.KURVA_S_KUM,r=kontrak sewa alat|i=mobilisasi,0
+L2.E7.VOL_VO_KUM,r=kontrak sewa alat|i=mobilisasi,0
+L2.E7.STOK_UNIT,m=patok dan perlengkapan survei,0
+L2.E7.SALDO_MATERIAL,m=patok dan perlengkapan survei,0
+L2.E7.CAD_USANG_BAHAN,m=patok dan perlengkapan survei,0
+L2.E7.SALDO_PENGEMBANGAN,,0
+L1.11.HARGA,a=armada alat berat,95000000000
+L1.11.AKUM,a=armada alat berat,38000000000
+L1.11.ADP,a=armada alat berat,0
+L1.11.HARGA,a=bengkel dan workshop,3600000000
+L1.11.AKUM,a=bengkel dan workshop,1080000000
+L1.11.ADP,a=bengkel dan workshop,0
+L1.11.HARGA,a=peralatan bengkel baru,0
+L1.11.AKUM,a=peralatan bengkel baru,0
+L1.11.ADP,a=peralatan bengkel baru,0
+L1.11.HARGA,a=kendaraan sarana lapangan,1800000000
+L1.11.AKUM,a=kendaraan sarana lapangan,1200000000
+L1.11.ADP,a=kendaraan sarana lapangan,0
+L1.11.HARGA,a=kendaraan pemasaran,240000000
+L1.11.AKUM,a=kendaraan pemasaran,96000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=peralatan kantor,360000000
+L1.11.AKUM,a=peralatan kantor,180000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,30000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=mess dan base camp,0
+L1.12.LIAB_SEWA,l=mess dan base camp,0
+L1.12.PREPAID_SALDO,,9000000
+L1.12.AKRUAL,,450000000
+L1.12.PROVISI,,60000000
+L1.14.UTANG_BAHAN,,4200000000
+L1.14.UTANG_LAIN,,1100000000
+L1.14.UM_PEMASOK,,0
+L1.9.UTANG_GAJI,k=LANGSUNG,133548387
+L1.9.UTANG_BPJS,k=LANGSUNG,29380645
+L1.9.UTANG_THR,k=LANGSUNG,621000000
+L1.9.UTANG_BONUS,k=LANGSUNG,207000000
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,38709677
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,8516129
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,180000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,60000000
+L1.9.UTANG_GAJI,k=STAF_PABRIK,44354839
+L1.9.UTANG_BPJS,k=STAF_PABRIK,9758065
+L1.9.UTANG_THR,k=STAF_PABRIK,206250000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,68750000
+L1.9.UTANG_GAJI,k=JUAL,9032258
+L1.9.UTANG_BPJS,k=JUAL,1987097
+L1.9.UTANG_THR,k=JUAL,42000000
+L1.9.UTANG_BONUS,k=JUAL,14000000
+L1.9.UTANG_GAJI,k=UMUM,32741935
+L1.9.UTANG_BPJS,k=UMUM,7203226
+L1.9.UTANG_THR,k=UMUM,152250000
+L1.9.UTANG_BONUS,k=UMUM,50750000
+L1.9.LIAB_IMBALAN,,1500000000
+L1.13.SALDO_PPN,,1600000000
+L1.13.UTANG_PPH,,400000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,40000000
+L1.13.MODAL,,25000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,25120147045

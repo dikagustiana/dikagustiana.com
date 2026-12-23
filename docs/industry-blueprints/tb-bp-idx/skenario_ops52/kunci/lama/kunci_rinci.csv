@@ -1,0 +1,787 @@
+id,indeks,periode,nilai
+L3.OPS52.FILL_RATE,p=satpam|c=klien manufaktur,2027-01,0.989247
+L3.OPS52.FILL_RATE,p=satpam|c=klien perkantoran,2027-01,0.991935
+L3.OPS52.FILL_RATE,p=satpam|c=klien ritel,2027-01,0.989247
+L3.OPS52.FILL_RATE,p=satpam|c=klien jasa keuangan,2027-01,0.993548
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien manufaktur,2027-01,0.983871
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien perkantoran,2027-01,0.983871
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien ritel,2027-01,0.987903
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien jasa keuangan,2027-01,0.991935
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien manufaktur,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien perkantoran,2027-01,0.989247
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien ritel,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien jasa keuangan,2027-01,0.993952
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien manufaktur,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien perkantoran,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien ritel,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien jasa keuangan,2027-01,0.993280
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien manufaktur,2027-01,0.981567
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien perkantoran,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien ritel,2027-01,0.982079
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien manufaktur,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien perkantoran,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien ritel,2027-01,0.975806
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien jasa keuangan,2027-01,1.000000
+L3.OPS52.FILL_RATE,p=satpam|c=klien manufaktur,2027-02,0.985119
+L3.OPS52.FILL_RATE,p=satpam|c=klien perkantoran,2027-02,0.992857
+L3.OPS52.FILL_RATE,p=satpam|c=klien ritel,2027-02,0.991071
+L3.OPS52.FILL_RATE,p=satpam|c=klien jasa keuangan,2027-02,0.995238
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien manufaktur,2027-02,0.985714
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien perkantoran,2027-02,0.985714
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien ritel,2027-02,0.986607
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien jasa keuangan,2027-02,0.992857
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien manufaktur,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien perkantoran,2027-02,0.991071
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien ritel,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien jasa keuangan,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien manufaktur,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien perkantoran,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien ritel,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien jasa keuangan,2027-02,0.994048
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien manufaktur,2027-02,0.984694
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien perkantoran,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien ritel,2027-02,0.984127
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien manufaktur,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien perkantoran,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien ritel,2027-02,0.983766
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien jasa keuangan,2027-02,1.000000
+L3.OPS52.FILL_RATE,p=satpam|c=klien manufaktur,2027-03,0.991935
+L3.OPS52.FILL_RATE,p=satpam|c=klien perkantoran,2027-03,0.961290
+L3.OPS52.FILL_RATE,p=satpam|c=klien ritel,2027-03,0.989247
+L3.OPS52.FILL_RATE,p=satpam|c=klien jasa keuangan,2027-03,0.993548
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien manufaktur,2027-03,0.983871
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien perkantoran,2027-03,0.983871
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien ritel,2027-03,0.983871
+L3.OPS52.FILL_RATE,p=petugas kebersihan|c=klien jasa keuangan,2027-03,0.991935
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien manufaktur,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien perkantoran,2027-03,0.989247
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien ritel,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=pengemudi|c=klien jasa keuangan,2027-03,0.993952
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien manufaktur,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien perkantoran,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien ritel,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=tenaga administrasi|c=klien jasa keuangan,2027-03,0.991935
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien manufaktur,2027-03,0.979263
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien perkantoran,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien ritel,2027-03,0.978495
+L3.OPS52.FILL_RATE,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien manufaktur,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien perkantoran,2027-03,1.000000
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien ritel,2027-03,0.963710
+L3.OPS52.FILL_RATE,p=promotor penjualan|c=klien jasa keuangan,2027-03,1.000000
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien manufaktur,2027-01,59.354839
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien perkantoran,2027-01,39.677419
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien ritel,2027-01,23.741935
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien jasa keuangan,2027-01,29.806452
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien manufaktur,2027-01,29.516129
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien perkantoran,2027-01,49.193548
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien ritel,2027-01,15.806452
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien jasa keuangan,2027-01,19.838710
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien manufaktur,2027-01,8.000000
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien perkantoran,2027-01,11.870968
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien ritel,2027-01,4.000000
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien jasa keuangan,2027-01,15.903226
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien manufaktur,2027-01,6.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien perkantoran,2027-01,14.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien ritel,2027-01,4.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien jasa keuangan,2027-01,23.838710
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien manufaktur,2027-01,68.709677
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien perkantoran,2027-01,2.000000
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien ritel,2027-01,17.677419
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-01,3.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien manufaktur,2027-01,6.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien perkantoran,2027-01,2.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien ritel,2027-01,39.032258
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien jasa keuangan,2027-01,8.000000
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien manufaktur,2027-02,59.107143
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien perkantoran,2027-02,39.714286
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien ritel,2027-02,23.785714
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien jasa keuangan,2027-02,29.857143
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien manufaktur,2027-02,29.571429
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien perkantoran,2027-02,49.285714
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien ritel,2027-02,15.785714
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien jasa keuangan,2027-02,19.857143
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien manufaktur,2027-02,8.000000
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien perkantoran,2027-02,11.892857
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien ritel,2027-02,4.000000
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien jasa keuangan,2027-02,16.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien manufaktur,2027-02,6.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien perkantoran,2027-02,14.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien ritel,2027-02,4.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien jasa keuangan,2027-02,23.857143
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien manufaktur,2027-02,68.928571
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien perkantoran,2027-02,2.000000
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien ritel,2027-02,17.714286
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-02,3.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien manufaktur,2027-02,6.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien perkantoran,2027-02,2.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien ritel,2027-02,21.642857
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien jasa keuangan,2027-02,8.000000
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien manufaktur,2027-03,59.516129
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien perkantoran,2027-03,48.064516
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien ritel,2027-03,23.741935
+L3.OPS52.ORANG_BULAN,p=satpam|c=klien jasa keuangan,2027-03,29.806452
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien manufaktur,2027-03,29.516129
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien perkantoran,2027-03,49.193548
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien ritel,2027-03,15.741935
+L3.OPS52.ORANG_BULAN,p=petugas kebersihan|c=klien jasa keuangan,2027-03,19.838710
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien manufaktur,2027-03,8.000000
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien perkantoran,2027-03,11.870968
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien ritel,2027-03,4.000000
+L3.OPS52.ORANG_BULAN,p=pengemudi|c=klien jasa keuangan,2027-03,15.903226
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien manufaktur,2027-03,6.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien perkantoran,2027-03,14.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien ritel,2027-03,4.000000
+L3.OPS52.ORANG_BULAN,p=tenaga administrasi|c=klien jasa keuangan,2027-03,23.806452
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien manufaktur,2027-03,68.548387
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien perkantoran,2027-03,2.000000
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien ritel,2027-03,17.612903
+L3.OPS52.ORANG_BULAN,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-03,3.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien manufaktur,2027-03,6.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien perkantoran,2027-03,2.000000
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien ritel,2027-03,38.548387
+L3.OPS52.ORANG_BULAN,p=promotor penjualan|c=klien jasa keuangan,2027-03,8.000000
+L3.OPS52.IDX_TARIF,c=klien manufaktur,2027-01,1.060000
+L3.OPS52.IDX_TARIF,c=klien perkantoran,2027-01,1.000000
+L3.OPS52.IDX_TARIF,c=klien ritel,2027-01,1.000000
+L3.OPS52.IDX_TARIF,c=klien jasa keuangan,2027-01,1.060000
+L3.OPS52.IDX_TARIF,c=klien manufaktur,2027-02,1.060000
+L3.OPS52.IDX_TARIF,c=klien perkantoran,2027-02,1.060000
+L3.OPS52.IDX_TARIF,c=klien ritel,2027-02,1.000000
+L3.OPS52.IDX_TARIF,c=klien jasa keuangan,2027-02,1.060000
+L3.OPS52.IDX_TARIF,c=klien manufaktur,2027-03,1.060000
+L3.OPS52.IDX_TARIF,c=klien perkantoran,2027-03,1.060000
+L3.OPS52.IDX_TARIF,c=klien ritel,2027-03,1.060000
+L3.OPS52.IDX_TARIF,c=klien jasa keuangan,2027-03,1.060000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien manufaktur,2027-01,8579640.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien perkantoran,2027-01,8410000.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien ritel,2027-01,7980000.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien jasa keuangan,2027-01,9115470.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien manufaktur,2027-01,8035860.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien perkantoran,2027-01,7820000.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien ritel,2027-01,7467000.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien jasa keuangan,2027-01,8484240.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien manufaktur,2027-01,8700480.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien perkantoran,2027-01,8452500.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien ritel,2027-01,8094000.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien jasa keuangan,2027-01,9239490.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien manufaktur,2027-01,7371240.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien perkantoran,2027-01,7187500.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien ritel,2027-01,6840000.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien jasa keuangan,2027-01,7875270.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien manufaktur,2027-01,7954240.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien perkantoran,2027-01,7877500.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien ritel,2027-01,7458000.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-01,8545720.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien manufaktur,2027-01,8433360.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien perkantoran,2027-01,8131500.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien ritel,2027-01,7906000.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien jasa keuangan,2027-01,8892870.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien manufaktur,2027-02,8579640.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien perkantoran,2027-02,8914600.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien ritel,2027-02,7980000.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien jasa keuangan,2027-02,9115470.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien manufaktur,2027-02,8035860.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien perkantoran,2027-02,8289200.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien ritel,2027-02,7467000.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien jasa keuangan,2027-02,8484240.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien manufaktur,2027-02,8700480.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien perkantoran,2027-02,8959650.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien ritel,2027-02,8094000.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien jasa keuangan,2027-02,9239490.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien manufaktur,2027-02,7371240.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien perkantoran,2027-02,7618750.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien ritel,2027-02,6840000.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien jasa keuangan,2027-02,7875270.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien manufaktur,2027-02,7954240.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien perkantoran,2027-02,8350150.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien ritel,2027-02,7458000.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-02,8545720.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien manufaktur,2027-02,8433360.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien perkantoran,2027-02,8619390.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien ritel,2027-02,7906000.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien jasa keuangan,2027-02,8892870.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien manufaktur,2027-03,8579640.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien perkantoran,2027-03,8914600.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien ritel,2027-03,8458800.000000
+L3.OPS52.HARGA_KONTRAK,p=satpam|c=klien jasa keuangan,2027-03,9115470.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien manufaktur,2027-03,8035860.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien perkantoran,2027-03,8289200.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien ritel,2027-03,7915020.000000
+L3.OPS52.HARGA_KONTRAK,p=petugas kebersihan|c=klien jasa keuangan,2027-03,8484240.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien manufaktur,2027-03,8700480.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien perkantoran,2027-03,8959650.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien ritel,2027-03,8579640.000000
+L3.OPS52.HARGA_KONTRAK,p=pengemudi|c=klien jasa keuangan,2027-03,9239490.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien manufaktur,2027-03,7371240.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien perkantoran,2027-03,7618750.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien ritel,2027-03,7250400.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga administrasi|c=klien jasa keuangan,2027-03,7875270.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien manufaktur,2027-03,7954240.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien perkantoran,2027-03,8350150.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien ritel,2027-03,7905480.000000
+L3.OPS52.HARGA_KONTRAK,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-03,8545720.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien manufaktur,2027-03,8433360.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien perkantoran,2027-03,8619390.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien ritel,2027-03,8380360.000000
+L3.OPS52.HARGA_KONTRAK,p=promotor penjualan|c=klien jasa keuangan,2027-03,8892870.000000
+L3.OPS52.JAM_TETAP_UNIT,p=satpam,2027-01,191.360000
+L3.OPS52.JAM_TETAP_UNIT,p=petugas kebersihan,2027-01,187.200000
+L3.OPS52.JAM_TETAP_UNIT,p=pengemudi,2027-01,211.500000
+L3.OPS52.JAM_TETAP_UNIT,p=tenaga administrasi,2027-01,167.200000
+L3.OPS52.JAM_TETAP_UNIT,p=tenaga produksi dan gudang,2027-01,180.000000
+L3.OPS52.JAM_TETAP_UNIT,p=promotor penjualan,2027-01,193.440000
+L3.OPS52.JAM_TETAP_UNIT,p=satpam,2027-02,176.640000
+L3.OPS52.JAM_TETAP_UNIT,p=petugas kebersihan,2027-02,172.800000
+L3.OPS52.JAM_TETAP_UNIT,p=pengemudi,2027-02,194.580000
+L3.OPS52.JAM_TETAP_UNIT,p=tenaga administrasi,2027-02,152.000000
+L3.OPS52.JAM_TETAP_UNIT,p=tenaga produksi dan gudang,2027-02,165.600000
+L3.OPS52.JAM_TETAP_UNIT,p=promotor penjualan,2027-02,178.560000
+L3.OPS52.JAM_TETAP_UNIT,p=satpam,2027-03,191.360000
+L3.OPS52.JAM_TETAP_UNIT,p=petugas kebersihan,2027-03,187.200000
+L3.OPS52.JAM_TETAP_UNIT,p=pengemudi,2027-03,211.500000
+L3.OPS52.JAM_TETAP_UNIT,p=tenaga administrasi,2027-03,167.200000
+L3.OPS52.JAM_TETAP_UNIT,p=tenaga produksi dan gudang,2027-03,180.000000
+L3.OPS52.JAM_TETAP_UNIT,p=promotor penjualan,2027-03,193.440000
+L3.OPS52.JAM_GANTI_UNIT,p=satpam,2027-01,16.640000
+L3.OPS52.JAM_GANTI_UNIT,p=petugas kebersihan,2027-01,20.800000
+L3.OPS52.JAM_GANTI_UNIT,p=pengemudi,2027-01,13.500000
+L3.OPS52.JAM_GANTI_UNIT,p=tenaga administrasi,2027-01,8.800000
+L3.OPS52.JAM_GANTI_UNIT,p=tenaga produksi dan gudang,2027-01,20.000000
+L3.OPS52.JAM_GANTI_UNIT,p=promotor penjualan,2027-01,14.560000
+L3.OPS52.JAM_GANTI_UNIT,p=satpam,2027-02,15.360000
+L3.OPS52.JAM_GANTI_UNIT,p=petugas kebersihan,2027-02,19.200000
+L3.OPS52.JAM_GANTI_UNIT,p=pengemudi,2027-02,12.420000
+L3.OPS52.JAM_GANTI_UNIT,p=tenaga administrasi,2027-02,8.000000
+L3.OPS52.JAM_GANTI_UNIT,p=tenaga produksi dan gudang,2027-02,18.400000
+L3.OPS52.JAM_GANTI_UNIT,p=promotor penjualan,2027-02,13.440000
+L3.OPS52.JAM_GANTI_UNIT,p=satpam,2027-03,16.640000
+L3.OPS52.JAM_GANTI_UNIT,p=petugas kebersihan,2027-03,20.800000
+L3.OPS52.JAM_GANTI_UNIT,p=pengemudi,2027-03,13.500000
+L3.OPS52.JAM_GANTI_UNIT,p=tenaga administrasi,2027-03,8.800000
+L3.OPS52.JAM_GANTI_UNIT,p=tenaga produksi dan gudang,2027-03,20.000000
+L3.OPS52.JAM_GANTI_UNIT,p=promotor penjualan,2027-03,14.560000
+L3.OPS52.HC_PENGGANTI,,2027-01,41.046858
+L3.OPS52.HC_PENGGANTI,,2027-02,39.799200
+L3.OPS52.HC_PENGGANTI,,2027-03,41.667329
+L3.OPS52.DITERIMA_ORANG,p=satpam,2027-01,4.000000
+L3.OPS52.DITERIMA_ORANG,p=petugas kebersihan,2027-01,5.000000
+L3.OPS52.DITERIMA_ORANG,p=pengemudi,2027-01,1.000000
+L3.OPS52.DITERIMA_ORANG,p=tenaga administrasi,2027-01,1.000000
+L3.OPS52.DITERIMA_ORANG,p=tenaga produksi dan gudang,2027-01,6.000000
+L3.OPS52.DITERIMA_ORANG,p=promotor penjualan,2027-01,3.000000
+L3.OPS52.DITERIMA_ORANG,p=satpam,2027-02,5.000000
+L3.OPS52.DITERIMA_ORANG,p=petugas kebersihan,2027-02,4.000000
+L3.OPS52.DITERIMA_ORANG,p=pengemudi,2027-02,1.000000
+L3.OPS52.DITERIMA_ORANG,p=tenaga administrasi,2027-02,1.000000
+L3.OPS52.DITERIMA_ORANG,p=tenaga produksi dan gudang,2027-02,5.000000
+L3.OPS52.DITERIMA_ORANG,p=promotor penjualan,2027-02,3.000000
+L3.OPS52.DITERIMA_ORANG,p=satpam,2027-03,15.000000
+L3.OPS52.DITERIMA_ORANG,p=petugas kebersihan,2027-03,6.000000
+L3.OPS52.DITERIMA_ORANG,p=pengemudi,2027-03,1.000000
+L3.OPS52.DITERIMA_ORANG,p=tenaga administrasi,2027-03,2.000000
+L3.OPS52.DITERIMA_ORANG,p=tenaga produksi dan gudang,2027-03,7.000000
+L3.OPS52.DITERIMA_ORANG,p=promotor penjualan,2027-03,4.000000
+L3.OPS52.BIAYA_REKRUT,p=satpam,2027-01,4500000.000000
+L3.OPS52.BIAYA_REKRUT,p=petugas kebersihan,2027-01,2500000.000000
+L3.OPS52.BIAYA_REKRUT,p=pengemudi,2027-01,2000000.000000
+L3.OPS52.BIAYA_REKRUT,p=tenaga administrasi,2027-01,2000000.000000
+L3.OPS52.BIAYA_REKRUT,p=tenaga produksi dan gudang,2027-01,3000000.000000
+L3.OPS52.BIAYA_REKRUT,p=promotor penjualan,2027-01,1800000.000000
+L3.OPS52.BIAYA_REKRUT,p=satpam,2027-02,3750000.000000
+L3.OPS52.BIAYA_REKRUT,p=petugas kebersihan,2027-02,2000000.000000
+L3.OPS52.BIAYA_REKRUT,p=pengemudi,2027-02,1500000.000000
+L3.OPS52.BIAYA_REKRUT,p=tenaga administrasi,2027-02,1600000.000000
+L3.OPS52.BIAYA_REKRUT,p=tenaga produksi dan gudang,2027-02,2500000.000000
+L3.OPS52.BIAYA_REKRUT,p=promotor penjualan,2027-02,1440000.000000
+L3.OPS52.BIAYA_REKRUT,p=satpam,2027-03,10500000.000000
+L3.OPS52.BIAYA_REKRUT,p=petugas kebersihan,2027-03,3000000.000000
+L3.OPS52.BIAYA_REKRUT,p=pengemudi,2027-03,2000000.000000
+L3.OPS52.BIAYA_REKRUT,p=tenaga administrasi,2027-03,3000000.000000
+L3.OPS52.BIAYA_REKRUT,p=tenaga produksi dan gudang,2027-03,3500000.000000
+L3.OPS52.BIAYA_REKRUT,p=promotor penjualan,2027-03,2160000.000000
+L3.OPS52.SERAGAM_UNIT,p=satpam,2027-01,0.077629
+L3.OPS52.SERAGAM_UNIT,p=petugas kebersihan,2027-01,0.087447
+L3.OPS52.SERAGAM_UNIT,p=pengemudi,2027-01,0.050284
+L3.OPS52.SERAGAM_UNIT,p=tenaga administrasi,2027-01,0.041807
+L3.OPS52.SERAGAM_UNIT,p=tenaga produksi dan gudang,2027-01,0.131310
+L3.OPS52.SERAGAM_UNIT,p=promotor penjualan,2027-01,0.163540
+L3.OPS52.SERAGAM_UNIT,p=satpam,2027-02,0.097110
+L3.OPS52.SERAGAM_UNIT,p=petugas kebersihan,2027-02,0.069869
+L3.OPS52.SERAGAM_UNIT,p=pengemudi,2027-02,0.050134
+L3.OPS52.SERAGAM_UNIT,p=tenaga administrasi,2027-02,0.041791
+L3.OPS52.SERAGAM_UNIT,p=tenaga produksi dan gudang,2027-02,0.109119
+L3.OPS52.SERAGAM_UNIT,p=promotor penjualan,2027-02,0.239089
+L3.OPS52.SERAGAM_UNIT,p=satpam,2027-03,0.275855
+L3.OPS52.SERAGAM_UNIT,p=petugas kebersihan,2027-03,0.104996
+L3.OPS52.SERAGAM_UNIT,p=pengemudi,2027-03,0.050284
+L3.OPS52.SERAGAM_UNIT,p=tenaga administrasi,2027-03,0.083671
+L3.OPS52.SERAGAM_UNIT,p=tenaga produksi dan gudang,2027-03,0.153574
+L3.OPS52.SERAGAM_UNIT,p=promotor penjualan,2027-03,0.219988
+L2.E8.VOL_KERJA_P,p=satpam,2027-01,154.580645
+L2.E8.VOL_KERJA_P,p=petugas kebersihan,2027-01,114.354839
+L2.E8.VOL_KERJA_P,p=pengemudi,2027-01,39.774194
+L2.E8.VOL_KERJA_P,p=tenaga administrasi,2027-01,47.838710
+L2.E8.VOL_KERJA_P,p=tenaga produksi dan gudang,2027-01,91.387097
+L2.E8.VOL_KERJA_P,p=promotor penjualan,2027-01,55.032258
+L2.E8.VOL_KERJA_P,p=satpam,2027-02,154.464286
+L2.E8.VOL_KERJA_P,p=petugas kebersihan,2027-02,114.500000
+L2.E8.VOL_KERJA_P,p=pengemudi,2027-02,39.892857
+L2.E8.VOL_KERJA_P,p=tenaga administrasi,2027-02,47.857143
+L2.E8.VOL_KERJA_P,p=tenaga produksi dan gudang,2027-02,91.642857
+L2.E8.VOL_KERJA_P,p=promotor penjualan,2027-02,37.642857
+L2.E8.VOL_KERJA_P,p=satpam,2027-03,163.129032
+L2.E8.VOL_KERJA_P,p=petugas kebersihan,2027-03,114.290323
+L2.E8.VOL_KERJA_P,p=pengemudi,2027-03,39.774194
+L2.E8.VOL_KERJA_P,p=tenaga administrasi,2027-03,47.806452
+L2.E8.VOL_KERJA_P,p=tenaga produksi dan gudang,2027-03,91.161290
+L2.E8.VOL_KERJA_P,p=promotor penjualan,2027-03,54.548387
+L2.E8.PDPT_KOTOR,p=satpam|c=klien manufaktur,2027-01,509243148.387097
+L2.E8.PDPT_KOTOR,p=satpam|c=klien perkantoran,2027-01,333687096.774194
+L2.E8.PDPT_KOTOR,p=satpam|c=klien ritel,2027-01,189460645.161290
+L2.E8.PDPT_KOTOR,p=satpam|c=klien jasa keuangan,2027-01,271699815.483871
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien manufaktur,2027-01,237187480.645161
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien perkantoran,2027-01,384693548.387097
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien ritel,2027-01,118026774.193548
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien jasa keuangan,2027-01,168316374.193548
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien manufaktur,2027-01,69603840.000000
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien perkantoran,2027-01,100339354.838710
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien ritel,2027-01,32376000.000000
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien jasa keuangan,2027-01,146937695.806452
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien manufaktur,2027-01,44227440.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien perkantoran,2027-01,100625000.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien ritel,2027-01,27360000.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien jasa keuangan,2027-01,187736275.161290
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien manufaktur,2027-01,546533264.516129
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien perkantoran,2027-01,15755000.000000
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien ritel,2027-01,131838193.548387
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-01,25637160.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien manufaktur,2027-01,50600160.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien perkantoran,2027-01,16263000.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien ritel,2027-01,308589032.258065
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien jasa keuangan,2027-01,71142960.000000
+L2.E8.PDPT_KOTOR,p=satpam|c=klien manufaktur,2027-02,507118007.142857
+L2.E8.PDPT_KOTOR,p=satpam|c=klien perkantoran,2027-02,354036971.428571
+L2.E8.PDPT_KOTOR,p=satpam|c=klien ritel,2027-02,189810000.000000
+L2.E8.PDPT_KOTOR,p=satpam|c=klien jasa keuangan,2027-02,272161890.000000
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien manufaktur,2027-02,237631860.000000
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien perkantoran,2027-02,408539142.857143
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien ritel,2027-02,117871928.571429
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien jasa keuangan,2027-02,168472765.714286
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien manufaktur,2027-02,69603840.000000
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien perkantoran,2027-02,106555837.500000
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien ritel,2027-02,32376000.000000
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien jasa keuangan,2027-02,147831840.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien manufaktur,2027-02,44227440.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien perkantoran,2027-02,106662500.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien ritel,2027-02,27360000.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien jasa keuangan,2027-02,187881441.428571
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien manufaktur,2027-02,548274400.000000
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien perkantoran,2027-02,16700300.000000
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien ritel,2027-02,132113142.857143
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-02,25637160.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien manufaktur,2027-02,50600160.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien perkantoran,2027-02,17238780.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien ritel,2027-02,171108428.571429
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien jasa keuangan,2027-02,71142960.000000
+L2.E8.PDPT_KOTOR,p=satpam|c=klien manufaktur,2027-03,510626961.290323
+L2.E8.PDPT_KOTOR,p=satpam|c=klien perkantoran,2027-03,428475935.483871
+L2.E8.PDPT_KOTOR,p=satpam|c=klien ritel,2027-03,200828283.870968
+L2.E8.PDPT_KOTOR,p=satpam|c=klien jasa keuangan,2027-03,271699815.483871
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien manufaktur,2027-03,237187480.645161
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien perkantoran,2027-03,407775161.290323
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien ritel,2027-03,124597734.193548
+L2.E8.PDPT_KOTOR,p=petugas kebersihan|c=klien jasa keuangan,2027-03,168316374.193548
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien manufaktur,2027-03,69603840.000000
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien perkantoran,2027-03,106359716.129032
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien ritel,2027-03,34318560.000000
+L2.E8.PDPT_KOTOR,p=pengemudi|c=klien jasa keuangan,2027-03,146937695.806452
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien manufaktur,2027-03,44227440.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien perkantoran,2027-03,106662500.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien ritel,2027-03,29001600.000000
+L2.E8.PDPT_KOTOR,p=tenaga administrasi|c=klien jasa keuangan,2027-03,187482234.193548
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien manufaktur,2027-03,545250322.580645
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien perkantoran,2027-03,16700300.000000
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien ritel,2027-03,139238454.193548
+L2.E8.PDPT_KOTOR,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-03,25637160.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien manufaktur,2027-03,50600160.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien perkantoran,2027-03,17238780.000000
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien ritel,2027-03,323049361.290323
+L2.E8.PDPT_KOTOR,p=promotor penjualan|c=klien jasa keuangan,2027-03,71142960.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien manufaktur,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien perkantoran,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien ritel,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien jasa keuangan,2027-01,5433996.309677
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien manufaktur,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien perkantoran,2027-01,5770403.225806
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien ritel,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien jasa keuangan,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien manufaktur,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien perkantoran,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien ritel,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien jasa keuangan,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien manufaktur,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien perkantoran,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien ritel,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien jasa keuangan,2027-01,1877362.751613
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien manufaktur,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien perkantoran,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien ritel,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien manufaktur,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien perkantoran,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien ritel,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien jasa keuangan,2027-01,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien manufaktur,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien perkantoran,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien ritel,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien jasa keuangan,2027-02,5443237.800000
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien manufaktur,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien perkantoran,2027-02,10213478.571429
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien ritel,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien jasa keuangan,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien manufaktur,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien perkantoran,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien ritel,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien jasa keuangan,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien manufaktur,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien perkantoran,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien ritel,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien jasa keuangan,2027-02,1878814.414286
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien manufaktur,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien perkantoran,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien ritel,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien manufaktur,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien perkantoran,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien ritel,2027-02,5133252.857143
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien jasa keuangan,2027-02,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien manufaktur,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien perkantoran,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien ritel,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=satpam|c=klien jasa keuangan,2027-03,2716998.154839
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien manufaktur,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien perkantoran,2027-03,6116627.419355
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien ritel,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=petugas kebersihan|c=klien jasa keuangan,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien manufaktur,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien perkantoran,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien ritel,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=pengemudi|c=klien jasa keuangan,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien manufaktur,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien perkantoran,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien ritel,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga administrasi|c=klien jasa keuangan,2027-03,1874822.341935
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien manufaktur,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien perkantoran,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien ritel,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien manufaktur,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien perkantoran,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien ritel,2027-03,0.000000
+L2.E8.POTONGAN_SLA,p=promotor penjualan|c=klien jasa keuangan,2027-03,0.000000
+L2.E8.PDPT_NETO,p=satpam|c=klien manufaktur,2027-01,509243148.387097
+L2.E8.PDPT_NETO,p=satpam|c=klien perkantoran,2027-01,333687096.774194
+L2.E8.PDPT_NETO,p=satpam|c=klien ritel,2027-01,189460645.161290
+L2.E8.PDPT_NETO,p=satpam|c=klien jasa keuangan,2027-01,266265819.174194
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien manufaktur,2027-01,237187480.645161
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien perkantoran,2027-01,378923145.161290
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien ritel,2027-01,118026774.193548
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien jasa keuangan,2027-01,168316374.193548
+L2.E8.PDPT_NETO,p=pengemudi|c=klien manufaktur,2027-01,69603840.000000
+L2.E8.PDPT_NETO,p=pengemudi|c=klien perkantoran,2027-01,100339354.838710
+L2.E8.PDPT_NETO,p=pengemudi|c=klien ritel,2027-01,32376000.000000
+L2.E8.PDPT_NETO,p=pengemudi|c=klien jasa keuangan,2027-01,146937695.806452
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien manufaktur,2027-01,44227440.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien perkantoran,2027-01,100625000.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien ritel,2027-01,27360000.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien jasa keuangan,2027-01,185858912.409677
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien manufaktur,2027-01,546533264.516129
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien perkantoran,2027-01,15755000.000000
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien ritel,2027-01,131838193.548387
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-01,25637160.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien manufaktur,2027-01,50600160.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien perkantoran,2027-01,16263000.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien ritel,2027-01,308589032.258065
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien jasa keuangan,2027-01,71142960.000000
+L2.E8.PDPT_NETO,p=satpam|c=klien manufaktur,2027-02,507118007.142857
+L2.E8.PDPT_NETO,p=satpam|c=klien perkantoran,2027-02,354036971.428571
+L2.E8.PDPT_NETO,p=satpam|c=klien ritel,2027-02,189810000.000000
+L2.E8.PDPT_NETO,p=satpam|c=klien jasa keuangan,2027-02,266718652.200000
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien manufaktur,2027-02,237631860.000000
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien perkantoran,2027-02,398325664.285714
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien ritel,2027-02,117871928.571429
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien jasa keuangan,2027-02,168472765.714286
+L2.E8.PDPT_NETO,p=pengemudi|c=klien manufaktur,2027-02,69603840.000000
+L2.E8.PDPT_NETO,p=pengemudi|c=klien perkantoran,2027-02,106555837.500000
+L2.E8.PDPT_NETO,p=pengemudi|c=klien ritel,2027-02,32376000.000000
+L2.E8.PDPT_NETO,p=pengemudi|c=klien jasa keuangan,2027-02,147831840.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien manufaktur,2027-02,44227440.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien perkantoran,2027-02,106662500.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien ritel,2027-02,27360000.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien jasa keuangan,2027-02,186002627.014286
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien manufaktur,2027-02,548274400.000000
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien perkantoran,2027-02,16700300.000000
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien ritel,2027-02,132113142.857143
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-02,25637160.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien manufaktur,2027-02,50600160.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien perkantoran,2027-02,17238780.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien ritel,2027-02,165975175.714286
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien jasa keuangan,2027-02,71142960.000000
+L2.E8.PDPT_NETO,p=satpam|c=klien manufaktur,2027-03,510626961.290323
+L2.E8.PDPT_NETO,p=satpam|c=klien perkantoran,2027-03,428475935.483871
+L2.E8.PDPT_NETO,p=satpam|c=klien ritel,2027-03,200828283.870968
+L2.E8.PDPT_NETO,p=satpam|c=klien jasa keuangan,2027-03,268982817.329032
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien manufaktur,2027-03,237187480.645161
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien perkantoran,2027-03,401658533.870968
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien ritel,2027-03,124597734.193548
+L2.E8.PDPT_NETO,p=petugas kebersihan|c=klien jasa keuangan,2027-03,168316374.193548
+L2.E8.PDPT_NETO,p=pengemudi|c=klien manufaktur,2027-03,69603840.000000
+L2.E8.PDPT_NETO,p=pengemudi|c=klien perkantoran,2027-03,106359716.129032
+L2.E8.PDPT_NETO,p=pengemudi|c=klien ritel,2027-03,34318560.000000
+L2.E8.PDPT_NETO,p=pengemudi|c=klien jasa keuangan,2027-03,146937695.806452
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien manufaktur,2027-03,44227440.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien perkantoran,2027-03,106662500.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien ritel,2027-03,29001600.000000
+L2.E8.PDPT_NETO,p=tenaga administrasi|c=klien jasa keuangan,2027-03,185607411.851613
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien manufaktur,2027-03,545250322.580645
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien perkantoran,2027-03,16700300.000000
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien ritel,2027-03,139238454.193548
+L2.E8.PDPT_NETO,p=tenaga produksi dan gudang|c=klien jasa keuangan,2027-03,25637160.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien manufaktur,2027-03,50600160.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien perkantoran,2027-03,17238780.000000
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien ritel,2027-03,323049361.290323
+L2.E8.PDPT_NETO,p=promotor penjualan|c=klien jasa keuangan,2027-03,71142960.000000
+L2.E8.ASET_BELUM_TAGIH,c=klien manufaktur,2027-01,235063763.475546
+L2.E8.ASET_BELUM_TAGIH,c=klien perkantoran,2027-01,91508960.978148
+L2.E8.ASET_BELUM_TAGIH,c=klien ritel,2027-01,130266233.090531
+L2.E8.ASET_BELUM_TAGIH,c=klien jasa keuangan,2027-01,83628282.733923
+L2.E8.ASET_BELUM_TAGIH,c=klien manufaktur,2027-02,260259947.704082
+L2.E8.ASET_BELUM_TAGIH,c=klien perkantoran,2027-02,107091434.272959
+L2.E8.ASET_BELUM_TAGIH,c=klien ritel,2027-02,118840401.275510
+L2.E8.ASET_BELUM_TAGIH,c=klien jasa keuangan,2027-02,92764929.099490
+L2.E8.ASET_BELUM_TAGIH,c=klien manufaktur,2027-03,235080032.986472
+L2.E8.ASET_BELUM_TAGIH,c=klien perkantoran,2027-03,104235074.079084
+L2.E8.ASET_BELUM_TAGIH,c=klien ritel,2027-03,137263547.346514
+L2.E8.ASET_BELUM_TAGIH,c=klien jasa keuangan,2027-03,83866879.275546
+L2.E8.DIAKUI_DARI_MUKA,c=klien manufaktur,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien perkantoran,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien ritel,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien jasa keuangan,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien manufaktur,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien perkantoran,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien ritel,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien jasa keuangan,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien manufaktur,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien perkantoran,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien ritel,2027-03,120000000.000000
+L2.E8.DIAKUI_DARI_MUKA,c=klien jasa keuangan,2027-03,0.000000
+L2.E8.TAGIHAN,c=klien manufaktur,2027-01,1452331570.072841
+L2.E8.TAGIHAN,c=klien perkantoran,2027-01,934083635.796046
+L2.E8.TAGIHAN,c=klien ritel,2027-01,797384412.070760
+L2.E8.TAGIHAN,c=klien jasa keuangan,2027-01,850530638.849948
+L2.E8.TAGIHAN,c=klien manufaktur,2027-02,1432259522.914322
+L2.E8.TAGIHAN,c=klien perkantoran,2027-02,983937579.919474
+L2.E8.TAGIHAN,c=klien ritel,2027-02,676932078.957878
+L2.E8.TAGIHAN,c=klien jasa keuangan,2027-02,856669358.563005
+L2.E8.TAGIHAN,c=klien manufaktur,2027-03,1482676119.233738
+L2.E8.TAGIHAN,c=klien perkantoran,2027-03,1079952125.677746
+L2.E8.TAGIHAN,c=klien ritel,2027-03,712610847.477383
+L2.E8.TAGIHAN,c=klien jasa keuangan,2027-03,875522469.004589
+L2.E8.JAM_TERSEDIA,r=tenaga penempatan tetap,2027-01,94864.000000
+L2.E8.JAM_TERSEDIA,r=tenaga pengganti dan harian,2027-01,8537.746452
+L2.E8.JAM_TERSEDIA,r=tenaga penempatan tetap,2027-02,87120.000000
+L2.E8.JAM_TERSEDIA,r=tenaga pengganti dan harian,2027-02,7641.446429
+L2.E8.JAM_TERSEDIA,r=tenaga penempatan tetap,2027-03,96432.000000
+L2.E8.JAM_TERSEDIA,r=tenaga pengganti dan harian,2027-03,8666.804516
+L2.E8.JAM_DIBUTUHKAN,r=tenaga penempatan tetap,2027-01,94493.769677
+L2.E8.JAM_DIBUTUHKAN,r=tenaga pengganti dan harian,2027-01,8537.746452
+L2.E8.JAM_DIBUTUHKAN,r=tenaga penempatan tetap,2027-02,84004.375000
+L2.E8.JAM_DIBUTUHKAN,r=tenaga pengganti dan harian,2027-02,7641.446429
+L2.E8.JAM_DIBUTUHKAN,r=tenaga penempatan tetap,2027-03,95977.872903
+L2.E8.JAM_DIBUTUHKAN,r=tenaga pengganti dan harian,2027-03,8666.804516
+L2.E8.UTIL_TOTAL,r=tenaga penempatan tetap,2027-01,0.996097
+L2.E8.UTIL_TOTAL,r=tenaga pengganti dan harian,2027-01,1.000000
+L2.E8.UTIL_TOTAL,r=tenaga penempatan tetap,2027-02,0.964238
+L2.E8.UTIL_TOTAL,r=tenaga pengganti dan harian,2027-02,1.000000
+L2.E8.UTIL_TOTAL,r=tenaga penempatan tetap,2027-03,0.995291
+L2.E8.UTIL_TOTAL,r=tenaga pengganti dan harian,2027-03,1.000000
+L2.E8.TERSERAP_PCT,,2027-01,0.982172
+L2.E8.TERSERAP_PCT,,2027-02,0.954033
+L2.E8.TERSERAP_PCT,,2027-03,0.979830
+L2.E8.JAM_ORANG_P,p=satpam,2027-01,32152.774194
+L2.E8.JAM_ORANG_P,p=petugas kebersihan,2027-01,23785.806452
+L2.E8.JAM_ORANG_P,p=pengemudi,2027-01,8949.193548
+L2.E8.JAM_ORANG_P,p=tenaga administrasi,2027-01,8419.612903
+L2.E8.JAM_ORANG_P,p=tenaga produksi dan gudang,2027-01,18277.419355
+L2.E8.JAM_ORANG_P,p=promotor penjualan,2027-01,11446.709677
+L2.E8.JAM_ORANG_P,p=satpam,2027-02,29657.142857
+L2.E8.JAM_ORANG_P,p=petugas kebersihan,2027-02,21984.000000
+L2.E8.JAM_ORANG_P,p=pengemudi,2027-02,8257.821429
+L2.E8.JAM_ORANG_P,p=tenaga administrasi,2027-02,7657.142857
+L2.E8.JAM_ORANG_P,p=tenaga produksi dan gudang,2027-02,16862.285714
+L2.E8.JAM_ORANG_P,p=promotor penjualan,2027-02,7227.428571
+L2.E8.JAM_ORANG_P,p=satpam,2027-03,33930.838710
+L2.E8.JAM_ORANG_P,p=petugas kebersihan,2027-03,23772.387097
+L2.E8.JAM_ORANG_P,p=pengemudi,2027-03,8949.193548
+L2.E8.JAM_ORANG_P,p=tenaga administrasi,2027-03,8413.935484
+L2.E8.JAM_ORANG_P,p=tenaga produksi dan gudang,2027-03,18232.258065
+L2.E8.JAM_ORANG_P,p=promotor penjualan,2027-03,11346.064516
+L2.E8.JAM_ALAT_P,p=satpam,2027-01,28442.838710
+L2.E8.JAM_ALAT_P,p=petugas kebersihan,2027-01,228.709677
+L2.E8.JAM_ALAT_P,p=pengemudi,2027-01,795.483871
+L2.E8.JAM_ALAT_P,p=tenaga administrasi,2027-01,0.000000
+L2.E8.JAM_ALAT_P,p=tenaga produksi dan gudang,2027-01,731.096774
+L2.E8.JAM_ALAT_P,p=promotor penjualan,2027-01,0.000000
+L2.E8.JAM_ALAT_P,p=satpam,2027-02,28421.428571
+L2.E8.JAM_ALAT_P,p=petugas kebersihan,2027-02,229.000000
+L2.E8.JAM_ALAT_P,p=pengemudi,2027-02,797.857143
+L2.E8.JAM_ALAT_P,p=tenaga administrasi,2027-02,0.000000
+L2.E8.JAM_ALAT_P,p=tenaga produksi dan gudang,2027-02,733.142857
+L2.E8.JAM_ALAT_P,p=promotor penjualan,2027-02,0.000000
+L2.E8.JAM_ALAT_P,p=satpam,2027-03,30015.741935
+L2.E8.JAM_ALAT_P,p=petugas kebersihan,2027-03,228.580645
+L2.E8.JAM_ALAT_P,p=pengemudi,2027-03,795.483871
+L2.E8.JAM_ALAT_P,p=tenaga administrasi,2027-03,0.000000
+L2.E8.JAM_ALAT_P,p=tenaga produksi dan gudang,2027-03,729.290323
+L2.E8.JAM_ALAT_P,p=promotor penjualan,2027-03,0.000000
+L2.E8.PAKAI,p=satpam|m=seragam dan perlengkapan,2027-01,12.240000
+L2.E8.PAKAI,p=petugas kebersihan|m=seragam dan perlengkapan,2027-01,10.200000
+L2.E8.PAKAI,p=pengemudi|m=seragam dan perlengkapan,2027-01,2.040000
+L2.E8.PAKAI,p=tenaga administrasi|m=seragam dan perlengkapan,2027-01,2.040000
+L2.E8.PAKAI,p=tenaga produksi dan gudang|m=seragam dan perlengkapan,2027-01,12.240000
+L2.E8.PAKAI,p=promotor penjualan|m=seragam dan perlengkapan,2027-01,9.180000
+L2.E8.PAKAI,p=satpam|m=seragam dan perlengkapan,2027-02,15.300000
+L2.E8.PAKAI,p=petugas kebersihan|m=seragam dan perlengkapan,2027-02,8.160000
+L2.E8.PAKAI,p=pengemudi|m=seragam dan perlengkapan,2027-02,2.040000
+L2.E8.PAKAI,p=tenaga administrasi|m=seragam dan perlengkapan,2027-02,2.040000
+L2.E8.PAKAI,p=tenaga produksi dan gudang|m=seragam dan perlengkapan,2027-02,10.200000
+L2.E8.PAKAI,p=promotor penjualan|m=seragam dan perlengkapan,2027-02,9.180000
+L2.E8.PAKAI,p=satpam|m=seragam dan perlengkapan,2027-03,45.900000
+L2.E8.PAKAI,p=petugas kebersihan|m=seragam dan perlengkapan,2027-03,12.240000
+L2.E8.PAKAI,p=pengemudi|m=seragam dan perlengkapan,2027-03,2.040000
+L2.E8.PAKAI,p=tenaga administrasi|m=seragam dan perlengkapan,2027-03,4.080000
+L2.E8.PAKAI,p=tenaga produksi dan gudang|m=seragam dan perlengkapan,2027-03,14.280000
+L2.E8.PAKAI,p=promotor penjualan|m=seragam dan perlengkapan,2027-03,12.240000
+L2.E8.BELI_RP,m=seragam dan perlengkapan,2027-01,6563516.129032
+L2.E8.BELI_RP,m=seragam dan perlengkapan,2027-02,52722483.870968
+L2.E8.BELI_RP,m=seragam dan perlengkapan,2027-03,26263448.847926
+L2.E8.HARGA_RATA,m=seragam dan perlengkapan,2027-01,345675.766157
+L2.E8.HARGA_RATA,m=seragam dan perlengkapan,2027-02,348373.582303
+L2.E8.HARGA_RATA,m=seragam dan perlengkapan,2027-03,352862.976092
+L2.E8.SALDO_BAHAN,m=seragam dan perlengkapan,2027-01,31391819.899485
+L2.E8.SALDO_BAHAN,m=seragam dan perlengkapan,2027-02,67768615.288808
+L2.E8.SALDO_BAHAN,m=seragam dan perlengkapan,2027-03,61999163.167077
+L2.E8.BIAYA_BAHAN,p=satpam|m=seragam dan perlengkapan,2027-01,4231071.377757
+L2.E8.BIAYA_BAHAN,p=petugas kebersihan|m=seragam dan perlengkapan,2027-01,3525892.814797
+L2.E8.BIAYA_BAHAN,p=pengemudi|m=seragam dan perlengkapan,2027-01,705178.562959
+L2.E8.BIAYA_BAHAN,p=tenaga administrasi|m=seragam dan perlengkapan,2027-01,705178.562959
+L2.E8.BIAYA_BAHAN,p=tenaga produksi dan gudang|m=seragam dan perlengkapan,2027-01,4231071.377757
+L2.E8.BIAYA_BAHAN,p=promotor penjualan|m=seragam dan perlengkapan,2027-01,3173303.533318
+L2.E8.BIAYA_BAHAN,p=satpam|m=seragam dan perlengkapan,2027-02,5330115.809232
+L2.E8.BIAYA_BAHAN,p=petugas kebersihan|m=seragam dan perlengkapan,2027-02,2842728.431590
+L2.E8.BIAYA_BAHAN,p=pengemudi|m=seragam dan perlengkapan,2027-02,710682.107898
+L2.E8.BIAYA_BAHAN,p=tenaga administrasi|m=seragam dan perlengkapan,2027-02,710682.107898
+L2.E8.BIAYA_BAHAN,p=tenaga produksi dan gudang|m=seragam dan perlengkapan,2027-02,3553410.539488
+L2.E8.BIAYA_BAHAN,p=promotor penjualan|m=seragam dan perlengkapan,2027-02,3198069.485539
+L2.E8.BIAYA_BAHAN,p=satpam|m=seragam dan perlengkapan,2027-03,16196410.602635
+L2.E8.BIAYA_BAHAN,p=petugas kebersihan|m=seragam dan perlengkapan,2027-03,4319042.827369
+L2.E8.BIAYA_BAHAN,p=pengemudi|m=seragam dan perlengkapan,2027-03,719840.471228
+L2.E8.BIAYA_BAHAN,p=tenaga administrasi|m=seragam dan perlengkapan,2027-03,1439680.942456
+L2.E8.BIAYA_BAHAN,p=tenaga produksi dan gudang|m=seragam dan perlengkapan,2027-03,5038883.298598
+L2.E8.BIAYA_BAHAN,p=promotor penjualan|m=seragam dan perlengkapan,2027-03,4319042.827369
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-01,14597819.200000
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-02,14597819.200000
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-03,0.000000
+L2.E8.AMORT_PENGEMBANGAN,,2027-01,405494.977778
+L2.E8.AMORT_PENGEMBANGAN,,2027-02,810989.955556
+L2.E8.AMORT_PENGEMBANGAN,,2027-03,810989.955556
+L2.E8.SALDO_PENGEMBANGAN,,2027-01,74192324.222222
+L2.E8.SALDO_PENGEMBANGAN,,2027-02,87979153.466667
+L2.E8.SALDO_PENGEMBANGAN,,2027-03,87168163.511111
+L2.E8.UPAH_VARIABEL,,2027-01,271500337.161290
+L2.E8.UPAH_VARIABEL,,2027-02,242997996.428571
+L2.E8.UPAH_VARIABEL,,2027-03,275604383.612903
+L2.E8.OVH_GERAK,p=satpam,2027-01,27687495.845161
+L2.E8.OVH_GERAK,p=petugas kebersihan,2027-01,3765842.064516
+L2.E8.OVH_GERAK,p=pengemudi,2027-01,1986681.193548
+L2.E8.OVH_GERAK,p=tenaga administrasi,2027-01,1267993.703226
+L2.E8.OVH_GERAK,p=tenaga produksi dan gudang,2027-01,3339796.283871
+L2.E8.OVH_GERAK,p=promotor penjualan,2027-01,1723874.477419
+L2.E8.OVH_GERAK,p=satpam,2027-02,27458223.885714
+L2.E8.OVH_GERAK,p=petugas kebersihan,2027-02,3515691.539200
+L2.E8.OVH_GERAK,p=pengemudi,2027-02,1895773.564871
+L2.E8.OVH_GERAK,p=tenaga administrasi,2027-02,1160084.708571
+L2.E8.OVH_GERAK,p=tenaga produksi dan gudang,2027-02,3147090.494857
+L2.E8.OVH_GERAK,p=promotor penjualan,2027-02,1094981.447314
+L2.E8.OVH_GERAK,p=satpam,2027-03,30150273.758286
+L2.E8.OVH_GERAK,p=petugas kebersihan,2027-03,3809871.800617
+L2.E8.OVH_GERAK,p=pengemudi,2027-03,2024743.788919
+L2.E8.OVH_GERAK,p=tenaga administrasi,2027-03,1281115.223554
+L2.E8.OVH_GERAK,p=tenaga produksi dan gudang,2027-03,3383096.657151
+L2.E8.OVH_GERAK,p=promotor penjualan,2027-03,1727564.468126
+L2.E8.FAKTOR_SERAP,,2027-01,1.000000
+L2.E8.FAKTOR_SERAP,,2027-02,1.000000
+L2.E8.FAKTOR_SERAP,,2027-03,1.000000
+L2.E8.OVH_PRODUK,p=satpam,2027-01,121107557.100377
+L2.E8.OVH_PRODUK,p=petugas kebersihan,2027-01,48752440.303286
+L2.E8.OVH_PRODUK,p=pengemudi,2027-01,19436239.748424
+L2.E8.OVH_PRODUK,p=tenaga administrasi,2027-01,16888825.694615
+L2.E8.OVH_PRODUK,p=tenaga produksi dan gudang,2027-01,38218732.769402
+L2.E8.OVH_PRODUK,p=promotor penjualan,2027-01,23032260.751638
+L2.E8.OVH_PRODUK,p=satpam,2027-02,153663677.721876
+L2.E8.OVH_PRODUK,p=petugas kebersihan,2027-02,50527129.044151
+L2.E8.OVH_PRODUK,p=pengemudi,2027-02,20845179.836750
+L2.E8.OVH_PRODUK,p=tenaga administrasi,2027-02,17160821.943117
+L2.E8.OVH_PRODUK,p=tenaga produksi dan gudang,2027-02,40121425.479702
+L2.E8.OVH_PRODUK,p=promotor penjualan,2027-02,16386171.821304
+L2.E8.OVH_PRODUK,p=satpam,2027-03,161576176.774554
+L2.E8.OVH_PRODUK,p=petugas kebersihan,2027-03,51797727.158451
+L2.E8.OVH_PRODUK,p=pengemudi,2027-03,21293262.093855
+L2.E8.OVH_PRODUK,p=tenaga administrasi,2027-03,17881456.662032
+L2.E8.OVH_PRODUK,p=tenaga produksi dan gudang,2027-03,41027349.261474
+L2.E8.OVH_PRODUK,p=promotor penjualan,2027-03,24189631.672660
+L2.E8.UPAH_PRODUK,p=satpam,2027-01,998724908.389049
+L2.E8.UPAH_PRODUK,p=petugas kebersihan,2027-01,738831343.956423
+L2.E8.UPAH_PRODUK,p=pengemudi,2027-01,277978579.794281
+L2.E8.UPAH_PRODUK,p=tenaga administrasi,2027-01,261528820.960424
+L2.E8.UPAH_PRODUK,p=tenaga produksi dan gudang,2027-01,567730605.790536
+L2.E8.UPAH_PRODUK,p=promotor penjualan,2027-01,355556071.308789
+L2.E8.UPAH_PRODUK,p=satpam,2027-02,997182739.066147
+L2.E8.UPAH_PRODUK,p=petugas kebersihan,2027-02,739183320.565564
+L2.E8.UPAH_PRODUK,p=pengemudi,2027-02,277658472.716926
+L2.E8.UPAH_PRODUK,p=tenaga administrasi,2027-02,257461439.373533
+L2.E8.UPAH_PRODUK,p=tenaga produksi dan gudang,2027-02,566972359.289074
+L2.E8.UPAH_PRODUK,p=promotor penjualan,2027-02,243012857.104212
+L2.E8.UPAH_PRODUK,p=satpam,2027-03,1052223023.065723
+L2.E8.UPAH_PRODUK,p=petugas kebersihan,2027-03,737201141.135427
+L2.E8.UPAH_PRODUK,p=pengemudi,2027-03,277521801.628748
+L2.E8.UPAH_PRODUK,p=tenaga administrasi,2027-03,260923011.849796
+L2.E8.UPAH_PRODUK,p=tenaga produksi dan gudang,2027-03,565397214.672680
+L2.E8.UPAH_PRODUK,p=promotor penjualan,2027-03,351850728.100482
+L2.E8.BENCH,,2027-01,58092828.828455
+L2.E8.BENCH,,2027-02,148469630.179782
+L2.E8.BENCH,,2027-03,66801240.760048
+L2.E8.UTANG_GAJI,,2027-01,271292200.370447
+L2.E8.UTANG_GAJI,,2027-02,297305399.617347
+L2.E8.UTANG_GAJI,,2027-03,275739250.027055
+L2.E8.HPP,p=satpam,2027-01,1128563536.867183
+L2.E8.HPP,p=petugas kebersihan,2027-01,793609677.074507
+L2.E8.HPP,p=pengemudi,2027-01,300119998.105664
+L2.E8.HPP,p=tenaga administrasi,2027-01,281122825.217998
+L2.E8.HPP,p=tenaga produksi dan gudang,2027-01,613180409.937694
+L2.E8.HPP,p=promotor penjualan,2027-01,383561635.593744
+L2.E8.HPP,p=satpam,2027-02,1159926532.597255
+L2.E8.HPP,p=petugas kebersihan,2027-02,794553178.041306
+L2.E8.HPP,p=pengemudi,2027-02,300714334.661574
+L2.E8.HPP,p=tenaga administrasi,2027-02,276932943.424548
+L2.E8.HPP,p=tenaga produksi dan gudang,2027-02,613147195.308264
+L2.E8.HPP,p=promotor penjualan,2027-02,264037098.411056
+L2.E8.HPP,p=satpam,2027-03,1240495610.442912
+L2.E8.HPP,p=petugas kebersihan,2027-03,796317911.121247
+L2.E8.HPP,p=pengemudi,2027-03,301534904.193831
+L2.E8.HPP,p=tenaga administrasi,2027-03,283244149.454284
+L2.E8.HPP,p=tenaga produksi dan gudang,2027-03,614963447.232751
+L2.E8.HPP,p=promotor penjualan,2027-03,382519402.600512

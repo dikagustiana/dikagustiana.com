@@ -1,0 +1,43 @@
+dimensi,lingkup,anggota,atribut
+r,E7,kontrak produksi serial,
+r,E7,kontrak sistem pertahanan,
+r,E7,kontrak purna jual dan perawatan,
+i,E7,rekayasa kontrak,L2.E7.BASIS_UPAH=BULANAN
+i,E7,produksi dan integrasi,L2.E7.BASIS_UPAH=JAM
+i,E7,uji penerimaan,L2.E7.BASIS_UPAH=BULANAN
+c,E7,pelanggan pemerintah,
+c,E7,pelanggan komersial dan ekspor,
+m,E7,bahan baku dan komponen long-lead,
+m,E7,elektronik dan avionik,
+m,E7,suku cadang dan komponen purna jual,
+s,E7,mesin perkakas dan oven komposit,
+s,E7,fasilitas uji,
+g,E7,sdm tidak langsung,
+g,E7,staf program,
+g,E7,penyusutan fasilitas,
+g,E7,kantor program,
+g,E7,utilitas lini rakit,
+g,E7,pemeliharaan mesin,
+g,E7,keselamatan kerja,
+g,E7,asuransi program,
+g,E7,pengamanan fasilitas,
+g,E7,inspeksi mutu,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+a,L1,mesin perkakas lima sumbu,L1.11.TUJUAN=PABRIK
+a,L1,oven komposit,L1.11.TUJUAN=PABRIK
+a,L1,sel uji getaran baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional pabrik,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,hanggar dan gudang komponen,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

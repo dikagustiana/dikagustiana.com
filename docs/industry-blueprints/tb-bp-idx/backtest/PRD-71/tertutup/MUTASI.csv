@@ -1,0 +1,27 @@
+nama,id,lama,baru
+retur dihitung dari pendapatan kotor,L2.E2.RETUR,"(L2.E2.PDPT_KOTOR[p,c] - L2.E2.DISKON[p,c]) * ","L2.E2.PDPT_KOTOR[p,c] * "
+royalti tanpa minimum,L2.E2.BEBAN_ROYALTI,"MAKS(L2.E2.ROYALTI_MIN[p], JUMLAH_c(L2.E2.PDPT_NETO[p,c]) * L2.E2.ROYALTI_PCT[p])","JUMLAH_c(L2.E2.PDPT_NETO[p,c]) * L2.E2.ROYALTI_PCT[p]"
+royalti dari pendapatan kotor,L2.E2.BEBAN_ROYALTI,"JUMLAH_c(L2.E2.PDPT_NETO[p,c]) * L2.E2.ROYALTI_PCT[p]","JUMLAH_c(L2.E2.PDPT_KOTOR[p,c]) * L2.E2.ROYALTI_PCT[p]"
+utang royalti dibagi hari kerja,L2.E2.SALDO_UTANG_ROYALTI,L1.1.HARI_KAL,L1.1.HARI_KERJA
+rabat terutang memakai hari retur,L2.E2.LIAB_DISKON,L2.E2.HARI_LIAB_DISKON[p],L2.E2.HARI_LIAB_RETUR[p]
+aset hak pengembalian tanpa hari retur,L2.E2.ASET_HAK, * L2.E2.HARI_LIAB_RETUR[p] / L1.1.HARI_KAL,
+beban hak pengembalian bertanda terbalik,L2.E2.BEBAN_HAK_KEMBALI,AWAL(L2.E2.ASET_HAK[p]) - L2.E2.ASET_HAK[p],L2.E2.ASET_HAK[p] - AWAL(L2.E2.ASET_HAK[p])
+kapitalisasi tidak mengurangi pool SDM tidak langsung,L2.E2.POOL_SDM_TL, - L2.E2.KAPITAL_SDM_TL,
+amortisasi kapitalisasi baru diabaikan,L2.E2.AMORT_PENGEMBANGAN,"JIKA(KOSONG(L2.E2.MASA_AMORT_PENGEMBANGAN), L1.0.NOL, GARIS_LURUS(L2.E2.KAPITAL_PENGEMBANGAN, L2.E2.MASA_AMORT_PENGEMBANGAN, L1.1.PERIODE)) + ",
+saldo pembuka pengembangan diamortisasi atas masa penuh,L2.E2.MASA_PENGEMBANGAN_AWAL_EF,", L2.E2.SISA_MASA_PENGEMBANGAN_AWAL)",", L2.E2.MASA_AMORT_PENGEMBANGAN)"
+amortisasi pengembangan tidak masuk beban pokok,L2.E2.IF_HPP, + L2.E2.AMORT_PENGEMBANGAN,
+kapitalisasi tidak keluar di arus kas investasi,L2.E2.IF_CAPEX_LAIN,L2.E2.KAPITAL_PENGEMBANGAN,L1.0.NOL
+cadangan usang tidak mengurangi persediaan,L2.E2.IF_SALDO_PERSEDIAAN," - (JUMLAH_m(L2.E2.CAD_USANG_BAHAN[m]) + JUMLAH_p(L2.E2.CAD_USANG_JADI[p]))",
+beban usang barang jadi sebesar saldo cadangan,L2.E2.BEBAN_USANG, - AWAL(L2.E2.CAD_USANG_JADI[p]),
+harga bahan aktif tanpa bea masuk,L3.PRD71.HARGA_API_DARAT, * (L1.0.SATU + L3.PRD71.TARIF_BEA_API),
+rework diabaikan pada pemakaian bahan,L2.E2.PAKAI_STD, * (L1.0.SATU - L2.E2.REWORK_PCT[p]),
+penghapusan dari target stok akhir,L2.E2.UNIT_HAPUS,AWAL(L2.E2.STOK_JADI_UNIT[p]),L2.E2.STOK_JADI_TARGET[p]
+unit dihapus tidak diganti produksi,L2.E2.VOL_PROD, + L2.E2.UNIT_HAPUS[p],
+overhead tetap diserap lebih dari 100%,L2.E2.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E2.UTIL_PENENTU / L2.E2.KAP_NORMAL)",(L2.E2.UTIL_PENENTU / L2.E2.KAP_NORMAL)
+tarif listrik memakai jam orang,L2.E2.POOL_LISTRIK_GERAK,JUMLAH_p(L2.E2.JAM_MESIN_P[p]),JUMLAH_p(L2.E2.JAM_ORANG_P[p])
+energi per unit masuk tahap,L2.E2.ENERGI,"L2.E2.OUTPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT","L2.E2.INPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT"
+target stok bahan memakai bulan berjalan,L2.E2.STOK_TARGET,BERIKUT(L2.E2.PAKAI_M[m]),L2.E2.PAKAI_M[m]
+bagian mengikuti kegiatan tidak masuk overhead per produk,L2.E2.OVH_PRODUK, + L2.E2.OVH_GERAK[p],
+utang royalti tidak masuk liabilitas operasi lain,L2.E2.IF_LIAB_OPS_LAIN, + JUMLAH_p(L2.E2.SALDO_UTANG_ROYALTI[p]),
+energi proses tidak masuk biaya konversi diserap,L2.E2.BIAYA_KONVERSI, + L2.E2.ENERGI[p],
+kapitalisasi staf pabrik dihitung dari biaya SDM tidak langsung,L2.E2.KAPITAL_STAF,L1.9.BIAYA_SDM[k=STAF_PABRIK],L1.9.BIAYA_SDM[k=TIDAK_LANGSUNG]

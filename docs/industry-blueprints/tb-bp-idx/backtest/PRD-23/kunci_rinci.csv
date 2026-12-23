@@ -1,0 +1,871 @@
+id,indeks,periode,nilai
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=drawing dan annealing,2027-01,712801.461263
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=stranding dan ekstrusi,2027-01,705673.446650
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=uji dan rilis kabel,2027-01,695088.344951
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=fabrikasi box panel,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=perakitan dan FAT panel,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=perakitan lampu,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=drawing dan annealing,2027-01,26853.701633
+L2.E2.INPUT_STASIUN,p=kabel daya|s=stranding dan ekstrusi,2027-01,26638.872020
+L2.E2.INPUT_STASIUN,p=kabel daya|s=uji dan rilis kabel,2027-01,26319.205556
+L2.E2.INPUT_STASIUN,p=kabel daya|s=fabrikasi box panel,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=perakitan dan FAT panel,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=perakitan lampu,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=drawing dan annealing,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=stranding dan ekstrusi,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=uji dan rilis kabel,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=fabrikasi box panel,2027-01,23.606706
+L2.E2.INPUT_STASIUN,p=panel listrik|s=perakitan dan FAT panel,2027-01,23.370639
+L2.E2.INPUT_STASIUN,p=panel listrik|s=perakitan lampu,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=drawing dan annealing,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=stranding dan ekstrusi,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=uji dan rilis kabel,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=fabrikasi box panel,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan dan FAT panel,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan lampu,2027-01,8793.188145
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=drawing dan annealing,2027-01,705673.446650
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=stranding dan ekstrusi,2027-01,695088.344951
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=uji dan rilis kabel,2027-01,691612.903226
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=fabrikasi box panel,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=perakitan dan FAT panel,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=perakitan lampu,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=drawing dan annealing,2027-01,26638.872020
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=stranding dan ekstrusi,2027-01,26319.205556
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=uji dan rilis kabel,2027-01,26161.290323
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=fabrikasi box panel,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=perakitan dan FAT panel,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=perakitan lampu,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=drawing dan annealing,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=stranding dan ekstrusi,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=uji dan rilis kabel,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=fabrikasi box panel,2027-01,23.370639
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=perakitan dan FAT panel,2027-01,22.903226
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=perakitan lampu,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=drawing dan annealing,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=stranding dan ekstrusi,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=uji dan rilis kabel,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=fabrikasi box panel,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan dan FAT panel,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan lampu,2027-01,8661.290323
+L2.E2.INPUT_UNIT,p=kabel instalasi,2027-01,712801.461263
+L2.E2.INPUT_UNIT,p=kabel daya,2027-01,26853.701633
+L2.E2.INPUT_UNIT,p=panel listrik,2027-01,23.606706
+L2.E2.INPUT_UNIT,p=lampu dan perlengkapan,2027-01,8793.188145
+L2.E2.VOL_PROD,p=kabel instalasi,2027-01,691612.903226
+L2.E2.VOL_PROD,p=kabel daya,2027-01,26161.290323
+L2.E2.VOL_PROD,p=panel listrik,2027-01,22.903226
+L2.E2.VOL_PROD,p=lampu dan perlengkapan,2027-01,8661.290323
+L2.E2.STOK_JADI_UNIT,p=kabel instalasi,2027-01,101612.903226
+L2.E2.STOK_JADI_UNIT,p=kabel daya,2027-01,5161.290323
+L2.E2.STOK_JADI_UNIT,p=panel listrik,2027-01,2.903226
+L2.E2.STOK_JADI_UNIT,p=lampu dan perlengkapan,2027-01,5161.290323
+L2.E2.JAM_TERSEDIA,s=drawing dan annealing,2027-01,982.500000
+L2.E2.JAM_TERSEDIA,s=stranding dan ekstrusi,2027-01,1389.000000
+L2.E2.JAM_TERSEDIA,s=uji dan rilis kabel,2027-01,665.000000
+L2.E2.JAM_TERSEDIA,s=fabrikasi box panel,2027-01,178.000000
+L2.E2.JAM_TERSEDIA,s=perakitan dan FAT panel,2027-01,190.000000
+L2.E2.JAM_TERSEDIA,s=perakitan lampu,2027-01,374.000000
+L2.E2.JAM_MESIN,s=drawing dan annealing,2027-01,297.824921
+L2.E2.JAM_MESIN,s=stranding dan ekstrusi,2027-01,1222.320063
+L2.E2.JAM_MESIN,s=uji dan rilis kabel,2027-01,152.684057
+L2.E2.JAM_MESIN,s=fabrikasi box panel,2027-01,118.033528
+L2.E2.JAM_MESIN,s=perakitan dan FAT panel,2027-01,46.741277
+L2.E2.JAM_MESIN,s=perakitan lampu,2027-01,109.914852
+L2.E2.JAM_ORANG,s=drawing dan annealing,2027-01,1258.167278
+L2.E2.JAM_ORANG,s=stranding dan ekstrusi,2027-01,3666.960190
+L2.E2.JAM_ORANG,s=uji dan rilis kabel,2027-01,819.262732
+L2.E2.JAM_ORANG,s=fabrikasi box panel,2027-01,472.134113
+L2.E2.JAM_ORANG,s=perakitan dan FAT panel,2027-01,1495.720869
+L2.E2.JAM_ORANG,s=perakitan lampu,2027-01,1318.978222
+L2.E2.JAM_MESIN_P,p=kabel instalasi,2027-01,793.747492
+L2.E2.JAM_MESIN_P,p=kabel daya,2027-01,879.081549
+L2.E2.JAM_MESIN_P,p=panel listrik,2027-01,164.774805
+L2.E2.JAM_MESIN_P,p=lampu dan perlengkapan,2027-01,109.914852
+L2.E2.JAM_ORANG_P,p=kabel instalasi,2027-01,3175.616046
+L2.E2.JAM_ORANG_P,p=kabel daya,2027-01,2568.774153
+L2.E2.JAM_ORANG_P,p=panel listrik,2027-01,1967.854982
+L2.E2.JAM_ORANG_P,p=lampu dan perlengkapan,2027-01,1318.978222
+L2.E2.UTIL_PENENTU,,2027-01,0.880000
+L2.E2.FAKTOR_SERAP,,2027-01,1.000000
+L2.E2.SHIFT_AKTIF,s=drawing dan annealing,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=stranding dan ekstrusi,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan rilis kabel,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=fabrikasi box panel,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan dan FAT panel,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan lampu,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=drawing dan annealing,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=stranding dan ekstrusi,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan rilis kabel,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=fabrikasi box panel,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan dan FAT panel,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan lampu,2027-01,0.000000
+L2.E2.HC_STASIUN,s=drawing dan annealing,2027-01,12.000000
+L2.E2.HC_STASIUN,s=stranding dan ekstrusi,2027-01,27.000000
+L2.E2.HC_STASIUN,s=uji dan rilis kabel,2027-01,8.000000
+L2.E2.HC_STASIUN,s=fabrikasi box panel,2027-01,6.000000
+L2.E2.HC_STASIUN,s=perakitan dan FAT panel,2027-01,14.000000
+L2.E2.HC_STASIUN,s=perakitan lampu,2027-01,12.000000
+L2.E2.SHIFT_PRODUK,p=kabel instalasi,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=kabel daya,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=panel listrik,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=lampu dan perlengkapan,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=distributor listrik,2027-01,2646700000.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=kontraktor dan proyek,2027-01,756200000.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=pabrik pengguna,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=daring,2027-01,378100000.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=distributor listrik,2027-01,1096935000.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=kontraktor dan proyek,2027-01,1828225000.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=pabrik pengguna,2027-01,731290000.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=daring,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=distributor listrik,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=kontraktor dan proyek,2027-01,728000000.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=pabrik pengguna,2027-01,520000000.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=daring,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=distributor listrik,2027-01,630000000.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-01,210000000.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=pabrik pengguna,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=daring,2027-01,210000000.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=distributor listrik,2027-01,2528127840.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=kontraktor dan proyek,2027-01,733514000.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=pabrik pengguna,2027-01,0.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=daring,2027-01,340894960.000000
+L2.E2.PDPT_NETO,p=kabel daya|c=distributor listrik,2027-01,1049898427.200000
+L2.E2.PDPT_NETO,p=kabel daya|c=kontraktor dan proyek,2027-01,1769831493.500000
+L2.E2.PDPT_NETO,p=kabel daya|c=pabrik pengguna,2027-01,716664200.000000
+L2.E2.PDPT_NETO,p=kabel daya|c=daring,2027-01,0.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=distributor listrik,2027-01,0.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=kontraktor dan proyek,2027-01,706160000.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=pabrik pengguna,2027-01,509600000.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=daring,2027-01,0.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=distributor listrik,2027-01,592704000.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-01,201663000.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=pabrik pengguna,2027-01,0.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=daring,2027-01,185472000.000000
+L2.E2.PDPT_GRADE2,p=kabel instalasi,2027-01,49581225.806900
+L2.E2.PDPT_GRADE2,p=kabel daya,2027-01,41129231.852205
+L2.E2.PDPT_GRADE2,p=panel listrik,2027-01,0.000000
+L2.E2.PDPT_GRADE2,p=lampu dan perlengkapan,2027-01,237416.079908
+L2.E2.HARGA_BAHAN,m=rod tembaga,2027-01,146893.787575
+L2.E2.HARGA_BAHAN,m=compound insulasi dan selubung,2027-01,22357.071214
+L2.E2.HARGA_BAHAN,m=komponen panel,2027-01,214350.000000
+L2.E2.HARGA_BAHAN,m=pelat baja,2027-01,14371.859296
+L2.E2.HARGA_BAHAN,m=cat,2027-01,66666.666667
+L2.E2.HARGA_BAHAN,m=komponen lampu,2027-01,11969.849246
+L2.E2.HARGA_BAHAN,m=kemasan dan drum,2027-01,355000.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=rod tembaga,2027-01,14434.229591
+L2.E2.PAKAI_STD,p=kabel instalasi|m=compound insulasi dan selubung,2027-01,11547.383672
+L2.E2.PAKAI_STD,p=kabel instalasi|m=komponen panel,2027-01,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=pelat baja,2027-01,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=cat,2027-01,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=komponen lampu,2027-01,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=kemasan dan drum,2027-01,345.806452
+L2.E2.PAKAI_STD,p=kabel daya|m=rod tembaga,2027-01,13848.453932
+L2.E2.PAKAI_STD,p=kabel daya|m=compound insulasi dan selubung,2027-01,10875.749161
+L2.E2.PAKAI_STD,p=kabel daya|m=komponen panel,2027-01,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=pelat baja,2027-01,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=cat,2027-01,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=komponen lampu,2027-01,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=kemasan dan drum,2027-01,52.322581
+L2.E2.PAKAI_STD,p=panel listrik|m=rod tembaga,2027-01,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=compound insulasi dan selubung,2027-01,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=komponen panel,2027-01,2885.806452
+L2.E2.PAKAI_STD,p=panel listrik|m=pelat baja,2027-01,849.841403
+L2.E2.PAKAI_STD,p=panel listrik|m=cat,2027-01,140.223831
+L2.E2.PAKAI_STD,p=panel listrik|m=komponen lampu,2027-01,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=kemasan dan drum,2027-01,22.903226
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=rod tembaga,2027-01,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=compound insulasi dan selubung,2027-01,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=komponen panel,2027-01,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=pelat baja,2027-01,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=cat,2027-01,173.225806
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=komponen lampu,2027-01,28138.202063
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=kemasan dan drum,2027-01,173.225806
+L2.E2.PAKAI,p=kabel instalasi|m=rod tembaga,2027-01,14506.400739
+L2.E2.PAKAI,p=kabel instalasi|m=compound insulasi dan selubung,2027-01,11778.331346
+L2.E2.PAKAI,p=kabel instalasi|m=komponen panel,2027-01,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=pelat baja,2027-01,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=cat,2027-01,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=komponen lampu,2027-01,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=kemasan dan drum,2027-01,345.806452
+L2.E2.PAKAI,p=kabel daya|m=rod tembaga,2027-01,13917.696202
+L2.E2.PAKAI,p=kabel daya|m=compound insulasi dan selubung,2027-01,11093.264145
+L2.E2.PAKAI,p=kabel daya|m=komponen panel,2027-01,0.000000
+L2.E2.PAKAI,p=kabel daya|m=pelat baja,2027-01,0.000000
+L2.E2.PAKAI,p=kabel daya|m=cat,2027-01,0.000000
+L2.E2.PAKAI,p=kabel daya|m=komponen lampu,2027-01,0.000000
+L2.E2.PAKAI,p=kabel daya|m=kemasan dan drum,2027-01,52.322581
+L2.E2.PAKAI,p=panel listrik|m=rod tembaga,2027-01,0.000000
+L2.E2.PAKAI,p=panel listrik|m=compound insulasi dan selubung,2027-01,0.000000
+L2.E2.PAKAI,p=panel listrik|m=komponen panel,2027-01,2914.664516
+L2.E2.PAKAI,p=panel listrik|m=pelat baja,2027-01,875.336645
+L2.E2.PAKAI,p=panel listrik|m=cat,2027-01,147.235023
+L2.E2.PAKAI,p=panel listrik|m=komponen lampu,2027-01,0.000000
+L2.E2.PAKAI,p=panel listrik|m=kemasan dan drum,2027-01,22.903226
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=rod tembaga,2027-01,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=compound insulasi dan selubung,2027-01,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=komponen panel,2027-01,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=pelat baja,2027-01,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=cat,2027-01,181.887097
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=komponen lampu,2027-01,28419.584084
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=kemasan dan drum,2027-01,173.225806
+L2.E2.PAKAI_M,m=rod tembaga,2027-01,28424.096940
+L2.E2.PAKAI_M,m=compound insulasi dan selubung,2027-01,22871.595491
+L2.E2.PAKAI_M,m=komponen panel,2027-01,2914.664516
+L2.E2.PAKAI_M,m=pelat baja,2027-01,875.336645
+L2.E2.PAKAI_M,m=cat,2027-01,329.122120
+L2.E2.PAKAI_M,m=komponen lampu,2027-01,28419.584084
+L2.E2.PAKAI_M,m=kemasan dan drum,2027-01,594.258065
+L2.E2.BELI_RP,m=rod tembaga,2027-01,3753276017.039839
+L2.E2.BELI_RP,m=compound insulasi dan selubung,2027-01,416761776.395947
+L2.E2.BELI_RP,m=komponen panel,2027-01,521655743.678460
+L2.E2.BELI_RP,m=pelat baja,2027-01,0.000000
+L2.E2.BELI_RP,m=cat,2027-01,29883563.040200
+L2.E2.BELI_RP,m=komponen lampu,2027-01,295069035.858342
+L2.E2.BELI_RP,m=kemasan dan drum,2027-01,192547208.265200
+L2.E2.HARGA_RATA,m=rod tembaga,2027-01,146779.095192
+L2.E2.HARGA_RATA,m=compound insulasi dan selubung,2027-01,22330.274290
+L2.E2.HARGA_RATA,m=komponen panel,2027-01,216365.215013
+L2.E2.HARGA_RATA,m=pelat baja,2027-01,14200.000000
+L2.E2.HARGA_RATA,m=cat,2027-01,66434.194165
+L2.E2.HARGA_RATA,m=komponen lampu,2027-01,11926.633073
+L2.E2.HARGA_RATA,m=kemasan dan drum,2027-01,355000.000000
+L2.E2.SALDO_BAHAN,m=rod tembaga,2027-01,1119462786.484786
+L2.E2.SALDO_BAHAN,m=compound insulasi dan selubung,2027-01,273982775.642513
+L2.E2.SALDO_BAHAN,m=komponen panel,2027-01,545023728.956412
+L2.E2.SALDO_BAHAN,m=pelat baja,2027-01,28750219.642109
+L2.E2.SALDO_BAHAN,m=cat,2027-01,23858600.228236
+L2.E2.SALDO_BAHAN,m=komponen lampu,2027-01,432119084.409822
+L2.E2.SALDO_BAHAN,m=kemasan dan drum,2027-01,130685595.361974
+L2.E2.UPAH_VARIABEL,,2027-01,21836454.064177
+L2.E2.UPAH_VAR_PRODUK,p=kabel instalasi,2027-01,0.000000
+L2.E2.UPAH_VAR_PRODUK,p=kabel daya,2027-01,0.000000
+L2.E2.UPAH_VAR_PRODUK,p=panel listrik,2027-01,13073393.580306
+L2.E2.UPAH_VAR_PRODUK,p=lampu dan perlengkapan,2027-01,8763060.483871
+L2.E2.UPAH_PRODUK,p=kabel instalasi,2027-01,212656374.992006
+L2.E2.UPAH_PRODUK,p=kabel daya,2027-01,172018969.424025
+L2.E2.UPAH_PRODUK,p=panel listrik,2027-01,144851574.833579
+L2.E2.UPAH_PRODUK,p=lampu dan perlengkapan,2027-01,97088954.814566
+L2.E2.ENERGI,p=kabel instalasi,2027-01,56828296.643841
+L2.E2.ENERGI,p=kabel daya,2027-01,55636005.079559
+L2.E2.ENERGI,p=panel listrik,2027-01,5898396.046741
+L2.E2.ENERGI,p=lampu dan perlengkapan,2027-01,6298273.790323
+L2.E2.POOL_LISTRIK_GERAK,,2027-01,17580251.290757
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-01,151782507.800000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-01,197017120.500000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-01,158333333.333333
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-01,70210000.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-01,12036000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-01,45135000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-01,12036000.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-01,15045000.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-01,25075000.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-01,14042000.000000
+L2.E2.IDLE,,2027-01,0.000000
+L2.E2.OVH_GERAK,p=kabel instalasi,2027-01,11305028.032507
+L2.E2.OVH_GERAK,p=kabel daya,2027-01,12520406.871056
+L2.E2.OVH_GERAK,p=panel listrik,2027-01,2346821.642362
+L2.E2.OVH_GERAK,p=lampu dan perlengkapan,2027-01,1565473.268381
+L2.E2.OVH_PRODUK,p=kabel instalasi,2027-01,288671027.565836
+L2.E2.OVH_PRODUK,p=kabel daya,2027-01,256731814.708327
+L2.E2.OVH_PRODUK,p=panel listrik,2027-01,109245800.806889
+L2.E2.OVH_PRODUK,p=lampu dan perlengkapan,2027-01,73801048.366586
+L2.E2.BIAYA_PROD,p=kabel instalasi,2027-01,3073166734.043280
+L2.E2.BIAYA_PROD,p=kabel daya,2027-01,2793503792.130414
+L2.E2.BIAYA_PROD,p=panel listrik,2027-01,920969652.037125
+L2.E2.BIAYA_PROD,p=lampu dan perlengkapan,2027-01,589716912.413596
+L2.E2.SALDO_WIP,p=kabel instalasi,2027-01,297403232.326769
+L2.E2.SALDO_WIP,p=kabel daya,2027-01,450565127.762970
+L2.E2.SALDO_WIP,p=panel listrik,2027-01,445630476.792157
+L2.E2.SALDO_WIP,p=lampu dan perlengkapan,2027-01,38046252.413780
+L2.E2.HPP_UNIT,p=kabel instalasi,2027-01,4396.711664
+L2.E2.HPP_UNIT,p=kabel daya,2027-01,106825.244064
+L2.E2.HPP_UNIT,p=panel listrik,2027-01,39970640.806468
+L2.E2.HPP_UNIT,p=lampu dan perlengkapan,2027-01,73322.958426
+L2.E2.HPP,p=kabel instalasi,2027-01,3341500864.861138
+L2.E2.HPP,p=kabel daya,2027-01,3311582565.974232
+L2.E2.HPP,p=panel listrik,2027-01,959295379.355223
+L2.E2.HPP,p=lampu dan perlengkapan,2027-01,733229584.255198
+L2.E2.SALDO_JADI,p=kabel instalasi,2027-01,446762636.855373
+L2.E2.SALDO_JADI,p=kabel daya,2027-01,551356098.393212
+L2.E2.SALDO_JADI,p=panel listrik,2027-01,116043795.889745
+L2.E2.SALDO_JADI,p=lampu dan perlengkapan,2027-01,378441075.744618
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=drawing dan annealing,2027-02,570340.908021
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=stranding dan ekstrusi,2027-02,564637.498941
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=uji dan rilis kabel,2027-02,556167.936456
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=fabrikasi box panel,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=perakitan dan FAT panel,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=perakitan lampu,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=drawing dan annealing,2027-02,23223.224972
+L2.E2.INPUT_STASIUN,p=kabel daya|s=stranding dan ekstrusi,2027-02,23037.439173
+L2.E2.INPUT_STASIUN,p=kabel daya|s=uji dan rilis kabel,2027-02,22760.989903
+L2.E2.INPUT_STASIUN,p=kabel daya|s=fabrikasi box panel,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=perakitan dan FAT panel,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=perakitan lampu,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=drawing dan annealing,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=stranding dan ekstrusi,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=uji dan rilis kabel,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=fabrikasi box panel,2027-02,21.082166
+L2.E2.INPUT_STASIUN,p=panel listrik|s=perakitan dan FAT panel,2027-02,20.871344
+L2.E2.INPUT_STASIUN,p=panel listrik|s=perakitan lampu,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=drawing dan annealing,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=stranding dan ekstrusi,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=uji dan rilis kabel,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=fabrikasi box panel,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan dan FAT panel,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan lampu,2027-02,11583.896699
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=drawing dan annealing,2027-02,564637.498941
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=stranding dan ekstrusi,2027-02,556167.936456
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=uji dan rilis kabel,2027-02,553387.096774
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=fabrikasi box panel,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=perakitan dan FAT panel,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=perakitan lampu,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=drawing dan annealing,2027-02,23037.439173
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=stranding dan ekstrusi,2027-02,22760.989903
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=uji dan rilis kabel,2027-02,22624.423963
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=fabrikasi box panel,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=perakitan dan FAT panel,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=perakitan lampu,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=drawing dan annealing,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=stranding dan ekstrusi,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=uji dan rilis kabel,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=fabrikasi box panel,2027-02,20.871344
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=perakitan dan FAT panel,2027-02,20.453917
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=perakitan lampu,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=drawing dan annealing,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=stranding dan ekstrusi,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=uji dan rilis kabel,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=fabrikasi box panel,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan dan FAT panel,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan lampu,2027-02,11410.138249
+L2.E2.INPUT_UNIT,p=kabel instalasi,2027-02,570340.908021
+L2.E2.INPUT_UNIT,p=kabel daya,2027-02,23223.224972
+L2.E2.INPUT_UNIT,p=panel listrik,2027-02,21.082166
+L2.E2.INPUT_UNIT,p=lampu dan perlengkapan,2027-02,11583.896699
+L2.E2.VOL_PROD,p=kabel instalasi,2027-02,553387.096774
+L2.E2.VOL_PROD,p=kabel daya,2027-02,22624.423963
+L2.E2.VOL_PROD,p=panel listrik,2027-02,20.453917
+L2.E2.VOL_PROD,p=lampu dan perlengkapan,2027-02,11410.138249
+L2.E2.STOK_JADI_UNIT,p=kabel instalasi,2027-02,205000.000000
+L2.E2.STOK_JADI_UNIT,p=kabel daya,2027-02,11785.714286
+L2.E2.STOK_JADI_UNIT,p=panel listrik,2027-02,5.357143
+L2.E2.STOK_JADI_UNIT,p=lampu dan perlengkapan,2027-02,8571.428571
+L2.E2.JAM_TERSEDIA,s=drawing dan annealing,2027-02,902.700000
+L2.E2.JAM_TERSEDIA,s=stranding dan ekstrusi,2027-02,1273.080000
+L2.E2.JAM_TERSEDIA,s=uji dan rilis kabel,2027-02,611.800000
+L2.E2.JAM_TERSEDIA,s=fabrikasi box panel,2027-02,162.960000
+L2.E2.JAM_TERSEDIA,s=perakitan dan FAT panel,2027-02,174.800000
+L2.E2.JAM_TERSEDIA,s=perakitan lampu,2027-02,343.280000
+L2.E2.JAM_MESIN,s=drawing dan annealing,2027-02,249.878318
+L2.E2.JAM_MESIN,s=stranding dan ekstrusi,2027-02,1019.041705
+L2.E2.JAM_MESIN,s=uji dan rilis kabel,2027-02,126.423467
+L2.E2.JAM_MESIN,s=fabrikasi box panel,2027-02,105.410828
+L2.E2.JAM_MESIN,s=perakitan dan FAT panel,2027-02,41.742688
+L2.E2.JAM_MESIN,s=perakitan lampu,2027-02,144.798709
+L2.E2.JAM_ORANG,s=drawing dan annealing,2027-02,1032.757464
+L2.E2.JAM_ORANG,s=stranding dan ekstrusi,2027-02,3057.125117
+L2.E2.JAM_ORANG,s=uji dan rilis kabel,2027-02,672.544248
+L2.E2.JAM_ORANG,s=fabrikasi box panel,2027-02,421.643312
+L2.E2.JAM_ORANG,s=perakitan dan FAT panel,2027-02,1335.766011
+L2.E2.JAM_ORANG,s=perakitan lampu,2027-02,1737.584505
+L2.E2.JAM_MESIN_P,p=kabel instalasi,2027-02,635.109059
+L2.E2.JAM_MESIN_P,p=kabel daya,2027-02,760.234431
+L2.E2.JAM_MESIN_P,p=panel listrik,2027-02,147.153516
+L2.E2.JAM_MESIN_P,p=lampu dan perlengkapan,2027-02,144.798709
+L2.E2.JAM_ORANG_P,p=kabel instalasi,2027-02,2540.937186
+L2.E2.JAM_ORANG_P,p=kabel daya,2027-02,2221.489643
+L2.E2.JAM_ORANG_P,p=panel listrik,2027-02,1757.409323
+L2.E2.JAM_ORANG_P,p=lampu dan perlengkapan,2027-02,1737.584505
+L2.E2.UTIL_PENENTU,,2027-02,0.800454
+L2.E2.FAKTOR_SERAP,,2027-02,0.941710
+L2.E2.SHIFT_AKTIF,s=drawing dan annealing,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=stranding dan ekstrusi,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan rilis kabel,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=fabrikasi box panel,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan dan FAT panel,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan lampu,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=drawing dan annealing,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=stranding dan ekstrusi,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan rilis kabel,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=fabrikasi box panel,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan dan FAT panel,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan lampu,2027-02,0.000000
+L2.E2.HC_STASIUN,s=drawing dan annealing,2027-02,12.000000
+L2.E2.HC_STASIUN,s=stranding dan ekstrusi,2027-02,27.000000
+L2.E2.HC_STASIUN,s=uji dan rilis kabel,2027-02,8.000000
+L2.E2.HC_STASIUN,s=fabrikasi box panel,2027-02,6.000000
+L2.E2.HC_STASIUN,s=perakitan dan FAT panel,2027-02,14.000000
+L2.E2.HC_STASIUN,s=perakitan lampu,2027-02,12.000000
+L2.E2.SHIFT_PRODUK,p=kabel instalasi,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=kabel daya,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=panel listrik,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=lampu dan perlengkapan,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=distributor listrik,2027-02,1581300000.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=kontraktor dan proyek,2027-02,451800000.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=pabrik pengguna,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=daring,2027-02,225900000.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=distributor listrik,2027-02,571660800.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=kontraktor dan proyek,2027-02,952768000.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=pabrik pengguna,2027-02,381107200.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=daring,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=distributor listrik,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=kontraktor dan proyek,2027-02,572000000.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=pabrik pengguna,2027-02,364000000.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=daring,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=distributor listrik,2027-02,504000000.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-02,168000000.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=pabrik pengguna,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=daring,2027-02,168000000.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=distributor listrik,2027-02,1510457760.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=kontraktor dan proyek,2027-02,438246000.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=pabrik pengguna,2027-02,0.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=daring,2027-02,203671440.000000
+L2.E2.PDPT_NETO,p=kabel daya|c=distributor listrik,2027-02,547147984.896000
+L2.E2.PDPT_NETO,p=kabel daya|c=kontraktor dan proyek,2027-02,922336590.080000
+L2.E2.PDPT_NETO,p=kabel daya|c=pabrik pengguna,2027-02,373485056.000000
+L2.E2.PDPT_NETO,p=kabel daya|c=daring,2027-02,0.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=distributor listrik,2027-02,0.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=kontraktor dan proyek,2027-02,554840000.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=pabrik pengguna,2027-02,356720000.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=daring,2027-02,0.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=distributor listrik,2027-02,474163200.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-02,161330400.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=pabrik pengguna,2027-02,0.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=daring,2027-02,148377600.000000
+L2.E2.PDPT_GRADE2,p=kabel instalasi,2027-02,39671918.317042
+L2.E2.PDPT_GRADE2,p=kabel daya,2027-02,35568779.950397
+L2.E2.PDPT_GRADE2,p=panel listrik,2027-02,0.000000
+L2.E2.PDPT_GRADE2,p=lampu dan perlengkapan,2027-02,312765.210882
+L2.E2.HARGA_BAHAN,m=rod tembaga,2027-02,149398.797595
+L2.E2.HARGA_BAHAN,m=compound insulasi dan selubung,2027-02,22357.071214
+L2.E2.HARGA_BAHAN,m=komponen panel,2027-02,214350.000000
+L2.E2.HARGA_BAHAN,m=pelat baja,2027-02,14371.859296
+L2.E2.HARGA_BAHAN,m=cat,2027-02,66666.666667
+L2.E2.HARGA_BAHAN,m=komponen lampu,2027-02,11969.849246
+L2.E2.HARGA_BAHAN,m=kemasan dan drum,2027-02,355000.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=rod tembaga,2027-02,11549.403387
+L2.E2.PAKAI_STD,p=kabel instalasi|m=compound insulasi dan selubung,2027-02,9239.522710
+L2.E2.PAKAI_STD,p=kabel instalasi|m=komponen panel,2027-02,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=pelat baja,2027-02,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=cat,2027-02,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=komponen lampu,2027-02,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=kemasan dan drum,2027-02,276.693548
+L2.E2.PAKAI_STD,p=kabel daya|m=rod tembaga,2027-02,11976.217118
+L2.E2.PAKAI_STD,p=kabel daya|m=compound insulasi dan selubung,2027-02,9405.406114
+L2.E2.PAKAI_STD,p=kabel daya|m=komponen panel,2027-02,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=pelat baja,2027-02,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=cat,2027-02,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=komponen lampu,2027-02,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=kemasan dan drum,2027-02,45.248848
+L2.E2.PAKAI_STD,p=panel listrik|m=rod tembaga,2027-02,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=compound insulasi dan selubung,2027-02,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=komponen panel,2027-02,2577.193548
+L2.E2.PAKAI_STD,p=panel listrik|m=pelat baja,2027-02,758.957961
+L2.E2.PAKAI_STD,p=panel listrik|m=cat,2027-02,125.228064
+L2.E2.PAKAI_STD,p=panel listrik|m=komponen lampu,2027-02,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=kemasan dan drum,2027-02,20.453917
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=rod tembaga,2027-02,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=compound insulasi dan selubung,2027-02,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=komponen panel,2027-02,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=pelat baja,2027-02,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=cat,2027-02,228.202765
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=komponen lampu,2027-02,37068.469438
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=kemasan dan drum,2027-02,228.202765
+L2.E2.PAKAI,p=kabel instalasi|m=rod tembaga,2027-02,11607.150404
+L2.E2.PAKAI,p=kabel instalasi|m=compound insulasi dan selubung,2027-02,9424.313164
+L2.E2.PAKAI,p=kabel instalasi|m=komponen panel,2027-02,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=pelat baja,2027-02,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=cat,2027-02,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=komponen lampu,2027-02,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=kemasan dan drum,2027-02,276.693548
+L2.E2.PAKAI,p=kabel daya|m=rod tembaga,2027-02,12036.098204
+L2.E2.PAKAI,p=kabel daya|m=compound insulasi dan selubung,2027-02,9593.514236
+L2.E2.PAKAI,p=kabel daya|m=komponen panel,2027-02,0.000000
+L2.E2.PAKAI,p=kabel daya|m=pelat baja,2027-02,0.000000
+L2.E2.PAKAI,p=kabel daya|m=cat,2027-02,0.000000
+L2.E2.PAKAI,p=kabel daya|m=komponen lampu,2027-02,0.000000
+L2.E2.PAKAI,p=kabel daya|m=kemasan dan drum,2027-02,45.248848
+L2.E2.PAKAI,p=panel listrik|m=rod tembaga,2027-02,0.000000
+L2.E2.PAKAI,p=panel listrik|m=compound insulasi dan selubung,2027-02,0.000000
+L2.E2.PAKAI,p=panel listrik|m=komponen panel,2027-02,2602.965484
+L2.E2.PAKAI,p=panel listrik|m=pelat baja,2027-02,781.726700
+L2.E2.PAKAI,p=panel listrik|m=cat,2027-02,131.489467
+L2.E2.PAKAI,p=panel listrik|m=komponen lampu,2027-02,0.000000
+L2.E2.PAKAI,p=panel listrik|m=kemasan dan drum,2027-02,20.453917
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=rod tembaga,2027-02,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=compound insulasi dan selubung,2027-02,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=komponen panel,2027-02,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=pelat baja,2027-02,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=cat,2027-02,239.612903
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=komponen lampu,2027-02,37439.154132
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=kemasan dan drum,2027-02,228.202765
+L2.E2.PAKAI_M,m=rod tembaga,2027-02,23643.248608
+L2.E2.PAKAI_M,m=compound insulasi dan selubung,2027-02,19017.827400
+L2.E2.PAKAI_M,m=komponen panel,2027-02,2602.965484
+L2.E2.PAKAI_M,m=pelat baja,2027-02,781.726700
+L2.E2.PAKAI_M,m=cat,2027-02,371.102370
+L2.E2.PAKAI_M,m=komponen lampu,2027-02,37439.154132
+L2.E2.PAKAI_M,m=kemasan dan drum,2027-02,570.599078
+L2.E2.BELI_RP,m=rod tembaga,2027-02,4192672913.061783
+L2.E2.BELI_RP,m=compound insulasi dan selubung,2027-02,584221818.749060
+L2.E2.BELI_RP,m=komponen panel,2027-02,879644870.986287
+L2.E2.BELI_RP,m=pelat baja,2027-02,0.000000
+L2.E2.BELI_RP,m=cat,2027-02,31091284.133692
+L2.E2.BELI_RP,m=komponen lampu,2027-02,484523317.906284
+L2.E2.BELI_RP,m=kemasan dan drum,2027-02,253609500.095564
+L2.E2.HARGA_RATA,m=rod tembaga,2027-02,148838.982063
+L2.E2.HARGA_RATA,m=compound insulasi dan selubung,2027-02,22348.509280
+L2.E2.HARGA_RATA,m=komponen panel,2027-02,215116.494813
+L2.E2.HARGA_RATA,m=pelat baja,2027-02,14200.000000
+L2.E2.HARGA_RATA,m=cat,2027-02,66565.530267
+L2.E2.HARGA_RATA,m=komponen lampu,2027-02,11949.437535
+L2.E2.HARGA_RATA,m=kemasan dan drum,2027-02,355000.000000
+L2.E2.SALDO_BAHAN,m=rod tembaga,2027-02,1793098644.043437
+L2.E2.SALDO_BAHAN,m=compound insulasi dan selubung,2027-02,433184502.255741
+L2.E2.SALDO_BAHAN,m=komponen panel,2027-02,864727788.933066
+L2.E2.SALDO_BAHAN,m=pelat baja,2027-02,17649700.503578
+L2.E2.SALDO_BAHAN,m=cat,2027-02,30247258.320949
+L2.E2.SALDO_BAHAN,m=komponen lampu,2027-02,469265568.655857
+L2.E2.SALDO_BAHAN,m=kemasan dan drum,2027-02,181732422.646478
+L2.E2.UPAH_VARIABEL,,2027-02,23219510.674316
+L2.E2.UPAH_VAR_PRODUK,p=kabel instalasi,2027-02,0.000000
+L2.E2.UPAH_VAR_PRODUK,p=kabel daya,2027-02,0.000000
+L2.E2.UPAH_VAR_PRODUK,p=panel listrik,2027-02,11675303.301044
+L2.E2.UPAH_VAR_PRODUK,p=lampu dan perlengkapan,2027-02,11544207.373272
+L2.E2.UPAH_PRODUK,p=kabel instalasi,2027-02,186100064.592232
+L2.E2.UPAH_PRODUK,p=kabel daya,2027-02,162703497.089823
+L2.E2.UPAH_PRODUK,p=panel listrik,2027-02,140389224.425055
+L2.E2.UPAH_PRODUK,p=lampu dan perlengkapan,2027-02,138806144.567205
+L2.E2.ENERGI,p=kabel instalasi,2027-02,45607000.802793
+L2.E2.ENERGI,p=kabel daya,2027-02,48258658.065687
+L2.E2.ENERGI,p=panel listrik,2027-02,5283414.677268
+L2.E2.ENERGI,p=lampu dan perlengkapan,2027-02,8322058.782949
+L2.E2.POOL_LISTRIK_GERAK,,2027-02,15276912.072639
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-02,151782507.800000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-02,197017120.500000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-02,179739492.367624
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-02,70420630.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-02,12072108.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-02,45270405.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-02,12072108.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-02,15090135.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-02,25150225.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-02,14084126.000000
+L2.E2.IDLE,,2027-02,38806853.705143
+L2.E2.OVH_GERAK,p=kabel instalasi,2027-02,9072741.099130
+L2.E2.OVH_GERAK,p=kabel daya,2027-02,10860198.052853
+L2.E2.OVH_GERAK,p=panel listrik,2027-02,2102136.209900
+L2.E2.OVH_GERAK,p=lampu dan perlengkapan,2027-02,2068497.019392
+L2.E2.OVH_PRODUK,p=kabel instalasi,2027-02,255269758.678999
+L2.E2.OVH_PRODUK,p=kabel daya,2027-02,246171102.128076
+L2.E2.OVH_PRODUK,p=panel listrik,2027-02,103867207.330445
+L2.E2.OVH_PRODUK,p=lampu dan perlengkapan,2027-02,102687508.206236
+L2.E2.BIAYA_PROD,p=kabel instalasi,2027-02,2523418834.789680
+L2.E2.BIAYA_PROD,p=kabel daya,2027-02,2479037944.898138
+L2.E2.BIAYA_PROD,p=panel listrik,2027-02,836594983.212926
+L2.E2.BIAYA_PROD,p=lampu dan perlengkapan,2027-02,794154486.745438
+L2.E2.SALDO_WIP,p=kabel instalasi,2027-02,270366303.727466
+L2.E2.SALDO_WIP,p=kabel daya,2027-02,442685347.303239
+L2.E2.SALDO_WIP,p=panel listrik,2027-02,448175883.864068
+L2.E2.SALDO_WIP,p=lampu dan perlengkapan,2027-02,56725320.481817
+L2.E2.HPP_UNIT,p=kabel instalasi,2027-02,4575.905955
+L2.E2.HPP_UNIT,p=kabel daya,2027-02,109346.615765
+L2.E2.HPP_UNIT,p=panel listrik,2027-02,40676780.453916
+L2.E2.HPP_UNIT,p=lampu dan perlengkapan,2027-02,69632.891905
+L2.E2.HPP,p=kabel instalasi,2027-02,2059157679.557191
+L2.E2.HPP,p=kabel daya,2027-02,1749545852.237126
+L2.E2.HPP,p=panel listrik,2027-02,732182048.170494
+L2.E2.HPP,p=lampu dan perlengkapan,2027-02,557063135.238217
+L2.E2.SALDO_JADI,p=kabel instalasi,2027-02,938060720.687165
+L2.E2.SALDO_JADI,p=kabel daya,2027-02,1288727971.513955
+L2.E2.SALDO_JADI,p=panel listrik,2027-02,217911323.860266
+L2.E2.SALDO_JADI,p=lampu dan perlengkapan,2027-02,596853359.183803
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=drawing dan annealing,2027-03,824675.384637
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=stranding dan ekstrusi,2027-03,816428.630791
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=uji dan rilis kabel,2027-03,804182.201329
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=fabrikasi box panel,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=perakitan dan FAT panel,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kabel instalasi|s=perakitan lampu,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=drawing dan annealing,2027-03,32702.671524
+L2.E2.INPUT_STASIUN,p=kabel daya|s=stranding dan ekstrusi,2027-03,32441.050152
+L2.E2.INPUT_STASIUN,p=kabel daya|s=uji dan rilis kabel,2027-03,32051.757550
+L2.E2.INPUT_STASIUN,p=kabel daya|s=fabrikasi box panel,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=perakitan dan FAT panel,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kabel daya|s=perakitan lampu,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=drawing dan annealing,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=stranding dan ekstrusi,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=uji dan rilis kabel,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=panel listrik|s=fabrikasi box panel,2027-03,30.387102
+L2.E2.INPUT_STASIUN,p=panel listrik|s=perakitan dan FAT panel,2027-03,30.083231
+L2.E2.INPUT_STASIUN,p=panel listrik|s=perakitan lampu,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=drawing dan annealing,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=stranding dan ekstrusi,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=uji dan rilis kabel,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=fabrikasi box panel,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan dan FAT panel,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan lampu,2027-03,11340.616155
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=drawing dan annealing,2027-03,816428.630791
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=stranding dan ekstrusi,2027-03,804182.201329
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=uji dan rilis kabel,2027-03,800161.290323
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=fabrikasi box panel,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=perakitan dan FAT panel,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel instalasi|s=perakitan lampu,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=drawing dan annealing,2027-03,32441.050152
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=stranding dan ekstrusi,2027-03,32051.757550
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=uji dan rilis kabel,2027-03,31859.447005
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=fabrikasi box panel,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=perakitan dan FAT panel,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kabel daya|s=perakitan lampu,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=drawing dan annealing,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=stranding dan ekstrusi,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=uji dan rilis kabel,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=fabrikasi box panel,2027-03,30.083231
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=perakitan dan FAT panel,2027-03,29.481567
+L2.E2.OUTPUT_STASIUN,p=panel listrik|s=perakitan lampu,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=drawing dan annealing,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=stranding dan ekstrusi,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=uji dan rilis kabel,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=fabrikasi box panel,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan dan FAT panel,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=lampu dan perlengkapan|s=perakitan lampu,2027-03,11170.506912
+L2.E2.INPUT_UNIT,p=kabel instalasi,2027-03,824675.384637
+L2.E2.INPUT_UNIT,p=kabel daya,2027-03,32702.671524
+L2.E2.INPUT_UNIT,p=panel listrik,2027-03,30.387102
+L2.E2.INPUT_UNIT,p=lampu dan perlengkapan,2027-03,11340.616155
+L2.E2.VOL_PROD,p=kabel instalasi,2027-03,800161.290323
+L2.E2.VOL_PROD,p=kabel daya,2027-03,31859.447005
+L2.E2.VOL_PROD,p=panel listrik,2027-03,29.481567
+L2.E2.VOL_PROD,p=lampu dan perlengkapan,2027-03,11170.506912
+L2.E2.STOK_JADI_UNIT,p=kabel instalasi,2027-03,185161.290323
+L2.E2.STOK_JADI_UNIT,p=kabel daya,2027-03,10645.161290
+L2.E2.STOK_JADI_UNIT,p=panel listrik,2027-03,4.838710
+L2.E2.STOK_JADI_UNIT,p=lampu dan perlengkapan,2027-03,7741.935484
+L2.E2.JAM_TERSEDIA,s=drawing dan annealing,2027-03,902.700000
+L2.E2.JAM_TERSEDIA,s=stranding dan ekstrusi,2027-03,1273.080000
+L2.E2.JAM_TERSEDIA,s=uji dan rilis kabel,2027-03,611.800000
+L2.E2.JAM_TERSEDIA,s=fabrikasi box panel,2027-03,162.960000
+L2.E2.JAM_TERSEDIA,s=perakitan dan FAT panel,2027-03,174.800000
+L2.E2.JAM_TERSEDIA,s=perakitan lampu,2027-03,343.280000
+L2.E2.JAM_MESIN,s=drawing dan annealing,2027-03,355.463708
+L2.E2.JAM_MESIN,s=stranding dan ekstrusi,2027-03,1452.763148
+L2.E2.JAM_MESIN,s=uji dan rilis kabel,2027-03,180.652169
+L2.E2.JAM_MESIN,s=fabrikasi box panel,2027-03,151.935512
+L2.E2.JAM_MESIN,s=perakitan dan FAT panel,2027-03,60.166463
+L2.E2.JAM_MESIN,s=perakitan lampu,2027-03,141.757702
+L2.E2.JAM_ORANG,s=drawing dan annealing,2027-03,1480.150534
+L2.E2.JAM_ORANG,s=stranding dan ekstrusi,2027-03,4358.289445
+L2.E2.JAM_ORANG,s=uji dan rilis kabel,2027-03,963.863337
+L2.E2.JAM_ORANG,s=fabrikasi box panel,2027-03,607.742049
+L2.E2.JAM_ORANG,s=perakitan dan FAT panel,2027-03,1925.326813
+L2.E2.JAM_ORANG,s=perakitan lampu,2027-03,1701.092423
+L2.E2.JAM_MESIN_P,p=kabel instalasi,2027-03,918.325865
+L2.E2.JAM_MESIN_P,p=kabel daya,2027-03,1070.553160
+L2.E2.JAM_MESIN_P,p=panel listrik,2027-03,212.101975
+L2.E2.JAM_MESIN_P,p=lampu dan perlengkapan,2027-03,141.757702
+L2.E2.JAM_ORANG_P,p=kabel instalasi,2027-03,3674.027800
+L2.E2.JAM_ORANG_P,p=kabel daya,2027-03,3128.275516
+L2.E2.JAM_ORANG_P,p=panel listrik,2027-03,2533.068862
+L2.E2.JAM_ORANG_P,p=lampu dan perlengkapan,2027-03,1701.092423
+L2.E2.UTIL_PENENTU,,2027-03,1.141141
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=drawing dan annealing,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=stranding dan ekstrusi,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=uji dan rilis kabel,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=fabrikasi box panel,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan dan FAT panel,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan lampu,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=drawing dan annealing,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=stranding dan ekstrusi,2027-03,101175000.000000
+L2.E2.BIAYA_SHIFT,s=uji dan rilis kabel,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=fabrikasi box panel,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan dan FAT panel,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan lampu,2027-03,0.000000
+L2.E2.HC_STASIUN,s=drawing dan annealing,2027-03,12.000000
+L2.E2.HC_STASIUN,s=stranding dan ekstrusi,2027-03,36.000000
+L2.E2.HC_STASIUN,s=uji dan rilis kabel,2027-03,8.000000
+L2.E2.HC_STASIUN,s=fabrikasi box panel,2027-03,6.000000
+L2.E2.HC_STASIUN,s=perakitan dan FAT panel,2027-03,14.000000
+L2.E2.HC_STASIUN,s=perakitan lampu,2027-03,12.000000
+L2.E2.SHIFT_PRODUK,p=kabel instalasi,2027-03,47382217.120410
+L2.E2.SHIFT_PRODUK,p=kabel daya,2027-03,53792782.879590
+L2.E2.SHIFT_PRODUK,p=panel listrik,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=lampu dan perlengkapan,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=distributor listrik,2027-03,2933140000.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=kontraktor dan proyek,2027-03,838040000.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=pabrik pengguna,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=kabel instalasi|c=daring,2027-03,419020000.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=distributor listrik,2027-03,1201741200.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=kontraktor dan proyek,2027-03,2002902000.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=pabrik pengguna,2027-03,801160800.000000
+L2.E2.PDPT_KOTOR,p=kabel daya|c=daring,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=distributor listrik,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=kontraktor dan proyek,2027-03,936000000.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=pabrik pengguna,2027-03,624000000.000000
+L2.E2.PDPT_KOTOR,p=panel listrik|c=daring,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=distributor listrik,2027-03,756000000.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-03,252000000.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=pabrik pengguna,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=lampu dan perlengkapan|c=daring,2027-03,252000000.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=distributor listrik,2027-03,2801735328.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=kontraktor dan proyek,2027-03,812898800.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=pabrik pengguna,2027-03,0.000000
+L2.E2.PDPT_NETO,p=kabel instalasi|c=daring,2027-03,377788432.000000
+L2.E2.PDPT_NETO,p=kabel daya|c=distributor listrik,2027-03,1150210537.344000
+L2.E2.PDPT_NETO,p=kabel daya|c=kontraktor dan proyek,2027-03,1938929310.120000
+L2.E2.PDPT_NETO,p=kabel daya|c=pabrik pengguna,2027-03,785137584.000000
+L2.E2.PDPT_NETO,p=kabel daya|c=daring,2027-03,0.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=distributor listrik,2027-03,0.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=kontraktor dan proyek,2027-03,907920000.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=pabrik pengguna,2027-03,611520000.000000
+L2.E2.PDPT_NETO,p=panel listrik|c=daring,2027-03,0.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=distributor listrik,2027-03,711244800.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-03,241995600.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=pabrik pengguna,2027-03,0.000000
+L2.E2.PDPT_NETO,p=lampu dan perlengkapan|c=daring,2027-03,222566400.000000
+L2.E2.PDPT_GRADE2,p=kabel instalasi,2027-03,57362980.696836
+L2.E2.PDPT_GRADE2,p=kabel daya,2027-03,50087536.447106
+L2.E2.PDPT_GRADE2,p=panel listrik,2027-03,0.000000
+L2.E2.PDPT_GRADE2,p=lampu dan perlengkapan,2027-03,306196.636179
+L2.E2.HARGA_BAHAN,m=rod tembaga,2027-03,153406.813627
+L2.E2.HARGA_BAHAN,m=compound insulasi dan selubung,2027-03,22357.071214
+L2.E2.HARGA_BAHAN,m=komponen panel,2027-03,219300.000000
+L2.E2.HARGA_BAHAN,m=pelat baja,2027-03,14371.859296
+L2.E2.HARGA_BAHAN,m=cat,2027-03,66666.666667
+L2.E2.HARGA_BAHAN,m=komponen lampu,2027-03,11969.849246
+L2.E2.HARGA_BAHAN,m=kemasan dan drum,2027-03,355000.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=rod tembaga,2027-03,16699.676539
+L2.E2.PAKAI_STD,p=kabel instalasi|m=compound insulasi dan selubung,2027-03,13359.741231
+L2.E2.PAKAI_STD,p=kabel instalasi|m=komponen panel,2027-03,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=pelat baja,2027-03,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=cat,2027-03,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=komponen lampu,2027-03,0.000000
+L2.E2.PAKAI_STD,p=kabel instalasi|m=kemasan dan drum,2027-03,400.080645
+L2.E2.PAKAI_STD,p=kabel daya|m=rod tembaga,2027-03,16864.767705
+L2.E2.PAKAI_STD,p=kabel daya|m=compound insulasi dan selubung,2027-03,13244.581967
+L2.E2.PAKAI_STD,p=kabel daya|m=komponen panel,2027-03,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=pelat baja,2027-03,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=cat,2027-03,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=komponen lampu,2027-03,0.000000
+L2.E2.PAKAI_STD,p=kabel daya|m=kemasan dan drum,2027-03,63.718894
+L2.E2.PAKAI_STD,p=panel listrik|m=rod tembaga,2027-03,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=compound insulasi dan selubung,2027-03,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=komponen panel,2027-03,3714.677419
+L2.E2.PAKAI_STD,p=panel listrik|m=pelat baja,2027-03,1093.935689
+L2.E2.PAKAI_STD,p=panel listrik|m=cat,2027-03,180.499389
+L2.E2.PAKAI_STD,p=panel listrik|m=komponen lampu,2027-03,0.000000
+L2.E2.PAKAI_STD,p=panel listrik|m=kemasan dan drum,2027-03,29.481567
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=rod tembaga,2027-03,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=compound insulasi dan selubung,2027-03,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=komponen panel,2027-03,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=pelat baja,2027-03,0.000000
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=cat,2027-03,223.410138
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=komponen lampu,2027-03,36289.971695
+L2.E2.PAKAI_STD,p=lampu dan perlengkapan|m=kemasan dan drum,2027-03,223.410138
+L2.E2.PAKAI,p=kabel instalasi|m=rod tembaga,2027-03,16783.174922
+L2.E2.PAKAI,p=kabel instalasi|m=compound insulasi dan selubung,2027-03,13626.936056
+L2.E2.PAKAI,p=kabel instalasi|m=komponen panel,2027-03,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=pelat baja,2027-03,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=cat,2027-03,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=komponen lampu,2027-03,0.000000
+L2.E2.PAKAI,p=kabel instalasi|m=kemasan dan drum,2027-03,400.080645
+L2.E2.PAKAI,p=kabel daya|m=rod tembaga,2027-03,16949.091543
+L2.E2.PAKAI,p=kabel daya|m=compound insulasi dan selubung,2027-03,13509.473607
+L2.E2.PAKAI,p=kabel daya|m=komponen panel,2027-03,0.000000
+L2.E2.PAKAI,p=kabel daya|m=pelat baja,2027-03,0.000000
+L2.E2.PAKAI,p=kabel daya|m=cat,2027-03,0.000000
+L2.E2.PAKAI,p=kabel daya|m=komponen lampu,2027-03,0.000000
+L2.E2.PAKAI,p=kabel daya|m=kemasan dan drum,2027-03,63.718894
+L2.E2.PAKAI,p=panel listrik|m=rod tembaga,2027-03,0.000000
+L2.E2.PAKAI,p=panel listrik|m=compound insulasi dan selubung,2027-03,0.000000
+L2.E2.PAKAI,p=panel listrik|m=komponen panel,2027-03,3751.824194
+L2.E2.PAKAI,p=panel listrik|m=pelat baja,2027-03,1126.753760
+L2.E2.PAKAI,p=panel listrik|m=cat,2027-03,189.524358
+L2.E2.PAKAI,p=panel listrik|m=komponen lampu,2027-03,0.000000
+L2.E2.PAKAI,p=panel listrik|m=kemasan dan drum,2027-03,29.481567
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=rod tembaga,2027-03,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=compound insulasi dan selubung,2027-03,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=komponen panel,2027-03,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=pelat baja,2027-03,0.000000
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=cat,2027-03,234.580645
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=komponen lampu,2027-03,36652.871412
+L2.E2.PAKAI,p=lampu dan perlengkapan|m=kemasan dan drum,2027-03,223.410138
+L2.E2.PAKAI_M,m=rod tembaga,2027-03,33732.266465
+L2.E2.PAKAI_M,m=compound insulasi dan selubung,2027-03,27136.409662
+L2.E2.PAKAI_M,m=komponen panel,2027-03,3751.824194
+L2.E2.PAKAI_M,m=pelat baja,2027-03,1126.753760
+L2.E2.PAKAI_M,m=cat,2027-03,424.105003
+L2.E2.PAKAI_M,m=komponen lampu,2027-03,36652.871412
+L2.E2.PAKAI_M,m=kemasan dan drum,2027-03,716.691244
+L2.E2.BELI_RP,m=rod tembaga,2027-03,4995908379.518213
+L2.E2.BELI_RP,m=compound insulasi dan selubung,2027-03,564753502.060062
+L2.E2.BELI_RP,m=komponen panel,2027-03,737464269.022967
+L2.E2.BELI_RP,m=pelat baja,2027-03,8777685.126713
+L2.E2.BELI_RP,m=cat,2027-03,25342065.480868
+L2.E2.BELI_RP,m=komponen lampu,2027-03,393238975.346765
+L2.E2.BELI_RP,m=kemasan dan drum,2027-03,236838383.061862
+L2.E2.HARGA_RATA,m=rod tembaga,2027-03,152173.339947
+L2.E2.HARGA_RATA,m=compound insulasi dan selubung,2027-03,22353.353847
+L2.E2.HARGA_RATA,m=komponen panel,2027-03,217022.096122
+L2.E2.HARGA_RATA,m=pelat baja,2027-03,14256.624264
+L2.E2.HARGA_RATA,m=cat,2027-03,66611.598252
+L2.E2.HARGA_RATA,m=komponen lampu,2027-03,11958.735141
+L2.E2.HARGA_RATA,m=kemasan dan drum,2027-03,355000.000000
+L2.E2.SALDO_BAHAN,m=rod tembaga,2027-03,1655855371.600402
+L2.E2.SALDO_BAHAN,m=compound insulasi dan selubung,2027-03,391348236.986590
+L2.E2.SALDO_BAHAN,m=komponen panel,2027-03,787963307.191492
+L2.E2.SALDO_BAHAN,m=pelat baja,2027-03,10363680.639330
+L2.E2.SALDO_BAHAN,m=cat,2027-03,27339011.705811
+L2.E2.SALDO_BAHAN,m=komponen lampu,2027-03,424182562.624241
+L2.E2.SALDO_BAHAN,m=kemasan dan drum,2027-03,164145414.003270
+L2.E2.UPAH_VARIABEL,,2027-03,28130137.718766
+L2.E2.UPAH_VAR_PRODUK,p=kabel instalasi,2027-03,0.000000
+L2.E2.UPAH_VAR_PRODUK,p=kabel daya,2027-03,0.000000
+L2.E2.UPAH_VAR_PRODUK,p=panel listrik,2027-03,16828377.350102
+L2.E2.UPAH_VAR_PRODUK,p=lampu dan perlengkapan,2027-03,11301760.368664
+L2.E2.UPAH_PRODUK,p=kabel instalasi,2027-03,248712668.669777
+L2.E2.UPAH_PRODUK,p=kabel daya,2027-03,225216940.950899
+L2.E2.UPAH_PRODUK,p=panel listrik,2027-03,155636226.842599
+L2.E2.UPAH_PRODUK,p=lampu dan perlengkapan,2027-03,104518721.255491
+L2.E2.ENERGI,p=kabel instalasi,2027-03,66142553.184378
+L2.E2.ENERGI,p=kabel daya,2027-03,68161144.970922
+L2.E2.ENERGI,p=panel listrik,2027-03,7638176.711505
+L2.E2.ENERGI,p=lampu dan perlengkapan,2027-03,8171723.950460
+L2.E2.POOL_LISTRIK_GERAK,,2027-03,21274980.009392
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-03,151782507.800000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-03,197017120.500000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-03,191406159.034290
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-03,70631891.890000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-03,12108324.324000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-03,45406216.215000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-03,12108324.324000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-03,15135405.405000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-03,25225675.675000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-03,14126378.378000
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.OVH_GERAK,p=kabel instalasi,2027-03,13157941.765830
+L2.E2.OVH_GERAK,p=kabel daya,2027-03,15339082.427155
+L2.E2.OVH_GERAK,p=panel listrik,2027-03,3039036.082470
+L2.E2.OVH_GERAK,p=lampu dan perlengkapan,2027-03,2031130.406031
+L2.E2.OVH_PRODUK,p=kabel instalasi,2027-03,292452734.629732
+L2.E2.OVH_PRODUK,p=kabel daya,2027-03,276469968.874090
+L2.E2.OVH_PRODUK,p=panel listrik,2027-03,119049850.488691
+L2.E2.OVH_PRODUK,p=lampu dan perlengkapan,2027-03,80542640.234263
+L2.E2.BIAYA_PROD,p=kabel instalasi,2027-03,3607896091.760442
+L2.E2.BIAYA_PROD,p=kabel daya,2027-03,3473650175.215347
+L2.E2.BIAYA_PROD,p=panel listrik,2027-03,1135707186.422278
+L2.E2.BIAYA_PROD,p=lampu dan perlengkapan,2027-03,726491457.590159
+L2.E2.SALDO_WIP,p=kabel instalasi,2027-03,349151234.686494
+L2.E2.SALDO_WIP,p=kabel daya,2027-03,560266157.292798
+L2.E2.SALDO_WIP,p=panel listrik,2027-03,549535735.365618
+L2.E2.SALDO_WIP,p=lampu dan perlengkapan,2027-03,46870416.618720
+L2.E2.HPP_UNIT,p=kabel instalasi,2027-03,4444.233900
+L2.E2.HPP_UNIT,p=kabel daya,2027-03,106421.816289
+L2.E2.HPP_UNIT,p=panel listrik,2027-03,35944461.502047
+L2.E2.HPP_UNIT,p=lampu dan perlengkapan,2027-03,67531.358398
+L2.E2.HPP,p=kabel instalasi,2027-03,3644271798.056472
+L2.E2.HPP,p=kabel daya,2027-03,3511919937.534928
+L2.E2.HPP,p=panel listrik,2027-03,1078333845.061411
+L2.E2.HPP,p=lampu dan perlengkapan,2027-03,810376300.779389
+L2.E2.SALDO_JADI,p=kabel instalasi,2027-03,822900083.432107
+L2.E2.SALDO_JADI,p=kabel daya,2027-03,1132877399.204815
+L2.E2.SALDO_JADI,p=panel listrik,2027-03,173924813.719582
+L2.E2.SALDO_JADI,p=lampu dan perlengkapan,2027-03,522823419.857671

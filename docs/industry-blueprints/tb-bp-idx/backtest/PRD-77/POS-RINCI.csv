@@ -1,0 +1,40 @@
+id,dimensi,satuan,label_id
+L3.PRD77.HENTI_TOTAL_PCT,s,%,Porsi waktu henti total: overhaul terjadwal dan henti paksa
+L2.E3.JAM_TERSEDIA,s,jam,Jam mesin tersedia
+L2.E3.INPUT_UNIT,p,unit,Input produksi pada tahap pertama
+L2.E3.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E3.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E3.BELI_UNIT,m,satuan,Pembelian bahan
+L2.E3.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E3.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E3.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E3.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E3.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E3.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E3.KREDIT_IKUTAN,p,Rp,Kredit produk ikutan ke biaya produk utama
+L2.E3.BIAYA_PROD,p,Rp,Biaya produksi setelah kredit produk ikutan
+L2.E3.HPP_IKUTAN,b,Rp,Beban pokok produk ikutan terjual
+L3.PRD77.TOP_BAHAN_BAKAR,-,Rp,Kekurangan ambil-atau-bayar bahan bakar bulan ini
+L3.PRD77.DEPLESI_KOMPONEN,-,Rp,Penyusutan dan penghapusan komponen utama
+L3.PRD77.PROVISI_BONGKAR_BULAN,-,Rp,Penambahan provisi pembongkaran bulan ini
+L2.E3.SALDO_PROVISI_LAIN,-,Rp,Saldo provisi yang dikelola engine
+L2.E5.KAP_BULAN,t,unit-waktu,Kapasitas per bulan dalam unit-waktu
+L2.E5.TERJUAL,"t,c",unit-waktu,Unit-waktu terjual
+L2.E5.TAGIH,"t,c",unit-waktu,Unit-waktu ditagih
+L3.PRD77.TARIF_ENERGI_EFEKTIF,c,Rp/kWh,Tarif energi efektif
+L2.E5.PDPT_NETO,"t,c",Rp,Pendapatan bersih kapasitas
+L2.E5.ASET_KONTRAK,c,Rp,Pendapatan masih harus ditagih
+L2.E5.OKUPANSI_TOTAL,-,%,Okupansi seluruh tipe
+L2.E5.UPAH_T,t,Rp,Upah langsung per tipe
+L2.E5.OVH_T,t,Rp,Overhead menurut tipe
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.PDPT_KONSTRUKSI,o,Rp,Pendapatan konstruksi nonkas
+L2.E5.UTANG_KONTRAKTOR,o,Rp,Utang kontraktor termasuk PPN
+L2.E5.BUNGA_KAPITAL,o,Rp,Bunga pinjaman dikapitalisasi ke hak konsesi
+L2.E5.AMORT_HAK,o,Rp,Amortisasi hak konsesi menurut lalu lintas atau garis lurus
+L2.E5.SALDO_HAK,o,Rp,Saldo hak konsesi
+L2.E5.BUNGA_EFEKTIF,o,Rp,Pendapatan bunga efektif piutang konsesi
+L3.PRD77.PENERIMAAN_KAPASITAS_DIJAMIN,o,Rp,Penerimaan kapasitas bagian dijamin atas aset keuangan
+L2.E5.SALDO_PIUT_KONS,o,Rp,Saldo piutang konsesi
+L2.IF.HPP,-,Rp,Antarmuka: beban pokok penjualan total

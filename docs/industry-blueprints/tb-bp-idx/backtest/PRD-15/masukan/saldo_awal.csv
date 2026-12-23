@@ -1,0 +1,99 @@
+id,indeks,nilai
+L1.15.KAS,,1900000000
+L1.14.PIUTANG,c=toko bangunan dan distributor,4300000000
+L1.14.CKPN_SALDO,c=toko bangunan dan distributor,64500000
+L1.14.PIUTANG,c=proyek dan pengembang,3400000000
+L1.14.CKPN_SALDO,c=proyek dan pengembang,68000000
+L1.14.PIUTANG,c=transfer ke lini sanitasi,0
+L1.14.CKPN_SALDO,c=transfer ke lini sanitasi,0
+L2.E3.STOK_UNIT,m=tanah liat,950000
+L2.E3.SALDO_BAHAN,m=tanah liat,380000000
+L2.E3.STOK_UNIT,m=feldspar,330000
+L2.E3.SALDO_BAHAN,m=feldspar,313500000
+L2.E3.STOK_UNIT,m=pasir silika dan frit,190000
+L2.E3.SALDO_BAHAN,m=pasir silika dan frit,233700000
+L2.E3.STOK_UNIT,m=glasir,26000
+L2.E3.SALDO_BAHAN,m=glasir,232700000
+L2.E3.STOK_UNIT,m=tinta digital,550
+L2.E3.SALDO_BAHAN,m=tinta digital,99000000
+L2.E3.STOK_UNIT,m=kemasan dan karton ubin,24000
+L2.E3.SALDO_BAHAN,m=kemasan dan karton ubin,82800000
+L2.E3.SALDO_WIP,p=ubin keramik,55000000
+L2.E3.STOK_JADI_UNIT,p=ubin keramik,32400
+L2.E3.SALDO_JADI,p=ubin keramik,1458000000
+L2.E3.SALDO_WIP,p=ubin granit porselen,30000000
+L2.E3.STOK_JADI_UNIT,p=ubin granit porselen,9000
+L2.E3.SALDO_JADI,p=ubin granit porselen,630000000
+L2.E2.STOK_UNIT,m=slip tanah liat dan kaolin,60000
+L2.E2.SALDO_BAHAN,m=slip tanah liat dan kaolin,54900000
+L2.E2.STOK_UNIT,m=feldspar dan silika sanitasi,24000
+L2.E2.SALDO_BAHAN,m=feldspar dan silika sanitasi,40800000
+L2.E2.STOK_UNIT,m=glasir sanitasi,3000
+L2.E2.SALDO_BAHAN,m=glasir sanitasi,45000000
+L2.E2.STOK_UNIT,m=cetakan gips,45
+L2.E2.SALDO_BAHAN,m=cetakan gips,67500000
+L2.E2.STOK_UNIT,m=kemasan sanitasi,1600
+L2.E2.SALDO_BAHAN,m=kemasan sanitasi,36000000
+L2.E2.STOK_UNIT,m=ubin lantai paket proyek,400
+L2.E2.SALDO_BAHAN,m=ubin lantai paket proyek,19840000
+L2.E2.SALDO_WIP,p=kloset,95000000
+L2.E2.STOK_JADI_UNIT,p=kloset,1600
+L2.E2.SALDO_JADI,p=kloset,528000000
+L2.E2.SALDO_WIP,p=wastafel dan perlengkapan,22000000
+L2.E2.STOK_JADI_UNIT,p=wastafel dan perlengkapan,1250
+L2.E2.SALDO_JADI,p=wastafel dan perlengkapan,175000000
+L2.E2.SALDO_WIP,p=paket kloset dan ubin proyek,18000000
+L2.E2.STOK_JADI_UNIT,p=paket kloset dan ubin proyek,150
+L2.E2.SALDO_JADI,p=paket kloset dan ubin proyek,72000000
+L2.E3.STOK_IKUTAN_UNIT,b=ubin grade kedua,2500
+L2.E3.SALDO_IKUTAN,b=ubin grade kedua,75000000
+L2.E3.STOK_IKUTAN_UNIT,b=afal dan pecahan,300
+L2.E3.SALDO_IKUTAN,b=afal dan pecahan,360000
+L1.11.HARGA,a=lini press dan kiln,16000000000
+L1.11.AKUM,a=lini press dan kiln,5300000000
+L1.11.ADP,a=lini press dan kiln,0
+L1.11.HARGA,a=kiln sanitasi baru,0
+L1.11.AKUM,a=kiln sanitasi baru,0
+L1.11.ADP,a=kiln sanitasi baru,0
+L1.11.HARGA,a=truk pengiriman,900000000
+L1.11.AKUM,a=truk pengiriman,360000000
+L1.11.ADP,a=truk pengiriman,0
+L1.11.HARGA,a=peralatan kantor,90000000
+L1.11.AKUM,a=peralatan kantor,45000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,6000000000
+L1.12.PINJAMAN,f=rekening koran,600000000
+L1.12.ROU,l=gudang barang jadi sewaan,0
+L1.12.LIAB_SEWA,l=gudang barang jadi sewaan,0
+L1.12.PREPAID_SALDO,,24000000
+L1.12.AKRUAL,,160000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,1000000000
+L1.14.UTANG_LAIN,,950000000
+L1.9.UTANG_GAJI,k=LANGSUNG,75000000
+L1.9.UTANG_BPJS,k=LANGSUNG,6500000
+L1.9.UTANG_THR,k=LANGSUNG,160000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,13000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,2500000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,45000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,16000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,2600000
+L1.9.UTANG_THR,k=STAF_PABRIK,60000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,13000000
+L1.9.UTANG_BPJS,k=JUAL,2600000
+L1.9.UTANG_THR,k=JUAL,52000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,17000000
+L1.9.UTANG_BPJS,k=UMUM,3200000
+L1.9.UTANG_THR,k=UMUM,70000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,620000000
+L1.13.SALDO_PPN,,250000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,8000000000
+L1.13.SALDO_LABA,,7422200000
+L1.13.AKUM_OCI,,0

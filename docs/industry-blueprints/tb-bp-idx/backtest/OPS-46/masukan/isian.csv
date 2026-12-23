@@ -1,0 +1,459 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,6
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.06
+L3.OPS46.VOL_TAKEOFF,r=gedung dan perumahan|i=persiapan dan tanah,*,8000
+L3.OPS46.VOL_TAKEOFF,r=gedung dan perumahan|i=pondasi dan struktur,*,2500
+L3.OPS46.VOL_TAKEOFF,r=gedung dan perumahan|i=arsitektur dan finishing,*,30000
+L3.OPS46.VOL_TAKEOFF,r=gedung dan perumahan|i=mekanikal dan elektrikal,*,25000
+L3.OPS46.VOL_TAKEOFF,r=gedung dan perumahan|i=pekerjaan luar dan sipil,*,6000
+L3.OPS46.VOL_TAKEOFF,r=sipil jalan dan jembatan|i=persiapan dan tanah,*,40000
+L3.OPS46.VOL_TAKEOFF,r=sipil jalan dan jembatan|i=pondasi dan struktur,*,1500
+L3.OPS46.VOL_TAKEOFF,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,*,2000
+L3.OPS46.VOL_TAKEOFF,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,*,60000
+L3.OPS46.VOL_TAKEOFF,r=MEP dan interior|i=pondasi dan struktur,*,200
+L3.OPS46.VOL_TAKEOFF,r=MEP dan interior|i=arsitektur dan finishing,*,12000
+L3.OPS46.VOL_TAKEOFF,r=MEP dan interior|i=mekanikal dan elektrikal,*,60000
+L3.OPS46.VOL_TAKEOFF,r=design and build|i=persiapan dan tanah,*,5000
+L3.OPS46.VOL_TAKEOFF,r=design and build|i=pondasi dan struktur,*,1200
+L3.OPS46.VOL_TAKEOFF,r=design and build|i=arsitektur dan finishing,*,15000
+L3.OPS46.VOL_TAKEOFF,r=design and build|i=mekanikal dan elektrikal,*,18000
+L3.OPS46.VOL_TAKEOFF,r=design and build|i=pekerjaan luar dan sipil,*,4000
+L3.OPS46.KOEF_AHS,i=persiapan dan tanah|m=semen dan beton siap pakai,*,0.02
+L3.OPS46.KOEF_AHS,i=persiapan dan tanah|m=kayu dan bekisting,*,0.1
+L3.OPS46.KOEF_AHS,i=pondasi dan struktur|m=semen dan beton siap pakai,*,1.05
+L3.OPS46.KOEF_AHS,i=pondasi dan struktur|m=baja tulangan,*,120
+L3.OPS46.KOEF_AHS,i=pondasi dan struktur|m=kayu dan bekisting,*,6
+L3.OPS46.KOEF_AHS,i=arsitektur dan finishing|m=bata dan blok,*,1
+L3.OPS46.KOEF_AHS,i=arsitektur dan finishing|m=keramik dan lapisan akhir,*,1.05
+L3.OPS46.KOEF_AHS,i=arsitektur dan finishing|m=semen dan beton siap pakai,*,0.03
+L3.OPS46.KOEF_AHS,i=arsitektur dan finishing|m=cat dan pelapis,*,0.3
+L3.OPS46.KOEF_AHS,i=mekanikal dan elektrikal|m=kabel dan pipa,*,1.1
+L3.OPS46.KOEF_AHS,i=mekanikal dan elektrikal|m=cat dan pelapis,*,0.02
+L3.OPS46.KOEF_AHS,i=pekerjaan luar dan sipil|m=aspal dan agregat,*,0.12
+L3.OPS46.KOEF_AHS,i=pekerjaan luar dan sipil|m=semen dan beton siap pakai,*,0.05
+L3.OPS46.KOEF_AHS,i=pekerjaan luar dan sipil|m=baja tulangan,*,2
+L3.OPS46.HARGA_AHS_BAHAN,m=semen dan beton siap pakai,*,1100000
+L3.OPS46.HARGA_AHS_BAHAN,m=baja tulangan,*,14000
+L3.OPS46.HARGA_AHS_BAHAN,m=kayu dan bekisting,*,180000
+L3.OPS46.HARGA_AHS_BAHAN,m=bata dan blok,*,95000
+L3.OPS46.HARGA_AHS_BAHAN,m=keramik dan lapisan akhir,*,160000
+L3.OPS46.HARGA_AHS_BAHAN,m=kabel dan pipa,*,45000
+L3.OPS46.HARGA_AHS_BAHAN,m=aspal dan agregat,*,900000
+L3.OPS46.HARGA_AHS_BAHAN,m=cat dan pelapis,*,60000
+L3.OPS46.AHS_UPAH,r=gedung dan perumahan|i=persiapan dan tanah,*,35000
+L3.OPS46.AHS_ALAT,r=gedung dan perumahan|i=persiapan dan tanah,*,60000
+L3.OPS46.AHS_UPAH,r=gedung dan perumahan|i=pondasi dan struktur,*,650000
+L3.OPS46.AHS_ALAT,r=gedung dan perumahan|i=pondasi dan struktur,*,250000
+L3.OPS46.AHS_UPAH,r=gedung dan perumahan|i=arsitektur dan finishing,*,120000
+L3.OPS46.AHS_ALAT,r=gedung dan perumahan|i=arsitektur dan finishing,*,15000
+L3.OPS46.AHS_UPAH,r=gedung dan perumahan|i=mekanikal dan elektrikal,*,40000
+L3.OPS46.AHS_ALAT,r=gedung dan perumahan|i=mekanikal dan elektrikal,*,10000
+L3.OPS46.AHS_UPAH,r=gedung dan perumahan|i=pekerjaan luar dan sipil,*,30000
+L3.OPS46.AHS_ALAT,r=gedung dan perumahan|i=pekerjaan luar dan sipil,*,60000
+L3.OPS46.AHS_UPAH,r=sipil jalan dan jembatan|i=persiapan dan tanah,*,35000
+L3.OPS46.AHS_ALAT,r=sipil jalan dan jembatan|i=persiapan dan tanah,*,70000
+L3.OPS46.AHS_UPAH,r=sipil jalan dan jembatan|i=pondasi dan struktur,*,650000
+L3.OPS46.AHS_ALAT,r=sipil jalan dan jembatan|i=pondasi dan struktur,*,250000
+L3.OPS46.AHS_UPAH,r=sipil jalan dan jembatan|i=arsitektur dan finishing,*,120000
+L3.OPS46.AHS_ALAT,r=sipil jalan dan jembatan|i=arsitektur dan finishing,*,15000
+L3.OPS46.AHS_UPAH,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,*,40000
+L3.OPS46.AHS_ALAT,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,*,10000
+L3.OPS46.AHS_UPAH,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,*,28000
+L3.OPS46.AHS_ALAT,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,*,70000
+L3.OPS46.AHS_UPAH,r=MEP dan interior|i=persiapan dan tanah,*,35000
+L3.OPS46.AHS_ALAT,r=MEP dan interior|i=persiapan dan tanah,*,60000
+L3.OPS46.AHS_UPAH,r=MEP dan interior|i=pondasi dan struktur,*,700000
+L3.OPS46.AHS_ALAT,r=MEP dan interior|i=pondasi dan struktur,*,250000
+L3.OPS46.AHS_UPAH,r=MEP dan interior|i=arsitektur dan finishing,*,120000
+L3.OPS46.AHS_ALAT,r=MEP dan interior|i=arsitektur dan finishing,*,15000
+L3.OPS46.AHS_UPAH,r=MEP dan interior|i=mekanikal dan elektrikal,*,45000
+L3.OPS46.AHS_ALAT,r=MEP dan interior|i=mekanikal dan elektrikal,*,12000
+L3.OPS46.AHS_UPAH,r=MEP dan interior|i=pekerjaan luar dan sipil,*,30000
+L3.OPS46.AHS_ALAT,r=MEP dan interior|i=pekerjaan luar dan sipil,*,60000
+L3.OPS46.AHS_UPAH,r=design and build|i=persiapan dan tanah,*,35000
+L3.OPS46.AHS_ALAT,r=design and build|i=persiapan dan tanah,*,60000
+L3.OPS46.AHS_UPAH,r=design and build|i=pondasi dan struktur,*,650000
+L3.OPS46.AHS_ALAT,r=design and build|i=pondasi dan struktur,*,250000
+L3.OPS46.AHS_UPAH,r=design and build|i=arsitektur dan finishing,*,120000
+L3.OPS46.AHS_ALAT,r=design and build|i=arsitektur dan finishing,*,15000
+L3.OPS46.AHS_UPAH,r=design and build|i=mekanikal dan elektrikal,*,40000
+L3.OPS46.AHS_ALAT,r=design and build|i=mekanikal dan elektrikal,*,10000
+L3.OPS46.AHS_UPAH,r=design and build|i=pekerjaan luar dan sipil,*,30000
+L3.OPS46.AHS_ALAT,r=design and build|i=pekerjaan luar dan sipil,*,60000
+L3.OPS46.RAP_OVH_L3,r=gedung dan perumahan,*,3200000000
+L3.OPS46.MARKUP_PENAWARAN,r=gedung dan perumahan,*,0.12
+L3.OPS46.POTONGAN_NEGOSIASI,r=gedung dan perumahan,*,0.03
+L3.OPS46.RAP_OVH_L3,r=sipil jalan dan jembatan,*,2000000000
+L3.OPS46.MARKUP_PENAWARAN,r=sipil jalan dan jembatan,*,0.1
+L2.E7.NILAI_KONTRAK_LANGSUNG,r=sipil jalan dan jembatan,*,34500000000
+L3.OPS46.RAP_OVH_L3,r=MEP dan interior,*,1300000000
+L3.OPS46.MARKUP_PENAWARAN,r=MEP dan interior,*,0.18
+L3.OPS46.POTONGAN_NEGOSIASI,r=MEP dan interior,*,0.02
+L3.OPS46.RAP_OVH_L3,r=design and build,*,1900000000
+L3.OPS46.MARKUP_PENAWARAN,r=design and build,*,0.15
+L2.E7.NILAI_KONTRAK_LANGSUNG,r=design and build,*,21500000000
+L3.OPS46.VOL_VO_L3,r=gedung dan perumahan|i=pondasi dan struktur,2027-01,40
+L3.OPS46.VOL_VO_L3,r=gedung dan perumahan|i=pondasi dan struktur,2027-02,30
+L3.OPS46.VOL_VO_L3,r=gedung dan perumahan|i=arsitektur dan finishing,2027-02,-500
+L3.OPS46.VOL_VO_L3,r=MEP dan interior|i=mekanikal dan elektrikal,2027-03,3000
+L3.OPS46.HARGA_VO_BARU,r=MEP dan interior|i=mekanikal dan elektrikal,*,150000
+L3.OPS46.VO_SAH_PCT_L3,r=gedung dan perumahan,2027-01,0.5
+L3.OPS46.VO_SAH_PCT_L3,r=gedung dan perumahan,2027-02,1
+L3.OPS46.VO_SAH_PCT_L3,r=MEP dan interior,2027-03,0.8
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=persiapan dan tanah,2027-01,0.02
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=persiapan dan tanah,2027-02,0.02
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=persiapan dan tanah,2027-03,0.015
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=pondasi dan struktur,2027-01,0.07
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=pondasi dan struktur,2027-02,0.08
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=pondasi dan struktur,2027-03,0.06
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=arsitektur dan finishing,2027-01,0.09
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=arsitektur dan finishing,2027-02,0.1
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=arsitektur dan finishing,2027-03,0.08
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-01,0.08
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-02,0.09
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=mekanikal dan elektrikal,2027-03,0.07
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-01,0.05
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-02,0.06
+L3.OPS46.KURVA_S_RENCANA,r=gedung dan perumahan|i=pekerjaan luar dan sipil,2027-03,0.04
+L3.OPS46.KURVA_S_RENCANA,r=sipil jalan dan jembatan|i=persiapan dan tanah,2027-01,0.015
+L3.OPS46.KURVA_S_RENCANA,r=sipil jalan dan jembatan|i=persiapan dan tanah,2027-02,0.01
+L3.OPS46.KURVA_S_RENCANA,r=sipil jalan dan jembatan|i=pondasi dan struktur,2027-01,0.02
+L3.OPS46.KURVA_S_RENCANA,r=sipil jalan dan jembatan|i=pondasi dan struktur,2027-02,0.015
+L3.OPS46.KURVA_S_RENCANA,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,2027-01,0.05
+L3.OPS46.KURVA_S_RENCANA,r=sipil jalan dan jembatan|i=mekanikal dan elektrikal,2027-02,0.03
+L3.OPS46.KURVA_S_RENCANA,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,2027-01,0.02
+L3.OPS46.KURVA_S_RENCANA,r=sipil jalan dan jembatan|i=pekerjaan luar dan sipil,2027-02,0.02
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=pondasi dan struktur,2027-01,0.2
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=pondasi dan struktur,2027-02,0.3
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=pondasi dan struktur,2027-03,0.3
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=arsitektur dan finishing,2027-01,0.03
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=arsitektur dan finishing,2027-02,0.08
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=arsitektur dan finishing,2027-03,0.12
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=mekanikal dan elektrikal,2027-01,0.05
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=mekanikal dan elektrikal,2027-02,0.1
+L3.OPS46.KURVA_S_RENCANA,r=MEP dan interior|i=mekanikal dan elektrikal,2027-03,0.15
+L3.OPS46.KURVA_S_RENCANA,r=design and build|i=persiapan dan tanah,2027-02,0.2
+L3.OPS46.KURVA_S_RENCANA,r=design and build|i=persiapan dan tanah,2027-03,0.3
+L3.OPS46.KURVA_S_RENCANA,r=design and build|i=pondasi dan struktur,2027-02,0.04
+L3.OPS46.KURVA_S_RENCANA,r=design and build|i=pondasi dan struktur,2027-03,0.08
+L3.OPS46.KURVA_S_RENCANA,r=design and build|i=arsitektur dan finishing,2027-03,0.03
+L3.OPS46.KURVA_S_RENCANA,r=design and build|i=mekanikal dan elektrikal,2027-03,0.02
+L3.OPS46.OVERRUN_SISA_L3,r=gedung dan perumahan,*,0.25
+L3.OPS46.OVERRUN_SISA_L3,r=MEP dan interior,*,0.03
+L3.OPS46.SKEMA_TERMIN,r=gedung dan perumahan,2027-01,0.06
+L3.OPS46.SKEMA_TERMIN,r=gedung dan perumahan,2027-02,0.07
+L3.OPS46.SKEMA_TERMIN,r=gedung dan perumahan,2027-03,0.06
+L3.OPS46.UANG_MUKA_PCT,r=gedung dan perumahan,*,0.1
+L3.OPS46.RETENSI_PCT_KONTRAK,r=gedung dan perumahan,*,0.05
+L3.OPS46.BULAN_TANDA_KONTRAK,r=gedung dan perumahan,*,2026-03
+L3.OPS46.BULAN_SERAH_TERIMA_AKHIR,r=gedung dan perumahan,*,2028-09
+L3.OPS46.SKEMA_TERMIN,r=sipil jalan dan jembatan,2027-01,0.04
+L3.OPS46.SKEMA_TERMIN,r=sipil jalan dan jembatan,2027-03,0.06
+L3.OPS46.UANG_MUKA_PCT,r=sipil jalan dan jembatan,*,0.15
+L3.OPS46.RETENSI_PCT_KONTRAK,r=sipil jalan dan jembatan,*,0.05
+L3.OPS46.BULAN_TANDA_KONTRAK,r=sipil jalan dan jembatan,*,2025-06
+L3.OPS46.BULAN_SERAH_TERIMA_AKHIR,r=sipil jalan dan jembatan,*,2027-03
+L3.OPS46.SKEMA_TERMIN,r=MEP dan interior,2027-02,0.08
+L3.OPS46.SKEMA_TERMIN,r=MEP dan interior,2027-03,0.1
+L3.OPS46.UANG_MUKA_PCT,r=MEP dan interior,*,0.2
+L3.OPS46.RETENSI_PCT_KONTRAK,r=MEP dan interior,*,0.05
+L3.OPS46.BULAN_TANDA_KONTRAK,r=MEP dan interior,*,2027-01
+L3.OPS46.SKEMA_TERMIN,r=design and build,2027-03,0.05
+L3.OPS46.UANG_MUKA_PCT,r=design and build,*,0.15
+L3.OPS46.RETENSI_PCT_KONTRAK,r=design and build,*,0.05
+L3.OPS46.BULAN_TANDA_KONTRAK,r=design and build,*,2027-02
+L3.OPS46.GARANSI_PCT_L3,r=gedung dan perumahan,*,0.01
+L3.OPS46.GARANSI_PCT_L3,r=sipil jalan dan jembatan,*,0.015
+L3.OPS46.GARANSI_PCT_L3,r=MEP dan interior,*,0.01
+L3.OPS46.CACAT_PHO,r=sipil jalan dan jembatan,2027-02,12
+L3.OPS46.CACAT_PHO,r=sipil jalan dan jembatan,2027-03,8
+L3.OPS46.BIAYA_PER_CACAT,r=sipil jalan dan jembatan,*,2500000
+L3.OPS46.NILAI_DITAWAR_L3,c=pemilik swasta,2027-01,20000000000
+L3.OPS46.NILAI_DITAWAR_L3,c=pemilik swasta,2027-02,15000000000
+L3.OPS46.NILAI_DITAWAR_L3,c=pemilik swasta,2027-03,25000000000
+L3.OPS46.NILAI_DILEWATI_L3,c=pemilik swasta,2027-01,10000000000
+L3.OPS46.NILAI_DILEWATI_L3,c=pemilik swasta,2027-02,8000000000
+L3.OPS46.NILAI_DILEWATI_L3,c=pemilik swasta,2027-03,6000000000
+L3.OPS46.WIN_RATE_L3,c=pemilik swasta,*,0.25
+L2.E7.TARIF_TELAAH,c=pemilik swasta,*,0.0005
+L2.E7.TARIF_AWAL,c=pemilik swasta,*,0.005
+L3.OPS46.NILAI_DITAWAR_L3,c=pemilik pemerintah,2027-01,30000000000
+L3.OPS46.NILAI_DITAWAR_L3,c=pemilik pemerintah,2027-03,18000000000
+L3.OPS46.NILAI_DILEWATI_L3,c=pemilik pemerintah,2027-01,5000000000
+L3.OPS46.NILAI_DILEWATI_L3,c=pemilik pemerintah,2027-02,12000000000
+L3.OPS46.WIN_RATE_L3,c=pemilik pemerintah,*,0.2
+L2.E7.TARIF_TELAAH,c=pemilik pemerintah,*,0.0004
+L2.E7.TARIF_AWAL,c=pemilik pemerintah,*,0.006
+L3.OPS46.WASTE_PCT,m=semen dan beton siap pakai,*,0.03
+L3.OPS46.HARGA_BELI_MATERIAL,m=semen dan beton siap pakai,2027-01,1150000
+L3.OPS46.HARGA_BELI_MATERIAL,m=semen dan beton siap pakai,2027-02,1150000
+L3.OPS46.HARGA_BELI_MATERIAL,m=semen dan beton siap pakai,2027-03,1180000
+L3.OPS46.HARI_STOK_LAPANGAN,m=semen dan beton siap pakai,*,5
+L3.OPS46.WASTE_PCT,m=baja tulangan,*,0.05
+L3.OPS46.HARGA_BELI_MATERIAL,m=baja tulangan,2027-01,14500
+L3.OPS46.HARGA_BELI_MATERIAL,m=baja tulangan,2027-02,14600
+L3.OPS46.HARGA_BELI_MATERIAL,m=baja tulangan,2027-03,14600
+L3.OPS46.HARI_STOK_LAPANGAN,m=baja tulangan,*,15
+L3.OPS46.HARGA_BELI_MATERIAL,m=kayu dan bekisting,*,175000
+L3.OPS46.HARI_STOK_LAPANGAN,m=kayu dan bekisting,*,10
+L2.E7.USANG_BAHAN_PCT,m=kayu dan bekisting,*,0.05
+L3.OPS46.WASTE_PCT,m=bata dan blok,*,0.04
+L3.OPS46.HARGA_BELI_MATERIAL,m=bata dan blok,*,98000
+L3.OPS46.HARI_STOK_LAPANGAN,m=bata dan blok,*,10
+L3.OPS46.WASTE_PCT,m=keramik dan lapisan akhir,*,0.05
+L3.OPS46.HARGA_BELI_MATERIAL,m=keramik dan lapisan akhir,2027-01,155000
+L3.OPS46.HARGA_BELI_MATERIAL,m=keramik dan lapisan akhir,2027-02,155000
+L3.OPS46.HARGA_BELI_MATERIAL,m=keramik dan lapisan akhir,2027-03,158000
+L3.OPS46.HARI_STOK_LAPANGAN,m=keramik dan lapisan akhir,*,15
+L3.OPS46.WASTE_PCT,m=kabel dan pipa,*,0.02
+L3.OPS46.HARGA_BELI_MATERIAL,m=kabel dan pipa,*,47000
+L3.OPS46.HARI_STOK_LAPANGAN,m=kabel dan pipa,*,20
+L3.OPS46.WASTE_PCT,m=aspal dan agregat,*,0.02
+L3.OPS46.HARGA_BELI_MATERIAL,m=aspal dan agregat,2027-01,950000
+L3.OPS46.HARGA_BELI_MATERIAL,m=aspal dan agregat,2027-02,950000
+L3.OPS46.HARGA_BELI_MATERIAL,m=aspal dan agregat,2027-03,960000
+L3.OPS46.HARI_STOK_LAPANGAN,m=aspal dan agregat,*,7
+L3.OPS46.HARGA_BELI_MATERIAL,m=cat dan pelapis,*,62000
+L3.OPS46.HARI_STOK_LAPANGAN,m=cat dan pelapis,*,30
+L2.E7.USANG_BAHAN_PCT,m=cat dan pelapis,*,0.02
+L3.OPS46.PORSI_SUBKON_L3,r=gedung dan perumahan|i=arsitektur dan finishing,*,0.4
+L3.OPS46.HARGA_OPNAME_SUBKON,r=gedung dan perumahan|i=arsitektur dan finishing,*,115000
+L3.OPS46.PORSI_SUBKON_L3,r=MEP dan interior|i=arsitektur dan finishing,*,0.3
+L3.OPS46.HARGA_OPNAME_SUBKON,r=MEP dan interior|i=arsitektur dan finishing,*,125000
+L3.OPS46.PORSI_SUBKON_L3,r=sipil jalan dan jembatan|i=pondasi dan struktur,*,0.25
+L3.OPS46.HARGA_OPNAME_SUBKON,r=sipil jalan dan jembatan|i=pondasi dan struktur,*,850000
+L3.OPS46.PORSI_SUBKON_L3,r=MEP dan interior|i=mekanikal dan elektrikal,*,0.5
+L3.OPS46.HARGA_OPNAME_SUBKON,r=MEP dan interior|i=mekanikal dan elektrikal,*,55000
+L2.E7.UNIT_SD,s=alat gali dan angkut,*,2
+L2.E7.SHIFT,s=alat gali dan angkut,*,2
+L2.E7.JAM_SHIFT,s=alat gali dan angkut,*,7
+L2.E7.HENTI_PCT,s=alat gali dan angkut,*,0.1
+L3.OPS46.PORSI_ALAT_SEWA,s=alat gali dan angkut,*,0.4
+L3.OPS46.TARIF_SEWA_ALAT,s=alat gali dan angkut,*,450000
+L2.E7.UNIT_SD,s=alat angkat,*,1
+L2.E7.SHIFT,s=alat angkat,*,1
+L2.E7.JAM_SHIFT,s=alat angkat,*,8
+L2.E7.HENTI_PCT,s=alat angkat,*,0.05
+L3.OPS46.PORSI_ALAT_SEWA,s=alat angkat,*,0.3
+L3.OPS46.TARIF_SEWA_ALAT,s=alat angkat,*,600000
+L2.E7.UNIT_SD,s=perancah dan bekisting,*,7
+L2.E7.SHIFT,s=perancah dan bekisting,*,1
+L2.E7.JAM_SHIFT,s=perancah dan bekisting,*,8
+L3.OPS46.PORSI_ALAT_SEWA,s=perancah dan bekisting,*,0.2
+L3.OPS46.TARIF_SEWA_ALAT,s=perancah dan bekisting,*,25000
+L2.E7.UNIT_SD,s=regu tukang,*,24
+L2.E7.SHIFT,s=regu tukang,*,1
+L2.E7.JAM_SHIFT,s=regu tukang,*,8
+L2.E7.JAM_SD_UNIT,i=persiapan dan tanah|s=alat gali dan angkut,*,0.15
+L2.E7.JAM_SD_UNIT,i=persiapan dan tanah|s=regu tukang,*,0.02
+L2.E7.JAM_SD_UNIT,i=pondasi dan struktur|s=alat gali dan angkut,*,0.2
+L2.E7.JAM_SD_UNIT,i=pondasi dan struktur|s=alat angkat,*,0.4
+L2.E7.JAM_SD_UNIT,i=pondasi dan struktur|s=perancah dan bekisting,*,1.5
+L2.E7.JAM_SD_UNIT,i=pondasi dan struktur|s=regu tukang,*,2
+L2.E7.JAM_SD_UNIT,i=arsitektur dan finishing|s=perancah dan bekisting,*,0.3
+L2.E7.JAM_SD_UNIT,i=arsitektur dan finishing|s=regu tukang,*,0.5
+L2.E7.JAM_SD_UNIT,i=mekanikal dan elektrikal|s=alat angkat,*,0.01
+L2.E7.JAM_SD_UNIT,i=mekanikal dan elektrikal|s=regu tukang,*,0.2
+L2.E7.JAM_SD_UNIT,i=pekerjaan luar dan sipil|s=alat gali dan angkut,*,0.25
+L2.E7.JAM_SD_UNIT,i=pekerjaan luar dan sipil|s=regu tukang,*,0.1
+L3.OPS46.MINGGU_TUNDA,r=gedung dan perumahan,2027-02,2
+L3.OPS46.MINGGU_TUNDA,r=gedung dan perumahan,2027-03,1
+L3.OPS46.BIAYA_PER_MINGGU,r=gedung dan perumahan,*,45000000
+L2.E7.MOBIL_DEMOB,r=design and build,2027-02,350000000
+L2.E7.MOBIL_DEMOB,r=sipil jalan dan jembatan,2027-03,150000000
+L3.OPS46.HARI_ORANG_UNIT,i=persiapan dan tanah,*,0.05
+L3.OPS46.HARI_ORANG_UNIT,i=pondasi dan struktur,*,1.2
+L3.OPS46.HARI_ORANG_UNIT,i=arsitektur dan finishing,*,0.25
+L3.OPS46.HARI_ORANG_UNIT,i=mekanikal dan elektrikal,*,0.08
+L3.OPS46.HARI_ORANG_UNIT,i=pekerjaan luar dan sipil,*,0.05
+L2.E7.JAM_HARI_ORANG,,*,8
+L3.OPS46.TARIF_BORONG_ITEM,i=persiapan dan tanah,*,30000
+L3.OPS46.TARIF_BORONG_ITEM,i=arsitektur dan finishing,*,95000
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L2.E7.POOL_KANTOR_LAP_DASAR,,*,60000000
+L2.E7.POOL_UTIL_LAP_DASAR,,*,30000000
+L2.E7.POOL_PEML_ALAT_DASAR,,*,25000000
+L2.E7.POOL_KESELAMATAN_DASAR,,*,35000000
+L2.E7.POOL_ASURANSI_CAR_DASAR,,*,25000000
+L2.E7.POOL_PENGAMANAN_DASAR,,*,40000000
+L2.E7.POOL_UJI_MUTU_DASAR,,*,15000000
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-01,15000
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-02,15000
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-03,16000
+L2.E7.POOL_PEML_ALAT_TARIF,,2027-01,8000
+L2.E7.POOL_PEML_ALAT_TARIF,,2027-02,8000
+L2.E7.POOL_UJI_MUTU_TARIF,,2027-02,0.002
+L2.E7.POOL_UJI_MUTU_TARIF,,2027-03,0.0025
+L2.E7.POOL_VAR_PCT,g=sdm tidak langsung,*,0.3
+L2.E7.POOL_VAR_PCT,g=utilitas lapangan,*,0.5
+L2.E7.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L2.E7.POOL_VAR_PCT,g=uji mutu,*,0.6
+L2.E7.KAP_NORMAL,,*,0.85
+L2.E7.LUAS_LOKASI,r=gedung dan perumahan,*,4000
+L2.E7.LUAS_LOKASI,r=sipil jalan dan jembatan,2027-01,6000
+L2.E7.LUAS_LOKASI,r=sipil jalan dan jembatan,2027-02,6000
+L2.E7.LUAS_LOKASI,r=sipil jalan dan jembatan,2027-03,3000
+L2.E7.LUAS_LOKASI,r=MEP dan interior,*,1500
+L2.E7.LUAS_LOKASI,r=design and build,2027-02,2500
+L2.E7.LUAS_LOKASI,r=design and build,2027-03,2500
+L2.E7.PORSI_BERSAMA,,*,1
+L1.9.HC_DASAR,k=LANGSUNG,*,60
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3800000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.15
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,24
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,800000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,18
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,7000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,10
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0174
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,6
+L1.9.IMBALAN_KERJA,,2027-01,15000000
+L1.9.IMBALAN_KERJA,,2027-02,15000000
+L1.9.IMBALAN_KERJA,,2027-03,15000000
+L1.9.BAYAR_PESANGON,,2027-02,40000000
+L1.9.UKUR_ULANG,,2027-03,20000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,25000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,7000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,5000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,3000000
+L1.10.PERJALANAN_DASAR,d=keuangan,*,8000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,20000000
+L1.10.IZIN_DASAR,d=SDM dan umum,*,4000000
+L1.10.TI_DASAR,d=keuangan,*,9000000
+L1.10.TI_DASAR,d=SDM dan umum,*,3000000
+L1.10.BANK_DASAR,d=keuangan,*,2000000
+L1.18.BIAYA_BERSAMA,,2027-01,40000000
+L1.18.BIAYA_BERSAMA,,2027-02,40000000
+L1.18.BIAYA_BERSAMA,,2027-03,40000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.PROMOSI_DASAR,,*,15000000
+L1.8.LISTING,c=pemilik swasta,2027-01,4000000
+L1.8.LISTING,c=pemilik swasta,2027-02,4000000
+L1.8.LISTING,c=pemilik swasta,2027-03,4000000
+L1.8.KOMISI_PCT,c=pengembang properti,*,0.01
+L1.14.CKPN_PCT,c=pemilik swasta,*,0.01
+L1.14.DSO,c=pemilik swasta,*,30
+L1.14.DSO,c=pemilik pemerintah,*,60
+L1.14.CKPN_PCT,c=pengembang properti,*,0.02
+L1.14.DSO,c=pengembang properti,*,45
+L1.14.CKPN_PCT,c=kontraktor utama pemberi subkon,*,0.01
+L1.14.DSO,c=kontraktor utama pemberi subkon,*,30
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,100000000
+L1.14.UM_PEMASOK,,2027-02,80000000
+L1.14.UM_PEMASOK,,2027-03,120000000
+L1.11.TUJUAN,a=alat berat lama,*,PABRIK
+L1.11.UMUR,a=alat berat lama,*,96
+L1.11.NILAI_SISA,a=alat berat lama,*,1200000000
+L1.11.TGL,a=alat berat lama,*,2023-01
+L1.11.HARGA_AWAL,a=alat berat lama,*,9600000000
+L1.11.AKUM_AWAL,a=alat berat lama,*,4200000000
+L1.11.TUJUAN,a=perancah baja,*,PABRIK
+L1.11.UMUR,a=perancah baja,*,60
+L1.11.TGL,a=perancah baja,*,2024-07
+L1.11.HARGA_AWAL,a=perancah baja,*,1800000000
+L1.11.AKUM_AWAL,a=perancah baja,*,900000000
+L1.11.TUJUAN,a=alat angkat baru,*,PABRIK
+L1.11.UMUR,a=alat angkat baru,*,96
+L1.11.NILAI_SISA,a=alat angkat baru,*,150000000
+L1.11.TUJUAN,a=kendaraan operasional lapangan,*,PABRIK
+L1.11.UMUR,a=kendaraan operasional lapangan,*,60
+L1.11.NILAI_SISA,a=kendaraan operasional lapangan,*,30000000
+L1.11.TGL,a=kendaraan operasional lapangan,*,2022-01
+L1.11.HARGA_AWAL,a=kendaraan operasional lapangan,*,330000000
+L1.11.AKUM_AWAL,a=kendaraan operasional lapangan,*,300000000
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=alat angkat baru,2027-01,900000000
+L1.11.CAPEX,a=alat angkat baru,2027-02,600000000
+L1.11.BULAN_SIAP,a=alat angkat baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional lapangan,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional lapangan,2027-03,45000000
+L1.12.TUJUAN_SEWA,l=gudang dan base camp,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang dan base camp,*,2027-02
+L1.12.MASA_SEWA,l=gudang dan base camp,*,24
+L1.12.DISKONTO,l=gudang dan base camp,*,0.12
+L1.12.BAYAR_SEWA,l=gudang dan base camp,2027-02,30000000
+L1.12.BAYAR_SEWA,l=gudang dan base camp,2027-03,30000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,3
+L1.12.PROVISI_BEBAN,,2027-01,5000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.CAIR,f=kredit investasi,2027-01,1000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,150000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,150000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,150000000
+L1.12.PLAFON,f=rekening koran,*,5000000000
+L1.12.KAS_MIN,,*,2000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_KENA_PPN,c=pemilik swasta,*,1
+L1.13.PORSI_KENA_PPN,c=pemilik pemerintah,*,1
+L1.13.PORSI_KENA_PPN,c=pengembang properti,*,1
+L1.13.PORSI_KENA_PPN,c=kontraktor utama pemberi subkon,*,0.95
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,10000000
+L1.13.PPH25,,2027-01,40000000
+L1.15.PDPT_BUNGA,,2027-01,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,15000000
+L1.13.KOREKSI,,2027-02,10000000
+L1.13.PPH25,,2027-02,40000000
+L1.15.PDPT_BUNGA,,2027-02,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,10000000
+L1.13.PPH25,,2027-03,40000000
+L1.15.PDPT_BUNGA,,2027-03,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,-4000000
+L1.13.BAYAR_PPH29,,2027-03,30000000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,500000000

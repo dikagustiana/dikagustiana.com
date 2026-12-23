@@ -1,0 +1,138 @@
+id,indeks,nilai
+L1.15.KAS,,20000000000
+L1.14.PIUTANG,c=penjualan prabayar lewat distributor,0
+L1.14.CKPN_SALDO,c=penjualan prabayar lewat distributor,0
+L1.14.PIUTANG,c=langganan pascabayar,4700000000
+L1.14.CKPN_SALDO,c=langganan pascabayar,141000000
+L1.14.PIUTANG,c=layanan fixed broadband,6500000000
+L1.14.CKPN_SALDO,c=layanan fixed broadband,130000000
+L1.14.PIUTANG,c=interkoneksi dan roaming,1900000000
+L1.14.CKPN_SALDO,c=interkoneksi dan roaming,19000000
+L1.14.PIUTANG,c=grosir dan korporasi kapasitas,3200000000
+L1.14.CKPN_SALDO,c=grosir dan korporasi kapasitas,32000000
+L1.14.PIUTANG,c=penyewa menara dan serat,16500000000
+L1.14.CKPN_SALDO,c=penyewa menara dan serat,82500000
+L2.E5.ASET_KONTRAK,c=penjualan prabayar lewat distributor,0
+L2.E5.SALDO_MUKA,c=penjualan prabayar lewat distributor,0
+L2.E5.SALDO_DEPOSIT,c=penjualan prabayar lewat distributor,0
+L2.E5.SALDO_PUNGUT,c=penjualan prabayar lewat distributor,0
+L2.E5.SALDO_SEWA_GL,c=penjualan prabayar lewat distributor,0
+L2.E5.SALDO_INSENTIF,c=penjualan prabayar lewat distributor,0
+L2.E5.ASET_KONTRAK,c=langganan pascabayar,0
+L2.E5.SALDO_MUKA,c=langganan pascabayar,0
+L2.E5.SALDO_DEPOSIT,c=langganan pascabayar,0
+L2.E5.SALDO_PUNGUT,c=langganan pascabayar,0
+L2.E5.SALDO_SEWA_GL,c=langganan pascabayar,0
+L2.E5.SALDO_INSENTIF,c=langganan pascabayar,0
+L2.E5.ASET_KONTRAK,c=layanan fixed broadband,0
+L2.E5.SALDO_MUKA,c=layanan fixed broadband,0
+L2.E5.SALDO_DEPOSIT,c=layanan fixed broadband,0
+L2.E5.SALDO_PUNGUT,c=layanan fixed broadband,0
+L2.E5.SALDO_SEWA_GL,c=layanan fixed broadband,0
+L2.E5.SALDO_INSENTIF,c=layanan fixed broadband,0
+L2.E5.ASET_KONTRAK,c=interkoneksi dan roaming,0
+L2.E5.SALDO_MUKA,c=interkoneksi dan roaming,0
+L2.E5.SALDO_DEPOSIT,c=interkoneksi dan roaming,0
+L2.E5.SALDO_PUNGUT,c=interkoneksi dan roaming,0
+L2.E5.SALDO_SEWA_GL,c=interkoneksi dan roaming,0
+L2.E5.SALDO_INSENTIF,c=interkoneksi dan roaming,0
+L2.E5.ASET_KONTRAK,c=grosir dan korporasi kapasitas,500000000
+L2.E5.SALDO_MUKA,c=grosir dan korporasi kapasitas,5400000000
+L2.E5.SALDO_DEPOSIT,c=grosir dan korporasi kapasitas,0
+L2.E5.SALDO_PUNGUT,c=grosir dan korporasi kapasitas,0
+L2.E5.SALDO_SEWA_GL,c=grosir dan korporasi kapasitas,0
+L2.E5.SALDO_INSENTIF,c=grosir dan korporasi kapasitas,0
+L2.E5.ASET_KONTRAK,c=penyewa menara dan serat,3600000000
+L2.E5.SALDO_MUKA,c=penyewa menara dan serat,0
+L2.E5.SALDO_DEPOSIT,c=penyewa menara dan serat,2000000000
+L2.E5.SALDO_PUNGUT,c=penyewa menara dan serat,100000000
+L2.E5.SALDO_SEWA_GL,c=penyewa menara dan serat,1200000000
+L2.E5.SALDO_INSENTIF,c=penyewa menara dan serat,600000000
+L2.E5.SALDO_PROPERTI,,42000000000
+L2.E5.STOK_UNIT,m=suku cadang situs,250
+L2.E5.SALDO_BAHAN,m=suku cadang situs,462500000
+L2.E5.SALDO_HAK,o=hak penggunaan frekuensi,24000000000
+L2.E5.SALDO_UTANG_BAGI,o=pungutan regulator pendapatan grosir,230000000
+L2.E5.SALDO_LIAB_KONS,o=hak penggunaan frekuensi,0
+L2.E10.PEL_AKHIR,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,180000
+L2.E10.PEL_AKHIR,o=paket seluler pascabayar|c=langganan pascabayar,25000
+L2.E10.PEL_AKHIR,o=paket fixed broadband|c=layanan fixed broadband,30000
+L2.E10.PEL_AKHIR,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,14
+L2.E10.ARPU_BP,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,38000
+L2.E10.ARPU_BP,o=paket seluler pascabayar|c=langganan pascabayar,145000
+L2.E10.ARPU_BP,o=paket fixed broadband|c=layanan fixed broadband,330000
+L2.E10.ARPU_BP,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,15000000
+L2.E10.ASET_BUNDEL,o=paket seluler pascabayar|c=langganan pascabayar,1600000000
+L2.E10.ASET_BUNDEL,o=paket fixed broadband|c=layanan fixed broadband,200000000
+L2.E10.SALDO_AKTIVASI,o=paket seluler pascabayar|c=langganan pascabayar,80000000
+L2.E10.SALDO_AKTIVASI,o=paket fixed broadband|c=layanan fixed broadband,500000000
+L2.E10.SALDO_MUKA,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,6400000000
+L2.E10.SALDO_MUKA,o=paket fixed broadband|c=layanan fixed broadband,2400000000
+L2.E10.ASET_BELUM_TAGIH,o=paket seluler pascabayar|c=langganan pascabayar,1400000000
+L2.E10.ASET_BELUM_TAGIH,o=paket fixed broadband|c=layanan fixed broadband,2400000000
+L2.E10.ASET_BELUM_TAGIH,o=mitra interkoneksi dan roaming|c=interkoneksi dan roaming,850000000
+L2.E10.ASET_KOMISI,o=paket seluler prabayar|c=penjualan prabayar lewat distributor,500000000
+L2.E10.ASET_KOMISI,o=paket seluler pascabayar|c=langganan pascabayar,4500000000
+L2.E10.ASET_KOMISI,o=paket fixed broadband|c=layanan fixed broadband,5000000000
+L2.E10.SALDO_PUNGUTAN,,370000000
+L2.E10.STOK_UNIT,v=perangkat genggam bundel,600
+L2.E10.SALDO_PERANGKAT,v=perangkat genggam bundel,2070000000
+L2.E10.STOK_UNIT,v=modem dan router pelanggan,2000
+L2.E10.SALDO_PERANGKAT,v=modem dan router pelanggan,850000000
+L2.E10.ASET_PERANGKAT,v=perangkat genggam bundel,0
+L2.E10.ASET_PERANGKAT,v=modem dan router pelanggan,14000000000
+L2.E10.ASET_PL_SIAP,,4800000000
+L2.E10.ASET_PL_DEV,,0
+L2.E10.SALDO_GARANSI,,60000000
+L2.E10.PROVISI_RUGI,,0
+L1.11.HARGA,a=serat optik dan transmisi,60000000000
+L1.11.AKUM,a=serat optik dan transmisi,12000000000
+L1.11.ADP,a=serat optik dan transmisi,0
+L1.11.HARGA,a=perangkat jaringan inti dan radio,120000000000
+L1.11.AKUM,a=perangkat jaringan inti dan radio,45000000000
+L1.11.ADP,a=perangkat jaringan inti dan radio,0
+L1.11.HARGA,a=perangkat radio baru,0
+L1.11.AKUM,a=perangkat radio baru,0
+L1.11.ADP,a=perangkat radio baru,0
+L1.11.HARGA,a=kendaraan operasional,1800000000
+L1.11.AKUM,a=kendaraan operasional,900000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,1200000000
+L1.11.AKUM,a=peralatan kantor,600000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,80000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=lahan situs sewa,0
+L1.12.LIAB_SEWA,l=lahan situs sewa,0
+L1.12.PREPAID_SALDO,,240000000
+L1.12.AKRUAL,,2600000000
+L1.12.PROVISI,,900000000
+L1.14.UTANG_BAHAN,,1000000000
+L1.14.UTANG_LAIN,,15000000000
+L1.9.UTANG_GAJI,k=LANGSUNG,255483871
+L1.9.UTANG_BPJS,k=LANGSUNG,84309677
+L1.9.UTANG_THR,k=LANGSUNG,1485000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,65806452
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,21716129
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,382500000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,98064516
+L1.9.UTANG_BPJS,k=STAF_PABRIK,32361290
+L1.9.UTANG_THR,k=STAF_PABRIK,570000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,135483871
+L1.9.UTANG_BPJS,k=JUAL,44709677
+L1.9.UTANG_THR,k=JUAL,787500000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,154838710
+L1.9.UTANG_BPJS,k=UMUM,51096774
+L1.9.UTANG_THR,k=UMUM,900000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,6000000000
+L1.13.SALDO_PPN,,2200000000
+L1.13.UTANG_PPH,,1500000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,630000000
+L1.13.MODAL,,150000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,6489129033

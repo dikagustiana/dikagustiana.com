@@ -1,0 +1,1007 @@
+{
+  "slug": "prd77",
+  "file_code": "PRD-77-electric-utilities",
+  "title": "Utilitas listrik (Electric utilities)",
+  "summary": {
+    "ringkasan": "Pembangkit listrik swasta dengan perjanjian jual beli tenaga listrik jangka panjang (kapasitas dan energi) kepada pembeli tunggal: dari perjanjian dan komponen tarif, pasokan bahan bakar, masa konstruksi dan tanggal operasi komersial, pembangkitan dan ketersediaan, penetapan model akuntansi perjanjian (aset tetap, sewa, atau konsesi jasa), penagihan dan rekening cadangan, sampai pengakuan pendapatan dan pemeliharaan. Satuan: kWh dan MW × jam; pendapatan = kapasitas tersedia × tarif kapasitas + kWh × tarif energi.",
+    "batas": "Mulai dari perjanjian jual beli tenaga listrik; berhenti saat pendapatan diakui dan tagihan diserahkan ke piutang. Bukan bagian siklus ini: pembelian bahan bakar dan suku cadang (P2P), penagihan dan kas korporasi (R2C), akuntansi aset tetap umum (FA), pendanaan proyek (TRS), pajak (TAX). Di luar paket: varian ritel (distribusi, susut jaringan, pelanggan pascabayar dan prabayar, token) dan subsidi atau kompensasi tarif badan usaha penugasan; varian panas bumi (eksplorasi dan sumur uap, PSAK 106) tidak punya halaman sendiri. Mata uang fungsional USD adalah batas templat Rupiah. Kompensasi berbasis saham tidak dimodelkan.",
+    "varian": "pembangkit swasta berbahan bakar fosil dengan perjanjian kapasitas dan energi · pembangkit energi baru terbarukan tanpa bahan bakar · perjanjian yang mengandung sewa (PSAK 116) · perjanjian konsesi jasa (ISAK 112) · panas bumi (varian, tanpa halaman khusus)",
+    "sumber": "Rujukan standar: PSAK 115 (pendapatan dari kontrak dengan pelanggan), PSAK 116 (sewa: perjanjian yang mengandung sewa, piutang sewa pembiayaan), ISAK 112 (perjanjian konsesi jasa), PSAK 216 (aset tetap), PSAK 223 (biaya pinjaman, kapitalisasi masa konstruksi), PSAK 237 (provisi pembongkaran), PSAK 109 (kerugian kredit ekspektasian), PSAK 202 (persediaan bahan bakar). Tidak ada angka benchmark.",
+    "cara_baca": "PR-E1 perjanjian dan tarif; PR-E2 sampai E3 pasokan bahan bakar dan pembangkitan; PR-E4 model akuntansi, masa konstruksi, dan tanggal operasi komersial; PR-E5 penagihan dan rekening cadangan; PR-E6 pendapatan; PR-E7 pemeliharaan, overhaul, dan provisi. Engine final: E3 + E5. E5 (blok konsesi, mode ASET_TAKBERWUJUD, ASET_KEUANGAN, atau CAMPURAN) adalah pemilik pendapatan kapasitas dan energi menurut perjanjian; E3 menghitung biaya pembangkitan (bahan bakar × heat rate menjadi kWh) dengan harga nol, sehingga pendapatan tidak terhitung dua kali. Mode ASET_KEUANGAN dan sewa pembiayaan: piutang di IF_ASET_OPS_LAIN, tidak ikut IF_DASAR_PIUTANG; biaya konstruksi di IF_HPP saja dan tidak lewat IF_BELI; PPN masukan lewat DASAR_PPN_MASUKAN; bunga masa konstruksi lewat BUNGA_DIKAPITALISASI. Batas tertulis laba kotor (akar ue_tree): HPP memuat bahan bakar, susut bahan bakar, pemeliharaan, penyusutan pembangkit, dan penghapusan komponen yang diganti; pendapatan bunga efektif atas piutang sewa atau aset keuangan konsesi adalah pendapatan usaha pokok dan masuk laba kotor; di luar laba kotor (memo): bunga masa konstruksi, kerugian kredit ekspektasian, beban keuangan. Usul penambahan lapis 1: piutang sewa pembiayaan atau aset keuangan konsesi, kas dibatasi rekening cadangan utang (berarus investasi), provisi pembongkaran, pendapatan masih harus ditagih."
+  },
+  "connections": [
+    "P2P bahan bakar, suku cadang, kontraktor konstruksi -> PR-E2, PR-E4, PR-E7",
+    "FA pembangkit dan komponen utama -> PR-E4, PR-E7, UE (penyusutan per kWh)",
+    "R2C tagihan dan penerimaan dari pembeli -> PR-E5",
+    "TAX PPN dan pajak penghasilan -> PR-E5, PR-E6",
+    "TRS pendanaan proyek, rekening cadangan utang, dan bunga masa konstruksi -> PR-E4, PR-E5"
+  ],
+  "pages": [
+    {
+      "pid": "PR-E1",
+      "name": "Perjanjian jual beli listrik dan komponen tarif",
+      "varian": "pembangkit swasta",
+      "tujuan": "Menetapkan dasar pendapatan: komponen tarif perjanjian jual beli tenaga listrik, pembagian risiko bahan bakar dan ketersediaan, serta penyesuaian tarif berkala",
+      "pemicu": "Penandatanganan perjanjian jual beli listrik; penyesuaian indeks berkala",
+      "frek": "Per perjanjian; bulanan untuk penyesuaian tarif",
+      "ue_ringkas": "Tarif kapasitas, tarif energi, dan klausul pass-through bahan bakar menentukan pendapatan per kWh dan siapa menanggung risiko bahan bakar dan ketersediaan.",
+      "start": "Perjanjian jual beli tenaga listrik diterima",
+      "end": "Tarif efektif dan proyeksi pendapatan disahkan",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer komersial",
+          "text": "Memetakan perjanjian: masa, kapasitas kontrak, empat komponen tarif (pemulihan modal, operasi dan pemeliharaan tetap, bahan bakar, operasi variabel), formula indeks (bahan bakar, kurs, inflasi), klausul ambil-atau-bayar, dan denda ketersediaan.",
+          "doc": "Perjanjian jual beli tenaga listrik, matriks risiko",
+          "data": "kapasitas kontrak (MW), tarif per komponen, indeks, ambil-atau-bayar (%)",
+          "ue": "pendapatan kapasitas = MW × tarif komponen kapasitas × jam ketersediaan",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Analis keuangan proyek",
+          "text": "Menetapkan tanggal operasi komersial (COD) menurut berita acara uji penerimaan dan kapasitas terbukti (MW); sebelum COD tidak ada pendapatan kapasitas.",
+          "doc": "Berita acara COD, hasil uji penerimaan",
+          "data": "tanggal COD, kapasitas terbukti (MW)",
+          "ue": "pendapatan kapasitas berjalan mulai COD × kapasitas terbukti",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Klausul penyesuaian (indeks bahan bakar, kurs, inflasi) menghasilkan selisih tarif periode ini?",
+          "yes": 4,
+          "no": 5,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menghitung ulang tarif efektif dan dampak periode berjalan; mencatat penyesuaian pendapatan atau kewajiban kepada pembeli.",
+          "doc": "Perhitungan penyesuaian tarif",
+          "data": "indeks, selisih tarif",
+          "ue": "penyesuaian tarif per kWh",
+          "fsli": "Pendapatan usaha – penyesuaian tarif",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer komersial",
+          "text": "Menetapkan pihak yang menanggung risiko bahan bakar (bahan bakar pass-through atau dalam tarif) dan menentukan apakah pendapatan komponen bahan bakar diakui bruto sebagai prinsipal.",
+          "doc": "Memo pembagian risiko",
+          "data": "porsi bahan bakar dalam tarif (%), pihak penanggung",
+          "ue": "porsi bahan bakar pass-through [%]",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer komersial",
+          "text": "Menetapkan tarif rata-rata tertimbang per komponen dan proyeksi pendapatan per kWh.",
+          "doc": "Laporan tarif efektif",
+          "data": "tarif per komponen, proporsi kWh",
+          "ue": "tarif rata-rata = Σ tarif komponen × proporsi kWh",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E2",
+      "name": "Pasokan dan persediaan bahan bakar",
+      "varian": "pembangkit swasta",
+      "tujuan": "Menyediakan bahan bakar (batubara, gas, BBM, biomassa) menurut kontrak, menerima dan mencatat stok",
+      "pemicu": "Rencana pembangkitan dan kontrak pasok",
+      "frek": "Harian; bulanan",
+      "ue_ringkas": "Harga dan nilai kalor bahan bakar adalah komponen biaya terbesar; stok hilang atau mutu rendah langsung menaikkan heat rate.",
+      "start": "Kapal, truk, atau pipa tiba",
+      "end": "Stok bahan bakar tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer bahan bakar",
+          "text": "Menyusun rencana pasok dari rencana pembangkitan dan heat rate: volume, jadwal, pemasok.",
+          "doc": "Rencana pasok bahan bakar",
+          "data": "kebutuhan (ton, MMBtu), jadwal",
+          "ue": "kebutuhan = kWh rencana × heat rate",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Petugas terima",
+          "text": "Menimbang atau mengukur bahan bakar diterima dan menguji nilai kalor, kadar air, dan abu.",
+          "doc": "Tiket timbang, sertifikat analisis",
+          "data": "kuantitas (ton, MMBtu), nilai kalor (kcal/kg)",
+          "ue": "harga per kcal = harga ÷ nilai kalor",
+          "sistem": "Timbangan, laboratorium",
+          "fsli": "Persediaan bahan bakar; Utang usaha",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan persediaan",
+          "text": "Menilai persediaan dengan rata-rata tertimbang dan menetapkan pemakaian per hari dari meter alir atau pengukuran konveyor.",
+          "doc": "Kartu stok bahan bakar",
+          "data": "stok awal, terima, pakai",
+          "ue": "harga rata-rata bahan bakar (Rp/kcal)",
+          "sistem": "ERP persediaan",
+          "fsli": "Persediaan bahan bakar",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Mutu atau kuantitas terima di bawah spesifikasi kontrak?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer bahan bakar",
+          "text": "Menolak atau menerima dengan potongan harga; potongan harga mengurangi nilai persediaan (bukan langsung beban pokok); klaim dicatat ke pemasok.",
+          "doc": "Berita acara penyimpangan mutu",
+          "data": "selisih mutu, potongan (Rp)",
+          "ue": "potongan harga per ton",
+          "fsli": "Persediaan bahan bakar (dikurangi potongan harga)",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan persediaan",
+          "text": "Opname stok bulanan (survei volume tumpukan, ukur tangki) dan mencatat selisih terhadap buku.",
+          "doc": "Berita acara opname bahan bakar",
+          "data": "stok fisik vs buku",
+          "ue": "susut stok = selisih ÷ stok buku [%]",
+          "sistem": "ERP persediaan",
+          "fsli": "Beban pokok – susut dan selisih bahan bakar",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E3",
+      "name": "Pembangkitan dan ketersediaan",
+      "varian": "pembangkit swasta",
+      "tujuan": "Membangkitkan tenaga listrik sesuai permintaan dan menjaga ketersediaan sesuai perjanjian",
+      "pemicu": "Perintah dispatch dari pengatur beban",
+      "frek": "Real time; harian",
+      "ue_ringkas": "Heat rate, faktor kapasitas, dan ketersediaan menentukan biaya bahan bakar per kWh dan pendapatan kapasitas.",
+      "start": "Perintah dispatch",
+      "end": "Energi dibangkitkan dan dikirim tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Operator ruang kontrol",
+          "text": "Menjalankan unit sesuai perintah dispatch dan mencatat beban per unit.",
+          "doc": "Log operasi, perintah dispatch",
+          "data": "MW per unit, jam jalan",
+          "ue": "faktor kapasitas = kWh dibangkitkan ÷ (MW × jam)",
+          "sistem": "Sistem kontrol pembangkit",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Petugas meter",
+          "text": "Mencatat kWh bruto dibangkitkan, pemakaian sendiri, dan kWh neto dikirim di titik serah; meter dibaca bersama pembeli.",
+          "doc": "Berita acara meter bersama",
+          "data": "kWh bruto, pemakaian sendiri, kWh neto",
+          "ue": "pemakaian sendiri [%]; kWh neto = bruto − pemakaian sendiri",
+          "sistem": "Meter tarif",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Insinyur kinerja",
+          "text": "Menghitung heat rate dari bahan bakar terpakai dan kWh neto serta ketersediaan unit; heat rate dibandingkan dengan nilai uji kinerja dan perjanjian.",
+          "doc": "Laporan kinerja harian",
+          "data": "bahan bakar terpakai (MMBtu), kWh neto, jam tersedia",
+          "ue": "heat rate = bahan bakar ÷ kWh neto; ketersediaan = jam tersedia ÷ jam kalender",
+          "sistem": "Historian",
+          "fsli": "Beban pokok – bahan bakar; Persediaan bahan bakar berkurang",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Heat rate atau ketersediaan di luar toleransi perjanjian?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer pembangkit",
+          "text": "Menyelidiki sebab (kondisi boiler, kualitas bahan bakar, gangguan), menghitung denda ketersediaan atau potongan kapasitas sebagai pengurang pendapatan.",
+          "doc": "Laporan penyimpangan kinerja",
+          "data": "selisih heat rate, jam tidak tersedia",
+          "ue": "denda per jam ketidaktersediaan",
+          "fsli": "Pengurang pendapatan – denda ketersediaan",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer pembangkit",
+          "text": "Melaporkan energi neto, faktor kapasitas, heat rate, dan ketersediaan bulanan.",
+          "doc": "Laporan kinerja bulanan",
+          "data": "kWh neto, faktor kapasitas",
+          "ue": "biaya bahan bakar per kWh = heat rate × harga per MMBtu",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E4",
+      "name": "Model akuntansi perjanjian, masa konstruksi, dan COD",
+      "varian": "pembangkit swasta (aset tetap, sewa, konsesi jasa)",
+      "tujuan": "Menetapkan model akuntansi perjanjian (aset tetap, sewa menurut PSAK 116, atau konsesi jasa ISAK 112), mencatat masa konstruksi dan bunga dikapitalisasi, dan memulai pengakuan pada COD",
+      "pemicu": "Penandatanganan perjanjian; mulai konstruksi; COD",
+      "frek": "Sekali per perjanjian; bulanan selama konstruksi dan masa operasi",
+      "ue_ringkas": "Model akuntansi menentukan apakah kapasitas menjadi pendapatan usaha dengan penyusutan aset (aset tetap) atau pendapatan bunga efektif atas piutang (sewa pembiayaan atau aset keuangan konsesi).",
+      "start": "Perjanjian ditandatangani",
+      "end": "Aset diakui sesuai model dan COD tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer akuntansi",
+          "text": "Menilai perjanjian: apakah mengandung sewa (pembeli mengendalikan penggunaan aset, PSAK 116), apakah pemberi konsesi mengendalikan jasa dan sisa hak atas aset (ISAK 112), atau jual beli energi biasa; menetapkan mode: aset tetap, sewa pembiayaan atau aset keuangan konsesi, aset takberwujud, atau campuran.",
+          "doc": "Memo penilaian model akuntansi",
+          "data": "masa perjanjian vs umur ekonomis, nilai sisa, jaminan pembayaran minimum (Rp)",
+          "ue": "model terpilih menentukan pos pendapatan dan aset",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan proyek",
+          "text": "Selama konstruksi mengakumulasi biaya EPC, pengawasan, dan izin sebagai aset dalam konstruksi (PPN masukan atas pembelian dihitung terpisah dari bunga dan biaya internal) dan mengapitalisasi bunga pinjaman proyek (PSAK 223) sebesar bunga yang melekat pada konstruksi, tidak melebihi total bunga pinjaman.",
+          "doc": "Rekap biaya konstruksi, perhitungan bunga dikapitalisasi",
+          "data": "biaya konstruksi (Rp), bunga pinjaman (Rp), tingkat kapitalisasi",
+          "ue": "bunga dikapitalisasi ≤ bunga pinjaman periode",
+          "sistem": "ERP proyek",
+          "fsli": "Aset dalam konstruksi – pembangkit; Bunga dikapitalisasi pada aset dalam konstruksi",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Pembeli menjamin pembayaran kapasitas tetap yang menutup investasi (sewa pembiayaan atau konsesi aset keuangan)?",
+          "yes": 4,
+          "no": 5,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan proyek",
+          "text": "Pada COD mengakui piutang sewa pembiayaan (investasi neto sewa, PSAK 116) atau aset keuangan konsesi (ISAK 112) sebesar nilai kini pembayaran kapasitas tetap ditambah nilai sisa; tiap bulan pendapatan bunga efektif = saldo × suku bunga implisit dan penerimaan kapasitas mengurangi piutang. Bila jaminan hanya sebagian (campuran), bagian di luar jaminan diakui sebagai aset takberwujud hak konsesi. Pendapatan konstruksi nonkas dalam mode konsesi sebesar biaya + margin dan biaya konstruksi diakui di beban pokok satu kali.",
+          "doc": "Tabel amortisasi piutang sewa atau aset keuangan, jurnal COD",
+          "data": "pembayaran kapasitas tetap (Rp), suku bunga implisit (%), nilai sisa (Rp)",
+          "ue": "pendapatan bunga efektif = saldo awal × suku bunga implisit",
+          "sistem": "Model E5 blok konsesi",
+          "fsli": "Piutang sewa pembiayaan atau aset keuangan konsesi; Pendapatan keuangan – bunga efektif piutang sewa pembiayaan atau aset keuangan konsesi",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset",
+          "text": "Pada COD memindahkan aset dalam konstruksi ke aset tetap pembangkit dan mulai menyusutkan per komponen menurut umur manfaat; bila perjanjian adalah sewa operasi, pendapatan kapasitas diakui garis lurus sepanjang masa. Hak tarif konsesi yang tidak dijamin dicatat sebagai aset takberwujud dan diamortisasi menurut pola pemakaian.",
+          "doc": "Jurnal COD, jadwal penyusutan",
+          "data": "nilai aset (Rp), umur manfaat per komponen",
+          "ue": "penyusutan per kWh = beban ÷ kWh neto",
+          "sistem": "ERP aset",
+          "fsli": "Aset tetap – pembangkit dan jaringan; Aset dalam konstruksi – pembangkit berkurang; Aset takberwujud – hak konsesi",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan keuangan",
+          "text": "Menilai kerugian kredit ekspektasian atas piutang sewa atau aset keuangan konsesi (PSAK 109) dan memantau nilai sisa serta tanggal akhir masa perjanjian (serah aset atau perpanjangan).",
+          "doc": "Penilaian kerugian kredit, jadwal akhir masa",
+          "data": "eksposur (Rp), probabilitas gagal pembeli",
+          "ue": "kerugian kredit = eksposur × probabilitas gagal × kerugian bila gagal",
+          "fsli": "Kerugian kredit ekspektasian – piutang sewa dan aset keuangan konsesi",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E5",
+      "name": "Penagihan, penerimaan, dan rekening cadangan",
+      "varian": "pembangkit swasta",
+      "tujuan": "Menyusun tagihan bulanan kepada pembeli dari meter bersama dan ketersediaan, menerima pembayaran, dan mengalokasikan kas ke rekening menurut perjanjian pendanaan",
+      "pemicu": "Tanggal baca meter bersama bulanan",
+      "frek": "Bulanan",
+      "ue_ringkas": "Tagihan = kapasitas × ketersediaan × tarif + kWh neto × tarif energi ± penyesuaian; sengketa tagihan membatasi pendapatan yang diakui.",
+      "start": "Meter bersama dibaca",
+      "end": "Pembayaran diterima dan dialokasikan",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Petugas meter",
+          "text": "Membaca meter titik serah bersama pembeli dan mencatat jam ketersediaan; kedua pihak menandatangani berita acara.",
+          "doc": "Berita acara meter bersama",
+          "data": "kWh neto, jam tersedia",
+          "ue": "kWh neto terkirim = pembacaan akhir − awal",
+          "sistem": "Meter tarif",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Staf penagihan",
+          "text": "Menghitung tagihan: kapasitas × tarif × faktor ketersediaan + kWh × tarif energi + penyesuaian indeks − denda + PPN; menerbitkan invoice ke pembeli.",
+          "doc": "Invoice bulanan",
+          "data": "kapasitas tersedia (MW), kWh, tarif, PPN (Rp)",
+          "ue": "tagihan = kapasitas × tarif × ketersediaan + kWh × tarif energi",
+          "sistem": "ERP penagihan",
+          "fsli": "Piutang usaha – pembeli tenaga listrik",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Pembeli mengajukan sengketa atas kWh, ketersediaan, atau indeks pada invoice?",
+          "yes": 4,
+          "no": 5,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Manajer komersial",
+          "text": "Menyelesaikan sengketa menurut mekanisme perjanjian; bagian yang disengketakan diakui sebagai pendapatan hanya sebesar yang sangat mungkin tidak berbalik.",
+          "doc": "Memo sengketa tagihan",
+          "data": "nilai disengketakan (Rp)",
+          "ue": "porsi invoice disengketakan [%]",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Staf treasuri",
+          "text": "Menerima pembayaran ke rekening penampung dan mengalokasikannya menurut perjanjian pendanaan: layanan utang, rekening cadangan layanan utang, dan sisa ke operasi; dana rekening cadangan dicatat sebagai kas dibatasi (arus investasi).",
+          "doc": "Rekening koran, instruksi alokasi",
+          "data": "pembayaran diterima (Rp), alokasi ke rekening cadangan (Rp)",
+          "ue": "saldo rekening cadangan = target × layanan utang",
+          "sistem": "Sistem perbankan",
+          "fsli": "Kas dibatasi – rekening cadangan utang; Piutang usaha – pembeli tenaga listrik",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan penagihan",
+          "text": "Melaporkan umur piutang pembeli, saldo rekening cadangan, dan invoice belum dibayar.",
+          "doc": "Laporan umur piutang",
+          "data": "piutang (Rp), umur (hari)",
+          "ue": "hari tagih = piutang ÷ pendapatan × hari",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E6",
+      "name": "Pengakuan pendapatan kapasitas dan energi",
+      "varian": "pembangkit swasta",
+      "tujuan": "Mengakui pendapatan kapasitas dan energi menurut model akuntansi pada periode yang tepat, termasuk pendapatan masih harus ditagih dan kompensasi ambil-atau-bayar",
+      "pemicu": "Penutupan bulanan",
+      "frek": "Bulanan",
+      "ue_ringkas": "Pendapatan energi mengikuti kWh terkirim, pendapatan kapasitas mengikuti ketersediaan; pada model piutang, bagian kapasitas menjadi bunga efektif dan pengurangan piutang.",
+      "start": "Akhir bulan",
+      "end": "Pendapatan diakui dan piutang disajikan",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Akuntan pendapatan",
+          "text": "Mengumpulkan kWh neto terkirim, jam ketersediaan, dan model akuntansi sebagai dasar pendapatan energi dan kapasitas.",
+          "doc": "Rekap dasar pendapatan",
+          "data": "kWh terkirim, jam tersedia, model akuntansi",
+          "ue": "pendapatan energi = kWh × tarif energi",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menjurnal pendapatan energi dan kapasitas: pada model aset tetap atau sewa operasi, kapasitas dan energi adalah pendapatan usaha; pada model sewa pembiayaan atau aset keuangan, bagian kapasitas dialokasikan ke pendapatan bunga efektif dan pengurangan piutang, sedangkan energi variabel tetap pendapatan usaha.",
+          "doc": "Jurnal pendapatan listrik",
+          "data": "pendapatan energi, kapasitas (Rp), model",
+          "ue": "pendapatan per kWh",
+          "sistem": "ERP pendapatan",
+          "fsli": "Pendapatan usaha – penjualan tenaga listrik (energi); Pendapatan usaha – kapasitas",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menghitung pendapatan masih harus ditagih untuk kWh terkirim setelah tanggal baca sampai akhir bulan.",
+          "doc": "Perhitungan pendapatan belum ditagih",
+          "data": "kWh belum terbaca, tarif",
+          "ue": "unbilled = kWh belum ditagih × tarif",
+          "sistem": "ERP pendapatan",
+          "fsli": "Pendapatan masih harus ditagih",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Energi yang diambil pembeli di bawah minimum ambil-atau-bayar periode ini?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menghitung kompensasi ambil-atau-bayar sebesar selisih kWh dari minimum × tarif dan mengakuinya bila hak tagih pasti.",
+          "doc": "Perhitungan ambil-atau-bayar",
+          "data": "minimum kWh, kWh aktual",
+          "ue": "kompensasi = (minimum − aktual) × tarif energi",
+          "fsli": "Pendapatan usaha – kompensasi ambil-atau-bayar",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menyajikan pendapatan per komponen (energi, kapasitas, bunga efektif, penyesuaian) dan piutang pembeli.",
+          "doc": "Laporan pendapatan bulanan",
+          "data": "pendapatan per komponen (Rp)",
+          "ue": "pendapatan per kWh = pendapatan ÷ kWh neto",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E7",
+      "name": "Pemeliharaan, overhaul, dan aset pembangkit",
+      "varian": "pembangkit swasta",
+      "tujuan": "Merencanakan dan mencatat pemeliharaan rutin dan overhaul besar, kapitalisasi komponen, dan penyusutan",
+      "pemicu": "Jadwal overhaul berdasar jam jalan",
+      "frek": "Per overhaul; bulanan",
+      "ue_ringkas": "Overhaul menghentikan unit dan menurunkan ketersediaan; komponen yang diganti dikapitalisasi dan disusutkan berdasarkan umur.",
+      "start": "Jam jalan mencapai ambang pemeliharaan",
+      "end": "Pemeliharaan tercatat dan aset diperbarui",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer pemeliharaan",
+          "text": "Menyusun jadwal overhaul per unit dan anggaran, dengan jam jalan sebagai pemicu.",
+          "doc": "Jadwal overhaul",
+          "data": "hari henti, anggaran (Rp)",
+          "ue": "kehilangan kapasitas = hari henti × MW",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Teknisi",
+          "text": "Mencatat perintah kerja, suku cadang, jam kerja, dan pekerjaan kontraktor.",
+          "doc": "Perintah kerja, bon suku cadang",
+          "data": "suku cadang (Rp), jam kerja",
+          "ue": "biaya O&M tetap per kW",
+          "sistem": "Sistem pemeliharaan",
+          "fsli": "Beban pokok – pemeliharaan; Persediaan suku cadang berkurang",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset",
+          "text": "Memisahkan penggantian komponen utama (dikapitalisasi dan sisa nilai komponen lama dihapus) dari perawatan rutin (beban).",
+          "doc": "Daftar kapitalisasi overhaul",
+          "data": "biaya komponen (Rp), umur manfaat",
+          "ue": "kapitalisasi ÷ biaya overhaul [%]",
+          "sistem": "ERP aset",
+          "fsli": "Aset tetap – pembangkit dan jaringan; Beban penghapusan komponen",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Estimasi biaya pembongkaran atau umur manfaat berubah?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset",
+          "text": "Menyesuaikan penyusutan secara prospektif dan provisi pembongkaran bila ada kewajiban hukum; perubahan estimasi ditambahkan ke atau dikurangkan dari nilai tercatat aset terkait.",
+          "doc": "Memo perubahan estimasi",
+          "data": "estimasi baru",
+          "ue": "dampak penyusutan per kWh",
+          "nxt": 6,
+          "_t": "S",
+          "fsli": "Aset tetap – pembangkit dan jaringan (penyesuaian provisi pembongkaran)"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan aset",
+          "text": "Menghitung penyusutan garis lurus per komponen, mengakui provisi pembongkaran sebesar nilai kini (PSAK 237) dan pelepasan diskonto sebagai beban keuangan, serta melaporkan biaya tetap per kW.",
+          "doc": "Lembar penyusutan",
+          "data": "aset (Rp), umur",
+          "ue": "penyusutan per kWh = beban ÷ kWh neto",
+          "sistem": "ERP aset",
+          "fsli": "Beban pokok – penyusutan; Provisi pembongkaran; Beban keuangan – pelepasan diskonto provisi",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    }
+  ],
+  "ue_tree": {
+    "inti": "Laba kotor per kWh = tarif rata-rata (energi + kapasitas + bunga efektif − denda) − biaya per kWh dalam batas HPP (bahan bakar = heat rate × harga, susut bahan bakar, pemeliharaan, penyusutan, penghapusan komponen). Di luar laba kotor (memo): bunga masa konstruksi, kerugian kredit ekspektasian, beban keuangan.",
+    "nodes": [
+      {
+        "id": "m",
+        "parent": null,
+        "label": "Laba kotor per kWh terjual",
+        "formula": "tarif rata-rata − biaya per kWh dalam batas HPP",
+        "unit": "Rp/kWh",
+        "lever": "hasil",
+        "steps": "PR-E6.2",
+        "fsli": "Laba kotor",
+        "_t": "N",
+        "i": "m"
+      },
+      {
+        "id": "tf",
+        "parent": "m",
+        "label": "Tarif rata-rata per kWh",
+        "formula": "(energi + kapasitas + bunga efektif − denda) ÷ kWh terjual",
+        "unit": "Rp/kWh",
+        "lever": "harga",
+        "steps": "PR-E1.1; PR-E6.2",
+        "fsli": "Pendapatan usaha",
+        "_t": "N",
+        "i": "tf"
+      },
+      {
+        "id": "te",
+        "parent": "tf",
+        "label": "Tarif energi dan penyesuaian indeks",
+        "formula": "tarif energi ± penyesuaian",
+        "unit": "Rp/kWh",
+        "lever": "harga",
+        "steps": "PR-E1.4",
+        "fsli": "Pendapatan usaha – penjualan tenaga listrik",
+        "_t": "N",
+        "i": "te"
+      },
+      {
+        "id": "tk",
+        "parent": "tf",
+        "label": "Pendapatan kapasitas per kWh",
+        "formula": "MW × tarif × ketersediaan ÷ kWh",
+        "unit": "Rp/kWh",
+        "lever": "harga",
+        "steps": "PR-E1.1; PR-E6.2",
+        "_t": "N",
+        "i": "tk"
+      },
+      {
+        "id": "ib",
+        "parent": "tf",
+        "label": "Pendapatan bunga efektif per kWh (model sewa pembiayaan atau aset keuangan)",
+        "formula": "saldo piutang × suku bunga implisit ÷ kWh",
+        "unit": "Rp/kWh",
+        "lever": "harga",
+        "steps": "PR-E4.4",
+        "_t": "N",
+        "i": "ib"
+      },
+      {
+        "id": "dn",
+        "parent": "tf",
+        "label": "Denda ketersediaan per kWh",
+        "formula": "denda ÷ kWh terjual",
+        "unit": "Rp/kWh",
+        "lever": "harga",
+        "steps": "PR-E3.5",
+        "_t": "N",
+        "i": "dn"
+      },
+      {
+        "id": "vol",
+        "parent": "m",
+        "label": "kWh terjual",
+        "formula": "kWh dibangkitkan − pemakaian sendiri",
+        "unit": "kWh",
+        "lever": "volume",
+        "steps": "PR-E3.2; PR-E5.1",
+        "_t": "N",
+        "i": "vol"
+      },
+      {
+        "id": "cf",
+        "parent": "vol",
+        "label": "Faktor kapasitas",
+        "formula": "kWh neto ÷ (MW × jam)",
+        "unit": "%",
+        "lever": "kapasitas",
+        "steps": "PR-E3.1",
+        "_t": "N",
+        "i": "cf"
+      },
+      {
+        "id": "av",
+        "parent": "vol",
+        "label": "Ketersediaan unit",
+        "formula": "jam tersedia ÷ jam kalender",
+        "unit": "%",
+        "lever": "kapasitas",
+        "steps": "PR-E3.3; PR-E7.1",
+        "_t": "N",
+        "i": "av"
+      },
+      {
+        "id": "c",
+        "parent": "m",
+        "label": "Biaya per kWh (dalam batas HPP)",
+        "formula": "bahan bakar + susut + O&M + penyusutan + penghapusan komponen",
+        "unit": "Rp/kWh",
+        "lever": "biaya",
+        "steps": "PR-E3.6",
+        "fsli": "Beban pokok pendapatan",
+        "_t": "N",
+        "i": "c"
+      },
+      {
+        "id": "fc",
+        "parent": "c",
+        "label": "Biaya bahan bakar per kWh",
+        "formula": "heat rate × harga per MMBtu",
+        "unit": "Rp/kWh",
+        "lever": "biaya",
+        "steps": "PR-E3.3; PR-E3.6",
+        "fsli": "Beban pokok – bahan bakar",
+        "_t": "N",
+        "i": "fc"
+      },
+      {
+        "id": "hr",
+        "parent": "fc",
+        "label": "Heat rate",
+        "formula": "bahan bakar ÷ kWh neto",
+        "unit": "MMBtu/kWh",
+        "lever": "volume",
+        "steps": "PR-E3.3",
+        "_t": "N",
+        "i": "hr"
+      },
+      {
+        "id": "fp",
+        "parent": "fc",
+        "label": "Harga rata-rata bahan bakar",
+        "formula": "Rp per MMBtu setelah nilai kalor dan potongan",
+        "unit": "Rp/MMBtu",
+        "lever": "harga",
+        "steps": "PR-E2.3; PR-E2.5",
+        "_t": "N",
+        "i": "fp"
+      },
+      {
+        "id": "fs",
+        "parent": "c",
+        "label": "Susut bahan bakar per kWh",
+        "formula": "selisih opname ÷ kWh neto",
+        "unit": "Rp/kWh",
+        "lever": "biaya",
+        "steps": "PR-E2.6",
+        "fsli": "Beban pokok – susut dan selisih bahan bakar",
+        "_t": "N",
+        "i": "fs"
+      },
+      {
+        "id": "om",
+        "parent": "c",
+        "label": "Biaya O&M per kWh",
+        "formula": "pemeliharaan ÷ kWh neto",
+        "unit": "Rp/kWh",
+        "lever": "biaya",
+        "steps": "PR-E7.2",
+        "_t": "N",
+        "i": "om"
+      },
+      {
+        "id": "dp",
+        "parent": "c",
+        "label": "Penyusutan per kWh",
+        "formula": "beban ÷ kWh neto",
+        "unit": "Rp/kWh",
+        "lever": "biaya",
+        "steps": "PR-E7.6",
+        "fsli": "Beban pokok – penyusutan",
+        "_t": "N",
+        "i": "dp"
+      },
+      {
+        "id": "pg",
+        "parent": "c",
+        "label": "Penghapusan komponen per kWh",
+        "formula": "nilai tercatat komponen lama ÷ kWh neto",
+        "unit": "Rp/kWh",
+        "lever": "biaya",
+        "steps": "PR-E7.3",
+        "_t": "N",
+        "i": "pg"
+      },
+      {
+        "id": "kt",
+        "parent": "m",
+        "label": "Memo: bunga masa konstruksi dikapitalisasi (di luar laba kotor)",
+        "formula": "bunga yang melekat pada konstruksi ≤ bunga pinjaman",
+        "unit": "Rp",
+        "lever": "memo",
+        "steps": "PR-E4.2",
+        "_t": "N",
+        "i": "kt"
+      },
+      {
+        "id": "kc",
+        "parent": "m",
+        "label": "Memo: kerugian kredit ekspektasian piutang sewa (di luar laba kotor)",
+        "formula": "eksposur × probabilitas gagal × kerugian bila gagal",
+        "unit": "Rp",
+        "lever": "memo",
+        "steps": "PR-E4.6",
+        "_t": "N",
+        "i": "kc"
+      }
+    ]
+  },
+  "fsli_map": {
+    "rows": [
+      {
+        "fsli": "Persediaan bahan bakar",
+        "lk": "BS",
+        "steps": "PR-E2.2, PR-E2.3, PR-E2.5",
+        "driver": "stok awal + terima − pakai − potongan harga",
+        "var": "harga rata-rata"
+      },
+      {
+        "fsli": "Beban pokok – bahan bakar",
+        "lk": "P&L",
+        "steps": "PR-E3.3",
+        "driver": "bahan bakar terpakai × harga rata-rata",
+        "var": "heat rate"
+      },
+      {
+        "fsli": "Beban pokok – susut dan selisih bahan bakar",
+        "lk": "P&L",
+        "steps": "PR-E2.6",
+        "driver": "selisih opname",
+        "var": "susut stok"
+      },
+      {
+        "fsli": "Pendapatan usaha – penjualan tenaga listrik (energi)",
+        "lk": "P&L",
+        "steps": "PR-E6.2",
+        "driver": "kWh × tarif energi",
+        "var": "tarif energi"
+      },
+      {
+        "fsli": "Pendapatan usaha – kapasitas",
+        "lk": "P&L",
+        "steps": "PR-E6.2",
+        "driver": "MW × tarif × jam tersedia",
+        "var": "ketersediaan"
+      },
+      {
+        "fsli": "Pendapatan usaha – penyesuaian tarif",
+        "lk": "P&L",
+        "steps": "PR-E1.4",
+        "driver": "selisih formula indeks",
+        "var": "indeks bahan bakar dan kurs"
+      },
+      {
+        "fsli": "Pengurang pendapatan – denda ketersediaan",
+        "lk": "P&L",
+        "steps": "PR-E3.5",
+        "driver": "jam tidak tersedia × denda per jam",
+        "var": "denda per jam"
+      },
+      {
+        "fsli": "Pendapatan usaha – kompensasi ambil-atau-bayar",
+        "lk": "P&L",
+        "steps": "PR-E6.5",
+        "driver": "(minimum − aktual) kWh × tarif energi",
+        "var": "minimum ambil-atau-bayar"
+      },
+      {
+        "fsli": "Pendapatan masih harus ditagih",
+        "lk": "BS",
+        "steps": "PR-E6.3",
+        "driver": "kWh belum tertagih × tarif",
+        "var": "unbilled"
+      },
+      {
+        "fsli": "Piutang usaha – pembeli tenaga listrik",
+        "lk": "BS",
+        "steps": "PR-E5.2, PR-E5.5",
+        "driver": "tagihan − pembayaran",
+        "var": "umur piutang"
+      },
+      {
+        "fsli": "Kas dibatasi – rekening cadangan utang",
+        "lk": "BS",
+        "steps": "PR-E5.5",
+        "driver": "alokasi pembayaran ke rekening cadangan",
+        "var": "target saldo cadangan"
+      },
+      {
+        "fsli": "Aset dalam konstruksi – pembangkit",
+        "lk": "BS",
+        "steps": "PR-E4.2, PR-E4.5",
+        "driver": "biaya konstruksi + bunga dikapitalisasi, dipindah saat COD",
+        "var": "kemajuan konstruksi"
+      },
+      {
+        "fsli": "Bunga dikapitalisasi pada aset dalam konstruksi",
+        "lk": "P&L",
+        "steps": "PR-E4.2",
+        "driver": "bunga pinjaman melekat konstruksi, pengurang beban keuangan",
+        "var": "bunga dikapitalisasi ≤ bunga pinjaman"
+      },
+      {
+        "fsli": "Piutang sewa pembiayaan atau aset keuangan konsesi",
+        "lk": "BS",
+        "steps": "PR-E4.4",
+        "driver": "nilai kini pembayaran kapasitas + bunga efektif − penerimaan",
+        "var": "suku bunga implisit"
+      },
+      {
+        "fsli": "Pendapatan keuangan – bunga efektif piutang sewa pembiayaan atau aset keuangan konsesi",
+        "lk": "P&L",
+        "steps": "PR-E4.4",
+        "driver": "saldo awal × suku bunga implisit",
+        "var": "suku bunga implisit"
+      },
+      {
+        "fsli": "Aset takberwujud – hak konsesi",
+        "lk": "BS",
+        "steps": "PR-E4.5",
+        "driver": "hak tarif tidak dijamin, diamortisasi menurut pola pemakaian",
+        "var": "mode campuran"
+      },
+      {
+        "fsli": "Kerugian kredit ekspektasian – piutang sewa dan aset keuangan konsesi",
+        "lk": "P&L",
+        "steps": "PR-E4.6",
+        "driver": "eksposur × probabilitas gagal × kerugian bila gagal",
+        "var": "peringkat pembeli"
+      },
+      {
+        "fsli": "Beban pokok – pemeliharaan",
+        "lk": "P&L",
+        "steps": "PR-E7.2",
+        "driver": "perintah kerja × biaya",
+        "var": "biaya O&M per kWh"
+      },
+      {
+        "fsli": "Aset tetap – pembangkit dan jaringan",
+        "lk": "BS",
+        "steps": "PR-E4.5, PR-E7.3, PR-E7.5, PR-E7.6",
+        "driver": "biaya dikapitalisasi + komponen diganti ± provisi − penyusutan",
+        "var": "umur manfaat"
+      },
+      {
+        "fsli": "Beban penghapusan komponen",
+        "lk": "P&L",
+        "steps": "PR-E7.3",
+        "driver": "nilai tercatat komponen lama",
+        "var": "—"
+      },
+      {
+        "fsli": "Beban pokok – penyusutan",
+        "lk": "P&L",
+        "steps": "PR-E7.6",
+        "driver": "nilai aset ÷ umur",
+        "var": "penyusutan per kWh"
+      },
+      {
+        "fsli": "Provisi pembongkaran",
+        "lk": "BS",
+        "steps": "PR-E7.6",
+        "driver": "estimasi biaya bongkar didiskontokan",
+        "var": "estimasi biaya"
+      },
+      {
+        "fsli": "Beban keuangan – pelepasan diskonto provisi",
+        "lk": "P&L",
+        "steps": "PR-E7.6",
+        "driver": "provisi awal × tingkat diskonto",
+        "var": "tingkat diskonto"
+      }
+    ],
+    "tie": [
+      {
+        "cek": "kWh neto model lawan meter titik serah dan berita acara pembeli",
+        "model": "kWh bruto − pemakaian sendiri model (PR-E3.2)",
+        "lapor": "Meter titik serah dan berita acara meter bersama yang ditandatangani pembeli",
+        "selisih": "Dijelaskan oleh susut trafo dan koreksi meter yang tercatat",
+        "status": "Pembanding eksternal: meter bersama"
+      },
+      {
+        "cek": "Bahan bakar model (heat rate uji kinerja atau kontrak × kWh neto) lawan pemakaian terukur",
+        "model": "Heat rate hasil uji kinerja atau nilai kontrak × kWh neto (PR-E3.3)",
+        "lapor": "Pemakaian menurut kartu stok dan meter alir bahan bakar",
+        "selisih": "Dijelaskan oleh degradasi unit dan mutu bahan bakar yang tercatat",
+        "status": "Pembanding terukur: meter alir dan kartu stok"
+      },
+      {
+        "cek": "Stok bahan bakar model lawan opname fisik",
+        "model": "Kartu stok: awal + terima − pakai (PR-E2.3)",
+        "lapor": "Hasil survei volume tumpukan atau ukur tangki dan saldo persediaan buku besar",
+        "selisih": "Dijelaskan oleh susut PR-E2.6",
+        "status": "Pembanding terukur: opname"
+      },
+      {
+        "cek": "Pendapatan model lawan invoice yang disetujui pembeli dan buku besar",
+        "model": "Kapasitas × ketersediaan × tarif + kWh × tarif energi (PR-E6.2)",
+        "lapor": "Invoice yang disetujui pembeli dan saldo akun pendapatan di buku besar",
+        "selisih": "Dijelaskan oleh pendapatan masih harus ditagih dan penyesuaian indeks",
+        "status": "Pembanding eksternal: invoice dan GL"
+      },
+      {
+        "cek": "Piutang sewa atau aset keuangan konsesi model lawan buku besar dan konfirmasi pembeli",
+        "model": "Tabel amortisasi suku bunga implisit (PR-E4.4)",
+        "lapor": "Saldo di buku besar dan konfirmasi saldo pembeli",
+        "selisih": "Dijelaskan oleh pembayaran dalam perjalanan",
+        "status": "Pembanding eksternal: konfirmasi pembeli"
+      },
+      {
+        "cek": "Bunga dikapitalisasi lawan perjanjian kredit",
+        "model": "Bunga dikapitalisasi model (PR-E4.2)",
+        "lapor": "Total bunga menurut perjanjian kredit proyek dan rekening koran pemberi pinjaman",
+        "selisih": "Bunga dikapitalisasi tidak boleh melebihi bunga pinjaman periode",
+        "status": "Pembanding eksternal: dokumen pemberi pinjaman"
+      },
+      {
+        "cek": "Kas dibatasi model lawan rekening koran",
+        "model": "Alokasi ke rekening cadangan (PR-E5.5)",
+        "lapor": "Rekening koran bank untuk rekening cadangan utang",
+        "selisih": "Dijelaskan oleh dana dalam perjalanan",
+        "status": "Pembanding eksternal: rekening koran"
+      }
+    ],
+    "catatan": "Bila perjanjian jual beli mengandung sewa atau konsesi jasa, pembangkit tidak lagi disajikan sebagai aset tetap yang menghasilkan pendapatan kapasitas, tetapi sebagai piutang dengan pendapatan bunga efektif; keputusan ini harus ditetapkan lebih dulu (PR-E4.1) karena mengubah pos aset, pendapatan, dan penyusutan. Varian ritel dan subsidi tarif tidak termasuk paket ini."
+  }
+}

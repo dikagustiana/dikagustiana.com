@@ -1,0 +1,47 @@
+dimensi,lingkup,anggota,atribut
+p,E3,bir dan malt,
+p,E3,anggur,
+p,E3,spirit dan minuman campuran,
+c,E3,distributor berizin,
+c,E3,pengecer berizin,
+s,E3,fermentasi dan distilasi,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pematangan,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pembotolan dan pita,L2.E3.BASIS_UPAH=JAM
+m,E3,molase dan gula,
+m,E3,malt dan biji-bijian,
+m,E3,buah dan anggur,
+m,E3,ragi dan bahan pembantu,
+m,E3,tutup dan label,
+b,E3,ampas dan ragi bekas,
+b,E3,karbon dioksida,
+j,E3,uap proses,
+j,E3,listrik proses,
+q,E3,botol beredar,
+q,E3,krat,
+q,E3,keg,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan sanitasi,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,tangki fermentasi dan distilasi,L1.11.TUJUAN=PABRIK
+a,L1,lini pembotolan baru,L1.11.TUJUAN=PABRIK
+a,L1,truk distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang barang jadi sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

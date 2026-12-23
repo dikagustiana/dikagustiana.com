@@ -1,0 +1,843 @@
+{
+ "slug": "ops62",
+ "file_code": "OPS-62-waste-and-environmental-services",
+ "title": "Pengelolaan limbah dan lingkungan (Waste and environmental services)",
+ "summary": {
+  "ringkasan": "Perusahaan pengelolaan limbah dan lingkungan: kontrak dan izin, pengangkutan limbah dari penghasil dengan armada dan kru, penimbangan dan penerimaan di fasilitas, pengolahan atau penimbunan, penjualan material hasil daur ulang atau energi, pemantauan lingkungan, sampai penagihan per ton atau per bulan. Uang digerakkan oleh trip armada dan oleh kapasitas fasilitas (airspace, jam mesin) yang dipakai ton demi ton.",
+  "batas": "Mulai dari kontrak dan izin dengan penghasil limbah; berhenti saat tonase ditagih dan pendapatan diakui. Bukan bagian siklus ini: penagihan dan piutang (R2C), pembelian armada dan bahan kimia (P2P, FA), gaji bulanan (PAY). Batas HPP untuk pohon UE: HPP = biaya angkut (BBM, kru, perawatan), biaya olah dan bahan kimia, pemantauan lingkungan fasilitas, penyusutan dan amortisasi kapasitas, penyisihan penutupan dan pasca-penutupan; di luar HPP = denda dan sanksi, pemasaran, bunga, akresi provisi (beban keuangan). Di luar paket: varian BOT dengan pemerintah daerah (konsesi, bila diperlukan pakai paket konsesi).",
+  "varian": "limbah padat domestik dan komersial · limbah industri dan B3 · daur ulang dan pemulihan material · pengolahan air limbah · lahan urug (landfill) atau insinerasi · kerja sama pengelolaan dengan pemerintah daerah (BOT) dinyatakan di luar paket",
+  "sumber": "Engine final: E5 (kapasitas × waktu) pemilik pendapatan seluruh kanal (jasa per ton, retainer, penjualan material pulihan); E6 (armada dan trip) hanya menggerakkan biaya armada, harga nol. Tidak ada modul IDX yang sudah jadi untuk sub-industri ini; angka contoh dikosongkan. Standar: PSAK 115 pendapatan, PSAK 237 provisi (penutupan dan pasca-penutupan), PSAK 216 aset tetap, PSAK 116 sewa.",
+  "cara_baca": "Tiap halaman OP-E adalah satu tahap operasi. Engine final: E5 memiliki pendapatan semua kanal (jasa per ton, retainer, material pulihan) dan biaya fasilitas (ton terolah per kapasitas tersedia, amortisasi airspace); E6 hanya menggerakkan biaya armada (BBM, kru, perawatan per trip dan per km) dengan harga nol, sehingga pendapatan tidak dihitung dua kali. Tipping fee dan surcharge di OP-E3.4 hanya dasar tagihan; pendapatan diakui sekali di OP-E6.2. Usul tambahan lapis 1: provisi penutupan dan pasca-penutupan lahan urug (BS) dengan beban penyisihan di HPP dan akresi di beban keuangan; dana jaminan reklamasi sebagai kas dibatasi berarus investasi; amortisasi kapasitas (unit of production); penjualan material daur ulang sebagai pos terpisah dari jasa. Akar pohon UE adalah laba kotor dengan batas HPP tertulis di batas; halaman FSLI map memuat pembanding model lawan data terukur atau buku besar."
+ },
+ "connections": [
+  "OP-E6 tagihan per ton -> R2C (faktur dan piutang)",
+  "OP-E5 pembelian bahan kimia, solar, suku cadang -> P2P",
+  "OP-E7 penyusutan armada dan fasilitas -> FA",
+  "OP-E7 provisi penutupan -> pelaporan keuangan (PSAK provisi)",
+  "OP-E2 BBM -> UE (biaya per ton-km)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Kontrak, izin, dan tarif",
+   "varian": "semua varian",
+   "tujuan": "Mengamankan izin operasi dan menetapkan kontrak serta tarif layanan per penghasil limbah",
+   "pemicu": "Calon pelanggan atau perpanjangan izin dan kontrak",
+   "frek": "Per kontrak; izin berkala",
+   "ue_ringkas": "Tarif per ton atau per bulan dan izin yang berlaku menentukan pendapatan per ton; izin lewat masa berlaku menghentikan seluruh pendapatan.",
+   "start": "Permintaan layanan atau kontrak berakhir",
+   "end": "Kontrak aktif dan izin berlaku",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf komersial",
+     "text": "Mencatat permintaan: jenis limbah, perkiraan tonase per bulan, lokasi penghasil, frekuensi angkut.",
+     "doc": "Formulir permintaan layanan",
+     "data": "jenis limbah, ton/bulan, frekuensi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf lingkungan",
+     "text": "Mengklasifikasi limbah (non-B3 atau B3) dan memastikan izin pengangkutan, pengolahan, atau penimbunan perusahaan mencakup jenis itu.",
+     "doc": "Matriks izin vs jenis limbah",
+     "data": "jenis izin, masa berlaku",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf komersial",
+     "text": "Menyusun tarif: per ton, per angkut, atau retainer bulanan; menambah komponen jarak dan surcharge untuk limbah khusus.",
+     "doc": "Penawaran dan daftar tarif",
+     "data": "tarif (Rp/ton atau Rp/bulan)",
+     "ue": "yield_per_unit = tarif ÷ ton",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Manajer operasi",
+     "text": "Menilai kapasitas armada dan fasilitas untuk volume baru dan menyetujui kelayakan.",
+     "doc": "Persetujuan kapasitas",
+     "data": "ton/bulan vs kapasitas",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer komersial",
+     "text": "Menandatangani kontrak; kontrak dengan pembayaran di muka atau jaminan dicatat sebagai uang muka pelanggan.",
+     "doc": "Kontrak layanan",
+     "data": "jangka kontrak, uang muka",
+     "fsli": "Pendapatan diterima di muka",
+     "ue": "kewajiban kontrak per ton",
+     "sistem": "Sistem kontrak",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Penjadwalan dan pengumpulan",
+   "varian": "limbah padat, limbah industri",
+   "tujuan": "Menjadwalkan rute dan armada dan mengambil limbah dari penghasil",
+   "pemicu": "Jadwal rute atau permintaan angkut",
+   "frek": "Harian",
+   "ue_ringkas": "Rute dan BBM per ton-km menentukan biaya angkut per ton; kaki kosong dan jam tunggu menggerus margin.",
+   "start": "Jadwal angkut terbit",
+   "end": "Limbah termuat dan berangkat ke fasilitas",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Dispatcher",
+     "text": "Menyusun rute harian dari jadwal kontrak dan permintaan khusus; menugaskan truk dan kru.",
+     "doc": "Jadwal rute",
+     "data": "titik angkut, truk, kru",
+     "ue": "fleet_utilisation = hari jalan ÷ hari tersedia",
+     "sistem": "Aplikasi rute",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Admin BBM",
+     "text": "Mengisi BBM dengan voucher atau kartu BBM dan mencatat liter serta odometer.",
+     "doc": "Voucher BBM",
+     "data": "liter, odometer (km)",
+     "fsli": "Beban pokok – BBM",
+     "ue": "fuel_cost_per_unit = liter × harga ÷ ton-km",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Kru",
+     "text": "Memuat limbah di titik penghasil, menimbang atau menaksir volume, dan memeriksa kemasan atau label (limbah B3 wajib berkemasan dan berlabel).",
+     "doc": "Tiket angkut, manifest",
+     "data": "ton atau volume muat, label",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Kepala kru",
+     "text": "Mencatat jam kerja kru dan lembur, uang jalan, serta tol atau retribusi.",
+     "doc": "Lembar kerja kru",
+     "data": "jam kru, lembur, uang jalan",
+     "fsli": "Beban pokok – upah dan lembur kru",
+     "ue": "biaya kru per trip",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Dispatcher",
+     "text": "Menutup trip dengan jam kembali, km, dan titik yang gagal diangkut (penghasil tidak siap).",
+     "doc": "Log trip",
+     "data": "km, trip selesai, titik gagal",
+     "ue": "trip per truk per hari",
+     "sistem": "GPS",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Penerimaan dan penimbangan di fasilitas",
+   "varian": "semua varian",
+   "tujuan": "Menerima kiriman di fasilitas, memverifikasi, dan menimbang",
+   "pemicu": "Truk tiba di gerbang fasilitas",
+   "frek": "Per kiriman",
+   "ue_ringkas": "Berat timbang adalah dasar tagihan per ton dan dasar pengurangan kapasitas fasilitas; kiriman tertolak mengurangi pendapatan dan menimbulkan biaya pengembalian.",
+   "start": "Truk tiba",
+   "end": "Tiket timbang diterbitkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Petugas gerbang",
+     "text": "Memeriksa dokumen kiriman (manifest untuk limbah B3) dan menyocokkan dengan kontrak dan izin.",
+     "doc": "Manifest, surat jalan",
+     "data": "nomor manifest, penghasil",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Petugas lab atau QC",
+     "text": "Mengambil contoh dan menguji kesesuaian karakter limbah; limbah di luar spesifikasi ditolak atau dikenai surcharge.",
+     "doc": "Hasil uji penerimaan",
+     "data": "parameter uji, lolos atau tolak",
+     "ue": "penolakan % = ton tolak ÷ ton datang",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Operator timbangan",
+     "text": "Menimbang truk masuk dan keluar; selisih adalah berat bersih limbah.",
+     "doc": "Tiket timbang",
+     "data": "berat kotor, tara, berat bersih (t)",
+     "ue": "ton diterima = kotor − tara",
+     "sistem": "Jembatan timbang",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Operator timbangan",
+     "text": "Mencatat surcharge atau pengurangan tarif untuk limbah khusus dan ton yang ditolak sebagai dasar tagihan (pendapatan baru diakui di OP-E6.2).",
+     "doc": "Berita acara penerimaan",
+     "data": "ton tolak, surcharge (Rp, dasar tagihan)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Admin fasilitas",
+     "text": "Merekap tonase harian per penghasil dan per jenis limbah, lalu menyerahkannya ke penagihan.",
+     "doc": "Rekap timbang harian",
+     "data": "ton per penghasil per jenis",
+     "ue": "ton ditagih",
+     "sistem": "Sistem timbangan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Pengolahan, penimbunan, dan pemulihan material",
+   "varian": "lahan urug, insinerasi, daur ulang, air limbah",
+   "tujuan": "Mengolah atau menimbun limbah dan memulihkan material atau energi yang dapat dijual",
+   "pemicu": "Limbah diterima dan ditimbang",
+   "frek": "Harian",
+   "ue_ringkas": "Kapasitas fasilitas dipakai ton demi ton: biaya mesin, bahan kimia, dan airspace terpakai per ton; material pulihan menjadi pendapatan kedua.",
+   "start": "Limbah diterima",
+   "end": "Residu ditimbun dan material pulihan masuk stok",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Supervisor fasilitas",
+     "text": "Menjadwalkan limbah ke jalur olah: sortir, pencacahan, insinerasi, kompos, atau sel penimbunan sesuai jenis.",
+     "doc": "Rencana olah harian",
+     "data": "ton per jalur",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator fasilitas",
+     "text": "Mencatat pemakaian bahan kimia, listrik, dan solar alat berat per jalur.",
+     "doc": "Log pemakaian",
+     "data": "kg bahan, kWh, liter solar",
+     "fsli": "Beban pokok – biaya pengolahan dan bahan kimia",
+     "ue": "biaya olah per ton",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Operator fasilitas",
+     "text": "Memilah material yang dapat dijual (logam, plastik, kertas, kompos, energi) dan menimbangnya ke gudang material.",
+     "doc": "Tiket material pulihan",
+     "data": "kg material per jenis",
+     "fsli": "Persediaan material daur ulang",
+     "ue": "rasio pemulihan = ton pulih ÷ ton masuk",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Surveyor",
+     "text": "Mengukur volume sel timbun yang terpakai (survei topografi berkala) untuk dasar amortisasi kapasitas.",
+     "doc": "Laporan survei volume",
+     "data": "m3 terpakai, m3 sisa",
+     "fsli": "Beban pokok – amortisasi kapasitas lahan urug",
+     "ue": "amortisasi per ton = nilai sel ÷ kapasitas total",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Supervisor fasilitas",
+     "text": "Merekap ton masuk, ton terolah, ton residu, dan jam alat operasi vs jam tersedia.",
+     "doc": "Laporan produksi harian",
+     "data": "ton olah, jam alat",
+     "ue": "utilisasi fasilitas = jam operasi ÷ jam tersedia",
+     "sistem": "Sistem fasilitas",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Pemantauan lingkungan dan kepatuhan",
+   "varian": "semua varian",
+   "tujuan": "Memantau emisi, lindi, dan kepatuhan izin serta melaporkannya ke regulator",
+   "pemicu": "Jadwal pemantauan atau kejadian",
+   "frek": "Bulanan; triwulanan",
+   "ue_ringkas": "Biaya pemantauan dan denda ketidakpatuhan adalah biaya tetap semi-variabel; pelanggaran izin berisiko menghentikan operasi.",
+   "start": "Jadwal pemantauan jatuh tempo",
+   "end": "Laporan kepatuhan terkirim",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf lingkungan",
+     "text": "Mengambil contoh air lindi, air tanah, emisi udara, dan kebisingan sesuai persetujuan lingkungan.",
+     "doc": "Berita acara pengambilan contoh",
+     "data": "titik, parameter, tanggal",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Laboratorium eksternal",
+     "text": "Menguji contoh dan menerbitkan hasil; hasil di atas baku mutu memicu tindakan korektif.",
+     "doc": "Laporan hasil uji",
+     "data": "hasil vs baku mutu",
+     "fsli": "Beban pokok – pemantauan lingkungan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf lingkungan",
+     "text": "Mencatat biaya pengolahan lindi dan tindakan korektif, serta denda atau sanksi bila ada.",
+     "doc": "Laporan tindakan korektif",
+     "data": "biaya korektif (Rp), denda (Rp)",
+     "fsli": "Beban lain-lain – denda dan sanksi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Manajer lingkungan",
+     "text": "Memperbarui estimasi biaya penutupan dan pasca-penutupan lahan urug dan memperbarui provisi; penyisihan tahun berjalan dibebankan ke beban pokok sesuai kapasitas terpakai.",
+     "doc": "Kalkulasi provisi penutupan",
+     "data": "estimasi biaya, tahun, diskonto",
+     "fsli": "Provisi penutupan dan pasca-penutupan; Beban pokok – penyisihan penutupan dan pasca-penutupan",
+     "ue": "provisi = estimasi × (kapasitas terpakai ÷ total), didiskonto",
+     "_t": "S"
+    },
+    {
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mengakui akresi diskonto provisi penutupan dan pasca-penutupan sebagai beban keuangan, dan menyesuaikan provisi bila diskonto atau estimasi berubah (perubahan ditambahkan ke biaya aset sel timbun sepanjang berlaku).",
+     "doc": "Jurnal akresi provisi",
+     "data": "saldo awal provisi, tingkat diskonto, akresi (Rp)",
+     "fsli": "Beban keuangan – akresi provisi",
+     "ue": "akresi = saldo provisi × tingkat diskonto",
+     "n": 5,
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Manajer lingkungan",
+     "text": "Mengirim laporan pelaksanaan persetujuan lingkungan dan neraca limbah ke regulator.",
+     "doc": "Laporan kepatuhan",
+     "data": "ton masuk, ton olah, residu",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Penagihan dan pengakuan pendapatan",
+   "varian": "semua varian",
+   "tujuan": "Menagih layanan dan mengakui pendapatan ke periode yang benar",
+   "pemicu": "Akhir periode tagih",
+   "frek": "Bulanan",
+   "ue_ringkas": "Pendapatan per ton = tonase timbang × tarif; ton yang lolos penagihan adalah kebocoran langsung; uang muka diakui seiring layanan.",
+   "start": "Akhir periode tagih",
+   "end": "Faktur terbit dan pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Admin penagihan",
+     "text": "Menarik rekap timbang bulan ini per penghasil dan mencocokkan dengan jadwal kontrak.",
+     "doc": "Rekap timbang",
+     "data": "ton per penghasil",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Admin penagihan",
+     "text": "Menghitung tagihan: ton × tarif, retainer bulanan, surcharge, dikurangi ton ditolak.",
+     "doc": "Draf faktur",
+     "data": "tagihan (Rp)",
+     "fsli": "Pendapatan usaha – jasa pengelolaan limbah",
+     "ue": "pendapatan per ton",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Admin penjualan material",
+     "text": "Menjual material pulihan atau energi ke pembeli dan menerbitkan faktur terpisah dari jasa.",
+     "doc": "Faktur penjualan material",
+     "data": "kg terjual, harga (Rp/kg)",
+     "fsli": "Pendapatan usaha – penjualan material daur ulang",
+     "ue": "harga pulih × rasio pemulihan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Mengurangi uang muka pelanggan sesuai layanan yang sudah diberikan; mengakui piutang untuk sisanya.",
+     "doc": "Jurnal pengakuan pendapatan",
+     "data": "uang muka terpakai",
+     "fsli": "Piutang usaha; Pendapatan diterima di muka",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Admin penagihan",
+     "text": "Mengirim faktur dan memantau umur piutang.",
+     "doc": "Faktur dan aging piutang",
+     "data": "umur piutang (hari)",
+     "ue": "hari piutang",
+     "sistem": "Modul R2C",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Perawatan armada dan aset fasilitas",
+   "varian": "semua varian",
+   "tujuan": "Merawat armada dan alat berat serta mencatat penyusutan dan aset fasilitas",
+   "pemicu": "Jadwal servis atau kerusakan",
+   "frek": "Per unit; bulanan",
+   "ue_ringkas": "Biaya perawatan per km dan penyusutan per ton olah adalah biaya tetap dan semi-tetap yang terbayar apa pun tonasenya.",
+   "start": "Jadwal servis atau kerusakan",
+   "end": "Unit siap pakai dan biaya tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kepala bengkel",
+     "text": "Menjadwalkan servis berkala armada dan alat berat berdasarkan km dan jam mesin.",
+     "doc": "Jadwal servis",
+     "data": "km, jam mesin",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Mekanik",
+     "text": "Memakai suku cadang dan ban dari gudang dan mencatat jam kerja mekanik.",
+     "doc": "Surat perintah kerja bengkel",
+     "data": "suku cadang, jam mekanik",
+     "fsli": "Beban pokok – perbaikan dan suku cadang",
+     "ue": "biaya perawatan per km",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan aset",
+     "text": "Menghitung penyusutan armada garis lurus dan penyusutan alat fasilitas per jam mesin.",
+     "doc": "Daftar aset tetap",
+     "data": "nilai, umur, jam mesin",
+     "fsli": "Beban pokok – penyusutan armada dan fasilitas",
+     "ue": "penyusutan per ton",
+     "sistem": "Modul FA",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan aset",
+     "text": "Mengkapitalisasi pembangunan sel penimbunan dan fasilitas pengolahan, dan menempatkan dana jaminan reklamasi bila diwajibkan (kas dibatasi, arus kas investasi).",
+     "doc": "Jurnal kapitalisasi dan penempatan dana",
+     "data": "biaya konstruksi, dana jaminan (Rp)",
+     "fsli": "Aset tetap – lahan dan sel penimbunan; Kas dibatasi – dana jaminan reklamasi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Kepala bengkel",
+     "text": "Merekap ketersediaan armada (hari siap ÷ hari kalender) dan biaya perawatan per unit.",
+     "doc": "Laporan ketersediaan armada",
+     "data": "hari siap, biaya per unit",
+     "ue": "fleet_utilisation",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Margin per ton (laba kotor per ton) = (tarif jasa + pendapatan material pulihan) − HPP per ton (angkut + olah + pemantauan fasilitas + penyisihan penutupan + amortisasi kapasitas + penyusutan); di luar HPP: denda, pemasaran, bunga, akresi provisi; dipengaruhi utilisasi armada dan fasilitas",
+  "nodes": [
+   {
+    "id": "m",
+    "label": "Laba kotor per ton",
+    "formula": "pendapatan per ton − HPP per ton",
+    "unit": "Rp/ton",
+    "lever": "hasil",
+    "fsli": "Laba kotor",
+    "_t": "N",
+    "i": "m"
+   },
+   {
+    "id": "rev",
+    "parent": "m",
+    "label": "Pendapatan per ton",
+    "formula": "jasa per ton + material pulihan per ton",
+    "unit": "Rp/ton",
+    "lever": "harga",
+    "steps": "OP-E6.2, OP-E6.3",
+    "fsli": "Pendapatan usaha",
+    "_t": "N",
+    "i": "rev"
+   },
+   {
+    "id": "svc",
+    "parent": "rev",
+    "label": "Tarif jasa per ton",
+    "formula": "tarif kontrak + surcharge",
+    "unit": "Rp/ton",
+    "lever": "harga",
+    "steps": "OP-E1.3, OP-E6.2",
+    "fsli": "Pendapatan usaha – jasa pengelolaan limbah",
+    "_t": "N",
+    "i": "svc"
+   },
+   {
+    "id": "rec",
+    "parent": "rev",
+    "label": "Pendapatan material pulihan per ton",
+    "formula": "rasio pemulihan × harga jual material",
+    "unit": "Rp/ton",
+    "lever": "harga",
+    "steps": "OP-E4.3, OP-E6.3",
+    "fsli": "Pendapatan usaha – penjualan material daur ulang",
+    "_t": "N",
+    "i": "rec"
+   },
+   {
+    "id": "cost",
+    "parent": "m",
+    "label": "HPP per ton",
+    "formula": "angkut + olah + lingkungan + kapasitas + penyusutan",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "fsli": "Beban pokok pendapatan",
+    "_t": "N",
+    "i": "cost"
+   },
+   {
+    "id": "haul",
+    "parent": "cost",
+    "label": "Biaya angkut per ton",
+    "formula": "(BBM + kru + perawatan) per trip ÷ ton per trip",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "OP-E2.2, OP-E2.4, OP-E7.2",
+    "fsli": "Beban pokok – BBM",
+    "_t": "N",
+    "i": "haul"
+   },
+   {
+    "id": "fuel",
+    "parent": "haul",
+    "label": "BBM per ton",
+    "formula": "liter per km × km × harga solar ÷ ton",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "OP-E2.2",
+    "fsli": "Beban pokok – BBM",
+    "_t": "N",
+    "i": "fuel"
+   },
+   {
+    "id": "crew",
+    "parent": "haul",
+    "label": "Kru per ton",
+    "formula": "(jam kru × tarif jam + uang jalan) ÷ ton",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "OP-E2.4",
+    "fsli": "Beban pokok – upah dan lembur kru",
+    "_t": "N",
+    "i": "crew"
+   },
+   {
+    "id": "proc",
+    "parent": "cost",
+    "label": "Biaya olah per ton",
+    "formula": "bahan kimia + energi + alat berat per ton olah",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "OP-E4.2",
+    "fsli": "Beban pokok – biaya pengolahan dan bahan kimia",
+    "_t": "N",
+    "i": "proc"
+   },
+   {
+    "id": "cap",
+    "parent": "cost",
+    "label": "Amortisasi kapasitas per ton",
+    "formula": "nilai sel timbun ÷ kapasitas total m3 × m3 per ton",
+    "unit": "Rp/ton",
+    "lever": "modal",
+    "steps": "OP-E4.4",
+    "fsli": "Beban pokok – amortisasi kapasitas lahan urug",
+    "_t": "N",
+    "i": "cap"
+   },
+   {
+    "id": "env",
+    "parent": "cost",
+    "label": "Biaya lingkungan per ton",
+    "formula": "(pemantauan + pengolahan lindi + penyisihan penutupan) ÷ ton",
+    "unit": "Rp/ton",
+    "lever": "biaya",
+    "steps": "OP-E5.2, OP-E5.4",
+    "fsli": "Beban pokok – penyisihan penutupan dan pasca-penutupan",
+    "_t": "N",
+    "i": "env"
+   },
+   {
+    "id": "dep",
+    "parent": "cost",
+    "label": "Penyusutan per ton",
+    "formula": "(penyusutan armada + fasilitas) ÷ ton",
+    "unit": "Rp/ton",
+    "lever": "modal",
+    "steps": "OP-E7.3",
+    "fsli": "Beban pokok – penyusutan armada dan fasilitas",
+    "_t": "N",
+    "i": "dep"
+   },
+   {
+    "id": "eff",
+    "parent": "m",
+    "label": "Memo: Produktivitas aset",
+    "formula": "trip per truk per hari; ton olah per jam alat",
+    "lever": "kapasitas",
+    "steps": "OP-E2.1, OP-E4.5",
+    "_t": "N",
+    "i": "eff"
+   },
+   {
+    "id": "rej",
+    "parent": "eff",
+    "label": "Memo: Ton ditolak",
+    "formula": "ton tolak ÷ ton datang",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E3.2, OP-E3.4",
+    "_t": "N",
+    "i": "rej"
+   },
+   {
+    "id": "dso",
+    "parent": "m",
+    "label": "Memo: Hari piutang",
+    "formula": "piutang ÷ pendapatan × hari",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "OP-E6.5",
+    "fsli": "Piutang usaha",
+    "_t": "N",
+    "i": "dso"
+   }
+  ],
+  "catatan": "Biaya fasilitas (penyusutan, pemantauan, provisi) hampir tetap; karena itu margin turun cepat bila ton masuk di bawah kapasitas. Pendapatan material pulihan bergerak mengikuti harga komoditas dan di luar kendali operasi."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan usaha – jasa pengelolaan limbah",
+    "lk": "P&L",
+    "steps": "OP-E3.4, OP-E6.2",
+    "driver": "ton timbang × tarif (+ surcharge dan retainer, dasar tagihan OP-E3.4)",
+    "var": "yield_per_unit"
+   },
+   {
+    "fsli": "Pendapatan usaha – penjualan material daur ulang",
+    "lk": "P&L",
+    "steps": "OP-E6.3",
+    "driver": "kg terjual × harga",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – BBM",
+    "lk": "P&L",
+    "steps": "OP-E2.2",
+    "driver": "liter × harga",
+    "var": "fuel_cost_per_unit"
+   },
+   {
+    "fsli": "Beban pokok – upah dan lembur kru",
+    "lk": "P&L",
+    "steps": "OP-E2.4",
+    "driver": "jam kru × tarif + uang jalan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – biaya pengolahan dan bahan kimia",
+    "lk": "P&L",
+    "steps": "OP-E4.2",
+    "driver": "ton olah × biaya per ton",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – perbaikan dan suku cadang",
+    "lk": "P&L",
+    "steps": "OP-E7.2",
+    "driver": "km atau jam mesin × biaya per satuan",
+    "var": "cost_per_capacity_unit_ex_fuel"
+   },
+   {
+    "fsli": "Beban pokok – penyusutan armada dan fasilitas",
+    "lk": "P&L",
+    "steps": "OP-E7.3",
+    "driver": "nilai ÷ umur; jam mesin",
+    "var": "depreciation"
+   },
+   {
+    "fsli": "Beban pokok – amortisasi kapasitas lahan urug",
+    "lk": "P&L",
+    "steps": "OP-E4.4",
+    "driver": "m3 terpakai ÷ kapasitas total × nilai sel",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – pemantauan lingkungan",
+    "lk": "P&L",
+    "steps": "OP-E5.2",
+    "driver": "frekuensi uji × tarif lab",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban lain-lain – denda dan sanksi",
+    "lk": "P&L",
+    "steps": "OP-E5.3",
+    "driver": "kejadian ketidakpatuhan",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "OP-E6.5",
+    "driver": "faktur belum tertagih",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka",
+    "lk": "BS",
+    "steps": "OP-E1.5, OP-E6.4",
+    "driver": "uang muka pelanggan − layanan terpakai",
+    "var": "—"
+   },
+   {
+    "fsli": "Persediaan material daur ulang",
+    "lk": "BS",
+    "steps": "OP-E4.3",
+    "driver": "kg di gudang × biaya",
+    "var": "—"
+   },
+   {
+    "fsli": "Provisi penutupan dan pasca-penutupan",
+    "lk": "BS",
+    "steps": "OP-E5.4",
+    "driver": "estimasi biaya × kapasitas terpakai, didiskonto",
+    "var": "—"
+   },
+   {
+    "fsli": "Kas dibatasi – dana jaminan reklamasi",
+    "lk": "BS",
+    "steps": "OP-E7.4",
+    "driver": "penempatan sesuai ketentuan izin; arus kas investasi, bukan kas operasi",
+    "var": "—"
+   },
+   {
+    "fsli": "Aset tetap – lahan dan sel penimbunan",
+    "lk": "BS",
+    "steps": "OP-E7.4",
+    "driver": "biaya konstruksi kapitalisasi − amortisasi",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – penyisihan penutupan dan pasca-penutupan",
+    "lk": "P&L",
+    "steps": "OP-E5.4",
+    "driver": "estimasi biaya × (m3 terpakai periode ÷ kapasitas total)",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban keuangan – akresi provisi",
+    "lk": "P&L",
+    "steps": "OP-E5.5",
+    "driver": "saldo provisi × tingkat diskonto",
+    "var": "—"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Ton timbang = ton ditagih",
+    "model": "Σ berat bersih di tiket timbang (OP-E3.3)",
+    "lapor": "Σ ton di faktur penagihan (OP-E6.2)",
+    "selisih": "harus 0 setelah ton ditolak dan ton internal dikeluarkan",
+    "status": "Cek struktural: tidak ada ton lupa ditagih"
+   },
+   {
+    "cek": "Pendapatan jasa model lawan buku besar",
+    "model": "Σ ton ditagih × tarif kontrak + retainer (OP-E6.2)",
+    "lapor": "saldo akun pendapatan jasa di buku besar",
+    "selisih": "selisih di luar pembulatan = diselidiki (ton atau tarif salah)",
+    "status": "Pembanding model lawan GL, bulanan"
+   },
+   {
+    "cek": "Volume terpakai sel vs ton masuk",
+    "model": "Σ ton residu ÷ kepadatan (OP-E4.4)",
+    "lapor": "volume hasil survei topografi (OP-E4.4)",
+    "selisih": "selisih di luar kewajaran = diselidiki",
+    "status": "Pembanding model lawan survei lapangan, triwulanan"
+   },
+   {
+    "cek": "BBM model lawan tagihan pemasok",
+    "model": "liter voucher × harga (OP-E2.2)",
+    "lapor": "tagihan pemasok BBM atau kartu BBM",
+    "selisih": "selisih di luar toleransi = diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar, bulanan"
+   },
+   {
+    "cek": "Berat manifest vs berat diterima",
+    "model": "ton di manifest limbah B3 (OP-E2.3)",
+    "lapor": "ton timbang di fasilitas (OP-E3.3)",
+    "selisih": "selisih = kehilangan atau pemalsuan, diselidiki",
+    "status": "Pembanding dokumen penghasil lawan timbang, per kiriman"
+   },
+   {
+    "cek": "Saldo provisi penutupan",
+    "model": "estimasi biaya × kapasitas terpakai, didiskonto, ditambah akresi (OP-E5.4, OP-E5.5)",
+    "lapor": "saldo provisi di buku besar",
+    "selisih": "harus 0 setelah jurnal penyesuaian",
+    "status": "Cek sub-ledger lawan GL, tahunan"
+   }
+  ],
+  "catatan": "Belum ada angka klien dan tidak ada modul IDX untuk sub-industri ini sehingga tidak ada benchmark. Provisi penutupan hanya relevan untuk varian lahan urug. Dana jaminan reklamasi adalah kas dibatasi dengan arus kas investasi."
+ }
+}

@@ -1,0 +1,358 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,18000
+L1.9.HC_DASAR,k=LANGSUNG,*,440
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,40
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3600000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,35
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,7000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,25
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,60000000
+L1.9.IMBALAN_KERJA,,2027-02,60000000
+L1.9.IMBALAN_KERJA,,2027-03,60000000
+L1.9.BAYAR_PESANGON,,2027-02,80000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,40000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,75000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,8000000
+L1.8.PROMOSI_DASAR,,*,10000000
+L1.14.DPO_BAHAN,,*,7
+L1.14.DPO_LAIN,,*,15
+L1.11.TUJUAN,a=mesin dan instalasi PKS,*,PABRIK
+L1.11.UMUR,a=mesin dan instalasi PKS,*,240
+L1.11.TGL,a=mesin dan instalasi PKS,*,2019-01
+L1.11.HARGA_AWAL,a=mesin dan instalasi PKS,*,85000000000
+L1.11.AKUM_AWAL,a=mesin dan instalasi PKS,*,34000000000
+L1.11.TUJUAN,a=boiler dan turbin baru,*,PABRIK
+L1.11.UMUR,a=boiler dan turbin baru,*,120
+L1.11.NILAI_SISA,a=boiler dan turbin baru,*,100000000
+L1.11.TUJUAN,a=truk tangki CPO,*,JUAL
+L1.11.UMUR,a=truk tangki CPO,*,96
+L1.11.NILAI_SISA,a=truk tangki CPO,*,240000000
+L1.11.TGL,a=truk tangki CPO,*,2023-01
+L1.11.HARGA_AWAL,a=truk tangki CPO,*,2400000000
+L1.11.AKUM_AWAL,a=truk tangki CPO,*,960000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,300000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,150000000
+L1.11.BULAN_SIAP,a=boiler dan turbin baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk tangki CPO,*,2027-03
+L1.11.HASIL_JUAL,a=truk tangki CPO,2027-03,1300000000
+L1.12.TUJUAN_SEWA,l=tangki timbun sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=tangki timbun sewaan,*,2027-02
+L1.12.MASA_SEWA,l=tangki timbun sewaan,*,24
+L1.12.DISKONTO,l=tangki timbun sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=tangki timbun sewaan,2027-02,150000000
+L1.12.BAYAR_SEWA,l=tangki timbun sewaan,2027-03,150000000
+L1.12.PREPAID_BAYAR,,2027-01,240000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.ANGSURAN,f=kredit investasi,2027-01,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,400000000
+L1.12.PLAFON,f=rekening koran,*,20000000000
+L1.12.KAS_MIN,,*,8000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.6
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,40000000
+L1.13.PPH25,,2027-01,900000000
+L1.15.PDPT_BUNGA,,2027-01,8000000
+L1.13.KOREKSI,,2027-02,40000000
+L1.13.PPH25,,2027-02,900000000
+L1.15.PDPT_BUNGA,,2027-02,8000000
+L1.13.KOREKSI,,2027-03,40000000
+L1.13.PPH25,,2027-03,900000000
+L1.15.PDPT_BUNGA,,2027-03,8000000
+L1.15.LAIN_LAIN,,2027-02,12000000
+L1.13.DIVIDEN,,2027-03,12000000000
+L1.11.CAPEX,a=boiler dan turbin baru,2027-01,1500000000
+L1.11.CAPEX,a=boiler dan turbin baru,2027-02,1000000000
+L1.11.TUJUAN,a=jalan jembatan dan bangunan kebun,*,PABRIK
+L1.11.UMUR,a=jalan jembatan dan bangunan kebun,*,240
+L1.11.TGL,a=jalan jembatan dan bangunan kebun,*,2015-07
+L1.11.HARGA_AWAL,a=jalan jembatan dan bangunan kebun,*,30000000000
+L1.11.AKUM_AWAL,a=jalan jembatan dan bangunan kebun,*,17000000000
+L1.8.KIRIM_UNIT,c=kilang dan pembeli domestik,*,120
+L1.14.CKPN_PCT,c=kilang dan pembeli domestik,*,0.003
+L1.14.DSO,c=kilang dan pembeli domestik,*,14
+L1.13.PORSI_KENA_PPN,c=kilang dan pembeli domestik,*,1
+L1.8.KIRIM_UNIT,c=pembeli ekspor,*,250
+L1.8.KOMISI_PCT,c=pembeli ekspor,*,0.005
+L1.14.CKPN_PCT,c=pembeli ekspor,*,0.002
+L1.14.DSO,c=pembeli ekspor,*,30
+L1.13.PORSI_KENA_PPN,c=pembeli ekspor,*,0
+L1.8.KIRIM_UNIT,c=pabrik kelapa sawit pihak ketiga,*,60
+L1.14.CKPN_PCT,c=pabrik kelapa sawit pihak ketiga,*,0.005
+L1.14.DSO,c=pabrik kelapa sawit pihak ketiga,*,7
+L1.13.PORSI_KENA_PPN,c=pabrik kelapa sawit pihak ketiga,*,1
+L3.PRD09.LUAS_BLOK,h=blok tanaman belum menghasilkan,2027-01,400
+L3.PRD09.LUAS_BLOK,h=blok tanaman belum menghasilkan,2027-02,450
+L3.PRD09.LUAS_BLOK,h=blok tanaman belum menghasilkan,2027-03,450
+L3.PRD09.POKOK_HA,h=blok tanaman belum menghasilkan,*,136
+L3.PRD09.HAMPARAN_BLOK,h=blok tanaman belum menghasilkan,*,hamparan tanaman belum menghasilkan
+L3.PRD09.LUAS_TANAM,h=blok tanaman belum menghasilkan,2027-01,0
+L3.PRD09.LUAS_TANAM,h=blok tanaman belum menghasilkan,2027-02,50
+L3.PRD09.LUAS_TANAM,h=blok tanaman belum menghasilkan,2027-03,0
+L3.PRD09.UMUR_TANAM,h=blok tanaman belum menghasilkan,*,365
+L3.PRD09.HARGA_BIBIT,h=blok tanaman belum menghasilkan,*,45000
+L3.PRD09.AFKIR_BIBIT_PCT,h=blok tanaman belum menghasilkan,*,0.03
+L3.PRD09.MORT_POKOK,h=blok tanaman belum menghasilkan,*,0.0008
+L3.PRD09.PORSI_KAPITAL_BLOK,h=blok tanaman belum menghasilkan,*,1
+L3.PRD09.PORSI_TM,h=blok tanaman belum menghasilkan,*,0
+L3.PRD09.UMUR_EKONOMIS,h=blok tanaman belum menghasilkan,*,9125
+L3.PRD09.HK_HA_TAHUN,h=blok tanaman belum menghasilkan,*,60
+L3.PRD09.DOSIS_TAHUN,h=blok tanaman belum menghasilkan|m=pupuk,*,3
+L3.PRD09.DOSIS_TAHUN,h=blok tanaman belum menghasilkan|m=herbisida dan pestisida,*,0.4
+L3.PRD09.BAURAN_TBS,h=blok tanaman belum menghasilkan|p=TBS panen kebun,*,1
+L2.E4.PORSI_BULAN,h=blok tanaman belum menghasilkan,*,0.5
+L3.PRD09.LUAS_BLOK,h=blok tanaman menghasilkan muda,*,700
+L3.PRD09.POKOK_HA,h=blok tanaman menghasilkan muda,*,136
+L3.PRD09.HAMPARAN_BLOK,h=blok tanaman menghasilkan muda,*,hamparan tanaman menghasilkan
+L3.PRD09.MORT_POKOK,h=blok tanaman menghasilkan muda,*,0.0003
+L3.PRD09.PORSI_KAPITAL_BLOK,h=blok tanaman menghasilkan muda,*,0
+L3.PRD09.PORSI_TM,h=blok tanaman menghasilkan muda,*,1
+L3.PRD09.UMUR_EKONOMIS,h=blok tanaman menghasilkan muda,*,9125
+L3.PRD09.HK_HA_TAHUN,h=blok tanaman menghasilkan muda,*,45
+L3.PRD09.DOSIS_TAHUN,h=blok tanaman menghasilkan muda|m=pupuk,*,6
+L3.PRD09.DOSIS_TAHUN,h=blok tanaman menghasilkan muda|m=herbisida dan pestisida,*,0.12
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan muda,2027-01,0.028
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan muda,2027-02,0.024
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan muda,2027-03,0.03
+L3.PRD09.BJR,h=blok tanaman menghasilkan muda,*,11
+L3.PRD09.BAURAN_TBS,h=blok tanaman menghasilkan muda|p=TBS panen kebun,*,1
+L2.E4.PORSI_BULAN,h=blok tanaman menghasilkan muda,*,0.5
+L3.PRD09.LUAS_BLOK,h=blok tanaman menghasilkan prima,*,1300
+L3.PRD09.POKOK_HA,h=blok tanaman menghasilkan prima,*,130
+L3.PRD09.HAMPARAN_BLOK,h=blok tanaman menghasilkan prima,*,hamparan tanaman menghasilkan
+L3.PRD09.MORT_POKOK,h=blok tanaman menghasilkan prima,*,0.0003
+L3.PRD09.PORSI_KAPITAL_BLOK,h=blok tanaman menghasilkan prima,*,0
+L3.PRD09.PORSI_TM,h=blok tanaman menghasilkan prima,*,1
+L3.PRD09.UMUR_EKONOMIS,h=blok tanaman menghasilkan prima,*,9125
+L3.PRD09.HK_HA_TAHUN,h=blok tanaman menghasilkan prima,*,50
+L3.PRD09.DOSIS_TAHUN,h=blok tanaman menghasilkan prima|m=pupuk,*,8
+L3.PRD09.DOSIS_TAHUN,h=blok tanaman menghasilkan prima|m=herbisida dan pestisida,*,0.12
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan prima,2027-01,0.024
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan prima,2027-02,0.02
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan prima,2027-03,0.026
+L3.PRD09.BJR,h=blok tanaman menghasilkan prima,*,20
+L3.PRD09.BAURAN_TBS,h=blok tanaman menghasilkan prima|p=TBS panen kebun,*,1
+L2.E4.PORSI_BULAN,h=blok tanaman menghasilkan prima,*,0.5
+L3.PRD09.LUAS_BLOK,h=blok tanaman menghasilkan tua,*,600
+L3.PRD09.POKOK_HA,h=blok tanaman menghasilkan tua,*,120
+L3.PRD09.HAMPARAN_BLOK,h=blok tanaman menghasilkan tua,*,hamparan tanaman menghasilkan
+L3.PRD09.MORT_POKOK,h=blok tanaman menghasilkan tua,*,0.0006
+L3.PRD09.PORSI_KAPITAL_BLOK,h=blok tanaman menghasilkan tua,*,0
+L3.PRD09.PORSI_TM,h=blok tanaman menghasilkan tua,*,1
+L3.PRD09.UMUR_EKONOMIS,h=blok tanaman menghasilkan tua,*,9125
+L3.PRD09.HK_HA_TAHUN,h=blok tanaman menghasilkan tua,*,45
+L3.PRD09.DOSIS_TAHUN,h=blok tanaman menghasilkan tua|m=pupuk,*,6
+L3.PRD09.DOSIS_TAHUN,h=blok tanaman menghasilkan tua|m=herbisida dan pestisida,*,0.15
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan tua,2027-01,0.016
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan tua,2027-02,0.013
+L3.PRD09.JANJANG_POKOK_HARI,h=blok tanaman menghasilkan tua,2027-03,0.017
+L3.PRD09.BJR,h=blok tanaman menghasilkan tua,*,26
+L3.PRD09.BAURAN_TBS,h=blok tanaman menghasilkan tua|p=TBS panen kebun,*,1
+L2.E4.PORSI_BULAN,h=blok tanaman menghasilkan tua,*,0.5
+L3.PRD09.JAM_PER_HK,,*,7
+L3.PRD09.JML_ANCAK,s=hamparan tanaman belum menghasilkan,*,100
+L3.PRD09.POKOK_ANCAK,s=hamparan tanaman belum menghasilkan,*,600
+L3.PRD09.PEMANEN_ANCAK,s=hamparan tanaman belum menghasilkan,*,0.5
+L3.PRD09.BORONG_RAWAT,s=hamparan tanaman belum menghasilkan,*,4
+L2.E4.JAM_ORANG_HARI,s=hamparan tanaman belum menghasilkan,*,7
+L3.PRD09.JML_ANCAK,s=hamparan tanaman menghasilkan,*,1000
+L3.PRD09.POKOK_ANCAK,s=hamparan tanaman menghasilkan,*,350
+L3.PRD09.PEMANEN_ANCAK,s=hamparan tanaman menghasilkan,*,0.4
+L3.PRD09.BORONG_RAWAT,s=hamparan tanaman menghasilkan,*,2
+L3.PRD09.PREMI_JANJANG,s=hamparan tanaman menghasilkan,*,400
+L2.E4.JAM_ORANG_HARI,s=hamparan tanaman menghasilkan,*,7
+L2.E4.HC_HARIAN,,*,40
+L3.PRD09.HARGA_PUPUK,,2027-01,7200
+L3.PRD09.HARGA_PUPUK,,2027-02,7200
+L3.PRD09.HARGA_PUPUK,,2027-03,7500
+L3.PRD09.HARGA_HERBISIDA,,*,85000
+L3.PRD09.DIO_BAHAN_KEBUN,m=pupuk,*,20
+L3.PRD09.DIO_BAHAN_KEBUN,m=herbisida dan pestisida,*,30
+L2.E4.SELISIH_PAKAI,m=pupuk,*,0.02
+L3.PRD09.HARGA_TBS_LUAR,p=TBS panen kebun,2027-01,2620
+L3.PRD09.HARGA_TBS_LUAR,p=TBS panen kebun,2027-02,2580
+L3.PRD09.HARGA_TBS_LUAR,p=TBS panen kebun,2027-03,2680
+L3.PRD09.DIO_TBS_KEBUN,p=TBS panen kebun,*,0.5
+L2.E4.SUSUT_PCT,p=TBS panen kebun,*,0.01
+L2.E4.SUSUT_PROSES,p=TBS panen kebun,*,0.01
+L2.E4.KAP_NORMAL,,*,0.9
+L3.PRD09.PORSI_BERSAMA_E4,,*,0.65
+L2.E4.POOL_LISTRIK_DASAR,,*,30000000
+L2.E4.POOL_PEML_KDG_DASAR,,*,180000000
+L2.E4.POOL_SANITASI_DASAR,,*,60000000
+L2.E4.POOL_RT_FARM_DASAR,,*,120000000
+L2.E4.POOL_LAB_KESEHATAN_DASAR,,*,25000000
+L2.E4.POOL_ASURANSI_TERNAK_DASAR,,*,40000000
+L2.E4.POOL_LISTRIK_TARIF,,*,0.02
+L2.E4.POOL_SANITASI_TARIF,,*,1
+L2.E4.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E4.POOL_VAR_PCT,g=listrik dan air emplasemen,*,0.5
+L2.E4.POOL_VAR_PCT,g=pengendalian hama dan sanitasi,*,0.5
+L3.PRD09.VOL_JUAL_CPO,p=CPO|c=kilang dan pembeli domestik,2027-01,1140000
+L3.PRD09.VOL_JUAL_CPO,p=CPO|c=kilang dan pembeli domestik,2027-02,540000
+L3.PRD09.VOL_JUAL_CPO,p=CPO|c=kilang dan pembeli domestik,2027-03,1100000
+L3.PRD09.HARGA_CPO,p=CPO|c=kilang dan pembeli domestik,2027-01,12400
+L3.PRD09.HARGA_CPO,p=CPO|c=kilang dan pembeli domestik,2027-02,12200
+L3.PRD09.HARGA_CPO,p=CPO|c=kilang dan pembeli domestik,2027-03,12600
+L3.PRD09.POTONGAN_FFA,p=CPO|c=kilang dan pembeli domestik,*,0.005
+L3.PRD09.VOL_JUAL_CPO,p=CPO|c=pembeli ekspor,2027-01,760000
+L3.PRD09.VOL_JUAL_CPO,p=CPO|c=pembeli ekspor,2027-02,230000
+L3.PRD09.VOL_JUAL_CPO,p=CPO|c=pembeli ekspor,2027-03,740000
+L3.PRD09.HARGA_CPO,p=CPO|c=pembeli ekspor,2027-01,12700
+L3.PRD09.HARGA_CPO,p=CPO|c=pembeli ekspor,2027-02,12500
+L3.PRD09.HARGA_CPO,p=CPO|c=pembeli ekspor,2027-03,12900
+L3.PRD09.POTONGAN_FFA,p=CPO|c=pembeli ekspor,*,0.01
+L2.E3.KLAIM_PCT,p=CPO|c=pembeli ekspor,*,0.002
+L3.PRD09.KOEF_IKUTAN_TAHAP,b=tandan kosong|s=sterilisasi dan perontokan,*,0.22
+L3.PRD09.KOEF_IKUTAN_TAHAP,b=inti sawit|s=pengepresan dan pemisahan inti,*,0.074
+L3.PRD09.KOEF_IKUTAN_TAHAP,b=cangkang|s=pengepresan dan pemisahan inti,*,0.088
+L3.PRD09.LOSS_TAHAP,s=sterilisasi dan perontokan,*,0.1
+L3.PRD09.LINI_TAHAP,s=sterilisasi dan perontokan,*,1
+L3.PRD09.SHIFT_TAHAP,s=sterilisasi dan perontokan,*,1
+L3.PRD09.JAM_SHIFT_TAHAP,s=sterilisasi dan perontokan,*,14
+L3.PRD09.HENTI_TAHAP,s=sterilisasi dan perontokan,*,0.08
+L3.PRD09.KAP_JAM_TAHAP,s=sterilisasi dan perontokan,*,30000
+L3.PRD09.ORANG_LINI,s=sterilisasi dan perontokan,*,10
+L3.PRD09.JAM_MESIN_KG,p=CPO|s=sterilisasi dan perontokan,*,0.000033333333
+L2.E3.JAM_ORANG_UNIT,p=CPO|s=sterilisasi dan perontokan,*,0.0004
+L3.PRD09.LOSS_TAHAP,s=pengepresan dan pemisahan inti,*,0.438
+L3.PRD09.LINI_TAHAP,s=pengepresan dan pemisahan inti,*,1
+L3.PRD09.SHIFT_TAHAP,s=pengepresan dan pemisahan inti,*,1
+L3.PRD09.JAM_SHIFT_TAHAP,s=pengepresan dan pemisahan inti,*,14
+L3.PRD09.HENTI_TAHAP,s=pengepresan dan pemisahan inti,*,0.08
+L3.PRD09.KAP_JAM_TAHAP,s=pengepresan dan pemisahan inti,*,22000
+L3.PRD09.ORANG_LINI,s=pengepresan dan pemisahan inti,*,10
+L3.PRD09.JAM_MESIN_KG,p=CPO|s=pengepresan dan pemisahan inti,*,0.000045454545
+L2.E3.JAM_ORANG_UNIT,p=CPO|s=pengepresan dan pemisahan inti,*,0.0006
+L3.PRD09.LOSS_TAHAP,s=klarifikasi dan pemurnian minyak,*,0.228
+L3.PRD09.LINI_TAHAP,s=klarifikasi dan pemurnian minyak,*,1
+L3.PRD09.SHIFT_TAHAP,s=klarifikasi dan pemurnian minyak,*,1
+L3.PRD09.JAM_SHIFT_TAHAP,s=klarifikasi dan pemurnian minyak,*,14
+L3.PRD09.HENTI_TAHAP,s=klarifikasi dan pemurnian minyak,*,0.05
+L3.PRD09.KAP_JAM_TAHAP,s=klarifikasi dan pemurnian minyak,*,10000
+L3.PRD09.ORANG_LINI,s=klarifikasi dan pemurnian minyak,*,8
+L3.PRD09.JAM_MESIN_KG,p=CPO|s=klarifikasi dan pemurnian minyak,*,0.0001
+L2.E3.JAM_ORANG_UNIT,p=CPO|s=klarifikasi dan pemurnian minyak,*,0.0012
+L2.E3.TARIF_BORONG,s=klarifikasi dan pemurnian minyak,*,25
+L3.PRD09.ENERGI_KG,p=CPO|s=sterilisasi dan perontokan|j=listrik jaringan,*,0.004
+L3.PRD09.ENERGI_KG,p=CPO|s=pengepresan dan pemisahan inti|j=listrik jaringan,*,0.008
+L3.PRD09.ENERGI_KG,p=CPO|s=klarifikasi dan pemurnian minyak|j=listrik jaringan,*,0.006
+L3.PRD09.ENERGI_KG,p=CPO|s=sterilisasi dan perontokan|j=solar,*,0.0006
+L3.PRD09.HARGA_ENERGI_L3,j=listrik jaringan,*,1450
+L3.PRD09.HARGA_ENERGI_L3,j=solar,*,13500
+L3.PRD09.HARGA_IKUTAN_L3,b=tandan kosong,*,40
+L3.PRD09.BIAYA_JUAL_IKUTAN,b=tandan kosong,*,0.3
+L3.PRD09.DIO_IKUTAN_L3,b=tandan kosong,*,5
+L3.PRD09.HARGA_IKUTAN_L3,b=inti sawit,*,7800
+L3.PRD09.BIAYA_JUAL_IKUTAN,b=inti sawit,*,0.03
+L3.PRD09.DIO_IKUTAN_L3,b=inti sawit,*,10
+L3.PRD09.HARGA_IKUTAN_L3,b=cangkang,*,1100
+L3.PRD09.BIAYA_JUAL_IKUTAN,b=cangkang,*,0.05
+L3.PRD09.DIO_IKUTAN_L3,b=cangkang,*,10
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=TBS kebun sendiri,2027-01,0.52
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=TBS kebun sendiri,2027-02,0.5
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=TBS kebun sendiri,2027-03,0.53
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=TBS plasma,*,0.25
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=TBS pihak ketiga,2027-01,0.23
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=TBS pihak ketiga,2027-02,0.25
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=TBS pihak ketiga,2027-03,0.22
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=jasa angkut TBS,2027-01,0.77
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=jasa angkut TBS,2027-02,0.75
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=jasa angkut TBS,2027-03,0.78
+L3.PRD09.PORSI_BAHAN_MASUK,p=CPO|m=bahan kimia dan penolong PKS,*,0.0003
+L3.PRD09.HARGA_TBS_PLASMA,,2027-01,2600
+L3.PRD09.HARGA_TBS_PLASMA,,2027-02,2560
+L3.PRD09.HARGA_TBS_PLASMA,,2027-03,2650
+L3.PRD09.POTONGAN_PLASMA,,*,0.02
+L3.PRD09.HARGA_TBS_PIHAK3,,2027-01,2550
+L3.PRD09.HARGA_TBS_PIHAK3,,2027-02,2520
+L3.PRD09.HARGA_TBS_PIHAK3,,2027-03,2600
+L3.PRD09.POTONGAN_PIHAK3,,*,0.04
+L3.PRD09.HARGA_ANGKUT,,*,120
+L3.PRD09.HARGA_KIMIA_PKS,,*,25000
+L2.E3.REFAKSI_PCT,m=TBS kebun sendiri,*,0.01
+L2.E3.REFAKSI_PCT,m=TBS plasma,*,0.03
+L2.E3.REFAKSI_PCT,m=TBS pihak ketiga,*,0.05
+L2.E3.SELISIH_PAKAI,m=bahan kimia dan penolong PKS,*,0.02
+L3.PRD09.DIO_BAHAN_PKS,m=TBS kebun sendiri,*,0.5
+L3.PRD09.DIO_BAHAN_PKS,m=TBS plasma,*,0.5
+L3.PRD09.DIO_BAHAN_PKS,m=TBS pihak ketiga,*,0.5
+L3.PRD09.DIO_BAHAN_PKS,m=jasa angkut TBS,*,0
+L3.PRD09.DIO_BAHAN_PKS,m=bahan kimia dan penolong PKS,*,30
+L3.PRD09.DIO_JADI_L3,p=CPO,*,12
+L3.PRD09.SUSUT_TANGKI,p=CPO,*,0.001
+L2.E3.HARI_WIP,p=CPO,*,0.5
+L2.E3.LUAS_PRODUK,p=CPO,*,5000
+L2.E3.HC_HARIAN,,*,10
+L2.E3.KAP_NORMAL,,*,0.75
+L3.PRD09.PORSI_BERSAMA_E3,,*,0.35
+L2.E3.POOL_LISTRIK_DASAR,,*,120000000
+L2.E3.POOL_AIR_DASAR,,*,60000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,250000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,40000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,50000000
+L2.E3.POOL_MUTU_DASAR,,*,45000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,60000000
+L2.E3.POOL_LISTRIK_TARIF,,*,150000
+L2.E3.POOL_AIR_TARIF,,*,40000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,200000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik PKS,*,0.5
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan laboratorium,*,0.3
+L3.PRD09.PORSI_KANAL_TBS,p=TBS panen kebun|c=PKS sendiri,2027-01,0.9194180110334086787234242156579099
+L3.PRD09.PORSI_KANAL_TBS,p=TBS panen kebun|c=pabrik kelapa sawit pihak ketiga,2027-01,0.0805819889665913212765757843420901
+L3.PRD09.PORSI_KANAL_TBS,p=TBS panen kebun|c=PKS sendiri,2027-02,0.9521033070966362055622650234301448
+L3.PRD09.PORSI_KANAL_TBS,p=TBS panen kebun|c=pabrik kelapa sawit pihak ketiga,2027-02,0.0478966929033637944377349765698552
+L3.PRD09.PORSI_KANAL_TBS,p=TBS panen kebun|c=PKS sendiri,2027-03,0.9838809575326818601411789305549907
+L3.PRD09.PORSI_KANAL_TBS,p=TBS panen kebun|c=pabrik kelapa sawit pihak ketiga,2027-03,0.0161190424673181398588210694450093

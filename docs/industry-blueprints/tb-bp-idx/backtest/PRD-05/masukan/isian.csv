@@ -1,0 +1,327 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.9.HC_DASAR,k=LANGSUNG,*,18
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,6
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,8
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,7
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,7000000
+L1.9.IMBALAN_KERJA,,2027-02,7000000
+L1.9.IMBALAN_KERJA,,2027-03,7000000
+L1.9.BAYAR_PESANGON,,2027-02,10000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,10000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,20000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2500000
+L1.8.PROMOSI_DASAR,,*,30000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=hammer mill dan pellet mill,*,PABRIK
+L1.11.UMUR,a=hammer mill dan pellet mill,*,180
+L1.11.TGL,a=hammer mill dan pellet mill,*,2021-07
+L1.11.HARGA_AWAL,a=hammer mill dan pellet mill,*,6000000000
+L1.11.AKUM_AWAL,a=hammer mill dan pellet mill,*,2000000000
+L1.11.TUJUAN,a=pengering jagung baru,*,PABRIK
+L1.11.UMUR,a=pengering jagung baru,*,120
+L1.11.NILAI_SISA,a=pengering jagung baru,*,60000000
+L1.11.TUJUAN,a=truk pengiriman pakan,*,JUAL
+L1.11.UMUR,a=truk pengiriman pakan,*,96
+L1.11.NILAI_SISA,a=truk pengiriman pakan,*,120000000
+L1.11.TGL,a=truk pengiriman pakan,*,2023-01
+L1.11.HARGA_AWAL,a=truk pengiriman pakan,*,900000000
+L1.11.AKUM_AWAL,a=truk pengiriman pakan,*,350000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,80000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,40000000
+L1.11.BULAN_SIAP,a=pengering jagung baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk pengiriman pakan,*,2027-03
+L1.11.HASIL_JUAL,a=truk pengiriman pakan,2027-03,540000000
+L1.12.TUJUAN_SEWA,l=gudang bahan sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang bahan sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang bahan sewaan,*,24
+L1.12.DISKONTO,l=gudang bahan sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang bahan sewaan,2027-02,40000000
+L1.12.BAYAR_SEWA,l=gudang bahan sewaan,2027-03,40000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,50000000
+L1.12.PLAFON,f=rekening koran,*,2500000000
+L1.12.KAS_MIN,,*,800000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,60000000
+L1.15.PDPT_BUNGA,,2027-01,800000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,60000000
+L1.15.PDPT_BUNGA,,2027-02,800000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,60000000
+L1.15.PDPT_BUNGA,,2027-03,800000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,500000000
+L1.11.CAPEX,a=pengering jagung baru,2027-01,400000000
+L1.11.CAPEX,a=pengering jagung baru,2027-02,200000000
+L1.8.KIRIM_UNIT,c=peternak mitra,*,180000
+L1.14.CKPN_PCT,c=peternak mitra,*,0.01
+L1.14.DSO,c=peternak mitra,*,30
+L1.13.PORSI_KENA_PPN,c=peternak mitra,*,1
+L1.8.KIRIM_UNIT,c=distributor dan toko pakan,*,140000
+L1.8.KOMISI_PCT,c=distributor dan toko pakan,*,0.01
+L1.14.CKPN_PCT,c=distributor dan toko pakan,*,0.015
+L1.14.DSO,c=distributor dan toko pakan,*,21
+L1.13.PORSI_KENA_PPN,c=distributor dan toko pakan,*,1
+L1.8.KIRIM_UNIT,c=peternak mandiri,*,50000
+L1.14.CKPN_PCT,c=peternak mandiri,*,0.005
+L1.14.DSO,c=peternak mandiri,*,3
+L1.13.PORSI_KENA_PPN,c=peternak mandiri,*,1
+L2.E3.VOL_JUAL,p=pakan unggas|c=peternak mitra,2027-01,300
+L2.E3.VOL_JUAL,p=pakan unggas|c=peternak mitra,2027-02,250
+L2.E3.VOL_JUAL,p=pakan unggas|c=peternak mitra,2027-03,330
+L2.E3.VOL_JUAL,p=pakan unggas|c=distributor dan toko pakan,2027-01,220
+L2.E3.VOL_JUAL,p=pakan unggas|c=distributor dan toko pakan,2027-02,185
+L2.E3.VOL_JUAL,p=pakan unggas|c=distributor dan toko pakan,2027-03,240
+L2.E3.VOL_JUAL,p=pakan unggas|c=peternak mandiri,2027-01,80
+L2.E3.VOL_JUAL,p=pakan unggas|c=peternak mandiri,2027-02,65
+L2.E3.VOL_JUAL,p=pakan unggas|c=peternak mandiri,2027-03,90
+L2.E3.VOL_JUAL,p=pakan ruminansia|c=distributor dan toko pakan,2027-01,120
+L2.E3.VOL_JUAL,p=pakan ruminansia|c=distributor dan toko pakan,2027-02,105
+L2.E3.VOL_JUAL,p=pakan ruminansia|c=distributor dan toko pakan,2027-03,130
+L2.E3.VOL_JUAL,p=pakan ruminansia|c=peternak mandiri,2027-01,70
+L2.E3.VOL_JUAL,p=pakan ruminansia|c=peternak mandiri,2027-02,60
+L2.E3.VOL_JUAL,p=pakan ruminansia|c=peternak mandiri,2027-03,80
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=peternak mitra,2027-01,60
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=peternak mitra,2027-02,50
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=peternak mitra,2027-03,70
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=distributor dan toko pakan,2027-01,70
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=distributor dan toko pakan,2027-02,60
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=distributor dan toko pakan,2027-03,80
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=peternak mandiri,2027-01,20
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=peternak mandiri,2027-02,15
+L2.E3.VOL_JUAL,p=pakan akuakultur|c=peternak mandiri,2027-03,25
+L2.E3.HARGA,p=pakan unggas|c=peternak mitra,*,8300000
+L2.E3.HARGA,p=pakan unggas|c=distributor dan toko pakan,*,8700000
+L2.E3.HARGA,p=pakan unggas|c=peternak mandiri,*,8900000
+L2.E3.HARGA,p=pakan ruminansia|c=distributor dan toko pakan,*,7500000
+L2.E3.HARGA,p=pakan ruminansia|c=peternak mandiri,*,7700000
+L2.E3.HARGA,p=pakan akuakultur|c=peternak mitra,*,11500000
+L2.E3.HARGA,p=pakan akuakultur|c=distributor dan toko pakan,*,12000000
+L2.E3.HARGA,p=pakan akuakultur|c=peternak mandiri,*,12400000
+L2.E3.DISKON_PCT,p=pakan unggas|c=peternak mitra,*,0.02
+L2.E3.KLAIM_PCT,p=pakan unggas|c=peternak mitra,*,0.005
+L2.E3.DISKON_PCT,p=pakan unggas|c=distributor dan toko pakan,*,0.05
+L2.E3.RETUR_PCT,p=pakan unggas|c=distributor dan toko pakan,*,0.003
+L2.E3.DISKON_PCT,p=pakan ruminansia|c=distributor dan toko pakan,*,0.05
+L2.E3.RETUR_PCT,p=pakan ruminansia|c=distributor dan toko pakan,*,0.003
+L2.E3.DISKON_PCT,p=pakan akuakultur|c=peternak mitra,*,0.02
+L2.E3.KLAIM_PCT,p=pakan akuakultur|c=peternak mitra,*,0.005
+L2.E3.DISKON_PCT,p=pakan akuakultur|c=distributor dan toko pakan,*,0.05
+L2.E3.RETUR_PCT,p=pakan akuakultur|c=distributor dan toko pakan,*,0.003
+L3.PRD05.HARGA_DEBU,b=debu dan sisa giling,2027-01,1800000
+L3.PRD05.HARGA_DEBU,b=debu dan sisa giling,2027-02,1800000
+L3.PRD05.HARGA_DEBU,b=debu dan sisa giling,2027-03,1700000
+L2.E3.BIAYA_IKUTAN_PCT,b=debu dan sisa giling,*,0.1
+L2.E3.DIO_IKUTAN,b=debu dan sisa giling,*,5
+L2.E3.LINI,s=penggilingan,*,1
+L2.E3.SHIFT,s=penggilingan,*,2
+L2.E3.JAM_SHIFT,s=penggilingan,*,8
+L2.E3.BASIS_UPAH,s=penggilingan,*,JAM
+L3.PRD05.HENTI_TAHAP,s=penggilingan,*,0.05
+L2.E3.KAP_JAM,s=penggilingan,*,8
+L2.E3.LINI,s=pencampuran,*,1
+L2.E3.SHIFT,s=pencampuran,*,2
+L2.E3.JAM_SHIFT,s=pencampuran,*,8
+L2.E3.BASIS_UPAH,s=pencampuran,*,BULANAN
+L3.PRD05.HENTI_TAHAP,s=pencampuran,*,0.05
+L2.E3.KAP_JAM,s=pencampuran,*,6
+L2.E3.LINI,s=pelet dan pendinginan,*,1
+L2.E3.SHIFT,s=pelet dan pendinginan,*,2
+L2.E3.JAM_SHIFT,s=pelet dan pendinginan,*,8
+L2.E3.BASIS_UPAH,s=pelet dan pendinginan,*,BULANAN
+L3.PRD05.HENTI_TAHAP,s=pelet dan pendinginan,*,0.08
+L2.E3.LINI,s=pengemasan,*,1
+L2.E3.SHIFT,s=pengemasan,*,2
+L2.E3.JAM_SHIFT,s=pengemasan,*,8
+L2.E3.BASIS_UPAH,s=pengemasan,*,BORONG
+L3.PRD05.HENTI_TAHAP,s=pengemasan,*,0.04
+L2.E3.KAP_JAM,s=pengemasan,*,5
+L3.PRD05.LAJU_PELET,,*,3
+L2.E3.ORANG_PER_LINI,s=penggilingan,*,1
+L2.E3.ORANG_PER_LINI,s=pencampuran,*,1
+L2.E3.ORANG_PER_LINI,s=pelet dan pendinginan,*,2
+L2.E3.ORANG_PER_LINI,s=pengemasan,*,4
+L2.E3.HC_HARIAN,,*,4
+L2.E3.SHIFT_CADANGAN,s=pelet dan pendinginan,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=pelet dan pendinginan,*,30000000
+L3.PRD05.JAM_GILING,p=pakan unggas,*,0.1
+L2.E3.JAM_MESIN_UNIT,p=pakan unggas|s=pencampuran,*,0.166666666667
+L2.E3.JAM_MESIN_UNIT,p=pakan unggas|s=pelet dan pendinginan,*,0.333333333333
+L2.E3.JAM_MESIN_UNIT,p=pakan unggas|s=pengemasan,*,0.18
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan unggas|s=penggilingan,*,0.2
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan unggas|s=pencampuran,*,0.25
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan unggas|s=pelet dan pendinginan,*,0.4
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan unggas|s=pengemasan,*,0.9
+L3.PRD05.JAM_GILING,p=pakan ruminansia,*,0.09
+L2.E3.JAM_MESIN_UNIT,p=pakan ruminansia|s=pencampuran,*,0.166666666667
+L2.E3.JAM_MESIN_UNIT,p=pakan ruminansia|s=pelet dan pendinginan,*,0.333333333333
+L2.E3.JAM_MESIN_UNIT,p=pakan ruminansia|s=pengemasan,*,0.18
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan ruminansia|s=penggilingan,*,0.2
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan ruminansia|s=pencampuran,*,0.25
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan ruminansia|s=pelet dan pendinginan,*,0.4
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan ruminansia|s=pengemasan,*,0.9
+L3.PRD05.JAM_GILING,p=pakan akuakultur,*,0.14
+L2.E3.JAM_MESIN_UNIT,p=pakan akuakultur|s=pencampuran,*,0.166666666667
+L2.E3.JAM_MESIN_UNIT,p=pakan akuakultur|s=pelet dan pendinginan,*,0.333333333333
+L2.E3.JAM_MESIN_UNIT,p=pakan akuakultur|s=pengemasan,*,0.2
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan akuakultur|s=penggilingan,*,0.3
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan akuakultur|s=pencampuran,*,0.3
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan akuakultur|s=pelet dan pendinginan,*,0.5
+L3.PRD05.JAM_ORANG_TAHAP,p=pakan akuakultur|s=pengemasan,*,1.2
+L3.PRD05.KAP_NORMAL_L3,,*,0.85
+L2.E3.TARIF_BORONG,s=pengemasan,*,25000
+L3.PRD05.LOSS_GILING,p=pakan unggas,*,0.004
+L3.PRD05.KOEF_DEBU,p=pakan unggas,*,0.008
+L3.PRD05.REND_CAMPUR,p=pakan unggas,*,0.998
+L3.PRD05.FINES,p=pakan unggas,*,0.03
+L3.PRD05.SHRINK,p=pakan unggas,*,0.012
+L3.PRD05.REJECT_KARUNG,p=pakan unggas,*,0.003
+L3.PRD05.OVERWEIGHT,p=pakan unggas,*,0.004
+L3.PRD05.PORSI_FORMULA,p=pakan unggas|m=jagung dan bahan kasar,*,0.58
+L3.PRD05.PORSI_FORMULA,p=pakan unggas|m=bungkil dan sumber protein,*,0.39
+L3.PRD05.PORSI_FORMULA,p=pakan unggas|m=premix dan aditif,*,0.03
+L3.PRD05.KARUNG_TON,p=pakan unggas,*,20
+L3.PRD05.LISTRIK_GILING,p=pakan unggas,*,9
+L3.PRD05.LISTRIK_PELET,p=pakan unggas,*,16
+L3.PRD05.UAP_TON,p=pakan unggas,*,60
+L2.E3.HARI_WIP,p=pakan unggas,*,0.5
+L3.PRD05.HARI_STOK_JADI,p=pakan unggas,*,5
+L2.E3.PENGHAPUSAN_PCT,p=pakan unggas,*,0.002
+L2.E3.LUAS_PRODUK,p=pakan unggas,*,600
+L3.PRD05.LOSS_GILING,p=pakan ruminansia,*,0.005
+L3.PRD05.KOEF_DEBU,p=pakan ruminansia,*,0.01
+L3.PRD05.REND_CAMPUR,p=pakan ruminansia,*,0.997
+L3.PRD05.FINES,p=pakan ruminansia,*,0.02
+L3.PRD05.SHRINK,p=pakan ruminansia,*,0.01
+L3.PRD05.REJECT_KARUNG,p=pakan ruminansia,*,0.003
+L3.PRD05.OVERWEIGHT,p=pakan ruminansia,*,0.005
+L3.PRD05.PORSI_FORMULA,p=pakan ruminansia|m=jagung dan bahan kasar,*,0.66
+L3.PRD05.PORSI_FORMULA,p=pakan ruminansia|m=bungkil dan sumber protein,*,0.32
+L3.PRD05.PORSI_FORMULA,p=pakan ruminansia|m=premix dan aditif,*,0.02
+L3.PRD05.KARUNG_TON,p=pakan ruminansia,*,20
+L3.PRD05.LISTRIK_GILING,p=pakan ruminansia,*,8
+L3.PRD05.LISTRIK_PELET,p=pakan ruminansia,*,15
+L3.PRD05.UAP_TON,p=pakan ruminansia,*,55
+L2.E3.HARI_WIP,p=pakan ruminansia,*,0.5
+L3.PRD05.HARI_STOK_JADI,p=pakan ruminansia,*,6
+L2.E3.PENGHAPUSAN_PCT,p=pakan ruminansia,*,0.002
+L2.E3.LUAS_PRODUK,p=pakan ruminansia,*,300
+L3.PRD05.LOSS_GILING,p=pakan akuakultur,*,0.004
+L3.PRD05.KOEF_DEBU,p=pakan akuakultur,*,0.006
+L3.PRD05.REND_CAMPUR,p=pakan akuakultur,*,0.998
+L3.PRD05.FINES,p=pakan akuakultur,*,0.04
+L3.PRD05.SHRINK,p=pakan akuakultur,*,0.018
+L3.PRD05.REJECT_KARUNG,p=pakan akuakultur,*,0.004
+L3.PRD05.OVERWEIGHT,p=pakan akuakultur,*,0.003
+L3.PRD05.PORSI_FORMULA,p=pakan akuakultur|m=jagung dan bahan kasar,*,0.3
+L3.PRD05.PORSI_FORMULA,p=pakan akuakultur|m=bungkil dan sumber protein,*,0.64
+L3.PRD05.PORSI_FORMULA,p=pakan akuakultur|m=premix dan aditif,*,0.06
+L3.PRD05.KARUNG_TON,p=pakan akuakultur,*,33.333333333333
+L3.PRD05.LISTRIK_GILING,p=pakan akuakultur,*,14
+L3.PRD05.LISTRIK_PELET,p=pakan akuakultur,*,28
+L3.PRD05.UAP_TON,p=pakan akuakultur,*,90
+L2.E3.HARI_WIP,p=pakan akuakultur,*,0.5
+L3.PRD05.HARI_STOK_JADI,p=pakan akuakultur,*,10
+L2.E3.PENGHAPUSAN_PCT,p=pakan akuakultur,*,0.005
+L2.E3.LUAS_PRODUK,p=pakan akuakultur,*,300
+L3.PRD05.SELISIH_DOSING,m=jagung dan bahan kasar,*,0.003
+L3.PRD05.SELISIH_DOSING,m=bungkil dan sumber protein,*,0.003
+L3.PRD05.SELISIH_DOSING,m=premix dan aditif,*,0.005
+L3.PRD05.SELISIH_DOSING,m=karung,*,0.01
+L3.PRD05.KA_BAHAN,,2027-01,0.03
+L3.PRD05.KA_BAHAN,,2027-02,0.03
+L3.PRD05.KA_BAHAN,,2027-03,0.05
+L3.PRD05.REFAKSI_RP,,2027-01,60000
+L3.PRD05.REFAKSI_RP,,2027-02,60000
+L3.PRD05.REFAKSI_RP,,2027-03,120000
+L3.PRD05.HARGA_JAGUNG,,2027-01,5200000
+L3.PRD05.HARGA_JAGUNG,,2027-02,5300000
+L3.PRD05.HARGA_JAGUNG,,2027-03,4700000
+L3.PRD05.BBM_DRYER,,2027-01,12
+L3.PRD05.BBM_DRYER,,2027-02,12
+L3.PRD05.BBM_DRYER,,2027-03,20
+L3.PRD05.HARGA_BBM_DRYER,,*,1500
+L3.PRD05.HARGA_BUNGKIL,,*,7600000
+L3.PRD05.HARGA_PREMIX,,*,22000000
+L3.PRD05.HARGA_KARUNG,,*,4500
+L3.PRD05.HARI_STOK_BAHAN,m=jagung dan bahan kasar,*,30
+L3.PRD05.HARI_STOK_BAHAN,m=bungkil dan sumber protein,*,20
+L3.PRD05.HARI_STOK_BAHAN,m=premix dan aditif,*,30
+L3.PRD05.HARI_STOK_BAHAN,m=karung,*,30
+L3.PRD05.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD05.HARGA_ENERGI_L3,j=uap,*,380
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,20000000
+L2.E3.POOL_AIR_DASAR,,*,5000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,15000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,5000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,4000000
+L2.E3.POOL_MUTU_DASAR,,*,10000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,4000000
+L2.E3.POOL_LISTRIK_TARIF,,*,25000
+L2.E3.POOL_AIR_TARIF,,*,3000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,15000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

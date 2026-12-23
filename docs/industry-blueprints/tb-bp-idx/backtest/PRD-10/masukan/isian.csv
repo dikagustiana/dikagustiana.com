@@ -1,0 +1,501 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,21000
+L1.9.HC_DASAR,k=LANGSUNG,*,830
+L1.9.GAJI_POKOK,k=LANGSUNG,*,2900000
+L1.9.TUNJANGAN,k=LANGSUNG,*,250000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,45
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,3500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,30
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,8
+L1.9.GAJI_POKOK,k=JUAL,*,7000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,18
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,40000000
+L1.9.IMBALAN_KERJA,,2027-02,40000000
+L1.9.IMBALAN_KERJA,,2027-03,40000000
+L1.9.BAYAR_PESANGON,,2027-02,60000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,30000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,60000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,6000000
+L1.8.PROMOSI_DASAR,,*,15000000
+L1.14.DPO_BAHAN,,*,7
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=pabrik gula dan gilingan,*,PABRIK
+L1.11.UMUR,a=pabrik gula dan gilingan,*,120
+L1.11.TGL,a=pabrik gula dan gilingan,*,2022-01
+L1.11.HARGA_AWAL,a=pabrik gula dan gilingan,*,45000000000
+L1.11.AKUM_AWAL,a=pabrik gula dan gilingan,*,18000000000
+L1.11.TUJUAN,a=dryer karet baru,*,PABRIK
+L1.11.UMUR,a=dryer karet baru,*,96
+L1.11.NILAI_SISA,a=dryer karet baru,*,50000000
+L1.11.TUJUAN,a=truk angkut produk,*,JUAL
+L1.11.UMUR,a=truk angkut produk,*,96
+L1.11.NILAI_SISA,a=truk angkut produk,*,180000000
+L1.11.TGL,a=truk angkut produk,*,2023-01
+L1.11.HARGA_AWAL,a=truk angkut produk,*,1800000000
+L1.11.AKUM_AWAL,a=truk angkut produk,*,720000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,300000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,150000000
+L1.11.BULAN_SIAP,a=dryer karet baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk angkut produk,*,2027-03
+L1.11.HASIL_JUAL,a=truk angkut produk,2027-03,950000000
+L1.12.TUJUAN_SEWA,l=gudang penyangga sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang penyangga sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang penyangga sewaan,*,24
+L1.12.DISKONTO,l=gudang penyangga sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang penyangga sewaan,2027-02,90000000
+L1.12.BAYAR_SEWA,l=gudang penyangga sewaan,2027-03,90000000
+L1.12.PREPAID_BAYAR,,2027-01,240000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.105
+L1.12.BUNGA_PCT,f=rekening koran,*,0.125
+L1.12.ANGSURAN,f=kredit investasi,2027-01,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,400000000
+L1.12.PLAFON,f=rekening koran,*,12000000000
+L1.12.KAS_MIN,,*,4000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.35
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,20000000
+L1.13.PPH25,,2027-01,350000000
+L1.15.PDPT_BUNGA,,2027-01,4000000
+L1.13.KOREKSI,,2027-02,20000000
+L1.13.PPH25,,2027-02,350000000
+L1.15.PDPT_BUNGA,,2027-02,4000000
+L1.13.KOREKSI,,2027-03,20000000
+L1.13.PPH25,,2027-03,350000000
+L1.15.PDPT_BUNGA,,2027-03,4000000
+L1.15.LAIN_LAIN,,2027-02,10000000
+L1.13.DIVIDEN,,2027-03,3000000000
+L1.11.CAPEX,a=dryer karet baru,2027-01,450000000
+L1.11.CAPEX,a=dryer karet baru,2027-02,350000000
+L1.11.TUJUAN,a=pabrik karet dan kakao,*,PABRIK
+L1.11.UMUR,a=pabrik karet dan kakao,*,180
+L1.11.TGL,a=pabrik karet dan kakao,*,2020-07
+L1.11.HARGA_AWAL,a=pabrik karet dan kakao,*,15000000000
+L1.11.AKUM_AWAL,a=pabrik karet dan kakao,*,6000000000
+L1.8.KIRIM_UNIT,c=pembeli ekspor,*,450
+L1.8.KOMISI_PCT,c=pembeli ekspor,*,0.005
+L1.14.CKPN_PCT,c=pembeli ekspor,*,0.003
+L1.14.DSO,c=pembeli ekspor,*,30
+L1.13.PORSI_KENA_PPN,c=pembeli ekspor,*,0
+L1.8.KIRIM_UNIT,c=pembeli domestik,*,250
+L1.8.LISTING,c=pembeli domestik,2027-01,10000000
+L1.8.LISTING,c=pembeli domestik,2027-02,10000000
+L1.8.LISTING,c=pembeli domestik,2027-03,10000000
+L1.14.CKPN_PCT,c=pembeli domestik,*,0.01
+L1.14.DSO,c=pembeli domestik,*,14
+L1.13.PORSI_KENA_PPN,c=pembeli domestik,*,1
+L1.14.CKPN_PCT,c=pembeli luar,*,0.005
+L1.14.DSO,c=pembeli luar,*,7
+L1.13.PORSI_KENA_PPN,c=pembeli luar,*,1
+L3.PRD10.LUAS_BLOK,h=blok karet belum menghasilkan,2027-01,300
+L3.PRD10.LUAS_BLOK,h=blok karet belum menghasilkan,2027-02,320
+L3.PRD10.LUAS_BLOK,h=blok karet belum menghasilkan,2027-03,320
+L3.PRD10.KEPADATAN,h=blok karet belum menghasilkan,*,500
+L3.PRD10.LUAS_TANAM,h=blok karet belum menghasilkan,2027-01,0
+L3.PRD10.LUAS_TANAM,h=blok karet belum menghasilkan,2027-02,20
+L3.PRD10.LUAS_TANAM,h=blok karet belum menghasilkan,2027-03,0
+L3.PRD10.UMUR_TANAM,h=blok karet belum menghasilkan,*,120
+L3.PRD10.BIBIT_HARGA,h=blok karet belum menghasilkan,*,18000
+L3.PRD10.HAMPARAN_BLOK,h=blok karet belum menghasilkan,*,hamparan karet
+L3.PRD10.MORT_POPULASI,h=blok karet belum menghasilkan,*,0.001
+L3.PRD10.PORSI_KAPITAL_BLOK,h=blok karet belum menghasilkan,*,1
+L3.PRD10.PORSI_PRODUKTIF_BLOK,h=blok karet belum menghasilkan,*,0
+L3.PRD10.UMUR_EKONOMIS,h=blok karet belum menghasilkan,*,9125
+L3.PRD10.HK_HA_TAHUN,h=blok karet belum menghasilkan,*,40
+L3.PRD10.DOSIS_TAHUN,h=blok karet belum menghasilkan|m=pupuk,*,0.8
+L3.PRD10.DOSIS_TAHUN,h=blok karet belum menghasilkan|m=pestisida dan herbisida,*,0.03
+L2.E4.PORSI_BULAN,h=blok karet belum menghasilkan,*,0.5
+L3.PRD10.LUAS_BLOK,h=blok karet menghasilkan,*,1200
+L3.PRD10.KEPADATAN,h=blok karet menghasilkan,*,450
+L3.PRD10.HAMPARAN_BLOK,h=blok karet menghasilkan,*,hamparan karet
+L3.PRD10.MORT_POPULASI,h=blok karet menghasilkan,*,0.0004
+L3.PRD10.PORSI_KAPITAL_BLOK,h=blok karet menghasilkan,*,0
+L3.PRD10.PORSI_PRODUKTIF_BLOK,h=blok karet menghasilkan,*,1
+L3.PRD10.UMUR_EKONOMIS,h=blok karet menghasilkan,*,9125
+L3.PRD10.HK_HA_TAHUN,h=blok karet menghasilkan,*,100
+L3.PRD10.DOSIS_TAHUN,h=blok karet menghasilkan|m=pupuk,*,1.2
+L3.PRD10.DOSIS_TAHUN,h=blok karet menghasilkan|m=pestisida dan herbisida,*,0.02
+L3.PRD10.TARGET_HASIL,h=blok karet menghasilkan,2027-01,0.0166
+L3.PRD10.TARGET_HASIL,h=blok karet menghasilkan,2027-02,0.013
+L3.PRD10.TARGET_HASIL,h=blok karet menghasilkan,2027-03,0.0136
+L3.PRD10.BERAT_PER_HASIL,h=blok karet menghasilkan,*,0.55
+L3.PRD10.BAURAN_HASIL_KEBUN,h=blok karet menghasilkan|p=karet kering kebun,*,1
+L3.PRD10.LUAS_BLOK,h=petak tebu tanaman pertama,*,120
+L3.PRD10.KEPADATAN,h=petak tebu tanaman pertama,*,1
+L3.PRD10.LUAS_TANAM,h=petak tebu tanaman pertama,2027-01,120
+L3.PRD10.LUAS_TANAM,h=petak tebu tanaman pertama,2027-02,0
+L3.PRD10.LUAS_TANAM,h=petak tebu tanaman pertama,2027-03,0
+L3.PRD10.UMUR_TANAM,h=petak tebu tanaman pertama,*,0
+L3.PRD10.BIBIT_HARGA,h=petak tebu tanaman pertama,*,16000000
+L3.PRD10.HAMPARAN_BLOK,h=petak tebu tanaman pertama,*,hamparan tebu
+L3.PRD10.MORT_POPULASI,h=petak tebu tanaman pertama,*,0.002
+L3.PRD10.PORSI_KAPITAL_BLOK,h=petak tebu tanaman pertama,*,1
+L3.PRD10.PORSI_PRODUKTIF_BLOK,h=petak tebu tanaman pertama,*,0
+L3.PRD10.UMUR_EKONOMIS,h=petak tebu tanaman pertama,*,365
+L3.PRD10.HK_HA_TAHUN,h=petak tebu tanaman pertama,*,120
+L3.PRD10.DOSIS_TAHUN,h=petak tebu tanaman pertama|m=pupuk,*,1000
+L3.PRD10.DOSIS_TAHUN,h=petak tebu tanaman pertama|m=pestisida dan herbisida,*,8
+L3.PRD10.PERTUMBUHAN_TEBU,h=petak tebu tanaman pertama,2027-01,150
+L3.PRD10.PERTUMBUHAN_TEBU,h=petak tebu tanaman pertama,2027-02,200
+L3.PRD10.PERTUMBUHAN_TEBU,h=petak tebu tanaman pertama,2027-03,230
+L3.PRD10.BAURAN_TEBANG,h=petak tebu tanaman pertama|p=tebu tebang kebun,*,1
+L2.E4.PORSI_BULAN,h=petak tebu tanaman pertama,*,0.5
+L3.PRD10.LUAS_BLOK,h=petak tebu keprasan,*,400
+L3.PRD10.KEPADATAN,h=petak tebu keprasan,*,1
+L3.PRD10.HAMPARAN_BLOK,h=petak tebu keprasan,*,hamparan tebu
+L3.PRD10.MORT_POPULASI,h=petak tebu keprasan,*,0.001
+L3.PRD10.PORSI_KAPITAL_BLOK,h=petak tebu keprasan,*,1
+L3.PRD10.PORSI_PRODUKTIF_BLOK,h=petak tebu keprasan,*,0
+L3.PRD10.UMUR_EKONOMIS,h=petak tebu keprasan,*,365
+L3.PRD10.HK_HA_TAHUN,h=petak tebu keprasan,*,70
+L3.PRD10.DOSIS_TAHUN,h=petak tebu keprasan|m=pupuk,*,800
+L3.PRD10.DOSIS_TAHUN,h=petak tebu keprasan|m=pestisida dan herbisida,*,6
+L3.PRD10.PERTUMBUHAN_TEBU,h=petak tebu keprasan,2027-01,110
+L3.PRD10.PERTUMBUHAN_TEBU,h=petak tebu keprasan,2027-02,100
+L3.PRD10.PERTUMBUHAN_TEBU,h=petak tebu keprasan,2027-03,90
+L3.PRD10.BAURAN_TEBANG,h=petak tebu keprasan|p=tebu tebang kebun,*,1
+L3.PRD10.PORSI_TEBANG,h=petak tebu keprasan,2027-01,0.17
+L3.PRD10.PORSI_TEBANG,h=petak tebu keprasan,2027-02,0.15
+L3.PRD10.PORSI_TEBANG,h=petak tebu keprasan,2027-03,0.2
+L3.PRD10.LUAS_BLOK,h=blok kakao menghasilkan,*,250
+L3.PRD10.KEPADATAN,h=blok kakao menghasilkan,*,1000
+L3.PRD10.HAMPARAN_BLOK,h=blok kakao menghasilkan,*,hamparan kakao
+L3.PRD10.MORT_POPULASI,h=blok kakao menghasilkan,*,0.0008
+L3.PRD10.PORSI_KAPITAL_BLOK,h=blok kakao menghasilkan,*,0
+L3.PRD10.PORSI_PRODUKTIF_BLOK,h=blok kakao menghasilkan,*,1
+L3.PRD10.UMUR_EKONOMIS,h=blok kakao menghasilkan,*,9125
+L3.PRD10.HK_HA_TAHUN,h=blok kakao menghasilkan,*,120
+L3.PRD10.DOSIS_TAHUN,h=blok kakao menghasilkan|m=pupuk,*,0.8
+L3.PRD10.DOSIS_TAHUN,h=blok kakao menghasilkan|m=pestisida dan herbisida,*,0.05
+L3.PRD10.TARGET_HASIL,h=blok kakao menghasilkan,2027-01,0.075
+L3.PRD10.TARGET_HASIL,h=blok kakao menghasilkan,2027-02,0.052
+L3.PRD10.TARGET_HASIL,h=blok kakao menghasilkan,2027-03,0.046
+L3.PRD10.BERAT_PER_HASIL,h=blok kakao menghasilkan,*,0.11
+L3.PRD10.BAURAN_HASIL_KEBUN,h=blok kakao menghasilkan|p=biji kakao basah kebun,*,1
+L3.PRD10.JAM_PER_HK,,*,7
+L3.PRD10.JML_PLOT,s=hamparan karet,*,400
+L3.PRD10.POPULASI_PLOT,s=hamparan karet,*,1700
+L3.PRD10.PEKERJA_PLOT,s=hamparan karet,*,1.15
+L3.PRD10.BORONG_RAWAT,s=hamparan karet,*,1.5
+L3.PRD10.PREMI_KG,s=hamparan karet,*,800
+L2.E4.JAM_ORANG_HARI,s=hamparan karet,*,7
+L3.PRD10.JML_PLOT,s=hamparan tebu,*,60
+L3.PRD10.POPULASI_PLOT,s=hamparan tebu,*,12
+L3.PRD10.PEKERJA_PLOT,s=hamparan tebu,*,2.5
+L3.PRD10.BORONG_RAWAT,s=hamparan tebu,*,2000
+L3.PRD10.PREMI_KG,s=hamparan tebu,*,5
+L2.E4.JAM_ORANG_HARI,s=hamparan tebu,*,7
+L3.PRD10.JML_PLOT,s=hamparan kakao,*,50
+L3.PRD10.POPULASI_PLOT,s=hamparan kakao,*,5000
+L3.PRD10.PEKERJA_PLOT,s=hamparan kakao,*,2
+L3.PRD10.BORONG_RAWAT,s=hamparan kakao,*,2
+L3.PRD10.PREMI_KG,s=hamparan kakao,*,600
+L2.E4.JAM_ORANG_HARI,s=hamparan kakao,*,7
+L2.E4.HC_HARIAN,,*,40
+L3.PRD10.HARGA_PUPUK,,2027-01,9500
+L3.PRD10.HARGA_PUPUK,,2027-02,9500
+L3.PRD10.HARGA_PUPUK,,2027-03,9800
+L3.PRD10.HARGA_PESTISIDA,,*,90000
+L3.PRD10.DIO_BAHAN_KEBUN,m=pupuk,*,30
+L3.PRD10.DIO_BAHAN_KEBUN,m=pestisida dan herbisida,*,30
+L2.E4.SELISIH_PAKAI,m=pupuk,*,0.02
+L3.PRD10.HARGA_JUAL_LUAR,p=karet kering kebun,2027-01,20500
+L3.PRD10.HARGA_JUAL_LUAR,p=karet kering kebun,2027-02,20800
+L3.PRD10.HARGA_JUAL_LUAR,p=karet kering kebun,2027-03,21000
+L3.PRD10.DIO_HASIL_KEBUN,p=karet kering kebun,*,3
+L2.E4.SUSUT_PCT,p=karet kering kebun,*,0.005
+L3.PRD10.PORSI_KANAL_KEBUN,p=karet kering kebun|c=pabrik pengolahan sendiri,2027-01,0.8867267502469739692300601780900297
+L3.PRD10.PORSI_KANAL_KEBUN,p=karet kering kebun|c=pembeli luar,2027-01,0.1132732497530260307699398219099703
+L3.PRD10.PORSI_KANAL_KEBUN,p=karet kering kebun|c=pabrik pengolahan sendiri,2027-02,0.9124474759409782857472084674961917
+L3.PRD10.PORSI_KANAL_KEBUN,p=karet kering kebun|c=pembeli luar,2027-02,0.0875525240590217142527915325038083
+L3.PRD10.PORSI_KANAL_KEBUN,p=karet kering kebun|c=pabrik pengolahan sendiri,2027-03,0.8929771221523304263935188570976436
+L3.PRD10.PORSI_KANAL_KEBUN,p=karet kering kebun|c=pembeli luar,2027-03,0.1070228778476695736064811429023564
+L3.PRD10.HARGA_JUAL_LUAR,p=tebu tebang kebun,*,600
+L3.PRD10.DIO_HASIL_KEBUN,p=tebu tebang kebun,*,0.5
+L2.E4.SUSUT_PCT,p=tebu tebang kebun,*,0.03
+L3.PRD10.PORSI_KANAL_KEBUN,p=tebu tebang kebun|c=pabrik pengolahan sendiri,2027-01,0.9289367974129521025184741197772098
+L3.PRD10.PORSI_KANAL_KEBUN,p=tebu tebang kebun|c=pembeli luar,2027-01,0.0710632025870478974815258802227902
+L3.PRD10.PORSI_KANAL_KEBUN,p=tebu tebang kebun|c=pabrik pengolahan sendiri,2027-02,0.9299130132260821976060076969013501
+L3.PRD10.PORSI_KANAL_KEBUN,p=tebu tebang kebun|c=pembeli luar,2027-02,0.0700869867739178023939923030986499
+L3.PRD10.PORSI_KANAL_KEBUN,p=tebu tebang kebun|c=pabrik pengolahan sendiri,2027-03,0.9299709821219855987682126402271838
+L3.PRD10.PORSI_KANAL_KEBUN,p=tebu tebang kebun|c=pembeli luar,2027-03,0.0700290178780144012317873597728162
+L3.PRD10.HARGA_JUAL_LUAR,p=biji kakao basah kebun,*,23000
+L3.PRD10.DIO_HASIL_KEBUN,p=biji kakao basah kebun,*,0.5
+L2.E4.SUSUT_PCT,p=biji kakao basah kebun,*,0.01
+L3.PRD10.PORSI_KANAL_KEBUN,p=biji kakao basah kebun|c=pabrik pengolahan sendiri,2027-01,0.8493634471504133522648011156363636
+L3.PRD10.PORSI_KANAL_KEBUN,p=biji kakao basah kebun|c=pembeli luar,2027-01,0.1506365528495866477351988843636364
+L3.PRD10.PORSI_KANAL_KEBUN,p=biji kakao basah kebun|c=pabrik pengolahan sendiri,2027-02,0.8489590376602691275940248303168508
+L3.PRD10.PORSI_KANAL_KEBUN,p=biji kakao basah kebun|c=pembeli luar,2027-02,0.1510409623397308724059751696831492
+L3.PRD10.PORSI_KANAL_KEBUN,p=biji kakao basah kebun|c=pabrik pengolahan sendiri,2027-03,0.8485632109723339448386162735681761
+L3.PRD10.PORSI_KANAL_KEBUN,p=biji kakao basah kebun|c=pembeli luar,2027-03,0.1514367890276660551613837264318239
+L2.E4.DISKON_PCT,p=karet kering kebun|c=pembeli luar,*,0.01
+L2.E4.DISKON_PCT,p=biji kakao basah kebun|c=pembeli luar,*,0.01
+L2.E4.KAP_NORMAL,,*,0.85
+L3.PRD10.PORSI_BERSAMA_E4,,*,0.62
+L2.E4.POOL_LISTRIK_DASAR,,*,25000000
+L2.E4.POOL_PEML_KDG_DASAR,,*,60000000
+L2.E4.POOL_SANITASI_DASAR,,*,15000000
+L2.E4.POOL_RT_FARM_DASAR,,*,45000000
+L2.E4.POOL_LAB_KESEHATAN_DASAR,,*,12000000
+L2.E4.POOL_ASURANSI_TERNAK_DASAR,,*,20000000
+L2.E4.POOL_LISTRIK_TARIF,,*,0.02
+L2.E4.POOL_SANITASI_TARIF,,*,0.01
+L2.E4.POOL_VAR_PCT,g=SDM tidak langsung kebun,*,0.2
+L2.E4.POOL_VAR_PCT,g=listrik dan air kebun,*,0.5
+L2.E4.POOL_VAR_PCT,g=pengendalian hama dan limbah,*,0.4
+L3.PRD10.VOL_JUAL_OLAHAN,p=karet remah|c=pembeli ekspor,2027-01,200000
+L3.PRD10.VOL_JUAL_OLAHAN,p=karet remah|c=pembeli ekspor,2027-02,120000
+L3.PRD10.VOL_JUAL_OLAHAN,p=karet remah|c=pembeli ekspor,2027-03,185000
+L3.PRD10.HARGA_OLAHAN,p=karet remah|c=pembeli ekspor,*,29500
+L3.PRD10.POTONGAN_MUTU,p=karet remah|c=pembeli ekspor,*,0.005
+L3.PRD10.VOL_JUAL_OLAHAN,p=karet remah|c=pembeli domestik,2027-01,40000
+L3.PRD10.VOL_JUAL_OLAHAN,p=karet remah|c=pembeli domestik,2027-02,25000
+L3.PRD10.VOL_JUAL_OLAHAN,p=karet remah|c=pembeli domestik,2027-03,38000
+L3.PRD10.HARGA_OLAHAN,p=karet remah|c=pembeli domestik,*,28800
+L3.PRD10.POTONGAN_MUTU,p=karet remah|c=pembeli domestik,*,0.01
+L3.PRD10.VOL_JUAL_OLAHAN,p=gula kristal|c=pembeli domestik,2027-01,720000
+L3.PRD10.VOL_JUAL_OLAHAN,p=gula kristal|c=pembeli domestik,2027-02,400000
+L3.PRD10.VOL_JUAL_OLAHAN,p=gula kristal|c=pembeli domestik,2027-03,750000
+L3.PRD10.HARGA_OLAHAN,p=gula kristal|c=pembeli domestik,*,13800
+L3.PRD10.POTONGAN_MUTU,p=gula kristal|c=pembeli domestik,*,0.01
+L3.PRD10.VOL_JUAL_OLAHAN,p=biji kakao kering|c=pembeli ekspor,2027-01,25000
+L3.PRD10.VOL_JUAL_OLAHAN,p=biji kakao kering|c=pembeli ekspor,2027-02,14000
+L3.PRD10.VOL_JUAL_OLAHAN,p=biji kakao kering|c=pembeli ekspor,2027-03,18000
+L3.PRD10.HARGA_OLAHAN,p=biji kakao kering|c=pembeli ekspor,*,84000
+L3.PRD10.POTONGAN_MUTU,p=biji kakao kering|c=pembeli ekspor,*,0.005
+L3.PRD10.VOL_JUAL_OLAHAN,p=biji kakao kering|c=pembeli domestik,2027-01,8000
+L3.PRD10.VOL_JUAL_OLAHAN,p=biji kakao kering|c=pembeli domestik,2027-02,5000
+L3.PRD10.VOL_JUAL_OLAHAN,p=biji kakao kering|c=pembeli domestik,2027-03,7000
+L3.PRD10.HARGA_OLAHAN,p=biji kakao kering|c=pembeli domestik,*,80000
+L3.PRD10.POTONGAN_MUTU,p=biji kakao kering|c=pembeli domestik,*,0.01
+L2.E3.KLAIM_PCT,p=karet remah|c=pembeli ekspor,*,0.003
+L2.E3.KLAIM_PCT,p=biji kakao kering|c=pembeli ekspor,*,0.004
+L2.E3.RETUR_PCT,p=karet remah|c=pembeli domestik,*,0.002
+L2.E3.RETUR_PCT,p=gula kristal|c=pembeli domestik,*,0.002
+L2.E3.RETUR_PCT,p=biji kakao kering|c=pembeli domestik,*,0.002
+L3.PRD10.REND_TAHAP,p=karet remah|s=penggilingan dan pencucian karet,*,0.97
+L3.PRD10.JAM_MESIN_KG,p=karet remah|s=penggilingan dan pencucian karet,*,0.0008
+L2.E3.JAM_ORANG_UNIT,p=karet remah|s=penggilingan dan pencucian karet,*,0.0012
+L3.PRD10.ENERGI_KG,p=karet remah|s=penggilingan dan pencucian karet|j=listrik jaringan,*,0.06
+L3.PRD10.REND_TAHAP,p=karet remah|s=pengeringan karet,*,0.985
+L3.PRD10.JAM_MESIN_KG,p=karet remah|s=pengeringan karet,*,0.0011
+L2.E3.JAM_ORANG_UNIT,p=karet remah|s=pengeringan karet,*,0.0006
+L3.PRD10.ENERGI_KG,p=karet remah|s=pengeringan karet|j=bahan bakar dryer dan boiler,*,0.07
+L3.PRD10.ENERGI_KG,p=karet remah|s=pengeringan karet|j=listrik jaringan,*,0.03
+L3.PRD10.REND_TAHAP,p=karet remah|s=pengepresan dan kemas karet,*,0.998
+L3.PRD10.JAM_MESIN_KG,p=karet remah|s=pengepresan dan kemas karet,*,0.0007
+L2.E3.JAM_ORANG_UNIT,p=karet remah|s=pengepresan dan kemas karet,*,0.0008
+L3.PRD10.ENERGI_KG,p=karet remah|s=pengepresan dan kemas karet|j=listrik jaringan,*,0.02
+L2.E3.TIDAK_LEWAT,p=karet remah|s=penggilingan tebu dan ekstraksi nira,*,YA
+L2.E3.TIDAK_LEWAT,p=karet remah|s=pemurnian dan kristalisasi gula,*,YA
+L2.E3.TIDAK_LEWAT,p=karet remah|s=fermentasi kakao,*,YA
+L2.E3.TIDAK_LEWAT,p=karet remah|s=pengeringan kakao,*,YA
+L3.PRD10.PORSI_BAHAN_MASUK,p=karet remah|m=karet kebun sendiri,2027-01,0.666
+L3.PRD10.PORSI_BAHAN_MASUK,p=karet remah|m=karet kebun sendiri,2027-02,0.472
+L3.PRD10.PORSI_BAHAN_MASUK,p=karet remah|m=karet kebun sendiri,2027-03,0.486
+L3.PRD10.PORSI_BAHAN_MASUK,p=karet remah|m=karet petani,2027-01,0.334
+L3.PRD10.PORSI_BAHAN_MASUK,p=karet remah|m=karet petani,2027-02,0.528
+L3.PRD10.PORSI_BAHAN_MASUK,p=karet remah|m=karet petani,2027-03,0.514
+L3.PRD10.KEMASAN_KG,p=karet remah,*,0.0286
+L3.PRD10.PENOLONG_KG,p=karet remah,*,0.005
+L2.E3.HARI_WIP,p=karet remah,*,1
+L3.PRD10.DIO_JADI_L3,p=karet remah,*,15
+L3.PRD10.SUSUT_GUDANG,p=karet remah,*,0.001
+L2.E3.LUAS_PRODUK,p=karet remah,*,1500
+L2.E3.TIDAK_LEWAT,p=gula kristal|s=penggilingan dan pencucian karet,*,YA
+L2.E3.TIDAK_LEWAT,p=gula kristal|s=pengeringan karet,*,YA
+L2.E3.TIDAK_LEWAT,p=gula kristal|s=pengepresan dan kemas karet,*,YA
+L3.PRD10.REND_TAHAP,p=gula kristal|s=penggilingan tebu dan ekstraksi nira,*,0.64
+L3.PRD10.JAM_MESIN_KG,p=gula kristal|s=penggilingan tebu dan ekstraksi nira,*,0.0000502
+L2.E3.JAM_ORANG_UNIT,p=gula kristal|s=penggilingan tebu dan ekstraksi nira,*,0.00006
+L3.PRD10.ENERGI_KG,p=gula kristal|s=penggilingan tebu dan ekstraksi nira|j=bahan bakar dryer dan boiler,*,0.0015
+L3.PRD10.ENERGI_KG,p=gula kristal|s=penggilingan tebu dan ekstraksi nira|j=listrik jaringan,*,0.012
+L3.PRD10.REND_TAHAP,p=gula kristal|s=pemurnian dan kristalisasi gula,*,0.117
+L3.PRD10.JAM_MESIN_KG,p=gula kristal|s=pemurnian dan kristalisasi gula,*,0.00007
+L2.E3.JAM_ORANG_UNIT,p=gula kristal|s=pemurnian dan kristalisasi gula,*,0.0001
+L3.PRD10.ENERGI_KG,p=gula kristal|s=pemurnian dan kristalisasi gula|j=listrik jaringan,*,0.02
+L2.E3.TIDAK_LEWAT,p=gula kristal|s=fermentasi kakao,*,YA
+L2.E3.TIDAK_LEWAT,p=gula kristal|s=pengeringan kakao,*,YA
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=tebu kebun sendiri,2027-01,0.634
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=tebu kebun sendiri,2027-02,0.652
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=tebu kebun sendiri,2027-03,0.483
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=tebu rakyat,2027-01,0.366
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=tebu rakyat,2027-02,0.348
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=tebu rakyat,2027-03,0.517
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=jasa tebang dan angkut tebu,2027-01,0.634
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=jasa tebang dan angkut tebu,2027-02,0.652
+L3.PRD10.PORSI_BAHAN_MASUK,p=gula kristal|m=jasa tebang dan angkut tebu,2027-03,0.483
+L3.PRD10.KEMASAN_KG,p=gula kristal,*,0.02
+L3.PRD10.PENOLONG_KG,p=gula kristal,*,0.02
+L2.E3.HARI_WIP,p=gula kristal,*,0.5
+L3.PRD10.DIO_JADI_L3,p=gula kristal,*,5
+L3.PRD10.SUSUT_GUDANG,p=gula kristal,*,0.002
+L2.E3.LUAS_PRODUK,p=gula kristal,*,4000
+L2.E3.TIDAK_LEWAT,p=biji kakao kering|s=penggilingan dan pencucian karet,*,YA
+L2.E3.TIDAK_LEWAT,p=biji kakao kering|s=pengeringan karet,*,YA
+L2.E3.TIDAK_LEWAT,p=biji kakao kering|s=pengepresan dan kemas karet,*,YA
+L2.E3.TIDAK_LEWAT,p=biji kakao kering|s=penggilingan tebu dan ekstraksi nira,*,YA
+L2.E3.TIDAK_LEWAT,p=biji kakao kering|s=pemurnian dan kristalisasi gula,*,YA
+L3.PRD10.REND_TAHAP,p=biji kakao kering|s=fermentasi kakao,*,0.82
+L3.PRD10.JAM_MESIN_KG,p=biji kakao kering|s=fermentasi kakao,*,0.0014
+L2.E3.JAM_ORANG_UNIT,p=biji kakao kering|s=fermentasi kakao,*,0.004
+L3.PRD10.ENERGI_KG,p=biji kakao kering|s=fermentasi kakao|j=listrik jaringan,*,0.005
+L3.PRD10.REND_TAHAP,p=biji kakao kering|s=pengeringan kakao,*,0.47
+L3.PRD10.JAM_MESIN_KG,p=biji kakao kering|s=pengeringan kakao,*,0.0045
+L2.E3.JAM_ORANG_UNIT,p=biji kakao kering|s=pengeringan kakao,*,0.003
+L3.PRD10.ENERGI_KG,p=biji kakao kering|s=pengeringan kakao|j=bahan bakar dryer dan boiler,*,0.09
+L3.PRD10.ENERGI_KG,p=biji kakao kering|s=pengeringan kakao|j=listrik jaringan,*,0.02
+L3.PRD10.PORSI_BAHAN_MASUK,p=biji kakao kering|m=biji kakao basah kebun sendiri,2027-01,0.800
+L3.PRD10.PORSI_BAHAN_MASUK,p=biji kakao kering|m=biji kakao basah kebun sendiri,2027-02,0.514
+L3.PRD10.PORSI_BAHAN_MASUK,p=biji kakao kering|m=biji kakao basah kebun sendiri,2027-03,0.528
+L3.PRD10.PORSI_BAHAN_MASUK,p=biji kakao kering|m=biji kakao basah petani,2027-01,0.200
+L3.PRD10.PORSI_BAHAN_MASUK,p=biji kakao kering|m=biji kakao basah petani,2027-02,0.486
+L3.PRD10.PORSI_BAHAN_MASUK,p=biji kakao kering|m=biji kakao basah petani,2027-03,0.472
+L3.PRD10.KEMASAN_KG,p=biji kakao kering,*,0.016
+L2.E3.HARI_WIP,p=biji kakao kering,*,5
+L3.PRD10.DIO_JADI_L3,p=biji kakao kering,*,20
+L3.PRD10.SUSUT_GUDANG,p=biji kakao kering,*,0.003
+L2.E3.LUAS_PRODUK,p=biji kakao kering,*,800
+L3.PRD10.KOEF_IKUTAN_TAHAP,p=gula kristal|b=ampas dan blotong|s=penggilingan tebu dan ekstraksi nira,*,0.32
+L3.PRD10.KOEF_IKUTAN_TAHAP,p=gula kristal|b=tetes tebu|s=pemurnian dan kristalisasi gula,*,0.07
+L3.PRD10.KOEF_IKUTAN_TAHAP,p=gula kristal|b=ampas dan blotong|s=pemurnian dan kristalisasi gula,*,0.055
+L3.PRD10.HARGA_IKUTAN_L3,b=tetes tebu,*,1800
+L3.PRD10.BIAYA_JUAL_IKUTAN,b=tetes tebu,*,0.05
+L3.PRD10.DIO_IKUTAN_L3,b=tetes tebu,*,15
+L3.PRD10.HARGA_IKUTAN_L3,b=ampas dan blotong,*,60
+L3.PRD10.BIAYA_JUAL_IKUTAN,b=ampas dan blotong,*,0.1
+L3.PRD10.DIO_IKUTAN_L3,b=ampas dan blotong,*,3
+L3.PRD10.LINI_TAHAP,s=penggilingan dan pencucian karet,*,1
+L3.PRD10.SHIFT_TAHAP,s=penggilingan dan pencucian karet,*,2
+L3.PRD10.JAM_SHIFT_TAHAP,s=penggilingan dan pencucian karet,*,7.5
+L3.PRD10.HENTI_TAHAP,s=penggilingan dan pencucian karet,*,0.1
+L3.PRD10.KAP_JAM_TAHAP,s=penggilingan dan pencucian karet,*,1400
+L3.PRD10.ORANG_LINI,s=penggilingan dan pencucian karet,*,12
+L3.PRD10.LINI_TAHAP,s=pengeringan karet,*,1
+L3.PRD10.SHIFT_TAHAP,s=pengeringan karet,*,2
+L3.PRD10.JAM_SHIFT_TAHAP,s=pengeringan karet,*,7.5
+L3.PRD10.HENTI_TAHAP,s=pengeringan karet,*,0.08
+L3.PRD10.KAP_JAM_TAHAP,s=pengeringan karet,*,1000
+L3.PRD10.ORANG_LINI,s=pengeringan karet,*,6
+L3.PRD10.LINI_TAHAP,s=pengepresan dan kemas karet,*,1
+L3.PRD10.SHIFT_TAHAP,s=pengepresan dan kemas karet,*,2
+L3.PRD10.JAM_SHIFT_TAHAP,s=pengepresan dan kemas karet,*,7.5
+L3.PRD10.HENTI_TAHAP,s=pengepresan dan kemas karet,*,0.05
+L3.PRD10.KAP_JAM_TAHAP,s=pengepresan dan kemas karet,*,1600
+L3.PRD10.ORANG_LINI,s=pengepresan dan kemas karet,*,10
+L3.PRD10.LINI_TAHAP,s=penggilingan tebu dan ekstraksi nira,*,1
+L3.PRD10.SHIFT_TAHAP,s=penggilingan tebu dan ekstraksi nira,*,3
+L3.PRD10.JAM_SHIFT_TAHAP,s=penggilingan tebu dan ekstraksi nira,*,8
+L3.PRD10.HENTI_TAHAP,s=penggilingan tebu dan ekstraksi nira,*,0.12
+L3.PRD10.KAP_JAM_TAHAP,s=penggilingan tebu dan ekstraksi nira,*,28000
+L3.PRD10.ORANG_LINI,s=penggilingan tebu dan ekstraksi nira,*,20
+L3.PRD10.LINI_TAHAP,s=pemurnian dan kristalisasi gula,*,1
+L3.PRD10.SHIFT_TAHAP,s=pemurnian dan kristalisasi gula,*,3
+L3.PRD10.JAM_SHIFT_TAHAP,s=pemurnian dan kristalisasi gula,*,8
+L3.PRD10.HENTI_TAHAP,s=pemurnian dan kristalisasi gula,*,0.1
+L3.PRD10.KAP_JAM_TAHAP,s=pemurnian dan kristalisasi gula,*,1900
+L3.PRD10.ORANG_LINI,s=pemurnian dan kristalisasi gula,*,15
+L3.PRD10.LINI_TAHAP,s=fermentasi kakao,*,1
+L3.PRD10.SHIFT_TAHAP,s=fermentasi kakao,*,1
+L3.PRD10.JAM_SHIFT_TAHAP,s=fermentasi kakao,*,7.5
+L3.PRD10.HENTI_TAHAP,s=fermentasi kakao,*,0.05
+L3.PRD10.KAP_JAM_TAHAP,s=fermentasi kakao,*,800
+L3.PRD10.ORANG_LINI,s=fermentasi kakao,*,8
+L3.PRD10.LINI_TAHAP,s=pengeringan kakao,*,1
+L3.PRD10.SHIFT_TAHAP,s=pengeringan kakao,*,2
+L3.PRD10.JAM_SHIFT_TAHAP,s=pengeringan kakao,*,7.5
+L3.PRD10.HENTI_TAHAP,s=pengeringan kakao,*,0.05
+L3.PRD10.KAP_JAM_TAHAP,s=pengeringan kakao,*,250
+L3.PRD10.ORANG_LINI,s=pengeringan kakao,*,6
+L2.E3.HC_HARIAN,,*,30
+L2.E3.KAP_NORMAL,,*,0.8
+L3.PRD10.HARGA_ENERGI_L3,j=bahan bakar dryer dan boiler,*,9000
+L3.PRD10.HARGA_ENERGI_L3,j=listrik jaringan,*,1450
+L3.PRD10.HARGA_PENOLONG,,*,4200
+L3.PRD10.HARGA_KEMASAN,,*,7500
+L3.PRD10.HARGA_JASA_TEBANG,,*,95
+L3.PRD10.HARGA_BASAH_KARET,,2027-01,10200
+L3.PRD10.HARGA_BASAH_KARET,,2027-02,10400
+L3.PRD10.HARGA_BASAH_KARET,,2027-03,10600
+L3.PRD10.KKK_PCT,,*,0.52
+L3.PRD10.HARGA_BASAH_KAKAO,,2027-01,21500
+L3.PRD10.HARGA_BASAH_KAKAO,,2027-02,22000
+L3.PRD10.HARGA_BASAH_KAKAO,,2027-03,22500
+L3.PRD10.PORSI_PETANI,,*,0.66
+L3.PRD10.HARGA_GULA_REF,,2027-01,12800
+L3.PRD10.HARGA_GULA_REF,,2027-02,12800
+L3.PRD10.HARGA_GULA_REF,,2027-03,13000
+L2.E3.REFAKSI_PCT,m=karet petani,*,0.03
+L2.E3.REFAKSI_PCT,m=biji kakao basah petani,*,0.02
+L2.E3.SELISIH_PAKAI,m=bahan penolong olah,*,0.02
+L2.E3.SELISIH_PAKAI,m=kemasan dan karung,*,0.01
+L3.PRD10.DIO_BAHAN_PABRIK,m=karet kebun sendiri,*,2
+L3.PRD10.DIO_BAHAN_PABRIK,m=karet petani,*,5
+L3.PRD10.DIO_BAHAN_PABRIK,m=tebu kebun sendiri,*,0
+L3.PRD10.DIO_BAHAN_PABRIK,m=tebu rakyat,*,0.5
+L3.PRD10.DIO_BAHAN_PABRIK,m=biji kakao basah kebun sendiri,*,0
+L3.PRD10.DIO_BAHAN_PABRIK,m=biji kakao basah petani,*,2
+L3.PRD10.DIO_BAHAN_PABRIK,m=jasa tebang dan angkut tebu,*,0
+L3.PRD10.DIO_BAHAN_PABRIK,m=bahan penolong olah,*,30
+L3.PRD10.DIO_BAHAN_PABRIK,m=kemasan dan karung,*,30
+L3.PRD10.PORSI_BERSAMA_E3,,*,0.38
+L2.E3.POOL_LISTRIK_DASAR,,*,120000000
+L2.E3.POOL_AIR_DASAR,,*,40000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,150000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,20000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,25000000
+L2.E3.POOL_MUTU_DASAR,,*,30000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,25000000
+L2.E3.POOL_LISTRIK_TARIF,,*,50000
+L2.E3.POOL_AIR_TARIF,,*,15000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,40000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan laboratorium,*,0.3

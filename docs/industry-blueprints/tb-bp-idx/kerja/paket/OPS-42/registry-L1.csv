@@ -1,0 +1,277 @@
+id,lapis,bagian,label_id,label_en,satuan,tipe,arus_saldo,rumus,dimensi,sifat,basis_alokasi,masuk_ke,ue_node,fsli_ref,tie_ref,langkah,fsli,akun_penampung,sumber_aktual,catatan,pemilik,jenis_link
+L1.0.NOL,1,0,Konstanta nol,Zero,-,KONSTANTA,MEMO,,-,,,,,,,,,,,"Konstanta konversi, bukan asumsi bisnis",,
+L1.0.SATU,1,0,Konstanta satu,One,-,KONSTANTA,MEMO,,-,,,,,,,,,,,Persen disimpan sebagai pecahan,,
+L1.0.BULAN_PER_TAHUN,1,0,Bulan per tahun,Months per year,-,KONSTANTA,MEMO,,-,,,,,,,,,,,,,
+L1.0.GRAM_PER_KG,1,0,Gram per kilogram,Grams per kilogram,-,KONSTANTA,MEMO,,-,,,,,,,,,,,,,
+L1.1.PERIODE,1,1,Periode (bulan),Period (month),bulan,DIMENSI,TEKS,,-,,,,,,,,,,,Kolom waktu; tiap bulan bertanda AKTUAL atau BP,,
+L1.1.STATUS,1,1,Status periode,Period status,teks,ASUMSI,TEKS,,-,,,,,,,FSCP FS-K,,,,"AKTUAL sampai bulan tutup buku terakhir, BP sesudahnya; penjaga baris aktual, dibaca engine",Akuntansi dan pelaporan,
+L1.1.HARI_KAL,1,1,Hari kalender,Calendar days,hari,RUMUS,KUANTITAS,HARI_DALAM_BULAN(L1.1.PERIODE),-,,,,,,,,,,,,,DEFINISI
+L1.1.HARI_LIBUR,1,1,Hari libur dan hari tidak bekerja,Non-working days,hari,ASUMSI,KUANTITAS,,-,,,,,,,PAY P-B,,,,Kalender libur nasional dan kebijakan hari kerja; dibaca engine,SDM dan penggajian,
+L1.1.HARI_KERJA,1,1,Hari kerja,Working days,hari,RUMUS,KUANTITAS,L1.1.HARI_KAL - L1.1.HARI_LIBUR,-,,,,,,,,,,,,,DEFINISI
+L1.1.INFLASI,1,1,Inflasi bulanan,Monthly inflation,%,ASUMSI,TARIF,,-,,,,,,,LAP L-B,,,,Proyeksi resmi atau konsensus,EKSTERNAL,
+L1.1.IDX_INFL,1,1,Indeks inflasi kumulatif,Inflation index,indeks,RUMUS,TARIF,INDEKS_KUMULATIF(L1.1.INFLASI),-,,,,,,,,,,,,,DEFINISI
+L1.1.NAIK_UPAH,1,1,Kenaikan upah minimum,Minimum wage adjustment,%,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Diisi pada bulan berlakunya upah minimum,EKSTERNAL,
+L1.1.IDX_UPAH,1,1,Indeks upah kumulatif,Wage index,indeks,RUMUS,TARIF,INDEKS_KUMULATIF(L1.1.NAIK_UPAH),-,,,,,,,,,,,,,DEFINISI
+L1.1.KURS,1,1,Kurs Rp per USD,IDR per USD,Rp/USD,ASUMSI,TARIF,,-,,,,,,,FSCP FS-E,,,,,EKSTERNAL,
+L1.7.BIAYA_VAR,1,7,Biaya variabel atas penjualan,Variable cost of sales,Rp,RUMUS,MEMO,L2.IF.HPP_VAR + JUMLAH_c(L1.8.KIRIM[c]) + JUMLAH_c(L1.8.KOMISI[c]),-,,,,,,,,Analisis,,,,,DEFINISI
+L1.7.BIAYA_TETAP,1,7,Biaya tetap dan semi tetap,Fixed and semi-fixed cost,Rp,RUMUS,MEMO,L1.15.HPP + L1.15.BEBAN_JUAL + L1.15.BEBAN_UMUM - L1.7.BIAYA_VAR,-,,,,,,,,Analisis,,,,,DEFINISI
+L1.7.KONTRIBUSI,1,7,Margin kontribusi,Contribution margin,Rp,RUMUS,MEMO,L1.15.PENDAPATAN - L1.7.BIAYA_VAR,-,,,,,,,,Analisis,,,,,DEFINISI
+L1.7.RASIO_KONTRIB,1,7,Rasio kontribusi,Contribution ratio,%,RUMUS,TARIF,"JIKA(L1.15.PENDAPATAN, L1.7.KONTRIBUSI / L1.15.PENDAPATAN, L1.0.NOL)",-,,,,,,,,,,,,,DEFINISI
+L1.7.BEP_RP,1,7,Titik impas pendapatan,Break-even revenue,Rp,RUMUS,MEMO,"JIKA(L1.7.RASIO_KONTRIB, L1.7.BIAYA_TETAP / L1.7.RASIO_KONTRIB, L1.0.NOL)",-,,,,,,,,Analisis,,,,,DEFINISI
+L1.7.DOL,1,7,Leverage operasi,Degree of operating leverage,x,RUMUS,TARIF,"JIKA(L1.15.EBIT, L1.7.KONTRIBUSI / L1.15.EBIT, L1.0.NOL)",-,,,,,,,,,,,,,DEFINISI
+L1.7.MOS,1,7,Margin keamanan,Margin of safety,%,RUMUS,TARIF,"JIKA(L1.15.PENDAPATAN, (L1.15.PENDAPATAN - L1.7.BEP_RP) / L1.15.PENDAPATAN, L1.0.NOL)",-,,,,,,,,,,,,,DEFINISI
+L1.8.KIRIM_UNIT,1,8,Biaya kirim per unit terjual,Delivery cost per unit,Rp/unit,ASUMSI,TARIF,,c,VAR,,,,,,R2C R-E,,,,,Penjualan dan penagihan,
+L1.8.KIRIM,1,8,Beban pengiriman,Delivery expenses,Rp,RUMUS,ARUS,L2.IF.VOL_JUAL[c] * L1.8.KIRIM_UNIT[c],c,VAR,,,,,,,Beban penjualan – pengiriman,TB:Beban penjualan – pengiriman,,,,DEFINISI
+L1.8.KOMISI_PCT,1,8,Komisi penjualan,Sales commission,%,ASUMSI,TARIF,,c,VAR,,,,,,PAY P-D,,,,,SDM dan penggajian,
+L1.8.KOMISI,1,8,Beban komisi,Commission expense,Rp,RUMUS,ARUS,L2.IF.PDPT_NETO[c] * L1.8.KOMISI_PCT[c],c,VAR,,,,,,,Beban penjualan – komisi,TB:Beban penjualan – komisi,,,,DEFINISI
+L1.8.PROMOSI_DASAR,1,8,"Promosi dan iklan, dasar harga awal",Advertising base,Rp,ASUMSI,MEMO,,-,TETAP,,,,,,EXP E-A,,,,,Pengendali anggaran beban,
+L1.8.PROMOSI,1,8,Promosi dan iklan,Advertising and promotion,Rp,RUMUS,ARUS,L1.8.PROMOSI_DASAR * L1.1.IDX_INFL,-,TETAP,,,,,,,Beban penjualan – promosi,TB:Beban penjualan – iklan dan promosi,,,,DEFINISI
+L1.8.LISTING,1,8,Biaya pajang dan listing,Listing and display fees,Rp,ASUMSI,ARUS,,c,SEMI,,,,,,R2C R-B,Beban penjualan – program dagang,TB:Beban penjualan – program dagang,,Hanya bila tidak dipotong dari pendapatan,Penjualan dan penagihan,
+L1.8.SDM_JUAL,1,8,Biaya SDM penjualan,Sales staff cost,Rp,RUMUS,SUBTOTAL,L1.9.BIAYA_SDM[k=JUAL],-,TETAP,,,,,,,Beban penjualan – gaji,,,,,DEFINISI
+L1.8.PENY_JUAL,1,8,Penyusutan aset penjualan,Selling depreciation,Rp,RUMUS,SUBTOTAL,L1.11.PENY_TUJUAN[u=JUAL] + L1.12.PENY_ROU_TUJUAN[u=JUAL],-,TETAP,,,,,,,Beban penjualan – penyusutan,,,,,DEFINISI
+L1.8.TOTAL,1,8,Beban penjualan dan distribusi,Selling and distribution expenses,Rp,RUMUS,SUBTOTAL,JUMLAH_c(L1.8.KIRIM[c]) + JUMLAH_c(L1.8.KOMISI[c]) + L1.8.PROMOSI + JUMLAH_c(L1.8.LISTING[c]) + L1.8.SDM_JUAL + L1.8.PENY_JUAL + L1.14.CKPN_BEBAN + L2.IF.BEBAN_JUAL_ENGINE,-,,,,,,,,Beban penjualan,,,,,DEFINISI
+L1.9.KELOMPOK,1,9,Kelompok SDM,Workforce group,daftar,DIMENSI,TEKS,,k,,,,,,,,,,,"LANGSUNG, TIDAK_LANGSUNG, STAF_PABRIK, JUAL, UMUM",,
+L1.9.HC_DASAR,1,9,Karyawan bulanan yang diisi langsung,Monthly-paid headcount entered directly,orang,ASUMSI,KUANTITAS,,k,,,,,,,PAY P-A,,,Data induk karyawan,Pekerja harian dan borongan dihitung di blok engine,SDM dan penggajian,
+L1.9.HC_KHUSUS,1,9,Karyawan bulanan yang dihitung lapis khusus,Monthly-paid headcount derived by specific layer,orang,ASUMSI,KUANTITAS,,k,,,,,,,PAY P-A,,,,"diisi lapis khusus bila ada, mis. tenaga penjualan per rute atau teknisi per bengkel; kosong bila tidak ada",SDM dan penggajian,
+L1.9.HC,1,9,Karyawan bulanan,Monthly-paid headcount,orang,RUMUS,KUANTITAS,L1.9.HC_DASAR[k] + L1.9.HC_KHUSUS[k],k,,,,,,,,,,,,,DEFINISI
+L1.9.GAJI_POKOK,1,9,Gaji pokok per orang,Base pay per head,Rp/orang,ASUMSI,TARIF,,k,TETAP,,,,,,PAY P-D,,,,,SDM dan penggajian,
+L1.9.TUNJANGAN,1,9,Tunjangan tetap per orang,Fixed allowances per head,Rp/orang,ASUMSI,TARIF,,k,TETAP,,,,,,PAY P-D,,,,,SDM dan penggajian,
+L1.9.LEMBUR_PCT,1,9,Lembur terhadap gaji,Overtime share of pay,%,ASUMSI,TARIF,,k,SEMI,,,,,,PAY P-B,,,,,SDM dan penggajian,
+L1.9.DASAR_UPAH,1,9,Dasar upah per orang setelah indeks,Indexed pay per head,Rp/orang,RUMUS,TARIF,(L1.9.GAJI_POKOK[k] + L1.9.TUNJANGAN[k]) * L1.1.IDX_UPAH * (L1.0.SATU + L1.17.SKEN_UPAH),k,,,,,,,,,,,,,DEFINISI
+L1.9.GAJI_BULANAN,1,9,"Gaji, tunjangan, dan lembur","Salaries, allowances, overtime",Rp,RUMUS,ARUS,L1.9.HC[k] * L1.9.DASAR_UPAH[k] * (L1.0.SATU + L1.9.LEMBUR_PCT[k]),k,TETAP,,,,,,,Gaji dan upah,"TB:Beban gaji per kelompok – gaji, tunjangan, lembur",,,,DEFINISI
+L1.9.TARIF_JAM_HARIAN,1,9,Tarif upah harian per jam,Daily worker hourly rate,Rp/jam,ASUMSI,TARIF,,-,VAR,,,,,,PAY P-C,,,,Hanya dibaca engine yang memakai pekerja harian,SDM dan penggajian,
+L1.9.UPAH_HARIAN,1,9,Upah harian dan borongan,Daily and piece-rate wages,Rp,RUMUS,ARUS,"JIKA(SAMA(k, LANGSUNG), L2.IF.UPAH_VARIABEL, L1.0.NOL)",k,VAR,,,,,,,Gaji dan upah – upah harian,TB:Beban gaji – upah harian dan borongan,,Hanya kelompok LANGSUNG,,DEFINISI
+L1.9.FAKTOR_THR,1,9,THR dalam kelipatan gaji,THR multiple,x,ASUMSI,TARIF,,k,,,,,,,PAY P-D,,,,,SDM dan penggajian,
+L1.9.BULAN_THR,1,9,Bulan pembayaran THR,THR payment month,bulan,ASUMSI,TEKS,,-,,,,,,,PAY P-D,,,,,SDM dan penggajian,
+L1.9.THR,1,9,Akrual THR,THR accrual,Rp,RUMUS,ARUS,L1.9.HC[k] * L1.9.DASAR_UPAH[k] * L1.9.FAKTOR_THR[k] / L1.0.BULAN_PER_TAHUN,k,TETAP,,,,,,,Gaji dan upah – THR,TB:Beban gaji per kelompok – THR,,,,DEFINISI
+L1.9.BAYAR_THR,1,9,Pembayaran THR,THR paid,Rp,RUMUS,ARUS,"JIKA(SAMA(BULAN_KE(L1.1.PERIODE), L1.9.BULAN_THR), AWAL(L1.9.UTANG_THR[k]) + L1.9.THR[k], L1.0.NOL)",k,,,,,,,,Arus kas operasi,TB:Utang THR,,,,DEFINISI
+L1.9.HARI_BAYAR_GAJI,1,9,Hari gaji dan upah belum dibayar pada akhir bulan,Days of payroll unpaid at month end,hari,ASUMSI,KUANTITAS,,-,,,,,,,PAY P-E,,,,,SDM dan penggajian,
+L1.9.UTANG_GAJI,1,9,Utang gaji dan upah,Payroll payable,Rp,RUMUS,SALDO,(L1.9.GAJI_BULANAN[k] + L1.9.UPAH_HARIAN[k]) * L1.9.HARI_BAYAR_GAJI / L1.1.HARI_KAL,k,,,,,,,,Utang gaji,TB:Utang gaji dan upah,,Potongan PPh karyawan dan iuran bagian karyawan belum dipisah,,DEFINISI
+L1.9.HARI_BAYAR_BPJS,1,9,Hari iuran BPJS belum disetor pada akhir bulan,Days of social security unpaid at month end,hari,ASUMSI,KUANTITAS,,-,,,,,,,PAY P-E,,,,,SDM dan penggajian,
+L1.9.UTANG_BPJS,1,9,Utang iuran BPJS bagian perusahaan,Social security payable,Rp,RUMUS,SALDO,(L1.9.KES[k] + L1.9.JHT[k] + L1.9.JKK[k] + L1.9.JKM[k] + L1.9.JP[k]) * L1.9.HARI_BAYAR_BPJS / L1.1.HARI_KAL,k,,,,,,,,Utang BPJS,TB:Utang iuran BPJS,,Pekerja harian dan borongan belum dihitung iurannya,,DEFINISI
+L1.9.UTANG_THR,1,9,Utang THR,THR payable,Rp,RUMUS,SALDO,AWAL(L1.9.UTANG_THR[k]) + L1.9.THR[k] - L1.9.BAYAR_THR[k],k,,,,,,,,Beban akrual – THR,TB:Utang THR,,,,DEFINISI
+L1.9.FAKTOR_BONUS,1,9,Bonus dalam kelipatan gaji,Bonus multiple,x,ASUMSI,TARIF,,k,,,,,,,ACR E,,,,,Akuntansi dan pelaporan,
+L1.9.BULAN_BONUS,1,9,Bulan pembayaran bonus,Bonus payment month,bulan,ASUMSI,TEKS,,-,,,,,,,ACR E,,,,,Akuntansi dan pelaporan,
+L1.9.BONUS,1,9,Akrual bonus,Bonus accrual,Rp,RUMUS,ARUS,L1.9.HC[k] * L1.9.DASAR_UPAH[k] * L1.9.FAKTOR_BONUS[k] / L1.0.BULAN_PER_TAHUN,k,SEMI,,,,,,,Gaji dan upah – bonus,TB:Beban gaji per kelompok – bonus,,,,DEFINISI
+L1.9.BAYAR_BONUS,1,9,Pembayaran bonus,Bonus paid,Rp,RUMUS,ARUS,"JIKA(SAMA(BULAN_KE(L1.1.PERIODE), L1.9.BULAN_BONUS), AWAL(L1.9.UTANG_BONUS[k]) + L1.9.BONUS[k], L1.0.NOL)",k,,,,,,,,Arus kas operasi,TB:Utang bonus,,,,DEFINISI
+L1.9.UTANG_BONUS,1,9,Utang bonus,Bonus payable,Rp,RUMUS,SALDO,AWAL(L1.9.UTANG_BONUS[k]) + L1.9.BONUS[k] - L1.9.BAYAR_BONUS[k],k,,,,,,,,Beban akrual – bonus,TB:Utang bonus,,,,DEFINISI
+L1.9.TARIF_KES,1,9,Tarif BPJS Kesehatan porsi pemberi kerja,BPJS health employer rate,%,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Menurut peraturan; JKK menurut kelompok risiko,EKSTERNAL,
+L1.9.BATAS_KES,1,9,Batas atas dasar iuran BPJS Kesehatan,BPJS health wage cap,Rp/orang,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Kosong berarti tanpa batas (MIN_BATAS),EKSTERNAL,
+L1.9.KES,1,9,BPJS Kesehatan,BPJS health,Rp,RUMUS,ARUS,"L1.9.HC[k] * MIN_BATAS(L1.9.DASAR_UPAH[k], L1.9.BATAS_KES) * L1.9.TARIF_KES",k,TETAP,,,,,,,Gaji dan upah – BPJS,TB:Beban gaji per kelompok – BPJS Kesehatan,,Iuran pekerja harian belum dihitung (daftar belum selesai),,DEFINISI
+L1.9.TARIF_JHT,1,9,Tarif BPJS TK JHT porsi pemberi kerja,BPJS old-age savings employer rate,%,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Menurut peraturan; JKK menurut kelompok risiko,EKSTERNAL,
+L1.9.BATAS_JHT,1,9,Batas atas dasar iuran BPJS TK JHT,BPJS old-age savings wage cap,Rp/orang,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Kosong berarti tanpa batas (MIN_BATAS),EKSTERNAL,
+L1.9.JHT,1,9,BPJS TK JHT,BPJS old-age savings,Rp,RUMUS,ARUS,"L1.9.HC[k] * MIN_BATAS(L1.9.DASAR_UPAH[k], L1.9.BATAS_JHT) * L1.9.TARIF_JHT",k,TETAP,,,,,,,Gaji dan upah – BPJS,TB:Beban gaji per kelompok – BPJS TK JHT,,Iuran pekerja harian belum dihitung (daftar belum selesai),,DEFINISI
+L1.9.TARIF_JKK,1,9,Tarif BPJS TK JKK porsi pemberi kerja,BPJS work accident employer rate,%,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Menurut peraturan; JKK menurut kelompok risiko,EKSTERNAL,
+L1.9.BATAS_JKK,1,9,Batas atas dasar iuran BPJS TK JKK,BPJS work accident wage cap,Rp/orang,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Kosong berarti tanpa batas (MIN_BATAS),EKSTERNAL,
+L1.9.JKK,1,9,BPJS TK JKK,BPJS work accident,Rp,RUMUS,ARUS,"L1.9.HC[k] * MIN_BATAS(L1.9.DASAR_UPAH[k], L1.9.BATAS_JKK) * L1.9.TARIF_JKK",k,TETAP,,,,,,,Gaji dan upah – BPJS,TB:Beban gaji per kelompok – BPJS TK JKK,,Iuran pekerja harian belum dihitung (daftar belum selesai),,DEFINISI
+L1.9.TARIF_JKM,1,9,Tarif BPJS TK JKM porsi pemberi kerja,BPJS death employer rate,%,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Menurut peraturan; JKK menurut kelompok risiko,EKSTERNAL,
+L1.9.BATAS_JKM,1,9,Batas atas dasar iuran BPJS TK JKM,BPJS death wage cap,Rp/orang,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Kosong berarti tanpa batas (MIN_BATAS),EKSTERNAL,
+L1.9.JKM,1,9,BPJS TK JKM,BPJS death,Rp,RUMUS,ARUS,"L1.9.HC[k] * MIN_BATAS(L1.9.DASAR_UPAH[k], L1.9.BATAS_JKM) * L1.9.TARIF_JKM",k,TETAP,,,,,,,Gaji dan upah – BPJS,TB:Beban gaji per kelompok – BPJS TK JKM,,Iuran pekerja harian belum dihitung (daftar belum selesai),,DEFINISI
+L1.9.TARIF_JP,1,9,Tarif BPJS TK JP porsi pemberi kerja,BPJS pension employer rate,%,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Menurut peraturan; JKK menurut kelompok risiko,EKSTERNAL,
+L1.9.BATAS_JP,1,9,Batas atas dasar iuran BPJS TK JP,BPJS pension wage cap,Rp/orang,ASUMSI,TARIF,,-,,,,,,,PAY P-D,,,,Kosong berarti tanpa batas (MIN_BATAS),EKSTERNAL,
+L1.9.JP,1,9,BPJS TK JP,BPJS pension,Rp,RUMUS,ARUS,"L1.9.HC[k] * MIN_BATAS(L1.9.DASAR_UPAH[k], L1.9.BATAS_JP) * L1.9.TARIF_JP",k,TETAP,,,,,,,Gaji dan upah – BPJS,TB:Beban gaji per kelompok – BPJS TK JP,,Iuran pekerja harian belum dihitung (daftar belum selesai),,DEFINISI
+L1.9.IMBALAN_KERJA,1,9,Beban imbalan pascakerja,Post-employment benefit expense,Rp,ASUMSI,ARUS,,-,TETAP,,,,,,PAY P-H,Beban umum – imbalan kerja,TB:Beban imbalan kerja,,"Dari laporan aktuaria, dibagi per bulan",SDM dan penggajian,
+L1.9.BAYAR_PESANGON,1,9,Pembayaran pesangon,Severance paid,Rp,ASUMSI,ARUS,,-,,,,,,,PAY P-H,Liabilitas imbalan kerja,TB:Liabilitas imbalan kerja,,,SDM dan penggajian,
+L1.9.UKUR_ULANG,1,9,Kerugian (keuntungan) pengukuran kembali imbalan kerja,Remeasurement loss (gain) on employee benefits,Rp,ASUMSI,ARUS,,-,,,,,,,PAY P-H,Penghasilan komprehensif lain,TB:Liabilitas imbalan kerja,Laporan aktuaria,Diisi pada bulan laporan aktuaria; positif menambah liabilitas dan mengurangi OCI,SDM dan penggajian,
+L1.9.LIAB_IMBALAN,1,9,Liabilitas imbalan kerja,Employee benefit liability,Rp,RUMUS,SALDO,AWAL(L1.9.LIAB_IMBALAN) + L1.9.IMBALAN_KERJA - L1.9.BAYAR_PESANGON + L1.9.UKUR_ULANG,-,,,,,,,,Liabilitas imbalan kerja,TB:Liabilitas imbalan kerja,,,,DEFINISI
+L1.9.BIAYA_SDM,1,9,Biaya SDM per kelompok,Workforce cost by group,Rp,RUMUS,SUBTOTAL,L1.9.GAJI_BULANAN[k] + L1.9.UPAH_HARIAN[k] + L1.9.THR[k] + L1.9.BONUS[k] + L1.9.KES[k] + L1.9.JHT[k] + L1.9.JKK[k] + L1.9.JKM[k] + L1.9.JP[k],k,,,,,,,,Gaji dan upah,,,Jalur tunggal: LANGSUNG ke L2.E2.UPAH_PRODUK; TIDAK_LANGSUNG dan STAF_PABRIK ke pool; JUAL ke L1.8.SDM_JUAL; UMUM ke L1.10.SDM_UMUM,,DEFINISI
+L1.9.CEK_SDM_BERSAMA,1,9,Cek biaya bersama habis terbagi ke engine,Shared cost split check,Rp,CEK,MEMO,L2.IF.SDM_DISERAP - (L1.9.BIAYA_SDM[k=LANGSUNG] + L1.9.BIAYA_SDM[k=TIDAK_LANGSUNG] + L1.9.BIAYA_SDM[k=STAF_PABRIK] + L1.11.PENY_TUJUAN[u=PABRIK] + L1.12.PENY_ROU_TUJUAN[u=PABRIK]),-,,,,,,,,,,,Selisih berarti porsi biaya bersama antar-engine tidak utuh,,
+L1.9.CEK_HC,1,9,Cek operator cukup,Operator headcount check,orang,CEK,MEMO,"MIN(L1.0.NOL, L1.9.HC[k=LANGSUNG] + L2.IF.HC_HARIAN - L2.IF.HC_BUTUH)",-,,,,,,,,,,,Negatif berarti operator kurang,,
+L1.10.DEPT,1,10,Departemen,Department,daftar,DIMENSI,TEKS,,d,,,,,,,,,,,Direksi; keuangan; SDM dan umum; TI; pengadaan,,
+L1.10.TUJUAN,1,10,Tujuan beban,Cost destination,daftar,DIMENSI,TEKS,,u,,,,,,,,,,,PABRIK; JUAL; UMUM,,
+L1.10.SEWA_KANTOR_DASAR,1,10,"Sewa kantor jangka pendek, dasar harga awal",Short-term office rent base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,LSE A,,,GL,Rata-rata aktual bulanan,Treasuri,
+L1.10.SEWA_KANTOR,1,10,Sewa kantor jangka pendek,Short-term office rent,Rp,RUMUS,ARUS,L1.10.SEWA_KANTOR_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – sewa kantor jangka pendek,,,,DEFINISI
+L1.10.UTIL_KANTOR_DASAR,1,10,"Listrik dan air kantor, dasar harga awal",Office utilities base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-B,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.UTIL_KANTOR,1,10,Listrik dan air kantor,Office utilities,Rp,RUMUS,ARUS,L1.10.UTIL_KANTOR_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – listrik dan air kantor,,,,DEFINISI
+L1.10.KOMUNIKASI_DASAR,1,10,"Telepon dan internet, dasar harga awal",Telephone and internet base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-B,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.KOMUNIKASI,1,10,Telepon dan internet,Telephone and internet,Rp,RUMUS,ARUS,L1.10.KOMUNIKASI_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – telepon dan internet,,,,DEFINISI
+L1.10.ATK_DASAR,1,10,"Alat tulis dan cetakan, dasar harga awal",Stationery and printing base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-E,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.ATK,1,10,Alat tulis dan cetakan,Stationery and printing,Rp,RUMUS,ARUS,L1.10.ATK_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – alat tulis dan cetakan,,,,DEFINISI
+L1.10.PERJALANAN_DASAR,1,10,"Perjalanan dinas, dasar harga awal",Business travel base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-C,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.PERJALANAN,1,10,Perjalanan dinas,Business travel,Rp,RUMUS,ARUS,L1.10.PERJALANAN_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – perjalanan dinas,,,,DEFINISI
+L1.10.PROFESIONAL_DASAR,1,10,"Jasa profesional, dasar harga awal",Professional fees base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,P2P F,,,GL,Rata-rata aktual bulanan,Pembelian,
+L1.10.PROFESIONAL,1,10,Jasa profesional,Professional fees,Rp,RUMUS,ARUS,L1.10.PROFESIONAL_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – jasa profesional,,,,DEFINISI
+L1.10.IZIN_DASAR,1,10,"Perizinan dan retribusi, dasar harga awal",Licences and levies base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-E,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.IZIN,1,10,Perizinan dan retribusi,Licences and levies,Rp,RUMUS,ARUS,L1.10.IZIN_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – perizinan dan retribusi,,,,DEFINISI
+L1.10.ASURANSI_DASAR,1,10,"Asuransi non-pabrik, dasar harga awal",Non-factory insurance base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,ACR A,,,GL,Rata-rata aktual bulanan,Akuntansi dan pelaporan,
+L1.10.ASURANSI,1,10,Asuransi non-pabrik,Non-factory insurance,Rp,RUMUS,ARUS,L1.10.ASURANSI_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – asuransi non-pabrik,,,,DEFINISI
+L1.10.TI_DASAR,1,10,"Langganan perangkat lunak dan TI, dasar harga awal",Software and IT subscriptions base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,ITGC G-E,,,GL,Rata-rata aktual bulanan,Teknologi informasi,
+L1.10.TI,1,10,Langganan perangkat lunak dan TI,Software and IT subscriptions,Rp,RUMUS,ARUS,L1.10.TI_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – langganan perangkat lunak dan ti,,,,DEFINISI
+L1.10.PEML_KANTOR_DASAR,1,10,"Pemeliharaan kantor dan kendaraan, dasar harga awal",Office and vehicle upkeep base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-E,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.PEML_KANTOR,1,10,Pemeliharaan kantor dan kendaraan,Office and vehicle upkeep,Rp,RUMUS,ARUS,L1.10.PEML_KANTOR_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – pemeliharaan kantor dan kendaraan,,,,DEFINISI
+L1.10.REPRESENTASI_DASAR,1,10,"Jamuan dan representasi, dasar harga awal",Entertainment base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-E,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.REPRESENTASI,1,10,Jamuan dan representasi,Entertainment,Rp,RUMUS,ARUS,L1.10.REPRESENTASI_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – jamuan dan representasi,,,,DEFINISI
+L1.10.SUMBANGAN_DASAR,1,10,"Sumbangan dan CSR, dasar harga awal",Donations and CSR base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-E,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.SUMBANGAN,1,10,Sumbangan dan CSR,Donations and CSR,Rp,RUMUS,ARUS,L1.10.SUMBANGAN_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – sumbangan dan csr,,,,DEFINISI
+L1.10.BANK_DASAR,1,10,"Biaya administrasi bank, dasar harga awal",Bank charges base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,TRS T-B,,,GL,Rata-rata aktual bulanan,Treasuri,
+L1.10.BANK,1,10,Biaya administrasi bank,Bank charges,Rp,RUMUS,ARUS,L1.10.BANK_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – biaya administrasi bank,,,,DEFINISI
+L1.10.LAIN_UMUM_DASAR,1,10,"Beban umum lainnya, dasar harga awal",Other general expenses base,Rp,ASUMSI,MEMO,,d,TETAP,,,,,,EXP E-E,,,GL,Rata-rata aktual bulanan,Pengendali anggaran beban,
+L1.10.LAIN_UMUM,1,10,Beban umum lainnya,Other general expenses,Rp,RUMUS,ARUS,L1.10.LAIN_UMUM_DASAR[d] * L1.1.IDX_INFL,d,TETAP,,,,,,,Beban umum dan administrasi,TB:Beban umum – beban umum lainnya,,,,DEFINISI
+L1.10.TOTAL_TUNAI,1,10,Beban umum tunai,Cash general expenses,Rp,RUMUS,SUBTOTAL,JUMLAH_d(L1.10.SEWA_KANTOR[d]) + JUMLAH_d(L1.10.UTIL_KANTOR[d]) + JUMLAH_d(L1.10.KOMUNIKASI[d]) + JUMLAH_d(L1.10.ATK[d]) + JUMLAH_d(L1.10.PERJALANAN[d]) + JUMLAH_d(L1.10.PROFESIONAL[d]) + JUMLAH_d(L1.10.IZIN[d]) + JUMLAH_d(L1.10.ASURANSI[d]) + JUMLAH_d(L1.10.TI[d]) + JUMLAH_d(L1.10.PEML_KANTOR[d]) + JUMLAH_d(L1.10.REPRESENTASI[d]) + JUMLAH_d(L1.10.SUMBANGAN[d]) + JUMLAH_d(L1.10.BANK[d]) + JUMLAH_d(L1.10.LAIN_UMUM[d]),-,,,,,,,,Beban umum dan administrasi,,,,,DEFINISI
+L1.10.SDM_UMUM,1,10,Biaya SDM kantor,Office staff cost,Rp,RUMUS,SUBTOTAL,L1.9.BIAYA_SDM[k=UMUM],-,TETAP,,,,,,,Beban umum – gaji,,,,,DEFINISI
+L1.10.PENY_UMUM,1,10,Penyusutan aset kantor,Office depreciation,Rp,RUMUS,SUBTOTAL,L1.11.PENY_TUJUAN[u=UMUM] + L1.12.PENY_ROU_TUJUAN[u=UMUM],-,TETAP,,,,,,,Beban umum – penyusutan,,,,,DEFINISI
+L1.10.TOTAL,1,10,Beban umum dan administrasi,General and administrative expenses,Rp,RUMUS,SUBTOTAL,L1.10.TOTAL_TUNAI + L1.10.SDM_UMUM + L1.10.PENY_UMUM + L1.9.IMBALAN_KERJA + L1.12.PREPAID_AMORT + L1.18.ALOKASI_DITERIMA,-,,,,,,,,Beban umum dan administrasi,,,,,DEFINISI
+L1.11.ASET,1,11,Daftar aset,Asset register,daftar,DIMENSI,TEKS,,a,,,,,,,FA FA-B,,,Register aset,"Tiap aset berlabel kelas (tanah, bangunan, mesin, peralatan, kendaraan, inventaris kantor) yang menentukan akun per kelas",Pengelola aset tetap,
+L1.11.TUJUAN,1,11,Tujuan beban penyusutan,Depreciation destination,teks,ASUMSI,TEKS,,a,,,,,,,FA FA-D,,,,"PABRIK, JUAL, UMUM",Pengelola aset tetap,
+L1.11.TGL,1,11,Tanggal perolehan aset lama,Acquisition date,tanggal,AKTUAL,TEKS,,a,,,,,,,,,,Register aset,,,
+L1.11.HARGA_AWAL,1,11,Harga perolehan saldo awal,Opening cost,Rp,AKTUAL,SALDO,,a,,,,,,,,Aset tetap,TB:Aset tetap – harga perolehan per kelas,Register aset; GL,,,
+L1.11.AKUM_AWAL,1,11,Akumulasi penyusutan saldo awal,Opening accumulated depreciation,Rp,AKTUAL,SALDO,,a,,,,,,,,Aset tetap,TB:Akumulasi penyusutan per kelas,Register aset; GL,,,
+L1.11.UMUR,1,11,Umur manfaat,Useful life,bulan,ASUMSI,KUANTITAS,,a,,,,,,,FA FA-B,,,,,Pengelola aset tetap,
+L1.11.NILAI_SISA,1,11,Nilai sisa,Residual value,Rp,ASUMSI,MEMO,,a,,,,,,,FA FA-B,,,,,Pengelola aset tetap,
+L1.11.CAPEX,1,11,Pembayaran capex,Capex paid,Rp,ASUMSI,ARUS,,a,,,,,,,FA FA-A,Aset dalam penyelesaian,TB:Aset dalam penyelesaian,,,Pengelola aset tetap,
+L1.11.BULAN_SIAP,1,11,Bulan siap pakai,In-service month,bulan,ASUMSI,TEKS,,a,,,,,,,FA FA-C,,,,,Pengelola aset tetap,
+L1.11.RIL,1,11,Reklasifikasi ke aset tetap,Transfer to fixed assets,Rp,RUMUS,ARUS,"JIKA(SAMA(L1.1.PERIODE, L1.11.BULAN_SIAP[a]), AWAL(L1.11.ADP[a]) + L1.11.CAPEX[a], L1.0.NOL)",a,,,,,,,,Aset tetap,TB:Aset tetap – harga perolehan per kelas,,,,DEFINISI
+L1.11.ADP,1,11,Aset dalam penyelesaian,Construction in progress,Rp,RUMUS,SALDO,AWAL(L1.11.ADP[a]) + L1.11.CAPEX[a] - L1.11.RIL[a],a,,,,,,,,Aset dalam penyelesaian,TB:Aset dalam penyelesaian,,,,DEFINISI
+L1.11.BULAN_LEPAS,1,11,Bulan pelepasan,Disposal month,bulan,ASUMSI,TEKS,,a,,,,,,,FA FA-F,,,,,Pengelola aset tetap,
+L1.11.HASIL_JUAL,1,11,Hasil pelepasan,Disposal proceeds,Rp,ASUMSI,ARUS,,a,,,,,,,FA FA-F,Arus kas investasi,TB:Kas dan bank,,,Pengelola aset tetap,
+L1.11.HARGA_LEPAS,1,11,Harga perolehan dilepas,Cost disposed,Rp,RUMUS,ARUS,"JIKA(SAMA(L1.1.PERIODE, L1.11.BULAN_LEPAS[a]), AWAL(L1.11.HARGA[a]), L1.0.NOL)",a,,,,,,,,Aset tetap,TB:Aset tetap – harga perolehan per kelas,,,,DEFINISI
+L1.11.HARGA,1,11,Harga perolehan,Cost,Rp,RUMUS,SALDO,"JIKA(BULAN_PERTAMA(L1.1.PERIODE), L1.11.HARGA_AWAL[a], AWAL(L1.11.HARGA[a])) + L1.11.RIL[a] - L1.11.HARGA_LEPAS[a]",a,,,,,,,,Aset tetap,TB:Aset tetap – harga perolehan per kelas,,,,DEFINISI
+L1.11.TGL_MULAI,1,11,Tanggal mulai susut,Depreciation start,tanggal,RUMUS,TEKS,"JIKA(KOSONG(L1.11.TGL[a]), L1.11.BULAN_SIAP[a], L1.11.TGL[a])",a,,,,,,,,,,,,,DEFINISI
+L1.11.PENY,1,11,Penyusutan,Depreciation,Rp,RUMUS,ARUS,"JIKA(SAMA(L1.11.HARGA[a], L1.0.NOL), L1.0.NOL, GARIS_LURUS(L1.11.HARGA[a] - L1.11.NILAI_SISA[a], L1.11.UMUR[a], L1.11.TGL_MULAI[a]))",a,TETAP,,,,,,,Beban penyusutan,TB:Beban penyusutan,,,,DEFINISI
+L1.11.AKUM_LEPAS,1,11,Akumulasi dilepas,Accumulated depreciation disposed,Rp,RUMUS,ARUS,"JIKA(SAMA(L1.1.PERIODE, L1.11.BULAN_LEPAS[a]), AWAL(L1.11.AKUM[a]), L1.0.NOL)",a,,,,,,,,Aset tetap,TB:Akumulasi penyusutan per kelas,,,,DEFINISI
+L1.11.AKUM,1,11,Akumulasi penyusutan,Accumulated depreciation,Rp,RUMUS,SALDO,"JIKA(BULAN_PERTAMA(L1.1.PERIODE), L1.11.AKUM_AWAL[a], AWAL(L1.11.AKUM[a])) + L1.11.PENY[a] - L1.11.AKUM_LEPAS[a]",a,,,,,,,,Aset tetap,TB:Akumulasi penyusutan per kelas,,,,DEFINISI
+L1.11.KAS_LEPAS,1,11,Kas dari pelepasan aset,Cash proceeds from asset disposal,Rp,RUMUS,MEMO,"JIKA(SAMA(L1.1.PERIODE, L1.11.BULAN_LEPAS[a]), L1.11.HASIL_JUAL[a], L1.0.NOL)",a,,,,,,,,Arus kas investasi – hasil pelepasan aset,,,,,DEFINISI
+L1.11.LABA_JUAL,1,11,Laba (rugi) pelepasan,Gain (loss) on disposal,Rp,RUMUS,ARUS,"JIKA(SAMA(L1.1.PERIODE, L1.11.BULAN_LEPAS[a]), L1.11.HASIL_JUAL[a] - L1.11.HARGA_LEPAS[a] + L1.11.AKUM_LEPAS[a], L1.0.NOL)",a,,,,,,,,Pendapatan (beban) lain-lain,TB:Laba rugi pelepasan aset tetap,,,,DEFINISI
+L1.11.NILAI_BUKU,1,11,Nilai buku,Net book value,Rp,RUMUS,SUBTOTAL,L1.11.HARGA[a] - L1.11.AKUM[a],a,,,,,,,,Aset tetap – bersih,,,,,DEFINISI
+L1.11.PENY_TUJUAN,1,11,Penyusutan menurut tujuan,Depreciation by destination,Rp,RUMUS,SUBTOTAL,JUMLAH_a(L1.11.PENY[a: L1.11.TUJUAN=u]),u,,,,,,,,Beban penyusutan,,,,,DEFINISI
+L1.11.CEK_PENY_TUJUAN,1,11,Cek penyusutan habis terbagi ke tujuan,Depreciation destination check,Rp,CEK,MEMO,JUMLAH_u(L1.11.PENY_TUJUAN[u]) - JUMLAH_a(L1.11.PENY[a]),-,,,,,,,,,,,Selisih berarti ada aset bertujuan di luar daftar tujuan,,
+L1.11.PENY_GL,1,11,Penyusutan menurut GL,Depreciation per GL,Rp,AKTUAL,ARUS,,-,,,,,,,,Beban penyusutan,TB:Beban penyusutan,Neraca saldo,,,
+L1.11.CEK_PENY,1,11,Cek penyusutan register vs GL,Depreciation check,Rp,CEK,MEMO,JUMLAH_a(L1.11.PENY[a]) - L1.11.PENY_GL,-,,,,,,,,,,,Hanya bulan AKTUAL,,
+L1.12.SEWA,1,12,Kontrak sewa,Lease contracts,daftar,DIMENSI,TEKS,,l,,,,,,,LSE A,,,,,Treasuri,
+L1.12.TUJUAN_SEWA,1,12,Tujuan beban sewa,Lease destination,teks,ASUMSI,TEKS,,l,,,,,,,LSE A,,,,"PABRIK, JUAL, UMUM",Treasuri,
+L1.12.MULAI_SEWA,1,12,Bulan mulai sewa,Lease start,bulan,ASUMSI,TEKS,,l,,,,,,,LSE B,,,,,Treasuri,
+L1.12.MASA_SEWA,1,12,Masa sewa,Lease term,bulan,ASUMSI,KUANTITAS,,l,,,,,,,LSE B,,,,,Treasuri,
+L1.12.BAYAR_SEWA,1,12,Pembayaran sewa,Lease payments,Rp,ASUMSI,ARUS,,l,,,,,,,LSE C,Liabilitas sewa,TB:Liabilitas sewa,,,Treasuri,
+L1.12.DISKONTO,1,12,Suku bunga inkremental tahunan,Incremental borrowing rate,%,ASUMSI,TARIF,,l,,,,,,,LSE B,,,,,Treasuri,
+L1.12.ROU_AWAL,1,12,Pengukuran awal aset hak guna,ROU initial measurement,Rp,RUMUS,MEMO,"NILAI_KINI(L1.12.BAYAR_SEWA[l], L1.12.DISKONTO[l] / L1.0.BULAN_PER_TAHUN, L1.12.MASA_SEWA[l])",l,,,,,,,,Aset hak guna,,,,,DEFINISI
+L1.12.ROU_TAMBAH,1,12,Penambahan sewa baru,New lease recognised,Rp,RUMUS,ARUS,"JIKA(SAMA(L1.1.PERIODE, L1.12.MULAI_SEWA[l]), L1.12.ROU_AWAL[l], L1.0.NOL)",l,,,,,,,,Aset hak guna,TB:Aset hak guna,,,,DEFINISI
+L1.12.PENY_ROU,1,12,Penyusutan aset hak guna,ROU depreciation,Rp,RUMUS,ARUS,"GARIS_LURUS(L1.12.ROU_AWAL[l], L1.12.MASA_SEWA[l], L1.12.MULAI_SEWA[l])",l,TETAP,,,,,,,Beban penyusutan – ROU,TB:Beban penyusutan aset hak guna,,,,DEFINISI
+L1.12.PENY_ROU_TUJUAN,1,12,Penyusutan ROU menurut tujuan,ROU depreciation by destination,Rp,RUMUS,SUBTOTAL,JUMLAH_l(L1.12.PENY_ROU[l: L1.12.TUJUAN_SEWA=u]),u,,,,,,,,Beban penyusutan – ROU,,,,,DEFINISI
+L1.12.CEK_ROU_TUJUAN,1,12,Cek penyusutan ROU habis terbagi,ROU destination check,Rp,CEK,MEMO,JUMLAH_u(L1.12.PENY_ROU_TUJUAN[u]) - JUMLAH_l(L1.12.PENY_ROU[l]),-,,,,,,,,,,,,,
+L1.12.ROU,1,12,Aset hak guna,Right-of-use asset,Rp,RUMUS,SALDO,AWAL(L1.12.ROU[l]) + L1.12.ROU_TAMBAH[l] - L1.12.PENY_ROU[l],l,,,,,,,,Aset hak guna,TB:Aset hak guna,,,,DEFINISI
+L1.12.BUNGA_SEWA,1,12,Bunga liabilitas sewa,Lease interest,Rp,RUMUS,ARUS,AWAL(L1.12.LIAB_SEWA[l]) * L1.12.DISKONTO[l] / L1.0.BULAN_PER_TAHUN,l,,,,,,,,Beban keuangan – sewa,TB:Beban bunga sewa,,,,DEFINISI
+L1.12.POKOK_SEWA,1,12,Porsi pokok pembayaran sewa,Lease principal paid,Rp,RUMUS,MEMO,L1.12.BAYAR_SEWA[l] - L1.12.BUNGA_SEWA[l],l,,,,,,,,Arus kas pendanaan,,,,,DEFINISI
+L1.12.LIAB_SEWA,1,12,Liabilitas sewa,Lease liability,Rp,RUMUS,SALDO,AWAL(L1.12.LIAB_SEWA[l]) + L1.12.ROU_TAMBAH[l] + L1.12.BUNGA_SEWA[l] - L1.12.BAYAR_SEWA[l] + L1.12.REVAL_SEWA[l],l,,,,,,,,Liabilitas sewa,TB:Liabilitas sewa,,,,DEFINISI
+L1.12.FASILITAS,1,12,Fasilitas pinjaman,Loan facilities,daftar,DIMENSI,TEKS,,f,,,,,,,TRS T-E,,,,,Treasuri,
+L1.12.JENIS,1,12,Jenis fasilitas,Facility type,teks,ASUMSI,TEKS,,f,,,,,,,TRS T-E,,,,BERJANGKA atau REVOLVER,Treasuri,
+L1.12.PLAFON,1,12,Plafon fasilitas,Facility limit,Rp,ASUMSI,MEMO,,f,,,,,,,TRS T-E,,,,,Treasuri,
+L1.12.CAIR,1,12,Pencairan pinjaman berjangka,Term drawdowns,Rp,ASUMSI,ARUS,,f,,,,,,,TRS T-E,Pinjaman bank,TB:Utang bank,,,Treasuri,
+L1.12.ANGSURAN,1,12,Angsuran pokok,Principal repayment,Rp,ASUMSI,ARUS,,f,,,,,,,TRS T-E,Pinjaman bank,TB:Utang bank,,Dari jadwal angsuran perjanjian,Treasuri,
+L1.12.BUNGA_PCT,1,12,Suku bunga tahunan,Annual interest rate,%,ASUMSI,TARIF,,f,,,,,,,TRS T-E,,,,,Treasuri,
+L1.12.BUNGA,1,12,Beban bunga pinjaman,Loan interest,Rp,RUMUS,ARUS,AWAL(L1.12.PINJAMAN[f]) * L1.12.BUNGA_PCT[f] / L1.0.BULAN_PER_TAHUN,f,,,,,,,,Beban keuangan – bunga,TB:Beban bunga pinjaman bank,,Dari saldo awal bulan agar tidak sirkular,,DEFINISI
+L1.12.KAS_MIN,1,12,Saldo kas minimum,Minimum cash,Rp,ASUMSI,MEMO,,-,,,,,,,TRS T-D,,,,,Treasuri,
+L1.12.KAS_SEBELUM_REVOLVER,1,12,Kas sebelum tarikan rekening koran,Cash before revolver,Rp,RUMUS,MEMO,AWAL(L1.15.KAS) + L1.15.AK_OPERASI + L1.15.AK_INVESTASI + L1.15.AK_PENDANAAN_DASAR + L1.12.EFEK_KURS_KAS,-,,,,,,,,Kas dan setara kas,,,,,DEFINISI
+L1.12.REVOLVER,1,12,Tarikan (pelunasan) rekening koran,Revolver draw (repayment),Rp,RUMUS,ARUS,"MIN(MAKS(L1.12.KAS_MIN - L1.12.KAS_SEBELUM_REVOLVER, L1.0.NOL - AWAL(L1.12.PINJAMAN[f: L1.12.JENIS=REVOLVER])), L1.12.PLAFON[f: L1.12.JENIS=REVOLVER] - AWAL(L1.12.PINJAMAN[f: L1.12.JENIS=REVOLVER]))",f,,,,,,,,Pinjaman bank – rekening koran,TB:Utang bank,,Hanya baris fasilitas REVOLVER; fasilitas lain kosong,,DEFINISI
+L1.12.PINJAMAN,1,12,Saldo pinjaman,Loan balance,Rp,RUMUS,SALDO,AWAL(L1.12.PINJAMAN[f]) + L1.12.CAIR[f] - L1.12.ANGSURAN[f] + L1.12.REVOLVER[f] + L1.12.REVAL_PINJAMAN[f],f,,,,,,,,Pinjaman bank,TB:Utang bank,,,,DEFINISI
+L1.12.FAKTOR_KURS,1,12,Perubahan kurs bulan ini,Exchange rate change factor,%,RUMUS,TARIF,"JIKA(SAMA(AWAL(L1.1.KURS), L1.0.NOL), L1.0.NOL, L1.1.KURS / AWAL(L1.1.KURS) - L1.0.SATU)",-,,,,,,,,,,,Tanpa efek bila kurs tidak diisi,,DEFINISI
+L1.12.PORSI_VALAS,1,12,Porsi saldo pinjaman dalam valas,Foreign-currency share of loan,%,ASUMSI,TARIF,,f,,,,,,,TRS T-I,,,,Kosong untuk pinjaman Rupiah,Treasuri,
+L1.12.REVAL_PINJAMAN,1,12,Revaluasi pinjaman valas,Revaluation of foreign-currency loans,Rp,RUMUS,ARUS,AWAL(L1.12.PINJAMAN[f]) * L1.12.PORSI_VALAS[f] * L1.12.FAKTOR_KURS,f,,,,,,,,Utang bank,TB:Utang bank,,Nonkas; lawannya selisih kurs,,DEFINISI
+L1.12.PORSI_VALAS_SEWA,1,12,Porsi liabilitas sewa dalam valas,Foreign-currency share of lease liability,%,ASUMSI,TARIF,,l,,,,,,,LSE B,,,,Kosong untuk sewa Rupiah,Treasuri,
+L1.12.REVAL_SEWA,1,12,Revaluasi liabilitas sewa valas,Revaluation of foreign-currency lease liabilities,Rp,RUMUS,ARUS,AWAL(L1.12.LIAB_SEWA[l]) * L1.12.PORSI_VALAS_SEWA[l] * L1.12.FAKTOR_KURS,l,,,,,,,,Liabilitas sewa,TB:Liabilitas sewa,,Nonkas; lawannya selisih kurs,,DEFINISI
+L1.12.PORSI_KAS_VALAS,1,12,Porsi kas dalam valas,Foreign-currency share of cash,%,ASUMSI,TARIF,,-,,,,,,,TRS T-I,,,,,Treasuri,
+L1.12.EFEK_KURS_KAS,1,12,Efek perubahan kurs atas kas,Effect of exchange rate on cash,Rp,RUMUS,ARUS,AWAL(L1.15.KAS) * L1.12.PORSI_KAS_VALAS * L1.12.FAKTOR_KURS,-,,,,,,,,Kas dan bank,TB:Kas dan bank,,"Masuk kas langsung, tidak lewat arus kas operasi",,DEFINISI
+L1.12.SELISIH_KURS,1,12,Laba (rugi) selisih kurs,Foreign exchange gain (loss),Rp,RUMUS,ARUS,L1.12.EFEK_KURS_KAS - JUMLAH_f(L1.12.REVAL_PINJAMAN[f]) - JUMLAH_l(L1.12.REVAL_SEWA[l]),-,,,,,,,,Laba (rugi) selisih kurs,TB:Laba (rugi) selisih kurs,,Piutang dan utang valas tercermin di saldo modal kerja,,DEFINISI
+L1.12.DERIVATIF_NW,1,12,Nilai wajar derivatif neto,Net derivative fair value,Rp,ASUMSI,SALDO,,-,,,,,,,TRS T-I,Aset (liabilitas) derivatif,TB:Aset (liabilitas) derivatif neto,Konfirmasi bank atau laporan penilai,Negatif berarti liabilitas; di luar modal kerja,Treasuri,
+L1.12.DERIVATIF_KAS,1,12,Kas penyelesaian derivatif diterima (dibayar),Derivative settlement cash,Rp,ASUMSI,ARUS,,-,,,,,,,TRS T-I,Aset (liabilitas) derivatif,TB:Aset (liabilitas) derivatif neto,,Klasifikasi arus kas operasi,Treasuri,
+L1.12.DERIVATIF_UBAH,1,12,Perubahan nilai wajar derivatif,Change in derivative fair value,Rp,RUMUS,MEMO,L1.12.DERIVATIF_NW - AWAL(L1.12.DERIVATIF_NW) + L1.12.DERIVATIF_KAS,-,,,,,,,,Analisis,,,,,DEFINISI
+L1.12.PORSI_LINDUNG,1,12,Porsi efektif lindung nilai arus kas,Effective cash-flow hedge portion,%,ASUMSI,TARIF,,-,,,,,,,TRS T-I,,,,Kosong bila derivatif bukan lindung nilai; reklasifikasi saat item dilindungi memengaruhi laba rugi belum dimodelkan,Treasuri,
+L1.12.DERIVATIF_LR,1,12,Laba (rugi) nilai wajar derivatif ke laba rugi,Derivative fair value gain (loss) in profit or loss,Rp,RUMUS,ARUS,L1.12.DERIVATIF_UBAH * (L1.0.SATU - L1.12.PORSI_LINDUNG),-,,,,,,,,Laba (rugi) perubahan nilai wajar derivatif,TB:Laba (rugi) perubahan nilai wajar derivatif,,,,DEFINISI
+L1.12.KAS_DIBATASI_LAIN,1,12,Kas dibatasi lain,Other restricted cash,Rp,ASUMSI,SALDO,,-,,,,,,,TRS T-A,Kas dibatasi,TB:Kas dibatasi lain,Rekening koran,"Cadangan pembayaran utang, jaminan reklamasi, dana pemulihan, dana ditahan bank; mutasinya arus kas investasi",Treasuri,
+L1.12.CEK_BUNGA_KAPITAL,1,12,Bunga dikapitalisasi melebihi bunga pinjaman,Capitalised interest above borrowing cost,Rp,CEK,MEMO,"L2.IF.BUNGA_DIKAPITALISASI - MIN(L2.IF.BUNGA_DIKAPITALISASI, JUMLAH_f(L1.12.BUNGA[f]))",-,,,,,,,,,,,,,
+L1.12.PREPAID_BAYAR,1,12,Pembayaran di muka,Prepayments made,Rp,ASUMSI,ARUS,,-,,,,,,,ACR A,Biaya dibayar di muka,TB:Biaya dibayar di muka,,,Akuntansi dan pelaporan,
+L1.12.MASA_MANFAAT,1,12,Masa manfaat pembayaran di muka,Prepayment period,bulan,ASUMSI,KUANTITAS,,-,,,,,,,ACR B,,,,,Akuntansi dan pelaporan,
+L1.12.SISA_MASA_AWAL,1,12,Sisa masa saldo pembuka biaya dibayar di muka,Remaining period of opening prepaid,bulan,ASUMSI,KUANTITAS,,-,,,,,,,ACR B,,,,Kosong berarti sama dengan masa manfaat pembayaran di muka,Akuntansi dan pelaporan,
+L1.12.MASA_AWAL_EF,1,12,Masa amortisasi saldo pembuka,Opening prepaid period used,bulan,RUMUS,KUANTITAS,"JIKA(KOSONG(L1.12.SISA_MASA_AWAL), L1.12.MASA_MANFAAT, L1.12.SISA_MASA_AWAL)",-,,,,,,,,,,,,,DEFINISI
+L1.12.PREPAID_AMORT_AWAL,1,12,Amortisasi saldo pembuka biaya dibayar di muka,Opening prepaid amortisation,Rp,RUMUS,MEMO,"MIN(JIKA(BULAN_PERTAMA(L1.1.PERIODE), AWAL(L1.12.PREPAID_SALDO), AWAL(L1.12.PREPAID_SISA_AWAL)), JIKA(BULAN_PERTAMA(L1.1.PERIODE), JIKA(L1.12.MASA_AWAL_EF, AWAL(L1.12.PREPAID_SALDO) / L1.12.MASA_AWAL_EF, L1.0.NOL), AWAL(L1.12.PREPAID_AMORT_AWAL)))",-,,,,,,,,Analisis,,,"Cicilan tetap saldo pembuka dibagi masa, berhenti saat sisa habis; masuk L1.12.PREPAID_AMORT",,DEFINISI
+L1.12.PREPAID_SISA_AWAL,1,12,Sisa saldo pembuka belum diamortisasi,Opening prepaid remaining,Rp,RUMUS,MEMO,"JIKA(BULAN_PERTAMA(L1.1.PERIODE), AWAL(L1.12.PREPAID_SALDO), AWAL(L1.12.PREPAID_SISA_AWAL)) - L1.12.PREPAID_AMORT_AWAL",-,,,,,,,,Analisis,,,,,DEFINISI
+L1.12.PREPAID_AMORT,1,12,Amortisasi biaya dibayar di muka,Prepaid amortisation,Rp,RUMUS,ARUS,"GARIS_LURUS(L1.12.PREPAID_BAYAR, L1.12.MASA_MANFAAT, L1.1.PERIODE) + L1.12.PREPAID_AMORT_AWAL",-,,,,,,,,Beban umum – amortisasi,TB:Beban amortisasi biaya dibayar di muka,,,,DEFINISI
+L1.12.PREPAID_SALDO,1,12,Biaya dibayar di muka,Prepaid expenses,Rp,RUMUS,SALDO,AWAL(L1.12.PREPAID_SALDO) + L1.12.PREPAID_BAYAR - L1.12.PREPAID_AMORT,-,,,,,,,,Biaya dibayar di muka,TB:Biaya dibayar di muka,,,,DEFINISI
+L1.12.HARI_AKRUAL,1,12,Hari beban belum ditagih,Days of expenses accrued,hari,ASUMSI,KUANTITAS,,-,,,,,,,ACR C,,,,,Akuntansi dan pelaporan,
+L1.12.AKRUAL,1,12,Beban akrual,Accrued expenses,Rp,RUMUS,SALDO,(L1.10.TOTAL_TUNAI + L2.IF.OVH_TUNAI) * L1.12.HARI_AKRUAL / L1.1.HARI_KAL,-,,,,,,,,Beban akrual,TB:Beban akrual,,,,DEFINISI
+L1.12.PROVISI_BEBAN,1,12,Pembentukan provisi,Provision charge,Rp,ASUMSI,ARUS,,-,,,,,,,ACR F,Beban lain-lain – provisi,TB:Beban provisi,,,Akuntansi dan pelaporan,
+L1.12.PROVISI_PAKAI,1,12,Pemakaian provisi,Provision used,Rp,ASUMSI,ARUS,,-,,,,,,,ACR F,Provisi,TB:Provisi,,,Akuntansi dan pelaporan,
+L1.12.PROVISI,1,12,Provisi,Provisions,Rp,RUMUS,SALDO,AWAL(L1.12.PROVISI) + L1.12.PROVISI_BEBAN - L1.12.PROVISI_PAKAI,-,,,,,,,,Provisi,TB:Provisi,,,,DEFINISI
+L1.13.TARIF_PPH,1,13,Tarif PPh badan,Corporate tax rate,%,ASUMSI,TARIF,,-,,,,,,,TAX T-H,,,,Termasuk fasilitas tarif bila memenuhi syarat,EKSTERNAL,
+L1.13.KOREKSI,1,13,Koreksi fiskal,Fiscal adjustments,Rp,ASUMSI,MEMO,,-,,,,,,,TAX T-H,,,,"Beban tidak dapat dikurangkan, penghasilan final",Pajak,
+L1.13.RUGI_FISKAL_AWAL,1,13,Rugi fiskal dapat dikompensasi,Tax losses brought forward,Rp,ASUMSI,MEMO,,-,,,,,,,TAX T-H,,,,,Pajak,
+L1.13.PPH_YTD,1,13,PPh badan tahun berjalan,Year-to-date income tax,Rp,RUMUS,MEMO,"MAKS(YTD(L1.15.LSP) + YTD(L1.13.KOREKSI) + YTD(L2.IF.KOREKSI_FISKAL) - L1.13.RUGI_FISKAL_AWAL, L1.0.NOL) * L1.13.TARIF_PPH",-,,,,,,,,Beban pajak penghasilan,,,,,DEFINISI
+L1.13.PPH,1,13,Beban PPh badan bulan ini,Income tax expense,Rp,RUMUS,ARUS,L1.13.PPH_YTD - SEBELUM_YTD(L1.13.PPH_YTD),-,,,,,,,,Beban pajak penghasilan,TB:Beban pajak kini,,,,DEFINISI
+L1.13.PPH25,1,13,Angsuran PPh 25,Monthly tax instalment,Rp,ASUMSI,ARUS,,-,,,,,,,TAX T-G,Pajak dibayar di muka,TB:Pajak dibayar di muka – PPh 25,,,Pajak,
+L1.13.BAYAR_PPH29,1,13,Pelunasan PPh 29,Annual tax settlement,Rp,ASUMSI,ARUS,,-,,,,,,,TAX T-H,Utang pajak,TB:Utang PPh badan,,,Pajak,
+L1.13.PAJAK_TANGGUHAN_SALDO,1,13,Aset (liabilitas) pajak tangguhan neto,Net deferred tax asset (liability),Rp,ASUMSI,SALDO,,-,,,,,,,TAX T-D,Aset pajak tangguhan,TB:Aset (liabilitas) pajak tangguhan neto,,Negatif berarti liabilitas; diisi dari rekonsiliasi beda temporer,Pajak,
+L1.13.PAJAK_TANGGUHAN,1,13,Beban (manfaat) pajak tangguhan,Deferred tax expense (benefit),Rp,RUMUS,ARUS,AWAL(L1.13.PAJAK_TANGGUHAN_SALDO) - L1.13.PAJAK_TANGGUHAN_SALDO,-,,,,,,,,Beban pajak penghasilan – tangguhan,TB:Beban (manfaat) pajak tangguhan,,,,DEFINISI
+L1.13.UTANG_PPH,1,13,Utang (lebih bayar) PPh badan,Income tax payable,Rp,RUMUS,SALDO,AWAL(L1.13.UTANG_PPH) + L1.13.PPH - L1.13.PPH25 - L1.13.BAYAR_PPH29,-,,,,,,,,Utang pajak,TB:Utang PPh badan,,Negatif berarti lebih bayar; pajak tangguhan belum dimodelkan,,DEFINISI
+L1.13.PPH_FINAL,1,13,Beban PPh final,Final income tax expense,Rp,RUMUS,ARUS,L2.IF.PPH_FINAL_BEBAN,-,,,,,,,,Beban pajak final,TB:Beban pajak final,,Dihitung engine menurut jenis penghasilan dan tarifnya,,DEFINISI
+L1.13.SALDO_PPH_FINAL,1,13,Utang (dibayar di muka) PPh final,Final tax payable (prepaid),Rp,RUMUS,SALDO,AWAL(L1.13.SALDO_PPH_FINAL) + L2.IF.PPH_FINAL_BEBAN - L2.IF.PPH_FINAL_SETOR,-,,,,,,,,Utang pajak final,TB:Utang (dibayar di muka) PPh final,,Negatif berarti pajak final dibayar di muka (disetor atas kas sebelum pendapatan diakui),,DEFINISI
+L1.13.TARIF_PPN,1,13,Tarif PPN,VAT rate,%,ASUMSI,TARIF,,-,,,,,,,TAX T-B,,,,,EKSTERNAL,
+L1.13.PORSI_KENA_PPN,1,13,Porsi penjualan kena PPN,Share of sales subject to VAT,%,ASUMSI,TARIF,,c,,,,,,,TAX T-B,,,,,Pajak,
+L1.13.PORSI_PPN_MASUKAN,1,13,Porsi pembelian dengan PPN dapat dikreditkan,Share of purchases with creditable VAT,%,ASUMSI,TARIF,,-,,,,,,,TAX T-C,,,,,Pajak,
+L1.13.PPN_KELUARAN,1,13,PPN keluaran,Output VAT,Rp,RUMUS,ARUS,(JUMLAH_c(L2.IF.DASAR_PPN[c] * L1.13.PORSI_KENA_PPN[c]) + L2.IF.PDPT_SAMPINGAN) * L1.13.TARIF_PPN,-,,,,,,,,Utang PPN,TB:Utang PPN (PPN keluaran),,,,DEFINISI
+L1.13.DASAR_BELI_LAIN,1,13,Pembelian non-bahan kena PPN,Non-material purchases,Rp,RUMUS,SUBTOTAL,L1.10.TOTAL_TUNAI + L2.IF.OVH_TUNAI + JUMLAH_c(L1.8.KIRIM[c]) + L1.8.PROMOSI + JUMLAH_c(L1.8.LISTING[c]) + L2.IF.BEBAN_JUAL_ENGINE - L2.IF.BEBAN_JUAL_NONKAS,-,,,,,,,,Dasar PPN masukan,,,,,DEFINISI
+L1.13.PPN_MASUKAN,1,13,PPN masukan,Input VAT,Rp,RUMUS,ARUS,(L2.IF.BELI - L2.IF.PDPT_INTERNAL + L1.13.DASAR_BELI_LAIN + JUMLAH_a(L1.11.CAPEX[a]) + L2.IF.DASAR_PPN_MASUKAN) * L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN,-,,,,,,,,PPN masukan,TB:PPN masukan,,,,DEFINISI
+L1.13.SETOR_PPN,1,13,Setoran PPN,VAT paid,Rp,RUMUS,ARUS,"MAKS(AWAL(L1.13.SALDO_PPN), L1.0.NOL)",-,,,,,,,,Utang PPN,TB:Utang PPN (PPN keluaran),,Saldo kurang bayar bulan lalu disetor bulan ini,,DEFINISI
+L1.13.SALDO_PPN,1,13,Saldo PPN kurang (lebih) bayar,Net VAT balance,Rp,RUMUS,SALDO,AWAL(L1.13.SALDO_PPN) + L1.13.PPN_KELUARAN - L1.13.PPN_MASUKAN - L1.13.SETOR_PPN,-,,,,,,,,Utang PPN,TB:Utang PPN (PPN keluaran),,,,DEFINISI
+L1.13.OCI_UKUR_ULANG,1,13,OCI pengukuran kembali imbalan kerja,OCI from remeasurement,Rp,RUMUS,ARUS,L1.0.NOL - L1.9.UKUR_ULANG,-,,,,,,,,Penghasilan komprehensif lain,TB:Penghasilan komprehensif lain – akumulasi,,,,DEFINISI
+L1.13.OCI_LINDUNG,1,13,OCI lindung nilai arus kas,OCI from cash-flow hedges,Rp,RUMUS,ARUS,L1.12.DERIVATIF_UBAH * L1.12.PORSI_LINDUNG,-,,,,,,,,Penghasilan komprehensif lain,TB:Penghasilan komprehensif lain – akumulasi,,,,DEFINISI
+L1.13.OCI,1,13,Penghasilan komprehensif lain,Other comprehensive income,Rp,RUMUS,SUBTOTAL,L1.13.OCI_UKUR_ULANG + L1.13.OCI_LINDUNG + L2.IF.OCI_INVESTASI,-,,,,,,,,Penghasilan komprehensif lain,,,,,DEFINISI
+L1.13.AKUM_OCI,1,13,Akumulasi penghasilan komprehensif lain,Accumulated other comprehensive income,Rp,RUMUS,SALDO,AWAL(L1.13.AKUM_OCI) + L1.13.OCI,-,,,,,,,,Penghasilan komprehensif lain – akumulasi,TB:Penghasilan komprehensif lain – akumulasi,,Pemindahan ke saldo laba saat pelepasan investasi NW_OCI belum dimodelkan,,DEFINISI
+L1.13.SETOR_MODAL,1,13,Setoran modal,Capital injection,Rp,ASUMSI,ARUS,,-,,,,,,,EQ A,Modal disetor,TB:Modal disetor,,,Direksi dan pemegang saham,
+L1.13.DIVIDEN,1,13,Dividen dibayar,Dividends paid,Rp,ASUMSI,ARUS,,-,,,,,,,EQ C,Saldo laba,TB:Saldo laba,,,Direksi dan pemegang saham,
+L1.13.MODAL,1,13,Modal disetor,Share capital,Rp,RUMUS,SALDO,AWAL(L1.13.MODAL) + L1.13.SETOR_MODAL,-,,,,,,,,Modal disetor,TB:Modal disetor,,,,DEFINISI
+L1.13.SALDO_LABA,1,13,Saldo laba,Retained earnings,Rp,RUMUS,SALDO,AWAL(L1.13.SALDO_LABA) + L1.15.LABA_BERSIH - L1.13.DIVIDEN,-,,,,,,,,Saldo laba,TB:Saldo laba,,,,DEFINISI
+L1.14.DSO,1,14,Hari piutang,Days sales outstanding,hari,ASUMSI,KUANTITAS,,c,,,,,,,R2C R-J,,,Umur piutang,,Penjualan dan penagihan,
+L1.14.PIUTANG,1,14,Piutang usaha termasuk PPN,Trade receivables incl. VAT,Rp,RUMUS,SALDO,L2.IF.DASAR_PIUTANG[c] * (L1.0.SATU + L1.13.PORSI_KENA_PPN[c] * L1.13.TARIF_PPN) * L1.14.DSO[c] / L1.1.HARI_KAL,c,,,,,,,,Piutang usaha,TB:Piutang usaha,,,,DEFINISI
+L1.14.CKPN_PCT,1,14,Tingkat kerugian kredit,Expected credit loss rate,%,ASUMSI,TARIF,,c,,,,,,,R2C R-K,,,,,Penjualan dan penagihan,
+L1.14.CKPN_SALDO,1,14,Cadangan kerugian piutang,Credit loss allowance,Rp,RUMUS,SALDO,L1.14.PIUTANG[c] * L1.14.CKPN_PCT[c],c,,,,,,,,Piutang usaha – cadangan,TB:Cadangan kerugian piutang,,,,DEFINISI
+L1.14.CKPN_BEBAN,1,14,Beban kerugian piutang,Credit loss expense,Rp,RUMUS,ARUS,JUMLAH_c(L1.14.CKPN_SALDO[c]) - AWAL(JUMLAH_c(L1.14.CKPN_SALDO[c])),-,,,,,,,,Beban penjualan – kerugian piutang,TB:Beban kerugian piutang,,"Penghapusan piutang mengurangi piutang dan cadangan bersamaan tanpa laba rugi, jadi tidak perlu akun sendiri; pemulihan piutang yang sudah dihapus belum dimodelkan",,DEFINISI
+L1.14.TALANGAN,1,14,Dana talangan atas nama pelanggan per bulan,Disbursements on behalf of customers,Rp,ASUMSI,MEMO,,-,,,,,,,R2C R-J,,,Buku talangan,Bukan pendapatan dan bukan beban; diisi lapis khusus lewat masuk_ke,Penjualan dan penagihan,
+L1.14.HARI_TAGIH_TALANGAN,1,14,Hari tagih dana talangan,Days to recover disbursements,hari,ASUMSI,KUANTITAS,,-,,,,,,,R2C R-J,,,,diisi lapis khusus bila ada lewat masuk_ke,Penjualan dan penagihan,
+L1.14.PIUTANG_TALANGAN,1,14,Piutang dana talangan,Disbursement receivables,Rp,RUMUS,SALDO,L1.14.TALANGAN * L1.14.HARI_TAGIH_TALANGAN / L1.1.HARI_KAL,-,,,,,,,,Piutang lain-lain,TB:Piutang dana talangan pelanggan,,,,DEFINISI
+L1.14.DPO_BAHAN,1,14,Hari utang pemasok bahan,Supplier payable days,hari,ASUMSI,KUANTITAS,,-,,,,,,,P2P K,,,,,Pembelian,
+L1.14.UTANG_BAHAN,1,14,Utang usaha bahan termasuk PPN,Trade payables incl. VAT,Rp,RUMUS,SALDO,(L2.IF.BELI - L2.IF.PDPT_INTERNAL) * (L1.0.SATU + L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN) * L1.14.DPO_BAHAN / L1.1.HARI_KAL,-,,,,,,,,Utang usaha,TB:Utang usaha,,,,DEFINISI
+L1.14.DPO_LAIN,1,14,Hari utang opex,Other payable days,hari,ASUMSI,KUANTITAS,,-,,,,,,,P2P K,,,,,Pembelian,
+L1.14.UTANG_LAIN,1,14,Utang opex termasuk PPN,Other payables incl. VAT,Rp,RUMUS,SALDO,L1.13.DASAR_BELI_LAIN * (L1.0.SATU + L1.13.TARIF_PPN * L1.13.PORSI_PPN_MASUKAN) * L1.14.DPO_LAIN / L1.1.HARI_KAL,-,,,,,,,,Utang lain-lain,TB:Utang lain-lain dan utang capex,,"Capex dicatat saat dibayar, jadi tidak ada utang capex; akrual mencakup hari sebelum faktur, utang ini hari sesudah faktur",,DEFINISI
+L1.14.UM_PELANGGAN,1,14,Uang muka pelanggan,Customer advances,Rp,ASUMSI,SALDO,,c,,,,,,,R2C R-D,Uang muka pelanggan,TB:Uang muka pelanggan,,,Penjualan dan penagihan,
+L1.14.UM_PEMASOK,1,14,Uang muka pemasok,Supplier advances,Rp,ASUMSI,SALDO,,-,,,,,,,P2P J,Uang muka pembelian,TB:Uang muka pembelian,,,Pembelian,
+L1.15.LAIN_LAIN,1,15,Pendapatan (beban) lain-lain lainnya,Other income (expense),Rp,ASUMSI,ARUS,,-,,,,,,,FSCP FS-B,Lain-lain,TB:Pendapatan (beban) lain-lain,,,Akuntansi dan pelaporan,
+L1.15.PDPT_BUNGA,1,15,Pendapatan bunga,Interest income,Rp,ASUMSI,ARUS,,-,,,,,,,TRS T-B,Pendapatan keuangan,TB:Pendapatan bunga,,,Treasuri,
+L1.15.PENDAPATAN,1,15,Pendapatan bersih,Net revenue,Rp,RUMUS,SUBTOTAL,JUMLAH_c(L2.IF.PDPT_NETO[c]) + L2.IF.PDPT_SAMPINGAN - L2.IF.PDPT_INTERNAL,-,,,,,,,,Pendapatan,,,,,DEFINISI
+L1.15.HPP,1,15,Beban pokok penjualan,Cost of revenue,Rp,RUMUS,SUBTOTAL,L2.IF.HPP - L2.IF.PDPT_INTERNAL,-,,,,,,,,Beban pokok penjualan,,,,,DEFINISI
+L1.15.LABA_KOTOR,1,15,Laba kotor,Gross profit,Rp,RUMUS,SUBTOTAL,L1.15.PENDAPATAN - L1.15.HPP,-,,,,,,,,Laba kotor,,,,,DEFINISI
+L1.15.BEBAN_JUAL,1,15,Beban penjualan,Selling expenses,Rp,RUMUS,SUBTOTAL,L1.8.TOTAL,-,,,,,,,,Beban penjualan,,,,,DEFINISI
+L1.15.BEBAN_UMUM,1,15,Beban umum dan administrasi,G&A expenses,Rp,RUMUS,SUBTOTAL,L1.10.TOTAL,-,,,,,,,,Beban umum dan administrasi,,,,,DEFINISI
+L1.15.LAIN,1,15,Pendapatan (beban) lain-lain,Other income (expense),Rp,RUMUS,SUBTOTAL,JUMLAH_a(L1.11.LABA_JUAL[a]) + L1.15.LAIN_LAIN - L1.12.PROVISI_BEBAN + L2.IF.PL_LAIN + L1.12.DERIVATIF_LR,-,,,,,,,,Lain-lain,,,,,DEFINISI
+L1.15.EBIT,1,15,Laba usaha,Operating profit,Rp,RUMUS,SUBTOTAL,L1.15.LABA_KOTOR - L1.15.BEBAN_JUAL - L1.15.BEBAN_UMUM + L1.15.LAIN + L2.IF.PDPT_INVESTASI_USAHA,-,,,,,,,,Laba usaha,,,,,DEFINISI
+L1.15.PENY_TOTAL,1,15,Penyusutan,Depreciation,Rp,RUMUS,SUBTOTAL,JUMLAH_a(L1.11.PENY[a]) + JUMLAH_l(L1.12.PENY_ROU[l]) + L2.IF.PENY_LAIN,-,,,,,,,,Memo,,,,,DEFINISI
+L1.15.EBITDA,1,15,Laba usaha sebelum penyusutan (EBITDA),EBITDA,Rp,RUMUS,SUBTOTAL,L1.15.EBIT + L1.15.PENY_TOTAL,-,,,,,,,,Memo,,,,,DEFINISI
+L1.15.KEUANGAN,1,15,Beban keuangan bersih,Net finance cost,Rp,RUMUS,SUBTOTAL,JUMLAH_f(L1.12.BUNGA[f]) + JUMLAH_l(L1.12.BUNGA_SEWA[l]) + L2.IF.BEBAN_KEUANGAN - L2.IF.BUNGA_DIKAPITALISASI - L1.15.PDPT_BUNGA - L1.12.SELISIH_KURS,-,,,,,,,,Beban keuangan,,,,,DEFINISI
+L1.15.LSP,1,15,Laba sebelum pajak,Profit before tax,Rp,RUMUS,SUBTOTAL,L1.15.EBIT - L1.15.KEUANGAN + L2.IF.PDPT_INVESTASI_LAIN,-,,,,,,,,Laba sebelum pajak,,,,,DEFINISI
+L1.15.LABA_BERSIH,1,15,Laba bersih,Net profit,Rp,RUMUS,SUBTOTAL,L1.15.LSP - L1.13.PPH - L1.13.PAJAK_TANGGUHAN - L1.13.PPH_FINAL,-,,,,,,,,Laba bersih,,,,,DEFINISI
+L1.15.LABA_KOMPREHENSIF,1,15,Laba komprehensif,Total comprehensive income,Rp,RUMUS,SUBTOTAL,L1.15.LABA_BERSIH + L1.13.OCI,-,,,,,,,,Laba komprehensif,,,,,DEFINISI
+L1.15.KAS,1,15,Kas dan setara kas,Cash,Rp,RUMUS,SALDO,AWAL(L1.15.KAS) + L1.15.ARUS_KAS_BERSIH + L1.12.EFEK_KURS_KAS,-,,,,,,,,Kas dan setara kas,TB:Kas dan bank,,,,DEFINISI
+L1.15.MK_ASET,1,15,Aset modal kerja,Working capital assets,Rp,RUMUS,SUBTOTAL,"JUMLAH_c(L1.14.PIUTANG[c]) - JUMLAH_c(L1.14.CKPN_SALDO[c]) + L2.IF.SALDO_PERSEDIAAN + L2.IF.ASET_OPS_LAIN + L1.14.PIUTANG_TALANGAN + L1.14.UM_PEMASOK + L1.12.PREPAID_SALDO + MAKS(L1.0.NOL - L1.13.SALDO_PPH_FINAL, L1.0.NOL)",-,,,,,,,,Aset modal kerja,,,,,DEFINISI
+L1.15.MK_LIAB,1,15,Liabilitas modal kerja,Working capital liabilities,Rp,RUMUS,SUBTOTAL,"L1.14.UTANG_BAHAN + L1.14.UTANG_LAIN + JUMLAH_c(L1.14.UM_PELANGGAN[c]) + L1.12.AKRUAL + JUMLAH_k(L1.9.UTANG_THR[k]) + JUMLAH_k(L1.9.UTANG_GAJI[k]) + JUMLAH_k(L1.9.UTANG_BPJS[k]) + JUMLAH_k(L1.9.UTANG_BONUS[k]) + L1.9.LIAB_IMBALAN + L1.13.UTANG_PPH + L1.13.SALDO_PPN + MAKS(L1.13.SALDO_PPH_FINAL, L1.0.NOL) + L1.12.PROVISI + L2.IF.LIAB_OPS_LAIN",-,,,,,,,,Liabilitas modal kerja,,,,,DEFINISI
+L1.15.TOTAL_ASET,1,15,Jumlah aset,Total assets,Rp,RUMUS,SUBTOTAL,L1.15.KAS + L1.15.MK_ASET + JUMLAH_a(L1.11.NILAI_BUKU[a]) + JUMLAH_a(L1.11.ADP[a]) + JUMLAH_l(L1.12.ROU[l]) + L2.IF.ASET_TETAP_LAIN + L1.13.PAJAK_TANGGUHAN_SALDO + L2.IF.INVESTASI + L2.IF.KAS_DIBATASI + L1.12.KAS_DIBATASI_LAIN + L1.12.DERIVATIF_NW,-,,,,,,,,Jumlah aset,,,,,DEFINISI
+L1.15.TOTAL_LIAB,1,15,Jumlah liabilitas,Total liabilities,Rp,RUMUS,SUBTOTAL,L1.15.MK_LIAB + JUMLAH_f(L1.12.PINJAMAN[f]) + JUMLAH_l(L1.12.LIAB_SEWA[l]),-,,,,,,,,Jumlah liabilitas,,,,,DEFINISI
+L1.15.EKUITAS,1,15,Ekuitas,Equity,Rp,RUMUS,SUBTOTAL,L1.13.MODAL + L1.13.SALDO_LABA + L1.13.AKUM_OCI,-,,,,,,,,Ekuitas,,,,,DEFINISI
+L1.15.AK_OPERASI,1,15,Arus kas operasi,Operating cash flow,Rp,RUMUS,SUBTOTAL,L1.15.LABA_BERSIH + L1.15.PENY_TOTAL + L1.13.PAJAK_TANGGUHAN - JUMLAH_a(L1.11.LABA_JUAL[a]) - L2.IF.LABA_LEPAS_LAIN - (L1.15.MK_ASET - AWAL(L1.15.MK_ASET)) + (L1.15.MK_LIAB - AWAL(L1.15.MK_LIAB)) + L1.13.OCI_UKUR_ULANG - L2.IF.NONKAS_INVESTASI - (L2.IF.KAS_DIBATASI - AWAL(L2.IF.KAS_DIBATASI)) - L1.12.SELISIH_KURS - L1.12.DERIVATIF_LR + L1.12.DERIVATIF_KAS,-,,,,,,,,Laporan arus kas,,,,,DEFINISI
+L1.15.AK_INVESTASI,1,15,Arus kas investasi,Investing cash flow,Rp,RUMUS,SUBTOTAL,JUMLAH_a(L1.11.KAS_LEPAS[a]) - JUMLAH_a(L1.11.CAPEX[a]) - L2.IF.CAPEX_LAIN + L2.IF.PELEPASAN_LAIN + L2.IF.ARUS_INVESTASI_NETO - (L1.12.KAS_DIBATASI_LAIN - AWAL(L1.12.KAS_DIBATASI_LAIN)),-,,,,,,,,Laporan arus kas,,,,,DEFINISI
+L1.15.AK_PENDANAAN_DASAR,1,15,Arus kas pendanaan sebelum rekening koran,Financing before revolver,Rp,RUMUS,SUBTOTAL,JUMLAH_f(L1.12.CAIR[f]) - JUMLAH_f(L1.12.ANGSURAN[f]) - JUMLAH_l(L1.12.POKOK_SEWA[l]) + L1.13.SETOR_MODAL - L1.13.DIVIDEN,-,,,,,,,,Laporan arus kas,,,,,DEFINISI
+L1.15.AK_PENDANAAN,1,15,Arus kas pendanaan,Financing cash flow,Rp,RUMUS,SUBTOTAL,L1.15.AK_PENDANAAN_DASAR + JUMLAH_f(L1.12.REVOLVER[f]),-,,,,,,,,Laporan arus kas,,,,,DEFINISI
+L1.15.ARUS_KAS_BERSIH,1,15,Arus kas bersih,Net cash flow,Rp,RUMUS,SUBTOTAL,L1.15.AK_OPERASI + L1.15.AK_INVESTASI + L1.15.AK_PENDANAAN,-,,,,,,,,Laporan arus kas,,,,,DEFINISI
+L1.15.CEK_NERACA,1,15,Cek neraca seimbang,Balance sheet check,Rp,CEK,MEMO,L1.15.TOTAL_ASET - L1.15.TOTAL_LIAB - L1.15.EKUITAS,-,,,,,,,,,,,"Kas dibentuk dari arus kas, pos lain dari jadwalnya; selisih berarti ada pos yang hilang",,
+L1.16.MAP_GL,1,16,Pemetaan akun GL ke baris BP,GL-to-BP mapping,daftar,DIMENSI,TEKS,,n,,,,,,,FSCP FS-A,,,Bagan akun,Kunci: akun templat TB berlapis,Akuntansi dan pelaporan,
+L1.16.POSISI,1,16,Posisi normal akun,Normal balance,teks,AKTUAL,TEKS,,n,,,,,,,,,,Bagan akun,DEBIT atau KREDIT,,
+L1.16.AKTUAL_GL,1,16,Saldo atau mutasi GL,GL actuals,Rp,AKTUAL,SALDO,,n,,,,,,,,Semua pos menurut pemetaan,TB:Akun menurut pemetaan GL,Neraca saldo bulanan,Akun penampung mengikuti L1.16.MAP_GL,,
+L1.16.SELISIH,1,16,Selisih aktual vs BP,Actual vs plan variance,Rp,RUMUS,MEMO,L1.16.AKTUAL_GL[n] - BARIS_BP(L1.16.MAP_GL[n]),n,,,,,,,,Analisis,,,,,DEFINISI
+L1.16.CEK_TB,1,16,Cek neraca saldo seimbang,Trial balance check,Rp,CEK,MEMO,JUMLAH_n(L1.16.AKTUAL_GL[n: L1.16.POSISI=DEBIT]) - JUMLAH_n(L1.16.AKTUAL_GL[n: L1.16.POSISI=KREDIT]),-,,,,,,,,,,,,,
+L1.16.CEK_TERPETAKAN,1,16,Akun GL belum dipetakan,Unmapped GL accounts,akun,CEK,MEMO,HITUNG_KOSONG(L1.16.MAP_GL),-,,,,,,,,,,,,,
+L1.17.SKEN_VOL,1,17,Perubahan volume,Volume change,%,ASUMSI,TARIF,,-,,,,,,,LAP L-B,,,,Kosong pada skenario dasar; hanya dibaca engine,Akuntansi dan pelaporan,
+L1.17.SKEN_HARGA,1,17,Perubahan harga jual,Price change,%,ASUMSI,TARIF,,-,,,,,,,LAP L-B,,,,Kosong pada skenario dasar; hanya dibaca engine,Akuntansi dan pelaporan,
+L1.17.SKEN_BAHAN,1,17,Perubahan harga bahan,Material price change,%,ASUMSI,TARIF,,-,,,,,,,LAP L-B,,,,Kosong pada skenario dasar; hanya dibaca engine,Akuntansi dan pelaporan,
+L1.17.SKEN_ENERGI,1,17,Perubahan harga energi,Energy price change,%,ASUMSI,TARIF,,-,,,,,,,LAP L-B,,,,Kosong pada skenario dasar; hanya dibaca engine,Akuntansi dan pelaporan,
+L1.17.SKEN_UPAH,1,17,Perubahan upah,Wage change,%,ASUMSI,TARIF,,-,,,,,,,LAP L-B,,,,Kosong pada skenario dasar; hanya dibaca engine,Akuntansi dan pelaporan,
+L1.18.ENTITAS,1,18,Entitas,Entity,daftar,DIMENSI,TEKS,,e,,,,,,,IC IC-A,,,,Opsional; model terpisah per entitas,Akuntansi dan pelaporan,
+L1.18.BIAYA_BERSAMA,1,18,Biaya bersama grup,Group shared cost,Rp,ASUMSI,MEMO,,-,,,,,,,IC IC-E,,,,,Akuntansi dan pelaporan,
+L1.18.PORSI_ENTITAS,1,18,Porsi entitas ini,This entity's share,%,ASUMSI,TARIF,,-,,,,,,,IC IC-E,,,,,Akuntansi dan pelaporan,
+L1.18.ALOKASI_DITERIMA,1,18,Alokasi biaya bersama diterima,Shared cost allocated in,Rp,RUMUS,ARUS,L1.18.BIAYA_BERSAMA * L1.18.PORSI_ENTITAS,-,TETAP,PENDAPATAN,,,,,,Beban umum – jasa manajemen,TB:Beban jasa manajemen antarperusahaan,,,,ALOKASI

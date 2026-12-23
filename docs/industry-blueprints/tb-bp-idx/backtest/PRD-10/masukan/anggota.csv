@@ -1,0 +1,81 @@
+dimensi,lingkup,anggota,atribut
+c,L1,pembeli domestik,
+c,L1,pembeli ekspor,
+c,L1,pabrik pengolahan sendiri,
+c,L1,pembeli luar,
+h,E4,blok karet belum menghasilkan,
+h,E4,blok karet menghasilkan,
+h,E4,petak tebu tanaman pertama,
+h,E4,petak tebu keprasan,
+h,E4,blok kakao menghasilkan,
+s,E4,hamparan karet,
+s,E4,hamparan tebu,
+s,E4,hamparan kakao,
+m,E4,pupuk,
+m,E4,pestisida dan herbisida,
+p,E4,karet kering kebun,
+p,E4,tebu tebang kebun,
+p,E4,biji kakao basah kebun,
+c,E4,pabrik pengolahan sendiri,
+c,E4,pembeli luar,
+g,E4,SDM tidak langsung kebun,
+g,E4,staf kebun,
+g,E4,penyusutan kebun,
+g,E4,listrik dan air kebun,
+g,E4,pemeliharaan jalan dan saluran,
+g,E4,pengendalian hama dan limbah,
+g,E4,rumah tangga dan keamanan kebun,
+g,E4,laboratorium tanah dan daun,
+g,E4,asuransi tanaman,
+p,E3,karet remah,
+p,E3,gula kristal,
+p,E3,biji kakao kering,
+c,E3,pembeli domestik,
+c,E3,pembeli ekspor,
+s,E3,penggilingan dan pencucian karet,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pengeringan karet,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pengepresan dan kemas karet,L2.E3.BASIS_UPAH=JAM
+s,E3,penggilingan tebu dan ekstraksi nira,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pemurnian dan kristalisasi gula,L2.E3.BASIS_UPAH=BULANAN
+s,E3,fermentasi kakao,L2.E3.BASIS_UPAH=JAM
+s,E3,pengeringan kakao,L2.E3.BASIS_UPAH=BULANAN
+m,E3,karet kebun sendiri,
+m,E3,karet petani,
+m,E3,tebu kebun sendiri,
+m,E3,tebu rakyat,
+m,E3,biji kakao basah kebun sendiri,
+m,E3,biji kakao basah petani,
+m,E3,jasa tebang dan angkut tebu,
+m,E3,bahan penolong olah,
+m,E3,kemasan dan karung,
+b,E3,tetes tebu,
+b,E3,ampas dan blotong,
+j,E3,bahan bakar dryer dan boiler,
+j,E3,listrik jaringan,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan laboratorium,
+g,E3,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,pabrik gula dan gilingan,L1.11.TUJUAN=PABRIK
+a,L1,pabrik karet dan kakao,L1.11.TUJUAN=PABRIK
+a,L1,dryer karet baru,L1.11.TUJUAN=PABRIK
+a,L1,truk angkut produk,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang penyangga sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

@@ -1,0 +1,470 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.004
+L1.1.INFLASI,,2027-03,0.004
+L1.1.NAIK_UPAH,,2027-01,0.06
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=distributor dan toko cat,2027-01,19800
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=distributor dan toko cat,2027-02,22000
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=distributor dan toko cat,2027-03,30800
+L2.E2.HARGA,p=cat dekoratif air|c=distributor dan toko cat,*,50000
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=kontraktor dan proyek,2027-01,7200
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=kontraktor dan proyek,2027-02,8000
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=kontraktor dan proyek,2027-03,11200
+L2.E2.HARGA,p=cat dekoratif air|c=kontraktor dan proyek,*,48500
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=ritel modern,2027-01,5400
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=ritel modern,2027-02,6000
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=ritel modern,2027-03,8400
+L2.E2.HARGA,p=cat dekoratif air|c=ritel modern,*,54000
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=daring,2027-01,3600
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=daring,2027-02,4000
+L2.E2.VOL_JUAL,p=cat dekoratif air|c=daring,2027-03,5600
+L2.E2.HARGA,p=cat dekoratif air|c=daring,*,56000
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=distributor dan toko cat,2027-01,7800
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=distributor dan toko cat,2027-02,8400
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=distributor dan toko cat,2027-03,10800
+L2.E2.HARGA,p=cat dekoratif solvent|c=distributor dan toko cat,*,66000
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=kontraktor dan proyek,2027-01,3250
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=kontraktor dan proyek,2027-02,3500
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=kontraktor dan proyek,2027-03,4500
+L2.E2.HARGA,p=cat dekoratif solvent|c=kontraktor dan proyek,*,64000
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=ritel modern,2027-01,1300
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=ritel modern,2027-02,1400
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=ritel modern,2027-03,1800
+L2.E2.HARGA,p=cat dekoratif solvent|c=ritel modern,*,70000
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=daring,2027-01,650
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=daring,2027-02,700
+L2.E2.VOL_JUAL,p=cat dekoratif solvent|c=daring,2027-03,900
+L2.E2.HARGA,p=cat dekoratif solvent|c=daring,*,72000
+L2.E2.VOL_JUAL,p=cat industri dan coating|c=kontraktor dan proyek,2027-01,2400
+L2.E2.VOL_JUAL,p=cat industri dan coating|c=kontraktor dan proyek,2027-02,2850
+L2.E2.VOL_JUAL,p=cat industri dan coating|c=kontraktor dan proyek,2027-03,3150
+L2.E2.HARGA,p=cat industri dan coating|c=kontraktor dan proyek,*,86000
+L2.E2.VOL_JUAL,p=cat industri dan coating|c=pabrik pengguna,2027-01,5600
+L2.E2.VOL_JUAL,p=cat industri dan coating|c=pabrik pengguna,2027-02,6650
+L2.E2.VOL_JUAL,p=cat industri dan coating|c=pabrik pengguna,2027-03,7350
+L2.E2.HARGA,p=cat industri dan coating|c=pabrik pengguna,*,83000
+L2.E2.VOL_JUAL,p=kimia formulasi|c=distributor dan toko cat,2027-01,2800
+L2.E2.VOL_JUAL,p=kimia formulasi|c=distributor dan toko cat,2027-02,3200
+L2.E2.VOL_JUAL,p=kimia formulasi|c=distributor dan toko cat,2027-03,3400
+L2.E2.HARGA,p=kimia formulasi|c=distributor dan toko cat,*,74000
+L2.E2.VOL_JUAL,p=kimia formulasi|c=pabrik pengguna,2027-01,4200
+L2.E2.VOL_JUAL,p=kimia formulasi|c=pabrik pengguna,2027-02,4800
+L2.E2.VOL_JUAL,p=kimia formulasi|c=pabrik pengguna,2027-03,5100
+L2.E2.HARGA,p=kimia formulasi|c=pabrik pengguna,*,70000
+L2.E2.KLAIM_PCT,p=cat industri dan coating|c=pabrik pengguna,*,0.004
+L2.E2.KLAIM_PCT,p=kimia formulasi|c=pabrik pengguna,*,0.004
+L2.E2.KLAIM_PCT,p=cat dekoratif air|c=kontraktor dan proyek,*,0.003
+L3.PRD18.DISKON_KANAL,c=distributor dan toko cat,*,0.08
+L3.PRD18.DISKON_KANAL,c=kontraktor dan proyek,*,0.05
+L3.PRD18.DISKON_KANAL,c=pabrik pengguna,*,0.02
+L3.PRD18.DISKON_KANAL,c=ritel modern,*,0.12
+L3.PRD18.DISKON_KANAL,c=daring,*,0.06
+L3.PRD18.RETUR_KANAL,p=cat dekoratif air|c=distributor dan toko cat,*,0.01
+L3.PRD18.RETUR_KANAL,p=cat dekoratif air|c=kontraktor dan proyek,*,0.005
+L3.PRD18.RETUR_KANAL,p=cat dekoratif air|c=ritel modern,*,0.02
+L3.PRD18.RETUR_KANAL,p=cat dekoratif air|c=daring,*,0.03
+L3.PRD18.RETUR_KANAL,p=cat dekoratif solvent|c=distributor dan toko cat,*,0.01
+L3.PRD18.RETUR_KANAL,p=cat dekoratif solvent|c=kontraktor dan proyek,*,0.005
+L3.PRD18.RETUR_KANAL,p=cat dekoratif solvent|c=ritel modern,*,0.02
+L3.PRD18.RETUR_KANAL,p=cat dekoratif solvent|c=daring,*,0.03
+L3.PRD18.RETUR_KANAL,p=cat industri dan coating|c=kontraktor dan proyek,*,0.005
+L3.PRD18.RETUR_KANAL,p=cat industri dan coating|c=pabrik pengguna,*,0.003
+L3.PRD18.RETUR_KANAL,p=kimia formulasi|c=distributor dan toko cat,*,0.01
+L3.PRD18.RETUR_KANAL,p=kimia formulasi|c=pabrik pengguna,*,0.003
+L3.PRD18.AFAL_JUAL_PCT,p=cat dekoratif air,*,0.3
+L3.PRD18.AFAL_JUAL_PCT,p=cat dekoratif solvent,*,0.25
+L3.PRD18.AFAL_JUAL_PCT,p=cat industri dan coating,*,0.2
+L3.PRD18.AFAL_JUAL_PCT,p=kimia formulasi,*,0.1
+L3.PRD18.NRV_AFAL,p=cat dekoratif air,*,9000
+L3.PRD18.NRV_AFAL,p=cat dekoratif solvent,*,12000
+L3.PRD18.NRV_AFAL,p=cat industri dan coating,*,15000
+L3.PRD18.NRV_AFAL,p=kimia formulasi,*,6000
+L3.PRD18.GRUP_STASIUN,s=penimbangan dan premix,*,LAIN
+L3.PRD18.BASIS_UPAH_L3,s=penimbangan dan premix,*,BULANAN
+L3.PRD18.LINI_L3,s=penimbangan dan premix,*,1
+L3.PRD18.SHIFT_L3,s=penimbangan dan premix,*,2
+L3.PRD18.JAM_SHIFT_L3,s=penimbangan dan premix,*,7
+L3.PRD18.KAP_JAM_L3,s=penimbangan dan premix,*,600
+L3.PRD18.HENTI_LAIN_PCT,s=penimbangan dan premix,*,0.04
+L3.PRD18.ORANG_LINI,s=penimbangan dan premix,*,2
+L3.PRD18.SETUP_JAM,s=penimbangan dan premix,*,0.5
+L3.PRD18.SETUP_KALI,s=penimbangan dan premix,*,30
+L3.PRD18.GRUP_STASIUN,s=dispersi dan penggilingan,*,GILING
+L3.PRD18.BASIS_UPAH_L3,s=dispersi dan penggilingan,*,BULANAN
+L3.PRD18.LINI_L3,s=dispersi dan penggilingan,*,1
+L3.PRD18.SHIFT_L3,s=dispersi dan penggilingan,*,2
+L3.PRD18.JAM_SHIFT_L3,s=dispersi dan penggilingan,*,7
+L3.PRD18.KAP_JAM_L3,s=dispersi dan penggilingan,*,300
+L3.PRD18.HENTI_LAIN_PCT,s=dispersi dan penggilingan,*,0.05
+L3.PRD18.ORANG_LINI,s=dispersi dan penggilingan,*,2
+L3.PRD18.SETUP_JAM,s=dispersi dan penggilingan,*,1.5
+L3.PRD18.SETUP_KALI,s=dispersi dan penggilingan,*,30
+L3.PRD18.GRUP_STASIUN,s=let-down dan tinting,*,LAIN
+L3.PRD18.BASIS_UPAH_L3,s=let-down dan tinting,*,JAM
+L3.PRD18.LINI_L3,s=let-down dan tinting,*,1
+L3.PRD18.SHIFT_L3,s=let-down dan tinting,*,2
+L3.PRD18.JAM_SHIFT_L3,s=let-down dan tinting,*,7
+L3.PRD18.KAP_JAM_L3,s=let-down dan tinting,*,500
+L3.PRD18.HENTI_LAIN_PCT,s=let-down dan tinting,*,0.04
+L3.PRD18.ORANG_LINI,s=let-down dan tinting,*,3
+L3.PRD18.SETUP_JAM,s=let-down dan tinting,*,1
+L3.PRD18.SETUP_KALI,s=let-down dan tinting,*,40
+L3.PRD18.GRUP_STASIUN,s=blending kimia,*,LAIN
+L3.PRD18.BASIS_UPAH_L3,s=blending kimia,*,BULANAN
+L3.PRD18.LINI_L3,s=blending kimia,*,1
+L3.PRD18.SHIFT_L3,s=blending kimia,*,1
+L3.PRD18.JAM_SHIFT_L3,s=blending kimia,*,7
+L3.PRD18.KAP_JAM_L3,s=blending kimia,*,400
+L3.PRD18.HENTI_LAIN_PCT,s=blending kimia,*,0.03
+L3.PRD18.ORANG_LINI,s=blending kimia,*,2
+L3.PRD18.SETUP_JAM,s=blending kimia,*,1
+L3.PRD18.SETUP_KALI,s=blending kimia,*,10
+L3.PRD18.GRUP_STASIUN,s=uji dan pengisian,*,LAIN
+L3.PRD18.BASIS_UPAH_L3,s=uji dan pengisian,*,BORONG
+L3.PRD18.LINI_L3,s=uji dan pengisian,*,1
+L3.PRD18.SHIFT_L3,s=uji dan pengisian,*,2
+L3.PRD18.JAM_SHIFT_L3,s=uji dan pengisian,*,7
+L3.PRD18.KAP_JAM_L3,s=uji dan pengisian,*,600
+L3.PRD18.HENTI_LAIN_PCT,s=uji dan pengisian,*,0.04
+L3.PRD18.ORANG_LINI,s=uji dan pengisian,*,4
+L3.PRD18.SETUP_JAM,s=uji dan pengisian,*,0.5
+L3.PRD18.SETUP_KALI,s=uji dan pengisian,*,40
+L2.E2.TIDAK_LEWAT,p=cat dekoratif air|s=blending kimia,*,YA
+L2.E2.TIDAK_LEWAT,p=cat dekoratif solvent|s=blending kimia,*,YA
+L2.E2.TIDAK_LEWAT,p=cat industri dan coating|s=blending kimia,*,YA
+L2.E2.TIDAK_LEWAT,p=kimia formulasi|s=dispersi dan penggilingan,*,YA
+L2.E2.TIDAK_LEWAT,p=kimia formulasi|s=let-down dan tinting,*,YA
+L2.E2.SHIFT_CADANGAN,s=dispersi dan penggilingan,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=dispersi dan penggilingan,*,38000000
+L2.E2.HC_HARIAN,,*,10
+L3.PRD18.UTIL_NORMAL,,*,0.85
+L3.PRD18.LITER_BATCH,p=cat dekoratif air,*,2000
+L3.PRD18.LITER_BATCH,p=cat dekoratif solvent,*,1500
+L3.PRD18.LITER_BATCH,p=cat industri dan coating,*,1000
+L3.PRD18.LITER_BATCH,p=kimia formulasi,*,3000
+L3.PRD18.JAM_GILING_BATCH,p=cat dekoratif air,*,5
+L3.PRD18.JAM_GILING_BATCH,p=cat dekoratif solvent,*,6
+L3.PRD18.JAM_GILING_BATCH,p=cat industri dan coating,*,8
+L3.PRD18.ULANG_GILING_PCT,p=cat dekoratif air,*,0.04
+L3.PRD18.ULANG_GILING_PCT,p=cat dekoratif solvent,*,0.06
+L3.PRD18.ULANG_GILING_PCT,p=cat industri dan coating,*,0.12
+L3.PRD18.JAM_MESIN_LAIN,p=cat dekoratif air|s=penimbangan dan premix,*,0.0006
+L3.PRD18.JAM_MESIN_LAIN,p=cat dekoratif solvent|s=penimbangan dan premix,*,0.0007
+L3.PRD18.JAM_MESIN_LAIN,p=cat industri dan coating|s=penimbangan dan premix,*,0.0009
+L3.PRD18.JAM_MESIN_LAIN,p=kimia formulasi|s=penimbangan dan premix,*,0.0004
+L3.PRD18.JAM_MESIN_LAIN,p=cat dekoratif air|s=let-down dan tinting,*,0.001
+L3.PRD18.JAM_MESIN_LAIN,p=cat dekoratif solvent|s=let-down dan tinting,*,0.0012
+L3.PRD18.JAM_MESIN_LAIN,p=cat industri dan coating|s=let-down dan tinting,*,0.002
+L3.PRD18.JAM_MESIN_LAIN,p=kimia formulasi|s=blending kimia,*,0.003
+L3.PRD18.JAM_MESIN_LAIN,p=cat dekoratif air|s=uji dan pengisian,*,0.0008
+L3.PRD18.JAM_MESIN_LAIN,p=cat dekoratif solvent|s=uji dan pengisian,*,0.0008
+L3.PRD18.JAM_MESIN_LAIN,p=cat industri dan coating|s=uji dan pengisian,*,0.001
+L3.PRD18.JAM_MESIN_LAIN,p=kimia formulasi|s=uji dan pengisian,*,0.0007
+L3.PRD18.JAM_ORANG_STD,p=cat dekoratif air|s=penimbangan dan premix,*,0.001
+L3.PRD18.JAM_ORANG_STD,p=cat dekoratif solvent|s=penimbangan dan premix,*,0.0012
+L3.PRD18.JAM_ORANG_STD,p=cat industri dan coating|s=penimbangan dan premix,*,0.0015
+L3.PRD18.JAM_ORANG_STD,p=kimia formulasi|s=penimbangan dan premix,*,0.0008
+L3.PRD18.JAM_ORANG_STD,p=cat dekoratif air|s=dispersi dan penggilingan,*,0.002
+L3.PRD18.JAM_ORANG_STD,p=cat dekoratif solvent|s=dispersi dan penggilingan,*,0.003
+L3.PRD18.JAM_ORANG_STD,p=cat industri dan coating|s=dispersi dan penggilingan,*,0.005
+L3.PRD18.JAM_ORANG_STD,p=cat dekoratif air|s=let-down dan tinting,*,0.002
+L3.PRD18.JAM_ORANG_STD,p=cat dekoratif solvent|s=let-down dan tinting,*,0.0025
+L3.PRD18.JAM_ORANG_STD,p=cat industri dan coating|s=let-down dan tinting,*,0.004
+L3.PRD18.JAM_ORANG_STD,p=kimia formulasi|s=blending kimia,*,0.004
+L3.PRD18.JAM_ORANG_STD,p=cat dekoratif air|s=uji dan pengisian,*,0.0015
+L3.PRD18.JAM_ORANG_STD,p=cat dekoratif solvent|s=uji dan pengisian,*,0.0015
+L3.PRD18.JAM_ORANG_STD,p=cat industri dan coating|s=uji dan pengisian,*,0.002
+L3.PRD18.JAM_ORANG_STD,p=kimia formulasi|s=uji dan pengisian,*,0.0012
+L3.PRD18.REJECT_STASIUN,p=cat dekoratif air|s=dispersi dan penggilingan,*,0.01
+L3.PRD18.REJECT_STASIUN,p=cat dekoratif solvent|s=dispersi dan penggilingan,*,0.012
+L3.PRD18.REJECT_STASIUN,p=cat industri dan coating|s=dispersi dan penggilingan,*,0.015
+L3.PRD18.REJECT_STASIUN,p=cat dekoratif air|s=let-down dan tinting,*,0.012
+L3.PRD18.REJECT_STASIUN,p=cat dekoratif solvent|s=let-down dan tinting,*,0.015
+L3.PRD18.REJECT_STASIUN,p=cat industri dan coating|s=let-down dan tinting,*,0.02
+L3.PRD18.REJECT_STASIUN,p=kimia formulasi|s=blending kimia,*,0.01
+L3.PRD18.REJECT_STASIUN,p=cat dekoratif air|s=uji dan pengisian,*,0.005
+L3.PRD18.REJECT_STASIUN,p=cat dekoratif solvent|s=uji dan pengisian,*,0.006
+L3.PRD18.REJECT_STASIUN,p=cat industri dan coating|s=uji dan pengisian,*,0.008
+L3.PRD18.REJECT_STASIUN,p=kimia formulasi|s=uji dan pengisian,*,0.004
+L3.PRD18.REWORK_L3,p=cat dekoratif air,*,0.01
+L3.PRD18.REWORK_L3,p=cat dekoratif solvent,*,0.008
+L3.PRD18.REWORK_L3,p=cat industri dan coating,*,0.005
+L3.PRD18.TARIF_BORONG_L3,s=uji dan pengisian,*,180
+L1.9.TARIF_JAM_HARIAN,,*,24000
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif air|m=titanium dioksida,*,500
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif air|m=pigmen dan ekstender,*,700
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif air|m=resin dan binder,*,600
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif air|m=pelarut dan air,*,700
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif air|m=aditif,*,60
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif solvent|m=titanium dioksida,*,300
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif solvent|m=pigmen dan ekstender,*,450
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif solvent|m=resin dan binder,*,600
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif solvent|m=pelarut dan air,*,450
+L3.PRD18.TAKARAN_BATCH,p=cat dekoratif solvent|m=aditif,*,45
+L3.PRD18.TAKARAN_BATCH,p=cat industri dan coating|m=titanium dioksida,*,150
+L3.PRD18.TAKARAN_BATCH,p=cat industri dan coating|m=pigmen dan ekstender,*,250
+L3.PRD18.TAKARAN_BATCH,p=cat industri dan coating|m=resin dan binder,*,500
+L3.PRD18.TAKARAN_BATCH,p=cat industri dan coating|m=pelarut dan air,*,350
+L3.PRD18.TAKARAN_BATCH,p=cat industri dan coating|m=aditif,*,40
+L3.PRD18.TAKARAN_BATCH,p=kimia formulasi|m=pelarut dan air,*,2400
+L3.PRD18.TAKARAN_BATCH,p=kimia formulasi|m=aditif,*,300
+L3.PRD18.TAKARAN_BATCH,p=kimia formulasi|m=bahan aktif kimia,*,750
+L3.PRD18.KELEBIHAN_AKTIF,p=kimia formulasi,*,0.02
+L3.PRD18.TINTER_L,p=cat dekoratif air,*,0.006
+L3.PRD18.TINTER_L,p=cat dekoratif solvent,*,0.004
+L3.PRD18.TINTER_L,p=cat industri dan coating,*,0.008
+L3.PRD18.KEMASAN_L,p=cat dekoratif air,*,0.32
+L3.PRD18.KEMASAN_L,p=cat dekoratif solvent,*,0.45
+L3.PRD18.KEMASAN_L,p=cat industri dan coating,*,0.055
+L3.PRD18.KEMASAN_L,p=kimia formulasi,*,0.052
+L3.PRD18.SELISIH_PAKAI_STD,m=titanium dioksida,*,0.01
+L3.PRD18.SELISIH_PAKAI_STD,m=pigmen dan ekstender,*,0.015
+L3.PRD18.SELISIH_PAKAI_STD,m=resin dan binder,*,0.01
+L3.PRD18.SELISIH_PAKAI_STD,m=pelarut dan air,*,0.02
+L3.PRD18.SELISIH_PAKAI_STD,m=aditif,*,0.02
+L3.PRD18.SELISIH_PAKAI_STD,m=bahan aktif kimia,*,0.005
+L3.PRD18.SELISIH_PAKAI_STD,m=tinter,*,0.03
+L3.PRD18.SELISIH_PAKAI_STD,m=kaleng dan kemasan,*,0.01
+L3.PRD18.KELOMPOK_BAHAN,m=titanium dioksida,*,FORMULA
+L2.E2.BASIS_PAKAI,m=titanium dioksida,*,MASUK
+L3.PRD18.KELOMPOK_BAHAN,m=pigmen dan ekstender,*,FORMULA
+L2.E2.BASIS_PAKAI,m=pigmen dan ekstender,*,MASUK
+L3.PRD18.KELOMPOK_BAHAN,m=resin dan binder,*,FORMULA
+L2.E2.BASIS_PAKAI,m=resin dan binder,*,MASUK
+L3.PRD18.KELOMPOK_BAHAN,m=pelarut dan air,*,FORMULA
+L2.E2.BASIS_PAKAI,m=pelarut dan air,*,MASUK
+L3.PRD18.KELOMPOK_BAHAN,m=aditif,*,FORMULA
+L2.E2.BASIS_PAKAI,m=aditif,*,MASUK
+L3.PRD18.KELOMPOK_BAHAN,m=bahan aktif kimia,*,AKTIF
+L2.E2.BASIS_PAKAI,m=bahan aktif kimia,*,MASUK
+L3.PRD18.KELOMPOK_BAHAN,m=tinter,*,TINTER
+L2.E2.BASIS_PAKAI,m=tinter,*,PROSES
+L3.PRD18.KELOMPOK_BAHAN,m=kaleng dan kemasan,*,KEMASAN
+L2.E2.BASIS_PAKAI,m=kaleng dan kemasan,*,BAGUS
+L2.E2.STASIUN_PROSES,s=let-down dan tinting,*,YA
+L3.PRD18.HARGA_PO,m=titanium dioksida,2027-01,44000
+L3.PRD18.HARGA_PO,m=titanium dioksida,2027-02,46500
+L3.PRD18.HARGA_PO,m=titanium dioksida,2027-03,46500
+L3.PRD18.ONGKOS_ANGKUT,m=titanium dioksida,*,400
+L3.PRD18.POTONGAN_LOT,m=titanium dioksida,*,0.005
+L3.PRD18.SUSUT_TERIMA,m=titanium dioksida,*,0.003
+L3.PRD18.HARI_STOK,m=titanium dioksida,*,30
+L3.PRD18.HARGA_PO,m=pigmen dan ekstender,*,5800
+L3.PRD18.ONGKOS_ANGKUT,m=pigmen dan ekstender,*,250
+L3.PRD18.POTONGAN_LOT,m=pigmen dan ekstender,*,0.01
+L3.PRD18.SUSUT_TERIMA,m=pigmen dan ekstender,*,0.008
+L3.PRD18.HARI_STOK,m=pigmen dan ekstender,*,20
+L3.PRD18.HARGA_PO,m=resin dan binder,2027-01,27000
+L3.PRD18.HARGA_PO,m=resin dan binder,2027-02,27000
+L3.PRD18.HARGA_PO,m=resin dan binder,2027-03,27800
+L3.PRD18.ONGKOS_ANGKUT,m=resin dan binder,*,350
+L3.PRD18.POTONGAN_LOT,m=resin dan binder,*,0.005
+L3.PRD18.SUSUT_TERIMA,m=resin dan binder,*,0.004
+L3.PRD18.HARI_STOK,m=resin dan binder,*,20
+L3.PRD18.HARGA_PO,m=pelarut dan air,*,9500
+L3.PRD18.ONGKOS_ANGKUT,m=pelarut dan air,*,300
+L3.PRD18.SUSUT_TERIMA,m=pelarut dan air,*,0.01
+L3.PRD18.HARI_STOK,m=pelarut dan air,*,15
+L3.PRD18.HARGA_PO,m=aditif,*,62000
+L3.PRD18.ONGKOS_ANGKUT,m=aditif,*,500
+L3.PRD18.SUSUT_TERIMA,m=aditif,*,0.002
+L3.PRD18.HARI_STOK,m=aditif,*,30
+L3.PRD18.HARGA_PO,m=bahan aktif kimia,*,118000
+L3.PRD18.ONGKOS_ANGKUT,m=bahan aktif kimia,*,800
+L3.PRD18.POTONGAN_LOT,m=bahan aktif kimia,*,0.01
+L3.PRD18.SUSUT_TERIMA,m=bahan aktif kimia,*,0.002
+L3.PRD18.HARI_STOK,m=bahan aktif kimia,*,25
+L3.PRD18.HARGA_PO,m=tinter,*,88000
+L3.PRD18.ONGKOS_ANGKUT,m=tinter,*,600
+L3.PRD18.SUSUT_TERIMA,m=tinter,*,0.002
+L3.PRD18.HARI_STOK,m=tinter,*,30
+L3.PRD18.HARGA_PO,m=kaleng dan kemasan,*,6200
+L3.PRD18.ONGKOS_ANGKUT,m=kaleng dan kemasan,*,150
+L3.PRD18.POTONGAN_LOT,m=kaleng dan kemasan,*,0.01
+L3.PRD18.SUSUT_TERIMA,m=kaleng dan kemasan,*,0.005
+L3.PRD18.HARI_STOK,m=kaleng dan kemasan,*,20
+L3.PRD18.ENERGI_STD,p=cat dekoratif air|s=penimbangan dan premix|j=listrik,*,0.02
+L3.PRD18.ENERGI_STD,p=cat dekoratif solvent|s=penimbangan dan premix|j=listrik,*,0.02
+L3.PRD18.ENERGI_STD,p=cat industri dan coating|s=penimbangan dan premix|j=listrik,*,0.03
+L3.PRD18.ENERGI_STD,p=kimia formulasi|s=penimbangan dan premix|j=listrik,*,0.01
+L3.PRD18.ENERGI_STD,p=cat dekoratif air|s=dispersi dan penggilingan|j=listrik,*,0.15
+L3.PRD18.ENERGI_STD,p=cat dekoratif solvent|s=dispersi dan penggilingan|j=listrik,*,0.2
+L3.PRD18.ENERGI_STD,p=cat industri dan coating|s=dispersi dan penggilingan|j=listrik,*,0.35
+L3.PRD18.ENERGI_STD,p=cat dekoratif air|s=let-down dan tinting|j=listrik,*,0.03
+L3.PRD18.ENERGI_STD,p=cat dekoratif solvent|s=let-down dan tinting|j=listrik,*,0.03
+L3.PRD18.ENERGI_STD,p=cat industri dan coating|s=let-down dan tinting|j=listrik,*,0.05
+L3.PRD18.ENERGI_STD,p=cat industri dan coating|s=let-down dan tinting|j=uap,*,0.3
+L3.PRD18.ENERGI_STD,p=kimia formulasi|s=blending kimia|j=listrik,*,0.05
+L3.PRD18.ENERGI_STD,p=kimia formulasi|s=blending kimia|j=uap,*,0.2
+L3.PRD18.ENERGI_STD,p=cat dekoratif air|s=uji dan pengisian|j=listrik,*,0.01
+L3.PRD18.ENERGI_STD,p=cat dekoratif solvent|s=uji dan pengisian|j=listrik,*,0.01
+L3.PRD18.ENERGI_STD,p=cat industri dan coating|s=uji dan pengisian|j=listrik,*,0.012
+L3.PRD18.ENERGI_STD,p=kimia formulasi|s=uji dan pengisian|j=listrik,*,0.008
+L3.PRD18.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD18.HARGA_ENERGI_L3,j=uap,*,380
+L3.PRD18.HARI_FG,p=cat dekoratif air,*,20
+L3.PRD18.HARI_FG,p=cat dekoratif solvent,*,25
+L3.PRD18.HARI_FG,p=cat industri dan coating,*,15
+L3.PRD18.HARI_FG,p=kimia formulasi,*,15
+L3.PRD18.HARI_BDP,p=cat dekoratif air,*,2
+L3.PRD18.HARI_BDP,p=cat dekoratif solvent,*,2
+L3.PRD18.HARI_BDP,p=cat industri dan coating,*,3
+L3.PRD18.HARI_BDP,p=kimia formulasi,*,1
+L3.PRD18.HAPUS_PCT,p=cat dekoratif air,*,0.004
+L3.PRD18.HAPUS_PCT,p=cat dekoratif solvent,*,0.005
+L3.PRD18.HAPUS_PCT,p=cat industri dan coating,*,0.003
+L3.PRD18.HAPUS_PCT,p=kimia formulasi,*,0.01
+L2.E2.LUAS_PRODUK,p=cat dekoratif air,*,600
+L2.E2.LUAS_PRODUK,p=cat dekoratif solvent,*,350
+L2.E2.LUAS_PRODUK,p=cat industri dan coating,*,250
+L2.E2.LUAS_PRODUK,p=kimia formulasi,*,200
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,30000000
+L2.E2.POOL_AIR_DASAR,,*,10000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,25000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,9000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,7000000
+L2.E2.POOL_MUTU_DASAR,,*,18000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,6000000
+L2.E2.POOL_LISTRIK_TARIF,,*,30000
+L2.E2.POOL_AIR_TARIF,,*,5000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,20000
+L3.PRD18.POOL_VAR_L3,g=listrik pabrik,*,0.4
+L3.PRD18.POOL_VAR_L3,g=air dan utilitas,*,0.3
+L3.PRD18.POOL_VAR_L3,g=pemeliharaan mesin,*,0.3
+L3.PRD18.POOL_VAR_L3,g=mutu dan sanitasi,*,0.2
+L1.9.HC_DASAR,k=LANGSUNG,*,32
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4400000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,12
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4100000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,8
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,14
+L1.9.GAJI_POKOK,k=JUAL,*,5800000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,9
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,8000000
+L1.9.BAYAR_PESANGON,,2027-02,12000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,12000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,18000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2500000
+L1.8.KIRIM_UNIT,c=distributor dan toko cat,*,450
+L1.8.KIRIM_UNIT,c=kontraktor dan proyek,*,600
+L1.8.KIRIM_UNIT,c=pabrik pengguna,*,500
+L1.8.KIRIM_UNIT,c=ritel modern,*,550
+L1.8.KIRIM_UNIT,c=daring,*,900
+L1.8.KOMISI_PCT,c=kontraktor dan proyek,*,0.015
+L1.8.KOMISI_PCT,c=daring,*,0.05
+L1.8.PROMOSI_DASAR,,*,45000000
+L1.8.LISTING,c=ritel modern,*,12000000
+L1.14.DSO,c=distributor dan toko cat,*,45
+L1.14.CKPN_PCT,c=distributor dan toko cat,*,0.01
+L1.13.PORSI_KENA_PPN,c=distributor dan toko cat,*,1
+L1.14.DSO,c=kontraktor dan proyek,*,75
+L1.14.CKPN_PCT,c=kontraktor dan proyek,*,0.03
+L1.13.PORSI_KENA_PPN,c=kontraktor dan proyek,*,1
+L1.14.DSO,c=pabrik pengguna,*,60
+L1.14.CKPN_PCT,c=pabrik pengguna,*,0.01
+L1.13.PORSI_KENA_PPN,c=pabrik pengguna,*,1
+L1.14.DSO,c=ritel modern,*,60
+L1.14.CKPN_PCT,c=ritel modern,*,0.015
+L1.13.PORSI_KENA_PPN,c=ritel modern,*,1
+L1.14.DSO,c=daring,*,7
+L1.13.PORSI_KENA_PPN,c=daring,*,1
+L1.14.DPO_BAHAN,,*,45
+L1.14.DPO_LAIN,,*,20
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,30000000
+L1.15.PDPT_BUNGA,,2027-01,500000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,30000000
+L1.15.PDPT_BUNGA,,2027-02,500000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,30000000
+L1.15.PDPT_BUNGA,,2027-03,500000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,400000000
+L1.11.TUJUAN,a=mesin dispersi dan giling,*,PABRIK
+L1.11.UMUR,a=mesin dispersi dan giling,*,120
+L1.11.TGL,a=mesin dispersi dan giling,*,2020-01
+L1.11.HARGA_AWAL,a=mesin dispersi dan giling,*,3000000000
+L1.11.AKUM_AWAL,a=mesin dispersi dan giling,*,2100000000
+L1.11.TUJUAN,a=tangki dan mesin pengisian,*,PABRIK
+L1.11.UMUR,a=tangki dan mesin pengisian,*,96
+L1.11.TGL,a=tangki dan mesin pengisian,*,2022-01
+L1.11.HARGA_AWAL,a=tangki dan mesin pengisian,*,1200000000
+L1.11.AKUM_AWAL,a=tangki dan mesin pengisian,*,600000000
+L1.11.TUJUAN,a=mesin giling baru,*,PABRIK
+L1.11.UMUR,a=mesin giling baru,*,120
+L1.11.NILAI_SISA,a=mesin giling baru,*,50000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,96000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,480000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,192000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,60000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,30000000
+L1.11.CAPEX,a=mesin giling baru,2027-02,350000000
+L1.11.CAPEX,a=mesin giling baru,2027-03,250000000
+L1.11.BULAN_SIAP,a=mesin giling baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-02
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-02,300000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi,*,2027-01
+L1.12.MASA_SEWA,l=gudang barang jadi,*,36
+L1.12.DISKONTO,l=gudang barang jadi,*,0.11
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-01,18000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-02,18000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-03,18000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.105
+L1.12.BUNGA_PCT,f=rekening koran,*,0.13
+L1.12.CAIR,f=kredit investasi,2027-02,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,40000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,40000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,40000000
+L1.12.PLAFON,f=rekening koran,*,1500000000
+L1.12.KAS_MIN,,*,500000000

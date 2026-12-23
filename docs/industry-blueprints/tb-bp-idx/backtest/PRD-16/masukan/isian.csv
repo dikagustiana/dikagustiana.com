@@ -1,0 +1,295 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.9.HC_DASAR,k=LANGSUNG,*,24
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,5
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,5
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,6
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,6000000
+L1.9.IMBALAN_KERJA,,2027-02,6000000
+L1.9.IMBALAN_KERJA,,2027-03,6000000
+L1.9.BAYAR_PESANGON,,2027-02,8000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,9000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,15000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1500000
+L1.8.PROMOSI_DASAR,,*,10000000
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini furnace dan rolling mill,*,PABRIK
+L1.11.UMUR,a=lini furnace dan rolling mill,*,180
+L1.11.TGL,a=lini furnace dan rolling mill,*,2020-01
+L1.11.HARGA_AWAL,a=lini furnace dan rolling mill,*,12000000000
+L1.11.AKUM_AWAL,a=lini furnace dan rolling mill,*,4000000000
+L1.11.TUJUAN,a=mesin las otomatis baru,*,PABRIK
+L1.11.UMUR,a=mesin las otomatis baru,*,96
+L1.11.NILAI_SISA,a=mesin las otomatis baru,*,50000000
+L1.11.TUJUAN,a=truk angkut,*,JUAL
+L1.11.UMUR,a=truk angkut,*,96
+L1.11.NILAI_SISA,a=truk angkut,*,100000000
+L1.11.TGL,a=truk angkut,*,2023-01
+L1.11.HARGA_AWAL,a=truk angkut,*,900000000
+L1.11.AKUM_AWAL,a=truk angkut,*,350000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,100000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,50000000
+L1.11.BULAN_SIAP,a=mesin las otomatis baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk angkut,*,2027-03
+L1.11.HASIL_JUAL,a=truk angkut,2027-03,450000000
+L1.12.TUJUAN_SEWA,l=gudang coil sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang coil sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang coil sewaan,*,24
+L1.12.DISKONTO,l=gudang coil sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang coil sewaan,2027-02,35000000
+L1.12.BAYAR_SEWA,l=gudang coil sewaan,2027-03,35000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,100000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,100000000
+L1.12.PLAFON,f=rekening koran,*,4000000000
+L1.12.KAS_MIN,,*,1000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,80000000
+L1.15.PDPT_BUNGA,,2027-01,800000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,80000000
+L1.15.PDPT_BUNGA,,2027-02,800000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,80000000
+L1.15.PDPT_BUNGA,,2027-03,800000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,500000000
+L1.11.CAPEX,a=mesin las otomatis baru,2027-01,400000000
+L1.11.CAPEX,a=mesin las otomatis baru,2027-02,250000000
+L1.8.KIRIM_UNIT,c=distributor dan toko besi,*,250000
+L1.8.KOMISI_PCT,c=distributor dan toko besi,*,0.01
+L1.14.CKPN_PCT,c=distributor dan toko besi,*,0.01
+L1.14.DSO,c=distributor dan toko besi,*,30
+L1.13.PORSI_KENA_PPN,c=distributor dan toko besi,*,1
+L1.8.KIRIM_UNIT,c=proyek dan kontraktor,*,400000
+L1.14.CKPN_PCT,c=proyek dan kontraktor,*,0.02
+L1.14.DSO,c=proyek dan kontraktor,*,60
+L1.13.PORSI_KENA_PPN,c=proyek dan kontraktor,*,1
+L2.E3.VOL_JUAL,p=baja batang dan profil|c=distributor dan toko besi,2027-01,190
+L2.E3.VOL_JUAL,p=baja batang dan profil|c=distributor dan toko besi,2027-02,140
+L2.E3.VOL_JUAL,p=baja batang dan profil|c=distributor dan toko besi,2027-03,230
+L2.E3.VOL_JUAL,p=baja batang dan profil|c=proyek dan kontraktor,2027-01,60
+L2.E3.VOL_JUAL,p=baja batang dan profil|c=proyek dan kontraktor,2027-02,45
+L2.E3.VOL_JUAL,p=baja batang dan profil|c=proyek dan kontraktor,2027-03,75
+L2.E3.VOL_JUAL,p=lembaran slitting|c=distributor dan toko besi,2027-01,150
+L2.E3.VOL_JUAL,p=lembaran slitting|c=distributor dan toko besi,2027-02,110
+L2.E3.VOL_JUAL,p=lembaran slitting|c=distributor dan toko besi,2027-03,175
+L2.E3.VOL_JUAL,p=lembaran slitting|c=proyek dan kontraktor,2027-01,30
+L2.E3.VOL_JUAL,p=lembaran slitting|c=proyek dan kontraktor,2027-02,22
+L2.E3.VOL_JUAL,p=lembaran slitting|c=proyek dan kontraktor,2027-03,40
+L2.E3.VOL_JUAL,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-01,48
+L2.E3.VOL_JUAL,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-02,40
+L2.E3.VOL_JUAL,p=baja struktur fabrikasi|c=proyek dan kontraktor,2027-03,62
+L3.PRD16.HARGA_ACUAN,p=baja batang dan profil,2027-01,12900000
+L3.PRD16.HARGA_ACUAN,p=baja batang dan profil,2027-02,12800000
+L3.PRD16.HARGA_ACUAN,p=baja batang dan profil,2027-03,13300000
+L3.PRD16.PORSI_GRADE_A,p=baja batang dan profil,*,0.95
+L3.PRD16.DISKON_GRADE_B,p=baja batang dan profil,*,0.12
+L3.PRD16.PORSI_PENDEK,p=baja batang dan profil,*,0.04
+L3.PRD16.DISKON_PENDEK,p=baja batang dan profil,*,0.15
+L3.PRD16.PREMI_HARGA,p=baja batang dan profil|c=distributor dan toko besi,*,150000
+L2.E3.DISKON_PCT,p=baja batang dan profil|c=distributor dan toko besi,*,0.02
+L2.E3.RETUR_PCT,p=baja batang dan profil|c=distributor dan toko besi,*,0.003
+L3.PRD16.PREMI_HARGA,p=baja batang dan profil|c=proyek dan kontraktor,*,350000
+L2.E3.DISKON_PCT,p=baja batang dan profil|c=proyek dan kontraktor,*,0.01
+L2.E3.KLAIM_PCT,p=baja batang dan profil|c=proyek dan kontraktor,*,0.005
+L3.PRD16.HARGA_ACUAN,p=lembaran slitting,2027-01,12000000
+L3.PRD16.HARGA_ACUAN,p=lembaran slitting,2027-02,12000000
+L3.PRD16.HARGA_ACUAN,p=lembaran slitting,2027-03,12300000
+L3.PRD16.PORSI_GRADE_A,p=lembaran slitting,*,0.97
+L3.PRD16.DISKON_GRADE_B,p=lembaran slitting,*,0.1
+L3.PRD16.PORSI_PENDEK,p=lembaran slitting,*,0.02
+L3.PRD16.DISKON_PENDEK,p=lembaran slitting,*,0.2
+L3.PRD16.PREMI_HARGA,p=lembaran slitting|c=distributor dan toko besi,*,100000
+L2.E3.DISKON_PCT,p=lembaran slitting|c=distributor dan toko besi,*,0.02
+L2.E3.RETUR_PCT,p=lembaran slitting|c=distributor dan toko besi,*,0.003
+L3.PRD16.PREMI_HARGA,p=lembaran slitting|c=proyek dan kontraktor,*,250000
+L2.E3.DISKON_PCT,p=lembaran slitting|c=proyek dan kontraktor,*,0.01
+L2.E3.KLAIM_PCT,p=lembaran slitting|c=proyek dan kontraktor,*,0.005
+L3.PRD16.HARGA_ACUAN,p=baja struktur fabrikasi,*,23000000
+L3.PRD16.PORSI_GRADE_A,p=baja struktur fabrikasi,*,0.99
+L3.PRD16.DISKON_GRADE_B,p=baja struktur fabrikasi,*,0.2
+L3.PRD16.PREMI_HARGA,p=baja struktur fabrikasi|c=proyek dan kontraktor,*,500000
+L2.E3.DISKON_PCT,p=baja struktur fabrikasi|c=proyek dan kontraktor,*,0.01
+L2.E3.KLAIM_PCT,p=baja struktur fabrikasi|c=proyek dan kontraktor,*,0.005
+L3.PRD16.NILAI_KONTRAK,,*,30000000000
+L3.PRD16.PCT_SELESAI,,2027-01,0.065
+L3.PRD16.PCT_SELESAI,,2027-02,0.07
+L3.PRD16.PCT_SELESAI,,2027-03,0.11
+L3.PRD16.HARGA_IKUTAN_L3,b=scrap mill dan afal,2027-01,5400000
+L3.PRD16.HARGA_IKUTAN_L3,b=scrap mill dan afal,2027-02,5300000
+L3.PRD16.HARGA_IKUTAN_L3,b=scrap mill dan afal,2027-03,5600000
+L3.PRD16.BIAYA_OLAH_IKUTAN,b=scrap mill dan afal,*,0.08
+L2.E3.DIO_IKUTAN,b=scrap mill dan afal,*,7
+L2.E3.LINI,s=pemanasan ulang billet,*,1
+L2.E3.SHIFT,s=pemanasan ulang billet,*,2
+L2.E3.JAM_SHIFT,s=pemanasan ulang billet,*,8
+L2.E3.BASIS_UPAH,s=pemanasan ulang billet,*,BULANAN
+L3.PRD16.HENTI_FURNACE,,*,0.05
+L3.PRD16.JAM_FURNACE,p=baja batang dan profil,*,0.9
+L2.E3.KAP_JAM,s=pemanasan ulang billet,*,1.111111111111
+L2.E3.ORANG_PER_LINI,s=pemanasan ulang billet,*,3
+L2.E3.LINI,s=rolling mill,*,1
+L2.E3.SHIFT,s=rolling mill,*,2
+L2.E3.JAM_SHIFT,s=rolling mill,*,8
+L2.E3.BASIS_UPAH,s=rolling mill,*,BULANAN
+L3.PRD16.HENTI_MILL,,*,0.12
+L3.PRD16.JAM_MILL,p=baja batang dan profil,*,1.25
+L2.E3.KAP_JAM,s=rolling mill,*,0.8
+L2.E3.ORANG_PER_LINI,s=rolling mill,*,5
+L2.E3.LINI,s=slitting dan shearing,*,1
+L2.E3.SHIFT,s=slitting dan shearing,*,2
+L2.E3.JAM_SHIFT,s=slitting dan shearing,*,8
+L2.E3.BASIS_UPAH,s=slitting dan shearing,*,JAM
+L3.PRD16.HENTI_SLIT,,*,0.06
+L3.PRD16.JAM_SLIT,p=lembaran slitting,*,0.8
+L2.E3.KAP_JAM,s=slitting dan shearing,*,1.25
+L2.E3.ORANG_PER_LINI,s=slitting dan shearing,*,3
+L2.E3.LINI,s=fabrikasi struktur,*,3
+L2.E3.SHIFT,s=fabrikasi struktur,*,2
+L2.E3.JAM_SHIFT,s=fabrikasi struktur,*,8
+L2.E3.BASIS_UPAH,s=fabrikasi struktur,*,BORONG
+L3.PRD16.HENTI_FAB,,*,0.1
+L3.PRD16.JAM_LAS,p=baja struktur fabrikasi,*,9
+L2.E3.KAP_JAM,s=fabrikasi struktur,*,0.111111111111
+L2.E3.ORANG_PER_LINI,s=fabrikasi struktur,*,2
+L3.PRD16.JAM_ORANG_TAHAP,p=baja batang dan profil|s=pemanasan ulang billet,*,0.6
+L3.PRD16.JAM_ORANG_TAHAP,p=baja batang dan profil|s=rolling mill,*,1.6
+L3.PRD16.JAM_ORANG_TAHAP,p=lembaran slitting|s=slitting dan shearing,*,1
+L3.PRD16.JAM_ORANG_TAHAP,p=baja struktur fabrikasi|s=fabrikasi struktur,*,14
+L2.E3.HC_HARIAN,,*,12
+L2.E3.TIDAK_LEWAT,p=baja batang dan profil|s=slitting dan shearing,*,YA
+L2.E3.TIDAK_LEWAT,p=baja batang dan profil|s=fabrikasi struktur,*,YA
+L2.E3.TIDAK_LEWAT,p=lembaran slitting|s=pemanasan ulang billet,*,YA
+L2.E3.TIDAK_LEWAT,p=lembaran slitting|s=rolling mill,*,YA
+L2.E3.TIDAK_LEWAT,p=lembaran slitting|s=fabrikasi struktur,*,YA
+L2.E3.TIDAK_LEWAT,p=baja struktur fabrikasi|s=pemanasan ulang billet,*,YA
+L2.E3.TIDAK_LEWAT,p=baja struktur fabrikasi|s=rolling mill,*,YA
+L2.E3.TIDAK_LEWAT,p=baja struktur fabrikasi|s=slitting dan shearing,*,YA
+L2.E3.SHIFT_CADANGAN,s=rolling mill,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=rolling mill,*,45000000
+L3.PRD16.KAP_NORMAL_L3,,*,0.85
+L2.E3.TARIF_BORONG,s=fabrikasi struktur,*,650000
+L3.PRD16.SCALE_LOSS,p=baja batang dan profil,*,0.02
+L3.PRD16.REND_MILL,p=baja batang dan profil,*,0.93
+L3.PRD16.KOEF_SCRAP_MILL,p=baja batang dan profil,*,0.045
+L3.PRD16.REND_SLIT,p=lembaran slitting,*,0.96
+L3.PRD16.KOEF_SCRAP_SLIT,p=lembaran slitting,*,0.035
+L3.PRD16.REND_FAB,p=baja struktur fabrikasi,*,0.92
+L3.PRD16.KOEF_SCRAP_FAB,p=baja struktur fabrikasi,*,0.06
+L3.PRD16.ULANG_FAB,p=baja struktur fabrikasi,*,0.03
+L3.PRD16.RESEP_BILLET,p=baja batang dan profil,*,1
+L3.PRD16.RESEP_COIL,p=lembaran slitting,*,1
+L3.PRD16.RESEP_PLAT,p=baja struktur fabrikasi,*,1
+L3.PRD16.KAWAT_TON,p=baja struktur fabrikasi,*,0.025
+L3.PRD16.KEMASAN_TON,p=baja batang dan profil,*,0.004
+L3.PRD16.KEMASAN_TON,p=lembaran slitting,*,0.006
+L3.PRD16.KEMASAN_TON,p=baja struktur fabrikasi,*,0.002
+L3.PRD16.GAS_TON,p=baja batang dan profil,*,1.2
+L3.PRD16.TUNDA_PCT,p=baja batang dan profil,2027-01,0.05
+L3.PRD16.TUNDA_PCT,p=baja batang dan profil,2027-02,0.08
+L3.PRD16.TUNDA_PCT,p=baja batang dan profil,2027-03,0.04
+L3.PRD16.LISTRIK_MILL,p=baja batang dan profil,*,110
+L3.PRD16.LISTRIK_SLIT,p=lembaran slitting,*,25
+L3.PRD16.LISTRIK_FAB,p=baja struktur fabrikasi,*,180
+L3.PRD16.HARI_STOK_JADI,p=baja batang dan profil,*,12
+L3.PRD16.HARI_STOK_JADI,p=lembaran slitting,*,10
+L3.PRD16.HARI_STOK_JADI,p=baja struktur fabrikasi,*,3
+L3.PRD16.SUSUT_OPNAME,p=baja batang dan profil,*,0.002
+L3.PRD16.SUSUT_OPNAME,p=lembaran slitting,*,0.001
+L2.E3.HARI_WIP,p=baja batang dan profil,*,1
+L2.E3.LUAS_PRODUK,p=baja batang dan profil,*,1500
+L2.E3.HARI_WIP,p=lembaran slitting,*,1
+L2.E3.LUAS_PRODUK,p=lembaran slitting,*,800
+L2.E3.HARI_WIP,p=baja struktur fabrikasi,*,6
+L2.E3.LUAS_PRODUK,p=baja struktur fabrikasi,*,1200
+L3.PRD16.HARGA_BILLET,,2027-01,9000000
+L3.PRD16.HARGA_BILLET,,2027-02,8900000
+L3.PRD16.HARGA_BILLET,,2027-03,9300000
+L3.PRD16.HARI_STOK_BAHAN,m=billet,2027-01,25
+L3.PRD16.HARI_STOK_BAHAN,m=billet,2027-02,25
+L3.PRD16.HARI_STOK_BAHAN,m=billet,2027-03,30
+L3.PRD16.POTONGAN_LOT,m=billet,*,0.01
+L3.PRD16.HARGA_COIL,,*,9600000
+L3.PRD16.HARI_STOK_BAHAN,m=hot rolled coil,*,30
+L3.PRD16.POTONGAN_LOT,m=hot rolled coil,*,0.005
+L3.PRD16.HARGA_PLAT,,*,10900000
+L3.PRD16.HARI_STOK_BAHAN,m=plat dan profil baja,*,20
+L3.PRD16.HARGA_KAWAT,,*,34000000
+L3.PRD16.HARI_STOK_BAHAN,m=kawat las dan cat,*,30
+L3.PRD16.HARGA_KEMASAN,,*,14000000
+L3.PRD16.HARI_STOK_BAHAN,m=kemasan dan pengikat,*,30
+L3.PRD16.HARGA_GAS,,*,150000
+L3.PRD16.HARGA_LISTRIK,,*,1450
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,40000000
+L2.E3.POOL_AIR_DASAR,,*,5000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,60000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,8000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,6000000
+L2.E3.POOL_MUTU_DASAR,,*,10000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,12000000
+L2.E3.POOL_LISTRIK_TARIF,,*,30000
+L2.E3.POOL_AIR_TARIF,,*,2000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,40000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

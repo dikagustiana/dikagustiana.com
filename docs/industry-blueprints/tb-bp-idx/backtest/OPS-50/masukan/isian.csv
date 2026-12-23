@@ -1,0 +1,418 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.06
+L1.9.HC_DASAR,k=LANGSUNG,*,47
+L1.9.GAJI_POKOK,k=LANGSUNG,*,6500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,800000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,6
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,9000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,10
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,9000000
+L1.9.IMBALAN_KERJA,,2027-02,9000000
+L1.9.IMBALAN_KERJA,,2027-03,9000000
+L1.9.BAYAR_PESANGON,,2027-02,25000000
+L1.9.UKUR_ULANG,,2027-03,12000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,18000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,5000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,6000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,3000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,12000000
+L1.10.TI_DASAR,d=keuangan,*,8000000
+L1.10.TI_DASAR,d=SDM dan umum,*,4000000
+L1.10.BANK_DASAR,d=keuangan,*,1500000
+L1.18.BIAYA_BERSAMA,,2027-01,20000000
+L1.18.BIAYA_BERSAMA,,2027-02,20000000
+L1.18.BIAYA_BERSAMA,,2027-03,20000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.PROMOSI_DASAR,,*,20000000
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,15000000
+L1.14.UM_PEMASOK,,2027-02,15000000
+L1.14.UM_PEMASOK,,2027-03,10000000
+L1.11.TUJUAN,a=peralatan uji lama,*,PABRIK
+L1.11.UMUR,a=peralatan uji lama,*,96
+L1.11.TGL,a=peralatan uji lama,*,2023-01
+L1.11.HARGA_AWAL,a=peralatan uji lama,*,4800000000
+L1.11.AKUM_AWAL,a=peralatan uji lama,*,2400000000
+L1.11.TUJUAN,a=kendaraan operasi,*,PABRIK
+L1.11.UMUR,a=kendaraan operasi,*,60
+L1.11.NILAI_SISA,a=kendaraan operasi,*,60000000
+L1.11.TGL,a=kendaraan operasi,*,2025-01
+L1.11.HARGA_AWAL,a=kendaraan operasi,*,660000000
+L1.11.AKUM_AWAL,a=kendaraan operasi,*,240000000
+L1.11.TUJUAN,a=peralatan laboratorium baru,*,PABRIK
+L1.11.UMUR,a=peralatan laboratorium baru,*,60
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=peralatan laboratorium baru,2027-01,300000000
+L1.11.CAPEX,a=peralatan laboratorium baru,2027-02,150000000
+L1.11.BULAN_SIAP,a=peralatan laboratorium baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=gedung laboratorium,*,PABRIK
+L1.12.MULAI_SEWA,l=gedung laboratorium,*,2027-02
+L1.12.MASA_SEWA,l=gedung laboratorium,*,36
+L1.12.DISKONTO,l=gedung laboratorium,*,0.12
+L1.12.BAYAR_SEWA,l=gedung laboratorium,2027-02,30000000
+L1.12.BAYAR_SEWA,l=gedung laboratorium,2027-03,30000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,3
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,10000000
+L1.12.PROVISI_PAKAI,,2027-02,4000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.ANGSURAN,f=kredit investasi,2027-01,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,50000000
+L1.12.PLAFON,f=rekening koran,*,1000000000
+L1.12.KAS_MIN,,*,1000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.RUGI_FISKAL_AWAL,,*,50000000
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,40000000
+L1.15.PDPT_BUNGA,,2027-01,1000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,8000000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,40000000
+L1.15.PDPT_BUNGA,,2027-02,1000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,5000000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,40000000
+L1.15.PDPT_BUNGA,,2027-03,1000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,-2000000
+L1.13.BAYAR_PPH29,,2027-03,20000000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,400000000
+L1.13.SETOR_MODAL,,2027-02,300000000
+L1.9.TARIF_JAM_HARIAN,,*,35000
+L1.8.KOMISI_PCT,c=pelanggan per order,*,0.02
+L1.8.LISTING,c=pelanggan per order,2027-01,2500000
+L1.8.LISTING,c=pelanggan per order,2027-02,2500000
+L1.8.LISTING,c=pelanggan per order,2027-03,2500000
+L1.14.CKPN_PCT,c=kontrak korporasi,*,0.01
+L1.14.DSO,c=kontrak korporasi,*,45
+L1.13.PORSI_KENA_PPN,c=kontrak korporasi,*,1
+L1.14.CKPN_PCT,c=pelanggan per order,*,0.02
+L1.14.DSO,c=pelanggan per order,*,14
+L1.13.PORSI_KENA_PPN,c=pelanggan per order,*,1
+L1.14.CKPN_PCT,c=instansi pemerintah,*,0.015
+L1.14.DSO,c=instansi pemerintah,*,60
+L1.13.PORSI_KENA_PPN,c=instansi pemerintah,*,1
+L1.14.CKPN_PCT,c=klinik mitra,*,0.01
+L1.14.DSO,c=klinik mitra,*,30
+L1.13.PORSI_KENA_PPN,c=klinik mitra,*,0.2
+L2.E8.PORSI_PERAN,r=analis laboratorium,*,0.7
+L2.E8.JAM_SHIFT,r=analis laboratorium,*,8
+L2.E8.HARI_ABSEN,r=analis laboratorium,*,1.5
+L2.E8.JAM_LEMBUR,r=analis laboratorium,*,300
+L2.E8.HC_HARIAN_R,r=analis laboratorium,*,2
+L2.E8.PORSI_PERAN,r=petugas sampling,*,0.18
+L2.E8.JAM_SHIFT,r=petugas sampling,*,8
+L2.E8.HARI_ABSEN,r=petugas sampling,*,1
+L2.E8.JAM_LEMBUR,r=petugas sampling,*,40
+L2.E8.HC_HARIAN_R,r=petugas sampling,*,2
+L2.E8.PORSI_PERAN,r=penyelia mutu,*,0.12
+L2.E8.JAM_SHIFT,r=penyelia mutu,*,8
+L2.E8.HARI_ABSEN,r=penyelia mutu,*,1
+L2.E8.JAM_LEMBUR,r=penyelia mutu,*,20
+L2.E8.UNIT_ALAT,s=kromatograf gas,*,3
+L2.E8.JAM_OPERASI_ALAT,s=kromatograf gas,*,12
+L2.E8.UNIT_ALAT,s=kromatograf cair,*,3
+L2.E8.JAM_OPERASI_ALAT,s=kromatograf cair,*,12
+L2.E8.UNIT_ALAT,s=spektrometer serapan atom,*,2
+L2.E8.JAM_OPERASI_ALAT,s=spektrometer serapan atom,*,16
+L2.E8.UNIT_ALAT,s=spektrometer plasma,*,1
+L2.E8.JAM_OPERASI_ALAT,s=spektrometer plasma,*,16
+L2.E8.UNIT_ALAT,s=inkubator mikrobiologi,*,4
+L2.E8.JAM_OPERASI_ALAT,s=inkubator mikrobiologi,*,24
+L2.E8.VOL_TAK_TAGIH,p=uji air dan lingkungan|c=kontrak korporasi,2027-01,40
+L2.E8.VOL_TAK_TAGIH,p=uji air dan lingkungan|c=kontrak korporasi,2027-02,30
+L2.E8.VOL_TAK_TAGIH,p=uji air dan lingkungan|c=kontrak korporasi,2027-03,40
+L2.E8.POTONGAN_SLA_PCT,p=uji air dan lingkungan|c=instansi pemerintah,*,0.02
+L2.E8.POTONGAN_SLA_PCT,p=pemeriksaan klinik rujukan|c=klinik mitra,*,0.01
+L2.E8.TUNGGU_PCT,p=kalibrasi alat,*,0.05
+L2.E8.TAGIH_DINAS_PCT,p=uji air dan lingkungan,*,0.5
+L2.E8.TAGIH_DINAS_PCT,p=kalibrasi alat,*,0.3
+L2.E8.HARI_BELUM_TAGIH,c=kontrak korporasi,*,8
+L2.E8.HARI_BELUM_TAGIH,c=pelanggan per order,*,3
+L2.E8.HARI_BELUM_TAGIH,c=instansi pemerintah,*,12
+L2.E8.HARI_BELUM_TAGIH,c=klinik mitra,*,5
+L2.E8.UM_KONTRAK_TERIMA,c=instansi pemerintah,2027-01,250000000
+L2.E8.UM_KONTRAK_TERIMA,c=kontrak korporasi,2027-02,150000000
+L2.E8.BEBAN_JUAL_LAIN,c=instansi pemerintah,2027-01,5000000
+L2.E8.BEBAN_JUAL_LAIN,c=instansi pemerintah,2027-03,7000000
+L2.E8.SUBKON_UNIT,p=pemeriksaan klinik rujukan,*,4000
+L2.E8.SUBKON_UNIT,p=uji pangan dan pakan,*,6000
+L2.E8.BIAYA_LAIN,p=kalibrasi alat,2027-02,12000000
+L2.E8.BIAYA_LAIN,p=uji air dan lingkungan,2027-03,15000000
+L2.E8.HARGA_LOKAL,m=reagen kimia,2027-01,45000
+L2.E8.HARGA_LOKAL,m=reagen kimia,2027-02,45000
+L2.E8.HARGA_LOKAL,m=reagen kimia,2027-03,47000
+L2.E8.HARGA_LOKAL,m=standar acuan,*,80000
+L2.E8.HARGA_LOKAL,m=gas instrumen,*,120000
+L2.E8.HARGA_LOKAL,m=kolom dan filter,*,3500000
+L2.E8.DIO_BAHAN,m=reagen kimia,*,30
+L2.E8.DIO_BAHAN,m=standar acuan,*,45
+L2.E8.DIO_BAHAN,m=gas instrumen,*,20
+L2.E8.DIO_BAHAN,m=kolom dan filter,*,60
+L2.E8.HARI_UM_DINAS,,*,5
+L2.E8.PORSI_KAPITAL,,2027-01,0.15
+L2.E8.PORSI_KAPITAL,,2027-02,0.2
+L2.E8.PORSI_KAPITAL,,2027-03,0.1
+L2.E8.MASA_AMORT_PENGEMBANGAN,,*,36
+L2.E8.PORSI_BERSAMA,,*,1
+L2.E8.POOL_PEML_ALAT_DASAR,,*,40000000
+L2.E8.POOL_KENDARAAN_DASAR,,*,25000000
+L2.E8.POOL_LISENSI_DASAR,,*,20000000
+L2.E8.POOL_UTIL_OPS_DASAR,,*,35000000
+L2.E8.POOL_ASURANSI_OPS_DASAR,,*,12000000
+L2.E8.POOL_PELATIHAN_DASAR,,*,10000000
+L2.E8.POOL_PEML_FASILITAS_DASAR,,*,15000000
+L2.E8.POOL_PEML_ALAT_TARIF,,*,6000
+L2.E8.POOL_KENDARAAN_TARIF,,*,3000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-01,4000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-02,4000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-03,4200
+L2.E8.POOL_VAR_PCT,g=upah tidak langsung,*,0.2
+L2.E8.POOL_VAR_PCT,g=pemeliharaan dan kalibrasi peralatan,*,0.4
+L2.E8.POOL_VAR_PCT,g=kendaraan operasional,*,0.5
+L2.E8.POOL_VAR_PCT,g=utilitas operasi,*,0.5
+L2.E8.KAP_NORMAL,,*,0.85
+L2.E8.LUAS_JASA,p=uji air dan lingkungan,*,220
+L2.E8.LUAS_JASA,p=uji pangan dan pakan,*,200
+L2.E8.LUAS_JASA,p=uji mikrobiologi,*,160
+L2.E8.LUAS_JASA,p=kalibrasi alat,*,80
+L2.E8.LUAS_JASA,p=pemeriksaan klinik rujukan,*,140
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=kontrak korporasi,2027-01,250
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=kontrak korporasi,2027-02,210
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=kontrak korporasi,2027-03,280
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=pelanggan per order,2027-01,125
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=pelanggan per order,2027-02,100
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=pelanggan per order,2027-03,150
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=instansi pemerintah,2027-01,170
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=instansi pemerintah,2027-02,125
+L3.OPS50.SAMPEL_MASUK,p=uji air dan lingkungan|c=instansi pemerintah,2027-03,210
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=kontrak korporasi,2027-01,210
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=kontrak korporasi,2027-02,170
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=kontrak korporasi,2027-03,240
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=pelanggan per order,2027-01,110
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=pelanggan per order,2027-02,85
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=pelanggan per order,2027-03,135
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=instansi pemerintah,2027-01,55
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=instansi pemerintah,2027-02,40
+L3.OPS50.SAMPEL_MASUK,p=uji pangan dan pakan|c=instansi pemerintah,2027-03,70
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=kontrak korporasi,2027-01,280
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=kontrak korporasi,2027-02,240
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=kontrak korporasi,2027-03,320
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=pelanggan per order,2027-01,170
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=pelanggan per order,2027-02,140
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=pelanggan per order,2027-03,195
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=klinik mitra,2027-01,210
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=klinik mitra,2027-02,180
+L3.OPS50.SAMPEL_MASUK,p=uji mikrobiologi|c=klinik mitra,2027-03,240
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=kontrak korporasi,2027-01,85
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=kontrak korporasi,2027-02,70
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=kontrak korporasi,2027-03,100
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=pelanggan per order,2027-01,40
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=pelanggan per order,2027-02,35
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=pelanggan per order,2027-03,50
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=instansi pemerintah,2027-01,35
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=instansi pemerintah,2027-02,28
+L3.OPS50.SAMPEL_MASUK,p=kalibrasi alat|c=instansi pemerintah,2027-03,42
+L3.OPS50.SAMPEL_MASUK,p=pemeriksaan klinik rujukan|c=klinik mitra,2027-01,1800
+L3.OPS50.SAMPEL_MASUK,p=pemeriksaan klinik rujukan|c=klinik mitra,2027-02,1500
+L3.OPS50.SAMPEL_MASUK,p=pemeriksaan klinik rujukan|c=klinik mitra,2027-03,2000
+L3.OPS50.SAMPEL_MASUK,p=pemeriksaan klinik rujukan|c=pelanggan per order,2027-01,350
+L3.OPS50.SAMPEL_MASUK,p=pemeriksaan klinik rujukan|c=pelanggan per order,2027-02,280
+L3.OPS50.SAMPEL_MASUK,p=pemeriksaan klinik rujukan|c=pelanggan per order,2027-03,390
+L3.OPS50.PARAM_PER_SAMPEL,p=uji air dan lingkungan,*,8
+L3.OPS50.PARAM_PER_SAMPEL,p=uji pangan dan pakan,*,6
+L3.OPS50.PARAM_PER_SAMPEL,p=uji mikrobiologi,*,3
+L3.OPS50.PARAM_PER_SAMPEL,p=kalibrasi alat,*,5
+L3.OPS50.PARAM_PER_SAMPEL,p=pemeriksaan klinik rujukan,*,4
+L3.OPS50.TOLAK_SAMPEL_PCT,p=uji air dan lingkungan,*,0.03
+L3.OPS50.TOLAK_SAMPEL_PCT,p=uji pangan dan pakan,*,0.02
+L3.OPS50.TOLAK_SAMPEL_PCT,p=uji mikrobiologi,*,0.04
+L3.OPS50.TOLAK_SAMPEL_PCT,p=kalibrasi alat,*,0.01
+L3.OPS50.TOLAK_SAMPEL_PCT,p=pemeriksaan klinik rujukan,*,0.02
+L3.OPS50.ORDER_TOLAK,p=uji air dan lingkungan|c=instansi pemerintah,2027-03,240
+L3.OPS50.ORDER_TOLAK,p=uji pangan dan pakan|c=pelanggan per order,2027-03,90
+L3.OPS50.ORDER_TOLAK,p=pemeriksaan klinik rujukan|c=pelanggan per order,2027-01,40
+L3.OPS50.ORDER_TOLAK,p=pemeriksaan klinik rujukan|c=pelanggan per order,2027-03,120
+L3.OPS50.HARGA_PARAMETER,p=uji air dan lingkungan|c=kontrak korporasi,*,119000
+L3.OPS50.HARGA_PARAMETER,p=uji air dan lingkungan|c=pelanggan per order,*,140000
+L3.OPS50.HARGA_PARAMETER,p=uji air dan lingkungan|c=instansi pemerintah,*,124000
+L3.OPS50.HARGA_PARAMETER,p=uji pangan dan pakan|c=kontrak korporasi,*,151000
+L3.OPS50.HARGA_PARAMETER,p=uji pangan dan pakan|c=pelanggan per order,*,178000
+L3.OPS50.HARGA_PARAMETER,p=uji pangan dan pakan|c=instansi pemerintah,*,157000
+L3.OPS50.HARGA_PARAMETER,p=uji mikrobiologi|c=kontrak korporasi,*,173000
+L3.OPS50.HARGA_PARAMETER,p=uji mikrobiologi|c=pelanggan per order,*,200000
+L3.OPS50.HARGA_PARAMETER,p=uji mikrobiologi|c=klinik mitra,*,162000
+L3.OPS50.HARGA_PARAMETER,p=kalibrasi alat|c=kontrak korporasi,*,324000
+L3.OPS50.HARGA_PARAMETER,p=kalibrasi alat|c=pelanggan per order,*,378000
+L3.OPS50.HARGA_PARAMETER,p=kalibrasi alat|c=instansi pemerintah,*,346000
+L3.OPS50.HARGA_PARAMETER,p=pemeriksaan klinik rujukan|c=klinik mitra,*,92000
+L3.OPS50.HARGA_PARAMETER,p=pemeriksaan klinik rujukan|c=pelanggan per order,*,119000
+L3.OPS50.DISKON_KONTRAK,p=uji air dan lingkungan|c=kontrak korporasi,*,0.1
+L3.OPS50.DISKON_KONTRAK,p=uji pangan dan pakan|c=kontrak korporasi,*,0.1
+L3.OPS50.DISKON_KONTRAK,p=uji mikrobiologi|c=kontrak korporasi,*,0.08
+L3.OPS50.DISKON_KONTRAK,p=kalibrasi alat|c=kontrak korporasi,*,0.1
+L3.OPS50.DISKON_KONTRAK,p=uji air dan lingkungan|c=instansi pemerintah,*,0.05
+L3.OPS50.DISKON_KONTRAK,p=uji pangan dan pakan|c=instansi pemerintah,*,0.05
+L3.OPS50.DISKON_KONTRAK,p=uji mikrobiologi|c=klinik mitra,*,0.1
+L3.OPS50.DISKON_KONTRAK,p=pemeriksaan klinik rujukan|c=klinik mitra,*,0.15
+L3.OPS50.SAMPEL_PER_ORDER,p=uji air dan lingkungan,*,4
+L3.OPS50.KM_PER_ORDER,p=uji air dan lingkungan,*,60
+L3.OPS50.JAM_SAMPLING_ORDER,p=uji air dan lingkungan,*,5
+L3.OPS50.BIAYA_KM,p=uji air dan lingkungan,*,5000
+L3.OPS50.SAMPEL_PER_ORDER,p=uji pangan dan pakan,*,3
+L3.OPS50.KM_PER_ORDER,p=uji pangan dan pakan,*,40
+L3.OPS50.JAM_SAMPLING_ORDER,p=uji pangan dan pakan,*,3
+L3.OPS50.BIAYA_KM,p=uji pangan dan pakan,*,4000
+L3.OPS50.SAMPEL_PER_ORDER,p=uji mikrobiologi,*,5
+L3.OPS50.KM_PER_ORDER,p=uji mikrobiologi,*,20
+L3.OPS50.JAM_SAMPLING_ORDER,p=uji mikrobiologi,*,1.5
+L3.OPS50.BIAYA_KM,p=uji mikrobiologi,*,4000
+L3.OPS50.SAMPEL_PER_ORDER,p=kalibrasi alat,*,2
+L3.OPS50.KM_PER_ORDER,p=kalibrasi alat,*,50
+L3.OPS50.JAM_SAMPLING_ORDER,p=kalibrasi alat,*,2
+L3.OPS50.BIAYA_KM,p=kalibrasi alat,*,4500
+L3.OPS50.SAMPEL_PER_ORDER,p=pemeriksaan klinik rujukan,*,20
+L3.OPS50.KM_PER_ORDER,p=pemeriksaan klinik rujukan,*,15
+L3.OPS50.JAM_SAMPLING_ORDER,p=pemeriksaan klinik rujukan,*,1.5
+L3.OPS50.BIAYA_KM,p=pemeriksaan klinik rujukan,*,4000
+L3.OPS50.SAMPEL_BATCH,p=uji air dan lingkungan,*,20
+L3.OPS50.SAMPEL_QC_BATCH,p=uji air dan lingkungan,*,2
+L3.OPS50.ULANG_BATCH,p=uji air dan lingkungan,*,0.02
+L3.OPS50.ULANG_HASIL,p=uji air dan lingkungan,*,0.02
+L3.OPS50.JAM_VERIF_PARAM,p=uji air dan lingkungan,*,0.05
+L3.OPS50.JAM_PREP_SAMPEL,p=uji air dan lingkungan,*,1.2
+L3.OPS50.JAM_RUN_ANALIS,p=uji air dan lingkungan,*,0.15
+L3.OPS50.SAMPEL_BATCH,p=uji pangan dan pakan,*,15
+L3.OPS50.SAMPEL_QC_BATCH,p=uji pangan dan pakan,*,2
+L3.OPS50.ULANG_BATCH,p=uji pangan dan pakan,*,0.03
+L3.OPS50.ULANG_HASIL,p=uji pangan dan pakan,*,0.02
+L3.OPS50.JAM_VERIF_PARAM,p=uji pangan dan pakan,*,0.06
+L3.OPS50.JAM_PREP_SAMPEL,p=uji pangan dan pakan,*,2
+L3.OPS50.JAM_RUN_ANALIS,p=uji pangan dan pakan,*,0.2
+L3.OPS50.SAMPEL_BATCH,p=uji mikrobiologi,*,25
+L3.OPS50.SAMPEL_QC_BATCH,p=uji mikrobiologi,*,2
+L3.OPS50.ULANG_BATCH,p=uji mikrobiologi,*,0.03
+L3.OPS50.ULANG_HASIL,p=uji mikrobiologi,*,0.02
+L3.OPS50.JAM_VERIF_PARAM,p=uji mikrobiologi,*,0.05
+L3.OPS50.JAM_PREP_SAMPEL,p=uji mikrobiologi,*,0.9
+L3.OPS50.JAM_RUN_ANALIS,p=uji mikrobiologi,*,0.3
+L3.OPS50.SAMPEL_BATCH,p=kalibrasi alat,*,10
+L3.OPS50.SAMPEL_QC_BATCH,p=kalibrasi alat,*,1
+L3.OPS50.ULANG_BATCH,p=kalibrasi alat,*,0.01
+L3.OPS50.ULANG_HASIL,p=kalibrasi alat,*,0.01
+L3.OPS50.JAM_VERIF_PARAM,p=kalibrasi alat,*,0.1
+L3.OPS50.JAM_PREP_SAMPEL,p=kalibrasi alat,*,0.5
+L3.OPS50.JAM_RUN_ANALIS,p=kalibrasi alat,*,0.8
+L3.OPS50.SAMPEL_BATCH,p=pemeriksaan klinik rujukan,*,40
+L3.OPS50.SAMPEL_QC_BATCH,p=pemeriksaan klinik rujukan,*,2
+L3.OPS50.ULANG_BATCH,p=pemeriksaan klinik rujukan,*,0.01
+L3.OPS50.ULANG_HASIL,p=pemeriksaan klinik rujukan,*,0.01
+L3.OPS50.JAM_VERIF_PARAM,p=pemeriksaan klinik rujukan,*,0.03
+L3.OPS50.JAM_PREP_SAMPEL,p=pemeriksaan klinik rujukan,*,0.3
+L3.OPS50.JAM_RUN_ANALIS,p=pemeriksaan klinik rujukan,*,0.06
+L3.OPS50.JAM_RUN_PARAM,p=uji air dan lingkungan|s=kromatograf gas,*,0.1
+L3.OPS50.JAM_RUN_PARAM,p=uji air dan lingkungan|s=spektrometer serapan atom,*,0.08
+L3.OPS50.JAM_RUN_PARAM,p=uji air dan lingkungan|s=spektrometer plasma,*,0.06
+L3.OPS50.JAM_RUN_PARAM,p=uji pangan dan pakan|s=kromatograf cair,*,0.15
+L3.OPS50.JAM_RUN_PARAM,p=uji pangan dan pakan|s=kromatograf gas,*,0.1
+L3.OPS50.JAM_RUN_PARAM,p=uji pangan dan pakan|s=spektrometer serapan atom,*,0.05
+L3.OPS50.JAM_RUN_PARAM,p=uji mikrobiologi|s=inkubator mikrobiologi,*,0.8
+L3.OPS50.JAM_RUN_PARAM,p=pemeriksaan klinik rujukan|s=kromatograf cair,*,0.04
+L3.OPS50.JAM_RUN_PARAM,p=pemeriksaan klinik rujukan|s=spektrometer serapan atom,*,0.02
+L3.OPS50.JAM_KALIBRASI,s=kromatograf gas,*,20
+L3.OPS50.JAM_HENTI,s=kromatograf gas,*,30
+L3.OPS50.JAM_KALIBRASI,s=kromatograf cair,*,20
+L3.OPS50.JAM_HENTI,s=kromatograf cair,2027-01,24
+L3.OPS50.JAM_HENTI,s=kromatograf cair,2027-02,40
+L3.OPS50.JAM_HENTI,s=kromatograf cair,2027-03,24
+L3.OPS50.JAM_KALIBRASI,s=spektrometer serapan atom,*,16
+L3.OPS50.JAM_HENTI,s=spektrometer serapan atom,*,20
+L3.OPS50.JAM_KALIBRASI,s=spektrometer plasma,*,12
+L3.OPS50.JAM_HENTI,s=spektrometer plasma,*,16
+L3.OPS50.JAM_KALIBRASI,s=inkubator mikrobiologi,*,8
+L3.OPS50.JAM_HENTI,s=inkubator mikrobiologi,*,10
+L3.OPS50.REAGEN_PER_SAMPEL,p=uji air dan lingkungan,*,1
+L3.OPS50.STANDAR_PER_PARAM,p=uji air dan lingkungan,*,0.05
+L3.OPS50.REAGEN_PER_SAMPEL,p=uji pangan dan pakan,*,1.5
+L3.OPS50.STANDAR_PER_PARAM,p=uji pangan dan pakan,*,0.06
+L3.OPS50.REAGEN_PER_SAMPEL,p=uji mikrobiologi,*,1.2
+L3.OPS50.STANDAR_PER_PARAM,p=uji mikrobiologi,*,0.02
+L3.OPS50.REAGEN_PER_SAMPEL,p=kalibrasi alat,*,0.1
+L3.OPS50.STANDAR_PER_PARAM,p=kalibrasi alat,*,0.3
+L3.OPS50.REAGEN_PER_SAMPEL,p=pemeriksaan klinik rujukan,*,0.25
+L3.OPS50.STANDAR_PER_PARAM,p=pemeriksaan klinik rujukan,*,0.02
+L3.OPS50.INJEKSI_PER_PARAM,p=uji air dan lingkungan,*,1.2
+L3.OPS50.GAS_PER_INJEKSI,p=uji air dan lingkungan,*,0.02
+L3.OPS50.KOLOM_PER_INJEKSI,p=uji air dan lingkungan,*,0.001
+L3.OPS50.INJEKSI_PER_PARAM,p=uji pangan dan pakan,*,1.5
+L3.OPS50.GAS_PER_INJEKSI,p=uji pangan dan pakan,*,0.02
+L3.OPS50.KOLOM_PER_INJEKSI,p=uji pangan dan pakan,*,0.0012
+L3.OPS50.INJEKSI_PER_PARAM,p=pemeriksaan klinik rujukan,*,1
+L3.OPS50.GAS_PER_INJEKSI,p=pemeriksaan klinik rujukan,*,0.01
+L3.OPS50.KOLOM_PER_INJEKSI,p=pemeriksaan klinik rujukan,*,0.0008
+L3.OPS50.KEDALUWARSA_REAGEN,m=reagen kimia,*,0.04
+L3.OPS50.KEDALUWARSA_REAGEN,m=standar acuan,*,0.06
+L3.OPS50.KEDALUWARSA_REAGEN,m=gas instrumen,*,0.01
+L3.OPS50.KEDALUWARSA_REAGEN,m=kolom dan filter,*,0.02

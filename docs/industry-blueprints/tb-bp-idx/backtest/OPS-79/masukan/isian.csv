@@ -1,0 +1,382 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.12.HARI_AKRUAL,,*,6
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.12.MASA_MANFAAT,,*,12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.9.HC_DASAR,k=LANGSUNG,*,262
+L1.9.GAJI_POKOK,k=LANGSUNG,*,6500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1500000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,40
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4800000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,600000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,15
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,12000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,2000000
+L1.9.HC_DASAR,k=JUAL,*,25
+L1.9.GAJI_POKOK,k=JUAL,*,7000000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.HC_DASAR,k=UMUM,*,20
+L1.9.GAJI_POKOK,k=UMUM,*,13000000
+L1.9.TUNJANGAN,k=UMUM,*,3000000
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L1.9.IMBALAN_KERJA,,2027-01,45000000
+L1.9.IMBALAN_KERJA,,2027-02,45000000
+L1.9.IMBALAN_KERJA,,2027-03,45000000
+L1.9.BAYAR_PESANGON,,2027-02,60000000
+L1.9.UKUR_ULANG,,2027-03,20000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,60000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,20000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,120000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,10000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,60000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,15000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,30000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,25000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,15000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,8000000
+L1.18.BIAYA_BERSAMA,,2027-01,250000000
+L1.18.BIAYA_BERSAMA,,2027-02,250000000
+L1.18.BIAYA_BERSAMA,,2027-03,250000000
+L1.12.PROVISI_BEBAN,,2027-02,80000000
+L1.12.PROVISI_PAKAI,,2027-03,30000000
+L1.15.LAIN_LAIN,,2027-02,15000000
+L1.15.PDPT_BUNGA,,2027-01,20000000
+L1.15.PDPT_BUNGA,,2027-02,20000000
+L1.15.PDPT_BUNGA,,2027-03,20000000
+L1.1.KURS,,2027-01,16100
+L1.1.KURS,,2027-02,16350
+L1.1.KURS,,2027-03,16250
+L1.8.PROMOSI_DASAR,,2027-01,80000000
+L1.8.PROMOSI_DASAR,,2027-02,60000000
+L1.8.PROMOSI_DASAR,,2027-03,90000000
+L1.14.CKPN_PCT,c=penumpang berjadwal,*,0.005
+L1.14.DSO,c=penumpang berjadwal,*,7
+L1.13.PORSI_KENA_PPN,c=penumpang berjadwal,*,1
+L1.14.CKPN_PCT,c=barang kendaraan dan pos,*,0.02
+L1.14.DSO,c=barang kendaraan dan pos,*,30
+L1.13.PORSI_KENA_PPN,c=barang kendaraan dan pos,*,1
+L1.14.CKPN_PCT,c=layanan publik bersubsidi,*,0.01
+L1.14.DSO,c=layanan publik bersubsidi,*,10
+L1.13.PORSI_KENA_PPN,c=layanan publik bersubsidi,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.14.UM_PEMASOK,,2027-01,5000000000
+L1.14.UM_PEMASOK,,2027-02,1500000000
+L1.14.UM_PEMASOK,,2027-03,1600000000
+L1.11.TUJUAN,a=dermaga dan terminal,*,PABRIK
+L1.11.UMUR,a=dermaga dan terminal,*,240
+L1.11.TGL,a=dermaga dan terminal,*,2020-01
+L1.11.HARGA_AWAL,a=dermaga dan terminal,*,24000000000
+L1.11.AKUM_AWAL,a=dermaga dan terminal,*,8400000000
+L1.11.TUJUAN,a=peralatan terminal dan tiket,*,PABRIK
+L1.11.UMUR,a=peralatan terminal dan tiket,*,60
+L1.11.TGL,a=peralatan terminal dan tiket,*,2024-01
+L1.11.HARGA_AWAL,a=peralatan terminal dan tiket,*,3000000000
+L1.11.AKUM_AWAL,a=peralatan terminal dan tiket,*,1800000000
+L1.11.TUJUAN,a=gangway dan peralatan sandar baru,*,PABRIK
+L1.11.UMUR,a=gangway dan peralatan sandar baru,*,96
+L1.11.NILAI_SISA,a=gangway dan peralatan sandar baru,*,100000000
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,100000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,1200000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,600000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,800000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,400000000
+L1.11.CAPEX,a=gangway dan peralatan sandar baru,2027-01,1500000000
+L1.11.BULAN_SIAP,a=gangway dan peralatan sandar baru,*,2027-02
+L1.12.PREPAID_BAYAR,,2027-01,1200000000
+L1.12.TUJUAN_SEWA,l=kapal roro sewa,*,PABRIK
+L1.12.MULAI_SEWA,l=kapal roro sewa,*,2026-07
+L1.12.MASA_SEWA,l=kapal roro sewa,*,60
+L1.12.DISKONTO,l=kapal roro sewa,*,0.1
+L1.12.BAYAR_SEWA,l=kapal roro sewa,2027-01,380000000
+L1.12.BAYAR_SEWA,l=kapal roro sewa,2027-02,380000000
+L1.12.BAYAR_SEWA,l=kapal roro sewa,2027-03,380000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.ANGSURAN,f=kredit investasi,2027-01,1000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,1000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,1000000000
+L1.12.CAIR,f=kredit investasi,2027-02,14000000000
+L1.12.PLAFON,f=rekening koran,*,15000000000
+L1.12.KAS_MIN,,*,6000000000
+L1.13.PPH25,,2027-01,350000000
+L1.13.KOREKSI,,2027-01,40000000
+L1.13.PPH25,,2027-02,350000000
+L1.13.KOREKSI,,2027-02,40000000
+L1.13.PPH25,,2027-03,350000000
+L1.13.KOREKSI,,2027-03,40000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,520000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,530000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,545000000
+L1.13.BAYAR_PPH29,,2027-03,600000000
+L1.13.DIVIDEN,,2027-03,3000000000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas penumpang|c=penumpang berjadwal,2027-01,5800000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas penumpang|c=penumpang berjadwal,2027-02,4025000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas penumpang|c=penumpang berjadwal,2027-03,6300000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-01,600000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-02,532000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas penumpang|c=layanan publik bersubsidi,2027-03,600000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-01,696000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-02,525000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,2027-03,756000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-01,36000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-02,27000
+L3.OPS79.PERMINTAAN_KAPASITAS_KM,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,2027-03,36000
+L3.OPS79.KAP_TEMPAT_TERPASANG,t=kapasitas penumpang,2027-01,1500
+L3.OPS79.KAP_TEMPAT_TERPASANG,t=kapasitas penumpang,2027-02,1500
+L3.OPS79.KAP_TEMPAT_TERPASANG,t=kapasitas penumpang,2027-03,1750
+L3.OPS79.KAP_TEMPAT_TERPASANG,t=kapasitas barang dan kendaraan,*,200
+L3.OPS79.TEMPAT_TUTUP_PERAWATAN,t=kapasitas penumpang,2027-03,250
+L3.OPS79.HARI_TUTUP_PERAWATAN,t=kapasitas barang dan kendaraan,2027-02,1
+L3.OPS79.KM_PER_TEMPAT_HARI,t=kapasitas penumpang,*,200
+L3.OPS79.KM_PER_TEMPAT_HARI,t=kapasitas barang dan kendaraan,*,180
+L3.OPS79.UTIL_NORMAL,,*,0.6
+L3.OPS79.JARAK_RATA_PENUMPANG,,*,100
+L3.OPS79.YIELD_KELAS,t=kapasitas penumpang|c=penumpang berjadwal,*,1550
+L3.OPS79.YIELD_KELAS,t=kapasitas penumpang|c=layanan publik bersubsidi,*,500
+L3.OPS79.YIELD_KELAS,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,*,10000
+L3.OPS79.YIELD_KELAS,t=kapasitas barang dan kendaraan|c=layanan publik bersubsidi,*,3500
+L3.OPS79.POTONGAN_KELAS_PCT,t=kapasitas penumpang|c=penumpang berjadwal,*,0.04
+L3.OPS79.POTONGAN_KELAS_PCT,t=kapasitas barang dan kendaraan|c=barang kendaraan dan pos,*,0.02
+L3.OPS79.PORSI_TIKET_DIMUKA,c=penumpang berjadwal,*,0.55
+L3.OPS79.REFUND_PCT,c=penumpang berjadwal,*,0.03
+L3.OPS79.MASA_JUAL_KE_BERANGKAT,c=penumpang berjadwal,*,2
+L3.OPS79.PORSI_TIKET_DIMUKA,c=barang kendaraan dan pos,*,0.15
+L3.OPS79.REFUND_PCT,c=barang kendaraan dan pos,*,0.01
+L3.OPS79.MASA_JUAL_KE_BERANGKAT,c=barang kendaraan dan pos,*,1
+L3.OPS79.PORSI_TIKET_DIMUKA,c=layanan publik bersubsidi,*,0.2
+L3.OPS79.REFUND_PCT,c=layanan publik bersubsidi,*,0.02
+L3.OPS79.MASA_JUAL_KE_BERANGKAT,c=layanan publik bersubsidi,*,2
+L3.OPS79.PUNGUTAN_PENUMPANG_PCT,c=penumpang berjadwal,*,0.06
+L3.OPS79.PUNGUTAN_PENUMPANG_PCT,c=layanan publik bersubsidi,*,0.03
+L3.OPS79.INTENSITAS_NONTARIF,q=pendapatan tambahan penumpang|t=kapasitas penumpang,*,0.004
+L3.OPS79.INTENSITAS_NONTARIF,q=biaya administrasi dan penalti refund|t=kapasitas penumpang,*,0.0003
+L3.OPS79.INTENSITAS_NONTARIF,q=biaya administrasi dan penalti refund|t=kapasitas barang dan kendaraan,*,0.0002
+L3.OPS79.INTENSITAS_NONTARIF,q=tiket kedaluwarsa tidak terpakai|t=kapasitas penumpang,*,0.0001
+L3.OPS79.TARIF_NONTARIF,q=pendapatan tambahan penumpang|c=penumpang berjadwal,*,35000
+L3.OPS79.TARIF_NONTARIF,q=pendapatan tambahan penumpang|c=layanan publik bersubsidi,*,10000
+L3.OPS79.TARIF_NONTARIF,q=biaya administrasi dan penalti refund|c=penumpang berjadwal,*,25000
+L3.OPS79.TARIF_NONTARIF,q=biaya administrasi dan penalti refund|c=barang kendaraan dan pos,*,50000
+L3.OPS79.TARIF_NONTARIF,q=tiket kedaluwarsa tidak terpakai|c=penumpang berjadwal,*,145000
+L3.OPS79.TARIF_NONTARIF,q=tiket kedaluwarsa tidak terpakai|c=layanan publik bersubsidi,*,50000
+L3.OPS79.KOMISI_PCT,c=penumpang berjadwal,*,0.04
+L3.OPS79.BIAYA_BAYAR_PCT,c=penumpang berjadwal,*,0.012
+L3.OPS79.KOMISI_PCT,c=barang kendaraan dan pos,*,0.015
+L3.OPS79.BIAYA_BAYAR_PCT,c=barang kendaraan dan pos,*,0.005
+L3.OPS79.PAKAI_MAKANAN_TAMBAHAN,q=pendapatan tambahan penumpang|m=makanan dan minuman penumpang,*,0.5
+L3.OPS79.HARGA_MAKANAN,m=makanan dan minuman penumpang,2027-01,15000
+L3.OPS79.HARGA_MAKANAN,m=makanan dan minuman penumpang,2027-02,15000
+L3.OPS79.HARGA_MAKANAN,m=makanan dan minuman penumpang,2027-03,15500
+L3.OPS79.STOK_MAKANAN,m=makanan dan minuman penumpang,*,7
+L3.OPS79.PORSI_BERSAMA_E5,,*,0.3
+L3.OPS79.UNIT_LAYANAN_PUBLIK,,2027-01,60
+L3.OPS79.UNIT_LAYANAN_PUBLIK,,2027-02,56
+L3.OPS79.UNIT_LAYANAN_PUBLIK,,2027-03,60
+L3.OPS79.TARIF_KOMPENSASI,,*,14000000
+L3.OPS79.PORSI_KANAL_KOMPENSASI,c=layanan publik bersubsidi,*,1
+L3.OPS79.KOMPENSASI_DITERIMA,,2027-02,2400000000
+L3.OPS79.KEJADIAN_KOMPENSASI_PENUMPANG,,2027-01,3
+L3.OPS79.KEJADIAN_KOMPENSASI_PENUMPANG,,2027-02,9
+L3.OPS79.KEJADIAN_KOMPENSASI_PENUMPANG,,2027-03,2
+L3.OPS79.NILAI_KOMPENSASI_PENUMPANG,,*,4000000
+L3.OPS79.ESTIMASI_KONDISI_KEMBALI,,*,7500000000
+L3.OPS79.DEPOSIT_DIKLAIM_DIHARAPKAN,,*,2500000000
+L3.OPS79.JAM_OPERASI_BULAN,,2027-01,420
+L3.OPS79.JAM_OPERASI_BULAN,,2027-02,330
+L3.OPS79.JAM_OPERASI_BULAN,,2027-03,430
+L3.OPS79.JAM_SAMPAI_KEMBALI,,*,24000
+L3.OPS79.DISKONTO_KEMBALI,,*,0.07
+L3.OPS79.PEKERJAAN_KEMBALI_BAYAR,,2027-03,60000000
+L3.OPS79.PORSI_UM_PEMBELIAN,,2027-01,0.6
+L3.OPS79.PORSI_UM_PEMBELIAN,,2027-02,0
+L3.OPS79.PORSI_UM_PEMBELIAN,,2027-03,0
+L3.OPS79.PORSI_DEPOSIT_SEWA,,2027-01,0.1
+L3.OPS79.PORSI_DEPOSIT_SEWA,,2027-02,0.35
+L3.OPS79.PORSI_DEPOSIT_SEWA,,2027-03,0.35
+L3.OPS79.PORSI_DEPOSIT_PERAWATAN,,2027-01,0.3
+L3.OPS79.PORSI_DEPOSIT_PERAWATAN,,2027-02,0.65
+L3.OPS79.PORSI_DEPOSIT_PERAWATAN,,2027-03,0.65
+L3.OPS79.POIN_DIBERIKAN,,2027-01,1200000
+L3.OPS79.POIN_DIBERIKAN,,2027-02,800000
+L3.OPS79.POIN_DIBERIKAN,,2027-03,1300000
+L3.OPS79.POIN_DITUKAR,,2027-01,500000
+L3.OPS79.POIN_DITUKAR,,2027-02,450000
+L3.OPS79.POIN_DITUKAR,,2027-03,600000
+L3.OPS79.POIN_KEDALUWARSA,,2027-01,50000
+L3.OPS79.POIN_KEDALUWARSA,,2027-02,40000
+L3.OPS79.POIN_KEDALUWARSA,,2027-03,60000
+L3.OPS79.NILAI_WAJAR_POIN,,*,10
+L3.OPS79.PORSI_DITERIMA_DARI_PENGANGKUT,,*,0.02
+L3.OPS79.PORSI_DIANGKUT_UNTUK_PENGANGKUT,,*,0.035
+L2.E5.JAM_ORANG_UNIT,t=kapasitas penumpang,*,0.001
+L2.E5.JAM_ORANG_UNIT,t=kapasitas barang dan kendaraan,*,0.003
+L2.E5.JAM_ORANG_HARI,,*,8
+L2.E5.JAM_ALAT_UNIT,t=kapasitas penumpang,*,0.0002
+L2.E5.JAM_ALAT_UNIT,t=kapasitas barang dan kendaraan,*,0.001
+L2.E5.LUAS_UNIT,t=kapasitas penumpang,*,2
+L2.E5.LUAS_UNIT,t=kapasitas barang dan kendaraan,*,30
+L2.E5.ENERGI_UNIT,t=kapasitas penumpang|j=listrik terminal dan dermaga,*,0.005
+L2.E5.ENERGI_UNIT,t=kapasitas barang dan kendaraan|j=listrik terminal dan dermaga,*,0.02
+L2.E5.HARGA_ENERGI,j=listrik terminal dan dermaga,*,1450
+L2.E5.POOL_LISTRIK_DASAR,,*,80000000
+L2.E5.POOL_AIR_DASAR,,*,15000000
+L2.E5.POOL_PEML_ALAT_DASAR,,*,40000000
+L2.E5.POOL_PEML_BANG_DASAR,,*,60000000
+L2.E5.POOL_KEBERSIHAN_DASAR,,*,70000000
+L2.E5.POOL_MUTU_DASAR,,*,30000000
+L2.E5.POOL_ASURANSI_DASAR,,*,25000000
+L2.E5.POOL_LISTRIK_TARIF,,*,60000
+L2.E5.POOL_AIR_TARIF,,*,2
+L2.E5.POOL_PEML_ALAT_TARIF,,*,45000
+L2.E5.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E5.POOL_VAR_PCT,g=listrik terminal,*,0.4
+L2.E5.POOL_VAR_PCT,g=air dan utilitas,*,0.4
+L2.E5.POOL_VAR_PCT,g=pemeliharaan peralatan,*,0.3
+L2.E5.POOL_VAR_PCT,g=kebersihan dan keamanan,*,0.2
+L2.E5.HARI_BELUM_TAGIH,c=barang kendaraan dan pos,*,6
+L2.E5.DEPOSIT_TERIMA,c=barang kendaraan dan pos,2027-01,300000000
+L2.E5.DEPOSIT_KEMBALI,c=barang kendaraan dan pos,2027-03,100000000
+L2.E5.DEPOSIT_POTONG,c=barang kendaraan dan pos,2027-02,15000000
+L3.OPS79.JADWAL_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,2027-01,290
+L3.OPS79.JADWAL_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,2027-02,230
+L3.OPS79.JADWAL_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,2027-03,300
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,2027-01,200
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,2027-02,175
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,2027-03,210
+L3.OPS79.JARAK_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,*,100
+L3.OPS79.JADWAL_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,2027-01,40
+L3.OPS79.JADWAL_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,2027-02,38
+L3.OPS79.JADWAL_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,2027-03,40
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,2027-01,150
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,2027-02,140
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,2027-03,150
+L3.OPS79.JARAK_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,*,100
+L3.OPS79.JADWAL_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,2027-01,290
+L3.OPS79.JADWAL_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,2027-02,250
+L3.OPS79.JADWAL_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,2027-03,300
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,2027-01,40
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,2027-02,35
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,2027-03,42
+L3.OPS79.JARAK_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,*,60
+L3.OPS79.JADWAL_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,2027-01,20
+L3.OPS79.JADWAL_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,2027-02,18
+L3.OPS79.JADWAL_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,2027-03,20
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,2027-01,30
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,2027-02,25
+L3.OPS79.MUATAN_PER_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,2027-03,30
+L3.OPS79.JARAK_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,*,60
+L3.OPS79.WAKTU_SIAP_ARMADA,v=armada penumpang,2027-01,2
+L3.OPS79.WAKTU_SIAP_ARMADA,v=armada penumpang,2027-02,2
+L3.OPS79.WAKTU_SIAP_ARMADA,v=armada penumpang,2027-03,6
+L3.OPS79.WAKTU_SIAP_ARMADA,v=armada barang dan kendaraan,2027-01,2
+L3.OPS79.WAKTU_SIAP_ARMADA,v=armada barang dan kendaraan,2027-02,3
+L3.OPS79.WAKTU_SIAP_ARMADA,v=armada barang dan kendaraan,2027-03,2
+L3.OPS79.HARI_LIBUR_ARMADA,v=armada penumpang,*,5
+L3.OPS79.HARI_LIBUR_ARMADA,v=armada barang dan kendaraan,*,5
+L3.OPS79.PERJALANAN_PER_HARI_SIAP,v=armada penumpang,*,2
+L3.OPS79.PERJALANAN_PER_HARI_SIAP,v=armada barang dan kendaraan,*,3
+L3.OPS79.KAP_TEMPAT_ARMADA,v=armada penumpang,*,250
+L3.OPS79.KAP_TEMPAT_ARMADA,v=armada barang dan kendaraan,*,50
+L3.OPS79.POSISI_KOSONG_PCT,v=armada penumpang,*,0.06
+L3.OPS79.POSISI_KOSONG_PCT,v=armada barang dan kendaraan,*,0.08
+L3.OPS79.KELOMPOK_INPUT_ARMADA,m=bahan bakar,*,BBM
+L3.OPS79.KELOMPOK_INPUT_ARMADA,m=komponen perawatan,*,PERAWATAN
+L3.OPS79.KONSUMSI_BAHAN_BAKAR,v=armada penumpang,*,5
+L3.OPS79.KONSUMSI_BAHAN_BAKAR,v=armada barang dan kendaraan,*,8
+L3.OPS79.KONSUMSI_KOMPONEN,v=armada penumpang,*,0.01
+L3.OPS79.KONSUMSI_KOMPONEN,v=armada barang dan kendaraan,*,0.012
+L3.OPS79.HARGA_BAHAN_BAKAR_USD,,2027-01,0.78
+L3.OPS79.HARGA_BAHAN_BAKAR_USD,,2027-02,0.8
+L3.OPS79.HARGA_BAHAN_BAKAR_USD,,2027-03,0.82
+L3.OPS79.HARGA_KOMPONEN,,*,450000
+L3.OPS79.STOK_INPUT_ARMADA,m=bahan bakar,*,5
+L3.OPS79.STOK_INPUT_ARMADA,m=komponen perawatan,*,45
+L3.OPS79.JASA_PRASARANA_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,*,1500000
+L3.OPS79.JASA_PRASARANA_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,*,1000000
+L3.OPS79.JASA_PRASARANA_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,*,2500000
+L3.OPS79.JASA_PRASARANA_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,*,1800000
+L3.OPS79.TUNJANGAN_AWAK_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,*,400000
+L3.OPS79.PREMI_AWAK_PERJALANAN,v=armada penumpang|c=penumpang berjadwal,*,150000
+L3.OPS79.TUNJANGAN_AWAK_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,*,400000
+L3.OPS79.PREMI_AWAK_PERJALANAN,v=armada penumpang|c=layanan publik bersubsidi,*,150000
+L3.OPS79.TUNJANGAN_AWAK_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,*,500000
+L3.OPS79.PREMI_AWAK_PERJALANAN,v=armada barang dan kendaraan|c=barang kendaraan dan pos,*,200000
+L3.OPS79.TUNJANGAN_AWAK_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,*,500000
+L3.OPS79.PREMI_AWAK_PERJALANAN,v=armada barang dan kendaraan|c=layanan publik bersubsidi,*,200000
+L3.OPS79.AWAK_PER_UNIT,v=armada penumpang,*,18
+L3.OPS79.AWAK_PER_UNIT,v=armada barang dan kendaraan,*,22
+L3.OPS79.SERVIS_PER_KM,v=armada penumpang,*,5000
+L3.OPS79.SERVIS_PER_KM,v=armada barang dan kendaraan,*,7000
+L3.OPS79.SERVIS_BULANAN,v=armada penumpang,*,35000000
+L3.OPS79.SERVIS_BULANAN,v=armada barang dan kendaraan,*,50000000
+L3.OPS79.ASURANSI_ARMADA,v=armada penumpang,*,300000000
+L3.OPS79.ASURANSI_ARMADA,v=armada barang dan kendaraan,*,420000000
+L3.OPS79.IZIN_KELAIKAN,,*,55000000
+L3.OPS79.SISTEM_OPERASI,,*,70000000
+L3.OPS79.HANGAR_BENGKEL,,*,110000000
+L3.OPS79.PERAWATAN_BERAT_BAYAR,v=armada penumpang,2027-03,2400000000
+L3.OPS79.INTERVAL_PERAWATAN_BERAT,v=armada penumpang,*,30
+L3.OPS79.INTERVAL_PERAWATAN_BERAT,v=armada barang dan kendaraan,*,30
+L3.OPS79.SISA_UMUR_DOCKING,v=armada penumpang,*,15
+L3.OPS79.SISA_UMUR_DOCKING,v=armada barang dan kendaraan,*,20
+L3.OPS79.UNIT_BARU,v=armada penumpang,2027-02,1
+L3.OPS79.HARGA_UNIT_BARU,v=armada penumpang,*,21000000000
+L3.OPS79.UMUR_UNIT_BARU,v=armada penumpang,*,240
+L3.OPS79.PORSI_BERSAMA_E6,,*,0.7
+L3.OPS79.KAP_NORMAL_ARMADA,,*,0.9
+L2.E6.SELISIH_PAKAI,m=bahan bakar,*,0.02
+L2.E6.PORSI_ENERGI,m=bahan bakar,*,1
+L2.E6.HARI_KASBON,,*,5
+L2.E6.DARURAT,v=armada barang dan kendaraan,2027-02,120000000
+L2.E6.KLAIM_PULIH_PCT,v=armada barang dan kendaraan,*,0.7
+L2.E6.HARI_KLAIM,,*,45
+L2.E6.UNIT_SISA_UMUR,v=armada penumpang,*,150
+L2.E6.UNIT_SISA_UMUR,v=armada barang dan kendaraan,*,180
+L2.E6.POOL_UTILITAS_DASAR,,*,25000000
+L2.E6.POOL_RT_DASAR,,*,15000000
+L2.E6.POOL_BENGKEL_TARIF,,*,40000
+L2.E6.POOL_UTILITAS_TARIF,,*,15000
+L2.E6.POOL_VAR_PCT,g=sdm tidak langsung,*,0.2
+L2.E6.POOL_VAR_PCT,g=hangar galangan dan bengkel,*,0.4
+L2.E6.POOL_VAR_PCT,g=utilitas pool,*,0.5

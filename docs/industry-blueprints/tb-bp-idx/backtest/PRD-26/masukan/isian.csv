@@ -1,0 +1,382 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.004
+L1.1.INFLASI,,2027-03,0.004
+L1.1.NAIK_UPAH,,2027-01,0.06
+L2.E2.VOL_JUAL,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-01,810000
+L2.E2.VOL_JUAL,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-02,684000
+L2.E2.VOL_JUAL,p=kemasan karton lipat|c=pelanggan merek dan korporasi,2027-03,1008000
+L2.E2.VOL_JUAL,p=kemasan karton lipat|c=daring,2027-01,90000
+L2.E2.VOL_JUAL,p=kemasan karton lipat|c=daring,2027-02,76000
+L2.E2.VOL_JUAL,p=kemasan karton lipat|c=daring,2027-03,112000
+L2.E2.VOL_JUAL,p=label dan stiker|c=pelanggan merek dan korporasi,2027-01,1540000
+L2.E2.VOL_JUAL,p=label dan stiker|c=pelanggan merek dan korporasi,2027-02,1330000
+L2.E2.VOL_JUAL,p=label dan stiker|c=pelanggan merek dan korporasi,2027-03,1890000
+L2.E2.VOL_JUAL,p=label dan stiker|c=daring,2027-01,660000
+L2.E2.VOL_JUAL,p=label dan stiker|c=daring,2027-02,570000
+L2.E2.VOL_JUAL,p=label dan stiker|c=daring,2027-03,810000
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=penerbit dan agen,2027-01,27000
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=penerbit dan agen,2027-02,22800
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=penerbit dan agen,2027-03,33600
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=instansi dan lembaga,2027-01,13500
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=instansi dan lembaga,2027-02,11400
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=instansi dan lembaga,2027-03,16800
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=daring,2027-01,4500
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=daring,2027-02,3800
+L2.E2.VOL_JUAL,p=cetak komersial dan buku|c=daring,2027-03,5600
+L2.E2.KLAIM_PCT,p=kemasan karton lipat|c=pelanggan merek dan korporasi,*,0.005
+L2.E2.KLAIM_PCT,p=label dan stiker|c=pelanggan merek dan korporasi,*,0.003
+L3.PRD26.HARGA_PCS,p=kemasan karton lipat,*,1300
+L3.PRD26.HARGA_PCS,p=label dan stiker,*,185
+L3.PRD26.HARGA_PCS,p=cetak komersial dan buku,*,14000
+L3.PRD26.REVISI_KALI,p=kemasan karton lipat,*,3
+L3.PRD26.REVISI_KALI,p=label dan stiker,*,2
+L3.PRD26.REVISI_KALI,p=cetak komersial dan buku,*,4
+L3.PRD26.REVISI_DITAGIH,p=kemasan karton lipat,*,1
+L3.PRD26.REVISI_DITAGIH,p=label dan stiker,*,0.5
+L3.PRD26.REVISI_DITAGIH,p=cetak komersial dan buku,*,2
+L3.PRD26.TARIF_REVISI,p=kemasan karton lipat,*,300000
+L3.PRD26.TARIF_REVISI,p=label dan stiker,*,200000
+L3.PRD26.TARIF_REVISI,p=cetak komersial dan buku,*,400000
+L3.PRD26.DISKON_KANAL,c=pelanggan merek dan korporasi,*,0.03
+L3.PRD26.DISKON_KANAL,c=penerbit dan agen,*,0.15
+L3.PRD26.DISKON_KANAL,c=instansi dan lembaga,*,0.02
+L3.PRD26.DISKON_KANAL,c=daring,*,0.05
+L3.PRD26.RETUR_KANAL,p=kemasan karton lipat|c=pelanggan merek dan korporasi,*,0.005
+L3.PRD26.RETUR_KANAL,p=kemasan karton lipat|c=daring,*,0.01
+L3.PRD26.RETUR_KANAL,p=label dan stiker|c=pelanggan merek dan korporasi,*,0.004
+L3.PRD26.RETUR_KANAL,p=label dan stiker|c=daring,*,0.01
+L3.PRD26.RETUR_KANAL,p=cetak komersial dan buku|c=penerbit dan agen,*,0.03
+L3.PRD26.RETUR_KANAL,p=cetak komersial dan buku|c=instansi dan lembaga,*,0.005
+L3.PRD26.RETUR_KANAL,p=cetak komersial dan buku|c=daring,*,0.02
+L3.PRD26.AFAL_JUAL_PCT,p=kemasan karton lipat,*,0.9
+L3.PRD26.AFAL_JUAL_PCT,p=label dan stiker,*,0.8
+L3.PRD26.AFAL_JUAL_PCT,p=cetak komersial dan buku,*,0.9
+L3.PRD26.NRV_AFAL,p=kemasan karton lipat,*,40
+L3.PRD26.NRV_AFAL,p=label dan stiker,*,2
+L3.PRD26.NRV_AFAL,p=cetak komersial dan buku,*,400
+L3.PRD26.UP,p=kemasan karton lipat,*,6
+L3.PRD26.UP,p=label dan stiker,*,40
+L3.PRD26.UP,p=cetak komersial dan buku,*,0.5
+L3.PRD26.PCS_PER_JOB,p=kemasan karton lipat,*,10000
+L3.PRD26.PCS_PER_JOB,p=label dan stiker,*,40000
+L3.PRD26.PCS_PER_JOB,p=cetak komersial dan buku,*,2500
+L3.PRD26.PLATE_PER_JOB,p=kemasan karton lipat,*,5
+L3.PRD26.PLATE_PER_JOB,p=label dan stiker,*,4
+L3.PRD26.PLATE_PER_JOB,p=cetak komersial dan buku,*,8
+L3.PRD26.PLATE_ULANG,p=kemasan karton lipat,*,0.3
+L3.PRD26.PLATE_ULANG,p=label dan stiker,*,0.2
+L3.PRD26.PLATE_ULANG,p=cetak komersial dan buku,*,0.5
+L3.PRD26.TINTA_LEMBAR,p=kemasan karton lipat,*,0.0015
+L3.PRD26.TINTA_LEMBAR,p=label dan stiker,*,0.0012
+L3.PRD26.TINTA_LEMBAR,p=cetak komersial dan buku,*,0.0015
+L3.PRD26.FILM_PCS,p=kemasan karton lipat,*,0.05
+L3.PRD26.FILM_PCS,p=label dan stiker,*,0.005
+L3.PRD26.FILM_PCS,p=cetak komersial dan buku,*,0.08
+L3.PRD26.LEM_PCS,p=kemasan karton lipat,*,0.0004
+L3.PRD26.LEM_PCS,p=cetak komersial dan buku,*,0.012
+L3.PRD26.SUBKON_PCS,p=cetak komersial dan buku,*,0.25
+L3.PRD26.KARTON_PCS,p=kemasan karton lipat,*,0.0025
+L3.PRD26.KARTON_PCS,p=label dan stiker,*,0.00025
+L3.PRD26.KARTON_PCS,p=cetak komersial dan buku,*,0.025
+L3.PRD26.SELISIH_PAKAI_STD,m=kertas dan karton,*,0.01
+L3.PRD26.SELISIH_PAKAI_STD,m=plate,*,0.02
+L3.PRD26.SELISIH_PAKAI_STD,m=tinta,*,0.03
+L3.PRD26.SELISIH_PAKAI_STD,m=film dan varnish,*,0.02
+L3.PRD26.SELISIH_PAKAI_STD,m=lem dan bahan finishing,*,0.03
+L3.PRD26.SELISIH_PAKAI_STD,m=karton kemas,*,0.01
+L3.PRD26.REWORK_L3,p=kemasan karton lipat,*,0.02
+L3.PRD26.REWORK_L3,p=cetak komersial dan buku,*,0.03
+L2.E2.BASIS_PAKAI,m=kertas dan karton,*,MASUK
+L2.E2.BASIS_PAKAI,m=plate,*,BAGUS
+L2.E2.BASIS_PAKAI,m=tinta,*,PROSES
+L2.E2.BASIS_PAKAI,m=film dan varnish,*,PROSES
+L2.E2.BASIS_PAKAI,m=lem dan bahan finishing,*,BAGUS
+L2.E2.BASIS_PAKAI,m=jasa subkon,*,BAGUS
+L2.E2.BASIS_PAKAI,m=karton kemas,*,BAGUS
+L2.E2.STASIUN_PROSES,s=cetak,*,YA
+L3.PRD26.WASTE_MAKE_READY,p=kemasan karton lipat,*,0.04
+L3.PRD26.WASTE_MAKE_READY,p=label dan stiker,*,0.05
+L3.PRD26.WASTE_MAKE_READY,p=cetak komersial dan buku,*,0.03
+L3.PRD26.WASTE_JALAN,p=kemasan karton lipat,*,0.02
+L3.PRD26.WASTE_JALAN,p=label dan stiker,*,0.02
+L3.PRD26.WASTE_JALAN,p=cetak komersial dan buku,*,0.015
+L3.PRD26.CETAK_ULANG_PCT,p=kemasan karton lipat,*,0.01
+L3.PRD26.CETAK_ULANG_PCT,p=label dan stiker,*,0.005
+L3.PRD26.CETAK_ULANG_PCT,p=cetak komersial dan buku,*,0.01
+L3.PRD26.REJECT_LAIN,p=kemasan karton lipat|s=potong plano,*,0.005
+L3.PRD26.REJECT_LAIN,p=label dan stiker|s=potong plano,*,0.005
+L3.PRD26.REJECT_LAIN,p=cetak komersial dan buku|s=potong plano,*,0.005
+L3.PRD26.REJECT_LAIN,p=kemasan karton lipat|s=finishing,*,0.02
+L3.PRD26.REJECT_LAIN,p=label dan stiker|s=finishing,*,0.02
+L3.PRD26.REJECT_LAIN,p=cetak komersial dan buku|s=finishing,*,0.015
+L3.PRD26.GRUP_STASIUN,s=pra-cetak dan plate,*,LAIN
+L3.PRD26.BASIS_UPAH_L3,s=pra-cetak dan plate,*,BULANAN
+L3.PRD26.LINI_L3,s=pra-cetak dan plate,*,1
+L3.PRD26.SHIFT_L3,s=pra-cetak dan plate,*,2
+L3.PRD26.JAM_SHIFT_L3,s=pra-cetak dan plate,*,7.5
+L3.PRD26.KAP_JAM_L3,s=pra-cetak dan plate,*,25000
+L3.PRD26.HENTI_LAIN_PCT,s=pra-cetak dan plate,*,0.04
+L3.PRD26.ORANG_LINI,s=pra-cetak dan plate,*,2
+L3.PRD26.GRUP_STASIUN,s=potong plano,*,LAIN
+L3.PRD26.BASIS_UPAH_L3,s=potong plano,*,JAM
+L3.PRD26.LINI_L3,s=potong plano,*,1
+L3.PRD26.SHIFT_L3,s=potong plano,*,2
+L3.PRD26.JAM_SHIFT_L3,s=potong plano,*,7.5
+L3.PRD26.KAP_JAM_L3,s=potong plano,*,20000
+L3.PRD26.HENTI_LAIN_PCT,s=potong plano,*,0.05
+L3.PRD26.ORANG_LINI,s=potong plano,*,2
+L3.PRD26.SETUP_JAM,s=potong plano,*,0.5
+L3.PRD26.SETUP_KALI,s=potong plano,*,20
+L3.PRD26.GRUP_STASIUN,s=cetak,*,CETAK
+L3.PRD26.BASIS_UPAH_L3,s=cetak,*,BULANAN
+L3.PRD26.LINI_L3,s=cetak,*,1
+L3.PRD26.SHIFT_L3,s=cetak,*,2
+L3.PRD26.JAM_SHIFT_L3,s=cetak,*,7.5
+L3.PRD26.KAP_JAM_L3,s=cetak,*,20000
+L3.PRD26.HENTI_LAIN_PCT,s=cetak,*,0.05
+L3.PRD26.ORANG_LINI,s=cetak,*,3
+L3.PRD26.SETUP_JAM,s=cetak,*,2
+L3.PRD26.SETUP_KALI,s=cetak,*,6
+L3.PRD26.GRUP_STASIUN,s=finishing,*,LAIN
+L3.PRD26.BASIS_UPAH_L3,s=finishing,*,BORONG
+L3.PRD26.LINI_L3,s=finishing,*,2
+L3.PRD26.SHIFT_L3,s=finishing,*,2
+L3.PRD26.JAM_SHIFT_L3,s=finishing,*,7.5
+L3.PRD26.KAP_JAM_L3,s=finishing,*,12000
+L3.PRD26.HENTI_LAIN_PCT,s=finishing,*,0.05
+L3.PRD26.ORANG_LINI,s=finishing,*,4
+L3.PRD26.SETUP_JAM,s=finishing,*,1.5
+L3.PRD26.SETUP_KALI,s=finishing,*,30
+L3.PRD26.GRUP_STASIUN,s=uji dan kemas,*,QC
+L3.PRD26.BASIS_UPAH_L3,s=uji dan kemas,*,JAM
+L3.PRD26.LINI_L3,s=uji dan kemas,*,1
+L3.PRD26.SHIFT_L3,s=uji dan kemas,*,2
+L3.PRD26.JAM_SHIFT_L3,s=uji dan kemas,*,7.5
+L3.PRD26.KAP_JAM_L3,s=uji dan kemas,*,15000
+L3.PRD26.HENTI_LAIN_PCT,s=uji dan kemas,*,0.03
+L3.PRD26.ORANG_LINI,s=uji dan kemas,*,5
+L2.E2.SHIFT_CADANGAN,s=cetak,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=cetak,*,35000000
+L2.E2.HC_HARIAN,,*,16
+L3.PRD26.UTIL_NORMAL,,*,0.85
+L3.PRD26.LEMBAR_PER_JAM,p=kemasan karton lipat,*,6000
+L3.PRD26.LEMBAR_PER_JAM,p=label dan stiker,*,7000
+L3.PRD26.LEMBAR_PER_JAM,p=cetak komersial dan buku,*,8000
+L3.PRD26.JAM_MR_JOB,p=kemasan karton lipat,*,1.5
+L3.PRD26.JAM_MR_JOB,p=label dan stiker,*,1
+L3.PRD26.JAM_MR_JOB,p=cetak komersial dan buku,*,2.5
+L3.PRD26.JAM_MESIN_LAIN,p=kemasan karton lipat|s=pra-cetak dan plate,*,0.000106
+L3.PRD26.JAM_MESIN_LAIN,p=label dan stiker|s=pra-cetak dan plate,*,0.000021
+L3.PRD26.JAM_MESIN_LAIN,p=cetak komersial dan buku|s=pra-cetak dan plate,*,0.00068
+L3.PRD26.JAM_MESIN_LAIN,p=kemasan karton lipat|s=potong plano,*,0.00011
+L3.PRD26.JAM_MESIN_LAIN,p=label dan stiker|s=potong plano,*,0.0000167
+L3.PRD26.JAM_MESIN_LAIN,p=cetak komersial dan buku|s=potong plano,*,0.00133
+L3.PRD26.JAM_MESIN_LAIN,p=kemasan karton lipat|s=finishing,*,0.0002
+L3.PRD26.JAM_MESIN_LAIN,p=label dan stiker|s=finishing,*,0.000033
+L3.PRD26.JAM_MESIN_LAIN,p=cetak komersial dan buku|s=finishing,*,0.00167
+L3.PRD26.JAM_ORANG_STD,p=kemasan karton lipat|s=pra-cetak dan plate,*,0.0002
+L3.PRD26.JAM_ORANG_STD,p=label dan stiker|s=pra-cetak dan plate,*,0.00004
+L3.PRD26.JAM_ORANG_STD,p=cetak komersial dan buku|s=pra-cetak dan plate,*,0.0013
+L3.PRD26.JAM_ORANG_STD,p=kemasan karton lipat|s=potong plano,*,0.00022
+L3.PRD26.JAM_ORANG_STD,p=label dan stiker|s=potong plano,*,0.000034
+L3.PRD26.JAM_ORANG_STD,p=cetak komersial dan buku|s=potong plano,*,0.0027
+L3.PRD26.JAM_ORANG_STD,p=kemasan karton lipat|s=cetak,*,0.0005
+L3.PRD26.JAM_ORANG_STD,p=label dan stiker|s=cetak,*,0.00009
+L3.PRD26.JAM_ORANG_STD,p=cetak komersial dan buku|s=cetak,*,0.0035
+L3.PRD26.JAM_ORANG_STD,p=kemasan karton lipat|s=finishing,*,0.0008
+L3.PRD26.JAM_ORANG_STD,p=label dan stiker|s=finishing,*,0.00013
+L3.PRD26.JAM_ORANG_STD,p=cetak komersial dan buku|s=finishing,*,0.0067
+L3.PRD26.JAM_ORANG_STD,p=kemasan karton lipat|s=uji dan kemas,*,0.00033
+L3.PRD26.JAM_ORANG_STD,p=label dan stiker|s=uji dan kemas,*,0.00005
+L3.PRD26.JAM_ORANG_STD,p=cetak komersial dan buku|s=uji dan kemas,*,0.0033
+L3.PRD26.TARIF_BORONG_L3,s=finishing,*,4
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L3.PRD26.HARGA_BAHAN_L3,m=kertas dan karton,2027-01,2800
+L3.PRD26.HARGA_BAHAN_L3,m=kertas dan karton,2027-02,2950
+L3.PRD26.HARGA_BAHAN_L3,m=kertas dan karton,2027-03,2900
+L3.PRD26.HARI_STOK,m=kertas dan karton,*,20
+L3.PRD26.HARGA_BAHAN_L3,m=plate,*,140000
+L3.PRD26.HARI_STOK,m=plate,*,30
+L3.PRD26.HARGA_BAHAN_L3,m=tinta,*,115000
+L3.PRD26.HARI_STOK,m=tinta,*,30
+L3.PRD26.HARGA_BAHAN_L3,m=film dan varnish,*,1400
+L3.PRD26.HARI_STOK,m=film dan varnish,*,30
+L3.PRD26.HARGA_BAHAN_L3,m=lem dan bahan finishing,*,45000
+L3.PRD26.HARI_STOK,m=lem dan bahan finishing,*,30
+L3.PRD26.HARGA_BAHAN_L3,m=jasa subkon,*,4500
+L3.PRD26.HARGA_BAHAN_L3,m=karton kemas,*,7500
+L3.PRD26.HARI_STOK,m=karton kemas,*,20
+L3.PRD26.ENERGI_STD,p=kemasan karton lipat|s=pra-cetak dan plate|j=listrik,*,0.002
+L3.PRD26.ENERGI_STD,p=label dan stiker|s=pra-cetak dan plate|j=listrik,*,0.0004
+L3.PRD26.ENERGI_STD,p=cetak komersial dan buku|s=pra-cetak dan plate|j=listrik,*,0.014
+L3.PRD26.ENERGI_STD,p=kemasan karton lipat|s=potong plano|j=listrik,*,0.0017
+L3.PRD26.ENERGI_STD,p=label dan stiker|s=potong plano|j=listrik,*,0.00025
+L3.PRD26.ENERGI_STD,p=cetak komersial dan buku|s=potong plano|j=listrik,*,0.02
+L3.PRD26.ENERGI_STD,p=kemasan karton lipat|s=cetak|j=listrik,*,0.0107
+L3.PRD26.ENERGI_STD,p=label dan stiker|s=cetak|j=listrik,*,0.0017
+L3.PRD26.ENERGI_STD,p=cetak komersial dan buku|s=cetak|j=listrik,*,0.075
+L3.PRD26.ENERGI_STD,p=kemasan karton lipat|s=cetak|j=gas,*,0.001
+L3.PRD26.ENERGI_STD,p=label dan stiker|s=cetak|j=gas,*,0.0002
+L3.PRD26.ENERGI_STD,p=cetak komersial dan buku|s=cetak|j=gas,*,0.005
+L3.PRD26.ENERGI_STD,p=kemasan karton lipat|s=finishing|j=listrik,*,0.004
+L3.PRD26.ENERGI_STD,p=label dan stiker|s=finishing|j=listrik,*,0.0007
+L3.PRD26.ENERGI_STD,p=cetak komersial dan buku|s=finishing|j=listrik,*,0.03
+L3.PRD26.ENERGI_STD,p=kemasan karton lipat|s=uji dan kemas|j=listrik,*,0.0003
+L3.PRD26.ENERGI_STD,p=label dan stiker|s=uji dan kemas|j=listrik,*,0.00005
+L3.PRD26.ENERGI_STD,p=cetak komersial dan buku|s=uji dan kemas|j=listrik,*,0.003
+L3.PRD26.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD26.HARGA_ENERGI_L3,j=gas,*,6500
+L3.PRD26.HARI_FG,p=kemasan karton lipat,*,7
+L3.PRD26.HARI_FG,p=label dan stiker,*,10
+L3.PRD26.HARI_FG,p=cetak komersial dan buku,*,15
+L3.PRD26.HARI_BDP,p=kemasan karton lipat,*,2
+L3.PRD26.HARI_BDP,p=label dan stiker,*,2
+L3.PRD26.HARI_BDP,p=cetak komersial dan buku,*,4
+L2.E2.LUAS_PRODUK,p=kemasan karton lipat,*,450
+L2.E2.LUAS_PRODUK,p=label dan stiker,*,200
+L2.E2.LUAS_PRODUK,p=cetak komersial dan buku,*,350
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,30000000
+L2.E2.POOL_AIR_DASAR,,*,8000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,25000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,6000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,5000000
+L2.E2.POOL_MUTU_DASAR,,*,7000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,5000000
+L2.E2.POOL_LISTRIK_TARIF,,*,20000
+L2.E2.POOL_AIR_TARIF,,*,2500
+L2.E2.POOL_PEML_MESIN_TARIF,,*,18000
+L3.PRD26.POOL_VAR_L3,g=listrik pabrik,*,0.5
+L3.PRD26.POOL_VAR_L3,g=air dan utilitas,*,0.3
+L3.PRD26.POOL_VAR_L3,g=pemeliharaan mesin,*,0.4
+L1.9.HC_DASAR,k=LANGSUNG,*,24
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,5
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,5500000
+L1.9.TUNJANGAN,k=JUAL,*,1200000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,6
+L1.9.GAJI_POKOK,k=UMUM,*,8500000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,5000000
+L1.9.BAYAR_PESANGON,,2027-02,8000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,8000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,12000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2000000
+L1.8.KIRIM_UNIT,c=pelanggan merek dan korporasi,*,5
+L1.8.KIRIM_UNIT,c=penerbit dan agen,*,150
+L1.8.KIRIM_UNIT,c=instansi dan lembaga,*,150
+L1.8.KIRIM_UNIT,c=daring,*,10
+L1.8.KOMISI_PCT,c=penerbit dan agen,*,0.02
+L1.8.PROMOSI_DASAR,,*,12000000
+L1.8.LISTING,c=daring,*,5000000
+L1.14.DSO,c=pelanggan merek dan korporasi,*,45
+L1.14.CKPN_PCT,c=pelanggan merek dan korporasi,*,0.01
+L1.13.PORSI_KENA_PPN,c=pelanggan merek dan korporasi,*,1
+L1.14.DSO,c=penerbit dan agen,*,60
+L1.14.CKPN_PCT,c=penerbit dan agen,*,0.02
+L1.13.PORSI_KENA_PPN,c=penerbit dan agen,*,1
+L1.14.DSO,c=instansi dan lembaga,*,60
+L1.14.CKPN_PCT,c=instansi dan lembaga,*,0.01
+L1.13.PORSI_KENA_PPN,c=instansi dan lembaga,*,1
+L1.14.DSO,c=daring,*,7
+L1.14.CKPN_PCT,c=daring,*,0.005
+L1.13.PORSI_KENA_PPN,c=daring,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2500000
+L1.13.PPH25,,2027-01,10000000
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.KOREKSI,,2027-02,2500000
+L1.13.PPH25,,2027-02,10000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.KOREKSI,,2027-03,2500000
+L1.13.PPH25,,2027-03,10000000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.15.LAIN_LAIN,,2027-02,1200000
+L1.13.DIVIDEN,,2027-03,150000000
+L1.11.TUJUAN,a=mesin cetak offset dan CTP,*,PABRIK
+L1.11.UMUR,a=mesin cetak offset dan CTP,*,120
+L1.11.TGL,a=mesin cetak offset dan CTP,*,2021-01
+L1.11.HARGA_AWAL,a=mesin cetak offset dan CTP,*,3000000000
+L1.11.AKUM_AWAL,a=mesin cetak offset dan CTP,*,1800000000
+L1.11.TUJUAN,a=mesin potong dan finishing,*,PABRIK
+L1.11.UMUR,a=mesin potong dan finishing,*,96
+L1.11.TGL,a=mesin potong dan finishing,*,2023-01
+L1.11.HARGA_AWAL,a=mesin potong dan finishing,*,1200000000
+L1.11.AKUM_AWAL,a=mesin potong dan finishing,*,600000000
+L1.11.TUJUAN,a=mesin pons otomatis baru,*,PABRIK
+L1.11.UMUR,a=mesin pons otomatis baru,*,96
+L1.11.NILAI_SISA,a=mesin pons otomatis baru,*,30000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,72000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,360000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,144000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,48000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,24000000
+L1.11.CAPEX,a=mesin pons otomatis baru,2027-01,350000000
+L1.11.CAPEX,a=mesin pons otomatis baru,2027-02,150000000
+L1.11.BULAN_SIAP,a=mesin pons otomatis baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,220000000
+L1.12.TUJUAN_SEWA,l=gudang kertas,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang kertas,*,2027-02
+L1.12.MASA_SEWA,l=gudang kertas,*,24
+L1.12.DISKONTO,l=gudang kertas,*,0.12
+L1.12.BAYAR_SEWA,l=gudang kertas,2027-02,12000000
+L1.12.BAYAR_SEWA,l=gudang kertas,2027-03,12000000
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.14
+L1.12.CAIR,f=kredit investasi,2027-01,250000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,25000000
+L1.12.PLAFON,f=rekening koran,*,1000000000
+L1.12.KAS_MIN,,*,350000000

@@ -1,0 +1,11 @@
+# OPS-33 benih 1
+ASUMSI saldo pembuka (dikosongkan di fase A): 0: 
+Isian pembuka (ASUMSI/AKTUAL register cabang BULAN_PERTAMA) diisi dari akhir fase A di fase B: L1.11.AKUM_AWAL, L1.11.HARGA_AWAL
+FASE A (saldo awal nol, 2027-01..2027-06) CEK_NERACA: 2027-01=GALAT ; 2027-02=GALAT ; 2027-03=GALAT ; 2027-04=GALAT ; 2027-05=GALAT ; 2027-06=GALAT
+galat mode ketat (bagi nol = galat) di jalur CEK_NERACA: 1
+  galat | L3.OPS33.KIRIM_KE_DAPUR | pe11 | 2027-01 | indeks m untuk L2.E2.BELI_UNIT tidak terikat
+galat saat hitung CEK_NERACA (mode bagi-nol=nol): 1
+  galat | L3.OPS33.KIRIM_KE_DAPUR | pe11 | 2027-01 | indeks m untuk L2.E2.BELI_UNIT tidak terikat
+FASE B (saldo awal = akhir fase A: 125 sel saldo, 4 sel ASUMSI pembuka; 2028-01..2028-06) CEK_NERACA: 2028-01=GALAT ; 2028-02=GALAT ; 2028-03=GALAT ; 2028-04=GALAT ; 2028-05=GALAT ; 2028-06=GALAT
+  galat | L3.OPS33.KIRIM_KE_DAPUR | pe11 | 2028-01 | indeks m untuk L2.E2.BELI_UNIT tidak terikat
+waktu 0.9 dtk

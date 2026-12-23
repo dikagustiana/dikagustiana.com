@@ -1,0 +1,1012 @@
+{
+ "slug": "prd65",
+ "file_code": "PRD-65-alcoholic-beverages",
+ "title": "Minuman beralkohol (Alcoholic beverages)",
+ "summary": {
+  "ringkasan": "Pabrik minuman beralkohol: bir, anggur, spirit, dan minuman campuran. Bahan (molase, gula, biji-bijian, malt, buah) difermentasi dan disuling, dimatangkan di tangki atau barel, lalu dibotolkan, diberi pita cukai, dan dijual hanya ke pihak berizin. Tiga kekhasan: cukai per liter yang ditebus lewat pita (dibeli di muka, bisa ditunda) menempel ke barang jadi dan baru menjadi beban saat jual; pematangan membuat modal kerja berumur panjang dengan susut penguapan; dan kemasan beredar (botol, krat, keg) yang kembali dari pasar dengan jaminan.",
+  "batas": "Mulai dari izin dan rencana produksi; berhenti saat barang dikirim, pendapatan diakui, dan opname menutup selisih. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), penyusutan tangki dan lini (FA), penagihan dan kas (R2C), pajak penghasilan dan PPN (TAX).",
+  "varian": "Bir (seduh, fermentasi, kemasan kaleng dan keg) · anggur (fermentasi, barel) · spirit (fermentasi dan distilasi, pematangan lama) · campuran dan rasa. Pita cukai per golongan dan kemasan.",
+  "sumber": "Disusun dari pola proses produksi minuman beralkohol yang lazim, ketentuan umum barang kena cukai, dan standar akuntansi umum: PSAK 202 (persediaan), PSAK 216 (kemasan beredar sebagai aset tetap), PSAK 237 (provisi), PSAK 115 (pendapatan, retur dan diskon). Tidak memakai data entitas nyata. Pembanding bentuk: PRD-04, PRD-02.",
+  "cara_baca": "Engine: E3 (konversi yield) pemilik pendapatan; yield alkohol per kg bahan, produk samping, susut penguapan, dan pembotolan menggerakkan biaya per botol. E2 tidak dipakai. Cukai dibaca lewat blok pungutan per unit di E3 (tarif per liter menurut golongan, pita ditebus, saldo pita, utang cukai), bukan lewat pembelian bahan. Satu alur cukai: tebus pita, lalu persediaan pita, lalu cukai melekat ke barang jadi saat pita ditempel, lalu beban pokok saat jual; utang cukai timbul saat tebus bila ada penundaan. Pita tidak masuk simpul kemasan. Varian mode pelunasan keluar pabrik: cukai dihitung dan dilunasi saat barang keluar, tanpa persediaan pita. Mode per golongan perlu dikonfirmasi ke aturan cukai yang berlaku (belum diverifikasi di spec ini). Batas HPP (akar laba kotor): cairan, kemasan sekali pakai, penyusutan kemasan beredar, konversi, dan cukai melekat; di luar HPP: pemasaran, distribusi, bunga, kurs. Lapis 1 yang mungkin perlu ditambah: persediaan pita cukai, utang cukai, beban cukai dalam beban pokok, kemasan beredar (neto) dan penyusutannya, liabilitas jaminan kemasan. Kandidat lapis 2: keluarga barang kena cukai bersama PRD-66."
+ },
+ "connections": [
+  "P2P bahan baku, kemasan, dan pembelian pita cukai -> PR-E2, PR-E6",
+  "PAY jam kerja operator dan cellar -> PR-E3, PR-E5",
+  "FA penyusutan tangki, ketel, lini pembotolan -> UE (konversi per botol)",
+  "PR-E7 penjualan ke distributor -> R2C",
+  "TAX cukai dan PPN -> PR-E6 (cukai), pelaporan pajak di TAX"
+ ],
+ "pages": [
+  {
+   "pid": "PR-E1",
+   "name": "Izin, golongan produk, dan rencana produksi",
+   "varian": "bir · minuman fermentasi (anggur) · minuman suling (spirit) · minuman campuran",
+   "tujuan": "Memastikan izin pabrik, golongan kadar alkohol, dan izin edar berlaku, lalu menyusun rencana produksi per produk",
+   "pemicu": "Siklus rencana bulanan atau perubahan produk",
+   "frek": "Bulanan; izin tahunan",
+   "ue_ringkas": "Golongan kadar dan volume rencana menentukan tarif cukai per liter dan kebutuhan bahan.",
+   "start": "Rencana penjualan dan izin berlaku",
+   "end": "Rencana produksi dan kebutuhan pita cukai ditetapkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf regulatori",
+     "text": "Memastikan izin pabrik barang kena cukai, izin edar produk, dan golongan minuman (menurut kadar alkohol) tiap produk masih berlaku.",
+     "doc": "Izin pabrik, izin edar",
+     "data": "golongan, masa berlaku",
+     "ue": "produk tanpa izin tidak boleh diproduksi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Perencana produksi",
+     "text": "Menyusun rencana produksi per produk dan ukuran kemasan dari pesanan distributor dan proyeksi.",
+     "doc": "Rencana produksi",
+     "data": "liter per produk",
+     "ue": "kebutuhan liter = pesanan + stok target − stok",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Perencana produksi",
+     "text": "Meledakkan resep menjadi kebutuhan bahan baku dan kemasan memakai yield standar.",
+     "doc": "Hasil MRP",
+     "data": "kebutuhan bahan",
+     "ue": "bahan = liter rencana ÷ yield × qty resep",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf cukai",
+     "text": "Menghitung kebutuhan pita cukai per golongan dan ukuran kemasan serta estimasi cukai terutang.",
+     "doc": "Rencana pita dan cukai",
+     "data": "lembar pita, estimasi cukai",
+     "ue": "cukai = liter × tarif golongan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer pabrik",
+     "text": "Merilis jadwal produksi dan menetapkan anggaran biaya per liter.",
+     "doc": "Jadwal produksi, anggaran biaya",
+     "data": "biaya standar per liter",
+     "ue": "biaya per liter = bahan + konversi + cukai",
+     "sistem": "ERP produksi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E2",
+   "name": "Penerimaan bahan baku dan kemasan",
+   "varian": "molase, gula, biji-bijian, malt, anggur, alkohol netral · botol, kaleng, tutup, label",
+   "tujuan": "Menerima dan menyimpan bahan serta kemasan dengan pengujian mutu; mengelola bahan impor dan kurs",
+   "pemicu": "Jadwal kedatangan bahan",
+   "frek": "Per pengiriman",
+   "ue_ringkas": "Harga dan kadar gula atau pati bahan menentukan yield dan biaya per liter.",
+   "start": "Pesanan bahan dari P2P tiba",
+   "end": "Bahan lolos uji dan tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pengadaan",
+     "text": "Menerbitkan pesanan bahan dan kemasan sesuai rencana, termasuk bahan impor berbea.",
+     "doc": "Pesanan pembelian",
+     "data": "qty, harga, mata uang",
+     "ue": "komitmen = qty × harga × kurs",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Menimbang atau mengukur penerimaan, mencocokkan dokumen, dan mengambil sampel untuk laboratorium.",
+     "doc": "Laporan penerimaan",
+     "data": "kg atau liter diterima",
+     "ue": "harga pokok = harga beli + bea + angkut",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Analis laboratorium",
+     "text": "Menguji kadar gula, pati, atau alkohol dan menolak bahan di bawah spesifikasi.",
+     "doc": "Sertifikat analisis",
+     "data": "kadar, status",
+     "ue": "yield potensial = kadar × faktor konversi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat persediaan bahan baku dan kemasan per lot.",
+     "data": "nilai lot",
+     "ue": "nilai = qty × harga pokok",
+     "sistem": "ERP gudang",
+     "fsli": "Persediaan bahan baku",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat persediaan kemasan sekali pakai (tutup, label, kaleng) terpisah dari bahan; botol, krat, dan keg yang beredar dicatat sebagai kemasan beredar di PR-E7.",
+     "data": "nilai kemasan",
+     "ue": "nilai = qty × harga",
+     "sistem": "ERP gudang",
+     "fsli": "Persediaan kemasan dan botol",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "Staf perbendaharaan",
+     "text": "Mencatat selisih kurs pembayaran bahan impor.",
+     "doc": "Dokumen pembayaran",
+     "data": "nominal valuta",
+     "ue": "selisih kurs = (kurs bayar − kurs catat) × nominal",
+     "fsli": "Beban (pendapatan) selisih kurs",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E3",
+   "name": "Fermentasi, distilasi, dan pencampuran",
+   "varian": "bir (seduh dan fermentasi) · anggur (fermentasi) · spirit (fermentasi dan distilasi) · campuran dan rasa",
+   "tujuan": "Mengubah bahan menjadi cairan beralkohol menurut resep dan mencatat yield tiap tahap",
+   "pemicu": "Perintah batch dirilis",
+   "frek": "Per batch",
+   "ue_ringkas": "Yield alkohol per kg bahan dan susut proses adalah penggerak biaya utama (konversi yield).",
+   "start": "Bahan dikeluarkan ke batch",
+   "end": "Cairan jadi masuk tangki",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kepala produksi",
+     "text": "Menetapkan batch: bahan, ragi, volume tangki, dan parameter proses.",
+     "doc": "Perintah batch",
+     "data": "kg bahan, liter target",
+     "ue": "liter target = kg bahan × yield standar",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator",
+     "text": "Mencatat penimbangan bahan, suhu, gravitasi, dan waktu fermentasi atau distilasi per tahap.",
+     "doc": "Catatan batch",
+     "data": "gravitasi, suhu, jam",
+     "ue": "kadar alkohol dari gravitasi awal dan akhir",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Analis laboratorium",
+     "text": "Mengukur kadar alkohol dan volume cairan akhir tiap tahap serta menghitung yield aktual.",
+     "doc": "Hasil uji batch",
+     "data": "liter, kadar",
+     "ue": "yield = liter alkohol murni ÷ kg bahan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Menghitung biaya batch dan membagi ke produk utama dan produk samping (ampas, ragi, CO2); selisih yield di bawah normal menjadi kerugian abnormal.",
+     "doc": "Kertas kerja biaya batch",
+     "data": "biaya batch, produk samping",
+     "ue": "biaya produk utama = biaya batch − nilai produk samping",
+     "fsli": "Beban kerugian produksi abnormal",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan nilai ke barang dalam proses (cairan di tangki).",
+     "data": "nilai cairan",
+     "ue": "BDP += bahan + upah + overhead",
+     "sistem": "ERP produksi",
+     "fsli": "Persediaan barang dalam proses",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E4",
+   "name": "Pematangan (aging), penyimpanan, dan susut penguapan",
+   "varian": "cairan dalam tangki · anggur dalam barel · spirit dalam barel bertahun-tahun",
+   "tujuan": "Menyimpan cairan sampai matang dan mencatat susut penguapan serta perpindahan antar tangki",
+   "pemicu": "Cairan siap matang",
+   "frek": "Bulanan (opname), tahunan (umur)",
+   "ue_ringkas": "Umur dan susut penguapan membuat nilai persediaan naik sementara volumenya turun; modal kerja besar.",
+   "start": "Cairan masuk tangki atau barel",
+   "end": "Cairan matang siap dicampur dan dibotolkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kepala cellar",
+     "text": "Menetapkan jadwal pematangan dan perpindahan per tangki atau barel menurut umur target.",
+     "doc": "Jadwal pematangan",
+     "data": "umur target (bulan)",
+     "ue": "hari persediaan = umur pematangan + hari proses",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator cellar",
+     "text": "Mencatat volume per tangki atau barel tiap bulan dan penguapan.",
+     "doc": "Buku tangki (cellar book)",
+     "data": "liter awal, liter akhir",
+     "ue": "susut penguapan % = (awal − akhir) ÷ awal",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Menentukan apakah biaya penyimpanan dan bunga masuk biaya persediaan (aset kualifikasi) atau beban.",
+     "doc": "Memo kapitalisasi",
+     "data": "biaya simpan, bunga",
+     "ue": "kapitalisasi bunga bila periode persiapan substansial",
+     "fsli": "Persediaan barang dalam proses (dalam pematangan)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menilai nilai bersih terealisasi cairan yang gagal mutu atau terlalu tua dan menurunkan nilainya.",
+     "doc": "Memo penurunan nilai",
+     "data": "nilai buku, NRV",
+     "ue": "penurunan = nilai buku − NRV",
+     "fsli": "Cadangan penurunan nilai persediaan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan cairan matang dari barang dalam proses ke bahan setengah jadi siap botol.",
+     "data": "nilai cairan matang",
+     "ue": "nilai = akumulasi biaya batch + biaya simpan",
+     "sistem": "ERP",
+     "fsli": "Persediaan cairan siap botol",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E5",
+   "name": "Pencampuran akhir, pembotolan, dan pengemasan",
+   "varian": "botol kaca · kaleng · keg",
+   "tujuan": "Mengatur kadar akhir, mengisi botol, memberi label, dan mengemas ke karton atau palet",
+   "pemicu": "Perintah pembotolan",
+   "frek": "Per batch pembotolan",
+   "ue_ringkas": "Output botol per jam dan reject kemasan menentukan biaya konversi dan susut kemasan.",
+   "start": "Cairan siap botol dan kemasan tersedia",
+   "end": "Barang jadi dikemas",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana produksi",
+     "text": "Menjadwalkan pembotolan per produk dan ukuran sesuai pesanan.",
+     "doc": "Jadwal pembotolan",
+     "data": "botol rencana",
+     "ue": "botol = liter ÷ isi per botol",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator lini",
+     "text": "Mengisi, menutup, dan memberi label; mencatat botol baik, reject, dan sisa cairan.",
+     "doc": "Lembar lini",
+     "data": "botol baik, reject, liter terpakai",
+     "ue": "yield botol = liter terpakai ÷ (botol baik × isi)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Analis laboratorium",
+     "text": "Memeriksa kadar akhir, kejernihan, dan segel sebelum rilis.",
+     "doc": "Sertifikat rilis",
+     "data": "status lolos",
+     "ue": "batch tidak lolos ditahan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf cukai",
+     "text": "Menempelkan pita cukai dan mencatat nomor serinya per botol atau kemasan; pada saat ini cukai melekat ke barang jadi: nilai pita keluar dari persediaan pita dan masuk biaya barang jadi.",
+     "doc": "Catatan pemakaian pita",
+     "data": "pita terpakai, rusak",
+     "ue": "pita terpakai ≤ botol baik; cukai melekat = pita terpakai × nilai pita",
+     "_t": "S",
+     "fsli": "Persediaan pita cukai"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menyelesaikan biaya per botol (cairan, kemasan sekali pakai, penyusutan kemasan beredar, konversi, cukai melekat) dan memindahkan ke barang jadi.",
+     "data": "biaya per botol",
+     "ue": "biaya per botol = cairan + kemasan + konversi + cukai melekat",
+     "sistem": "ERP produksi",
+     "fsli": "Persediaan barang jadi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E6",
+   "name": "Cukai: tebus pita, persediaan pita, dan pelunasan",
+   "varian": "tebus pita (alur utama) · penundaan pelunasan · pelunasan saat keluar pabrik (varian) · laporan produksi",
+   "tujuan": "Menebus pita cukai, mengelola persediaan pita, melekatkan cukai ke barang jadi, melunasi utang cukai, dan melapor ke otoritas",
+   "pemicu": "Rencana pembotolan (tebus pita) atau pengeluaran dari pabrik (varian)",
+   "frek": "Per pengeluaran; laporan bulanan",
+   "ue_ringkas": "Cukai adalah komponen biaya terbesar per liter; ia ditebus lewat pita, tinggal di persediaan, dan baru menjadi beban saat barang terjual.",
+   "start": "Pita cukai dipesan atau barang akan dikeluarkan",
+   "end": "Cukai tertebus, melekat di barang jadi, dilunasi, dan dilaporkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf cukai",
+     "text": "Menebus pita cukai sesuai golongan, ukuran kemasan, dan estimasi volume; nilai pita = tarif cukai × volume. Dibayar tunai atau, bila ada penundaan, utang cukai timbul saat tebus.",
+     "doc": "Pesanan pita, bukti bayar",
+     "data": "lembar pita",
+     "ue": "nilai pita = lembar × nilai per lembar; utang cukai = nilai pita × bagian ditunda",
+     "_t": "S",
+     "fsli": "Utang cukai"
+    },
+    {
+     "n": 2,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat pita yang ditebus dan belum terpakai sebagai persediaan pita.",
+     "data": "lembar tersisa",
+     "ue": "nilai = lembar tersisa × harga",
+     "sistem": "ERP",
+     "fsli": "Persediaan pita cukai",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan nilai pita yang ditempel dari persediaan pita ke persediaan barang jadi (cukai melekat), dengan dasar pita terpakai pada pembotolan.",
+     "data": "pita terpakai, nilai per pita",
+     "ue": "cukai melekat = pita terpakai × nilai pita",
+     "fsli": "Persediaan barang jadi",
+     "_t": "S",
+     "sistem": "ERP"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf perbendaharaan",
+     "text": "Melunasi utang cukai pada jatuh tempo penundaan dan mencatat pembayarannya.",
+     "doc": "Bukti bayar cukai",
+     "data": "jatuh tempo, nilai dilunasi",
+     "ue": "utang cukai akhir = awal + tebus tunda − dilunasi",
+     "fsli": "Utang cukai",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf cukai",
+     "text": "Menyusun laporan pemakaian pita dan produksi serta rekonsiliasi dengan otoritas.",
+     "doc": "Laporan pemakaian pita",
+     "data": "pita awal + beli − pakai = akhir",
+     "ue": "pita akhir = awal + beli − pakai − rusak",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan cukai yang melekat pada botol terjual dari persediaan barang jadi ke beban pokok.",
+     "data": "cukai terjual",
+     "ue": "beban cukai = botol terjual × cukai melekat per botol",
+     "sistem": "ERP",
+     "fsli": "Beban cukai dalam beban pokok",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pemrosesan",
+     "actor": "Staf cukai",
+     "text": "Varian pelunasan saat keluar pabrik: cukai dihitung atas barang yang dikeluarkan dan dilunasi saat itu; tanpa persediaan pita, utang cukai timbul saat keluar dan nilainya langsung menjadi beban pokok.",
+     "doc": "Dokumen pengeluaran barang kena cukai",
+     "data": "liter keluar, tarif golongan",
+     "ue": "cukai = liter × tarif golongan",
+     "fsli": "Utang cukai",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E7",
+   "name": "Penjualan ke distributor dan pengakuan pendapatan",
+   "varian": "distributor berizin · pelanggan hotel dan restoran · ekspor",
+   "tujuan": "Menjual hanya ke pihak berizin, mengelola diskon dan retur (barang rusak atau kedaluwarsa), dan mengakui pendapatan",
+   "pemicu": "Pesanan distributor",
+   "frek": "Per pesanan",
+   "ue_ringkas": "Harga neto setelah diskon dan retur menentukan margin; cukai ikut dalam harga jual.",
+   "start": "Pesanan diterima dari pihak berizin",
+   "end": "Barang dikirim dan pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf penjualan",
+     "text": "Memeriksa izin pembeli dan batas kuota sebelum menerima pesanan.",
+     "doc": "Daftar pembeli berizin",
+     "data": "izin, kuota",
+     "ue": "pesanan tanpa izin ditolak",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf logistik",
+     "text": "Mengirim barang dengan dokumen pengangkutan barang kena cukai dan surat jalan.",
+     "doc": "Dokumen pengangkutan",
+     "data": "botol keluar",
+     "ue": "pendapatan diakui saat kendali beralih",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan penjualan",
+     "text": "Menghitung diskon volume, promosi, dan cadangan retur (barang rusak atau mendekati kedaluwarsa).",
+     "doc": "Kertas kerja diskon dan retur",
+     "data": "diskon, estimasi retur",
+     "ue": "pendapatan neto = faktur − diskon − estimasi retur",
+     "fsli": "Liabilitas diskon dan retur",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mengakui pendapatan penjualan dan memindahkan biaya barang jadi ke beban pokok.",
+     "data": "pendapatan, biaya per botol",
+     "ue": "beban pokok = botol × biaya per botol",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan penjualan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf piutang",
+     "text": "Mencatat piutang distributor dan memantau umur serta batas kredit.",
+     "doc": "Daftar piutang",
+     "data": "piutang per distributor",
+     "ue": "umur piutang = tanggal bayar − tanggal faktur",
+     "fsli": "Piutang usaha",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Staf logistik",
+     "text": "Mengirim botol, krat, dan keg dalam kemasan beredar dan menerima uang jaminan kemasan dari distributor; jaminan dikembalikan saat kemasan kembali.",
+     "doc": "Bukti jaminan kemasan",
+     "data": "kemasan keluar, kembali, jaminan",
+     "ue": "liabilitas jaminan = kemasan di pasar × jaminan per unit",
+     "fsli": "Liabilitas jaminan kemasan",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Mencatat kemasan beredar sebagai aset tetap, menyusutkannya per putaran atau per umur manfaat, dan menghapus yang hilang, pecah, atau tidak kembali.",
+     "doc": "Register kemasan beredar",
+     "data": "kemasan, putaran, tingkat kembali",
+     "ue": "penyusutan per botol = biaya kemasan ÷ jumlah putaran",
+     "fsli": "Kemasan beredar (neto)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E8",
+   "name": "Opname, selisih, dan pemusnahan",
+   "varian": "opname tangki dan barel · opname gudang · pemusnahan barang rusak",
+   "tujuan": "Menghitung fisik cairan, barang jadi, dan pita, menelusuri selisih, dan memusnahkan barang afkir dengan berita acara",
+   "pemicu": "Akhir bulan atau permintaan pengawas",
+   "frek": "Bulanan; tahunan penuh",
+   "ue_ringkas": "Selisih volume (di atas susut normal) dan pemusnahan menjadi beban; cukai atas barang musnah diperhitungkan.",
+   "start": "Jadwal opname",
+   "end": "Selisih diselesaikan dan berita acara ditandatangani",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf cukai dan gudang",
+     "text": "Membekukan mutasi dan menghitung fisik cairan di tangki, barang jadi, dan pita.",
+     "doc": "Lembar opname",
+     "data": "liter, botol, lembar pita",
+     "ue": "selisih = fisik − buku",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Memisahkan susut normal (penguapan, proses) dari selisih tak wajar dan membebankannya.",
+     "doc": "Kertas kerja selisih",
+     "data": "selisih tak wajar",
+     "ue": "kerugian = selisih tak wajar × biaya per liter",
+     "fsli": "Beban kerugian produksi abnormal",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf mutu",
+     "text": "Memusnahkan produk afkir atau kedaluwarsa di hadapan pengawas dan membuat berita acara.",
+     "doc": "Berita acara pemusnahan",
+     "data": "liter atau botol musnah",
+     "ue": "cukai atas barang musnah dapat dimintakan pengembalian",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menyesuaikan nilai persediaan dan cukai melekat atas barang musnah (cukai yang dikembalikan mengurangi kerugian).",
+     "doc": "Jurnal penyesuaian",
+     "data": "nilai musnah",
+     "ue": "kerugian = nilai buku barang musnah",
+     "_t": "S",
+     "fsli": "Beban kerugian produksi abnormal"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menyajikan saldo persediaan akhir per kategori: bahan, cairan, barang jadi, pita.",
+     "data": "saldo akhir",
+     "ue": "saldo = buku ± penyesuaian",
+     "sistem": "ERP",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = harga neto − (cairan + kemasan sekali pakai + penyusutan kemasan beredar + konversi + cukai melekat). Di luar HPP: pemasaran, distribusi, bunga, kurs, selisih opname abnormal.",
+  "nodes": [
+   {
+    "id": "gm",
+    "parent": null,
+    "label": "Laba kotor",
+    "formula": "harga neto − biaya per botol (termasuk cukai melekat)",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E7.4; PR-E6.6",
+    "_t": "N",
+    "i": "gm",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "asp",
+    "parent": "gm",
+    "label": "Harga neto per botol",
+    "formula": "harga distributor − diskon − estimasi retur",
+    "unit": "Rp/botol",
+    "lever": "harga",
+    "steps": "PR-E7.3",
+    "fsli": "Pendapatan penjualan",
+    "_t": "N",
+    "i": "asp"
+   },
+   {
+    "id": "ret",
+    "parent": "asp",
+    "label": "Retur dan diskon",
+    "formula": "% retur + % diskon",
+    "unit": "%",
+    "lever": "harga",
+    "steps": "PR-E7.3",
+    "fsli": "Liabilitas diskon dan retur",
+    "_t": "N",
+    "i": "ret"
+   },
+   {
+    "id": "exc",
+    "parent": "cu",
+    "label": "Cukai melekat per botol",
+    "formula": "isi (liter) × tarif golongan, dari pita terpakai",
+    "unit": "Rp/botol",
+    "lever": "biaya",
+    "steps": "PR-E5.4; PR-E6.3; PR-E6.6",
+    "fsli": "Beban cukai dalam beban pokok",
+    "_t": "N",
+    "i": "exc"
+   },
+   {
+    "id": "cu",
+    "parent": "gm",
+    "label": "Biaya per botol",
+    "formula": "cairan + kemasan + konversi + cukai melekat",
+    "unit": "Rp/botol",
+    "lever": "biaya",
+    "steps": "PR-E5.5",
+    "_t": "N",
+    "i": "cu"
+   },
+   {
+    "id": "liq",
+    "parent": "cu",
+    "label": "Cairan per botol",
+    "formula": "isi × biaya per liter",
+    "unit": "Rp/botol",
+    "lever": "biaya",
+    "steps": "PR-E3.4; PR-E4.5",
+    "_t": "N",
+    "i": "liq"
+   },
+   {
+    "id": "y",
+    "parent": "liq",
+    "label": "Yield alkohol",
+    "formula": "liter alkohol murni ÷ kg bahan",
+    "unit": "L/kg",
+    "lever": "volume",
+    "steps": "PR-E3.3",
+    "_t": "N",
+    "i": "y"
+   },
+   {
+    "id": "rm",
+    "parent": "liq",
+    "label": "Harga bahan baku",
+    "formula": "harga per kg × kurs",
+    "unit": "Rp/kg",
+    "lever": "biaya",
+    "steps": "PR-E2.2; PR-E2.6",
+    "fsli": "Beban (pendapatan) selisih kurs",
+    "_t": "N",
+    "i": "rm"
+   },
+   {
+    "id": "ev",
+    "parent": "liq",
+    "label": "Susut penguapan",
+    "formula": "(liter awal − liter akhir) ÷ liter awal",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E4.2",
+    "_t": "N",
+    "i": "ev"
+   },
+   {
+    "id": "pk",
+    "parent": "cu",
+    "label": "Kemasan sekali pakai per botol",
+    "formula": "tutup + label + kaleng",
+    "unit": "Rp/botol",
+    "lever": "biaya",
+    "steps": "PR-E5.2; PR-E2.5",
+    "fsli": "Persediaan kemasan dan botol",
+    "_t": "N",
+    "i": "pk"
+   },
+   {
+    "id": "con",
+    "parent": "cu",
+    "label": "Konversi per botol",
+    "formula": "(upah + energi + penyusutan) ÷ botol",
+    "unit": "Rp/botol",
+    "lever": "kapasitas",
+    "steps": "PR-E5.2",
+    "_t": "N",
+    "i": "con"
+   },
+   {
+    "id": "bq",
+    "parent": "con",
+    "label": "Yield pembotolan",
+    "formula": "liter terpakai ÷ (botol baik × isi)",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E5.2",
+    "_t": "N",
+    "i": "bq"
+   },
+   {
+    "id": "aging",
+    "parent": "liq",
+    "label": "Hari pematangan",
+    "formula": "umur target",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "PR-E4.1; PR-E4.3",
+    "fsli": "Persediaan barang dalam proses (dalam pematangan)",
+    "_t": "N",
+    "i": "aging"
+   },
+   {
+    "id": "wc",
+    "parent": "gm",
+    "label": "Memo: modal kerja termasuk pita cukai",
+    "formula": "hari persediaan + saldo pita cukai",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "PR-E6.2; PR-E7.5",
+    "fsli": "Persediaan pita cukai",
+    "_t": "N",
+    "i": "wc"
+   },
+   {
+    "id": "loss",
+    "parent": "gm",
+    "label": "Memo: selisih opname tak wajar (beban periode)",
+    "formula": "fisik − buku − susut normal",
+    "unit": "liter",
+    "lever": "biaya",
+    "steps": "PR-E8.1; PR-E8.2",
+    "fsli": "Beban kerugian produksi abnormal",
+    "_t": "N",
+    "i": "loss"
+   },
+   {
+    "id": "rp",
+    "parent": "cu",
+    "label": "Penyusutan kemasan beredar per botol",
+    "formula": "biaya kemasan ÷ jumlah putaran",
+    "unit": "Rp/botol",
+    "lever": "biaya",
+    "steps": "PR-E7.7",
+    "fsli": "Beban penyusutan kemasan beredar",
+    "_t": "N",
+    "i": "rp"
+   },
+   {
+    "id": "gj",
+    "parent": "gm",
+    "label": "Memo: jaminan kemasan",
+    "formula": "kemasan di pasar × jaminan per unit",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "PR-E7.6",
+    "fsli": "Liabilitas jaminan kemasan",
+    "_t": "N",
+    "i": "gj"
+   }
+  ],
+  "catatan": "Cukai dapat mendominasi harga jual; margin sangat sensitif terhadap golongan produk, yield, dan lamanya pematangan yang mengikat modal."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan penjualan",
+    "lk": "P&L",
+    "steps": "PR-E7.4",
+    "driver": "botol × harga neto",
+    "var": "volume, harga neto",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok penjualan – bahan dan konversi",
+    "lk": "P&L",
+    "steps": "PR-E7.4",
+    "driver": "botol × biaya per botol",
+    "var": "biaya per botol",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban cukai dalam beban pokok",
+    "lk": "P&L",
+    "steps": "PR-E6.6",
+    "driver": "botol terjual × cukai melekat per botol",
+    "var": "tarif cukai",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan bahan baku",
+    "lk": "BS",
+    "steps": "PR-E2.4",
+    "driver": "qty × harga pokok",
+    "var": "hari bahan baku",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan kemasan dan botol",
+    "lk": "BS",
+    "steps": "PR-E2.5",
+    "driver": "qty × harga",
+    "var": "hari kemasan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang dalam proses",
+    "lk": "BS",
+    "steps": "PR-E3.5",
+    "driver": "bahan + upah + overhead",
+    "var": "liter dalam proses",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang dalam proses (dalam pematangan)",
+    "lk": "BS",
+    "steps": "PR-E4.3",
+    "driver": "akumulasi biaya + biaya simpan",
+    "var": "umur pematangan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan cairan siap botol",
+    "lk": "BS",
+    "steps": "PR-E4.5",
+    "driver": "liter × biaya per liter",
+    "var": "liter siap botol",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang jadi",
+    "lk": "BS",
+    "steps": "PR-E5.5; PR-E6.3",
+    "driver": "botol × biaya per botol (termasuk cukai melekat)",
+    "var": "hari barang jadi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan pita cukai",
+    "lk": "BS",
+    "steps": "PR-E5.4; PR-E6.2",
+    "driver": "pita ditebus − pita ditempel",
+    "var": "lembar tersisa",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang cukai",
+    "lk": "BS",
+    "steps": "PR-E6.1; PR-E6.4; PR-E6.7",
+    "driver": "nilai pita ditebus tunda (atau cukai saat keluar) − dilunasi",
+    "var": "penundaan, tarif",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas diskon dan retur",
+    "lk": "BS",
+    "steps": "PR-E7.3",
+    "driver": "faktur × % diskon dan retur",
+    "var": "diskon, retur",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "PR-E7.5",
+    "driver": "faktur − pembayaran",
+    "var": "umur piutang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Cadangan penurunan nilai persediaan",
+    "lk": "BS",
+    "steps": "PR-E4.4",
+    "driver": "nilai buku − NRV",
+    "var": "nilai bersih terealisasi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban kerugian produksi abnormal",
+    "lk": "P&L",
+    "steps": "PR-E3.4; PR-E8.2; PR-E8.4",
+    "driver": "selisih tak wajar × biaya per liter",
+    "var": "yield, susut",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban (pendapatan) selisih kurs",
+    "lk": "P&L",
+    "steps": "PR-E2.6",
+    "driver": "(kurs bayar − kurs catat) × nominal",
+    "var": "kurs",
+    "_t": "R"
+   },
+   {
+    "fsli": "Kemasan beredar (neto)",
+    "lk": "BS",
+    "steps": "PR-E7.7",
+    "driver": "biaya kemasan beredar − penyusutan − penghapusan",
+    "var": "jumlah putaran, tingkat kembali",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penyusutan kemasan beredar",
+    "lk": "P&L",
+    "steps": "PR-E7.7",
+    "driver": "biaya kemasan ÷ putaran × botol terjual",
+    "var": "jumlah putaran",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas jaminan kemasan",
+    "lk": "BS",
+    "steps": "PR-E7.6",
+    "driver": "kemasan di pasar × jaminan per unit",
+    "var": "tingkat kembali",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Pita terpakai = botol baik berpita",
+    "model": "Σ botol baik dari lini (PR-E5.2)",
+    "lapor": "Catatan pemakaian pita dan laporan ke otoritas (PR-E6.5)",
+    "selisih": "Selisih = pita rusak, hilang, atau botol tanpa pita",
+    "status": "usulan"
+   },
+   {
+    "cek": "Utang cukai model = tagihan dan bukti bayar cukai",
+    "model": "Nilai pita ditebus tunda dikurangi dilunasi (PR-E6.1, PR-E6.4)",
+    "lapor": "Dokumen pemesanan cukai dari otoritas dan bukti bayar di rekening koran",
+    "selisih": "Selisih = golongan atau tarif salah atau pelunasan tak tercatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Volume cairan seimbang",
+    "model": "liter awal + hasil batch − pembotolan − susut normal − selisih (PR-E4.2)",
+    "lapor": "Hasil opname tangki dan barel (PR-E8.1)",
+    "selisih": "Selisih = susut tak wajar atau pencurian",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan model = pendapatan di buku besar",
+    "model": "botol terkirim × harga neto (PR-E7)",
+    "lapor": "Akun pendapatan penjualan di buku besar",
+    "selisih": "Selisih = faktur tanpa pengiriman atau retur tak tercatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Kemasan beredar model = register dan hitung kemasan kembali",
+    "model": "Kemasan di pasar menurut model (keluar − kembali − hilang, PR-E7.7)",
+    "lapor": "Register kemasan per distributor dan hasil hitung fisik kemasan kembali",
+    "selisih": "Selisih = kemasan hilang atau pecah belum dihapus",
+    "status": "usulan"
+   },
+   {
+    "cek": "Jaminan kemasan model = mutasi rekening koran",
+    "model": "Kemasan di pasar × jaminan per unit (PR-E7.6)",
+    "lapor": "Penerimaan dan pengembalian jaminan di rekening koran",
+    "selisih": "Selisih = jaminan belum dikembalikan atau salah tarif",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Belum ada angka klien. Cukai ditebus lewat pita, tinggal di persediaan pita lalu persediaan barang jadi, dan menjadi beban pokok saat jual; tidak ada aset cukai di muka terpisah. Mode pelunasan per golongan perlu dikonfirmasi ke aturan cukai yang berlaku."
+ }
+}

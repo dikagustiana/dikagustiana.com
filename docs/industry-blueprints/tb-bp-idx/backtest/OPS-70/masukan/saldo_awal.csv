@@ -1,0 +1,128 @@
+id,indeks,nilai
+L1.15.KAS,,30000000000
+L1.14.PIUTANG,c=penjualan langsung situs dan aplikasi,720000000
+L1.14.CKPN_SALDO,c=penjualan langsung situs dan aplikasi,1440000
+L1.14.PIUTANG,c=penjualan langsung siaran langsung dan homeshop,330000000
+L1.14.CKPN_SALDO,c=penjualan langsung siaran langsung dan homeshop,990000
+L1.14.PIUTANG,c=marketplace barang konsumen,760000000
+L1.14.CKPN_SALDO,c=marketplace barang konsumen,760000
+L1.14.PIUTANG,c=marketplace elektronik dan rumah tangga,3300000000
+L1.14.CKPN_SALDO,c=marketplace elektronik dan rumah tangga,6600000
+L1.14.PIUTANG,c=iklan penjual,340000000
+L1.14.CKPN_SALDO,c=iklan penjual,3400000
+L2.E1.STOK_UNIT,p=barang konsumen cepat laku,15000
+L2.E1.SALDO_DAGANG,p=barang konsumen cepat laku,541500000
+L2.E1.PENYISIHAN_SALDO,p=barang konsumen cepat laku,8000000
+L2.E1.STOK_UNIT,p=elektronik dan rumah tangga,3100
+L2.E1.SALDO_DAGANG,p=elektronik dan rumah tangga,2170000000
+L2.E1.PENYISIHAN_SALDO,p=elektronik dan rumah tangga,43000000
+L2.E1.STOK_UNIT,p=fashion dan perlengkapan,6900
+L2.E1.SALDO_DAGANG,p=fashion dan perlengkapan,690000000
+L2.E1.PENYISIHAN_SALDO,p=fashion dan perlengkapan,33000000
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok utama,95000000
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok lokal,20000000
+L2.E1.UM_PRINSIPAL,r=pemasok utama,280000000
+L2.E1.UM_PRINSIPAL,r=pemasok lokal,50000000
+L2.E1.SALDO_PEMBIAYAAN,,868000000
+L2.E12.STOK_UNIT,c=marketplace barang konsumen,0
+L2.E12.SALDO_BLOK,c=marketplace barang konsumen,0
+L2.E12.DEPOSIT,c=marketplace barang konsumen,0
+L2.E12.UM_PEMANDU,c=marketplace barang konsumen,0
+L2.E12.PIUT_REFUND,c=marketplace barang konsumen,120000000
+L2.E12.KAS_DIBATASI_E,c=marketplace barang konsumen,4600000000
+L2.E12.DANA_TITIPAN,c=marketplace barang konsumen,4720000000
+L2.E12.UTANG_PEMASOK,c=marketplace barang konsumen,1200000000
+L2.E12.UTANG_BIAYA,c=marketplace barang konsumen,0
+L2.E12.UM_PELANGGAN,c=marketplace barang konsumen,0
+L2.E12.DANA_JAMAAH,c=marketplace barang konsumen,0
+L2.E12.UTANG_PUNGUTAN,c=marketplace barang konsumen,60000000
+L2.E12.LIAB_POIN,c=marketplace barang konsumen,120000000
+L2.E12.LIAB_DOMPET,c=marketplace barang konsumen,800000000
+L2.E12.STOK_UNIT,c=marketplace elektronik dan rumah tangga,0
+L2.E12.SALDO_BLOK,c=marketplace elektronik dan rumah tangga,0
+L2.E12.DEPOSIT,c=marketplace elektronik dan rumah tangga,0
+L2.E12.UM_PEMANDU,c=marketplace elektronik dan rumah tangga,0
+L2.E12.PIUT_REFUND,c=marketplace elektronik dan rumah tangga,300000000
+L2.E12.KAS_DIBATASI_E,c=marketplace elektronik dan rumah tangga,10900000000
+L2.E12.DANA_TITIPAN,c=marketplace elektronik dan rumah tangga,11200000000
+L2.E12.UTANG_PEMASOK,c=marketplace elektronik dan rumah tangga,6200000000
+L2.E12.UTANG_BIAYA,c=marketplace elektronik dan rumah tangga,0
+L2.E12.UM_PELANGGAN,c=marketplace elektronik dan rumah tangga,0
+L2.E12.DANA_JAMAAH,c=marketplace elektronik dan rumah tangga,0
+L2.E12.UTANG_PUNGUTAN,c=marketplace elektronik dan rumah tangga,140000000
+L2.E12.LIAB_POIN,c=marketplace elektronik dan rumah tangga,180000000
+L2.E12.LIAB_DOMPET,c=marketplace elektronik dan rumah tangga,1000000000
+L2.E12.STOK_UNIT,c=iklan penjual,0
+L2.E12.SALDO_BLOK,c=iklan penjual,0
+L2.E12.DEPOSIT,c=iklan penjual,0
+L2.E12.UM_PEMANDU,c=iklan penjual,0
+L2.E12.PIUT_REFUND,c=iklan penjual,0
+L2.E12.KAS_DIBATASI_E,c=iklan penjual,0
+L2.E12.DANA_TITIPAN,c=iklan penjual,0
+L2.E12.UTANG_PEMASOK,c=iklan penjual,0
+L2.E12.UTANG_BIAYA,c=iklan penjual,160000000
+L2.E12.UM_PELANGGAN,c=iklan penjual,480000000
+L2.E12.DANA_JAMAAH,c=iklan penjual,0
+L2.E12.UTANG_PUNGUTAN,c=iklan penjual,0
+L2.E12.LIAB_POIN,c=iklan penjual,0
+L2.E12.LIAB_DOMPET,c=iklan penjual,0
+L1.11.HARGA,a=rak dan konveyor gudang pemenuhan,4800000000
+L1.11.AKUM,a=rak dan konveyor gudang pemenuhan,2250000000
+L1.11.ADP,a=rak dan konveyor gudang pemenuhan,0
+L1.11.HARGA,a=server dan perangkat platform,3600000000
+L1.11.AKUM,a=server dan perangkat platform,1800000000
+L1.11.ADP,a=server dan perangkat platform,0
+L1.11.HARGA,a=van pengiriman,1200000000
+L1.11.AKUM,a=van pengiriman,337500000
+L1.11.ADP,a=van pengiriman,0
+L1.11.HARGA,a=sistem sortir otomatis,0
+L1.11.AKUM,a=sistem sortir otomatis,0
+L1.11.ADP,a=sistem sortir otomatis,0
+L1.11.HARGA,a=kendaraan pemasaran,240000000
+L1.11.AKUM,a=kendaraan pemasaran,96000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=peralatan kantor,600000000
+L1.11.AKUM,a=peralatan kantor,225000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,4000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=gudang pemenuhan tambahan,0
+L1.12.LIAB_SEWA,l=gudang pemenuhan tambahan,0
+L1.12.PREPAID_SALDO,,30000000
+L1.12.AKRUAL,,350000000
+L1.12.PROVISI,,120000000
+L1.14.UTANG_BAHAN,,4600000000
+L1.14.UTANG_LAIN,,2600000000
+L1.14.UM_PELANGGAN,c=penjualan langsung situs dan aplikasi,0
+L1.14.UM_PELANGGAN,c=penjualan langsung siaran langsung dan homeshop,0
+L1.14.UM_PELANGGAN,c=marketplace barang konsumen,0
+L1.14.UM_PELANGGAN,c=marketplace elektronik dan rumah tangga,0
+L1.14.UM_PELANGGAN,c=iklan penjual,0
+L1.14.UM_PEMASOK,,140000000
+L1.9.UTANG_GAJI,k=LANGSUNG,60967742
+L1.9.UTANG_BPJS,k=LANGSUNG,13412903
+L1.9.UTANG_THR,k=LANGSUNG,283500000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,12000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,2640000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,55800000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,29032258
+L1.9.UTANG_BPJS,k=STAF_PABRIK,6387097
+L1.9.UTANG_THR,k=STAF_PABRIK,135000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,39032258
+L1.9.UTANG_BPJS,k=JUAL,8587097
+L1.9.UTANG_THR,k=JUAL,181500000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,60967742
+L1.9.UTANG_BPJS,k=UMUM,13412903
+L1.9.UTANG_THR,k=UMUM,283500000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,900000000
+L1.13.SALDO_PPN,,210000000
+L1.13.UTANG_PPH,,120000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,38000000
+L1.13.MODAL,,15000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,4845070000

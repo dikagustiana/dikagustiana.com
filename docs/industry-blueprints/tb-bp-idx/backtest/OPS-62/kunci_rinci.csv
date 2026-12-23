@@ -1,0 +1,310 @@
+id,indeks,periode,nilai
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-01,7524.000000
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-01,1455.000000
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-01,0.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-01,2744.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-01,0.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-01,900.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-01,7524.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-01,1455.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-01,0.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-01,2744.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-01,0.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-01,900.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-01,2106720000.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-01,3201000000.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-01,686000000.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-01,0.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-01,1080000000.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-01,10533600.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-01,30409500.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-01,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-01,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-01,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=jasa limbah umum,2027-01,231030000.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=jasa limbah industri berbahaya,2027-01,32737500.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=material pulihan dan energi,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=jasa limbah umum,2027-01,0.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=jasa limbah industri berbahaya,2027-01,145500000.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=material pulihan dan energi,2027-01,0.000000
+L2.E5.PDPT_NETO_KANAL,c=jasa limbah umum,2027-01,3013216400.000000
+L2.E5.PDPT_NETO_KANAL,c=jasa limbah industri berbahaya,2027-01,3188778000.000000
+L2.E5.PDPT_NETO_KANAL,c=material pulihan dan energi,2027-01,1080000000.000000
+L2.E5.DIAKUI_MUKA,c=jasa limbah umum,2027-01,0.000000
+L2.E5.DIAKUI_MUKA,c=jasa limbah industri berbahaya,2027-01,213400000.000000
+L2.E5.DIAKUI_MUKA,c=material pulihan dan energi,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=jasa limbah umum,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=jasa limbah industri berbahaya,2027-01,1726800000.000000
+L2.E5.SALDO_MUKA,c=material pulihan dan energi,2027-01,0.000000
+L2.E5.PUNGUT,c=jasa limbah umum,2027-01,55854400.000000
+L2.E5.PUNGUT,c=jasa limbah industri berbahaya,2027-01,0.000000
+L2.E5.PUNGUT,c=material pulihan dan energi,2027-01,0.000000
+L2.E5.ASET_KONTRAK,c=jasa limbah umum,2027-01,448739741.935484
+L2.E5.ASET_KONTRAK,c=jasa limbah industri berbahaya,2027-01,679799467.741935
+L2.E5.ASET_KONTRAK,c=material pulihan dan energi,2027-01,0.000000
+L2.E5.BELI_UNIT,m=bahan kimia pengolahan,2027-01,10183.870968
+L2.E5.BELI_UNIT,m=solar alat berat,2027-01,15608.729032
+L2.E5.HARGA_RATA,m=bahan kimia pengolahan,2027-01,18000.000000
+L2.E5.HARGA_RATA,m=solar alat berat,2027-01,13500.000000
+L2.E5.ENERGI_T,t=jalur penimbunan dan insinerasi,2027-01,338059350.000000
+L2.E5.ENERGI_T,t=jalur sortir dan daur ulang,2027-01,43902912.000000
+L2.E5.UPAH_T,t=jalur penimbunan dan insinerasi,2027-01,152790817.060289
+L2.E5.UPAH_T,t=jalur sortir dan daur ulang,2027-01,193774967.064711
+L2.E5.OVH_T,t=jalur penimbunan dan insinerasi,2027-01,1006310970.830633
+L2.E5.OVH_T,t=jalur sortir dan daur ulang,2027-01,273717534.849367
+L2.E5.HPP_T,t=jalur penimbunan dan insinerasi,2027-01,1872932287.890922
+L2.E5.HPP_T,t=jalur sortir dan daur ulang,2027-01,570428213.914078
+L2.E5.UPAH_VARIABEL,,2027-01,22775000.000000
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.772049
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.SALDO_PROVISI,o=penutupan lahan urug,2027-01,6759353333.333333
+L2.E5.SALDO_PROVISI,o=sanksi lingkungan,2027-01,0.000000
+L3.OPS62.TON_TIMBUN,,2027-01,6480.600000
+L3.OPS62.PENYISIHAN_BULAN,,2027-01,216020000.000000
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=jasa limbah umum,2027-01,834.275000
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=jasa limbah industri berbahaya,2027-01,0.000000
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=material pulihan dan energi,2027-01,45.000000
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=jasa limbah umum,2027-01,0.000000
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=jasa limbah industri berbahaya,2027-01,194.000000
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=material pulihan dan energi,2027-01,0.000000
+L3.OPS62.HPP_PER_TON,,2027-01,406138.565119
+L3.OPS62.HARI_PIUTANG,,2027-01,35.597206
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=jasa limbah umum,2027-01,750.847500
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=jasa limbah industri berbahaya,2027-01,0.000000
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=material pulihan dan energi,2027-01,45.000000
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=jasa limbah umum,2027-01,0.000000
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=jasa limbah industri berbahaya,2027-01,194.000000
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=material pulihan dan energi,2027-01,0.000000
+L2.E6.SEWA_VENDOR,v=truk angkut limbah umum,2027-01,116798500.000000
+L2.E6.SEWA_VENDOR,v=truk khusus limbah berbahaya,2027-01,0.000000
+L2.E6.UNIT_HARI_SIAP,v=truk angkut limbah umum,2027-01,486.000000
+L2.E6.UNIT_HARI_SIAP,v=truk khusus limbah berbahaya,2027-01,138.000000
+L2.E6.JARAK_TOTAL,v=truk angkut limbah umum,2027-01,66342.068182
+L2.E6.JARAK_TOTAL,v=truk khusus limbah berbahaya,2027-01,46560.000000
+L2.E6.BEBAN_SERVIS,v=truk angkut limbah umum,2027-01,87054692.809091
+L2.E6.BEBAN_SERVIS,v=truk khusus limbah berbahaya,2027-01,75830112.000000
+L2.E6.OVH_ARMADA,v=truk angkut limbah umum,2027-01,463075531.945519
+L2.E6.OVH_ARMADA,v=truk khusus limbah berbahaya,2027-01,126968088.054481
+L2.E6.DOCKING_AMORT,v=truk angkut limbah umum,2027-01,0.000000
+L2.E6.DOCKING_AMORT,v=truk khusus limbah berbahaya,2027-01,10000000.000000
+L2.E6.PENY_UNIT,v=truk angkut limbah umum,2027-01,90000000.000000
+L2.E6.PENY_UNIT,v=truk khusus limbah berbahaya,2027-01,70000000.000000
+L2.E6.ASET_UNIT_SALDO,v=truk angkut limbah umum,2027-01,6390000000.000000
+L2.E6.ASET_UNIT_SALDO,v=truk khusus limbah berbahaya,2027-01,4130000000.000000
+L2.E6.LABA_LEPAS,v=truk angkut limbah umum,2027-01,0.000000
+L2.E6.LABA_LEPAS,v=truk khusus limbah berbahaya,2027-01,0.000000
+L2.E6.HPP,v=truk angkut limbah umum,2027-01,1407550385.469613
+L2.E6.HPP,v=truk khusus limbah berbahaya,2027-01,694231511.613273
+L2.E6.SALDO_BAHAN,m=BBM,2027-01,53746093.902516
+L2.E6.SALDO_BAHAN,m=ban dan pelumas,2027-01,95274336.221600
+L2.E6.UPAH_VARIABEL,,2027-01,73885087.500000
+L2.E6.UTIL_ARMADA,,2027-01,0.844963
+L2.E6.IDLE,,2027-01,0.000000
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-02,5940.000000
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-02,1067.000000
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-02,0.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-02,2254.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-02,0.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-02,800.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-02,6500.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-02,1067.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-02,0.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-02,2254.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-02,0.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-02,800.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-02,1820000000.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-02,2347400000.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-02,563500000.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-02,0.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-02,960000000.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-02,9100000.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-02,22300300.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-02,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-02,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-02,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=jasa limbah umum,2027-02,184365000.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=jasa limbah industri berbahaya,2027-02,24007500.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=material pulihan dan energi,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=jasa limbah umum,2027-02,0.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=jasa limbah industri berbahaya,2027-02,106700000.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=material pulihan dan energi,2027-02,0.000000
+L2.E5.PDPT_NETO_KANAL,c=jasa limbah umum,2027-02,2558765000.000000
+L2.E5.PDPT_NETO_KANAL,c=jasa limbah industri berbahaya,2027-02,2338437200.000000
+L2.E5.PDPT_NETO_KANAL,c=material pulihan dan energi,2027-02,960000000.000000
+L2.E5.DIAKUI_MUKA,c=jasa limbah umum,2027-02,0.000000
+L2.E5.DIAKUI_MUKA,c=jasa limbah industri berbahaya,2027-02,369893333.333333
+L2.E5.DIAKUI_MUKA,c=material pulihan dan energi,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=jasa limbah umum,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=jasa limbah industri berbahaya,2027-02,1826386666.666667
+L2.E5.SALDO_MUKA,c=material pulihan dan energi,2027-02,0.000000
+L2.E5.PUNGUT,c=jasa limbah umum,2027-02,47670000.000000
+L2.E5.PUNGUT,c=jasa limbah industri berbahaya,2027-02,0.000000
+L2.E5.PUNGUT,c=material pulihan dan energi,2027-02,0.000000
+L2.E5.ASET_KONTRAK,c=jasa limbah umum,2027-02,424000000.000000
+L2.E5.ASET_KONTRAK,c=jasa limbah industri berbahaya,2027-02,551932425.000000
+L2.E5.ASET_KONTRAK,c=material pulihan dan energi,2027-02,0.000000
+L2.E5.BELI_UNIT,m=bahan kimia pengolahan,2027-02,12545.729032
+L2.E5.BELI_UNIT,m=solar alat berat,2027-02,14498.895968
+L2.E5.HARGA_RATA,m=bahan kimia pengolahan,2027-02,18000.000000
+L2.E5.HARGA_RATA,m=solar alat berat,2027-02,13500.000000
+L2.E5.ENERGI_T,t=jalur penimbunan dan insinerasi,2027-02,264604990.650000
+L2.E5.ENERGI_T,t=jalur sortir dan daur ulang,2027-02,36904975.776000
+L2.E5.UPAH_T,t=jalur penimbunan dan insinerasi,2027-02,148405152.595593
+L2.E5.UPAH_T,t=jalur sortir dan daur ulang,2027-02,202132392.619407
+L2.E5.OVH_T,t=jalur penimbunan dan insinerasi,2027-02,978263333.983998
+L2.E5.OVH_T,t=jalur sortir dan daur ulang,2027-02,283553059.022474
+L2.E5.HPP_T,t=jalur penimbunan dan insinerasi,2027-02,1684516427.229590
+L2.E5.HPP_T,t=jalur sortir dan daur ulang,2027-02,572065227.417881
+L2.E5.UPAH_VARIABEL,,2027-02,19851000.000000
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.723813
+L2.E5.IDLE,,2027-02,36508198.172158
+L2.E5.SALDO_PROVISI,o=penutupan lahan urug,2027-02,6975095688.888889
+L2.E5.SALDO_PROVISI,o=sanksi lingkungan,2027-02,0.000000
+L3.OPS62.TON_TIMBUN,,2027-02,5120.400000
+L3.OPS62.PENYISIHAN_BULAN,,2027-02,170680000.000000
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=jasa limbah umum,2027-02,711.262500
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=jasa limbah industri berbahaya,2027-02,0.000000
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=material pulihan dan energi,2027-02,40.000000
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=jasa limbah umum,2027-02,0.000000
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=jasa limbah industri berbahaya,2027-02,142.266667
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=material pulihan dan energi,2027-02,0.000000
+L3.OPS62.HPP_PER_TON,,2027-02,454934.008296
+L3.OPS62.HARI_PIUTANG,,2027-02,34.679017
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=jasa limbah umum,2027-02,640.136250
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=jasa limbah industri berbahaya,2027-02,0.000000
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=material pulihan dan energi,2027-02,40.000000
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=jasa limbah umum,2027-02,0.000000
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=jasa limbah industri berbahaya,2027-02,142.266667
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=material pulihan dan energi,2027-02,0.000000
+L2.E6.SEWA_VENDOR,v=truk angkut limbah umum,2027-02,99576750.000000
+L2.E6.SEWA_VENDOR,v=truk khusus limbah berbahaya,2027-02,0.000000
+L2.E6.UNIT_HARI_SIAP,v=truk angkut limbah umum,2027-02,450.000000
+L2.E6.UNIT_HARI_SIAP,v=truk khusus limbah berbahaya,2027-02,126.000000
+L2.E6.JARAK_TOTAL,v=truk angkut limbah umum,2027-02,56738.420455
+L2.E6.JARAK_TOTAL,v=truk khusus limbah berbahaya,2027-02,34144.000000
+L2.E6.BEBAN_SERVIS,v=truk angkut limbah umum,2027-02,78611967.232895
+L2.E6.BEBAN_SERVIS,v=truk khusus limbah berbahaya,2027-02,59803623.046400
+L2.E6.OVH_ARMADA,v=truk angkut limbah umum,2027-02,456416948.950385
+L2.E6.OVH_ARMADA,v=truk khusus limbah berbahaya,2027-02,123399855.747886
+L2.E6.DOCKING_AMORT,v=truk angkut limbah umum,2027-02,0.000000
+L2.E6.DOCKING_AMORT,v=truk khusus limbah berbahaya,2027-02,10000000.000000
+L2.E6.PENY_UNIT,v=truk angkut limbah umum,2027-02,90000000.000000
+L2.E6.PENY_UNIT,v=truk khusus limbah berbahaya,2027-02,99166666.666667
+L2.E6.ASET_UNIT_SALDO,v=truk angkut limbah umum,2027-02,6300000000.000000
+L2.E6.ASET_UNIT_SALDO,v=truk khusus limbah berbahaya,2027-02,6830833333.333333
+L2.E6.LABA_LEPAS,v=truk angkut limbah umum,2027-02,0.000000
+L2.E6.LABA_LEPAS,v=truk khusus limbah berbahaya,2027-02,0.000000
+L2.E6.HPP,v=truk angkut limbah umum,2027-02,1361684639.384329
+L2.E6.HPP,v=truk khusus limbah berbahaya,2027-02,611206673.287270
+L2.E6.SALDO_BAHAN,m=BBM,2027-02,82637185.241832
+L2.E6.SALDO_BAHAN,m=ban dan pelumas,2027-02,147468426.490634
+L2.E6.UPAH_VARIABEL,,2027-02,62692090.500000
+L2.E6.UTIL_ARMADA,,2027-02,0.755057
+L2.E6.IDLE,,2027-02,31245729.980339
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-03,8118.000000
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-03,1649.000000
+L2.E5.TERJUAL,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-03,0.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-03,3038.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-03,0.000000
+L2.E5.TERJUAL,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-03,1000.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-03,8118.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-03,1649.000000
+L2.E5.TAGIH,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-03,0.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-03,3038.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-03,0.000000
+L2.E5.TAGIH,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-03,1000.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-03,2273040000.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-03,3627800000.000000
+L2.E5.PDPT_KOTOR,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-03,759500000.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-03,0.000000
+L2.E5.PDPT_KOTOR,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-03,1200000000.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=jasa limbah umum,2027-03,11365200.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=jasa limbah industri berbahaya,2027-03,34464100.000000
+L2.E5.KLAIM,t=jalur penimbunan dan insinerasi|c=material pulihan dan energi,2027-03,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=jasa limbah umum,2027-03,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=jasa limbah industri berbahaya,2027-03,0.000000
+L2.E5.KLAIM,t=jalur sortir dan daur ulang|c=material pulihan dan energi,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=jasa limbah umum,2027-03,251010000.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=jasa limbah industri berbahaya,2027-03,37102500.000000
+L2.E5.PDPT_LAYANAN,q=retainer bulanan pelanggan|c=material pulihan dan energi,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=jasa limbah umum,2027-03,0.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=jasa limbah industri berbahaya,2027-03,164900000.000000
+L2.E5.PDPT_LAYANAN,q=surcharge limbah khusus|c=material pulihan dan energi,2027-03,0.000000
+L2.E5.PDPT_NETO_KANAL,c=jasa limbah umum,2027-03,3272184800.000000
+L2.E5.PDPT_NETO_KANAL,c=jasa limbah industri berbahaya,2027-03,3613948400.000000
+L2.E5.PDPT_NETO_KANAL,c=material pulihan dan energi,2027-03,1200000000.000000
+L2.E5.DIAKUI_MUKA,c=jasa limbah umum,2027-03,0.000000
+L2.E5.DIAKUI_MUKA,c=jasa limbah industri berbahaya,2027-03,611746666.666667
+L2.E5.DIAKUI_MUKA,c=material pulihan dan energi,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=jasa limbah umum,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=jasa limbah industri berbahaya,2027-03,1940200000.000000
+L2.E5.SALDO_MUKA,c=material pulihan dan energi,2027-03,0.000000
+L2.E5.PUNGUT,c=jasa limbah umum,2027-03,60650800.000000
+L2.E5.PUNGUT,c=jasa limbah industri berbahaya,2027-03,0.000000
+L2.E5.PUNGUT,c=material pulihan dan energi,2027-03,0.000000
+L2.E5.ASET_KONTRAK,c=jasa limbah umum,2027-03,487286258.064516
+L2.E5.ASET_KONTRAK,c=jasa limbah industri berbahaya,2027-03,770439396.774194
+L2.E5.ASET_KONTRAK,c=material pulihan dan energi,2027-03,0.000000
+L2.E5.BELI_UNIT,m=bahan kimia pengolahan,2027-03,12037.896774
+L2.E5.BELI_UNIT,m=solar alat berat,2027-03,17448.297581
+L2.E5.HARGA_RATA,m=bahan kimia pengolahan,2027-03,18000.000000
+L2.E5.HARGA_RATA,m=solar alat berat,2027-03,13898.026316
+L2.E5.ENERGI_T,t=jalur penimbunan dan insinerasi,2027-03,370674886.313250
+L2.E5.ENERGI_T,t=jalur sortir dan daur ulang,2027-03,49039752.339360
+L2.E5.UPAH_T,t=jalur penimbunan dan insinerasi,2027-03,159748969.010550
+L2.E5.UPAH_T,t=jalur sortir dan daur ulang,2027-03,206392167.779450
+L2.E5.OVH_T,t=jalur penimbunan dan insinerasi,2027-03,1046941531.505814
+L2.E5.OVH_T,t=jalur sortir dan daur ulang,2027-03,290143638.874215
+L2.E5.HPP_T,t=jalur penimbunan dan insinerasi,2027-03,1991945621.369088
+L2.E5.HPP_T,t=jalur sortir dan daur ulang,2027-03,612276943.203550
+L2.E5.UPAH_VARIABEL,,2027-03,26247000.000000
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.844343
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.SALDO_PROVISI,o=penutupan lahan urug,2027-03,6907316326.814815
+L2.E5.SALDO_PROVISI,o=sanksi lingkungan,2027-03,0.000000
+L3.OPS62.TON_TIMBUN,,2027-03,7071.600000
+L3.OPS62.PENYISIHAN_BULAN,,2027-03,235720000.000000
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=jasa limbah umum,2027-03,906.425000
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=jasa limbah industri berbahaya,2027-03,0.000000
+L3.OPS62.TRIP_ANGKUT,v=truk angkut limbah umum|c=material pulihan dan energi,2027-03,50.000000
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=jasa limbah umum,2027-03,0.000000
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=jasa limbah industri berbahaya,2027-03,219.866667
+L3.OPS62.TRIP_ANGKUT,v=truk khusus limbah berbahaya|c=material pulihan dan energi,2027-03,0.000000
+L3.OPS62.HPP_PER_TON,,2027-03,403973.845139
+L3.OPS62.HARI_PIUTANG,,2027-03,33.929386
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=jasa limbah umum,2027-03,815.782500
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=jasa limbah industri berbahaya,2027-03,0.000000
+L2.E6.VOL_SENDIRI,v=truk angkut limbah umum|c=material pulihan dan energi,2027-03,50.000000
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=jasa limbah umum,2027-03,0.000000
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=jasa limbah industri berbahaya,2027-03,219.866667
+L2.E6.VOL_SENDIRI,v=truk khusus limbah berbahaya|c=material pulihan dan energi,2027-03,0.000000
+L2.E6.SEWA_VENDOR,v=truk angkut limbah umum,2027-03,126899500.000000
+L2.E6.SEWA_VENDOR,v=truk khusus limbah berbahaya,2027-03,0.000000
+L2.E6.UNIT_HARI_SIAP,v=truk angkut limbah umum,2027-03,504.000000
+L2.E6.UNIT_HARI_SIAP,v=truk khusus limbah berbahaya,2027-03,192.000000
+L2.E6.JARAK_TOTAL,v=truk angkut limbah umum,2027-03,72200.386364
+L2.E6.JARAK_TOTAL,v=truk khusus limbah berbahaya,2027-03,52768.000000
+L2.E6.BEBAN_SERVIS,v=truk angkut limbah umum,2027-03,93088440.495164
+L2.E6.BEBAN_SERVIS,v=truk khusus limbah berbahaya,2027-03,89665750.240704
+L2.E6.OVH_ARMADA,v=truk angkut limbah umum,2027-03,464862595.739927
+L2.E6.OVH_ARMADA,v=truk khusus limbah berbahaya,2027-03,171172350.602683
+L2.E6.DOCKING_AMORT,v=truk angkut limbah umum,2027-03,0.000000
+L2.E6.DOCKING_AMORT,v=truk khusus limbah berbahaya,2027-03,17500000.000000
+L2.E6.PENY_UNIT,v=truk angkut limbah umum,2027-03,85000000.000000
+L2.E6.PENY_UNIT,v=truk khusus limbah berbahaya,2027-03,99166666.666667
+L2.E6.ASET_UNIT_SALDO,v=truk angkut limbah umum,2027-03,5865000000.000000
+L2.E6.ASET_UNIT_SALDO,v=truk khusus limbah berbahaya,2027-03,6731666666.666667
+L2.E6.LABA_LEPAS,v=truk angkut limbah umum,2027-03,-200000000.000000
+L2.E6.LABA_LEPAS,v=truk khusus limbah berbahaya,2027-03,0.000000
+L2.E6.HPP,v=truk angkut limbah umum,2027-03,1467487051.519907
+L2.E6.HPP,v=truk khusus limbah berbahaya,2027-03,865455470.912222
+L2.E6.SALDO_BAHAN,m=BBM,2027-03,77254468.368994
+L2.E6.SALDO_BAHAN,m=ban dan pelumas,2027-03,133427915.002330
+L2.E6.UPAH_VARIABEL,,2027-03,84666257.000000
+L2.E6.UTIL_ARMADA,,2027-03,0.832570
+L2.E6.IDLE,,2027-03,0.000000

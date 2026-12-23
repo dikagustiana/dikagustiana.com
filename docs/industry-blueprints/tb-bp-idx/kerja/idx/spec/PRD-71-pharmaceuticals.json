@@ -1,0 +1,1020 @@
+{
+ "slug": "prd71",
+ "file_code": "PRD-71-pharmaceuticals",
+ "title": "Farmasi (Pharmaceuticals)",
+ "summary": {
+  "ringkasan": "Pabrik farmasi yang membuat obat jadi (tablet, kapsul, sirup, salep, injeksi) dan menjualnya lewat distributor, rumah sakit, program jaminan, dan apotek. Produksi per batch dengan formula dan catatan batch sesuai CPOB, bahan aktif banyak berupa impor sehingga kurs menentukan biaya, tiap batch harus lulus uji mutu dan dirilis QA, dan tiap produk wajib berizin edar. Penjualan dipengaruhi rabat, retur, kedaluwarsa, dan siklus tender.",
+  "batas": "Mulai dari rencana batch dan penerimaan bahan; berhenti saat batch dijual, pendapatan diakui, dan retur diestimasi. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), penyusutan lini dan ruang bersih (FA), penagihan dan kas (R2C), pajak (TAX).",
+  "varian": "Obat resep dan generik (tender, distributor) · obat bebas dan suplemen (saluran ritel, promosi besar) · produk steril (injeksi, rantai dingin) · produk lisensi prinsipal (royalti). Penjualan ke distributor, rumah sakit, dan program jaminan. Jasa maklon (memproduksi untuk pihak lain atas bahan milik mereka) sebagai kanal tambahan di engine yang sama.",
+  "sumber": "Disusun dari pola proses industri farmasi yang lazim (CPOB, izin edar, karantina dan pelulusan) dan standar akuntansi umum: PSAK 202 (persediaan), PSAK 115 (pendapatan, rabat, hak pengembalian), PSAK 237 (provisi), PSAK 238 (biaya pengembangan), PSAK 236 (penurunan nilai). Tidak memakai data entitas nyata. Pembanding bentuk: PRD-24, PRD-25, PRD-04.",
+  "cara_baca": "Engine: E2 (konversi BOM) pemilik pendapatan dan satu-satunya engine; formula per batch, harga bahan aktif dan kurs, yield tahap sebagai koefisien BOM, dan reject kemasan menggerakkan biaya per unit. E3 tidak dipakai. Batas HPP (akar laba kotor): bahan aktif, eksipien, kemasan, konversi, mutu, dan royalti produk lisensi; di luar HPP: riset dan pengembangan, pemasaran dan detailing, distribusi, bunga, kurs. Rabat dan retur mengurangi pendapatan; aset hak pengembalian dan liabilitas retur dicatat terpisah. Lapis 1 yang mungkin perlu ditambah: liabilitas rabat dan diskon, liabilitas retur, aset hak pengembalian, utang royalti dan lisensi, biaya pengembangan dikapitalisasi, beban riset dan pengembangan, beban pemasaran dan detailing, serta persediaan menunggu rilis. Kandidat lapis 2: keluarga pabrik berbatch dengan pelulusan mutu bersama PRD-24."
+ },
+ "connections": [
+  "P2P bahan aktif, eksipien, dan kemasan -> PR-E2",
+  "PAY jam orang timbang, produksi, kemas, dan QC -> PR-E3, PR-E4, PR-E5",
+  "FA penyusutan lini, ruang bersih, dan alat uji -> UE (konversi per unit)",
+  "PR-E6 penjualan ke distributor dan tender -> R2C",
+  "TAX bea masuk bahan aktif dan PPN -> PR-E2"
+ ],
+ "pages": [
+  {
+   "pid": "PR-E1",
+   "name": "Registrasi produk, izin edar, dan rencana batch",
+   "varian": "obat resep · obat bebas · obat generik · produk lisensi prinsipal",
+   "tujuan": "Memastikan tiap produk punya izin edar yang berlaku, lalu menjadwalkan batch dari ramalan penjualan dan pesanan tender",
+   "pemicu": "Siklus rencana bulanan atau perpanjangan izin",
+   "frek": "Bulanan; izin lima tahunan",
+   "ue_ringkas": "Hanya produk berizin edar yang boleh dibuat dan dijual; volume batch menetapkan kebutuhan bahan aktif dan kemasan.",
+   "start": "Ramalan penjualan dan pesanan tender",
+   "end": "Jadwal batch dirilis",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf regulatori",
+     "text": "Memeriksa izin edar tiap produk (nomor, masa berlaku, varian) dan perpanjangan yang akan jatuh tempo.",
+     "doc": "Daftar izin edar",
+     "data": "nomor izin, masa berlaku",
+     "ue": "produk tanpa izin edar tidak boleh dijadwalkan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Perencana produksi",
+     "text": "Menggabungkan ramalan, pesanan tender, dan stok untuk menetapkan ukuran dan jumlah batch per produk.",
+     "doc": "Rencana produksi induk",
+     "data": "batch per produk",
+     "ue": "jumlah batch = kebutuhan ÷ ukuran batch standar",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Perencana produksi",
+     "text": "Meledakkan formula menjadi kebutuhan bahan aktif (API), eksipien, dan kemasan per batch dengan faktor susut.",
+     "doc": "Hasil MRP formula",
+     "data": "kg API, eksipien, kemasan",
+     "ue": "kebutuhan = ukuran batch × koefisien formula × (1 + susut standar)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf prinsipal",
+     "text": "Mencatat kewajiban royalti dan lisensi produk dari prinsipal yang menyuplai bahan jadi atau formula; royalti dibebankan saat produk lisensi terjual dan menjadi beban pokok.",
+     "doc": "Perjanjian lisensi",
+     "data": "% royalti, minimum",
+     "ue": "beban royalti = % × penjualan neto produk lisensi",
+     "fsli": "Utang royalti dan lisensi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer produksi",
+     "text": "Merilis jadwal batch dan menetapkan biaya standar per unit (strip, botol, vial).",
+     "doc": "Jadwal batch, biaya standar",
+     "data": "biaya standar per unit",
+     "ue": "biaya standar = bahan + konversi + overhead",
+     "sistem": "ERP farmasi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E2",
+   "name": "Penerimaan bahan baku, karantina, dan pelulusan",
+   "varian": "bahan aktif impor · eksipien · bahan kemasan primer dan sekunder",
+   "tujuan": "Menerima bahan, mengarantina sampai lulus uji mutu, dan melepas ke gudang pemakaian",
+   "pemicu": "Kedatangan bahan",
+   "frek": "Per pengiriman",
+   "ue_ringkas": "Harga API dan kurs adalah komponen bahan terbesar; bahan di karantina belum bisa dipakai dan menambah hari persediaan.",
+   "start": "Bahan tiba dari P2P",
+   "end": "Bahan lulus dan siap ditimbang",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pengadaan",
+     "text": "Menerbitkan pesanan API dan bahan dari pemasok yang disetujui, termasuk bahan impor berbea dan kurs.",
+     "doc": "Pesanan pembelian",
+     "data": "qty, harga, mata uang",
+     "ue": "komitmen = qty × harga × kurs",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Menerima, mencocokkan sertifikat analisis pemasok, dan menempatkan di area karantina berlabel.",
+     "doc": "Laporan penerimaan, label karantina",
+     "data": "kg diterima, nomor lot",
+     "ue": "harga pokok = harga beli + bea + angkut",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat persediaan bahan baku (termasuk karantina) per lot.",
+     "data": "nilai lot",
+     "ue": "nilai = qty × harga pokok",
+     "sistem": "ERP gudang",
+     "fsli": "Persediaan bahan baku (termasuk karantina)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Analis QC",
+     "text": "Mengambil sampel dan menguji identitas, kadar, dan cemaran; meluluskan atau menolak lot.",
+     "doc": "Sertifikat analisis QC",
+     "data": "hasil uji, status lulus",
+     "ue": "lot ditolak dikembalikan atau dimusnahkan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Staf perbendaharaan",
+     "text": "Mencatat selisih kurs saat bayar pemasok bahan impor.",
+     "doc": "Dokumen pembayaran",
+     "data": "nominal valuta",
+     "ue": "selisih kurs = (kurs bayar − kurs catat) × nominal",
+     "fsli": "Beban (pendapatan) selisih kurs",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan lot lulus dari karantina ke persediaan bebas dan mencatat kedaluwarsa bahan.",
+     "data": "tanggal uji ulang, kedaluwarsa",
+     "ue": "hari tersisa = tanggal kedaluwarsa − hari ini",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E3",
+   "name": "Penimbangan, pembuatan, dan pengujian dalam proses",
+   "varian": "padat (tablet, kapsul) · cair dan semi padat (sirup, salep) · steril (injeksi)",
+   "tujuan": "Menimbang sesuai formula, membuat bulk produk, dan memeriksa parameter dalam proses sesuai catatan batch (CPOB)",
+   "pemicu": "Perintah batch",
+   "frek": "Per batch",
+   "ue_ringkas": "Yield batch (kg atau unit jadi ÷ teoritis) dan reject menentukan biaya bahan per unit.",
+   "start": "Bahan dikeluarkan",
+   "end": "Bulk produk lolos uji dalam proses",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kepala produksi",
+     "text": "Menerbitkan catatan batch (BMR) dan menugaskan ruang dan peralatan bersih.",
+     "doc": "Catatan batch",
+     "data": "ukuran batch",
+     "ue": "ukuran batch = kg teoritis",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator timbang",
+     "text": "Menimbang API dan eksipien di bawah pengawasan dan mencatat lot yang dipakai.",
+     "doc": "Lembar penimbangan",
+     "data": "kg per bahan, lot",
+     "ue": "pemakaian = kg ditimbang",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Operator",
+     "text": "Mencampur, granulasi, kompresi, coating, atau mengisi; mencatat output dan reject tiap tahap.",
+     "doc": "Catatan batch",
+     "data": "kg atau unit output, reject",
+     "ue": "yield tahap = output ÷ input",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf QC dalam proses",
+     "text": "Mengukur bobot, kekerasan, pH, atau volume isi dan menahan batch di luar batas.",
+     "doc": "Hasil uji dalam proses",
+     "data": "parameter, status",
+     "ue": "batch ditahan sampai penyelidikan selesai",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Menghitung biaya batch dan membebankan selisih yield di bawah standar sebagai kerugian abnormal.",
+     "doc": "Kertas kerja biaya batch",
+     "data": "biaya batch, yield",
+     "ue": "kerugian abnormal = (yield standar − aktual) × biaya input",
+     "fsli": "Beban kerugian produksi abnormal",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan biaya bahan dan konversi ke barang dalam proses per batch.",
+     "data": "biaya batch",
+     "ue": "BDP += bahan + upah + overhead",
+     "sistem": "ERP farmasi",
+     "fsli": "Persediaan barang dalam proses",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E4",
+   "name": "Pengemasan primer dan sekunder",
+   "varian": "strip dan blister · botol dan vial · dus dan kemasan serial",
+   "tujuan": "Mengemas bulk ke kemasan primer dan sekunder dengan nomor batch, kedaluwarsa, dan nomor serial",
+   "pemicu": "Bulk lolos uji",
+   "frek": "Per batch kemas",
+   "ue_ringkas": "Reject kemasan dan rekonsiliasi bahan cetak menentukan biaya kemasan per unit.",
+   "start": "Bulk produk tersedia",
+   "end": "Barang jadi menunggu rilis QA",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Supervisor kemas",
+     "text": "Menugaskan lini kemas dan mencetak nomor batch, tanggal produksi, dan kedaluwarsa.",
+     "doc": "Perintah kemas",
+     "data": "unit rencana",
+     "ue": "unit rencana = kg bulk ÷ isi per unit",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator kemas",
+     "text": "Mengemas dan mencatat unit baik, reject, dan bahan cetak terpakai, rusak, atau dikembalikan.",
+     "doc": "Catatan pengemasan",
+     "data": "unit baik, reject, bahan cetak",
+     "ue": "rekonsiliasi bahan cetak = terima − pakai − rusak − kembali",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf mutu",
+     "text": "Memeriksa kebenaran label, nomor batch, dan lembar brosur di lini.",
+     "doc": "Lembar pemeriksaan lini",
+     "data": "status periksa",
+     "ue": "salah label memicu pengemasan ulang",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Menyelesaikan biaya per unit termasuk kemasan dan memindahkan ke barang jadi karantina.",
+     "doc": "Kertas kerja biaya per unit",
+     "data": "biaya per unit",
+     "ue": "biaya = bulk + kemasan + upah + overhead",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat barang jadi menunggu rilis QA sebagai persediaan terpisah.",
+     "data": "nilai batch",
+     "ue": "nilai = unit × biaya per unit",
+     "sistem": "ERP farmasi",
+     "fsli": "Persediaan barang jadi (menunggu rilis)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E5",
+   "name": "Pengujian akhir dan pelulusan batch QA",
+   "varian": "uji mutu akhir · uji stabilitas · pelulusan batch oleh penanggung jawab",
+   "tujuan": "Menguji produk jadi, memeriksa catatan batch, dan meluluskan batch untuk dijual",
+   "pemicu": "Batch selesai dikemas",
+   "frek": "Per batch",
+   "ue_ringkas": "Batch yang gagal atau ditahan tidak bisa dijual; waktu rilis menambah hari persediaan.",
+   "start": "Batch dikemas",
+   "end": "Batch dirilis atau ditolak",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Analis QC",
+     "text": "Mengambil sampel batch dan menguji kadar, disolusi, keseragaman, dan sterilitas sesuai monografi.",
+     "doc": "Sertifikat analisis produk jadi",
+     "data": "hasil uji",
+     "ue": "batch lulus bila semua parameter memenuhi batas",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Analis QC",
+     "text": "Menyimpan sampel pertinggal dan memulai uji stabilitas.",
+     "doc": "Catatan sampel pertinggal",
+     "data": "jumlah sampel",
+     "ue": "biaya sampel = unit × biaya per unit",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Penanggung jawab QA",
+     "text": "Meninjau catatan batch dan hasil uji, lalu meluluskan atau menolak batch.",
+     "doc": "Sertifikat pelulusan batch",
+     "data": "status lulus",
+     "ue": "hanya batch lulus yang boleh dijual",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf QA",
+     "text": "Bila gagal: menyelidiki, memutuskan olah ulang atau pemusnahan, dan mencatat biaya.",
+     "doc": "Laporan penyimpangan",
+     "data": "unit olah ulang, musnah",
+     "ue": "kerugian = biaya unit × unit musnah",
+     "fsli": "Beban kerugian produksi abnormal",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan batch lulus ke persediaan barang jadi dan batch ditahan ke karantina.",
+     "data": "nilai batch lulus",
+     "ue": "barang jadi += batch lulus",
+     "sistem": "ERP farmasi",
+     "fsli": "Persediaan barang jadi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E6",
+   "name": "Penjualan: distributor, tender, dan pengakuan pendapatan",
+   "varian": "pedagang besar farmasi · rumah sakit dan program jaminan (tender) · apotek jaringan",
+   "tujuan": "Menjual ke distributor, rumah sakit, dan program jaminan dengan harga tender atau harga daftar, serta mengakui pendapatan",
+   "pemicu": "Pesanan masuk atau kontrak tender",
+   "frek": "Harian; tender tahunan",
+   "ue_ringkas": "Harga neto setelah diskon, rabat, dan retur; bauran produk dan saluran menggerakkan margin.",
+   "start": "Pesanan atau kontrak tender",
+   "end": "Barang dikirim dan pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf penjualan",
+     "text": "Menerima pesanan, memeriksa izin pembeli dan stok batch (FEFO), serta menetapkan harga sesuai saluran.",
+     "doc": "Pesanan penjualan",
+     "data": "unit, harga saluran",
+     "ue": "harga neto = harga daftar − diskon",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf logistik",
+     "text": "Mengirim dengan memilih batch yang kedaluwarsanya lebih dekat dan menjaga rantai dingin bila perlu.",
+     "doc": "Surat jalan, catatan suhu",
+     "data": "unit keluar, batch",
+     "ue": "FEFO: kedaluwarsa terdekat keluar dulu",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan penjualan",
+     "text": "Menghitung diskon, rabat, dan bonus volume yang mengurangi harga transaksi.",
+     "doc": "Kertas kerja rabat",
+     "data": "diskon, rabat",
+     "ue": "pendapatan neto = faktur − diskon − rabat terutang",
+     "fsli": "Liabilitas rabat dan diskon",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mengakui pendapatan penjualan dan memindahkan biaya unit ke beban pokok.",
+     "data": "pendapatan, biaya unit",
+     "ue": "beban pokok = unit × biaya per unit",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan penjualan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf piutang",
+     "text": "Mencatat piutang dan memantau umur; rumah sakit dan program jaminan biasanya membayar lebih lambat.",
+     "doc": "Daftar piutang",
+     "data": "piutang per pelanggan",
+     "ue": "umur piutang = tanggal bayar − tanggal faktur",
+     "fsli": "Piutang usaha",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Akuntan penjualan",
+     "text": "Jasa maklon: memproduksi batch atas bahan dan formula milik pihak lain; pendapatan jasa produksi diakui saat batch lulus dan diserahkan, tanpa beban pokok bahan.",
+     "doc": "Kontrak maklon",
+     "data": "batch maklon, tarif jasa",
+     "ue": "pendapatan maklon = batch × tarif jasa",
+     "fsli": "Pendapatan jasa maklon",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pemrosesan",
+     "actor": "Manajer pemasaran",
+     "text": "Mengelola tenaga detailing, sampel gratis, dan promosi ke dokter dan apotek; biaya dibebankan sebagai beban pemasaran periode berjalan, bukan biaya persediaan.",
+     "doc": "Anggaran pemasaran",
+     "data": "biaya detailing, sampel, promosi",
+     "ue": "beban pemasaran = detailing + sampel + promosi",
+     "fsli": "Beban pemasaran dan detailing",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E7",
+   "name": "Retur, kedaluwarsa, dan penarikan produk",
+   "varian": "retur distributor · barang kedaluwarsa · penarikan (recall)",
+   "tujuan": "Menerima retur dan menarik batch bermasalah, memusnahkan barang kedaluwarsa, dan memperbarui cadangan",
+   "pemicu": "Klaim retur, kedaluwarsa dekat, atau temuan mutu",
+   "frek": "Bulanan; penarikan insidental",
+   "ue_ringkas": "Retur dan kedaluwarsa menggerus pendapatan dan persediaan; estimasi retur harus diperbarui tiap periode.",
+   "start": "Retur diterima atau kedaluwarsa teridentifikasi",
+   "end": "Retur dan musnah tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf layanan pelanggan",
+     "text": "Menerima permintaan retur dan memeriksa alasan: kedaluwarsa dekat, rusak, atau penarikan.",
+     "doc": "Formulir retur",
+     "data": "unit retur, batch",
+     "ue": "tingkat retur = unit retur ÷ unit terjual",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Mengestimasi retur dan kedaluwarsa yang belum diterima dari riwayat dan mencatat liabilitas retur dan aset hak pengembalian.",
+     "doc": "Memo estimasi retur",
+     "data": "tingkat retur, nilai",
+     "ue": "liabilitas retur = pendapatan × tingkat retur",
+     "fsli": "Liabilitas retur",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Menerima barang retur ke karantina dan memutuskan olah ulang atau musnah.",
+     "doc": "Laporan retur",
+     "data": "unit olah ulang, musnah",
+     "ue": "kerugian = unit musnah × biaya unit",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menilai persediaan barang jadi mendekati kedaluwarsa dan mencadangkan penurunan nilainya.",
+     "doc": "Memo kedaluwarsa",
+     "data": "nilai stok dekat kedaluwarsa",
+     "ue": "cadangan = nilai buku × % peluang tak terjual",
+     "fsli": "Cadangan penurunan nilai persediaan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mengurangi pendapatan sebesar retur dan memperbarui persediaan.",
+     "data": "retur periode",
+     "ue": "pendapatan neto = pendapatan − retur",
+     "sistem": "ERP",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mencatat aset hak pengembalian atas barang yang diperkirakan kembali (biaya unit × unit retur diperkirakan) dan menguranginya dari beban pokok sementara.",
+     "doc": "Kertas kerja retur",
+     "data": "unit retur diperkirakan, biaya unit",
+     "ue": "aset hak pengembalian = unit retur diperkirakan × biaya unit",
+     "fsli": "Aset hak pengembalian",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E8",
+   "name": "Riset, pengembangan, dan registrasi produk baru",
+   "varian": "formula baru · bioekuivalensi · registrasi izin edar",
+   "tujuan": "Mengembangkan produk, menjalankan uji bioekuivalensi, dan mengajukan izin edar, serta menentukan perlakuan biaya",
+   "pemicu": "Keputusan produk baru",
+   "frek": "Per proyek",
+   "ue_ringkas": "Biaya riset dibebankan; biaya pengembangan dikapitalisasi hanya bila kriteria terpenuhi; amortisasi mengikuti umur komersial.",
+   "start": "Persetujuan proyek",
+   "end": "Izin edar terbit dan biaya dialokasikan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer riset",
+     "text": "Menyusun anggaran proyek: formulasi, uji stabilitas, bioekuivalensi, dan registrasi.",
+     "doc": "Anggaran proyek",
+     "data": "anggaran per tahap",
+     "ue": "biaya proyek = jam riset × tarif + biaya uji",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf proyek",
+     "text": "Mencatat biaya riset dan pengembangan per proyek serta memisahkan fase riset dan pengembangan.",
+     "doc": "Daftar biaya proyek",
+     "data": "biaya per fase",
+     "ue": "riset = beban; pengembangan = kapitalisasi bila memenuhi kriteria",
+     "fsli": "Biaya pengembangan dikapitalisasi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menentukan umur manfaat produk dan metode amortisasi setelah izin edar terbit.",
+     "doc": "Memo amortisasi",
+     "data": "umur manfaat",
+     "ue": "amortisasi = biaya ÷ umur manfaat",
+     "fsli": "Beban riset dan pengembangan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menguji penurunan nilai biaya pengembangan bila izin edar ditolak atau pasar tidak terbukti.",
+     "doc": "Memo penurunan nilai",
+     "data": "nilai buku",
+     "ue": "rugi = nilai buku − nilai terpulihkan",
+     "_t": "S",
+     "fsli": "Rugi penurunan nilai biaya pengembangan"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat biaya riset sebagai beban periode dan biaya pengembangan yang lolos kriteria sebagai aset.",
+     "data": "biaya periode",
+     "ue": "beban riset = biaya fase riset",
+     "sistem": "ERP proyek",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = harga neto (neto rabat dan retur) − (bahan aktif + eksipien dan kemasan + konversi + mutu) − royalti produk lisensi, ditambah pendapatan maklon. Di luar HPP: riset dan pengembangan, pemasaran dan detailing, distribusi, bunga, kurs.",
+  "nodes": [
+   {
+    "id": "gm",
+    "parent": null,
+    "label": "Laba kotor",
+    "formula": "pendapatan penjualan + pendapatan maklon − biaya per unit − royalti",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E6.4; PR-E6.6",
+    "_t": "N",
+    "i": "gm",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "asp",
+    "parent": "gm",
+    "label": "Harga neto per unit",
+    "formula": "harga saluran − rabat − estimasi retur",
+    "unit": "Rp/unit",
+    "lever": "harga",
+    "steps": "PR-E6.1; PR-E6.3",
+    "fsli": "Pendapatan penjualan",
+    "_t": "N",
+    "i": "asp"
+   },
+   {
+    "id": "ch",
+    "parent": "asp",
+    "label": "Bauran saluran",
+    "formula": "porsi distributor, tender, apotek",
+    "unit": "%",
+    "lever": "harga",
+    "steps": "PR-E6.1",
+    "_t": "N",
+    "i": "ch"
+   },
+   {
+    "id": "ret",
+    "parent": "asp",
+    "label": "Retur dan kedaluwarsa",
+    "formula": "unit retur ÷ unit terjual",
+    "unit": "%",
+    "lever": "harga",
+    "steps": "PR-E7.2",
+    "fsli": "Liabilitas retur",
+    "_t": "N",
+    "i": "ret"
+   },
+   {
+    "id": "cu",
+    "parent": "gm",
+    "label": "Biaya per unit",
+    "formula": "bahan + kemasan + konversi + mutu",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E4.4",
+    "_t": "N",
+    "i": "cu"
+   },
+   {
+    "id": "api",
+    "parent": "cu",
+    "label": "Bahan aktif per unit",
+    "formula": "kg API per unit × harga × kurs",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E1.3; PR-E2.1",
+    "fsli": "Persediaan bahan baku (termasuk karantina)",
+    "_t": "N",
+    "i": "api"
+   },
+   {
+    "id": "fx",
+    "parent": "gm",
+    "label": "Memo: efek kurs (di luar HPP)",
+    "formula": "(kurs bayar − kurs catat) × nominal",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E2.5",
+    "fsli": "Beban (pendapatan) selisih kurs",
+    "_t": "N",
+    "i": "fx"
+   },
+   {
+    "id": "exc",
+    "parent": "cu",
+    "label": "Eksipien dan kemasan per unit",
+    "formula": "Σ qty × harga",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E1.3; PR-E4.2",
+    "_t": "N",
+    "i": "exc"
+   },
+   {
+    "id": "y",
+    "parent": "cu",
+    "label": "Yield batch",
+    "formula": "unit jadi ÷ unit teoritis",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E3.3; PR-E3.5",
+    "fsli": "Beban kerugian produksi abnormal",
+    "_t": "N",
+    "i": "y"
+   },
+   {
+    "id": "rej",
+    "parent": "cu",
+    "label": "Reject kemasan",
+    "formula": "unit reject ÷ unit kemas",
+    "unit": "%",
+    "lever": "biaya",
+    "steps": "PR-E4.2",
+    "_t": "N",
+    "i": "rej"
+   },
+   {
+    "id": "conv",
+    "parent": "cu",
+    "label": "Konversi per unit",
+    "formula": "(upah + energi + penyusutan) ÷ unit",
+    "unit": "Rp/unit",
+    "lever": "kapasitas",
+    "steps": "PR-E3.6",
+    "_t": "N",
+    "i": "conv"
+   },
+   {
+    "id": "qa",
+    "parent": "cu",
+    "label": "Biaya mutu per unit",
+    "formula": "(QC + sampel + olah ulang) ÷ unit",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E5.1; PR-E5.2; PR-E5.4",
+    "_t": "N",
+    "i": "qa"
+   },
+   {
+    "id": "roy",
+    "parent": "gm",
+    "label": "Royalti per unit (beban pokok)",
+    "formula": "% × harga neto produk lisensi",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E1.4",
+    "fsli": "Beban royalti dan lisensi",
+    "_t": "N",
+    "i": "roy"
+   },
+   {
+    "id": "rd",
+    "parent": "gm",
+    "label": "Memo: riset dan pengembangan (di bawah laba kotor)",
+    "formula": "biaya riset + amortisasi ÷ unit",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E8.2; PR-E8.3",
+    "fsli": "Beban riset dan pengembangan",
+    "_t": "N",
+    "i": "rd"
+   },
+   {
+    "id": "wc",
+    "parent": "gm",
+    "label": "Memo: modal kerja",
+    "formula": "hari bahan + hari karantina + hari barang jadi + hari piutang",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "PR-E2.4; PR-E5.5; PR-E6.5",
+    "fsli": "Persediaan barang jadi",
+    "_t": "N",
+    "i": "wc"
+   },
+   {
+    "id": "rt",
+    "parent": "ret",
+    "label": "Aset hak pengembalian",
+    "formula": "unit retur diperkirakan × biaya unit",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "PR-E7.6",
+    "fsli": "Aset hak pengembalian",
+    "_t": "N",
+    "i": "rt"
+   },
+   {
+    "id": "mk",
+    "parent": "gm",
+    "label": "Pendapatan maklon",
+    "formula": "batch × tarif jasa",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E6.6",
+    "fsli": "Pendapatan jasa maklon",
+    "_t": "N",
+    "i": "mk"
+   },
+   {
+    "id": "mkt",
+    "parent": "gm",
+    "label": "Memo: pemasaran dan detailing (di bawah laba kotor)",
+    "formula": "detailing + sampel + promosi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E6.7",
+    "fsli": "Beban pemasaran dan detailing",
+    "_t": "N",
+    "i": "mkt"
+   }
+  ],
+  "catatan": "Margin farmasi digerakkan harga bahan aktif dan kurs, yield, dan bauran saluran; retur dan kedaluwarsa memotong pendapatan neto dengan jeda."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan penjualan",
+    "lk": "P&L",
+    "steps": "PR-E6.4",
+    "driver": "unit × harga neto",
+    "var": "volume, harga neto",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok penjualan – bahan dan konversi",
+    "lk": "P&L",
+    "steps": "PR-E6.4",
+    "driver": "unit × biaya per unit",
+    "var": "biaya per unit",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan bahan baku (termasuk karantina)",
+    "lk": "BS",
+    "steps": "PR-E2.3",
+    "driver": "qty × harga pokok",
+    "var": "hari bahan baku",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang dalam proses",
+    "lk": "BS",
+    "steps": "PR-E3.6",
+    "driver": "bahan + upah + overhead",
+    "var": "batch dalam proses",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang jadi (menunggu rilis)",
+    "lk": "BS",
+    "steps": "PR-E4.5",
+    "driver": "unit × biaya per unit",
+    "var": "hari rilis QA",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang jadi",
+    "lk": "BS",
+    "steps": "PR-E5.5",
+    "driver": "unit lulus × biaya",
+    "var": "hari barang jadi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Cadangan penurunan nilai persediaan",
+    "lk": "BS",
+    "steps": "PR-E7.4",
+    "driver": "nilai buku × % tak terjual",
+    "var": "kedaluwarsa dekat",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "PR-E6.5",
+    "driver": "faktur − pembayaran",
+    "var": "umur piutang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas rabat dan diskon",
+    "lk": "BS",
+    "steps": "PR-E6.3",
+    "driver": "faktur × % rabat",
+    "var": "rabat",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas retur",
+    "lk": "BS",
+    "steps": "PR-E7.2",
+    "driver": "pendapatan × tingkat retur",
+    "var": "tingkat retur",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang royalti dan lisensi",
+    "lk": "BS",
+    "steps": "PR-E1.4",
+    "driver": "% × penjualan produk lisensi",
+    "var": "royalti",
+    "_t": "R"
+   },
+   {
+    "fsli": "Biaya pengembangan dikapitalisasi",
+    "lk": "BS",
+    "steps": "PR-E8.2",
+    "driver": "biaya fase pengembangan",
+    "var": "umur manfaat",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban riset dan pengembangan",
+    "lk": "P&L",
+    "steps": "PR-E8.3; PR-E8.5",
+    "driver": "biaya fase riset + amortisasi",
+    "var": "riset",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban kerugian produksi abnormal",
+    "lk": "P&L",
+    "steps": "PR-E3.5; PR-E5.4",
+    "driver": "(yield standar − aktual) × biaya input",
+    "var": "yield",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban (pendapatan) selisih kurs",
+    "lk": "P&L",
+    "steps": "PR-E2.5",
+    "driver": "(kurs bayar − kurs catat) × nominal",
+    "var": "kurs",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban royalti dan lisensi",
+    "lk": "P&L",
+    "steps": "PR-E1.4",
+    "driver": "% × penjualan neto produk lisensi",
+    "var": "porsi produk lisensi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset hak pengembalian",
+    "lk": "BS",
+    "steps": "PR-E7.6",
+    "driver": "unit retur diperkirakan × biaya unit",
+    "var": "tingkat retur",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan jasa maklon",
+    "lk": "P&L",
+    "steps": "PR-E6.6",
+    "driver": "batch maklon × tarif jasa",
+    "var": "volume maklon",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pemasaran dan detailing",
+    "lk": "P&L",
+    "steps": "PR-E6.7",
+    "driver": "detailing + sampel + promosi",
+    "var": "tenaga detailing",
+    "_t": "R"
+   },
+   {
+    "fsli": "Rugi penurunan nilai biaya pengembangan",
+    "lk": "P&L",
+    "steps": "PR-E8.4",
+    "driver": "nilai buku − nilai terpulihkan",
+    "var": "izin edar ditolak",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Batch dirilis = batch masuk barang jadi",
+    "model": "jumlah unit di sertifikat pelulusan (PR-E5.3)",
+    "lapor": "Unit diterima gudang barang jadi (PR-E5.5)",
+    "selisih": "Selisih = unit hilang setelah rilis atau batch tertahan",
+    "status": "usulan"
+   },
+   {
+    "cek": "Keseimbangan unit per batch",
+    "model": "unit input − reject − sampel − dimusnahkan (PR-E3.3, PR-E4.2)",
+    "lapor": "Unit dikemas dan masuk gudang",
+    "selisih": "Selisih = unit tidak tercatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Persediaan bahan = hitung fisik",
+    "model": "kartu stok bahan (PR-E2.3) dikurangi pemakaian formula",
+    "lapor": "Berita acara opname fisik gudang bahan",
+    "selisih": "Selisih = pemakaian di luar formula atau susut",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan model = pendapatan di buku besar",
+    "model": "unit terkirim × harga neto (PR-E6.4)",
+    "lapor": "Akun pendapatan penjualan di buku besar",
+    "selisih": "Selisih = faktur tanpa pengiriman atau retur tak tercatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Liabilitas retur model = realisasi retur terukur",
+    "model": "pendapatan × tingkat retur (PR-E7.2)",
+    "lapor": "Nota retur diterima 12 bulan terakhir dan retur setelah periode di gudang karantina",
+    "selisih": "Selisih = estimasi tingkat retur terlalu tinggi atau rendah",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Belum ada angka klien. Batch yang belum dirilis QA tetap disajikan sebagai persediaan menunggu rilis, belum barang jadi."
+ }
+}

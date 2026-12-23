@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E12.GTV,c,Rp,Nilai transaksi bruto (GTV)
+L2.E12.KOMISI,c,Rp,Komisi dan take rate
+L2.E12.KOMISI_BATAL,c,Rp,Komisi batal
+L2.E12.PENGURANG_PROMO,c,Rp,Pengurang pendapatan: promo dan insentif kepada pelanggan
+L2.E12.BEBAN_PROMO,c,Rp,Beban pemasaran: kelebihan promo dan insentif di luar pengurang pendapatan
+L2.E12.PDPT_NETO,c,Rp,Pendapatan neto
+L2.E12.TAGIH_KREDIT,c,Rp,Tagihan kepada pelanggan korporat berkredit
+L2.E12.DANA_TITIPAN,c,Rp,Dana titipan pelanggan
+L2.E12.UTANG_PEMASOK,c,Rp,Utang pemasok dan merchant
+L2.E12.KAS_DIBATASI_E,c,Rp,Kas dibatasi di rekening penampung
+L2.E12.UPAH_VARIABEL,-,Rp,Upah pemandu dan tenaga lepas harian
+L2.E12.IDLE,-,Rp,Beban kapasitas layanan menganggur
+L2.E12.BIAYA_LANGSUNG,c,Rp,Biaya langsung per kanal
+L2.E10.PEL_TAGIH,"o,c",pelanggan,Pelanggan ditagih bulan ini
+L2.E10.PEL_AKHIR,"o,c",pelanggan,Pelanggan akhir bulan
+L2.E10.PDPT_TETAP,"o,c",Rp,Pendapatan paket tetap
+L2.E10.PDPT_PAKAI,"o,c",Rp,Pendapatan pemakaian berjenjang
+L2.E10.KREDIT_SLA,"o,c",Rp,Kredit SLA
+L2.E10.DISKON,"o,c",Rp,Diskon dan promo
+L2.E10.KEDALUWARSA,"o,c",Rp,Pendapatan saldo prabayar kedaluwarsa
+L2.E10.TERIMA_MUKA,"o,c",Rp,Kas diterima di muka dari pelanggan prabayar
+L2.E10.SALDO_MUKA,"o,c",Rp,Liabilitas kontrak prabayar
+L2.E10.ASET_BELUM_TAGIH,"o,c",Rp,Pendapatan pascabayar belum ditagih
+L2.E10.PDPT_NETO,"o,c",Rp,Pendapatan bersih
+L2.E10.TAGIH,"o,c",Rp,Tagihan terbit selain prabayar
+L2.E10.AMORT_KOMISI,"o,c",Rp,Amortisasi biaya memperoleh kontrak selama umur pelanggan
+L2.E10.KOMISI_PERP,"o,c",Rp,Komisi perpanjangan dibebankan
+L2.E10.ASET_KOMISI,"o,c",Rp,Aset biaya memperoleh kontrak
+L2.E10.BIAYA_JAM,-,Rp/jam,Biaya per jam tenaga teknologi
+L2.E10.KAPITAL_TOTAL,-,Rp,Total biaya pengembangan dikapitalisasi
+L2.E10.RD_TOTAL,-,Rp,Total beban penelitian dan pengembangan
+L2.E10.AMORT_PL,-,Rp,Amortisasi perangkat lunak ke beban pokok
+L2.E10.ASET_PL_SIAP,-,Rp,Perangkat lunak siap pakai
+L2.E10.BIAYA_PAKAI_O,o,Rp,Biaya per pemakaian per plan
+L2.E10.BIAYA_DUKUNGAN,o,Rp,Biaya dukungan pelanggan
+L2.E10.POOL_SDM_OPS,-,Rp,Biaya SDM operasi layanan
+L2.E10.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E10.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E10.OVH_PLAN,o,Rp,Overhead per plan
+L2.E10.HPP_O,o,Rp,Beban pokok langsung per plan

@@ -1,0 +1,25 @@
+nama,id,lama,baru
+lembar dibeli dari anggaran dikurangi biaya transaksi,L3.OPS64.LEMBAR_BELI_MODEL,L3.OPS64.ANGGARAN_INVESTASI[b] / L2.E9.HARGA_BELI[b],(L3.OPS64.ANGGARAN_INVESTASI[b] - L3.OPS64.TRANS_MODEL[b]) / L2.E9.HARGA_BELI[b]
+persentase kepemilikan dari lembar awal bulan,L3.OPS64.PERSEN_DIMILIKI,L2.E9.LEMBAR_AKHIR[b] / L3.OPS64.LEMBAR_BEREDAR[b],AWAL(L2.E9.LEMBAR_AKHIR[b]) / L3.OPS64.LEMBAR_BEREDAR[b]
+biaya transaksi penyertaan metode biaya tidak dikapitalisasi,L2.E9.AKUIS_PNY, + L2.E9.TRANS[b: L2.E9.METODE=BIAYA],
+biaya transaksi NW_OCI tidak dikapitalisasi,L2.E9.AKUIS_NW, + L2.E9.TRANS[b: L2.E9.METODE=NW_OCI],
+biaya transaksi dibebankan untuk NW_OCI bukan NW_LR,L2.E9.BEBAN_TRANS,L2.E9.TRANS[b: L2.E9.METODE=NW_LR],L2.E9.TRANS[b: L2.E9.METODE=NW_OCI]
+dividen memakai lembar akhir bulan bukan lembar awal,L2.E9.DIVIDEN,L2.E9.DPS[b] * AWAL(L2.E9.LEMBAR_AKHIR[b]),L2.E9.DPS[b] * L2.E9.LEMBAR_AKHIR[b]
+dividen investee ekuitas ikut diakui sebagai pendapatan,L2.E9.DIV_PDPT,L2.E9.DIVIDEN[b: L2.E9.METODE=BIAYA],L2.E9.DIVIDEN[b: L2.E9.METODE=BIAYA] + L2.E9.DIVIDEN[b: L2.E9.METODE=EKUITAS]
+piutang dividen tanpa batas saldo bulan lalu ditambah dividen,L2.E9.PIUT_DIV,"MIN(AWAL(L2.E9.PIUT_DIV[b]) + L2.E9.DIV_DEKL[b], L2.E9.DIV_DEKL[b] * L2.E9.HARI_KAS_DIV[b] / L1.1.HARI_KAL)",L2.E9.DIV_DEKL[b] * L2.E9.HARI_KAS_DIV[b] / L1.1.HARI_KAL
+dividen ekuitas tidak mengurangi nilai tercatat penyertaan,L2.E9.NILAI_PNY, - L2.E9.DIV_POTONG[b] - L2.E9.BEBAN_PENURUNAN[b], - L2.E9.BEBAN_PENURUNAN[b]
+porsi dilepas dibagi lembar akhir bukan lembar awal,L2.E9.PORSI_LEPAS,L2.E9.LEMBAR_JUAL[b] / AWAL(L2.E9.LEMBAR_AKHIR[b]),L2.E9.LEMBAR_JUAL[b] / L2.E9.LEMBAR_AKHIR[b]
+pelepasan penyertaan ekuitas tidak mengurangi nilai tercatat,L2.E9.LEPAS_PNY_G,L2.E9.LEPAS_PNY[b: L2.E9.METODE=BIAYA] + L2.E9.LEPAS_PNY[b: L2.E9.METODE=EKUITAS],L2.E9.LEPAS_PNY[b: L2.E9.METODE=BIAYA]
+hasil pelepasan NW_OCI ikut laba rugi,L2.E9.LABA_LEPAS,L2.E9.HASIL_LEPAS[b: L2.E9.METODE=NW_LR] - L2.E9.LEPAS_PNY_G[b],L2.E9.HASIL_LEPAS[b: L2.E9.METODE=NW_LR] + L2.E9.HASIL_LEPAS[b: L2.E9.METODE=NW_OCI] - L2.E9.LEPAS_PNY_G[b]
+nilai wajar akhir memakai lembar awal bulan,L2.E9.UBAH_NW,L2.E9.LEMBAR_AKHIR[b] * L2.E9.HARGA_AKHIR[b],AWAL(L2.E9.LEMBAR_AKHIR[b]) * L2.E9.HARGA_AKHIR[b]
+OCI lupa selisih pelepasan NW_OCI,L2.E9.OCI_NW, + L2.E9.HASIL_LEPAS[b: L2.E9.METODE=NW_OCI] - L2.E9.LEPAS_NW[b: L2.E9.METODE=NW_OCI],
+bunga obligasi dari nilai tercatat akhir bukan awal,L2.E9.BUNGA_SURAT,AWAL(L2.E9.NILAI_NW[b]) * L2.E9.KUPON_PCT[b],L2.E9.NILAI_NW[b] * L2.E9.KUPON_PCT[b]
+penurunan nilai diukur dari nilai tercatat awal bulan,L3.OPS64.PENURUNAN_MODEL,L2.E9.NILAI_SEBELUM_PNY[b] - L3.OPS64.TERPULIHKAN[b],AWAL(L2.E9.NILAI_PNY[b]) - L3.OPS64.TERPULIHKAN[b]
+bunga pinjaman anak dari pokok akhir bukan awal,L2.E9.BUNGA_ANAK,AWAL(L2.E9.POKOK[q]) * L2.E9.SUKU_EFEKTIF[q],L2.E9.POKOK[q] * L2.E9.SUKU_EFEKTIF[q]
+cadangan kerugian kredit dari pokok awal bukan akhir,L2.E9.CKPN_SALDO,L2.E9.POKOK[q] * L2.E9.CKPN_PCT[q],AWAL(L2.E9.POKOK[q]) * L2.E9.CKPN_PCT[q]
+PPh final saham dari seluruh hasil pelepasan bukan hasil bursa,L2.E9.PPH_FINAL_HITUNG,JUMLAH_b(L2.E9.HASIL_BURSA[b]) * L2.E9.TARIF_FINAL_SAHAM,JUMLAH_b(L2.E9.HASIL_LEPAS_TOTAL[b]) * L2.E9.TARIF_FINAL_SAHAM
+koreksi fiskal lupa mengeluarkan bagian laba,L2.E9.KOREKSI_TOTAL, - JUMLAH_b(L2.E9.BAGIAN_LABA[b]),
+koreksi fiskal laba pelepasan tanpa porsi bursa,L2.E9.KOREKSI_TOTAL,JUMLAH_b(L2.E9.LABA_LEPAS[b] * L2.E9.PORSI_BURSA[b]),JUMLAH_b(L2.E9.LABA_LEPAS[b])
+kas diterima dari investasi lupa biaya jasa pendukung,L2.E9.KAS_TERIMA_OPS, - L2.E9.BEBAN_PENDUKUNG,
+pendapatan investasi di bawah laba usaha memakai porsi usaha,L2.E9.IF_PDPT_INVESTASI_LAIN,L2.E9.PDPT_INV_TOTAL * (L1.0.SATU - L2.E9.POSISI_USAHA),L2.E9.PDPT_INV_TOTAL * L2.E9.POSISI_USAHA
+beban pokok lupa penyusutan aset hak guna pabrik,L2.E9.IF_SDM_DISERAP, + L1.12.PENY_ROU_TUJUAN[u=PABRIK],

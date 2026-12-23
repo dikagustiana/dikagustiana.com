@@ -1,0 +1,250 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,10
+L1.1.HARI_LIBUR,,2027-02,8
+L1.1.HARI_LIBUR,,2027-03,13
+L1.1.INFLASI,,2027-01,0.003
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.003
+L1.1.NAIK_UPAH,,2027-01,0.065
+L1.1.KURS,,2027-01,16200
+L1.1.KURS,,2027-02,16350
+L1.1.KURS,,2027-03,16300
+L3.PRD61.VOL_JUAL_PC,p=unit rakitan|c=dealer resmi,2027-01,230
+L3.PRD61.VOL_JUAL_PC,p=unit rakitan|c=dealer resmi,2027-02,280
+L3.PRD61.VOL_JUAL_PC,p=unit rakitan|c=dealer resmi,2027-03,310
+L3.PRD61.VOL_JUAL_PC,p=unit rakitan|c=penjualan armada,2027-01,40
+L3.PRD61.VOL_JUAL_PC,p=unit rakitan|c=penjualan armada,2027-02,50
+L3.PRD61.VOL_JUAL_PC,p=unit rakitan|c=penjualan armada,2027-03,50
+L3.PRD61.VOL_JUAL_PC,p=suku cadang purna jual|c=dealer resmi,2027-01,11000
+L3.PRD61.VOL_JUAL_PC,p=suku cadang purna jual|c=dealer resmi,2027-02,11500
+L3.PRD61.VOL_JUAL_PC,p=suku cadang purna jual|c=dealer resmi,2027-03,13000
+L3.PRD61.HARGA_DAFTAR,p=unit rakitan|c=dealer resmi,*,198000000
+L3.PRD61.HARGA_DAFTAR,p=unit rakitan|c=penjualan armada,*,190000000
+L3.PRD61.HARGA_DAFTAR,p=suku cadang purna jual|c=dealer resmi,*,480000
+L3.PRD61.HARGA_DAFTAR,p=unit rakitan|c=dealer resmi,2027-03,201000000
+L3.PRD61.INSENTIF_DEALER,p=unit rakitan|c=dealer resmi,*,0.04
+L3.PRD61.INSENTIF_DEALER,p=unit rakitan|c=penjualan armada,*,0.06
+L3.PRD61.INSENTIF_DEALER,p=suku cadang purna jual|c=dealer resmi,*,0.08
+L3.PRD61.INSENTIF_DEALER,p=unit rakitan|c=dealer resmi,2027-01,0.05
+L3.PRD61.INSENTIF_DEALER,p=unit rakitan|c=dealer resmi,2027-02,0.04
+L3.PRD61.INSENTIF_DEALER,p=unit rakitan|c=dealer resmi,2027-03,0.04
+L3.PRD61.HARI_INSENTIF,p=unit rakitan,*,45
+L3.PRD61.HARI_INSENTIF,p=suku cadang purna jual,*,30
+L3.PRD61.RETUR_DEALER,p=unit rakitan|c=dealer resmi,*,0.002
+L3.PRD61.RETUR_DEALER,p=suku cadang purna jual|c=dealer resmi,*,0.015
+L3.PRD61.PPNBM_TARIF_PRODUK,p=unit rakitan,*,0.15
+L3.PRD61.HARI_SETOR_PPNBM_PRODUK,p=unit rakitan,*,30
+L2.E2.HARI_LIAB_RETUR,p=unit rakitan,*,30
+L2.E2.HARI_LIAB_RETUR,p=suku cadang purna jual,*,30
+L2.E2.HAK_KEMBALI_PCT,p=unit rakitan,*,0.95
+L2.E2.HAK_KEMBALI_PCT,p=suku cadang purna jual,*,0.8
+L3.PRD61.GARANSI_PER_UNIT,p=unit rakitan,*,1500000
+L3.PRD61.GARANSI_PER_UNIT,p=suku cadang purna jual,*,6000
+L3.PRD61.PELUANG_RECALL,p=unit rakitan,*,0.004
+L3.PRD61.BIAYA_RECALL_UNIT,p=unit rakitan,*,8000000
+L3.PRD61.GARANSI_PAKAI_PRODUK,p=unit rakitan,*,0.08
+L3.PRD61.GARANSI_PAKAI_PRODUK,p=suku cadang purna jual,*,0.1
+L3.PRD61.LINI_PUSAT,s=press dan las,*,2
+L3.PRD61.SHIFT_PUSAT,s=press dan las,*,2
+L3.PRD61.JAM_SHIFT_PUSAT,s=press dan las,*,7.5
+L3.PRD61.KAP_JAM_PUSAT,s=press dan las,*,0.833333333333
+L3.PRD61.HENTI_PUSAT,s=press dan las,*,0.08
+L3.PRD61.ORANG_PUSAT,s=press dan las,*,6
+L3.PRD61.LINI_PUSAT,s=cat,*,1
+L3.PRD61.SHIFT_PUSAT,s=cat,*,2
+L3.PRD61.JAM_SHIFT_PUSAT,s=cat,*,7.5
+L3.PRD61.KAP_JAM_PUSAT,s=cat,*,1.428571428571
+L3.PRD61.HENTI_PUSAT,s=cat,*,0.08
+L3.PRD61.ORANG_PUSAT,s=cat,*,6
+L3.PRD61.LINI_PUSAT,s=rakit dan uji akhir,*,1
+L3.PRD61.SHIFT_PUSAT,s=rakit dan uji akhir,*,2
+L3.PRD61.JAM_SHIFT_PUSAT,s=rakit dan uji akhir,*,7.5
+L3.PRD61.KAP_JAM_PUSAT,s=rakit dan uji akhir,*,1.25
+L3.PRD61.HENTI_PUSAT,s=rakit dan uji akhir,*,0.06
+L3.PRD61.ORANG_PUSAT,s=rakit dan uji akhir,*,26
+L3.PRD61.KAP_NORMAL_PABRIK,,*,0.85
+L3.PRD61.JAM_MESIN_UNIT_PS,p=unit rakitan|s=press dan las,*,1.2
+L3.PRD61.JAM_MESIN_UNIT_PS,p=unit rakitan|s=cat,*,0.7
+L3.PRD61.JAM_MESIN_UNIT_PS,p=unit rakitan|s=rakit dan uji akhir,*,0.8
+L3.PRD61.JAM_ORANG_UNIT_PS,p=unit rakitan|s=press dan las,*,6
+L3.PRD61.JAM_ORANG_UNIT_PS,p=unit rakitan|s=cat,*,4
+L3.PRD61.JAM_ORANG_UNIT_PS,p=unit rakitan|s=rakit dan uji akhir,*,16
+L3.PRD61.REJECT_PS,p=unit rakitan|s=press dan las,*,0.003
+L3.PRD61.REJECT_PS,p=unit rakitan|s=cat,*,0.005
+L3.PRD61.REJECT_PS,p=unit rakitan|s=rakit dan uji akhir,*,0.002
+L3.PRD61.REWORK_PRODUK,p=unit rakitan,*,0.01
+L2.E2.TIDAK_LEWAT,p=suku cadang purna jual|s=press dan las,*,YA
+L2.E2.TIDAK_LEWAT,p=suku cadang purna jual|s=cat,*,YA
+L2.E2.TIDAK_LEWAT,p=suku cadang purna jual|s=rakit dan uji akhir,*,YA
+L2.E2.SHIFT_CADANGAN,s=rakit dan uji akhir,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=rakit dan uji akhir,*,180000000
+L2.E2.BASIS_UPAH,s=cat,*,JAM
+L2.E2.HC_HARIAN,,*,10
+L1.9.TARIF_JAM_HARIAN,,*,30000
+L2.E2.LUAS_PRODUK,p=unit rakitan,*,18000
+L2.E2.LUAS_PRODUK,p=suku cadang purna jual,*,3000
+L3.PRD61.ENERGI_PS,p=unit rakitan|s=press dan las|j=listrik pabrik,*,120
+L3.PRD61.ENERGI_PS,p=unit rakitan|s=cat|j=listrik pabrik,*,180
+L3.PRD61.ENERGI_PS,p=unit rakitan|s=rakit dan uji akhir|j=listrik pabrik,*,60
+L3.PRD61.HARGA_LISTRIK,j=listrik pabrik,*,1500
+L3.PRD61.RESEP_UNIT_LOKAL,,*,1
+L3.PRD61.RESEP_UNIT_KIT,,*,1
+L3.PRD61.RESEP_UNIT_CAT,,*,14
+L3.PRD61.RESEP_SUKU_CADANG,,*,1
+L3.PRD61.SELISIH_PAKAI_M,m=komponen lokal,*,0.005
+L3.PRD61.SELISIH_PAKAI_M,m=cat dan bahan habis,*,0.03
+L3.PRD61.HARGA_KOMPONEN,,2027-01,16500000
+L3.PRD61.HARGA_KOMPONEN,,2027-02,16500000
+L3.PRD61.HARGA_KOMPONEN,,2027-03,16800000
+L3.PRD61.HARGA_CAT,,*,160000
+L3.PRD61.HARGA_SUKU_CADANG_BELI,,*,345000
+L3.PRD61.HARGA_PABEAN_KIT,,*,7500
+L3.PRD61.TARIF_BEA_KIT,,*,0.1
+L3.PRD61.KURS_CATAT,,*,16100
+L3.PRD61.DIO_BAHAN_M,m=komponen lokal,*,10
+L3.PRD61.DIO_BAHAN_M,m=kit terurai impor,*,30
+L3.PRD61.DIO_BAHAN_M,m=suku cadang beli jadi,*,10
+L3.PRD61.DIO_BAHAN_M,m=cat dan bahan habis,*,15
+L3.PRD61.USANG_BAHAN,m=komponen lokal,*,0.01
+L3.PRD61.USANG_BAHAN,m=kit terurai impor,*,0.005
+L3.PRD61.USANG_BAHAN,m=suku cadang beli jadi,*,0.02
+L3.PRD61.DIO_JADI_PRODUK,p=unit rakitan,*,10
+L3.PRD61.DIO_JADI_PRODUK,p=suku cadang purna jual,*,45
+L3.PRD61.HARI_WIP_PRODUK,p=unit rakitan,*,3
+L3.PRD61.USANG_JADI,p=unit rakitan,*,0.005
+L3.PRD61.USANG_JADI,p=suku cadang purna jual,*,0.03
+L3.PRD61.AFKIR_PRODUK,p=suku cadang purna jual,*,0.002
+L3.PRD61.LISTRIK_POOL,,*,350000000
+L3.PRD61.PEML_MESIN_POOL,,*,250000000
+L3.PRD61.PEML_BANGUNAN_POOL,,*,80000000
+L3.PRD61.MUTU_POOL,,*,300000000
+L3.PRD61.ASURANSI_POOL,,*,120000000
+L3.PRD61.PORSI_BERSAMA_PABRIK,,*,1
+L2.E2.POOL_AIR_DASAR,,*,60000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,60000000
+L2.E2.POOL_LISTRIK_TARIF,,*,150000
+L2.E2.POOL_AIR_TARIF,,*,20000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,80000
+L2.E2.POOL_VAR_PCT,g=listrik pabrik,*,0.4
+L2.E2.POOL_VAR_PCT,g=air dan utilitas,*,0.3
+L2.E2.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.3
+L1.9.HC_DASAR,k=LANGSUNG,*,80
+L1.9.GAJI_POKOK,k=LANGSUNG,*,5200000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.08
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,40
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,25
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,11000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1500000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,30
+L1.9.GAJI_POKOK,k=JUAL,*,8000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,30
+L1.9.GAJI_POKOK,k=UMUM,*,12000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,40000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,60000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,120000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,15000000
+L1.8.KIRIM_UNIT,c=penjualan armada,*,1200000
+L1.8.KOMISI_PCT,c=penjualan armada,*,0.005
+L1.8.PROMOSI_DASAR,,*,900000000
+L1.8.LISTING,c=dealer resmi,2027-01,400000000
+L1.8.LISTING,c=dealer resmi,2027-02,300000000
+L1.8.LISTING,c=dealer resmi,2027-03,500000000
+L1.14.DSO,c=dealer resmi,*,30
+L1.13.PORSI_KENA_PPN,c=dealer resmi,*,1
+L1.14.CKPN_PCT,c=dealer resmi,*,0.005
+L1.14.DSO,c=penjualan armada,*,45
+L1.13.PORSI_KENA_PPN,c=penjualan armada,*,1
+L1.14.CKPN_PCT,c=penjualan armada,*,0.01
+L1.14.DPO_BAHAN,,*,40
+L1.14.DPO_LAIN,,*,25
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,25000000
+L1.13.PPH25,,2027-01,900000000
+L1.15.PDPT_BUNGA,,2027-01,15000000
+L1.13.KOREKSI,,2027-02,25000000
+L1.13.PPH25,,2027-02,900000000
+L1.15.PDPT_BUNGA,,2027-02,15000000
+L1.13.KOREKSI,,2027-03,25000000
+L1.13.PPH25,,2027-03,900000000
+L1.15.PDPT_BUNGA,,2027-03,15000000
+L1.13.DIVIDEN,,2027-03,8000000000
+L1.11.TUJUAN,"a=lini press, las, dan cat",*,PABRIK
+L1.11.UMUR,"a=lini press, las, dan cat",*,120
+L1.11.TGL,"a=lini press, las, dan cat",*,2022-01
+L1.11.HARGA_AWAL,"a=lini press, las, dan cat",*,60000000000
+L1.11.AKUM_AWAL,"a=lini press, las, dan cat",*,30000000000
+L1.11.TUJUAN,a=lini rakit dan fasilitas uji,*,PABRIK
+L1.11.UMUR,a=lini rakit dan fasilitas uji,*,120
+L1.11.TGL,a=lini rakit dan fasilitas uji,*,2023-07
+L1.11.HARGA_AWAL,a=lini rakit dan fasilitas uji,*,35000000000
+L1.11.AKUM_AWAL,a=lini rakit dan fasilitas uji,*,14000000000
+L1.11.TUJUAN,a=perkakas dan cetakan model berjalan,*,PABRIK
+L1.11.UMUR,a=perkakas dan cetakan model berjalan,*,60
+L1.11.TGL,a=perkakas dan cetakan model berjalan,*,2024-01
+L1.11.HARGA_AWAL,a=perkakas dan cetakan model berjalan,*,20000000000
+L1.11.AKUM_AWAL,a=perkakas dan cetakan model berjalan,*,12000000000
+L1.11.TUJUAN,a=perkakas dan cetakan model baru,*,PABRIK
+L1.11.UMUR,a=perkakas dan cetakan model baru,*,48
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,200000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,2000000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,800000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,1000000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,500000000
+L1.11.CAPEX,a=perkakas dan cetakan model baru,2027-01,4000000000
+L1.11.CAPEX,a=perkakas dan cetakan model baru,2027-02,3000000000
+L1.11.BULAN_SIAP,a=perkakas dan cetakan model baru,*,2027-03
+L1.12.TUJUAN_SEWA,l=gudang suku cadang,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang suku cadang,*,2027-02
+L1.12.MASA_SEWA,l=gudang suku cadang,*,36
+L1.12.DISKONTO,l=gudang suku cadang,*,0.11
+L1.12.BAYAR_SEWA,l=gudang suku cadang,2027-02,120000000
+L1.12.BAYAR_SEWA,l=gudang suku cadang,2027-03,120000000
+L1.12.PREPAID_BAYAR,,2027-01,1440000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.BUNGA_PCT,f=rekening koran,*,0.115
+L1.12.CAIR,f=kredit investasi,2027-01,5000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,800000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,800000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,800000000
+L1.12.PLAFON,f=rekening koran,*,40000000000
+L1.12.KAS_MIN,,*,10000000000

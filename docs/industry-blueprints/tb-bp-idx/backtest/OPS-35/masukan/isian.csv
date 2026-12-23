@@ -1,0 +1,432 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,18000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,6000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,2000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1500000
+L1.10.TI_DASAR,d=keuangan dan umum,*,4000000
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=rak dan alat angkut gudang,*,PABRIK
+L1.11.UMUR,a=rak dan alat angkut gudang,*,120
+L1.11.TGL,a=rak dan alat angkut gudang,*,2022-01
+L1.11.HARGA_AWAL,a=rak dan alat angkut gudang,*,720000000
+L1.11.AKUM_AWAL,a=rak dan alat angkut gudang,*,360000000
+L1.11.TUJUAN,a=forklift dan rak baru,*,PABRIK
+L1.11.UMUR,a=forklift dan rak baru,*,60
+L1.11.NILAI_SISA,a=forklift dan rak baru,*,30000000
+L1.11.TUJUAN,a=kendaraan operasional lama,*,JUAL
+L1.11.UMUR,a=kendaraan operasional lama,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional lama,*,48000000
+L1.11.TGL,a=kendaraan operasional lama,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional lama,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan operasional lama,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=forklift dan rak baru,2027-01,100000000
+L1.11.CAPEX,a=forklift dan rak baru,2027-02,250000000
+L1.11.BULAN_SIAP,a=forklift dan rak baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional lama,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional lama,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=kantor penjualan cabang,*,JUAL
+L1.12.MULAI_SEWA,l=kantor penjualan cabang,*,2027-02
+L1.12.MASA_SEWA,l=kantor penjualan cabang,*,24
+L1.12.DISKONTO,l=kantor penjualan cabang,*,0.12
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,2000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,10000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,10000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,2000000
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,10000000
+L1.13.KOREKSI,,2027-02,2000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,2000000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,9000000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.9.HC_DASAR,k=LANGSUNG,*,10
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,4
+L1.9.HC_DASAR,k=STAF_PABRIK,*,4
+L1.9.HC_DASAR,k=JUAL,*,18
+L1.9.HC_DASAR,k=UMUM,*,9
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4200000
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4500000
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7500000
+L1.9.GAJI_POKOK,k=JUAL,*,8000000
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.12.BAYAR_SEWA,l=kantor penjualan cabang,2027-02,15000000
+L1.12.BAYAR_SEWA,l=kantor penjualan cabang,2027-03,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,20000000
+L1.13.PPH25,,2027-01,70000000
+L1.13.PPH25,,2027-02,70000000
+L1.13.PPH25,,2027-03,70000000
+L1.13.DIVIDEN,,2027-03,500000000
+L1.8.PROMOSI_DASAR,,*,30000000
+L1.8.LISTING,c=stockist dan reseller,2027-01,12000000
+L1.8.LISTING,c=stockist dan reseller,2027-02,12000000
+L1.8.LISTING,c=stockist dan reseller,2027-03,8000000
+L1.14.DPO_BAHAN,,*,30
+L1.12.KAS_MIN,,*,1500000000
+L1.12.PLAFON,f=rekening koran,*,3000000000
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.14.DSO,c=pabrik,*,45
+L1.14.DSO,c=proyek,*,60
+L1.14.DSO,c=stockist dan reseller,*,30
+L1.14.CKPN_PCT,c=pabrik,*,0.003
+L1.14.CKPN_PCT,c=proyek,*,0.01
+L1.14.CKPN_PCT,c=stockist dan reseller,*,0.005
+L1.14.UM_PELANGGAN,c=proyek,2027-01,250000000
+L1.14.UM_PELANGGAN,c=proyek,2027-02,400000000
+L1.14.UM_PELANGGAN,c=proyek,2027-03,200000000
+L1.14.UM_PEMASOK,,2027-01,20000000
+L1.14.UM_PEMASOK,,2027-02,20000000
+L1.14.UM_PEMASOK,,2027-03,15000000
+L1.13.PORSI_KENA_PPN,c=pabrik,*,1
+L1.13.PORSI_KENA_PPN,c=proyek,*,1
+L1.13.PORSI_KENA_PPN,c=stockist dan reseller,*,1
+L1.1.KURS,,2027-01,16000
+L1.1.KURS,,2027-02,16350
+L1.1.KURS,,2027-03,16200
+L2.E1.RETUR_PCT,p=bearing dan perkakas|c=pabrik,*,0.004
+L2.E1.RETUR_PCT,p=bearing dan perkakas|c=proyek,*,0.006
+L2.E1.RETUR_PCT,p=bearing dan perkakas|c=stockist dan reseller,*,0.008
+L2.E1.RETUR_PCT,p=valve dan kabel|c=pabrik,*,0.006
+L2.E1.RETUR_PCT,p=valve dan kabel|c=proyek,*,0.01
+L2.E1.RETUR_PCT,p=valve dan kabel|c=stockist dan reseller,*,0.006
+L2.E1.RETUR_PCT,p=bahan kimia|c=pabrik,*,0.003
+L2.E1.RETUR_PCT,p=bahan kimia|c=proyek,*,0.004
+L2.E1.RETUR_PCT,p=bahan kimia|c=stockist dan reseller,*,0.005
+L2.E1.RETUR_PCT,p=alat safety dan suku cadang|c=pabrik,*,0.008
+L2.E1.RETUR_PCT,p=alat safety dan suku cadang|c=proyek,*,0.01
+L2.E1.RETUR_PCT,p=alat safety dan suku cadang|c=stockist dan reseller,*,0.012
+L2.E1.LAYAK_PCT,p=bearing dan perkakas,*,0.8
+L2.E1.LAYAK_PCT,p=valve dan kabel,*,0.6
+L2.E1.LAYAK_PCT,p=bahan kimia,*,0.5
+L2.E1.LAYAK_PCT,p=alat safety dan suku cadang,*,0.7
+L2.E1.PROMO_PCT,p=alat safety dan suku cadang|c=stockist dan reseller,*,0.02
+L2.E1.KOMISI_SALURAN_PCT,c=proyek,*,0.015
+L2.E1.BEBAN_JUAL_LAIN,c=proyek,2027-01,25000000
+L2.E1.BEBAN_JUAL_LAIN,c=proyek,2027-02,30000000
+L2.E1.BEBAN_JUAL_LAIN,c=proyek,2027-03,20000000
+L2.E1.UKURAN_DROP,c=pabrik,*,120
+L2.E1.KAP_MUAT,c=pabrik,*,1200
+L2.E1.PERAWATAN_KM,c=pabrik,*,1200
+L2.E1.TARIF_ANGKUT,c=pabrik,*,2500
+L2.E1.UKURAN_DROP,c=proyek,*,80
+L2.E1.KAP_MUAT,c=proyek,*,600
+L2.E1.PERAWATAN_KM,c=proyek,*,1200
+L2.E1.TARIF_ANGKUT,c=proyek,*,3500
+L2.E1.UKURAN_DROP,c=stockist dan reseller,*,300
+L2.E1.KAP_MUAT,c=stockist dan reseller,*,2000
+L2.E1.PERAWATAN_KM,c=stockist dan reseller,*,1200
+L2.E1.TARIF_ANGKUT,c=stockist dan reseller,*,1800
+L2.E1.HARGA_BBM,,*,6800
+L2.E1.SHIFT,s=terima,*,1
+L2.E1.JAM_SHIFT,s=terima,*,8
+L2.E1.LINI,s=terima,*,1
+L2.E1.KAP_JAM,s=terima,*,260
+L2.E1.ORANG_PER_LINI,s=terima,*,2
+L2.E1.BASIS_UPAH,s=terima,*,BORONG
+L2.E1.HENTI_PCT,s=terima,*,0.05
+L2.E1.SHIFT,s=simpan,*,1
+L2.E1.JAM_SHIFT,s=simpan,*,8
+L2.E1.LINI,s=simpan,*,1
+L2.E1.KAP_JAM,s=simpan,*,300
+L2.E1.ORANG_PER_LINI,s=simpan,*,1
+L2.E1.BASIS_UPAH,s=simpan,*,BULANAN
+L2.E1.SHIFT,s=ambil dan kemas,*,1
+L2.E1.JAM_SHIFT,s=ambil dan kemas,*,8
+L2.E1.LINI,s=ambil dan kemas,*,1
+L2.E1.KAP_JAM,s=ambil dan kemas,*,260
+L2.E1.ORANG_PER_LINI,s=ambil dan kemas,*,2
+L2.E1.BASIS_UPAH,s=ambil dan kemas,*,JAM
+L2.E1.HENTI_PCT,s=ambil dan kemas,*,0.1
+L2.E1.SHIFT,s=muat dan kirim,*,1
+L2.E1.JAM_SHIFT,s=muat dan kirim,*,8
+L2.E1.LINI,s=muat dan kirim,*,1
+L2.E1.KAP_JAM,s=muat dan kirim,*,300
+L2.E1.ORANG_PER_LINI,s=muat dan kirim,*,3
+L2.E1.BASIS_UPAH,s=muat dan kirim,*,JAM
+L2.E1.HENTI_PCT,s=muat dan kirim,*,0.05
+L2.E1.SHIFT,s=retur,*,1
+L2.E1.JAM_SHIFT,s=retur,*,8
+L2.E1.LINI,s=retur,*,1
+L2.E1.KAP_JAM,s=retur,*,20
+L2.E1.ORANG_PER_LINI,s=retur,*,1
+L2.E1.BASIS_UPAH,s=retur,*,JAM
+L2.E1.BOBOT_MASUK,s=terima,*,1
+L2.E1.BOBOT_MASUK,s=simpan,*,1
+L2.E1.BOBOT_KELUAR,s=ambil dan kemas,*,1
+L2.E1.BOBOT_KELUAR,s=muat dan kirim,*,1
+L2.E1.BOBOT_RETUR,s=retur,*,1
+L2.E1.BOBOT_RETUR,s=simpan,*,0.5
+L2.E1.TARIF_BORONG,s=terima,*,400
+L2.E1.JAM_MESIN_UNIT,p=bearing dan perkakas|s=terima,*,0.002
+L2.E1.JAM_MESIN_UNIT,p=valve dan kabel|s=terima,*,0.006
+L2.E1.JAM_MESIN_UNIT,p=bahan kimia|s=terima,*,0.0008
+L2.E1.JAM_MESIN_UNIT,p=alat safety dan suku cadang|s=terima,*,0.002
+L2.E1.JAM_MESIN_UNIT,p=bearing dan perkakas|s=simpan,*,0.001
+L2.E1.JAM_MESIN_UNIT,p=valve dan kabel|s=simpan,*,0.003
+L2.E1.JAM_MESIN_UNIT,p=bahan kimia|s=simpan,*,0.0005
+L2.E1.JAM_MESIN_UNIT,p=alat safety dan suku cadang|s=simpan,*,0.001
+L2.E1.JAM_MESIN_UNIT,p=bearing dan perkakas|s=ambil dan kemas,*,0.004
+L2.E1.JAM_MESIN_UNIT,p=valve dan kabel|s=ambil dan kemas,*,0.01
+L2.E1.JAM_MESIN_UNIT,p=bahan kimia|s=ambil dan kemas,*,0.0015
+L2.E1.JAM_MESIN_UNIT,p=alat safety dan suku cadang|s=ambil dan kemas,*,0.004
+L2.E1.JAM_ORANG_UNIT,p=bearing dan perkakas|s=terima,*,0.004
+L2.E1.JAM_ORANG_UNIT,p=valve dan kabel|s=terima,*,0.012
+L2.E1.JAM_ORANG_UNIT,p=bahan kimia|s=terima,*,0.0015
+L2.E1.JAM_ORANG_UNIT,p=alat safety dan suku cadang|s=terima,*,0.004
+L2.E1.JAM_ORANG_UNIT,p=bearing dan perkakas|s=simpan,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=valve dan kabel|s=simpan,*,0.006
+L2.E1.JAM_ORANG_UNIT,p=bahan kimia|s=simpan,*,0.001
+L2.E1.JAM_ORANG_UNIT,p=alat safety dan suku cadang|s=simpan,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=bearing dan perkakas|s=ambil dan kemas,*,0.008
+L2.E1.JAM_ORANG_UNIT,p=valve dan kabel|s=ambil dan kemas,*,0.02
+L2.E1.JAM_ORANG_UNIT,p=bahan kimia|s=ambil dan kemas,*,0.003
+L2.E1.JAM_ORANG_UNIT,p=alat safety dan suku cadang|s=ambil dan kemas,*,0.008
+L2.E1.JAM_ORANG_UNIT,p=bearing dan perkakas|s=retur,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=valve dan kabel|s=retur,*,0.12
+L2.E1.JAM_ORANG_UNIT,p=bahan kimia|s=retur,*,0.03
+L2.E1.JAM_ORANG_UNIT,p=alat safety dan suku cadang|s=retur,*,0.05
+L2.E1.HC_HARIAN,,*,3
+L2.E1.RUANG_UNIT,p=bearing dan perkakas,*,0.002
+L2.E1.RUANG_UNIT,p=valve dan kabel,*,0.012
+L2.E1.RUANG_UNIT,p=bahan kimia,*,0.0012
+L2.E1.RUANG_UNIT,p=alat safety dan suku cadang,*,0.004
+L2.E1.KAP_RUANG,,*,1600
+L2.E1.KAP_NORMAL,,*,0.85
+L2.E1.HAPUS_PCT,p=bahan kimia,*,0.002
+L2.E1.HAPUS_PCT,p=alat safety dan suku cadang,*,0.001
+L2.E1.PORSI_PRINSIPAL,p=bearing dan perkakas|r=pemasok impor,*,0.8
+L2.E1.PORSI_PRINSIPAL,p=bearing dan perkakas|r=pemasok lokal,*,0.2
+L2.E1.PORSI_PRINSIPAL,p=valve dan kabel|r=pemasok impor,*,1
+L2.E1.PORSI_PRINSIPAL,p=bahan kimia|r=pemasok impor,*,0.5
+L2.E1.PORSI_PRINSIPAL,p=bahan kimia|r=pemasok lokal,*,0.5
+L2.E1.PORSI_PRINSIPAL,p=alat safety dan suku cadang|r=pemasok lokal,*,1
+L2.E1.KLAIM_RUSAK_PCT,p=bearing dan perkakas,*,0.7
+L2.E1.KLAIM_RUSAK_PCT,p=valve dan kabel,*,0.8
+L2.E1.KLAIM_RUSAK_PCT,p=bahan kimia,*,0.3
+L2.E1.KLAIM_RUSAK_PCT,p=alat safety dan suku cadang,*,0.5
+L2.E1.TOLAK_PCT,r=pemasok impor,*,0.03
+L2.E1.HARI_TAGIH_KLAIM,r=pemasok impor,*,60
+L2.E1.TOLAK_PCT,r=pemasok lokal,*,0.05
+L2.E1.HARI_TAGIH_KLAIM,r=pemasok lokal,*,30
+L2.E1.INSENTIF_UNIT,p=bearing dan perkakas,*,3000
+L2.E1.INSENTIF_UNIT,p=valve dan kabel,*,12000
+L2.E1.PP_UNIT,p=alat safety dan suku cadang,2027-03,8000
+L2.E1.LUAS_PRODUK,p=bearing dan perkakas,*,300
+L2.E1.LUAS_PRODUK,p=valve dan kabel,*,900
+L2.E1.LUAS_PRODUK,p=bahan kimia,*,1200
+L2.E1.LUAS_PRODUK,p=alat safety dan suku cadang,*,600
+L2.E1.PORSI_BERSAMA,,*,1
+L2.E1.POOL_LISTRIK_DASAR,,*,22000000
+L2.E1.POOL_AIR_DASAR,,*,4000000
+L2.E1.POOL_PEML_ALAT_DASAR,,*,8000000
+L2.E1.POOL_PEML_BANG_DASAR,,*,7000000
+L2.E1.POOL_KEAMANAN_DASAR,,*,18000000
+L2.E1.POOL_MUTU_DASAR,,*,6000000
+L2.E1.POOL_ASURANSI_STOK_DASAR,,*,20000000
+L2.E1.POOL_LISTRIK_TARIF,,*,12000
+L2.E1.POOL_AIR_TARIF,,*,1500
+L2.E1.POOL_PEML_ALAT_TARIF,,*,6000
+L2.E1.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E1.POOL_VAR_PCT,g=listrik,*,0.4
+L2.E1.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E1.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=pabrik,2027-01,9000
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=pabrik,2027-02,9180
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=pabrik,2027-03,7020
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=proyek,2027-01,4000
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=proyek,2027-02,4200
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=proyek,2027-03,2600
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=stockist dan reseller,2027-01,6000
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=stockist dan reseller,2027-02,5700
+L3.OPS35.UNIT_RFQ,p=bearing dan perkakas|c=stockist dan reseller,2027-03,5400
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=pabrik,2027-01,1500
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=pabrik,2027-02,1530
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=pabrik,2027-03,1170
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=proyek,2027-01,2400
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=proyek,2027-02,2520
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=proyek,2027-03,1560
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=stockist dan reseller,2027-01,800
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=stockist dan reseller,2027-02,760
+L3.OPS35.UNIT_RFQ,p=valve dan kabel|c=stockist dan reseller,2027-03,720
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=pabrik,2027-01,40000
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=pabrik,2027-02,40800
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=pabrik,2027-03,31200
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=proyek,2027-01,8000
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=proyek,2027-02,8400
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=proyek,2027-03,5200
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=stockist dan reseller,2027-01,15000
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=stockist dan reseller,2027-02,14250
+L3.OPS35.UNIT_RFQ,p=bahan kimia|c=stockist dan reseller,2027-03,13500
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=pabrik,2027-01,6000
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=pabrik,2027-02,6120
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=pabrik,2027-03,4680
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=proyek,2027-01,5000
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=proyek,2027-02,5250
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=proyek,2027-03,3250
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=stockist dan reseller,2027-01,4000
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=stockist dan reseller,2027-02,3800
+L3.OPS35.UNIT_RFQ,p=alat safety dan suku cadang|c=stockist dan reseller,2027-03,3600
+L3.OPS35.HIT_RATE,c=pabrik,*,0.45
+L3.OPS35.MARKUP_TARGET,c=pabrik,*,0.3
+L3.OPS35.PORSI_TAHAN_KREDIT,c=pabrik,*,0.03
+L3.OPS35.DROP_RUTE,c=pabrik,*,6
+L3.OPS35.PORSI_ARMADA_SENDIRI,c=pabrik,*,0.8
+L3.OPS35.KM_RUTE,c=pabrik,*,60
+L3.OPS35.BBM_KM,c=pabrik,*,0.12
+L3.OPS35.JAM_TRIP,c=pabrik,*,9
+L3.OPS35.TOL_PER_TRIP,c=pabrik,*,90000
+L3.OPS35.HIT_RATE,c=proyek,*,0.25
+L3.OPS35.MARKUP_TARGET,c=proyek,*,0.24
+L3.OPS35.PORSI_TAHAN_KREDIT,c=proyek,*,0.08
+L3.OPS35.DROP_RUTE,c=proyek,*,3
+L3.OPS35.PORSI_ARMADA_SENDIRI,c=proyek,*,0.5
+L3.OPS35.KM_RUTE,c=proyek,*,110
+L3.OPS35.BBM_KM,c=proyek,*,0.14
+L3.OPS35.JAM_TRIP,c=proyek,*,11
+L3.OPS35.TOL_PER_TRIP,c=proyek,*,160000
+L3.OPS35.HIT_RATE,c=stockist dan reseller,*,0.6
+L3.OPS35.MARKUP_TARGET,c=stockist dan reseller,*,0.16
+L3.OPS35.PORSI_TAHAN_KREDIT,c=stockist dan reseller,*,0.05
+L3.OPS35.DROP_RUTE,c=stockist dan reseller,*,5
+L3.OPS35.PORSI_ARMADA_SENDIRI,c=stockist dan reseller,*,0.9
+L3.OPS35.KM_RUTE,c=stockist dan reseller,*,45
+L3.OPS35.BBM_KM,c=stockist dan reseller,*,0.12
+L3.OPS35.JAM_TRIP,c=stockist dan reseller,*,8
+L3.OPS35.TOL_PER_TRIP,c=stockist dan reseller,*,40000
+L3.OPS35.DISKON_PO,p=bearing dan perkakas|c=pabrik,*,0.02
+L3.OPS35.DISKON_PO,p=bearing dan perkakas|c=proyek,*,0.04
+L3.OPS35.DISKON_PO,p=bearing dan perkakas|c=stockist dan reseller,*,0.03
+L3.OPS35.DISKON_PO,p=valve dan kabel|c=pabrik,*,0.02
+L3.OPS35.DISKON_PO,p=valve dan kabel|c=proyek,*,0.04
+L3.OPS35.DISKON_PO,p=valve dan kabel|c=stockist dan reseller,*,0.03
+L3.OPS35.DISKON_PO,p=bahan kimia|c=pabrik,*,0.02
+L3.OPS35.DISKON_PO,p=bahan kimia|c=proyek,*,0.04
+L3.OPS35.DISKON_PO,p=bahan kimia|c=stockist dan reseller,*,0.03
+L3.OPS35.DISKON_PO,p=alat safety dan suku cadang|c=pabrik,*,0.02
+L3.OPS35.DISKON_PO,p=alat safety dan suku cadang|c=proyek,*,0.04
+L3.OPS35.DISKON_PO,p=alat safety dan suku cadang|c=stockist dan reseller,*,0.03
+L3.OPS35.KURS_PENAWARAN,,*,16000
+L3.OPS35.HARGA_USD_PEMASOK,p=bearing dan perkakas,*,12
+L3.OPS35.BEA_PUNGUTAN_PCT,p=bearing dan perkakas,*,0.05
+L3.OPS35.FREIGHT_UNIT,p=bearing dan perkakas,*,6000
+L3.OPS35.PPJK_UNIT,p=bearing dan perkakas,*,2500
+L3.OPS35.PEMENUHAN_STOK,p=bearing dan perkakas,*,0.96
+L3.OPS35.HARGA_USD_PEMASOK,p=valve dan kabel,*,45
+L3.OPS35.BEA_PUNGUTAN_PCT,p=valve dan kabel,*,0.075
+L3.OPS35.FREIGHT_UNIT,p=valve dan kabel,*,20000
+L3.OPS35.PPJK_UNIT,p=valve dan kabel,*,8000
+L3.OPS35.PEMENUHAN_STOK,p=valve dan kabel,*,0.92
+L3.OPS35.HARGA_USD_PEMASOK,p=bahan kimia,*,3.2
+L3.OPS35.BEA_PUNGUTAN_PCT,p=bahan kimia,*,0.05
+L3.OPS35.FREIGHT_UNIT,p=bahan kimia,*,2000
+L3.OPS35.PPJK_UNIT,p=bahan kimia,*,800
+L3.OPS35.PEMENUHAN_STOK,p=bahan kimia,*,0.98
+L3.OPS35.HARGA_USD_PEMASOK,p=alat safety dan suku cadang,*,8
+L3.OPS35.BEA_PUNGUTAN_PCT,p=alat safety dan suku cadang,*,0.1
+L3.OPS35.FREIGHT_UNIT,p=alat safety dan suku cadang,*,4000
+L3.OPS35.PPJK_UNIT,p=alat safety dan suku cadang,*,1500
+L3.OPS35.PEMENUHAN_STOK,p=alat safety dan suku cadang,*,0.95
+L3.OPS35.LEAD_TIME_PRINSIPAL,p=bearing dan perkakas,*,30
+L3.OPS35.SIKLUS_PESAN_SKU,p=bearing dan perkakas,*,30
+L3.OPS35.HARI_PENGAMAN_DASAR,p=bearing dan perkakas,*,10
+L3.OPS35.RUSAK_TERIMA_PCT,p=bearing dan perkakas,*,0.002
+L3.OPS35.KURANG_TERIMA_PCT,p=bearing dan perkakas,*,0.002
+L3.OPS35.SELISIH_OPNAME_PCT,p=bearing dan perkakas,*,0.001
+L3.OPS35.PORSI_UMUR_LAMA,p=bearing dan perkakas,*,0.06
+L3.OPS35.NRV_POTONGAN,p=bearing dan perkakas,*,0.25
+L3.OPS35.PORSI_STOK_DIBIAYAI,p=bearing dan perkakas,*,0.4
+L3.OPS35.LEAD_TIME_PRINSIPAL,p=valve dan kabel,*,45
+L3.OPS35.SIKLUS_PESAN_SKU,p=valve dan kabel,*,30
+L3.OPS35.HARI_PENGAMAN_DASAR,p=valve dan kabel,*,14
+L3.OPS35.HARI_STOK_TAMBAH,p=valve dan kabel,2027-02,10
+L3.OPS35.RUSAK_TERIMA_PCT,p=valve dan kabel,*,0.003
+L3.OPS35.KURANG_TERIMA_PCT,p=valve dan kabel,*,0.001
+L3.OPS35.SELISIH_OPNAME_PCT,p=valve dan kabel,*,0.001
+L3.OPS35.PORSI_UMUR_LAMA,p=valve dan kabel,*,0.1
+L3.OPS35.NRV_POTONGAN,p=valve dan kabel,*,0.3
+L3.OPS35.PORSI_STOK_DIBIAYAI,p=valve dan kabel,*,0.5
+L3.OPS35.LEAD_TIME_PRINSIPAL,p=bahan kimia,*,21
+L3.OPS35.SIKLUS_PESAN_SKU,p=bahan kimia,*,14
+L3.OPS35.HARI_PENGAMAN_DASAR,p=bahan kimia,*,7
+L3.OPS35.RUSAK_TERIMA_PCT,p=bahan kimia,*,0.004
+L3.OPS35.KURANG_TERIMA_PCT,p=bahan kimia,*,0.003
+L3.OPS35.SELISIH_OPNAME_PCT,p=bahan kimia,*,0.002
+L3.OPS35.PORSI_UMUR_LAMA,p=bahan kimia,*,0.05
+L3.OPS35.NRV_POTONGAN,p=bahan kimia,*,0.4
+L3.OPS35.LEAD_TIME_PRINSIPAL,p=alat safety dan suku cadang,*,14
+L3.OPS35.SIKLUS_PESAN_SKU,p=alat safety dan suku cadang,*,21
+L3.OPS35.HARI_PENGAMAN_DASAR,p=alat safety dan suku cadang,*,7
+L3.OPS35.RUSAK_TERIMA_PCT,p=alat safety dan suku cadang,*,0.002
+L3.OPS35.KURANG_TERIMA_PCT,p=alat safety dan suku cadang,*,0.002
+L3.OPS35.SELISIH_OPNAME_PCT,p=alat safety dan suku cadang,*,0.002
+L3.OPS35.PORSI_UMUR_LAMA,p=alat safety dan suku cadang,*,0.12
+L3.OPS35.NRV_POTONGAN,p=alat safety dan suku cadang,*,0.35
+L3.OPS35.BUNGA_MODAL_KERJA,,*,0.105
+L3.OPS35.RABAT_PRINSIPAL_PCT,r=pemasok impor,*,0.015
+L3.OPS35.RABAT_PRINSIPAL_PCT,r=pemasok lokal,*,0.01
+L3.OPS35.UANG_MUKA_PEMASOK,r=pemasok impor,2027-01,900000000
+L3.OPS35.UANG_MUKA_PEMASOK,r=pemasok impor,2027-02,1300000000
+L3.OPS35.UANG_MUKA_PEMASOK,r=pemasok impor,2027-03,700000000
+L3.OPS35.UANG_MUKA_PEMASOK,r=pemasok lokal,2027-01,100000000
+L3.OPS35.UANG_MUKA_PEMASOK,r=pemasok lokal,2027-02,100000000
+L3.OPS35.UANG_MUKA_PEMASOK,r=pemasok lokal,2027-03,100000000

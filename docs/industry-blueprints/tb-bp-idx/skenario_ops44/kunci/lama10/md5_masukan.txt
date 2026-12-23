@@ -1,0 +1,5 @@
+9fcbd184bcc9669b31139da9c01091de  /home/claude/backtest/OPS-44/masukan/anggota.csv
+ba828734ec9b30cc24badd6ac2316503  /home/claude/backtest/OPS-44/masukan/isian.csv
+8bebc78d0ab49635eadbc0e1015b3705  /home/claude/backtest/OPS-44/masukan/periode.csv
+76a8a8e6c38f5c80d6afce21e46bb4c1  /home/claude/backtest/OPS-44/masukan/saldo_awal.csv
+6ce612cd2dd75db394c61b708b673601  /home/claude/backtest/OPS-44/masukan/tb_awal.csv

@@ -1,0 +1,469 @@
+id,indeks,periode,kunci,model,selisih,status
+L2.E5.KAP_BULAN,t=detik slot iklan,2027-01,279000.000000,279000,0.0,OK
+L2.E5.KAP_BULAN,t=paket lisensi dan hak siar,2027-01,24.000000,24,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=agensi iklan dan sponsor,2027-01,205000.000000,205000,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=agensi iklan dan sponsor,2027-01,7975422500.000000,7975422500,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=mitra lisensi dan distributor hak,2027-01,18.000000,18,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=mitra lisensi dan distributor hak,2027-01,1620000000.000000,1620000000,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=agensi iklan dan sponsor,2027-01,200000000.000000,200000000,0.0,OK
+L2.E5.SALDO_MUKA,c=agensi iklan dan sponsor,2027-01,1300000000.000000,1300000000,0.0,OK
+L2.E5.ASET_KONTRAK,c=agensi iklan dan sponsor,2027-01,1543630161.290323,1543630161.29032258064516129,-4.76837158203125e-07,OK
+L2.E5.DIAKUI_MUKA,c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.734768,0.7347683353403291473134927461,3.353403291717072e-07,OK
+L2.E5.FAKTOR_SERAP,,2027-01,1.000000,1,0.0,OK
+L2.E5.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E5.OVH_T,t=detik slot iklan,2027-01,1916054888.161522,1916054888.161522178500852557,2.384185791015625e-07,OK
+L2.E5.HPP_T,t=detik slot iklan,2027-01,2931381982.648214,2931381982.648214193709978032,4.76837158203125e-07,OK
+L2.E5.OVH_T,t=paket lisensi dan hak siar,2027-01,112407629.724192,112407629.7241921072134331572,1.1920928955078125e-07,OK
+L2.E5.HPP_T,t=paket lisensi dan hak siar,2027-01,136794435.237500,136794435.2375000920043076819,8.940696716308594e-08,OK
+L2.E5.AMORT_HAK,o=hak penggunaan frekuensi siaran,2027-01,112500000.000000,112500000,0.0,OK
+L2.E5.SALDO_HAK,o=hak penggunaan frekuensi siaran,2027-01,10687500000.000000,10687500000,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=hak penggunaan frekuensi siaran,2027-01,1200000000.000000,1200000000,0.0,OK
+L2.E5.BAGI_HASIL,o=hak penggunaan frekuensi siaran,2027-01,0.000000,0,0.0,OK
+L2.E5.AMORT_HAK,o=royalti hak cipta musik,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_HAK,o=royalti hak cipta musik,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=royalti hak cipta musik,2027-01,0.000000,0,0.0,OK
+L2.E5.BAGI_HASIL,o=royalti hak cipta musik,2027-01,167919893.750000,167919893.75,0.0,OK
+L2.E5.AMORT_HAK,o=bagi hasil pemilik hak lisensi,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_HAK,o=bagi hasil pemilik hak lisensi,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=bagi hasil pemilik hak lisensi,2027-01,0.000000,0,0.0,OK
+L2.E5.BAGI_HASIL,o=bagi hasil pemilik hak lisensi,2027-01,383816900.000000,383816900,0.0,OK
+L2.E5.AMORT_KONTEN,w=judul produksi sendiri,2027-01,1875000000.000000,1875000000,0.0,OK
+L2.E5.PENURUNAN_KONTEN,w=judul produksi sendiri,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_KONTEN,w=judul produksi sendiri,2027-01,5625000000.000000,5625000000,0.0,OK
+L2.E5.AMORT_KONTEN,w=judul lisensi pihak ketiga,2027-01,4400000000.000000,4400000000,0.0,OK
+L2.E5.PENURUNAN_KONTEN,w=judul lisensi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E5.SALDO_KONTEN,w=judul lisensi pihak ketiga,2027-01,17600000000.000000,17600000000,0.0,OK
+L2.E5.IF_PDPT_INTERNAL,,2027-01,405000000.000000,405000000,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-01,62084.000000,62084,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=langganan TV berbayar,2027-01,626965250.965251,626965250.965250965250965251,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=langganan TV berbayar,2027-01,2688965250.965251,2688965250.965250965250965251,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=langganan TV berbayar,2027-01,614583333.333333,614583333.3333333333333333333,3.5762786865234375e-07,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=langganan TV berbayar,2027-01,5251019715.967742,5251019715.967741935483870968,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=langganan TV berbayar,2027-01,3093698220.967742,3093698220.967741935483870968,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-01,1915146517.741935,1915146517.741935483870967742,4.76837158203125e-07,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=langganan TV berbayar,2027-01,9776657617.631918,9776657617.63191763191763192,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-01,6619807687.258064,6619807687.25806451612903226,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=langganan TV berbayar,2027-01,4400500000.000000,4400500000,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=langganan TV berbayar,2027-01,50553459.588160,50553459.5881595881595881596,-4.0978193283081055e-07,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=langganan TV berbayar,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-01,117190.000000,117190,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=langganan layanan streaming,2027-01,4672137634.838710,4672137634.838709677419354839,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=langganan layanan streaming,2027-01,3067504954.838710,3067504954.838709677419354839,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=langganan layanan streaming,2027-01,5282925200.000000,5282925200,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-01,528292520.000000,528292520,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=langganan layanan streaming,2027-01,990000000.000000,990000000,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=langganan layanan streaming,2027-01,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat penerima dan dekoder,2027-01,595889711.069418,595889711.0694183864915572233,4.76837158203125e-07,OK
+L2.E10.SALDO_PERANGKAT,v=perangkat penerima dan dekoder,2027-01,684792611.511227,684792611.5112267747987653577,-2.384185791015625e-07,OK
+L2.E10.ASET_PERANGKAT,v=perangkat penerima dan dekoder,2027-01,18592800000.000000,18592800000,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=paket TV berbayar,2027-01,3570000000.000000,3570000000.000000000000000001,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=paket layanan streaming,2027-01,630000000.000000,630000000,0.0,OK
+L2.E10.SALDO_GARANSI,,2027-01,80539305.019305,80539305.01930501930501930502,1.4901161193847656e-08,OK
+L2.E10.FAKTOR_SERAP,,2027-01,1.000000,1,0.0,OK
+L2.E10.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E10.OVH_PLAN,o=paket TV berbayar,2027-01,863237587.883277,863237587.8832771543638707868,1.1920928955078125e-07,OK
+L2.E10.HPP_O,o=paket TV berbayar,2027-01,4627228258.090742,4627228258.090741761828478253,0.0,OK
+L2.E10.OVH_PLAN,o=paket layanan streaming,2027-01,1497216951.773866,1497216951.773865702778986356,-2.384185791015625e-07,OK
+L2.E10.HPP_O,o=paket layanan streaming,2027-01,2174280455.773866,2174280455.773865702778986356,-4.76837158203125e-07,OK
+L2.E5.KAP_BULAN,t=detik slot iklan,2027-02,243000.000000,243000,0.0,OK
+L2.E5.KAP_BULAN,t=paket lisensi dan hak siar,2027-02,24.000000,24,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=agensi iklan dan sponsor,2027-02,150000.000000,150000,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=agensi iklan dan sponsor,2027-02,5835675000.000000,5835675000,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=mitra lisensi dan distributor hak,2027-02,17.000000,17,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=mitra lisensi dan distributor hak,2027-02,1530000000.000000,1530000000,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=agensi iklan dan sponsor,2027-02,200000000.000000,200000000,0.0,OK
+L2.E5.SALDO_MUKA,c=agensi iklan dan sponsor,2027-02,1100000000.000000,1100000000,0.0,OK
+L2.E5.ASET_KONTRAK,c=agensi iklan dan sponsor,2027-02,1250501785.714286,1250501785.714285714285714286,-4.76837158203125e-07,OK
+L2.E5.DIAKUI_MUKA,c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.617289,0.6172888274409111857265126078,-1.725590887957651e-07,OK
+L2.E5.FAKTOR_SERAP,,2027-02,0.881841,0.881841182058444551037875154,1.820584445422213e-07,OK
+L2.E5.IDLE,,2027-02,200189718.757540,200189718.757539662313272811,-3.2782554626464844e-07,OK
+L2.E5.OVH_T,t=detik slot iklan,2027-02,1742531615.628748,1742531615.628747965975044817,0.0,OK
+L2.E5.HPP_T,t=detik slot iklan,2027-02,2765275474.210143,2765275474.210143314812254119,0.0,OK
+L2.E5.OVH_T,t=paket lisensi dan hak siar,2027-02,113675893.960497,113675893.9604969228646000667,-8.940696716308594e-08,OK
+L2.E5.HPP_T,t=paket lisensi dan hak siar,2027-02,144301056.379102,144301056.3791015740273907644,-4.172325134277344e-07,OK
+L2.E5.AMORT_HAK,o=hak penggunaan frekuensi siaran,2027-02,112500000.000000,112500000,0.0,OK
+L2.E5.SALDO_HAK,o=hak penggunaan frekuensi siaran,2027-02,10575000000.000000,10575000000,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=hak penggunaan frekuensi siaran,2027-02,1208000000.000000,1208000000,0.0,OK
+L2.E5.BAGI_HASIL,o=hak penggunaan frekuensi siaran,2027-02,0.000000,0,0.0,OK
+L2.E5.AMORT_HAK,o=royalti hak cipta musik,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_HAK,o=royalti hak cipta musik,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=royalti hak cipta musik,2027-02,0.000000,0,0.0,OK
+L2.E5.BAGI_HASIL,o=royalti hak cipta musik,2027-02,128899312.500000,128899312.5,0.0,OK
+L2.E5.AMORT_HAK,o=bagi hasil pemilik hak lisensi,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_HAK,o=bagi hasil pemilik hak lisensi,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=bagi hasil pemilik hak lisensi,2027-02,0.000000,0,0.0,OK
+L2.E5.BAGI_HASIL,o=bagi hasil pemilik hak lisensi,2027-02,294627000.000000,294627000,0.0,OK
+L2.E5.AMORT_KONTEN,w=judul produksi sendiri,2027-02,1754333333.333333,1754333333.333333333333333333,2.384185791015625e-07,OK
+L2.E5.PENURUNAN_KONTEN,w=judul produksi sendiri,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_KONTEN,w=judul produksi sendiri,2027-02,5170666666.666667,5170666666.666666666666666667,0.0,OK
+L2.E5.AMORT_KONTEN,w=judul lisensi pihak ketiga,2027-02,3692857142.857143,3692857142.857142857142857142,0.0,OK
+L2.E5.PENURUNAN_KONTEN,w=judul lisensi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E5.SALDO_KONTEN,w=judul lisensi pihak ketiga,2027-02,15107142857.142857,15107142857.14285714285714286,0.0,OK
+L2.E5.IF_PDPT_INTERNAL,,2027-02,382500000.000000,382500000,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-02,63094.888000,63094.888,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=langganan TV berbayar,2027-02,496347490.347490,496347490.3474903474903474904,3.5762786865234375e-07,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=langganan TV berbayar,2027-02,2901292631.917632,2901292631.917631917631917632,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=langganan TV berbayar,2027-02,886779513.888889,886779513.8888888888888888889,-1.1920928955078125e-07,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=langganan TV berbayar,2027-02,3663274879.795481,3663274879.795481172416656288,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=langganan TV berbayar,2027-02,3478984199.251834,3478984199.251833976833976834,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-02,2153656885.251135,2153656885.25113531899246185,4.76837158203125e-07,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=langganan TV berbayar,2027-02,9817379490.006502,9817379490.006502816180235531,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-02,6360749020.589088,6360749020.589088453166794176,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=langganan TV berbayar,2027-02,4536822916.666667,4536822916.666666666666666667,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=langganan TV berbayar,2027-02,50810293.560008,50810293.5600080610564481532,6.705522537231445e-08,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=langganan TV berbayar,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-02,119355.500000,119355.5,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=langganan layanan streaming,2027-02,5290074069.304148,5290074069.304147465437788018,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=langganan layanan streaming,2027-02,3482324593.392857,3482324593.392857142857142857,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=langganan layanan streaming,2027-02,5416949367.500000,5416949367.5,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-02,541694936.750000,541694936.75,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=langganan layanan streaming,2027-02,1053000000.000000,1053000000,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=langganan layanan streaming,2027-02,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat penerima dan dekoder,2027-02,472776264.225070,472776264.2250701635643311147,1.7881393432617188e-07,OK
+L2.E10.SALDO_PERANGKAT,v=perangkat penerima dan dekoder,2027-02,1039752310.419797,1039752310.419797164229825947,2.384185791015625e-07,OK
+L2.E10.ASET_PERANGKAT,v=perangkat penerima dan dekoder,2027-02,18989720000.000000,18989720000,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=paket TV berbayar,2027-02,3570000000.000000,3570000000.000000000000000001,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=paket layanan streaming,2027-02,630000000.000000,630000000,0.0,OK
+L2.E10.SALDO_GARANSI,,2027-02,78385359.073359,78385359.07335907335907335908,7.450580596923828e-08,OK
+L2.E10.FAKTOR_SERAP,,2027-02,1.000000,1,0.0,OK
+L2.E10.IDLE,,2027-02,0.000000,0,0.0,OK
+L2.E10.OVH_PLAN,o=paket TV berbayar,2027-02,888999567.832983,888999567.8329828919766626688,-1.1920928955078125e-07,OK
+L2.E10.HPP_O,o=paket TV berbayar,2027-02,4653165160.844718,4653165160.844718359982917773,0.0,OK
+L2.E10.OVH_PLAN,o=paket layanan streaming,2027-02,1532254761.741665,1532254761.74166494212528246,0.0,OK
+L2.E10.HPP_O,o=paket layanan streaming,2027-02,2210331730.048065,2210331730.04806494212528246,-4.76837158203125e-07,OK
+L2.E5.KAP_BULAN,t=detik slot iklan,2027-03,279000.000000,279000,0.0,OK
+L2.E5.KAP_BULAN,t=paket lisensi dan hak siar,2027-03,22.000000,22,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=agensi iklan dan sponsor,2027-03,228000.000000,228000,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=agensi iklan dan sponsor,2027-03,9255888000.000000,9255888000,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=detik slot iklan|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=detik slot iklan|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=mitra lisensi dan distributor hak,2027-03,20.000000,20,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=mitra lisensi dan distributor hak,2027-03,1800000000.000000,1800000000,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E5.TAGIH,t=paket lisensi dan hak siar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E5.PDPT_NETO,t=paket lisensi dan hak siar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=agensi iklan dan sponsor,2027-03,350000000.000000,350000000,0.0,OK
+L2.E5.SALDO_MUKA,c=agensi iklan dan sponsor,2027-03,1200000000.000000,1200000000,0.0,OK
+L2.E5.ASET_KONTRAK,c=agensi iklan dan sponsor,2027-03,1791462193.548387,1791462193.548387096774193548,0.0,OK
+L2.E5.DIAKUI_MUKA,c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E5.DIAKUI_MUKA,c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E5.SALDO_MUKA,c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E5.ASET_KONTRAK,c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.817212,0.8172115460429643540652708389,-4.5395703573980484e-07,OK
+L2.E5.FAKTOR_SERAP,,2027-03,1.000000,1,0.0,OK
+L2.E5.IDLE,,2027-03,0.000000,0,0.0,OK
+L2.E5.OVH_T,t=detik slot iklan,2027-03,2028573450.823574,2028573450.823573782095302999,-2.384185791015625e-07,OK
+L2.E5.HPP_T,t=detik slot iklan,2027-03,3091285112.695912,3091285112.695912243633764537,4.76837158203125e-07,OK
+L2.E5.OVH_T,t=paket lisensi dan hak siar,2027-03,113869735.983414,113869735.9834136262004718364,-3.725290298461914e-07,OK
+L2.E5.HPP_T,t=paket lisensi dan hak siar,2027-03,139194389.521875,139194389.5218751646620102979,1.7881393432617188e-07,OK
+L2.E5.AMORT_HAK,o=hak penggunaan frekuensi siaran,2027-03,112500000.000000,112500000,0.0,OK
+L2.E5.SALDO_HAK,o=hak penggunaan frekuensi siaran,2027-03,10462500000.000000,10462500000,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=hak penggunaan frekuensi siaran,2027-03,16053333.333333,16053333.333333333333333333,3.334134817123413e-07,OK
+L2.E5.BAGI_HASIL,o=hak penggunaan frekuensi siaran,2027-03,0.000000,0,0.0,OK
+L2.E5.AMORT_HAK,o=royalti hak cipta musik,2027-03,0.000000,0,0.0,OK
+L2.E5.SALDO_HAK,o=royalti hak cipta musik,2027-03,0.000000,0,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=royalti hak cipta musik,2027-03,0.000000,0,0.0,OK
+L2.E5.BAGI_HASIL,o=royalti hak cipta musik,2027-03,193478040.000000,193478040,0.0,OK
+L2.E5.AMORT_HAK,o=bagi hasil pemilik hak lisensi,2027-03,0.000000,0,0.0,OK
+L2.E5.SALDO_HAK,o=bagi hasil pemilik hak lisensi,2027-03,0.000000,0,0.0,OK
+L2.E5.SALDO_LIAB_KONS,o=bagi hasil pemilik hak lisensi,2027-03,0.000000,0,0.0,OK
+L2.E5.BAGI_HASIL,o=bagi hasil pemilik hak lisensi,2027-03,442235520.000000,442235520,0.0,OK
+L2.E5.AMORT_KONTEN,w=judul produksi sendiri,2027-03,1672752941.176471,1672752941.176470588235294117,-4.76837158203125e-07,OK
+L2.E5.PENURUNAN_KONTEN,w=judul produksi sendiri,2027-03,0.000000,0,0.0,OK
+L2.E5.SALDO_KONTEN,w=judul produksi sendiri,2027-03,5097913725.490196,5097913725.49019607843137255,0.0,OK
+L2.E5.AMORT_KONTEN,w=judul lisensi pihak ketiga,2027-03,3536551339.285714,3536551339.285714285714285715,0.0,OK
+L2.E5.PENURUNAN_KONTEN,w=judul lisensi pihak ketiga,2027-03,320591517.857143,320591517.85714285714285714,-1.1920928955078125e-07,OK
+L2.E5.SALDO_KONTEN,w=judul lisensi pihak ketiga,2027-03,14250000000.000000,14250000000,0.0,OK
+L2.E5.IF_PDPT_INTERNAL,,2027-03,450000000.000000,450000000,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-03,64192.080016,64192.080016,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=langganan TV berbayar,2027-03,679212355.212355,679212355.2123552123552123552,2.384185791015625e-07,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=langganan TV berbayar,2027-03,3208061390.631703,3208061390.631703131703131703,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=langganan TV berbayar,2027-03,1258304940.682870,1258304940.68287037037037037,4.76837158203125e-07,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=langganan TV berbayar,2027-03,3225432081.629659,3225432081.629659351212964116,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=langganan TV berbayar,2027-03,3280144150.273266,3280144150.273266387678000581,4.76837158203125e-07,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-03,2030565426.359641,2030565426.35964109713400036,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=langganan TV berbayar,2027-03,10416711880.741488,10416711880.74148807235807237,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=langganan TV berbayar,2027-03,7180287877.104666,7180287877.104665621257860901,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=langganan TV berbayar,2027-03,4754305772.569445,4754305772.569444444444444445,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=langganan TV berbayar,2027-03,53892686.464574,53892686.46457446035321035325,4.6193599700927734e-07,OK
+L2.E10.PEL_TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket TV berbayar|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=agensi iklan dan sponsor,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=mitra lisensi dan distributor hak,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=langganan TV berbayar,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-03,123435.069000,123435.069,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket layanan streaming|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket layanan streaming|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_AKTIVASI,o=paket layanan streaming|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=paket layanan streaming|c=langganan layanan streaming,2027-03,4577547416.901013,4577547416.901013824884792627,0.0,OK
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=langganan layanan streaming,2027-03,3160734121.683871,3160734121.683870967741935484,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket layanan streaming|c=langganan layanan streaming,2027-03,5443486542.900000,5443486542.9,0.0,OK
+L2.E10.TAGIH,o=paket layanan streaming|c=langganan layanan streaming,2027-03,544348654.290000,544348654.29,0.0,OK
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=langganan layanan streaming,2027-03,1165350000.000000,1165350000,0.0,OK
+L2.E10.PUNGUTAN,o=paket layanan streaming|c=langganan layanan streaming,2027-03,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat penerima dan dekoder,2027-03,641556976.242662,641556976.2426616252591583282,-3.5762786865234375e-07,OK
+L2.E10.SALDO_PERANGKAT,v=perangkat penerima dan dekoder,2027-03,931292384.868380,931292384.8683797786020040248,-1.1920928955078125e-07,OK
+L2.E10.ASET_PERANGKAT,v=perangkat penerima dan dekoder,2027-03,19640424666.666668,19640424666.66666666666666667,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=paket TV berbayar,2027-03,3570000000.000000,3570000000,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=paket layanan streaming,2027-03,630000000.000000,630000000,0.0,OK
+L2.E10.SALDO_GARANSI,,2027-03,80211802.316602,80211802.31660231660231660232,3.129243850708008e-07,OK
+L2.E10.FAKTOR_SERAP,,2027-03,0.896105,0.8961051743173076923076923078,1.7431730769956744e-07,OK
+L2.E10.IDLE,,2027-03,191284760.609901,191284760.609901363307223884,3.5762786865234375e-07,OK
+L2.E10.OVH_PLAN,o=paket TV berbayar,2027-03,811191895.604131,811191895.6041304997645564441,-4.76837158203125e-07,OK
+L2.E10.HPP_O,o=paket TV berbayar,2027-03,4585096181.469455,4585096181.469454925580871044,0.0,OK
+L2.E10.OVH_PLAN,o=paket layanan streaming,2027-03,1475410300.593113,1475410300.593112830160069564,0.0,OK
+L2.E10.HPP_O,o=paket layanan streaming,2027-03,2155379140.066051,2155379140.066051686160069564,4.76837158203125e-07,OK

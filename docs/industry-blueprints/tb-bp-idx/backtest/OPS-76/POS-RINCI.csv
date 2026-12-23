@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E5.KAP_BULAN,t,unit-waktu,Kapasitas per bulan dalam unit-waktu
+L2.E5.TAGIH,"t,c",unit-waktu,Unit-waktu ditagih
+L2.E5.PDPT_NETO,"t,c",Rp,Pendapatan bersih kapasitas
+L2.E5.INSENTIF_AMORT,c,Rp,Amortisasi insentif sebagai pengurang pendapatan
+L2.E5.PDPT_NETO_KANAL,c,Rp,Pendapatan bersih per kanal
+L2.E5.SELISIH_SEWA,c,Rp,Pendapatan diakui di atas tagihan
+L2.E5.PUNGUT,c,Rp,Pungutan ditagih
+L2.E5.DIAKUI_MUKA,c,Rp,Pembayaran di muka diakui sebagai pendapatan
+L2.E5.SALDO_MUKA,c,Rp,Pendapatan diterima di muka
+L2.E5.ASET_KONTRAK,c,Rp,Pendapatan masih harus ditagih
+L2.E5.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E5.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E5.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E5.UPAH_T,t,Rp,Upah langsung per tipe
+L2.E5.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.OVH_T,t,Rp,Overhead menurut tipe
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe
+L2.E5.AMORT_HAK,o,Rp,Amortisasi hak konsesi menurut lalu lintas atau garis lurus
+L2.E5.SALDO_LIAB_KONS,o,Rp,Saldo liabilitas konsesi
+L2.E5.BAGI_HASIL,o,Rp,Bagi hasil dan hak konsesi
+L2.E5.IF_PDPT_INTERNAL,-,Rp,Ekspor: penjualan ke engine lain dalam paket
+L2.E10.PEL_TAGIH,"o,c",pelanggan,Pelanggan ditagih bulan ini
+L2.E10.PDPT_PAKAI,"o,c",Rp,Pendapatan pemakaian berjenjang
+L2.E10.PDPT_PERANGKAT,"o,c",Rp,Pendapatan perangkat bundel pada penyerahan
+L2.E10.ASET_BUNDEL,"o,c",Rp,Aset kontrak bundel perangkat
+L2.E10.TERIMA_MUKA,"o,c",Rp,Kas diterima di muka dari pelanggan prabayar
+L2.E10.SALDO_MUKA,"o,c",Rp,Liabilitas kontrak prabayar
+L2.E10.ASET_BELUM_TAGIH,"o,c",Rp,Pendapatan pascabayar belum ditagih
+L2.E10.PDPT_NETO,"o,c",Rp,Pendapatan bersih
+L2.E10.TAGIH,"o,c",Rp,Tagihan terbit selain prabayar
+L2.E10.ASET_KOMISI,"o,c",Rp,Aset biaya memperoleh kontrak
+L2.E10.PUNGUTAN,"o,c",Rp,Beban pungutan regulator
+L2.E10.HPP_PERANGKAT,v,Rp,Beban pokok perangkat bundel terjual
+L2.E10.ASET_PERANGKAT,v,Rp,Nilai buku perangkat di lokasi pelanggan
+L2.E10.BIAYA_PAKAI_O,o,Rp,Biaya per pemakaian per plan
+L2.E10.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E10.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E10.OVH_PLAN,o,Rp,Overhead per plan
+L2.E10.HPP_O,o,Rp,Beban pokok langsung per plan

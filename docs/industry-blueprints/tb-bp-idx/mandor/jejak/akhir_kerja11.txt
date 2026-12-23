@@ -1,0 +1,18 @@
+== bangun 1
+rc=0
+b90b544c673781782db908fe1b6e286a  -
+== bangun 2
+rc=0
+b90b544c673781782db908fe1b6e286a  -
+bfce46be60dfa7019b66844f0dea27f8  kerja/bp/registry-L1.csv
+paket lulus cek: 80 dari 80
+paket backtest yang beda dari kerja/paket: 0
+== rakitan kebijakan
+PRD-77 | tidak ada perakit
+PRD-80 | bangun_kebijakan.py | sama | paket lain: tidak |  
+RINGKAS: 80 paket, 67 punya perakit, 67 sama, 0 tidak sama atau galat, 0 membaca paket lain
+== sapu akhir 80 paket
+paket 80 | pos laporan dan akun cocok 35235 dari 35304 | sel rinci cocok 39055 dari 39060 | paket yang hasilnya beda dari catatan SELISIH: 0
+ikatan: neraca mesin gagal 0 paket, kas mesin gagal 0, neraca kunci gagal 0, kas kunci gagal 0 | cek neraca dan TB mesin 480 baris, tidak nol 0 | galat mesin (bukan peringatan) 6 | masukan/paket berubah 0 paket
+  OPS-39: galat mesin 6: L3.OPS39.CEK_KONSOL_KELUAR_MASUK
+15:43

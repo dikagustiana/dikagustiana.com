@@ -1,0 +1,15 @@
+kunci,nama,lapis,jenis
+K5_OPS_LISTRIK,Beban operasi – listrik dan energi fasilitas,2,beban
+K5_OPS_AIR,Beban operasi – air dan utilitas fasilitas,2,beban
+K5_OPS_PEML_ALAT,Beban operasi – pemeliharaan peralatan,2,beban
+K5_OPS_PEML_BANG,Beban operasi – pemeliharaan bangunan dan area,2,beban
+K5_OPS_KEBERSIHAN,Beban operasi – kebersihan dan keamanan,2,beban
+K5_OPS_MUTU,Beban operasi – keselamatan dan mutu layanan,2,beban
+K5_OPS_ASURANSI,Beban operasi – asuransi operasi,2,beban
+K5_PDPT_LAYANAN,Pendapatan – layanan tambahan,2,pendapatan
+K5_JAMINAN,Uang jaminan pelanggan,2,liabilitas
+K5_UTANG_PUNGUT,Utang pungutan atas nama pihak ketiga,2,liabilitas
+K5_ASET_KONTRAK,Aset kontrak – pendapatan belum ditagih,2,aset
+K5_INSENTIF_TANGGUH,Insentif kontrak ditangguhkan,2,aset
+K5_ASET_SEWA_GL,Aset sewa garis lurus – pendapatan diakui di atas tagihan,2,aset
+K5_PROP_INV,Properti investasi – harga perolehan,2,aset

@@ -1,0 +1,165 @@
+OPS-32 md5 kunci a2254496 rinci 02e46d1d baris 460 | HASIL: 459 cocok, 0 tidak cocok dari 459 pos | RINCI: 606 cocok, 0 tidak cocok dari 606 sel | MUTASI OPS-32: 26 tertangkap dari 26
+  SELISIH: OPS-32 459 459 606 606 MUTASI OPS-32: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+OPS-38 md5 kunci 1dde98f1 rinci 49abc8d5 baris 448 | HASIL: 447 cocok, 0 tidak cocok dari 447 pos | RINCI: 474 cocok, 0 tidak cocok dari 474 sel | MUTASI OPS-38: 31 tertangkap dari 31
+  SELISIH: OPS-38 447 447 474 474 MUTASI OPS-38: 31 tertangkap dari 31 | klasifikasi: tidak ada selisih
+OPS-42 md5 kunci 7210a700 rinci 8e583ceb baris 553 | HASIL: 543 cocok, 9 tidak cocok dari 552 pos | RINCI: 357 cocok, 0 tidak cocok dari 357 sel | MUTASI OPS-42: 26 tertangkap dari 26
+  SELISIH: OPS-42 543 552 357 357 MUTASI OPS-42: 26 tertangkap dari 26 | klasifikasi: otomatis (akun nol)
+OPS-62 md5 kunci 6d8ccd67 rinci 578684fa baris 568 | HASIL: 567 cocok, 0 tidak cocok dari 567 pos | RINCI: 309 cocok, 0 tidak cocok dari 309 sel | MUTASI OPS-62: 33 tertangkap dari 33
+  SELISIH: OPS-62 567 567 309 309 MUTASI OPS-62: 33 tertangkap dari 33 | klasifikasi: tidak ada selisih
+OPS-70 md5 kunci 9e0bb4cf rinci a57d7948 baris 568 | HASIL: 567 cocok, 0 tidak cocok dari 567 pos | RINCI: 357 cocok, 0 tidak cocok dari 357 sel | MUTASI OPS-70: 28 tertangkap dari 28
+  SELISIH: OPS-70 567 567 357 357 MUTASI OPS-70: 28 tertangkap dari 28 | klasifikasi: tidak ada selisih
+OPS-79 md5 kunci 168ce4d1 rinci 7a83b6a1 baris 568 | HASIL: 567 cocok, 0 tidak cocok dari 567 pos | RINCI: 285 cocok, 0 tidak cocok dari 285 sel | MUTASI OPS-79: 30 tertangkap dari 30
+  SELISIH: OPS-79 567 567 285 285 MUTASI OPS-79: 30 tertangkap dari 30 | klasifikasi: tidak ada selisih
+PRD-59 md5 kunci eea9a8c3 rinci be2f9345 baris 451 | HASIL: 450 cocok, 0 tidak cocok dari 450 pos | RINCI: 273 cocok, 0 tidak cocok dari 273 sel | MUTASI PRD-59: 25 tertangkap dari 25
+  SELISIH: PRD-59 450 450 273 273 MUTASI PRD-59: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+PRD-77 md5 kunci 60a07bb3 rinci 9162c072 baris 601 | HASIL: 600 cocok, 0 tidak cocok dari 600 pos | RINCI: 150 cocok, 0 tidak cocok dari 150 sel | MUTASI PRD-77: 24 tertangkap dari 24
+  SELISIH: PRD-77 600 600 150 150 MUTASI PRD-77: 24 tertangkap dari 24 | klasifikasi: tidak ada selisih
+OPS-33 md5 kunci 0a884256 rinci f04edfd4 baris 673 | HASIL: 666 cocok, 6 tidak cocok dari 672 pos | RINCI: 336 cocok, 0 tidak cocok dari 336 sel | MUTASI OPS-33: 25 tertangkap dari 25
+  SELISIH: OPS-33 666 672 336 336 MUTASI OPS-33: 25 tertangkap dari 25 | klasifikasi: otomatis (akun nol)
+OPS-43 md5 kunci 83f02697 rinci ec4c0545 baris 487 | HASIL: 486 cocok, 0 tidak cocok dari 486 pos | RINCI: 345 cocok, 0 tidak cocok dari 345 sel | MUTASI OPS-43: 25 tertangkap dari 25
+  SELISIH: OPS-43 486 486 345 345 MUTASI OPS-43: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+OPS-49 md5 kunci 36e4bfc4 rinci d643dfcf baris 559 | HASIL: 552 cocok, 6 tidak cocok dari 558 pos | RINCI: 690 cocok, 0 tidak cocok dari 690 sel | MUTASI OPS-49: 29 tertangkap dari 29
+  SELISIH: OPS-49 552 558 690 690 MUTASI OPS-49: 29 tertangkap dari 29 | klasifikasi: otomatis (akun nol)
+OPS-55 md5 kunci 2914a092 rinci 6cccb2b8 baris 487 | HASIL: 486 cocok, 0 tidak cocok dari 486 pos | RINCI: 345 cocok, 0 tidak cocok dari 345 sel | MUTASI OPS-55: 26 tertangkap dari 26
+  SELISIH: OPS-55 486 486 345 345 MUTASI OPS-55: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+OPS-58 md5 kunci 334aaa62 rinci 189f90e4 baris 487 | HASIL: 486 cocok, 0 tidak cocok dari 486 pos | RINCI: 402 cocok, 0 tidak cocok dari 402 sel | MUTASI OPS-58: 24 tertangkap dari 24
+  SELISIH: OPS-58 486 486 402 402 MUTASI OPS-58: 24 tertangkap dari 24 | klasifikasi: tidak ada selisih
+OPS-78 md5 kunci 37f23bfb rinci 833bd7c9 baris 541 | HASIL: 540 cocok, 0 tidak cocok dari 540 pos | RINCI: 1050 cocok, 0 tidak cocok dari 1050 sel | MUTASI OPS-78: 24 tertangkap dari 24
+  SELISIH: OPS-78 540 540 1050 1050 MUTASI OPS-78: 24 tertangkap dari 24 | klasifikasi: tidak ada selisih
+PRD-02 md5 kunci d1dfd69f rinci 93153450 baris 235 | HASIL: 234 cocok, 0 tidak cocok dari 234 pos | RINCI: 422 cocok, 1 tidak cocok dari 423 sel | MUTASI PRD-02: 24 tertangkap dari 24
+  PERLU DITINJAU: 0 pos laporan/akun, 1 sel rinci
+    {'id': 'L2.E3.UPAH_VARIABEL', 'indeks': '', 'periode': '2027-03', 'kunci': '60313442.027271', 'model': '37213442.027270762411849', 'selisih': '-23100000.00000024', 'status': 'SELISIH'}
+  SELISIH: PRD-02 234 234 422 423 MUTASI PRD-02: 24 tertangkap dari 24 | klasifikasi: BELUM
+PRD-05 md5 kunci c3c1da8f rinci 2be12705 baris 292 | HASIL: 291 cocok, 0 tidak cocok dari 291 pos | RINCI: 345 cocok, 0 tidak cocok dari 345 sel | MUTASI PRD-05: 25 tertangkap dari 25
+  SELISIH: PRD-05 291 291 345 345 MUTASI PRD-05: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+PRD-07 md5 kunci 5ad58fcd rinci f26d5fc0 baris 376 | HASIL: 371 cocok, 4 tidak cocok dari 375 pos | RINCI: 483 cocok, 0 tidak cocok dari 483 sel | MUTASI PRD-07: 25 tertangkap dari 25
+  PERLU DITINJAU: 4 pos laporan/akun, 0 sel rinci
+    L1.15.MK_ASET 2027-02 kunci 8701662648 mesin 8562156049.01720148383 selisih -139506598.98279 SELISIH
+    L1.15.MK_LIAB 2027-02 kunci 2367535114 mesin 2228028515.44426529862 selisih -139506598.55573 SELISIH
+    L1.15.TOTAL_ASET 2027-02 kunci 12810498651 mesin 12670992052.2950041007 selisih -139506598.70499 SELISIH
+    L1.15.TOTAL_LIAB 2027-02 kunci 3773004968 mesin 3633498369.00671482539 selisih -139506598.99328 SELISIH
+  SELISIH: PRD-07 371 375 483 483 MUTASI PRD-07: 25 tertangkap dari 25 | klasifikasi: BELUM
+PRD-09 md5 kunci f17433c5 rinci afc1632a baris 472 | HASIL: 471 cocok, 0 tidak cocok dari 471 pos | RINCI: 279 cocok, 0 tidak cocok dari 279 sel | MUTASI PRD-09: 24 tertangkap dari 24
+  SELISIH: PRD-09 471 471 279 279 MUTASI PRD-09: 24 tertangkap dari 24 | klasifikasi: tidak ada selisih
+PRD-11 md5 kunci fd8d1d71 rinci 0a2dd967 baris 403 | HASIL: 402 cocok, 0 tidak cocok dari 402 pos | RINCI: 351 cocok, 0 tidak cocok dari 351 sel | MUTASI PRD-11: 25 tertangkap dari 25
+  SELISIH: PRD-11 402 402 351 351 MUTASI PRD-11: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+PRD-14 md5 kunci c66c2b4f rinci 71150c18 baris 355 | HASIL: 354 cocok, 0 tidak cocok dari 354 pos | RINCI: 639 cocok, 0 tidak cocok dari 639 sel | MUTASI PRD-14: 27 tertangkap dari 27
+  SELISIH: PRD-14 354 354 639 639 MUTASI PRD-14: 27 tertangkap dari 27 | klasifikasi: tidak ada selisih
+PRD-16 md5 kunci b6a940e2 rinci 3eea3e87 baris 349 | HASIL: 348 cocok, 0 tidak cocok dari 348 pos | RINCI: 369 cocok, 0 tidak cocok dari 369 sel | MUTASI PRD-16: 27 tertangkap dari 27
+  SELISIH: PRD-16 348 348 369 369 MUTASI PRD-16: 27 tertangkap dari 27 | klasifikasi: tidak ada selisih
+PRD-18 md5 kunci 6ead70cf rinci 7049fbb1 baris 277 | HASIL: 276 cocok, 0 tidak cocok dari 276 pos | RINCI: 664 cocok, 2 tidak cocok dari 666 sel | MUTASI PRD-18: 27 tertangkap dari 27
+  PERLU DITINJAU: 0 pos laporan/akun, 2 sel rinci
+    {'id': 'L2.E2.UPAH_VARIABEL', 'indeks': '', 'periode': '2027-02', 'kunci': '63046830.496583', 'model': '22766830.496582910828907', 'selisih': '-40280000.00000009', 'status': 'SELISIH'}
+    {'id': 'L2.E2.UPAH_VARIABEL', 'indeks': '', 'periode': '2027-03', 'kunci': '61682508.908904', 'model': '21402508.908904213539094', 'selisih': '-40279999.99999979', 'status': 'SELISIH'}
+  SELISIH: PRD-18 276 276 664 666 MUTASI PRD-18: 27 tertangkap dari 27 | klasifikasi: BELUM
+PRD-20 md5 kunci f8f40bc6 rinci 26314269 baris 349 | HASIL: 348 cocok, 0 tidak cocok dari 348 pos | RINCI: 315 cocok, 0 tidak cocok dari 315 sel | MUTASI PRD-20: 24 tertangkap dari 24
+  SELISIH: PRD-20 348 348 315 315 MUTASI PRD-20: 24 tertangkap dari 24 | klasifikasi: tidak ada selisih
+PRD-22 md5 kunci fa7256c4 rinci 8f728df8 baris 268 | HASIL: 267 cocok, 0 tidak cocok dari 267 pos | RINCI: 659 cocok, 1 tidak cocok dari 660 sel | MUTASI PRD-22: 25 tertangkap dari 25
+  PERLU DITINJAU: 0 pos laporan/akun, 1 sel rinci
+    {'id': 'L2.E2.UPAH_VARIABEL', 'indeks': '', 'periode': '2027-03', 'kunci': '147420815.289406', 'model': '83820815.289405756471169', 'selisih': '-63600000.00000024', 'status': 'SELISIH'}
+  SELISIH: PRD-22 267 267 659 660 MUTASI PRD-22: 25 tertangkap dari 25 | klasifikasi: BELUM
+PRD-24 md5 kunci f356c51d rinci c79c3233 baris 412 | HASIL: 411 cocok, 0 tidak cocok dari 411 pos | RINCI: 777 cocok, 0 tidak cocok dari 777 sel | MUTASI PRD-24: 26 tertangkap dari 26
+  SELISIH: PRD-24 411 411 777 777 MUTASI PRD-24: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+PRD-26 md5 kunci 72394d3c rinci a223c99c baris 427 | HASIL: 426 cocok, 0 tidak cocok dari 426 pos | RINCI: 636 cocok, 0 tidak cocok dari 636 sel | MUTASI PRD-26: 24 tertangkap dari 24
+  SELISIH: PRD-26 426 426 636 636 MUTASI PRD-26: 24 tertangkap dari 24 | klasifikasi: tidak ada selisih
+PRD-47 md5 kunci 381f6612 rinci 17fea747 baris 553 | HASIL: 552 cocok, 0 tidak cocok dari 552 pos | RINCI: 366 cocok, 0 tidak cocok dari 366 sel | MUTASI PRD-47: 27 tertangkap dari 27
+  SELISIH: PRD-47 552 552 366 366 MUTASI PRD-47: 27 tertangkap dari 27 | klasifikasi: tidak ada selisih
+PRD-61 md5 kunci 84f60eb9 rinci 3167f455 baris 436 | HASIL: 435 cocok, 0 tidak cocok dari 435 pos | RINCI: 318 cocok, 0 tidak cocok dari 318 sel | MUTASI PRD-61: 26 tertangkap dari 26
+  SELISIH: PRD-61 435 435 318 318 MUTASI PRD-61: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+PRD-71 md5 kunci 0b0ad43e rinci f812655a baris 457 | HASIL: 456 cocok, 0 tidak cocok dari 456 pos | RINCI: 465 cocok, 0 tidak cocok dari 465 sel | MUTASI PRD-71: 26 tertangkap dari 26
+  SELISIH: PRD-71 456 456 465 465 MUTASI PRD-71: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+OPS-27 md5 kunci e664deed rinci 952a587d baris 457 | HASIL: 456 cocok, 0 tidak cocok dari 456 pos | RINCI: 618 cocok, 0 tidak cocok dari 618 sel | MUTASI OPS-27: 25 tertangkap dari 25
+  SELISIH: OPS-27 456 456 618 618 MUTASI OPS-27: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+OPS-29 md5 kunci f17b3c63 rinci 485541fe baris 457 | HASIL: 456 cocok, 0 tidak cocok dari 456 pos | RINCI: 615 cocok, 0 tidak cocok dari 615 sel | MUTASI OPS-29: 25 tertangkap dari 25
+  SELISIH: OPS-29 456 456 615 615 MUTASI OPS-29: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+OPS-31 md5 kunci 3beb61bb rinci 0d7d6186 baris 388 | HASIL: 387 cocok, 0 tidak cocok dari 387 pos | RINCI: 309 cocok, 0 tidak cocok dari 309 sel | MUTASI OPS-31: 20 tertangkap dari 20
+  SELISIH: OPS-31 387 387 309 309 MUTASI OPS-31: 20 tertangkap dari 20 | klasifikasi: tidak ada selisih
+OPS-35 md5 kunci 0eedb9bd rinci 0d029f19 baris 460 | HASIL: 459 cocok, 0 tidak cocok dari 459 pos | RINCI: 651 cocok, 0 tidak cocok dari 651 sel | MUTASI OPS-35: 26 tertangkap dari 26
+  SELISIH: OPS-35 459 459 651 651 MUTASI OPS-35: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+OPS-41 md5 kunci e8786d4d rinci 451091a8 baris 397 | HASIL: 396 cocok, 0 tidak cocok dari 396 pos | RINCI: 486 cocok, 0 tidak cocok dari 486 sel | MUTASI OPS-41: 33 tertangkap dari 33
+  SELISIH: OPS-41 396 396 486 486 MUTASI OPS-41: 33 tertangkap dari 33 | klasifikasi: tidak ada selisih
+OPS-63 md5 kunci 96891daf rinci 2c8b446e baris 511 | HASIL: 510 cocok, 0 tidak cocok dari 510 pos | RINCI: 291 cocok, 0 tidak cocok dari 291 sel | MUTASI OPS-63: 34 tertangkap dari 34
+  SELISIH: OPS-63 510 510 291 291 MUTASI OPS-63: 34 tertangkap dari 34 | klasifikasi: tidak ada selisih
+OPS-69 md5 kunci 9945b935 rinci 76e90134 baris 538 | HASIL: 534 cocok, 3 tidak cocok dari 537 pos | RINCI: 468 cocok, 0 tidak cocok dari 468 sel | MUTASI OPS-69: 25 tertangkap dari 25
+  SELISIH: OPS-69 534 537 468 468 MUTASI OPS-69: 25 tertangkap dari 25 | klasifikasi: otomatis (akun nol)
+PRD-60 md5 kunci 8c40b5f6 rinci 2202d520 baris 448 | HASIL: 444 cocok, 3 tidak cocok dari 447 pos | RINCI: 306 cocok, 0 tidak cocok dari 306 sel | MUTASI PRD-60: 28 tertangkap dari 28
+  SELISIH: PRD-60 444 447 306 306 MUTASI PRD-60: 28 tertangkap dari 28 | klasifikasi: otomatis (akun nol)
+SELESAI_A
+OPS-37 md5 kunci 94f8d1ee rinci 7b69285b baris 448 | HASIL: 447 cocok, 0 tidak cocok dari 447 pos | RINCI: 630 cocok, 0 tidak cocok dari 630 sel | MUTASI OPS-37: 30 tertangkap dari 30
+  SELISIH: OPS-37 447 447 630 630 MUTASI OPS-37: 30 tertangkap dari 30 | klasifikasi: tidak ada selisih
+OPS-39 md5 kunci bed057c8 rinci 25e7c82d baris 544 | HASIL: 543 cocok, 0 tidak cocok dari 543 pos | RINCI: 510 cocok, 0 tidak cocok dari 510 sel | MUTASI OPS-39: 29 tertangkap dari 29
+  SELISIH: OPS-39 543 543 510 510 MUTASI OPS-39: 29 tertangkap dari 29 | klasifikasi: tidak ada selisih
+OPS-44 md5 kunci c8f0080e rinci 930042b4 baris 541 | HASIL: 531 cocok, 9 tidak cocok dari 540 pos | RINCI: 351 cocok, 0 tidak cocok dari 351 sel | MUTASI OPS-44: 33 tertangkap dari 33
+  SELISIH: OPS-44 531 540 351 351 MUTASI OPS-44: 33 tertangkap dari 33 | klasifikasi: otomatis (akun nol)
+OPS-68 md5 kunci 2b2bb377 rinci f18538d6 baris 541 | HASIL: 540 cocok, 0 tidak cocok dari 540 pos | RINCI: 318 cocok, 0 tidak cocok dari 318 sel | MUTASI OPS-68: 32 tertangkap dari 32
+  SELISIH: OPS-68 540 540 318 318 MUTASI OPS-68: 32 tertangkap dari 32 | klasifikasi: tidak ada selisih
+OPS-75 md5 kunci 17e32ebf rinci ee9bb604 baris 490 | HASIL: 489 cocok, 0 tidak cocok dari 489 pos | RINCI: 633 cocok, 0 tidak cocok dari 633 sel | MUTASI OPS-75: 26 tertangkap dari 26
+  SELISIH: OPS-75 489 489 633 633 MUTASI OPS-75: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+PRD-13 md5 kunci 7b5619a8 rinci 9d375191 baris 421 | HASIL: 420 cocok, 0 tidak cocok dari 420 pos | RINCI: 576 cocok, 0 tidak cocok dari 576 sel | MUTASI PRD-13: 23 tertangkap dari 23
+  SELISIH: PRD-13 420 420 576 576 MUTASI PRD-13: 23 tertangkap dari 23 | klasifikasi: tidak ada selisih
+PRD-66 md5 kunci 6df2699e rinci 27833748 baris 439 | HASIL: 438 cocok, 0 tidak cocok dari 438 pos | RINCI: 423 cocok, 0 tidak cocok dari 423 sel | MUTASI PRD-66: 28 tertangkap dari 28
+  SELISIH: PRD-66 438 438 423 423 MUTASI PRD-66: 28 tertangkap dari 28 | klasifikasi: tidak ada selisih
+PRD-80 md5 kunci fd2809e4 rinci 1686811c baris 499 | HASIL: 498 cocok, 0 tidak cocok dari 498 pos | RINCI: 501 cocok, 0 tidak cocok dari 501 sel | MUTASI PRD-80: 33 tertangkap dari 33
+  SELISIH: PRD-80 498 498 501 501 MUTASI PRD-80: 33 tertangkap dari 33 | klasifikasi: tidak ada selisih
+OPS-40 md5 kunci 549b3e8c rinci 3226749b baris 358 | HASIL: 357 cocok, 0 tidak cocok dari 357 pos | RINCI: 417 cocok, 0 tidak cocok dari 417 sel | MUTASI OPS-40: 21 tertangkap dari 21
+  SELISIH: OPS-40 357 357 417 417 MUTASI OPS-40: 21 tertangkap dari 21 | klasifikasi: tidak ada selisih
+OPS-48 md5 kunci 01b866e0 rinci 53c55737 baris 487 | HASIL: 486 cocok, 0 tidak cocok dari 486 pos | RINCI: 363 cocok, 0 tidak cocok dari 363 sel | MUTASI OPS-48: 25 tertangkap dari 25
+  SELISIH: OPS-48 486 486 363 363 MUTASI OPS-48: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+OPS-51 md5 kunci b80894d0 rinci c200b6fe baris 487 | HASIL: 486 cocok, 0 tidak cocok dari 486 pos | RINCI: 267 cocok, 0 tidak cocok dari 267 sel | MUTASI OPS-51: 25 tertangkap dari 25
+  SELISIH: OPS-51 486 486 267 267 MUTASI OPS-51: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+OPS-56 md5 kunci 0c80341d rinci 6a2cf7da baris 487 | HASIL: 486 cocok, 0 tidak cocok dari 486 pos | RINCI: 423 cocok, 0 tidak cocok dari 423 sel | MUTASI OPS-56: 26 tertangkap dari 26
+  SELISIH: OPS-56 486 486 423 423 MUTASI OPS-56: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+OPS-76 md5 kunci b8205116 rinci aefc1404 baris 610 | HASIL: 600 cocok, 9 tidak cocok dari 609 pos | RINCI: 1104 cocok, 0 tidak cocok dari 1104 sel | MUTASI OPS-76: 25 tertangkap dari 25
+  SELISIH: OPS-76 600 609 1104 1104 MUTASI OPS-76: 25 tertangkap dari 25 | klasifikasi: otomatis (akun nol)
+PRD-01 md5 kunci d280b2fc rinci e17af7f6 baris 235 | HASIL: 234 cocok, 0 tidak cocok dari 234 pos | RINCI: 225 cocok, 0 tidak cocok dari 225 sel | MUTASI PRD-01: 19 tertangkap dari 19
+  SELISIH: PRD-01 234 234 225 225 MUTASI PRD-01: 19 tertangkap dari 19 | klasifikasi: tidak ada selisih
+PRD-04 md5 kunci 04c134f1 rinci 1510e4e6 baris 523 | HASIL: 522 cocok, 0 tidak cocok dari 522 pos | RINCI: 363 cocok, 0 tidak cocok dari 363 sel | MUTASI PRD-04: 26 tertangkap dari 26
+  SELISIH: PRD-04 522 522 363 363 MUTASI PRD-04: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+PRD-06 md5 kunci da37f2f3 rinci 153c7919 baris 376 | HASIL: 375 cocok, 0 tidak cocok dari 375 pos | RINCI: 627 cocok, 0 tidak cocok dari 627 sel | MUTASI PRD-06: 25 tertangkap dari 25
+  SELISIH: PRD-06 375 375 627 627 MUTASI PRD-06: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+PRD-08 md5 kunci efc68f20 rinci 94b4c010 baris 421 | HASIL: 420 cocok, 0 tidak cocok dari 420 pos | RINCI: 330 cocok, 0 tidak cocok dari 330 sel | MUTASI PRD-08: 26 tertangkap dari 26
+  SELISIH: PRD-08 420 420 330 330 MUTASI PRD-08: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+PRD-10 md5 kunci 05d27c42 rinci 4cb5c5f2 baris 373 | HASIL: 372 cocok, 0 tidak cocok dari 372 pos | RINCI: 489 cocok, 0 tidak cocok dari 489 sel | MUTASI PRD-10: 25 tertangkap dari 25
+  SELISIH: PRD-10 372 372 489 489 MUTASI PRD-10: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+PRD-12 md5 kunci a123a395 rinci defb9252 baris 283 | HASIL: 282 cocok, 0 tidak cocok dari 282 pos | RINCI: 431 cocok, 1 tidak cocok dari 432 sel | MUTASI PRD-12: 27 tertangkap dari 27
+  PERLU DITINJAU: 0 pos laporan/akun, 1 sel rinci
+    {'id': 'L2.E3.UPAH_VARIABEL', 'indeks': '', 'periode': '2027-03', 'kunci': '66866913.715113', 'model': '41666913.715113200513451', 'selisih': '-25199999.9999998', 'status': 'SELISIH'}
+  SELISIH: PRD-12 282 282 431 432 MUTASI PRD-12: 27 tertangkap dari 27 | klasifikasi: BELUM
+PRD-15 md5 kunci 3ede7925 rinci e36b3fbd baris 367 | HASIL: 366 cocok, 0 tidak cocok dari 366 pos | RINCI: 387 cocok, 0 tidak cocok dari 387 sel | MUTASI PRD-15: 25 tertangkap dari 25
+  SELISIH: PRD-15 366 366 387 387 MUTASI PRD-15: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+PRD-17 md5 kunci 7242cdc0 rinci 330743ab baris 370 | HASIL: 369 cocok, 0 tidak cocok dari 369 pos | RINCI: 624 cocok, 0 tidak cocok dari 624 sel | MUTASI PRD-17: 26 tertangkap dari 26
+  SELISIH: PRD-17 369 369 624 624 MUTASI PRD-17: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+PRD-19 md5 kunci 40ed0604 rinci 3058066d baris 352 | HASIL: 351 cocok, 0 tidak cocok dari 351 pos | RINCI: 315 cocok, 0 tidak cocok dari 315 sel | MUTASI PRD-19: 25 tertangkap dari 25
+  SELISIH: PRD-19 351 351 315 315 MUTASI PRD-19: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+PRD-21 md5 kunci 8a1cc433 rinci e4d99dad baris 412 | HASIL: 411 cocok, 0 tidak cocok dari 411 pos | RINCI: 765 cocok, 0 tidak cocok dari 765 sel | MUTASI PRD-21: 28 tertangkap dari 28
+  SELISIH: PRD-21 411 411 765 765 MUTASI PRD-21: 28 tertangkap dari 28 | klasifikasi: tidak ada selisih
+PRD-23 md5 kunci 016f70c7 rinci d9c59ad3 baris 412 | HASIL: 411 cocok, 0 tidak cocok dari 411 pos | RINCI: 870 cocok, 0 tidak cocok dari 870 sel | MUTASI PRD-23: 26 tertangkap dari 26
+  SELISIH: PRD-23 411 411 870 870 MUTASI PRD-23: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+PRD-25 md5 kunci cf65ac84 rinci f0ad3f6d baris 478 | HASIL: 477 cocok, 0 tidak cocok dari 477 pos | RINCI: 723 cocok, 0 tidak cocok dari 723 sel | MUTASI PRD-25: 25 tertangkap dari 25
+  SELISIH: PRD-25 477 477 723 723 MUTASI PRD-25: 25 tertangkap dari 25 | klasifikasi: tidak ada selisih
+PRD-45 md5 kunci ed127032 rinci 75463b8c baris 385 | HASIL: 384 cocok, 0 tidak cocok dari 384 pos | RINCI: 246 cocok, 0 tidak cocok dari 246 sel | MUTASI PRD-45: 26 tertangkap dari 26
+  SELISIH: PRD-45 384 384 246 246 MUTASI PRD-45: 26 tertangkap dari 26 | klasifikasi: tidak ada selisih
+PRD-57 md5 kunci 6e7b8b64 rinci 7704653d baris 445 | HASIL: 444 cocok, 0 tidak cocok dari 444 pos | RINCI: 270 cocok, 0 tidak cocok dari 270 sel | MUTASI PRD-57: 27 tertangkap dari 27
+  SELISIH: PRD-57 444 444 270 270 MUTASI PRD-57: 27 tertangkap dari 27 | klasifikasi: tidak ada selisih
+PRD-65 md5 kunci 543e9191 rinci 708f7c79 baris 409 | HASIL: 408 cocok, 0 tidak cocok dari 408 pos | RINCI: 378 cocok, 0 tidak cocok dari 378 sel | MUTASI PRD-65: 29 tertangkap dari 29
+  SELISIH: PRD-65 408 408 378 378 MUTASI PRD-65: 29 tertangkap dari 29 | klasifikasi: tidak ada selisih
+PRD-72 md5 kunci 74264ed4 rinci 0ce2adaf baris 412 | HASIL: 409 cocok, 2 tidak cocok dari 411 pos | RINCI: 780 cocok, 0 tidak cocok dari 780 sel | MUTASI PRD-72: 28 tertangkap dari 28
+  PERLU DITINJAU: 2 pos laporan/akun, 0 sel rinci
+    AKUN:POTONGAN 2027-02 kunci 606660000 mesin 639993333.333333333333 selisih 33333333.3333333 SELISIH
+    AKUN:POTONGAN 2027-03 kunci 930260000 mesin 996926666.666666666666 selisih 66666666.6666666 SELISIH
+  SELISIH: PRD-72 409 411 780 780 MUTASI PRD-72: 28 tertangkap dari 28 | klasifikasi: BELUM
+OPS-28 md5 kunci 8b6e736a rinci ac8d1d01 baris 460 | HASIL: 456 cocok, 3 tidak cocok dari 459 pos | RINCI: 612 cocok, 0 tidak cocok dari 612 sel | MUTASI OPS-28: 24 tertangkap dari 24
+  SELISIH: OPS-28 456 459 612 612 MUTASI OPS-28: 24 tertangkap dari 24 | klasifikasi: otomatis (akun nol)
+OPS-30 md5 kunci 5d1c7cd4 rinci a691abde baris 457 | HASIL: 456 cocok, 0 tidak cocok dari 456 pos | RINCI: 594 cocok, 0 tidak cocok dari 594 sel | MUTASI OPS-30: 22 tertangkap dari 22
+  SELISIH: OPS-30 456 456 594 594 MUTASI OPS-30: 22 tertangkap dari 22 | klasifikasi: tidak ada selisih
+OPS-34 md5 kunci 1e7af769 rinci a75d252b baris 445 | HASIL: 444 cocok, 0 tidak cocok dari 444 pos | RINCI: 465 cocok, 0 tidak cocok dari 465 sel | MUTASI OPS-34: 22 tertangkap dari 22
+  SELISIH: OPS-34 444 444 465 465 MUTASI OPS-34: 22 tertangkap dari 22 | klasifikasi: tidak ada selisih
+OPS-36 md5 kunci 5712cbbd rinci 8d2ef47a baris 460 | HASIL: 459 cocok, 0 tidak cocok dari 459 pos | RINCI: 597 cocok, 0 tidak cocok dari 597 sel | MUTASI OPS-36: 27 tertangkap dari 27
+  SELISIH: OPS-36 459 459 597 597 MUTASI OPS-36: 27 tertangkap dari 27 | klasifikasi: tidak ada selisih
+OPS-46 md5 kunci 8a3d4f9c rinci e3ba5cef baris 397 | HASIL: 396 cocok, 0 tidak cocok dari 396 pos | RINCI: 570 cocok, 0 tidak cocok dari 570 sel | MUTASI OPS-46: 29 tertangkap dari 29
+  SELISIH: OPS-46 396 396 570 570 MUTASI OPS-46: 29 tertangkap dari 29 | klasifikasi: tidak ada selisih
+OPS-67 md5 kunci b86b3988 rinci e21b6d6e baris 424 | HASIL: 423 cocok, 0 tidak cocok dari 423 pos | RINCI: 627 cocok, 0 tidak cocok dari 627 sel | MUTASI OPS-67: 27 tertangkap dari 27
+  SELISIH: OPS-67 423 423 627 627 MUTASI OPS-67: 27 tertangkap dari 27 | klasifikasi: tidak ada selisih
+OPS-73 md5 kunci c20c4308 rinci 477159f1 baris 571 | HASIL: 567 cocok, 3 tidak cocok dari 570 pos | RINCI: 369 cocok, 0 tidak cocok dari 369 sel | MUTASI OPS-73: 33 tertangkap dari 33
+  SELISIH: OPS-73 567 570 369 369 MUTASI OPS-73: 33 tertangkap dari 33 | klasifikasi: otomatis (akun nol)
+SELESAI_B

@@ -1,0 +1,5 @@
+5141df2ca32ec8e5a8bde332c440e4ed  ../../backtest/OPS-75/masukan/anggota.csv
+0d83cb74b3f3b184076e599fcae10b83  ../../backtest/OPS-75/masukan/isian.csv
+8bebc78d0ab49635eadbc0e1015b3705  ../../backtest/OPS-75/masukan/periode.csv
+9df4d39de0fe9c979e6e6c72076773d1  ../../backtest/OPS-75/masukan/saldo_awal.csv
+08af3b9308bf81fdfa5a8dd7c93631c9  ../../backtest/OPS-75/masukan/tb_awal.csv

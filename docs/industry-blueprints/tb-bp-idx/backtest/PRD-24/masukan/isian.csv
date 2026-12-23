@@ -1,0 +1,428 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,7
+L1.1.INFLASI,,2027-01,0.003
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.003
+L1.1.NAIK_UPAH,,2027-01,0.065
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=distributor alat kesehatan,2027-01,33000
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=distributor alat kesehatan,2027-02,35000
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=distributor alat kesehatan,2027-03,42000
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=rumah sakit dan klinik,2027-01,16500
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=rumah sakit dan klinik,2027-02,17500
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=rumah sakit dan klinik,2027-03,21000
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=ritel dan apotek,2027-01,6600
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=ritel dan apotek,2027-02,7000
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=ritel dan apotek,2027-03,8400
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=ekspor,2027-01,9900
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=ekspor,2027-02,10500
+L3.PRD24.PERMINTAAN,p=sarung tangan|c=ekspor,2027-03,12600
+L3.PRD24.PERMINTAAN,p=masker medis|c=distributor alat kesehatan,2027-01,38250
+L3.PRD24.PERMINTAAN,p=masker medis|c=distributor alat kesehatan,2027-02,36000
+L3.PRD24.PERMINTAAN,p=masker medis|c=distributor alat kesehatan,2027-03,42750
+L3.PRD24.PERMINTAAN,p=masker medis|c=rumah sakit dan klinik,2027-01,25500
+L3.PRD24.PERMINTAAN,p=masker medis|c=rumah sakit dan klinik,2027-02,24000
+L3.PRD24.PERMINTAAN,p=masker medis|c=rumah sakit dan klinik,2027-03,28500
+L3.PRD24.PERMINTAAN,p=masker medis|c=ritel dan apotek,2027-01,17000
+L3.PRD24.PERMINTAAN,p=masker medis|c=ritel dan apotek,2027-02,16000
+L3.PRD24.PERMINTAAN,p=masker medis|c=ritel dan apotek,2027-03,19000
+L3.PRD24.PERMINTAAN,p=masker medis|c=ekspor,2027-01,4250
+L3.PRD24.PERMINTAAN,p=masker medis|c=ekspor,2027-02,4000
+L3.PRD24.PERMINTAAN,p=masker medis|c=ekspor,2027-03,4750
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=distributor alat kesehatan,2027-01,15000
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=distributor alat kesehatan,2027-02,14000
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=distributor alat kesehatan,2027-03,16500
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=rumah sakit dan klinik,2027-01,10500
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=rumah sakit dan klinik,2027-02,9800
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=rumah sakit dan klinik,2027-03,11550
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=ritel dan apotek,2027-01,4500
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=ritel dan apotek,2027-02,4200
+L3.PRD24.PERMINTAAN,p=kasa dan perban|c=ritel dan apotek,2027-03,4950
+L3.PRD24.PERMINTAAN,p=produk steril|c=distributor alat kesehatan,2027-01,2400
+L3.PRD24.PERMINTAAN,p=produk steril|c=distributor alat kesehatan,2027-02,2550
+L3.PRD24.PERMINTAAN,p=produk steril|c=distributor alat kesehatan,2027-03,3000
+L3.PRD24.PERMINTAAN,p=produk steril|c=rumah sakit dan klinik,2027-01,5600
+L3.PRD24.PERMINTAAN,p=produk steril|c=rumah sakit dan klinik,2027-02,5950
+L3.PRD24.PERMINTAAN,p=produk steril|c=rumah sakit dan klinik,2027-03,7000
+L3.PRD24.TAHAN_IZIN_PCT,p=produk steril,2027-01,0.2
+L3.PRD24.TAHAN_IZIN_PCT,p=produk steril,2027-02,0.1
+L3.PRD24.TAHAN_IZIN_PCT,p=produk steril,2027-03,0
+L3.PRD24.TAHAN_IZIN_PCT,p=masker medis,*,0.02
+L3.PRD24.HARGA_BOX,p=sarung tangan|c=distributor alat kesehatan,*,44000
+L3.PRD24.HARGA_BOX,p=sarung tangan|c=rumah sakit dan klinik,*,47000
+L3.PRD24.HARGA_BOX,p=sarung tangan|c=ritel dan apotek,*,53000
+L3.PRD24.HARGA_BOX,p=sarung tangan|c=ekspor,*,42000
+L3.PRD24.HARGA_BOX,p=masker medis|c=distributor alat kesehatan,*,15000
+L3.PRD24.HARGA_BOX,p=masker medis|c=rumah sakit dan klinik,*,16500
+L3.PRD24.HARGA_BOX,p=masker medis|c=ritel dan apotek,*,19500
+L3.PRD24.HARGA_BOX,p=masker medis|c=ekspor,*,14000
+L3.PRD24.HARGA_BOX,p=kasa dan perban|c=distributor alat kesehatan,*,27500
+L3.PRD24.HARGA_BOX,p=kasa dan perban|c=rumah sakit dan klinik,*,29500
+L3.PRD24.HARGA_BOX,p=kasa dan perban|c=ritel dan apotek,*,33500
+L3.PRD24.HARGA_BOX,p=produk steril|c=distributor alat kesehatan,*,48000
+L3.PRD24.HARGA_BOX,p=produk steril|c=rumah sakit dan klinik,*,52000
+L3.PRD24.HARGA_BOX,p=sarung tangan|c=ekspor,2027-03,43500
+L3.PRD24.DISKON_KANAL,c=distributor alat kesehatan,*,0.05
+L3.PRD24.DISKON_KANAL,c=rumah sakit dan klinik,*,0.02
+L3.PRD24.DISKON_KANAL,c=ritel dan apotek,*,0.08
+L3.PRD24.RETUR_KANAL,p=sarung tangan|c=distributor alat kesehatan,*,0.005
+L3.PRD24.RETUR_KANAL,p=sarung tangan|c=rumah sakit dan klinik,*,0.003
+L3.PRD24.RETUR_KANAL,p=sarung tangan|c=ritel dan apotek,*,0.01
+L3.PRD24.RETUR_KANAL,p=sarung tangan|c=ekspor,*,0.002
+L3.PRD24.RETUR_KANAL,p=masker medis|c=distributor alat kesehatan,*,0.005
+L3.PRD24.RETUR_KANAL,p=masker medis|c=ritel dan apotek,*,0.015
+L3.PRD24.RETUR_KANAL,p=kasa dan perban|c=distributor alat kesehatan,*,0.004
+L3.PRD24.RETUR_KANAL,p=kasa dan perban|c=ritel dan apotek,*,0.01
+L3.PRD24.RETUR_KANAL,p=produk steril|c=distributor alat kesehatan,*,0.003
+L3.PRD24.RETUR_KANAL,p=produk steril|c=rumah sakit dan klinik,*,0.002
+L2.E2.KLAIM_PCT,p=sarung tangan|c=rumah sakit dan klinik,*,0.004
+L3.PRD24.AFAL_JUAL_PCT,p=sarung tangan,*,0.6
+L3.PRD24.AFAL_JUAL_PCT,p=masker medis,*,0.3
+L3.PRD24.AFAL_JUAL_PCT,p=kasa dan perban,*,0.4
+L3.PRD24.NRV_AFAL,p=sarung tangan,*,15000
+L3.PRD24.NRV_AFAL,p=masker medis,*,4000
+L3.PRD24.NRV_AFAL,p=kasa dan perban,*,6000
+L3.PRD24.BASIS_UPAH_L3,s=compounding,*,BULANAN
+L3.PRD24.LINI_L3,s=compounding,*,1
+L3.PRD24.SHIFT_L3,s=compounding,*,3
+L3.PRD24.JAM_SHIFT_L3,s=compounding,*,8
+L3.PRD24.KAP_JAM_L3,s=compounding,*,400
+L3.PRD24.HENTI_LAIN_PCT,s=compounding,*,0.04
+L3.PRD24.ORANG_LINI,s=compounding,*,2
+L3.PRD24.SETUP_JAM,s=compounding,*,0.5
+L3.PRD24.SETUP_KALI,s=compounding,*,30
+L3.PRD24.BASIS_UPAH_L3,s=lini celup,*,BULANAN
+L3.PRD24.LINI_L3,s=lini celup,*,2
+L3.PRD24.SHIFT_L3,s=lini celup,*,2
+L3.PRD24.JAM_SHIFT_L3,s=lini celup,*,8
+L3.PRD24.KAP_JAM_L3,s=lini celup,*,120
+L3.PRD24.HENTI_LAIN_PCT,s=lini celup,*,0.06
+L3.PRD24.ORANG_LINI,s=lini celup,*,6
+L3.PRD24.SETUP_JAM,s=lini celup,*,2
+L3.PRD24.SETUP_KALI,s=lini celup,*,8
+L3.PRD24.BASIS_UPAH_L3,s=perakitan masker,*,JAM
+L3.PRD24.LINI_L3,s=perakitan masker,*,3
+L3.PRD24.SHIFT_L3,s=perakitan masker,*,2
+L3.PRD24.JAM_SHIFT_L3,s=perakitan masker,*,8
+L3.PRD24.KAP_JAM_L3,s=perakitan masker,*,110
+L3.PRD24.HENTI_LAIN_PCT,s=perakitan masker,*,0.05
+L3.PRD24.ORANG_LINI,s=perakitan masker,*,2
+L3.PRD24.SETUP_JAM,s=perakitan masker,*,0.5
+L3.PRD24.SETUP_KALI,s=perakitan masker,*,20
+L3.PRD24.BASIS_UPAH_L3,s=potong dan lipat kasa,*,JAM
+L3.PRD24.LINI_L3,s=potong dan lipat kasa,*,2
+L3.PRD24.SHIFT_L3,s=potong dan lipat kasa,*,1
+L3.PRD24.JAM_SHIFT_L3,s=potong dan lipat kasa,*,8
+L3.PRD24.KAP_JAM_L3,s=potong dan lipat kasa,*,150
+L3.PRD24.HENTI_LAIN_PCT,s=potong dan lipat kasa,*,0.05
+L3.PRD24.ORANG_LINI,s=potong dan lipat kasa,*,7
+L3.PRD24.SETUP_JAM,s=potong dan lipat kasa,*,0.5
+L3.PRD24.SETUP_KALI,s=potong dan lipat kasa,*,20
+L3.PRD24.BASIS_UPAH_L3,s=sterilisasi,*,BULANAN
+L3.PRD24.LINI_L3,s=sterilisasi,*,1
+L3.PRD24.SHIFT_L3,s=sterilisasi,*,1
+L3.PRD24.JAM_SHIFT_L3,s=sterilisasi,*,8
+L3.PRD24.KAP_JAM_L3,s=sterilisasi,*,200
+L3.PRD24.HENTI_LAIN_PCT,s=sterilisasi,*,0.05
+L3.PRD24.ORANG_LINI,s=sterilisasi,*,3
+L3.PRD24.SETUP_JAM,s=sterilisasi,*,1
+L3.PRD24.SETUP_KALI,s=sterilisasi,*,10
+L3.PRD24.BASIS_UPAH_L3,s=inspeksi dan kemas,*,BORONG
+L3.PRD24.LINI_L3,s=inspeksi dan kemas,*,4
+L3.PRD24.SHIFT_L3,s=inspeksi dan kemas,*,1
+L3.PRD24.JAM_SHIFT_L3,s=inspeksi dan kemas,*,8
+L3.PRD24.KAP_JAM_L3,s=inspeksi dan kemas,*,400
+L3.PRD24.HENTI_LAIN_PCT,s=inspeksi dan kemas,*,0.03
+L3.PRD24.ORANG_LINI,s=inspeksi dan kemas,*,6
+L2.E2.SHIFT_CADANGAN,s=lini celup,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=lini celup,*,75000000
+L2.E2.HC_HARIAN,,*,12
+L3.PRD24.UTIL_NORMAL,,*,0.85
+L3.PRD24.JAM_MESIN_STD,p=sarung tangan|s=compounding,*,0.0025
+L3.PRD24.JAM_MESIN_STD,p=sarung tangan|s=lini celup,*,0.008333333333
+L3.PRD24.JAM_MESIN_STD,p=sarung tangan|s=inspeksi dan kemas,*,0.0015
+L3.PRD24.JAM_MESIN_STD,p=masker medis|s=perakitan masker,*,0.009090909091
+L3.PRD24.JAM_MESIN_STD,p=masker medis|s=inspeksi dan kemas,*,0.001
+L3.PRD24.JAM_MESIN_STD,p=kasa dan perban|s=potong dan lipat kasa,*,0.006
+L3.PRD24.JAM_MESIN_STD,p=kasa dan perban|s=inspeksi dan kemas,*,0.0015
+L3.PRD24.JAM_MESIN_STD,p=produk steril|s=potong dan lipat kasa,*,0.01
+L3.PRD24.JAM_MESIN_STD,p=produk steril|s=sterilisasi,*,0.005
+L3.PRD24.JAM_MESIN_STD,p=produk steril|s=inspeksi dan kemas,*,0.003
+L2.E2.TIDAK_LEWAT,p=sarung tangan|s=perakitan masker,*,YA
+L2.E2.TIDAK_LEWAT,p=sarung tangan|s=potong dan lipat kasa,*,YA
+L2.E2.TIDAK_LEWAT,p=sarung tangan|s=sterilisasi,*,YA
+L2.E2.TIDAK_LEWAT,p=masker medis|s=compounding,*,YA
+L2.E2.TIDAK_LEWAT,p=masker medis|s=lini celup,*,YA
+L2.E2.TIDAK_LEWAT,p=masker medis|s=potong dan lipat kasa,*,YA
+L2.E2.TIDAK_LEWAT,p=masker medis|s=sterilisasi,*,YA
+L2.E2.TIDAK_LEWAT,p=kasa dan perban|s=compounding,*,YA
+L2.E2.TIDAK_LEWAT,p=kasa dan perban|s=lini celup,*,YA
+L2.E2.TIDAK_LEWAT,p=kasa dan perban|s=perakitan masker,*,YA
+L2.E2.TIDAK_LEWAT,p=kasa dan perban|s=sterilisasi,*,YA
+L2.E2.TIDAK_LEWAT,p=produk steril|s=compounding,*,YA
+L2.E2.TIDAK_LEWAT,p=produk steril|s=lini celup,*,YA
+L2.E2.TIDAK_LEWAT,p=produk steril|s=perakitan masker,*,YA
+L3.PRD24.JAM_ORANG_STD,p=sarung tangan|s=compounding,*,0.005
+L3.PRD24.JAM_ORANG_STD,p=sarung tangan|s=lini celup,*,0.03
+L3.PRD24.JAM_ORANG_STD,p=sarung tangan|s=inspeksi dan kemas,*,0.02
+L3.PRD24.JAM_ORANG_STD,p=masker medis|s=perakitan masker,*,0.02
+L3.PRD24.JAM_ORANG_STD,p=masker medis|s=inspeksi dan kemas,*,0.01
+L3.PRD24.JAM_ORANG_STD,p=kasa dan perban|s=potong dan lipat kasa,*,0.05
+L3.PRD24.JAM_ORANG_STD,p=kasa dan perban|s=inspeksi dan kemas,*,0.02
+L3.PRD24.JAM_ORANG_STD,p=produk steril|s=potong dan lipat kasa,*,0.08
+L3.PRD24.JAM_ORANG_STD,p=produk steril|s=sterilisasi,*,0.02
+L3.PRD24.JAM_ORANG_STD,p=produk steril|s=inspeksi dan kemas,*,0.04
+L3.PRD24.REJECT_STASIUN,p=sarung tangan|s=compounding,*,0.005
+L3.PRD24.REJECT_STASIUN,p=sarung tangan|s=lini celup,*,0.04
+L3.PRD24.REJECT_STASIUN,p=sarung tangan|s=inspeksi dan kemas,*,0.01
+L3.PRD24.REJECT_STASIUN,p=masker medis|s=perakitan masker,*,0.02
+L3.PRD24.REJECT_STASIUN,p=masker medis|s=inspeksi dan kemas,*,0.005
+L3.PRD24.REJECT_STASIUN,p=kasa dan perban|s=potong dan lipat kasa,*,0.01
+L3.PRD24.REJECT_STASIUN,p=kasa dan perban|s=inspeksi dan kemas,*,0.005
+L3.PRD24.REJECT_STASIUN,p=produk steril|s=potong dan lipat kasa,*,0.01
+L3.PRD24.REJECT_STASIUN,p=produk steril|s=sterilisasi,*,0.005
+L3.PRD24.REJECT_STASIUN,p=produk steril|s=inspeksi dan kemas,*,0.01
+L3.PRD24.TARIF_BORONG_L3,s=inspeksi dan kemas,*,350
+L1.9.TARIF_JAM_HARIAN,,*,24000
+L3.PRD24.KOEF_BAHAN,p=sarung tangan|m=lateks atau nitril,*,0.4
+L3.PRD24.KOEF_BAHAN,p=sarung tangan|m=bahan kimia compound,*,0.04
+L3.PRD24.KOEF_BAHAN,p=masker medis|m=non-woven dan komponen masker,*,0.16
+L3.PRD24.KOEF_BAHAN,p=kasa dan perban|m=kain kasa dan kapas,*,0.22
+L3.PRD24.KOEF_BAHAN,p=produk steril|m=kain kasa dan kapas,*,0.15
+L3.PRD24.KOEF_BAHAN,p=produk steril|m=non-woven dan komponen masker,*,0.03
+L3.PRD24.PALET_PER_SIKLUS,,*,20
+L3.PRD24.BOX_PER_PALET,p=produk steril,*,60
+L3.PRD24.KEMASAN_PRIMER_BOX,p=sarung tangan,*,1
+L3.PRD24.KEMASAN_PRIMER_BOX,p=masker medis,*,5
+L3.PRD24.KEMASAN_PRIMER_BOX,p=kasa dan perban,*,10
+L3.PRD24.KEMASAN_PRIMER_BOX,p=produk steril,*,10
+L3.PRD24.KARTON_BOX,p=sarung tangan,*,1.1
+L3.PRD24.KARTON_BOX,p=masker medis,*,1.05
+L3.PRD24.KARTON_BOX,p=kasa dan perban,*,1.1
+L3.PRD24.KARTON_BOX,p=produk steril,*,1.2
+L3.PRD24.SELISIH_PAKAI_STD,m=lateks atau nitril,*,0.015
+L3.PRD24.SELISIH_PAKAI_STD,m=bahan kimia compound,*,0.02
+L3.PRD24.SELISIH_PAKAI_STD,m=non-woven dan komponen masker,*,0.01
+L3.PRD24.SELISIH_PAKAI_STD,m=kain kasa dan kapas,*,0.015
+L3.PRD24.SELISIH_PAKAI_STD,m=kemasan primer,*,0.01
+L3.PRD24.SELISIH_PAKAI_STD,m=box dan karton,*,0.01
+L3.PRD24.KELOMPOK_BAHAN,m=lateks atau nitril,*,FORMULA
+L2.E2.BASIS_PAKAI,m=lateks atau nitril,*,MASUK
+L3.PRD24.KELOMPOK_BAHAN,m=bahan kimia compound,*,FORMULA
+L2.E2.BASIS_PAKAI,m=bahan kimia compound,*,MASUK
+L3.PRD24.KELOMPOK_BAHAN,m=non-woven dan komponen masker,*,FORMULA
+L2.E2.BASIS_PAKAI,m=non-woven dan komponen masker,*,MASUK
+L3.PRD24.KELOMPOK_BAHAN,m=kain kasa dan kapas,*,FORMULA
+L2.E2.BASIS_PAKAI,m=kain kasa dan kapas,*,MASUK
+L3.PRD24.KELOMPOK_BAHAN,m=jasa sterilisasi EO,*,LAIN
+L2.E2.BASIS_PAKAI,m=jasa sterilisasi EO,*,BAGUS
+L3.PRD24.KELOMPOK_BAHAN,m=kemasan primer,*,LAIN
+L2.E2.BASIS_PAKAI,m=kemasan primer,*,BAGUS
+L3.PRD24.KELOMPOK_BAHAN,m=box dan karton,*,LAIN
+L2.E2.BASIS_PAKAI,m=box dan karton,*,BAGUS
+L3.PRD24.HARGA_PO,m=lateks atau nitril,2027-01,34000
+L3.PRD24.HARGA_PO,m=lateks atau nitril,2027-02,35000
+L3.PRD24.HARGA_PO,m=lateks atau nitril,2027-03,35500
+L3.PRD24.ONGKOS_ANGKUT,m=lateks atau nitril,*,400
+L3.PRD24.POTONGAN_LOT,m=lateks atau nitril,*,0.01
+L3.PRD24.SUSUT_TERIMA,m=lateks atau nitril,*,0.003
+L3.PRD24.HARI_STOK,m=lateks atau nitril,*,25
+L3.PRD24.HARGA_PO,m=bahan kimia compound,*,48000
+L3.PRD24.ONGKOS_ANGKUT,m=bahan kimia compound,*,500
+L3.PRD24.SUSUT_TERIMA,m=bahan kimia compound,*,0.005
+L3.PRD24.HARI_STOK,m=bahan kimia compound,*,30
+L3.PRD24.HARGA_PO,m=non-woven dan komponen masker,*,41000
+L3.PRD24.ONGKOS_ANGKUT,m=non-woven dan komponen masker,*,300
+L3.PRD24.POTONGAN_LOT,m=non-woven dan komponen masker,*,0.005
+L3.PRD24.SUSUT_TERIMA,m=non-woven dan komponen masker,*,0.002
+L3.PRD24.HARI_STOK,m=non-woven dan komponen masker,*,20
+L3.PRD24.HARGA_PO,m=kain kasa dan kapas,2027-01,60000
+L3.PRD24.HARGA_PO,m=kain kasa dan kapas,2027-02,60000
+L3.PRD24.HARGA_PO,m=kain kasa dan kapas,2027-03,61000
+L3.PRD24.ONGKOS_ANGKUT,m=kain kasa dan kapas,*,400
+L3.PRD24.POTONGAN_LOT,m=kain kasa dan kapas,*,0.01
+L3.PRD24.SUSUT_TERIMA,m=kain kasa dan kapas,*,0.004
+L3.PRD24.HARI_STOK,m=kain kasa dan kapas,*,25
+L3.PRD24.HARGA_PO,m=jasa sterilisasi EO,*,15000000
+L3.PRD24.ONGKOS_ANGKUT,m=jasa sterilisasi EO,*,500000
+L3.PRD24.HARGA_PO,m=kemasan primer,*,300
+L3.PRD24.ONGKOS_ANGKUT,m=kemasan primer,*,5
+L3.PRD24.POTONGAN_LOT,m=kemasan primer,*,0.02
+L3.PRD24.HARI_STOK,m=kemasan primer,*,30
+L3.PRD24.HARGA_PO,m=box dan karton,*,1500
+L3.PRD24.ONGKOS_ANGKUT,m=box dan karton,*,20
+L3.PRD24.SUSUT_TERIMA,m=box dan karton,*,0.005
+L3.PRD24.HARI_STOK,m=box dan karton,*,20
+L3.PRD24.ENERGI_STD,p=sarung tangan|s=compounding|j=listrik,*,0.3
+L3.PRD24.ENERGI_STD,p=sarung tangan|s=lini celup|j=listrik,*,1.5
+L3.PRD24.ENERGI_STD,p=sarung tangan|s=lini celup|j=gas,*,0.45
+L3.PRD24.ENERGI_STD,p=sarung tangan|s=inspeksi dan kemas|j=listrik,*,0.05
+L3.PRD24.ENERGI_STD,p=masker medis|s=perakitan masker|j=listrik,*,0.35
+L3.PRD24.ENERGI_STD,p=masker medis|s=inspeksi dan kemas|j=listrik,*,0.03
+L3.PRD24.ENERGI_STD,p=kasa dan perban|s=potong dan lipat kasa|j=listrik,*,0.2
+L3.PRD24.ENERGI_STD,p=kasa dan perban|s=inspeksi dan kemas|j=listrik,*,0.05
+L3.PRD24.ENERGI_STD,p=produk steril|s=potong dan lipat kasa|j=listrik,*,0.3
+L3.PRD24.ENERGI_STD,p=produk steril|s=sterilisasi|j=listrik,*,0.5
+L3.PRD24.ENERGI_STD,p=produk steril|s=inspeksi dan kemas|j=listrik,*,0.05
+L3.PRD24.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD24.HARGA_ENERGI_L3,j=gas,*,7000
+L3.PRD24.HARI_FG,p=sarung tangan,*,20
+L3.PRD24.HARI_FG,p=masker medis,*,20
+L3.PRD24.HARI_FG,p=kasa dan perban,*,15
+L3.PRD24.HARI_FG,p=produk steril,*,25
+L3.PRD24.HARI_PROSES,p=sarung tangan,*,2
+L3.PRD24.HARI_PROSES,p=masker medis,*,1
+L3.PRD24.HARI_PROSES,p=kasa dan perban,*,1
+L3.PRD24.HARI_PROSES,p=produk steril,*,2
+L3.PRD24.HARI_KARANTINA,p=sarung tangan,*,1
+L3.PRD24.HARI_KARANTINA,p=produk steril,*,7
+L3.PRD24.HAPUS_PCT,p=sarung tangan,*,0.002
+L3.PRD24.HAPUS_PCT,p=masker medis,*,0.003
+L3.PRD24.HAPUS_PCT,p=kasa dan perban,*,0.002
+L3.PRD24.HAPUS_PCT,p=produk steril,*,0.005
+L2.E2.LUAS_PRODUK,p=sarung tangan,*,600
+L2.E2.LUAS_PRODUK,p=masker medis,*,500
+L2.E2.LUAS_PRODUK,p=kasa dan perban,*,300
+L2.E2.LUAS_PRODUK,p=produk steril,*,200
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,50000000
+L2.E2.POOL_AIR_DASAR,,*,15000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,35000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,10000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,10000000
+L2.E2.POOL_MUTU_DASAR,,*,30000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,8000000
+L2.E2.POOL_LISTRIK_TARIF,,*,15000
+L2.E2.POOL_AIR_TARIF,,*,3000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,8000
+L3.PRD24.POOL_VAR_L3,g=listrik pabrik,*,0.5
+L3.PRD24.POOL_VAR_L3,g=air dan utilitas,*,0.4
+L3.PRD24.POOL_VAR_L3,g=pemeliharaan mesin,*,0.3
+L1.9.HC_DASAR,k=LANGSUNG,*,72
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.08
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,20
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4100000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,10
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1200000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,10
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,10
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,9000000
+L1.9.BAYAR_PESANGON,,2027-02,10000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,12000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,30000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,3000000
+L1.8.KIRIM_UNIT,c=distributor alat kesehatan,*,400
+L1.8.KIRIM_UNIT,c=rumah sakit dan klinik,*,900
+L1.8.KIRIM_UNIT,c=ritel dan apotek,*,1500
+L1.8.KIRIM_UNIT,c=ekspor,*,1200
+L1.8.KOMISI_PCT,c=rumah sakit dan klinik,*,0.01
+L1.8.PROMOSI_DASAR,,*,60000000
+L1.8.LISTING,c=ritel dan apotek,*,8000000
+L1.14.DSO,c=distributor alat kesehatan,*,45
+L1.13.PORSI_KENA_PPN,c=distributor alat kesehatan,*,1
+L1.14.CKPN_PCT,c=distributor alat kesehatan,*,0.01
+L1.14.DSO,c=rumah sakit dan klinik,*,60
+L1.13.PORSI_KENA_PPN,c=rumah sakit dan klinik,*,1
+L1.14.CKPN_PCT,c=rumah sakit dan klinik,*,0.02
+L1.14.DSO,c=ritel dan apotek,*,30
+L1.13.PORSI_KENA_PPN,c=ritel dan apotek,*,1
+L1.14.CKPN_PCT,c=ritel dan apotek,*,0.01
+L1.14.DSO,c=ekspor,*,45
+L1.13.PORSI_KENA_PPN,c=ekspor,*,0
+L1.14.CKPN_PCT,c=ekspor,*,0.005
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,30000000
+L1.15.PDPT_BUNGA,,2027-01,600000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,30000000
+L1.15.PDPT_BUNGA,,2027-02,600000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,30000000
+L1.15.PDPT_BUNGA,,2027-03,600000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,500000000
+L1.11.TUJUAN,a=lini celup dan compounding,*,PABRIK
+L1.11.UMUR,a=lini celup dan compounding,*,120
+L1.11.TGL,a=lini celup dan compounding,*,2022-01
+L1.11.HARGA_AWAL,a=lini celup dan compounding,*,5000000000
+L1.11.AKUM_AWAL,a=lini celup dan compounding,*,2500000000
+L1.11.TUJUAN,a=mesin masker dan kasa,*,PABRIK
+L1.11.UMUR,a=mesin masker dan kasa,*,60
+L1.11.TGL,a=mesin masker dan kasa,*,2024-01
+L1.11.HARGA_AWAL,a=mesin masker dan kasa,*,1800000000
+L1.11.AKUM_AWAL,a=mesin masker dan kasa,*,1080000000
+L1.11.TUJUAN,a=ruang aerasi steril baru,*,PABRIK
+L1.11.UMUR,a=ruang aerasi steril baru,*,96
+L1.11.NILAI_SISA,a=ruang aerasi steril baru,*,60000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,80000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,400000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,160000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,60000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,30000000
+L1.11.CAPEX,a=ruang aerasi steril baru,2027-01,400000000
+L1.11.CAPEX,a=ruang aerasi steril baru,2027-02,200000000
+L1.11.BULAN_SIAP,a=ruang aerasi steril baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,250000000
+L1.12.TUJUAN_SEWA,l=gudang karantina dan barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang karantina dan barang jadi,*,2027-02
+L1.12.MASA_SEWA,l=gudang karantina dan barang jadi,*,24
+L1.12.DISKONTO,l=gudang karantina dan barang jadi,*,0.12
+L1.12.BAYAR_SEWA,l=gudang karantina dan barang jadi,2027-02,15000000
+L1.12.BAYAR_SEWA,l=gudang karantina dan barang jadi,2027-03,15000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.14
+L1.12.CAIR,f=kredit investasi,2027-01,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,45000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,45000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,45000000
+L1.12.PLAFON,f=rekening koran,*,2500000000
+L1.12.KAS_MIN,,*,700000000

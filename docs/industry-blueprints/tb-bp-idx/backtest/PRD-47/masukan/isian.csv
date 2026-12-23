@@ -1,0 +1,463 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,6
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.06
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L1.9.HC_DASAR,k=LANGSUNG,*,45
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.15
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,15
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,800000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,12
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,8
+L1.9.GAJI_POKOK,k=JUAL,*,7000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,9
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0174
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,6
+L1.9.IMBALAN_KERJA,,2027-01,15000000
+L1.9.IMBALAN_KERJA,,2027-02,15000000
+L1.9.IMBALAN_KERJA,,2027-03,15000000
+L1.9.BAYAR_PESANGON,,2027-02,40000000
+L1.9.UKUR_ULANG,,2027-03,20000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,25000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,7000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,5000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,3000000
+L1.10.PERJALANAN_DASAR,d=keuangan,*,8000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,20000000
+L1.10.IZIN_DASAR,d=SDM dan umum,*,4000000
+L1.10.TI_DASAR,d=keuangan,*,9000000
+L1.10.TI_DASAR,d=SDM dan umum,*,3000000
+L1.10.BANK_DASAR,d=keuangan,*,2000000
+L1.18.BIAYA_BERSAMA,,2027-01,60000000
+L1.18.BIAYA_BERSAMA,,2027-02,60000000
+L1.18.BIAYA_BERSAMA,,2027-03,60000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.PROMOSI_DASAR,,*,20000000
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,100000000
+L1.14.UM_PEMASOK,,2027-02,80000000
+L1.14.UM_PEMASOK,,2027-03,120000000
+L1.11.TUJUAN,a=batching plant dan cetakan,*,PABRIK
+L1.11.UMUR,a=batching plant dan cetakan,*,120
+L1.11.NILAI_SISA,a=batching plant dan cetakan,*,1200000000
+L1.11.TGL,a=batching plant dan cetakan,*,2023-01
+L1.11.HARGA_AWAL,a=batching plant dan cetakan,*,8400000000
+L1.11.AKUM_AWAL,a=batching plant dan cetakan,*,3100000000
+L1.11.TUJUAN,a=truk mixer dan pompa,*,PABRIK
+L1.11.UMUR,a=truk mixer dan pompa,*,96
+L1.11.TGL,a=truk mixer dan pompa,*,2023-01
+L1.11.HARGA_AWAL,a=truk mixer dan pompa,*,3600000000
+L1.11.AKUM_AWAL,a=truk mixer dan pompa,*,1600000000
+L1.11.TUJUAN,a=crane ereksi baru,*,PABRIK
+L1.11.UMUR,a=crane ereksi baru,*,96
+L1.11.NILAI_SISA,a=crane ereksi baru,*,150000000
+L1.11.TUJUAN,a=kendaraan operasional lapangan,*,PABRIK
+L1.11.UMUR,a=kendaraan operasional lapangan,*,60
+L1.11.NILAI_SISA,a=kendaraan operasional lapangan,*,30000000
+L1.11.TGL,a=kendaraan operasional lapangan,*,2022-01
+L1.11.HARGA_AWAL,a=kendaraan operasional lapangan,*,330000000
+L1.11.AKUM_AWAL,a=kendaraan operasional lapangan,*,300000000
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=crane ereksi baru,2027-01,900000000
+L1.11.CAPEX,a=crane ereksi baru,2027-02,600000000
+L1.11.BULAN_SIAP,a=crane ereksi baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional lapangan,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional lapangan,2027-03,45000000
+L1.12.TUJUAN_SEWA,l=lahan yard sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=lahan yard sewaan,*,2027-02
+L1.12.MASA_SEWA,l=lahan yard sewaan,*,24
+L1.12.DISKONTO,l=lahan yard sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=lahan yard sewaan,2027-02,30000000
+L1.12.BAYAR_SEWA,l=lahan yard sewaan,2027-03,30000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,3
+L1.12.PROVISI_BEBAN,,2027-01,5000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.CAIR,f=kredit investasi,2027-01,1000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,200000000
+L1.12.PLAFON,f=rekening koran,*,8000000000
+L1.12.KAS_MIN,,*,3000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,10000000
+L1.13.PPH25,,2027-01,120000000
+L1.15.PDPT_BUNGA,,2027-01,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,15000000
+L1.13.KOREKSI,,2027-02,10000000
+L1.13.PPH25,,2027-02,120000000
+L1.15.PDPT_BUNGA,,2027-02,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,10000000
+L1.13.PPH25,,2027-03,120000000
+L1.15.PDPT_BUNGA,,2027-03,2000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,-4000000
+L1.13.BAYAR_PPH29,,2027-03,30000000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,800000000
+L1.14.CKPN_PCT,c=penjualan ready mix,*,0.015
+L1.14.DSO,c=penjualan ready mix,*,30
+L1.13.PORSI_KENA_PPN,c=penjualan ready mix,*,1
+L1.14.CKPN_PCT,c=penjualan precast putus,*,0.01
+L1.14.DSO,c=penjualan precast putus,*,45
+L1.13.PORSI_KENA_PPN,c=penjualan precast putus,*,1
+L1.14.CKPN_PCT,c=pasokan ke kontrak precast,*,0
+L1.14.DSO,c=pasokan ke kontrak precast,*,30
+L1.13.PORSI_KENA_PPN,c=pasokan ke kontrak precast,*,1
+L1.14.CKPN_PCT,c=pemilik swasta,*,0.01
+L1.14.DSO,c=pemilik swasta,*,30
+L1.13.PORSI_KENA_PPN,c=pemilik swasta,*,1
+L1.14.CKPN_PCT,c=pemilik pemerintah,*,0
+L1.14.DSO,c=pemilik pemerintah,*,60
+L1.13.PORSI_KENA_PPN,c=pemilik pemerintah,*,1
+L1.8.KOMISI_PCT,c=penjualan precast putus,*,0.01
+L1.8.LISTING,c=penjualan ready mix,*,5000000
+L3.PRD47.PORSI_BERSAMA_E2,,*,0.7
+L3.PRD47.PORSI_INTERNAL_PASOK,,*,1
+L3.PRD47.LINI,s=batching,*,1
+L3.PRD47.KAP_PER_JAM,s=batching,*,60
+L3.PRD47.SHIFT_HARI,s=batching,*,2
+L3.PRD47.JAM_PER_SHIFT,s=batching,*,8
+L3.PRD47.HENTI_STASIUN,s=batching,*,0.1
+L3.PRD47.ORANG_PER_LINI,s=batching,*,3
+L3.PRD47.BASIS_UPAH,s=batching,*,BORONG
+L3.PRD47.LINI,s=pencetakan precast,*,2
+L3.PRD47.KAP_PER_JAM,s=pencetakan precast,*,1.5
+L3.PRD47.SHIFT_HARI,s=pencetakan precast,*,2
+L3.PRD47.JAM_PER_SHIFT,s=pencetakan precast,*,8
+L3.PRD47.HENTI_STASIUN,s=pencetakan precast,*,0.12
+L3.PRD47.ORANG_PER_LINI,s=pencetakan precast,*,6
+L3.PRD47.BASIS_UPAH,s=pencetakan precast,*,JAM
+L3.PRD47.LINI,s=curing dan finishing,*,1
+L3.PRD47.KAP_PER_JAM,s=curing dan finishing,*,2.5
+L3.PRD47.SHIFT_HARI,s=curing dan finishing,*,3
+L3.PRD47.JAM_PER_SHIFT,s=curing dan finishing,*,8
+L3.PRD47.HENTI_STASIUN,s=curing dan finishing,*,0.05
+L3.PRD47.ORANG_PER_LINI,s=curing dan finishing,*,3
+L3.PRD47.BASIS_UPAH,s=curing dan finishing,*,BORONG
+L3.PRD47.JAM_MESIN_UNIT,p=beton siap pakai mutu rendah|s=batching,*,0.02
+L3.PRD47.JAM_MESIN_UNIT,p=beton siap pakai mutu tinggi|s=batching,*,0.02
+L3.PRD47.JAM_MESIN_UNIT,p=precast struktur|s=batching,*,0.03
+L3.PRD47.JAM_MESIN_UNIT,p=precast pelat dan dinding|s=batching,*,0.016
+L3.PRD47.JAM_MESIN_UNIT,p=precast struktur|s=pencetakan precast,*,0.9
+L3.PRD47.JAM_MESIN_UNIT,p=precast pelat dan dinding|s=pencetakan precast,*,0.45
+L3.PRD47.JAM_MESIN_UNIT,p=precast struktur|s=curing dan finishing,*,0.5
+L3.PRD47.JAM_MESIN_UNIT,p=precast pelat dan dinding|s=curing dan finishing,*,0.3
+L3.PRD47.JAM_ORANG_UNIT,p=beton siap pakai mutu rendah|s=batching,*,0.03
+L3.PRD47.JAM_ORANG_UNIT,p=beton siap pakai mutu tinggi|s=batching,*,0.03
+L3.PRD47.JAM_ORANG_UNIT,p=precast struktur|s=batching,*,0.05
+L3.PRD47.JAM_ORANG_UNIT,p=precast pelat dan dinding|s=batching,*,0.03
+L3.PRD47.JAM_ORANG_UNIT,p=precast struktur|s=pencetakan precast,*,2.5
+L3.PRD47.JAM_ORANG_UNIT,p=precast pelat dan dinding|s=pencetakan precast,*,1.2
+L3.PRD47.JAM_ORANG_UNIT,p=precast struktur|s=curing dan finishing,*,1
+L3.PRD47.JAM_ORANG_UNIT,p=precast pelat dan dinding|s=curing dan finishing,*,0.5
+L3.PRD47.M3_DIMINTA,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-01,3200
+L3.PRD47.M3_DIMINTA,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-02,2750
+L3.PRD47.M3_DIMINTA,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-03,3450
+L3.PRD47.TOLAK_PCT,p=beton siap pakai mutu rendah|c=penjualan ready mix,*,0.01
+L3.PRD47.M3_DIMINTA,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-01,2400
+L3.PRD47.M3_DIMINTA,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-02,2050
+L3.PRD47.M3_DIMINTA,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-03,2650
+L3.PRD47.TOLAK_PCT,p=beton siap pakai mutu tinggi|c=penjualan ready mix,*,0.015
+L3.PRD47.HARGA_MUTU,p=beton siap pakai mutu rendah|c=penjualan ready mix,*,1150000
+L3.PRD47.HARGA_MUTU,p=beton siap pakai mutu tinggi|c=penjualan ready mix,*,1450000
+L3.PRD47.HARGA_MUTU,p=precast struktur|c=penjualan precast putus,*,6800000
+L3.PRD47.HARGA_MUTU,p=precast pelat dan dinding|c=penjualan precast putus,*,2950000
+L3.PRD47.DISKON_MUTU,p=beton siap pakai mutu rendah|c=penjualan ready mix,*,0.03
+L3.PRD47.DISKON_MUTU,p=beton siap pakai mutu tinggi|c=penjualan ready mix,*,0.02
+L3.PRD47.DISKON_MUTU,p=precast pelat dan dinding|c=penjualan precast putus,*,0.02
+L3.PRD47.KLAIM_MUTU,p=beton siap pakai mutu tinggi|c=penjualan ready mix,*,0.005
+L3.PRD47.KLAIM_MUTU,p=precast struktur|c=penjualan precast putus,*,0.004
+L3.PRD47.KEMBALI_PCT,p=beton siap pakai mutu rendah,*,0.012
+L3.PRD47.KEMBALI_PCT,p=beton siap pakai mutu tinggi,*,0.015
+L3.PRD47.KEMBALI_PCT,p=precast struktur,*,0.005
+L3.PRD47.KEMBALI_PCT,p=precast pelat dan dinding,*,0.005
+L3.PRD47.REJECT_CETAK,p=precast struktur,*,0.02
+L3.PRD47.REJECT_CETAK,p=precast pelat dan dinding,*,0.025
+L3.PRD47.REJECT_UJI,p=precast struktur,*,0.01
+L3.PRD47.REJECT_UJI,p=precast pelat dan dinding,*,0.012
+L3.PRD47.DIO_YARD,p=precast struktur,*,20
+L3.PRD47.DIO_YARD,p=precast pelat dan dinding,*,15
+L3.PRD47.HAPUS_YARD,p=precast struktur,*,0.003
+L3.PRD47.HAPUS_YARD,p=precast pelat dan dinding,*,0.004
+L3.PRD47.MIX_DESIGN,p=beton siap pakai mutu rendah|m=semen,*,0.3
+L3.PRD47.MIX_DESIGN,p=beton siap pakai mutu rendah|m=agregat,*,1.9
+L3.PRD47.MIX_DESIGN,p=beton siap pakai mutu rendah|m=admixture dan air,*,2
+L3.PRD47.MIX_DESIGN,p=beton siap pakai mutu tinggi|m=semen,*,0.42
+L3.PRD47.MIX_DESIGN,p=beton siap pakai mutu tinggi|m=agregat,*,1.8
+L3.PRD47.MIX_DESIGN,p=beton siap pakai mutu tinggi|m=admixture dan air,*,4
+L3.PRD47.MIX_DESIGN,p=precast struktur|m=semen,*,0.65
+L3.PRD47.MIX_DESIGN,p=precast struktur|m=agregat,*,2.8
+L3.PRD47.MIX_DESIGN,p=precast struktur|m=admixture dan air,*,6
+L3.PRD47.MIX_DESIGN,p=precast struktur|m=besi tulangan,*,180
+L3.PRD47.MIX_DESIGN,p=precast pelat dan dinding|m=semen,*,0.32
+L3.PRD47.MIX_DESIGN,p=precast pelat dan dinding|m=agregat,*,1.45
+L3.PRD47.MIX_DESIGN,p=precast pelat dan dinding|m=admixture dan air,*,3
+L3.PRD47.MIX_DESIGN,p=precast pelat dan dinding|m=besi tulangan,*,60
+L3.PRD47.VARIAN_BAHAN,m=semen,*,0.01
+L3.PRD47.HARGA_BELI,m=semen,2027-01,1300000
+L3.PRD47.HARGA_BELI,m=semen,2027-02,1300000
+L3.PRD47.HARGA_BELI,m=semen,2027-03,1340000
+L3.PRD47.HARI_STOK_BAHAN,m=semen,*,7
+L3.PRD47.VARIAN_BAHAN,m=agregat,*,0.02
+L3.PRD47.HARGA_BELI,m=agregat,*,245000
+L3.PRD47.HARI_STOK_BAHAN,m=agregat,*,10
+L3.PRD47.VARIAN_BAHAN,m=admixture dan air,*,0.01
+L3.PRD47.HARGA_BELI,m=admixture dan air,*,26000
+L3.PRD47.HARI_STOK_BAHAN,m=admixture dan air,*,20
+L3.PRD47.VARIAN_BAHAN,m=besi tulangan,*,0.015
+L3.PRD47.HARGA_BELI,m=besi tulangan,2027-01,13500
+L3.PRD47.HARGA_BELI,m=besi tulangan,2027-02,13800
+L3.PRD47.HARGA_BELI,m=besi tulangan,2027-03,13800
+L3.PRD47.HARI_STOK_BAHAN,m=besi tulangan,*,25
+L3.PRD47.ENERGI_UNIT,p=beton siap pakai mutu rendah|s=batching|j=listrik plant,*,3
+L3.PRD47.ENERGI_UNIT,p=beton siap pakai mutu tinggi|s=batching|j=listrik plant,*,3.2
+L3.PRD47.ENERGI_UNIT,p=precast struktur|s=batching|j=listrik plant,*,4.5
+L3.PRD47.ENERGI_UNIT,p=precast pelat dan dinding|s=batching|j=listrik plant,*,2.4
+L3.PRD47.ENERGI_UNIT,p=beton siap pakai mutu rendah|s=batching|j=solar plant,*,0.6
+L3.PRD47.ENERGI_UNIT,p=beton siap pakai mutu tinggi|s=batching|j=solar plant,*,0.6
+L3.PRD47.ENERGI_UNIT,p=precast struktur|s=batching|j=solar plant,*,1
+L3.PRD47.ENERGI_UNIT,p=precast pelat dan dinding|s=batching|j=solar plant,*,0.5
+L3.PRD47.ENERGI_UNIT,p=precast struktur|s=pencetakan precast|j=listrik plant,*,12
+L3.PRD47.ENERGI_UNIT,p=precast pelat dan dinding|s=pencetakan precast|j=listrik plant,*,6
+L3.PRD47.ENERGI_UNIT,p=precast struktur|s=curing dan finishing|j=listrik plant,*,8
+L3.PRD47.ENERGI_UNIT,p=precast pelat dan dinding|s=curing dan finishing|j=listrik plant,*,4
+L3.PRD47.ENERGI_UNIT,p=precast struktur|s=curing dan finishing|j=solar plant,*,3
+L3.PRD47.ENERGI_UNIT,p=precast pelat dan dinding|s=curing dan finishing|j=solar plant,*,1.5
+L3.PRD47.HARGA_ENERGI,j=listrik plant,*,1450
+L3.PRD47.HARGA_ENERGI,j=solar plant,*,13500
+L3.PRD47.KIRIM_PER_M3,c=penjualan ready mix,*,95000
+L3.PRD47.KIRIM_PER_M3,c=penjualan precast putus,*,180000
+L3.PRD47.UNIT_PUTUS,p=precast struktur,2027-01,140
+L3.PRD47.UNIT_PUTUS,p=precast struktur,2027-02,120
+L3.PRD47.UNIT_PUTUS,p=precast struktur,2027-03,175
+L3.PRD47.UNIT_PUTUS,p=precast pelat dan dinding,2027-01,320
+L3.PRD47.UNIT_PUTUS,p=precast pelat dan dinding,2027-02,280
+L3.PRD47.UNIT_PUTUS,p=precast pelat dan dinding,2027-03,410
+L2.E2.SHIFT_CADANGAN,s=pencetakan precast,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=pencetakan precast,*,45000000
+L2.E2.TARIF_BORONG,s=batching,*,8000
+L2.E2.TARIF_BORONG,s=curing dan finishing,*,25000
+L2.E2.TIDAK_LEWAT,p=beton siap pakai mutu rendah|s=pencetakan precast,*,YA
+L2.E2.TIDAK_LEWAT,p=beton siap pakai mutu rendah|s=curing dan finishing,*,YA
+L2.E2.TIDAK_LEWAT,p=beton siap pakai mutu tinggi|s=pencetakan precast,*,YA
+L2.E2.TIDAK_LEWAT,p=beton siap pakai mutu tinggi|s=curing dan finishing,*,YA
+L2.E2.HC_HARIAN,,*,10
+L2.E2.KAP_NORMAL,,*,0.75
+L2.E2.HARI_WIP,p=precast struktur,*,2
+L2.E2.HARI_WIP,p=precast pelat dan dinding,*,2
+L2.E2.LUAS_PRODUK,p=beton siap pakai mutu rendah,*,800
+L2.E2.LUAS_PRODUK,p=beton siap pakai mutu tinggi,*,800
+L2.E2.LUAS_PRODUK,p=precast struktur,*,3000
+L2.E2.LUAS_PRODUK,p=precast pelat dan dinding,*,2500
+L2.E2.POOL_LISTRIK_DASAR,,*,45000000
+L2.E2.POOL_AIR_DASAR,,*,12000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,30000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,8000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,6000000
+L2.E2.POOL_MUTU_DASAR,,*,15000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,9000000
+L2.E2.POOL_LISTRIK_TARIF,,*,25000
+L2.E2.POOL_AIR_TARIF,,*,6000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,20000
+L2.E2.POOL_VAR_PCT,g=SDM tidak langsung plant,*,0.2
+L2.E2.POOL_VAR_PCT,g=listrik plant umum,*,0.6
+L2.E2.POOL_VAR_PCT,g=air dan utilitas plant,*,0.5
+L2.E2.POOL_VAR_PCT,g=pemeliharaan mesin plant,*,0.4
+L2.E2.POOL_VAR_PCT,g=mutu dan laboratorium,*,0.3
+L3.PRD47.PORSI_BERSAMA_E7,,*,0.3
+L3.PRD47.VOL_PASANG,r=kontrak precast gedung|i=ereksi struktur,*,1200
+L3.PRD47.VOL_PASANG,r=kontrak precast gedung|i=ereksi pelat dan dinding,*,2400
+L3.PRD47.VOL_PASANG,r=kontrak precast gedung|i=sambungan dan grouting,*,3600
+L3.PRD47.VOL_PASANG,r=kontrak precast infrastruktur|i=ereksi struktur,*,900
+L3.PRD47.VOL_PASANG,r=kontrak precast infrastruktur|i=ereksi pelat dan dinding,*,1600
+L3.PRD47.VOL_PASANG,r=kontrak precast infrastruktur|i=sambungan dan grouting,*,2500
+L3.PRD47.KOEF_ELEMEN,i=ereksi struktur|m=elemen struktur,*,1
+L3.PRD47.KOEF_ELEMEN,i=ereksi pelat dan dinding|m=elemen pelat dan dinding,*,1
+L3.PRD47.KOEF_ELEMEN,i=sambungan dan grouting|m=grout dan bahan sambung,*,35
+L3.PRD47.HARGA_GROUT,,*,7500
+L3.PRD47.RAP_PASANG,r=kontrak precast gedung|i=ereksi struktur,*,450000
+L3.PRD47.RAP_PASANG,r=kontrak precast gedung|i=ereksi pelat dan dinding,*,220000
+L3.PRD47.RAP_PASANG,r=kontrak precast gedung|i=sambungan dan grouting,*,90000
+L3.PRD47.RAP_PASANG,r=kontrak precast infrastruktur|i=ereksi struktur,*,520000
+L3.PRD47.RAP_PASANG,r=kontrak precast infrastruktur|i=ereksi pelat dan dinding,*,240000
+L3.PRD47.RAP_PASANG,r=kontrak precast infrastruktur|i=sambungan dan grouting,*,100000
+L3.PRD47.RAP_ALAT_PASANG,r=kontrak precast gedung|i=ereksi struktur,*,600000
+L3.PRD47.RAP_ALAT_PASANG,r=kontrak precast gedung|i=ereksi pelat dan dinding,*,250000
+L3.PRD47.RAP_ALAT_PASANG,r=kontrak precast gedung|i=sambungan dan grouting,*,20000
+L3.PRD47.RAP_ALAT_PASANG,r=kontrak precast infrastruktur|i=ereksi struktur,*,750000
+L3.PRD47.RAP_ALAT_PASANG,r=kontrak precast infrastruktur|i=ereksi pelat dan dinding,*,280000
+L3.PRD47.RAP_ALAT_PASANG,r=kontrak precast infrastruktur|i=sambungan dan grouting,*,25000
+L3.PRD47.RAP_OVH_PASANG,r=kontrak precast gedung,*,1400000000
+L3.PRD47.MARKUP_KONTRAK,r=kontrak precast gedung,*,0.12
+L3.PRD47.BULAN_TTD,r=kontrak precast gedung,*,2026-06
+L3.PRD47.BULAN_SERAH,r=kontrak precast gedung,*,2027-03
+L3.PRD47.PORSI_TERMIN,r=kontrak precast gedung,2027-01,0.1
+L3.PRD47.PORSI_TERMIN,r=kontrak precast gedung,2027-02,0.1
+L3.PRD47.PORSI_TERMIN,r=kontrak precast gedung,2027-03,0.08
+L3.PRD47.PORSI_RETENSI,r=kontrak precast gedung,*,0.05
+L3.PRD47.RAP_OVH_PASANG,r=kontrak precast infrastruktur,*,1300000000
+L3.PRD47.MARKUP_KONTRAK,r=kontrak precast infrastruktur,*,0.14
+L3.PRD47.BULAN_TTD,r=kontrak precast infrastruktur,*,2027-02
+L3.PRD47.BULAN_SERAH,r=kontrak precast infrastruktur,*,2027-12
+L3.PRD47.PORSI_TERMIN,r=kontrak precast infrastruktur,2027-03,0.05
+L3.PRD47.PORSI_RETENSI,r=kontrak precast infrastruktur,*,0.05
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast gedung|i=ereksi struktur,2027-01,0.08
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast gedung|i=ereksi struktur,2027-02,0.08
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast gedung|i=ereksi struktur,2027-03,0.09
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast gedung|i=ereksi pelat dan dinding,*,0.1
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast gedung|i=sambungan dan grouting,2027-01,0.11
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast gedung|i=sambungan dan grouting,2027-02,0.12
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast gedung|i=sambungan dan grouting,2027-03,0.12
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast infrastruktur|i=ereksi struktur,2027-02,0.05
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast infrastruktur|i=ereksi struktur,2027-03,0.08
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast infrastruktur|i=ereksi pelat dan dinding,2027-02,0.03
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast infrastruktur|i=ereksi pelat dan dinding,2027-03,0.06
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast infrastruktur|i=sambungan dan grouting,2027-02,0.02
+L3.PRD47.PORSI_PASANG_BULAN,r=kontrak precast infrastruktur|i=sambungan dan grouting,2027-03,0.05
+L3.PRD47.PORSI_SUBKON_PASANG,r=kontrak precast gedung|i=ereksi pelat dan dinding,*,0.3
+L3.PRD47.HARGA_SUBKON_PASANG,r=kontrak precast gedung|i=ereksi pelat dan dinding,*,480000
+L3.PRD47.PORSI_SUBKON_PASANG,r=kontrak precast infrastruktur|i=ereksi struktur,*,0.2
+L3.PRD47.HARGA_SUBKON_PASANG,r=kontrak precast infrastruktur|i=ereksi struktur,*,1250000
+L3.PRD47.PORSI_SUBKON_PASANG,r=kontrak precast infrastruktur|i=ereksi pelat dan dinding,*,0.4
+L3.PRD47.HARGA_SUBKON_PASANG,r=kontrak precast infrastruktur|i=ereksi pelat dan dinding,*,520000
+L2.E7.PEMILIK,r=kontrak precast gedung,*,pemilik swasta
+L2.E7.PEMILIK,r=kontrak precast infrastruktur,*,pemilik pemerintah
+L2.E7.NILAI_KONTRAK_LANGSUNG,r=kontrak precast gedung,*,19500000000
+L2.E7.DISKON_NEGO,r=kontrak precast infrastruktur,*,0.02
+L2.E7.UM_PCT,r=kontrak precast gedung,*,0.1
+L2.E7.UM_PCT,r=kontrak precast infrastruktur,*,0.15
+L2.E7.GARANSI_PCT,r=kontrak precast gedung,*,0.01
+L2.E7.GARANSI_PCT,r=kontrak precast infrastruktur,*,0.01
+L2.E7.BIAYA_PERBAIKAN,r=kontrak precast gedung,2027-03,20000000
+L2.E7.OVERRUN_SISA,r=kontrak precast gedung,*,0.02
+L2.E7.MOBIL_DEMOB,r=kontrak precast infrastruktur,2027-02,180000000
+L2.E7.MOBIL_DEMOB,r=kontrak precast gedung,2027-03,60000000
+L2.E7.VOL_VO,r=kontrak precast gedung|i=ereksi pelat dan dinding,2027-02,40
+L2.E7.VO_SAH_PCT,r=kontrak precast gedung,*,0.8
+L2.E7.NILAI_DITAWAR,c=pemilik swasta,2027-01,8000000000
+L2.E7.NILAI_DITAWAR,c=pemilik swasta,2027-03,12000000000
+L2.E7.NILAI_DILEWATI,c=pemilik swasta,2027-01,3000000000
+L2.E7.NILAI_DILEWATI,c=pemilik swasta,2027-02,2000000000
+L2.E7.WIN_RATE,c=pemilik swasta,*,0.25
+L2.E7.TARIF_TELAAH,c=pemilik swasta,*,0.0005
+L2.E7.TARIF_AWAL,c=pemilik swasta,*,0.005
+L2.E7.NILAI_DITAWAR,c=pemilik pemerintah,2027-02,20000000000
+L2.E7.NILAI_DILEWATI,c=pemilik pemerintah,2027-01,5000000000
+L2.E7.NILAI_DILEWATI,c=pemilik pemerintah,2027-03,6000000000
+L2.E7.WIN_RATE,c=pemilik pemerintah,*,0.3
+L2.E7.TARIF_TELAAH,c=pemilik pemerintah,*,0.0004
+L2.E7.TARIF_AWAL,c=pemilik pemerintah,*,0.006
+L2.E7.UNIT_SD,s=crane ereksi,*,2
+L2.E7.SHIFT,s=crane ereksi,*,1
+L2.E7.JAM_SHIFT,s=crane ereksi,*,8
+L2.E7.HENTI_PCT,s=crane ereksi,*,0.1
+L2.E7.UNIT_SD,s=trailer angkut,*,3
+L2.E7.SHIFT,s=trailer angkut,*,1
+L2.E7.JAM_SHIFT,s=trailer angkut,*,8
+L2.E7.HENTI_PCT,s=trailer angkut,*,0.05
+L2.E7.UNIT_SD,s=regu ereksi,*,3
+L2.E7.SHIFT,s=regu ereksi,*,1
+L2.E7.JAM_SHIFT,s=regu ereksi,*,8
+L2.E7.JAM_SD_UNIT,i=ereksi struktur|s=crane ereksi,*,0.8
+L2.E7.JAM_SD_UNIT,i=ereksi struktur|s=trailer angkut,*,0.6
+L2.E7.JAM_SD_UNIT,i=ereksi struktur|s=regu ereksi,*,0.8
+L2.E7.JAM_SD_UNIT,i=ereksi pelat dan dinding|s=crane ereksi,*,0.35
+L2.E7.JAM_SD_UNIT,i=ereksi pelat dan dinding|s=trailer angkut,*,0.3
+L2.E7.JAM_SD_UNIT,i=ereksi pelat dan dinding|s=regu ereksi,*,0.4
+L2.E7.JAM_SD_UNIT,i=sambungan dan grouting|s=regu ereksi,*,0.25
+L2.E7.PORSI_SEWA,s=crane ereksi,*,0.2
+L2.E7.TARIF_SEWA,s=crane ereksi,*,650000
+L2.E7.JAM_HARI_ORANG,,*,8
+L2.E7.HC_HARIAN,,*,8
+L2.E7.JAM_ORANG_UNIT,i=ereksi struktur,*,6
+L2.E7.JAM_ORANG_UNIT,i=ereksi pelat dan dinding,*,3
+L2.E7.JAM_ORANG_UNIT,i=sambungan dan grouting,*,1.5
+L2.E7.TARIF_BORONG,i=ereksi pelat dan dinding,*,60000
+L2.E7.BASIS_UPAH,i=ereksi struktur,*,JAM
+L2.E7.BASIS_UPAH,i=ereksi pelat dan dinding,*,BORONG
+L2.E7.BASIS_UPAH,i=sambungan dan grouting,*,JAM
+L2.E7.POOL_KANTOR_LAP_DASAR,,*,25000000
+L2.E7.POOL_UTIL_LAP_DASAR,,*,12000000
+L2.E7.POOL_PEML_ALAT_DASAR,,*,15000000
+L2.E7.POOL_KESELAMATAN_DASAR,,*,10000000
+L2.E7.POOL_ASURANSI_CAR_DASAR,,*,8000000
+L2.E7.POOL_PENGAMANAN_DASAR,,*,6000000
+L2.E7.POOL_UJI_MUTU_DASAR,,*,5000000
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-01,20000
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-02,20000
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-03,21000
+L2.E7.POOL_PEML_ALAT_TARIF,,*,15000
+L2.E7.POOL_UJI_MUTU_TARIF,,*,0.001
+L2.E7.POOL_VAR_PCT,g=sdm tidak langsung lapangan,*,0.3
+L2.E7.POOL_VAR_PCT,g=utilitas lapangan,*,0.5
+L2.E7.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L2.E7.POOL_VAR_PCT,g=uji mutu lapangan,*,0.6
+L2.E7.KAP_NORMAL,,*,0.6
+L2.E7.LUAS_LOKASI,r=kontrak precast gedung,2027-01,3000
+L2.E7.LUAS_LOKASI,r=kontrak precast gedung,2027-02,3000
+L2.E7.LUAS_LOKASI,r=kontrak precast gedung,2027-03,2000
+L2.E7.LUAS_LOKASI,r=kontrak precast infrastruktur,2027-02,5000
+L2.E7.LUAS_LOKASI,r=kontrak precast infrastruktur,2027-03,5000
+L2.E7.HARGA_LOKAL,m=grout dan bahan sambung,*,7800
+L2.E7.HARGA_LOKAL,m=elemen struktur,2027-01,5220515.800407683167419204718
+L2.E7.HARGA_LOKAL,m=elemen struktur,2027-02,5291992.404960479524517838016
+L2.E7.HARGA_LOKAL,m=elemen struktur,2027-03,5433374.396893046952850073658
+L2.E7.HARGA_LOKAL,m=elemen pelat dan dinding,2027-01,2216203.63777525494101221629
+L2.E7.HARGA_LOKAL,m=elemen pelat dan dinding,2027-02,2280575.552709443706411498544
+L2.E7.HARGA_LOKAL,m=elemen pelat dan dinding,2027-03,2337431.387874688946190163315
+L2.E7.DIO_BAHAN,m=grout dan bahan sambung,*,15
+L2.E7.USANG_BAHAN_PCT,m=grout dan bahan sambung,*,0.02
+L2.E7.SELISIH_PAKAI,m=grout dan bahan sambung,*,0.03

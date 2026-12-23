@@ -1,0 +1,267 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.12.HARI_AKRUAL,,*,6
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.12.TUJUAN_SEWA,l=alat angkat sewa,*,PABRIK
+L1.12.MULAI_SEWA,l=alat angkat sewa,*,2027-02
+L1.12.MASA_SEWA,l=alat angkat sewa,*,24
+L1.12.DISKONTO,l=alat angkat sewa,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.9.HC_DASAR,k=LANGSUNG,*,42
+L1.9.GAJI_POKOK,k=LANGSUNG,*,7500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1500000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,30
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,6500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1000000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,16
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,14000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,3000000
+L1.9.HC_DASAR,k=JUAL,*,3
+L1.9.GAJI_POKOK,k=JUAL,*,15000000
+L1.9.TUNJANGAN,k=JUAL,*,3000000
+L1.9.HC_DASAR,k=UMUM,*,22
+L1.9.GAJI_POKOK,k=UMUM,*,16000000
+L1.9.TUNJANGAN,k=UMUM,*,4000000
+L1.9.TARIF_JAM_HARIAN,,*,35000
+L1.9.IMBALAN_KERJA,,2027-01,60000000
+L1.9.IMBALAN_KERJA,,2027-02,60000000
+L1.9.IMBALAN_KERJA,,2027-03,60000000
+L1.9.BAYAR_PESANGON,,2027-02,90000000
+L1.9.UKUR_ULANG,,2027-03,30000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,120000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,35000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,450000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,15000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,120000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,30000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,60000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,80000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,25000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,20000000
+L1.18.BIAYA_BERSAMA,,2027-01,500000000
+L1.18.BIAYA_BERSAMA,,2027-02,500000000
+L1.18.BIAYA_BERSAMA,,2027-03,500000000
+L1.12.PROVISI_BEBAN,,2027-02,150000000
+L1.12.PROVISI_PAKAI,,2027-03,60000000
+L1.15.LAIN_LAIN,,2027-02,35000000
+L1.15.PDPT_BUNGA,,2027-01,180000000
+L1.15.PDPT_BUNGA,,2027-02,180000000
+L1.15.PDPT_BUNGA,,2027-03,180000000
+L1.13.PORSI_KENA_PPN,c=pembeli tunggal tenaga listrik,*,1
+L1.14.DSO,c=pembeli tunggal tenaga listrik,*,30
+L1.14.CKPN_PCT,c=pembeli tunggal tenaga listrik,*,0.002
+L1.13.PORSI_PPN_MASUKAN,,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=fasilitas pendukung dan jaringan interkoneksi,*,PABRIK
+L1.11.UMUR,a=fasilitas pendukung dan jaringan interkoneksi,*,240
+L1.11.TGL,a=fasilitas pendukung dan jaringan interkoneksi,*,2019-01
+L1.11.HARGA_AWAL,a=fasilitas pendukung dan jaringan interkoneksi,*,120000000000
+L1.11.AKUM_AWAL,a=fasilitas pendukung dan jaringan interkoneksi,*,48000000000
+L1.11.TUJUAN,a=peralatan bengkel dan laboratorium,*,PABRIK
+L1.11.UMUR,a=peralatan bengkel dan laboratorium,*,96
+L1.11.NILAI_SISA,a=peralatan bengkel dan laboratorium,*,400000000
+L1.11.TGL,a=peralatan bengkel dan laboratorium,*,2023-01
+L1.11.HARGA_AWAL,a=peralatan bengkel dan laboratorium,*,8000000000
+L1.11.AKUM_AWAL,a=peralatan bengkel dan laboratorium,*,3900000000
+L1.11.TUJUAN,a=sistem pemantauan emisi baru,*,PABRIK
+L1.11.UMUR,a=sistem pemantauan emisi baru,*,120
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,150000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,1800000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,800000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,2400000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,1200000000
+L1.11.CAPEX,a=sistem pemantauan emisi baru,2027-01,3600000000
+L1.11.CAPEX,a=sistem pemantauan emisi baru,2027-02,2400000000
+L1.11.BULAN_SIAP,a=sistem pemantauan emisi baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,700000000
+L1.12.PREPAID_BAYAR,,2027-01,2400000000
+L1.12.BAYAR_SEWA,l=alat angkat sewa,2027-02,90000000
+L1.12.BAYAR_SEWA,l=alat angkat sewa,2027-03,90000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.ANGSURAN,f=kredit investasi,2027-01,8000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,8000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,8000000000
+L1.12.PLAFON,f=rekening koran,*,100000000000
+L1.12.KAS_MIN,,*,30000000000
+L1.13.PPH25,,2027-01,1500000000
+L1.13.KOREKSI,,2027-01,120000000
+L1.13.PPH25,,2027-02,1500000000
+L1.13.KOREKSI,,2027-02,120000000
+L1.13.PPH25,,2027-03,1500000000
+L1.13.KOREKSI,,2027-03,120000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,-2400000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,-2450000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,-2500000000
+L1.13.BAYAR_PPH29,,2027-03,2500000000
+L1.13.DIVIDEN,,2027-03,10000000000
+L1.12.KAS_DIBATASI_LAIN,,2027-01,46000000000
+L1.12.KAS_DIBATASI_LAIN,,2027-02,46000000000
+L1.12.KAS_DIBATASI_LAIN,,2027-03,47000000000
+L3.PRD77.KWH_DIMINTA,p=listrik neto terkirim|c=pembeli tunggal tenaga listrik,2027-01,55000000
+L3.PRD77.KWH_DIMINTA,p=listrik neto terkirim|c=pembeli tunggal tenaga listrik,2027-02,38000000
+L3.PRD77.KWH_DIMINTA,p=listrik neto terkirim|c=pembeli tunggal tenaga listrik,2027-03,57000000
+L3.PRD77.KAP_KONTRAK_TERBUKTI,,*,90
+L3.PRD77.KAP_NETO_TERPASANG,,*,92000
+L3.PRD77.JAM_PER_HARI,t=kapasitas kontrak tersedia,*,24
+L3.PRD77.JAM_PER_HARI,t=energi neto terkirim,*,24
+L3.PRD77.UTIL_NORMAL,,*,0.75
+L3.PRD77.TARIF_KAPASITAS_DASAR,c=pembeli tunggal tenaga listrik,*,400000
+L3.PRD77.TARIF_ENERGI_DASAR,c=pembeli tunggal tenaga listrik,*,780
+L3.PRD77.ESKALASI_TARIF,,2027-01,0.015
+L3.PRD77.ESKALASI_TARIF,,2027-02,0
+L3.PRD77.ESKALASI_TARIF,,2027-03,0
+L3.PRD77.PORSI_BAHAN_BAKAR_TARIF,,*,0.75
+L3.PRD77.ESKALASI_BAHAN_BAKAR,,2027-01,0
+L3.PRD77.ESKALASI_BAHAN_BAKAR,,2027-02,0
+L3.PRD77.ESKALASI_BAHAN_BAKAR,,2027-03,0.03
+L3.PRD77.TOP_KWH_MINIMUM,c=pembeli tunggal tenaga listrik,*,40000000
+L3.PRD77.DENDA_KETERSEDIAAN_PCT,c=pembeli tunggal tenaga listrik,2027-01,0
+L3.PRD77.DENDA_KETERSEDIAAN_PCT,c=pembeli tunggal tenaga listrik,2027-02,0
+L3.PRD77.DENDA_KETERSEDIAAN_PCT,c=pembeli tunggal tenaga listrik,2027-03,0.01
+L3.PRD77.SENGKETA_PCT,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,*,0.004
+L3.PRD77.HARI_BELUM_BERNOTA,c=pembeli tunggal tenaga listrik,*,10
+L3.PRD77.MW_TUTUP_OVERHAUL,t=kapasitas kontrak tersedia,2027-03,5
+L3.PRD77.MW_TUTUP_OVERHAUL,t=energi neto terkirim,2027-03,5000
+L3.PRD77.HARI_HENTI_OVERHAUL,t=kapasitas kontrak tersedia,2027-02,3
+L3.PRD77.PORSI_BERSAMA_E5,,*,0.15
+L3.PRD77.MODE_AKUNTANSI,o=perjanjian jual beli tenaga listrik,*,CAMPURAN
+L3.PRD77.PORSI_JAMINAN,o=perjanjian jual beli tenaga listrik,*,0.6
+L3.PRD77.BIAYA_KONSTRUKSI_EPC,o=perjanjian jual beli tenaga listrik,2027-01,9000000000
+L3.PRD77.BIAYA_KONSTRUKSI_EPC,o=perjanjian jual beli tenaga listrik,2027-02,6000000000
+L3.PRD77.BIAYA_KONSTRUKSI_EPC,o=perjanjian jual beli tenaga listrik,2027-03,12000000000
+L3.PRD77.MARGIN_KONSTRUKSI,o=perjanjian jual beli tenaga listrik,*,0.05
+L3.PRD77.PORSI_KANAL_KONSTRUKSI,c=pembeli tunggal tenaga listrik,*,1
+L3.PRD77.HARI_UTANG_KONTRAKTOR,,*,45
+L3.PRD77.TARIF_BUNGA_KAPITAL,o=perjanjian jual beli tenaga listrik,*,0.02
+L3.PRD77.PORSI_ENERGI_PERJANJIAN,o=perjanjian jual beli tenaga listrik,*,1
+L3.PRD77.SISA_ENERGI_PROYEKSI,o=perjanjian jual beli tenaga listrik,2027-01,15800000000
+L3.PRD77.SISA_ENERGI_PROYEKSI,o=perjanjian jual beli tenaga listrik,2027-02,15745000000
+L3.PRD77.SISA_ENERGI_PROYEKSI,o=perjanjian jual beli tenaga listrik,2027-03,15707000000
+L3.PRD77.PORSI_GARIS_LURUS_HAK,o=perjanjian jual beli tenaga listrik,*,0.25
+L3.PRD77.SISA_BULAN_PERJANJIAN,o=perjanjian jual beli tenaga listrik,2027-01,288
+L3.PRD77.SISA_BULAN_PERJANJIAN,o=perjanjian jual beli tenaga listrik,2027-02,287
+L3.PRD77.SISA_BULAN_PERJANJIAN,o=perjanjian jual beli tenaga listrik,2027-03,286
+L3.PRD77.SUKU_BUNGA_IMPLISIT,o=perjanjian jual beli tenaga listrik,*,0.105
+L3.PRD77.ECL_PCT,,*,0.003
+L2.E5.BASIS_UPAH,t=kapasitas kontrak tersedia,*,BULANAN
+L2.E5.BASIS_UPAH,t=energi neto terkirim,*,BULANAN
+L2.E5.JAM_ORANG_UNIT,t=kapasitas kontrak tersedia,*,0.0012
+L2.E5.JAM_ORANG_UNIT,t=energi neto terkirim,*,0.000008
+L2.E5.JAM_ALAT_UNIT,t=kapasitas kontrak tersedia,*,0.0005
+L2.E5.JAM_ALAT_UNIT,t=energi neto terkirim,*,0.000004
+L2.E5.LUAS_UNIT,t=kapasitas kontrak tersedia,*,2
+L2.E5.LUAS_UNIT,t=energi neto terkirim,*,0.002
+L2.E5.JAM_ORANG_HARI,,*,8
+L2.E5.RESEP_UNIT,t=energi neto terkirim|m=perlengkapan baca meter dan dokumen tagihan,*,0.00002
+L2.E5.HARGA_LOKAL,m=perlengkapan baca meter dan dokumen tagihan,*,25000
+L2.E5.DIO_BAHAN,m=perlengkapan baca meter dan dokumen tagihan,*,30
+L2.E5.ENERGI_UNIT,t=kapasitas kontrak tersedia|j=listrik kantor penagihan,*,0.5
+L2.E5.HARGA_ENERGI,j=listrik kantor penagihan,*,1500
+L2.E5.POOL_LISTRIK_DASAR,,*,30000000
+L2.E5.POOL_AIR_DASAR,,*,8000000
+L2.E5.POOL_PEML_ALAT_DASAR,,*,25000000
+L2.E5.POOL_PEML_BANG_DASAR,,*,15000000
+L2.E5.POOL_KEBERSIHAN_DASAR,,*,20000000
+L2.E5.POOL_MUTU_DASAR,,*,12000000
+L2.E5.POOL_ASURANSI_DASAR,,*,10000000
+L2.E5.POOL_LISTRIK_TARIF,,*,40000
+L2.E5.POOL_AIR_TARIF,,*,0.05
+L2.E5.POOL_PEML_ALAT_TARIF,,*,60000
+L2.E5.POOL_VAR_PCT,g=SDM tidak langsung,*,0.1
+L2.E5.POOL_VAR_PCT,g=listrik kantor,*,0.4
+L2.E5.POOL_VAR_PCT,g=pemeliharaan perangkat,*,0.3
+L3.PRD77.LINI_UNIT,s=unit pembangkit,*,2
+L3.PRD77.KAP_JAM_UNIT,s=unit pembangkit,*,50000
+L3.PRD77.JAM_SHIFT_OPS,s=unit pembangkit,*,8
+L3.PRD77.SHIFT_OPS,s=unit pembangkit,*,3
+L3.PRD77.HENTI_PAKSA_PCT,s=unit pembangkit,*,0.02
+L3.PRD77.PEMAKAIAN_SENDIRI_PCT,p=listrik neto terkirim|s=unit pembangkit,*,0.08
+L3.PRD77.HEAT_RATE_BRUTO,p=listrik neto terkirim,*,0.01
+L3.PRD77.PAKAI_PENOLONG,p=listrik neto terkirim,*,0.0004
+L3.PRD77.ORANG_PER_UNIT_SHIFT,s=unit pembangkit,*,6
+L3.PRD77.BASIS_UPAH_PEMBANGKIT,s=unit pembangkit,*,BULANAN
+L3.PRD77.JAM_MESIN_PER_KWH,p=listrik neto terkirim|s=unit pembangkit,*,0.00002
+L3.PRD77.HARGA_KONTRAK_BAHAN,m=bahan bakar utama,2027-01,55000
+L3.PRD77.HARGA_KONTRAK_BAHAN,m=bahan bakar utama,2027-02,55000
+L3.PRD77.HARGA_KONTRAK_BAHAN,m=bahan bakar utama,2027-03,56650
+L3.PRD77.HARGA_KONTRAK_BAHAN,m=bahan kimia dan penolong,*,12000
+L3.PRD77.POTONGAN_MUTU_PCT,m=bahan bakar utama,*,0.01
+L3.PRD77.HARI_STOK_BAHAN,m=bahan bakar utama,*,15
+L3.PRD77.HARI_STOK_BAHAN,m=bahan kimia dan penolong,*,30
+L3.PRD77.SUSUT_OPNAME_PCT,m=bahan bakar utama,*,0.005
+L3.PRD77.KAP_NORMAL_PEMBANGKIT,,*,0.8
+L3.PRD77.MIN_BELI_BAHAN_BAKAR,,*,540000
+L3.PRD77.HARI_BAYAR_TOP,,*,30
+L3.PRD77.PEML_MESIN_KONTRAK,,*,2500000000
+L3.PRD77.PEML_BANGUNAN,,*,300000000
+L3.PRD77.AIR_UTILITAS,,*,400000000
+L3.PRD77.KEAMANAN_PEMBANGKIT,,*,350000000
+L3.PRD77.PEMANTAUAN_EMISI,,*,250000000
+L3.PRD77.ASURANSI_PEMBANGKIT,,*,1200000000
+L3.PRD77.KOMPONEN_UTAMA_DIGANTI,,2027-02,9000000000
+L3.PRD77.SISA_UMUR_KOMPONEN,,2027-01,36
+L3.PRD77.SISA_UMUR_KOMPONEN,,2027-02,35
+L3.PRD77.SISA_UMUR_KOMPONEN,,2027-03,34
+L3.PRD77.PENGHAPUSAN_KOMPONEN,,2027-02,2500000000
+L3.PRD77.ESTIMASI_BONGKAR_NK,,*,31500000000
+L3.PRD77.SISA_BULAN_UMUR_PEMBANGKIT,,2027-01,300
+L3.PRD77.SISA_BULAN_UMUR_PEMBANGKIT,,2027-02,299
+L3.PRD77.SISA_BULAN_UMUR_PEMBANGKIT,,2027-03,298
+L3.PRD77.DISKONTO_BONGKAR,,*,0.07
+L3.PRD77.BONGKAR_DIBAYAR,,2027-03,80000000
+L3.PRD77.PORSI_BERSAMA_E3,,*,0.85
+L2.E3.JAM_ORANG_UNIT,p=listrik neto terkirim|s=unit pembangkit,*,0.00012
+L2.E3.LUAS_PRODUK,p=listrik neto terkirim,*,1
+L2.E3.KOEF_IKUTAN,p=listrik neto terkirim|b=abu sisa pembakaran|s=unit pembangkit,*,0.00005
+L2.E3.HARGA_IKUTAN,b=abu sisa pembakaran,*,60000
+L2.E3.BIAYA_IKUTAN_PCT,b=abu sisa pembakaran,*,0.3
+L2.E3.DIO_IKUTAN,b=abu sisa pembakaran,*,10
+L2.E3.ENERGI_UNIT,p=listrik neto terkirim|s=unit pembangkit|j=air baku pendingin,*,0.0015
+L2.E3.HARGA_ENERGI,j=air baku pendingin,*,6000
+L2.E3.POOL_LISTRIK_TARIF,,*,150000
+L2.E3.POOL_AIR_TARIF,,*,50000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,1500000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.1
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.3
+L2.E3.POOL_VAR_PCT,g=pemantauan emisi dan laboratorium,*,0.2

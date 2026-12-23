@@ -1,0 +1,865 @@
+id,indeks,periode,kunci,model,selisih,status
+L2.E8.JAM_TERSEDIA,r=konsultan implementasi,2027-01,6354.400000,6354.4,0.0,OK
+L2.E8.JAM_TERSEDIA,r=analis bisnis,2027-01,2323.200000,2323.2,0.0,OK
+L2.E8.JAM_TERSEDIA,r=manajer proyek,2027-01,1267.200000,1267.2,0.0,OK
+L2.E8.VOL_KERJA_P,p=implementasi dan kustomisasi,2027-01,47.000000,47,0.0,OK
+L2.E8.VOL_KERJA_P,p=dukungan berbayar berbasis jam,2027-01,1100.000000,1100,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-01,2539350000.000000,2539350000,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=dukungan berbayar berbasis jam,2027-01,485100000.000000,485100000,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=implementasi dan kustomisasi,2027-01,203310000.000000,203310000,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=implementasi dan kustomisasi,2027-01,982974193.548387,982974193.5483870967741935484,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=dukungan berbayar berbasis jam,2027-01,312967741.935484,312967741.9354838709677419355,-1.1920928955078125e-07,OK
+L2.E8.DIAKUI_DARI_MUKA,c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=implementasi dan kustomisasi,2027-01,1000000000.000000,1000000000,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=implementasi dan kustomisasi,2027-01,1456375806.451613,1456375806.451612903225806452,0.0,OK
+L2.E8.TAGIHAN,c=dukungan berbayar berbasis jam,2027-01,422132258.064516,422132258.0645161290322580645,1.1920928955078125e-07,OK
+L2.E8.JAM_DIBUTUHKAN,r=konsultan implementasi,2027-01,5607.400000,5607.4,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=analis bisnis,2027-01,1901.620000,1901.62,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=manajer proyek,2027-01,839.670000,839.67,0.0,OK
+L2.E8.UTIL_PENENTU,,2027-01,0.882444,0.8824436610852322799949641194,-3.3891476769465356e-07,OK
+L2.E8.TERSERAP_PCT,,2027-01,0.807042,0.8070421854458278555409481092,1.8544582780499752e-07,OK
+L2.E8.HARGA_RATA,m=lisensi alat bantu proyek,2027-01,2430000.000000,2430000,0.0,OK
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-01,0.000000,0,0.0,OK
+L2.E8.AMORT_PENGEMBANGAN,,2027-01,0.000000,0,0.0,OK
+L2.E8.UPAH_VARIABEL,,2027-01,78960000.000000,78960000,0.0,OK
+L2.E8.OVH_GERAK,p=implementasi dan kustomisasi,2027-01,23293884.320000,23293884.32,0.0,OK
+L2.E8.OVH_GERAK,p=dukungan berbayar berbasis jam,2027-01,3382777.200000,3382777.2,0.0,OK
+L2.E8.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E8.UPAH_PRODUK,p=implementasi dan kustomisasi,2027-01,946809476.018869,946809476.0188693836516897377,3.5762786865234375e-07,OK
+L2.E8.UPAH_PRODUK,p=dukungan berbayar berbasis jam,2027-01,157335605.492615,157335605.4926146469723919264,-3.5762786865234375e-07,OK
+L2.E8.BENCH,,2027-01,263992918.488516,263992918.4885159693759183358,-2.9802322387695312e-08,OK
+L2.E8.IF_DASAR_PPN,c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=implementasi dan kustomisasi,2027-01,1645100645.161290,1645100645.161290322580645162,4.76837158203125e-07,OK
+L2.E8.IF_DASAR_PPN,c=dukungan berbayar berbasis jam,2027-01,422132258.064516,422132258.0645161290322580645,1.1920928955078125e-07,OK
+L2.E8.HPP,p=implementasi dan kustomisasi,2027-01,2160760549.999525,2160760549.999524819888058455,-4.76837158203125e-07,OK
+L2.E8.HPP,p=dukungan berbayar berbasis jam,2027-01,283845963.031959,283845963.0319592107360232091,2.384185791015625e-07,OK
+L2.E8.IF_PDPT_INTERNAL,,2027-01,507870000.000000,507870000,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,422.640000,422.64,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,6478.000000,6478,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,159.200000,159.2,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,200818000.000000,200818000,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,90692000.000000,90692000,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,1200000000.000000,1200000000,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,49398496.240602,49398496.24060150375939849624,-4.991888999938965e-07,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,135680000.000000,135680000,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,621398496.240602,621398496.2406015037593984962,-4.76837158203125e-07,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,203880000.000000,203880000,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,15000000.000000,15000000,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,4000000.000000,4000000,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,6478526496.240602,6478526496.240601503759398496,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,3059698200.000000,3059698200,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,1800000000.000000,1800000000,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,1200000000.000000,1200000000,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,7448664774.193548,7448664774.19354838709677419,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,1354512677.419355,1354512677.419354838709677419,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,4094310606.451613,4094310606.451612903225806452,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,1661775245.161290,1661775245.161290322580645161,4.76837158203125e-07,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,1800000000.000000,1800000000,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,1200000000.000000,1200000000,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,3446666666.666667,3446666666.666666666666666667,-4.76837158203125e-07,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,579333333.333333,579333333.3333333333333333333,3.5762786865234375e-07,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=langganan perusahaan,2027-01,34133192.481203,34133192.48120300751879699248,7.450580596923828e-09,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-01,16881450.000000,16881450,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-01,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat gerbang pelanggan,2027-01,24494400.000000,24494400,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat akses pelanggan,2027-01,64000000.000000,64000000,0.0,OK
+L2.E10.ASET_PERANGKAT,v=perangkat gerbang pelanggan,2027-01,2502516666.666667,2502516666.666666666666666667,-4.76837158203125e-07,OK
+L2.E10.ASET_PERANGKAT,v=perangkat akses pelanggan,2027-01,599973333.333333,599973333.3333333333333333333,3.5762786865234375e-07,OK
+L2.E10.KAPITAL_TOTAL,,2027-01,521195428.571429,521195428.5714285714285714283,-4.172325134277344e-07,OK
+L2.E10.RD_TOTAL,,2027-01,456046000.000000,456045999.9999999999999999998,0.0,OK
+L2.E10.ASET_PL_SIAP,,2027-01,7000000000.000000,7000000000,0.0,OK
+L2.E10.OVH_PLAN,o=paket langganan perusahaan,2027-01,1173714528.402420,1173714528.402419828364122575,-2.384185791015625e-07,OK
+L2.E10.OVH_PLAN,o=paket langganan usaha kecil dan menengah,2027-01,910511824.724884,910511824.7248840012500913256,0.0,OK
+L2.E10.OVH_PLAN,o=paket lisensi perpetual dengan pemeliharaan,2027-01,127756221.767934,127756221.7679342656238813381,2.682209014892578e-07,OK
+L2.E10.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E8.JAM_TERSEDIA,r=konsultan implementasi,2027-02,5813.600000,5813.6,0.0,OK
+L2.E8.JAM_TERSEDIA,r=analis bisnis,2027-02,2129.600000,2129.6,0.0,OK
+L2.E8.JAM_TERSEDIA,r=manajer proyek,2027-02,1161.600000,1161.6,0.0,OK
+L2.E8.VOL_KERJA_P,p=implementasi dan kustomisasi,2027-02,36.000000,36,0.0,OK
+L2.E8.VOL_KERJA_P,p=dukungan berbayar berbasis jam,2027-02,800.000000,800,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-02,1975050000.000000,1975050000,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=dukungan berbayar berbasis jam,2027-02,352800000.000000,352800000,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=implementasi dan kustomisasi,2027-02,158604390.000000,158604390,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=implementasi dan kustomisasi,2027-02,846450000.000000,846450000,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=dukungan berbayar berbasis jam,2027-02,252000000.000000,252000000,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=implementasi dan kustomisasi,2027-02,2111574193.548387,2111574193.548387096774193548,0.0,OK
+L2.E8.TAGIHAN,c=dukungan berbayar berbasis jam,2027-02,413767741.935484,413767741.9354838709677419355,-1.1920928955078125e-07,OK
+L2.E8.JAM_DIBUTUHKAN,r=konsultan implementasi,2027-02,4251.200000,4251.2,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=analis bisnis,2027-02,1456.560000,1456.56,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=manajer proyek,2027-02,640.960000,640.96,0.0,OK
+L2.E8.UTIL_PENENTU,,2027-02,0.731251,0.7312508600522911793037016651,-1.3994770875491724e-07,OK
+L2.E8.TERSERAP_PCT,,2027-02,0.667949,0.6679488258564093931487248548,-1.7414359065881513e-07,OK
+L2.E8.HARGA_RATA,m=lisensi alat bantu proyek,2027-02,2430000.000000,2430000,0.0,OK
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-02,35664241.440000,35664241.44,0.0,OK
+L2.E8.AMORT_PENGEMBANGAN,,2027-02,990673.373333,990673.3733333333333333333333,3.332970663905144e-07,OK
+L2.E8.UPAH_VARIABEL,,2027-02,75129600.000000,75129600,0.0,OK
+L2.E8.OVH_GERAK,p=implementasi dan kustomisasi,2027-02,17895650.532480,17895650.53248,0.0,OK
+L2.E8.OVH_GERAK,p=dukungan berbayar berbasis jam,2027-02,2467582.204800,2467582.2048,0.0,OK
+L2.E8.IDLE,,2027-02,86370283.112915,86370283.1129147734880340368,-2.2351741790771484e-07,OK
+L2.E8.UPAH_PRODUK,p=implementasi dan kustomisasi,2027-02,818288875.810454,818288875.8104536655163706758,-3.5762786865234375e-07,OK
+L2.E8.UPAH_PRODUK,p=dukungan berbayar berbasis jam,2027-02,129111143.088966,129111143.0889655752882753977,-4.172325134277344e-07,OK
+L2.E8.BENCH,,2027-02,470972141.100581,470972141.1005807591953539265,-2.384185791015625e-07,OK
+L2.E8.IF_DASAR_PPN,c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=implementasi dan kustomisasi,2027-02,1689259354.838710,1689259354.838709677419354838,-4.76837158203125e-07,OK
+L2.E8.IF_DASAR_PPN,c=dukungan berbayar berbasis jam,2027-02,413767741.935484,413767741.9354838709677419355,-1.1920928955078125e-07,OK
+L2.E8.HPP,p=implementasi dan kustomisasi,2027-02,1864569207.018908,1864569207.018907761375391151,-2.384185791015625e-07,OK
+L2.E8.HPP,p=dukungan berbayar berbasis jam,2027-02,236378784.085391,236378784.0853911159266335331,8.940696716308594e-08,OK
+L2.E8.IF_PDPT_INTERNAL,,2027-02,395010000.000000,395010000,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,429.210880,429.21088,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,6545.584000,6545.584,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,158.404000,158.404,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,202913104.000000,202913104,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,91638176.000000,91638176,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,30000000.000000,30000000,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,1200000000.000000,1200000000,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,32932330.827068,32932330.82706766917293233082,-3.3155083656311035e-07,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,101760000.000000,101760000,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,631974185.463659,631974185.4636591478696741854,1.1920928955078125e-07,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,241244000.000000,241244000,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,17750000.000000,17750000,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,6533333.333333,6533333.333333333333333333333,3.334134817123413e-07,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,6345433516.423058,6345433516.423057644110275689,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,3116777594.561720,3116777594.561720430107526881,4.76837158203125e-07,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,930000000.000000,930000000,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,1200000000.000000,1200000000,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,8093251524.337702,8093251524.337701396348012887,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,1548083481.257143,1548083481.257142857142857143,-2.384185791015625e-07,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,3758060665.425566,3758060665.425565757712252983,-4.76837158203125e-07,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,1626914073.135853,1626914073.135852534562211982,-4.76837158203125e-07,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,930000000.000000,930000000,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,1200000000.000000,1200000000,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,3589222222.222222,3589222222.222222222222222223,4.76837158203125e-07,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,632022222.222222,632022222.2222222222222222222,2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=langganan perusahaan,2027-02,34590282.054135,34590282.05413533834586466166,3.3527612686157227e-07,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-02,16877238.334409,16877238.3344086021505376344,-3.948807716369629e-07,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-02,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat gerbang pelanggan,2027-02,16329600.000000,16329600,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat akses pelanggan,2027-02,48000000.000000,48000000.00000000000000000002,0.0,OK
+L2.E10.ASET_PERANGKAT,v=perangkat gerbang pelanggan,2027-02,2486780902.777778,2486780902.777777777777777778,-4.76837158203125e-07,OK
+L2.E10.ASET_PERANGKAT,v=perangkat akses pelanggan,2027-02,595787407.407407,595787407.4074074074074074074,3.5762786865234375e-07,OK
+L2.E10.KAPITAL_TOTAL,,2027-02,596989606.710817,596989606.710816777041942605,-2.384185791015625e-07,OK
+L2.E10.RD_TOTAL,,2027-02,447742205.033113,447742205.0331125827814569538,-4.172325134277344e-07,OK
+L2.E10.ASET_PL_SIAP,,2027-02,6805555555.555555,6805555555.555555555555555556,0.0,OK
+L2.E10.OVH_PLAN,o=paket langganan perusahaan,2027-02,1202367986.840632,1202367986.840631773106902515,-2.384185791015625e-07,OK
+L2.E10.OVH_PLAN,o=paket langganan usaha kecil dan menengah,2027-02,930298117.765968,930298117.7659677874057823499,-1.1920928955078125e-07,OK
+L2.E10.OVH_PLAN,o=paket lisensi perpetual dengan pemeliharaan,2027-02,130648171.471721,130648171.4717214918683088116,4.917383193969727e-07,OK
+L2.E10.IDLE,,2027-02,0.000000,0,0.0,OK
+L2.E8.JAM_TERSEDIA,r=konsultan implementasi,2027-03,6624.800000,6624.8,0.0,OK
+L2.E8.JAM_TERSEDIA,r=analis bisnis,2027-03,2420.000000,2420,0.0,OK
+L2.E8.JAM_TERSEDIA,r=manajer proyek,2027-03,1320.000000,1320,0.0,OK
+L2.E8.VOL_KERJA_P,p=implementasi dan kustomisasi,2027-03,52.000000,52,0.0,OK
+L2.E8.VOL_KERJA_P,p=dukungan berbayar berbasis jam,2027-03,1250.000000,1250,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=implementasi dan kustomisasi,2027-03,2821500000.000000,2821500000,0.0,OK
+L2.E8.PDPT_NETO,p=implementasi dan kustomisasi|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=dukungan berbayar berbasis jam|c=dukungan berbayar berbasis jam,2027-03,551250000.000000,551250000,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=implementasi dan kustomisasi,2027-03,227710588.500000,227710588.5,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=implementasi dan kustomisasi,2027-03,1092193548.387097,1092193548.387096774193548387,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=dukungan berbayar berbasis jam,2027-03,355645161.290323,355645161.2903225806451612903,-4.172325134277344e-07,OK
+L2.E8.DIAKUI_DARI_MUKA,c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=implementasi dan kustomisasi,2027-03,450000000.000000,450000000,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=implementasi dan kustomisasi,2027-03,2125756451.612903,2125756451.612903225806451613,0.0,OK
+L2.E8.TAGIHAN,c=dukungan berbayar berbasis jam,2027-03,447604838.709677,447604838.7096774193548387097,4.172325134277344e-07,OK
+L2.E8.JAM_DIBUTUHKAN,r=konsultan implementasi,2027-03,6237.900000,6237.9,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=analis bisnis,2027-03,2103.920000,2103.92,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=manajer proyek,2027-03,930.695000,930.695,0.0,OK
+L2.E8.UTIL_PENENTU,,2027-03,0.941598,0.9415982369279072575775872479,2.3692790718232715e-07,OK
+L2.E8.TERSERAP_PCT,,2027-03,0.861374,0.8613736437277051129607609988,-3.562722948879937e-07,OK
+L2.E8.HARGA_RATA,m=lisensi alat bantu proyek,2027-03,2481756.987578,2481756.987577639751552795031,-3.604218363761902e-07,OK
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-03,35664241.440000,35664241.44,0.0,OK
+L2.E8.AMORT_PENGEMBANGAN,,2027-03,1981346.746667,1981346.746666666666666666667,-3.334134817123413e-07,OK
+L2.E8.UPAH_VARIABEL,,2027-03,85612800.000000,85612800,0.0,OK
+L2.E8.OVH_GERAK,p=implementasi dan kustomisasi,2027-03,26199550.434221,26199550.4342208,-2.0116567611694336e-07,OK
+L2.E8.OVH_GERAK,p=dukungan berbayar berbasis jam,2027-03,3900176.357475,3900176.357475,0.0,OK
+L2.E8.IDLE,,2027-03,0.000000,0,0.0,OK
+L2.E8.UPAH_PRODUK,p=implementasi dan kustomisasi,2027-03,1047096128.989298,1047096128.989298454221165279,4.76837158203125e-07,OK
+L2.E8.UPAH_PRODUK,p=dukungan berbayar berbasis jam,2027-03,178715745.113704,178715745.113703923900118906,-5.960464477539063e-08,OK
+L2.E8.BENCH,,2027-03,197277725.896998,197277725.8969976218787158145,-3.5762786865234375e-07,OK
+L2.E8.IF_DASAR_PPN,c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E8.IF_DASAR_PPN,c=implementasi dan kustomisasi,2027-03,2060605161.290323,2060605161.29032258064516129,-4.76837158203125e-07,OK
+L2.E8.IF_DASAR_PPN,c=dukungan berbayar berbasis jam,2027-03,447604838.709677,447604838.7096774193548387097,4.172325134277344e-07,OK
+L2.E8.HPP,p=implementasi dan kustomisasi,2027-03,2382193243.843009,2382193243.843008612311100694,-4.76837158203125e-07,OK
+L2.E8.HPP,p=dukungan berbayar berbasis jam,2027-03,311688338.684378,311688338.6843778888390743993,-1.1920928955078125e-07,OK
+L2.E8.IF_PDPT_INTERNAL,,2027-03,564300000.000000,564300000,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,437.245193,437.24519296,-3.999997488790541e-08,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,6682.278816,6682.278816,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,157.611980,157.61198,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,207150643.296000,207150643.296,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,93551903.424000,93551903.424,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,45000000.000000,45000000,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,1200000000.000000,1200000000,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PEMELIHARAAN,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,61748120.300752,61748120.3007518796992481203,-1.1920928955078125e-07,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,161120000.000000,161120000,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,660689402.673350,660689402.6733500417710944026,1.1920928955078125e-07,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,303122533.333333,303122533.3333333333333333333,2.980232238769531e-07,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,19454166.666667,19454166.66666666666666666667,-3.3155083656311035e-07,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,8315555.555556,8315555.555555555555555555557,-4.4424086809158325e-07,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,6924487783.524358,6924487783.524357560568086884,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,3114382639.174512,3114382639.174511746031746032,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,2295000000.000000,2295000000,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,1200000000.000000,1200000000,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,7947041221.808058,7947041221.808058210041232111,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,1364725892.211200,1364725892.211199999999999999,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,4400556776.657635,4400556776.657635190895826355,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,1729844666.868607,1729844666.868606820276497697,-2.384185791015625e-07,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,2295000000.000000,2295000000,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,1200000000.000000,1200000000,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,3904401851.851852,3904401851.851851851851851853,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,724954814.814815,724954814.8148148148148148148,-2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=langganan perusahaan,2027-03,36478739.854037,36478739.85403709273182957394,8.940696716308594e-08,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan perusahaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,2027-03,17540626.195503,17540626.1955034920634920635,4.917383193969727e-07,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket langganan usaha kecil dan menengah|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan perusahaan,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=langganan usaha kecil dan menengah,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=implementasi dan kustomisasi,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=paket lisensi perpetual dengan pemeliharaan|c=dukungan berbayar berbasis jam,2027-03,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat gerbang pelanggan,2027-03,30618000.000000,30618000,0.0,OK
+L2.E10.HPP_PERANGKAT,v=perangkat akses pelanggan,2027-03,76000000.000000,76000000,0.0,OK
+L2.E10.ASET_PERANGKAT,v=perangkat gerbang pelanggan,2027-03,2503222967.303241,2503222967.303240740740740741,0.0,OK
+L2.E10.ASET_PERANGKAT,v=perangkat akses pelanggan,2027-03,598997757.201646,598997757.2016460905349794239,1.1920928955078125e-07,OK
+L2.E10.KAPITAL_TOTAL,,2027-03,496951923.809524,496951923.809523809523809524,-1.7881393432617188e-07,OK
+L2.E10.RD_TOTAL,,2027-03,496951923.809524,496951923.809523809523809524,-1.7881393432617188e-07,OK
+L2.E10.ASET_PL_SIAP,,2027-03,9085594521.134073,9085594521.13407384047560648,0.0,OK
+L2.E10.OVH_PLAN,o=paket langganan perusahaan,2027-03,1162053771.059558,1162053771.059557762100319894,-2.384185791015625e-07,OK
+L2.E10.OVH_PLAN,o=paket langganan usaha kecil dan menengah,2027-03,897023376.834060,897023376.8340602322440086449,2.384185791015625e-07,OK
+L2.E10.OVH_PLAN,o=paket lisensi perpetual dengan pemeliharaan,2027-03,125943974.124935,125943974.124934622454379372,-3.725290298461914e-07,OK
+L2.E10.IDLE,,2027-03,197278550.191153,197278550.191153178646066277,1.7881393432617188e-07,OK

@@ -1,0 +1,402 @@
+[
+ {
+  "file": "OPS-27-distribution",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-28-consumer-goods-distribution",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-29-pharma-distribution",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-30-minimarkets-and-supermarkets",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-31-fashion-retail",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-32-electronics-retail",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-33-restaurants-and-cafes",
+  "engine": "E1, E2, E5",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-34-vehicle-and-equipment-dealers",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-35-industrial-trading",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-36-it-hardware-distribution",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-37-trucking",
+  "engine": "E6",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-38-shipping-and-barging",
+  "engine": "E6",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-39-freight-and-forwarding",
+  "engine": "E1, E6",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-40-warehousing-and-cold-storage",
+  "engine": "E5",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-41-bus-and-car-rental",
+  "engine": "E6",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-42-fuel-and-gas-distribution",
+  "engine": "E1, E6",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-43-port-services",
+  "engine": "E5",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-44-mining-services",
+  "engine": "E6, E7",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-46-contractors",
+  "engine": "E7",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-48-hotels-and-resorts",
+  "engine": "E5",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-49-hospitals-and-clinics",
+  "engine": "E5, E8",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-50-laboratories",
+  "engine": "E8",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-51-schools",
+  "engine": "E5",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-52-manpower-outsourcing",
+  "engine": "E8",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-53-facility-management",
+  "engine": "E8",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-54-inspection-and-testing",
+  "engine": "E8",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-55-leisure-and-venues",
+  "engine": "E5",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-56-malls-and-offices",
+  "engine": "E5",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-01-processing-plants",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-02-processed-foods",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-03-snacks-and-bakery",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-04-dairy-and-beverages",
+  "engine": "E2, E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-05-animal-feed",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-06-poultry-and-eggs",
+  "engine": "E4",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-07-livestock",
+  "engine": "E4",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-08-fisheries-and-seafood",
+  "engine": "E3, E4",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-09-palm-oil-plantations",
+  "engine": "E3, E4",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-10-rubber-sugarcane-and-cocoa",
+  "engine": "E3, E4",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-11-rice-and-flour-milling",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-12-agri-processing",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-13-seeds-and-agri-trading",
+  "engine": "E1",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-14-cement-and-building-materials",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-15-ceramics-and-sanitaryware",
+  "engine": "E2, E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-16-steel-and-metal",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-17-plastics-and-packaging",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-18-chemicals-and-paints",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-19-paper-and-pulp",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-20-wood-and-furniture",
+  "engine": "E2, E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-21-textiles-and-garments",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-22-auto-parts-and-tyres",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-23-electrical-equipment",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-24-medical-supplies",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-25-personal-and-home-care",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-26-printing",
+  "engine": "E2",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-45-mining",
+  "engine": "E3",
+  "status": "ada"
+ },
+ {
+  "file": "PRD-47-precast-and-ready-mix",
+  "engine": "E2, E7",
+  "status": "ada"
+ },
+ {
+  "file": "OPS-58-drilling-services",
+  "engine": "E5",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-62-waste-and-environmental-services",
+  "engine": "E6, E5",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-63-consulting-and-it-services",
+  "engine": "E8, E7",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-64-holding-and-investment-companies",
+  "engine": "E9",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-67-travel-agencies",
+  "engine": "E12",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-68-advertising-agencies",
+  "engine": "E12, E8",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-69-broadcasting-and-film",
+  "engine": "E5, E10",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-70-online-retail-and-marketplaces",
+  "engine": "E1, E12",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-73-internet-applications-and-platforms",
+  "engine": "E12, E10",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-74-software",
+  "engine": "E10, E8",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-75-toll-rail-and-airport-concessions",
+  "engine": "E5",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-76-telecommunications",
+  "engine": "E10, E5",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-78-gas-and-water-utilities",
+  "engine": "E3, E10",
+  "status": "baru"
+ },
+ {
+  "file": "OPS-79-scheduled-passenger-transport",
+  "engine": "E6, E5",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-57-oil-and-gas-upstream",
+  "engine": "E3",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-59-industrial-forest-plantations",
+  "engine": "E4, E3",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-60-aerospace-and-defense",
+  "engine": "E7",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-61-vehicle-and-machinery-assembly",
+  "engine": "E2",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-65-alcoholic-beverages",
+  "engine": "E3",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-66-tobacco-products",
+  "engine": "E2",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-71-pharmaceuticals",
+  "engine": "E2",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-72-real-estate-developers",
+  "engine": "E11, E5",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-77-electric-utilities",
+  "engine": "E3, E5",
+  "status": "baru"
+ },
+ {
+  "file": "PRD-80-refining-petrochemicals-and-fertilisers",
+  "engine": "E3",
+  "status": "baru"
+ }
+]

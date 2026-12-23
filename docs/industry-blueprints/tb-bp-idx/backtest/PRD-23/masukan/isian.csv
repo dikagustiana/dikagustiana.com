@@ -1,0 +1,404 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,8
+L1.1.INFLASI,,2027-01,0.003
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.003
+L1.1.NAIK_UPAH,,2027-01,0.065
+L2.E2.VOL_JUAL,p=kabel instalasi|c=distributor listrik,2027-01,532000
+L2.E2.VOL_JUAL,p=kabel instalasi|c=distributor listrik,2027-02,315000
+L2.E2.VOL_JUAL,p=kabel instalasi|c=distributor listrik,2027-03,574000
+L2.E2.VOL_JUAL,p=kabel instalasi|c=kontraktor dan proyek,2027-01,152000
+L2.E2.VOL_JUAL,p=kabel instalasi|c=kontraktor dan proyek,2027-02,90000
+L2.E2.VOL_JUAL,p=kabel instalasi|c=kontraktor dan proyek,2027-03,164000
+L2.E2.VOL_JUAL,p=kabel instalasi|c=daring,2027-01,76000
+L2.E2.VOL_JUAL,p=kabel instalasi|c=daring,2027-02,45000
+L2.E2.VOL_JUAL,p=kabel instalasi|c=daring,2027-03,82000
+L2.E2.VOL_JUAL,p=kabel daya|c=distributor listrik,2027-01,9300
+L2.E2.VOL_JUAL,p=kabel daya|c=distributor listrik,2027-02,4800
+L2.E2.VOL_JUAL,p=kabel daya|c=distributor listrik,2027-03,9900
+L2.E2.VOL_JUAL,p=kabel daya|c=kontraktor dan proyek,2027-01,15500
+L2.E2.VOL_JUAL,p=kabel daya|c=kontraktor dan proyek,2027-02,8000
+L2.E2.VOL_JUAL,p=kabel daya|c=kontraktor dan proyek,2027-03,16500
+L2.E2.VOL_JUAL,p=kabel daya|c=pabrik pengguna,2027-01,6200
+L2.E2.VOL_JUAL,p=kabel daya|c=pabrik pengguna,2027-02,3200
+L2.E2.VOL_JUAL,p=kabel daya|c=pabrik pengguna,2027-03,6600
+L2.E2.VOL_JUAL,p=panel listrik|c=kontraktor dan proyek,2027-01,14
+L2.E2.VOL_JUAL,p=panel listrik|c=kontraktor dan proyek,2027-02,11
+L2.E2.VOL_JUAL,p=panel listrik|c=kontraktor dan proyek,2027-03,18
+L2.E2.VOL_JUAL,p=panel listrik|c=pabrik pengguna,2027-01,10
+L2.E2.VOL_JUAL,p=panel listrik|c=pabrik pengguna,2027-02,7
+L2.E2.VOL_JUAL,p=panel listrik|c=pabrik pengguna,2027-03,12
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=distributor listrik,2027-01,6000
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=distributor listrik,2027-02,4800
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=distributor listrik,2027-03,7200
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-01,2000
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-02,1600
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=kontraktor dan proyek,2027-03,2400
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=daring,2027-01,2000
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=daring,2027-02,1600
+L2.E2.VOL_JUAL,p=lampu dan perlengkapan|c=daring,2027-03,2400
+L3.PRD23.HARGA_ACUAN_TEMBAGA,,2027-01,150000
+L3.PRD23.HARGA_ACUAN_TEMBAGA,,2027-02,152000
+L3.PRD23.HARGA_ACUAN_TEMBAGA,,2027-03,156000
+L3.PRD23.HARGA_KONVERSI,p=kabel instalasi,*,1600
+L3.PRD23.HARGA_KONVERSI,p=kabel daya,*,32000
+L3.PRD23.HARGA_KONVERSI,p=panel listrik,*,52000000
+L3.PRD23.HARGA_KONVERSI,p=lampu dan perlengkapan,*,105000
+L3.PRD23.DISKON_KANAL,c=distributor listrik,*,0.04
+L3.PRD23.DISKON_KANAL,c=kontraktor dan proyek,*,0.03
+L3.PRD23.DISKON_KANAL,c=pabrik pengguna,*,0.02
+L3.PRD23.DISKON_KANAL,c=daring,*,0.08
+L3.PRD23.RETUR_KANAL,p=kabel instalasi|c=distributor listrik,*,0.005
+L3.PRD23.RETUR_KANAL,p=kabel instalasi|c=daring,*,0.02
+L3.PRD23.RETUR_KANAL,p=kabel daya|c=distributor listrik,*,0.003
+L3.PRD23.RETUR_KANAL,p=kabel daya|c=kontraktor dan proyek,*,0.002
+L3.PRD23.RETUR_KANAL,p=lampu dan perlengkapan|c=distributor listrik,*,0.02
+L3.PRD23.RETUR_KANAL,p=lampu dan perlengkapan|c=kontraktor dan proyek,*,0.01
+L3.PRD23.RETUR_KANAL,p=lampu dan perlengkapan|c=daring,*,0.04
+L3.PRD23.AFAL_JUAL_PCT,p=kabel instalasi,*,0.9
+L3.PRD23.AFAL_JUAL_PCT,p=kabel daya,*,0.9
+L3.PRD23.AFAL_JUAL_PCT,p=lampu dan perlengkapan,*,0.3
+L3.PRD23.NRV_AFAL,p=kabel instalasi,*,2600
+L3.PRD23.NRV_AFAL,p=kabel daya,*,66000
+L3.PRD23.NRV_AFAL,p=lampu dan perlengkapan,*,6000
+L3.PRD23.GRUP_STASIUN,s=drawing dan annealing,*,LAIN
+L3.PRD23.BASIS_UPAH_L3,s=drawing dan annealing,*,BULANAN
+L3.PRD23.LINI_L3,s=drawing dan annealing,*,2
+L3.PRD23.SHIFT_L3,s=drawing dan annealing,*,3
+L3.PRD23.JAM_SHIFT_L3,s=drawing dan annealing,*,7
+L3.PRD23.KAP_JAM_L3,s=drawing dan annealing,*,6000
+L3.PRD23.HENTI_LAIN_PCT,s=drawing dan annealing,*,0.05
+L3.PRD23.ORANG_LINI,s=drawing dan annealing,*,2
+L3.PRD23.SETUP_JAM,s=drawing dan annealing,*,0.5
+L3.PRD23.SETUP_KALI,s=drawing dan annealing,*,30
+L3.PRD23.GRUP_STASIUN,s=stranding dan ekstrusi,*,LAIN
+L3.PRD23.BASIS_UPAH_L3,s=stranding dan ekstrusi,*,BULANAN
+L3.PRD23.LINI_L3,s=stranding dan ekstrusi,*,3
+L3.PRD23.SHIFT_L3,s=stranding dan ekstrusi,*,3
+L3.PRD23.JAM_SHIFT_L3,s=stranding dan ekstrusi,*,7
+L3.PRD23.KAP_JAM_L3,s=stranding dan ekstrusi,*,1200
+L3.PRD23.HENTI_LAIN_PCT,s=stranding dan ekstrusi,*,0.08
+L3.PRD23.ORANG_LINI,s=stranding dan ekstrusi,*,3
+L3.PRD23.SETUP_JAM,s=stranding dan ekstrusi,*,1.5
+L3.PRD23.SETUP_KALI,s=stranding dan ekstrusi,*,40
+L3.PRD23.GRUP_STASIUN,s=uji dan rilis kabel,*,LAIN
+L3.PRD23.BASIS_UPAH_L3,s=uji dan rilis kabel,*,BULANAN
+L3.PRD23.LINI_L3,s=uji dan rilis kabel,*,2
+L3.PRD23.SHIFT_L3,s=uji dan rilis kabel,*,2
+L3.PRD23.JAM_SHIFT_L3,s=uji dan rilis kabel,*,7
+L3.PRD23.KAP_JAM_L3,s=uji dan rilis kabel,*,8000
+L3.PRD23.HENTI_LAIN_PCT,s=uji dan rilis kabel,*,0.05
+L3.PRD23.ORANG_LINI,s=uji dan rilis kabel,*,2
+L3.PRD23.GRUP_STASIUN,s=fabrikasi box panel,*,LAIN
+L3.PRD23.BASIS_UPAH_L3,s=fabrikasi box panel,*,JAM
+L3.PRD23.LINI_L3,s=fabrikasi box panel,*,1
+L3.PRD23.SHIFT_L3,s=fabrikasi box panel,*,1
+L3.PRD23.JAM_SHIFT_L3,s=fabrikasi box panel,*,8
+L3.PRD23.KAP_JAM_L3,s=fabrikasi box panel,*,0.2
+L3.PRD23.HENTI_LAIN_PCT,s=fabrikasi box panel,*,0.06
+L3.PRD23.ORANG_LINI,s=fabrikasi box panel,*,6
+L3.PRD23.SETUP_JAM,s=fabrikasi box panel,*,0.5
+L3.PRD23.SETUP_KALI,s=fabrikasi box panel,*,20
+L3.PRD23.GRUP_STASIUN,s=perakitan dan FAT panel,*,PANEL
+L3.PRD23.BASIS_UPAH_L3,s=perakitan dan FAT panel,*,BULANAN
+L3.PRD23.LINI_L3,s=perakitan dan FAT panel,*,1
+L3.PRD23.SHIFT_L3,s=perakitan dan FAT panel,*,1
+L3.PRD23.JAM_SHIFT_L3,s=perakitan dan FAT panel,*,8
+L3.PRD23.KAP_JAM_L3,s=perakitan dan FAT panel,*,0.5
+L3.PRD23.HENTI_LAIN_PCT,s=perakitan dan FAT panel,*,0.05
+L3.PRD23.ORANG_LINI,s=perakitan dan FAT panel,*,14
+L3.PRD23.GRUP_STASIUN,s=perakitan lampu,*,LAIN
+L3.PRD23.BASIS_UPAH_L3,s=perakitan lampu,*,BORONG
+L3.PRD23.LINI_L3,s=perakitan lampu,*,2
+L3.PRD23.SHIFT_L3,s=perakitan lampu,*,1
+L3.PRD23.JAM_SHIFT_L3,s=perakitan lampu,*,8
+L3.PRD23.KAP_JAM_L3,s=perakitan lampu,*,80
+L3.PRD23.HENTI_LAIN_PCT,s=perakitan lampu,*,0.04
+L3.PRD23.ORANG_LINI,s=perakitan lampu,*,6
+L3.PRD23.SETUP_JAM,s=perakitan lampu,*,1
+L3.PRD23.SETUP_KALI,s=perakitan lampu,*,10
+L2.E2.SHIFT_CADANGAN,s=stranding dan ekstrusi,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=stranding dan ekstrusi,*,95000000
+L2.E2.HC_HARIAN,,*,10
+L3.PRD23.UTIL_NORMAL,,*,0.85
+L3.PRD23.JAM_TEKNISI,p=panel listrik,*,60
+L3.PRD23.JAM_PERBAIKAN,p=panel listrik,*,4
+L3.PRD23.JAM_ESTIMASI,p=panel listrik,*,60
+L3.PRD23.JAM_ORANG_LAIN,p=kabel instalasi|s=drawing dan annealing,*,0.0012
+L3.PRD23.JAM_ORANG_LAIN,p=kabel daya|s=drawing dan annealing,*,0.015
+L3.PRD23.JAM_ORANG_LAIN,p=kabel instalasi|s=stranding dan ekstrusi,*,0.0025
+L3.PRD23.JAM_ORANG_LAIN,p=kabel daya|s=stranding dan ekstrusi,*,0.071428571429
+L3.PRD23.JAM_ORANG_LAIN,p=kabel instalasi|s=uji dan rilis kabel,*,0.0008
+L3.PRD23.JAM_ORANG_LAIN,p=kabel daya|s=uji dan rilis kabel,*,0.01
+L3.PRD23.JAM_ORANG_LAIN,p=panel listrik|s=fabrikasi box panel,*,20
+L3.PRD23.JAM_ORANG_LAIN,p=lampu dan perlengkapan|s=perakitan lampu,*,0.15
+L3.PRD23.JAM_MESIN_STD,p=kabel instalasi|s=drawing dan annealing,*,0.000166666667
+L3.PRD23.JAM_MESIN_STD,p=kabel daya|s=drawing dan annealing,*,0.006666666667
+L3.PRD23.JAM_MESIN_STD,p=kabel instalasi|s=stranding dan ekstrusi,*,0.000833333333
+L3.PRD23.JAM_MESIN_STD,p=kabel daya|s=stranding dan ekstrusi,*,0.02380952381
+L3.PRD23.JAM_MESIN_STD,p=kabel instalasi|s=uji dan rilis kabel,*,0.000125
+L3.PRD23.JAM_MESIN_STD,p=kabel daya|s=uji dan rilis kabel,*,0.0025
+L3.PRD23.JAM_MESIN_STD,p=panel listrik|s=fabrikasi box panel,*,5
+L3.PRD23.JAM_MESIN_STD,p=panel listrik|s=perakitan dan FAT panel,*,2
+L3.PRD23.JAM_MESIN_STD,p=lampu dan perlengkapan|s=perakitan lampu,*,0.0125
+L3.PRD23.REJECT_STASIUN,p=kabel instalasi|s=drawing dan annealing,*,0.01
+L3.PRD23.REJECT_STASIUN,p=kabel instalasi|s=stranding dan ekstrusi,*,0.015
+L3.PRD23.REJECT_STASIUN,p=kabel instalasi|s=uji dan rilis kabel,*,0.005
+L3.PRD23.REJECT_STASIUN,p=kabel daya|s=drawing dan annealing,*,0.008
+L3.PRD23.REJECT_STASIUN,p=kabel daya|s=stranding dan ekstrusi,*,0.012
+L3.PRD23.REJECT_STASIUN,p=kabel daya|s=uji dan rilis kabel,*,0.006
+L3.PRD23.REJECT_STASIUN,p=panel listrik|s=fabrikasi box panel,*,0.01
+L3.PRD23.REJECT_STASIUN,p=panel listrik|s=perakitan dan FAT panel,*,0.02
+L3.PRD23.REJECT_STASIUN,p=lampu dan perlengkapan|s=perakitan lampu,*,0.015
+L3.PRD23.REWORK_L3,p=kabel instalasi,*,0.1
+L3.PRD23.REWORK_L3,p=kabel daya,*,0.1
+L3.PRD23.REWORK_L3,p=panel listrik,*,0.8
+L3.PRD23.REWORK_L3,p=lampu dan perlengkapan,*,0.2
+L3.PRD23.TARIF_BORONG_L3,s=perakitan lampu,*,950
+L2.E2.TIDAK_LEWAT,p=kabel instalasi|s=fabrikasi box panel,*,YA
+L2.E2.TIDAK_LEWAT,p=kabel instalasi|s=perakitan dan FAT panel,*,YA
+L2.E2.TIDAK_LEWAT,p=kabel instalasi|s=perakitan lampu,*,YA
+L2.E2.TIDAK_LEWAT,p=kabel daya|s=fabrikasi box panel,*,YA
+L2.E2.TIDAK_LEWAT,p=kabel daya|s=perakitan dan FAT panel,*,YA
+L2.E2.TIDAK_LEWAT,p=kabel daya|s=perakitan lampu,*,YA
+L2.E2.TIDAK_LEWAT,p=panel listrik|s=drawing dan annealing,*,YA
+L2.E2.TIDAK_LEWAT,p=panel listrik|s=stranding dan ekstrusi,*,YA
+L2.E2.TIDAK_LEWAT,p=panel listrik|s=uji dan rilis kabel,*,YA
+L2.E2.TIDAK_LEWAT,p=panel listrik|s=perakitan lampu,*,YA
+L2.E2.TIDAK_LEWAT,p=lampu dan perlengkapan|s=drawing dan annealing,*,YA
+L2.E2.TIDAK_LEWAT,p=lampu dan perlengkapan|s=stranding dan ekstrusi,*,YA
+L2.E2.TIDAK_LEWAT,p=lampu dan perlengkapan|s=uji dan rilis kabel,*,YA
+L2.E2.TIDAK_LEWAT,p=lampu dan perlengkapan|s=fabrikasi box panel,*,YA
+L2.E2.TIDAK_LEWAT,p=lampu dan perlengkapan|s=perakitan dan FAT panel,*,YA
+L1.9.TARIF_JAM_HARIAN,,*,26000
+L3.PRD23.KG_TEMBAGA_M,p=kabel instalasi,*,0.0225
+L3.PRD23.KG_TEMBAGA_M,p=kabel daya,*,0.573
+L3.PRD23.KG_COMPOUND_M,p=kabel instalasi,*,0.018
+L3.PRD23.KG_COMPOUND_M,p=kabel daya,*,0.45
+L3.PRD23.QTY_KOMPONEN,p=panel listrik,*,120
+L3.PRD23.KOMPONEN_TAMBAHAN,p=panel listrik,*,6
+L3.PRD23.PELAT_UNIT,p=panel listrik,*,180
+L3.PRD23.CAT_UNIT,p=panel listrik,*,6
+L3.PRD23.CAT_UNIT,p=lampu dan perlengkapan,*,0.02
+L3.PRD23.KOMPONEN_LAMPU,p=lampu dan perlengkapan,*,4
+L3.PRD23.PANJANG_DRUM,p=kabel instalasi,*,2000
+L3.PRD23.PANJANG_DRUM,p=kabel daya,*,500
+L3.PRD23.PANJANG_DRUM,p=panel listrik,*,1
+L3.PRD23.PANJANG_DRUM,p=lampu dan perlengkapan,*,50
+L3.PRD23.SELISIH_PAKAI_STD,m=rod tembaga,*,0.005
+L3.PRD23.SELISIH_PAKAI_STD,m=compound insulasi dan selubung,*,0.02
+L3.PRD23.SELISIH_PAKAI_STD,m=komponen panel,*,0.01
+L3.PRD23.SELISIH_PAKAI_STD,m=pelat baja,*,0.03
+L3.PRD23.SELISIH_PAKAI_STD,m=cat,*,0.05
+L3.PRD23.SELISIH_PAKAI_STD,m=komponen lampu,*,0.01
+L2.E2.BASIS_PAKAI,m=rod tembaga,*,MASUK
+L2.E2.BASIS_PAKAI,m=compound insulasi dan selubung,*,MASUK
+L2.E2.BASIS_PAKAI,m=komponen panel,*,BAGUS
+L2.E2.BASIS_PAKAI,m=pelat baja,*,MASUK
+L2.E2.BASIS_PAKAI,m=cat,*,PROSES
+L2.E2.BASIS_PAKAI,m=komponen lampu,*,MASUK
+L2.E2.BASIS_PAKAI,m=kemasan dan drum,*,BAGUS
+L2.E2.STASIUN_PROSES,s=fabrikasi box panel,*,YA
+L2.E2.STASIUN_PROSES,s=perakitan lampu,*,YA
+L3.PRD23.HARGA_PO,m=rod tembaga,2027-01,146000
+L3.PRD23.HARGA_PO,m=rod tembaga,2027-02,148500
+L3.PRD23.HARGA_PO,m=rod tembaga,2027-03,152500
+L3.PRD23.ONGKOS_ANGKUT,m=rod tembaga,*,600
+L3.PRD23.SUSUT_TERIMA,m=rod tembaga,*,0.002
+L3.PRD23.HARI_STOK,m=rod tembaga,*,10
+L3.PRD23.HARGA_PO,m=compound insulasi dan selubung,*,22000
+L3.PRD23.ONGKOS_ANGKUT,m=compound insulasi dan selubung,*,400
+L3.PRD23.POTONGAN_LOT,m=compound insulasi dan selubung,*,0.005
+L3.PRD23.SUSUT_TERIMA,m=compound insulasi dan selubung,*,0.003
+L3.PRD23.HARI_STOK,m=compound insulasi dan selubung,*,20
+L3.PRD23.HARGA_PO,m=komponen panel,2027-01,215000
+L3.PRD23.HARGA_PO,m=komponen panel,2027-02,215000
+L3.PRD23.HARGA_PO,m=komponen panel,2027-03,220000
+L3.PRD23.ONGKOS_ANGKUT,m=komponen panel,*,1500
+L3.PRD23.POTONGAN_LOT,m=komponen panel,*,0.01
+L3.PRD23.HARI_STOK,m=komponen panel,*,30
+L3.PRD23.HARGA_PO,m=pelat baja,*,14000
+L3.PRD23.ONGKOS_ANGKUT,m=pelat baja,*,300
+L3.PRD23.SUSUT_TERIMA,m=pelat baja,*,0.005
+L3.PRD23.HARI_STOK,m=pelat baja,*,20
+L3.PRD23.HARGA_PO,m=cat,*,65000
+L3.PRD23.ONGKOS_ANGKUT,m=cat,*,1000
+L3.PRD23.SUSUT_TERIMA,m=cat,*,0.01
+L3.PRD23.HARI_STOK,m=cat,*,30
+L3.PRD23.HARGA_PO,m=komponen lampu,*,12000
+L3.PRD23.ONGKOS_ANGKUT,m=komponen lampu,*,150
+L3.PRD23.POTONGAN_LOT,m=komponen lampu,*,0.02
+L3.PRD23.SUSUT_TERIMA,m=komponen lampu,*,0.005
+L3.PRD23.HARI_STOK,m=komponen lampu,*,30
+L3.PRD23.HARGA_PO,m=kemasan dan drum,*,350000
+L3.PRD23.ONGKOS_ANGKUT,m=kemasan dan drum,*,5000
+L3.PRD23.HARI_STOK,m=kemasan dan drum,*,20
+L3.PRD23.ENERGI_STD,p=kabel instalasi|s=drawing dan annealing|j=listrik,*,0.02
+L3.PRD23.ENERGI_STD,p=kabel daya|s=drawing dan annealing|j=listrik,*,0.5
+L3.PRD23.ENERGI_STD,p=kabel instalasi|s=drawing dan annealing|j=gas,*,0.0008
+L3.PRD23.ENERGI_STD,p=kabel daya|s=drawing dan annealing|j=gas,*,0.02
+L3.PRD23.ENERGI_STD,p=kabel instalasi|s=stranding dan ekstrusi|j=listrik,*,0.03
+L3.PRD23.ENERGI_STD,p=kabel daya|s=stranding dan ekstrusi|j=listrik,*,0.8
+L3.PRD23.ENERGI_STD,p=kabel instalasi|s=uji dan rilis kabel|j=listrik,*,0.002
+L3.PRD23.ENERGI_STD,p=kabel daya|s=uji dan rilis kabel|j=listrik,*,0.05
+L3.PRD23.ENERGI_STD,p=panel listrik|s=fabrikasi box panel|j=listrik,*,120
+L3.PRD23.ENERGI_STD,p=panel listrik|s=fabrikasi box panel|j=gas,*,5
+L3.PRD23.ENERGI_STD,p=panel listrik|s=perakitan dan FAT panel|j=listrik,*,30
+L3.PRD23.ENERGI_STD,p=lampu dan perlengkapan|s=perakitan lampu|j=listrik,*,0.5
+L3.PRD23.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD23.HARGA_ENERGI_L3,j=gas,*,7000
+L3.PRD23.HARI_FG,p=kabel instalasi,*,7
+L3.PRD23.HARI_FG,p=kabel daya,*,10
+L3.PRD23.HARI_FG,p=panel listrik,*,5
+L3.PRD23.HARI_FG,p=lampu dan perlengkapan,*,20
+L3.PRD23.HARI_BDP,p=kabel instalasi,*,3
+L3.PRD23.HARI_BDP,p=kabel daya,*,5
+L3.PRD23.HARI_BDP,p=panel listrik,*,15
+L3.PRD23.HARI_BDP,p=lampu dan perlengkapan,*,2
+L2.E2.LUAS_PRODUK,p=kabel instalasi,*,900
+L2.E2.LUAS_PRODUK,p=kabel daya,*,1200
+L2.E2.LUAS_PRODUK,p=panel listrik,*,600
+L2.E2.LUAS_PRODUK,p=lampu dan perlengkapan,*,500
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,70000000
+L2.E2.POOL_AIR_DASAR,,*,12000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,45000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,12000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,15000000
+L2.E2.POOL_MUTU_DASAR,,*,25000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,14000000
+L2.E2.POOL_LISTRIK_TARIF,,*,9000
+L2.E2.POOL_AIR_TARIF,,*,1200
+L2.E2.POOL_PEML_MESIN_TARIF,,*,4000
+L3.PRD23.POOL_VAR_L3,g=listrik pabrik,*,0.5
+L3.PRD23.POOL_VAR_L3,g=air dan utilitas,*,0.3
+L3.PRD23.POOL_VAR_L3,g=pemeliharaan mesin,*,0.4
+L1.9.HC_DASAR,k=LANGSUNG,*,80
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4800000
+L1.9.TUNJANGAN,k=LANGSUNG,*,450000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.08
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,22
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,15
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1200000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,14
+L1.9.GAJI_POKOK,k=JUAL,*,6500000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,9500000
+L1.9.TUNJANGAN,k=UMUM,*,2200000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,12000000
+L1.9.BAYAR_PESANGON,,2027-02,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,15000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,25000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,4000000
+L1.8.KIRIM_UNIT,c=distributor listrik,*,60
+L1.8.KIRIM_UNIT,c=kontraktor dan proyek,*,120
+L1.8.KIRIM_UNIT,c=pabrik pengguna,*,150
+L1.8.KIRIM_UNIT,c=daring,*,80
+L1.8.KOMISI_PCT,c=kontraktor dan proyek,*,0.01
+L1.8.PROMOSI_DASAR,,*,35000000
+L1.8.LISTING,c=daring,*,8000000
+L1.14.DSO,c=distributor listrik,*,45
+L1.14.CKPN_PCT,c=distributor listrik,*,0.01
+L1.13.PORSI_KENA_PPN,c=distributor listrik,*,1
+L1.14.DSO,c=kontraktor dan proyek,*,60
+L1.14.CKPN_PCT,c=kontraktor dan proyek,*,0.02
+L1.13.PORSI_KENA_PPN,c=kontraktor dan proyek,*,1
+L1.14.DSO,c=pabrik pengguna,*,45
+L1.14.CKPN_PCT,c=pabrik pengguna,*,0.01
+L1.13.PORSI_KENA_PPN,c=pabrik pengguna,*,1
+L1.14.DSO,c=daring,*,7
+L1.14.CKPN_PCT,c=daring,*,0.005
+L1.13.PORSI_KENA_PPN,c=daring,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,60000000
+L1.15.PDPT_BUNGA,,2027-01,800000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,60000000
+L1.15.PDPT_BUNGA,,2027-02,800000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,60000000
+L1.15.PDPT_BUNGA,,2027-03,800000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,600000000
+L1.11.TUJUAN,a=mesin drawing dan ekstrusi,*,PABRIK
+L1.11.UMUR,a=mesin drawing dan ekstrusi,*,120
+L1.11.TGL,a=mesin drawing dan ekstrusi,*,2020-01
+L1.11.HARGA_AWAL,a=mesin drawing dan ekstrusi,*,16000000000
+L1.11.AKUM_AWAL,a=mesin drawing dan ekstrusi,*,9600000000
+L1.11.TUJUAN,a=peralatan uji dan panel,*,PABRIK
+L1.11.UMUR,a=peralatan uji dan panel,*,96
+L1.11.TGL,a=peralatan uji dan panel,*,2023-01
+L1.11.HARGA_AWAL,a=peralatan uji dan panel,*,2400000000
+L1.11.AKUM_AWAL,a=peralatan uji dan panel,*,1200000000
+L1.11.TUJUAN,a=lini ekstrusi baru,*,PABRIK
+L1.11.UMUR,a=lini ekstrusi baru,*,120
+L1.11.NILAI_SISA,a=lini ekstrusi baru,*,100000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,120000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,720000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,288000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,60000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,30000000
+L1.11.CAPEX,a=lini ekstrusi baru,2027-01,900000000
+L1.11.CAPEX,a=lini ekstrusi baru,2027-02,600000000
+L1.11.BULAN_SIAP,a=lini ekstrusi baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,420000000
+L1.12.TUJUAN_SEWA,l=gudang drum dan barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang drum dan barang jadi,*,2027-02
+L1.12.MASA_SEWA,l=gudang drum dan barang jadi,*,36
+L1.12.DISKONTO,l=gudang drum dan barang jadi,*,0.11
+L1.12.BAYAR_SEWA,l=gudang drum dan barang jadi,2027-02,25000000
+L1.12.BAYAR_SEWA,l=gudang drum dan barang jadi,2027-03,25000000
+L1.12.PREPAID_BAYAR,,2027-01,48000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.105
+L1.12.BUNGA_PCT,f=rekening koran,*,0.13
+L1.12.CAIR,f=kredit investasi,2027-01,1000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,80000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,80000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,80000000
+L1.12.PLAFON,f=rekening koran,*,6000000000
+L1.12.KAS_MIN,,*,1000000000

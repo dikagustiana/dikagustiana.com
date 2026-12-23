@@ -1,0 +1,112 @@
+id,indeks,nilai
+L1.15.KAS,,7000000000
+L1.14.PIUTANG,c=jam orang (T&M),3600000000
+L1.14.CKPN_SALDO,c=jam orang (T&M),36000000
+L1.14.UM_PELANGGAN,c=jam orang (T&M),0
+L1.14.PIUTANG,c=perangkat dan lisensi pihak ketiga,1500000000
+L1.14.CKPN_SALDO,c=perangkat dan lisensi pihak ketiga,22500000
+L1.14.UM_PELANGGAN,c=perangkat dan lisensi pihak ketiga,0
+L1.14.PIUTANG,c=proyek harga tetap dan milestone,1400000000
+L1.14.CKPN_SALDO,c=proyek harga tetap dan milestone,7000000
+L1.14.UM_PELANGGAN,c=proyek harga tetap dan milestone,0
+L1.14.PIUTANG,c=layanan terkelola berlangganan,0
+L1.14.CKPN_SALDO,c=layanan terkelola berlangganan,0
+L1.14.UM_PELANGGAN,c=layanan terkelola berlangganan,0
+L2.E8.ASET_BELUM_TAGIH,c=jam orang (T&M),1300000000
+L2.E8.PDPT_MUKA,c=jam orang (T&M),300000000
+L2.E8.ASET_BELUM_TAGIH,c=perangkat dan lisensi pihak ketiga,50000000
+L2.E8.PDPT_MUKA,c=perangkat dan lisensi pihak ketiga,0
+L2.E8.ASET_BELUM_TAGIH,c=proyek harga tetap dan milestone,0
+L2.E8.PDPT_MUKA,c=proyek harga tetap dan milestone,0
+L2.E8.ASET_BELUM_TAGIH,c=layanan terkelola berlangganan,0
+L2.E8.PDPT_MUKA,c=layanan terkelola berlangganan,0
+L2.E8.STOK_UNIT,m=perangkat keras untuk dijual kembali,4
+L2.E8.SALDO_BAHAN,m=perangkat keras untuk dijual kembali,272000000
+L2.E8.STOK_UNIT,m=lisensi untuk dijual kembali,20
+L2.E8.SALDO_BAHAN,m=lisensi untuk dijual kembali,68000000
+L2.E8.UM_DINAS,,25000000
+L2.E8.SALDO_PENGEMBANGAN,,400000000
+L2.E7.VO_SAH_KUM,r=proyek harga tetap per milestone,0
+L2.E7.BUKU_PESANAN,r=proyek harga tetap per milestone,12630112707
+L2.E7.EV_KUM,r=proyek harga tetap per milestone,1137600000
+L2.E7.BIAYA_KUM,r=proyek harga tetap per milestone,1160352000
+L2.E7.PDPT_KUM,r=proyek harga tetap per milestone,1369887293
+L2.E7.TERMIN_KUM,r=proyek harga tetap per milestone,1400000000
+L2.E7.UM_SALDO,r=proyek harga tetap per milestone,1260000000
+L2.E7.RETENSI_SALDO,r=proyek harga tetap per milestone,70000000
+L2.E7.NETO_KONTRAK,r=proyek harga tetap per milestone,-30112707
+L2.E7.ASET_KONTRAK,r=proyek harga tetap per milestone,0
+L2.E7.LIAB_KONTRAK,r=proyek harga tetap per milestone,30112707
+L2.E7.PROVISI_PEML,r=proyek harga tetap per milestone,13698873
+L2.E7.RUGI_KONTRAK_SALDO,r=proyek harga tetap per milestone,0
+L2.E7.VO_SAH_KUM,r=layanan terkelola berlangganan,0
+L2.E7.BUKU_PESANAN,r=layanan terkelola berlangganan,0
+L2.E7.EV_KUM,r=layanan terkelola berlangganan,0
+L2.E7.BIAYA_KUM,r=layanan terkelola berlangganan,0
+L2.E7.PDPT_KUM,r=layanan terkelola berlangganan,0
+L2.E7.TERMIN_KUM,r=layanan terkelola berlangganan,0
+L2.E7.UM_SALDO,r=layanan terkelola berlangganan,0
+L2.E7.RETENSI_SALDO,r=layanan terkelola berlangganan,0
+L2.E7.NETO_KONTRAK,r=layanan terkelola berlangganan,0
+L2.E7.ASET_KONTRAK,r=layanan terkelola berlangganan,0
+L2.E7.LIAB_KONTRAK,r=layanan terkelola berlangganan,0
+L2.E7.PROVISI_PEML,r=layanan terkelola berlangganan,0
+L2.E7.RUGI_KONTRAK_SALDO,r=layanan terkelola berlangganan,0
+L2.E7.KURVA_S_KUM,r=proyek harga tetap per milestone|i=analisis dan desain,0.45
+L2.E7.KURVA_S_KUM,r=proyek harga tetap per milestone|i=pembangunan dan integrasi,0.05
+L2.E7.STOK_UNIT,m=lisensi dan layanan cloud proyek,30
+L2.E7.SALDO_MATERIAL,m=lisensi dan layanan cloud proyek,45000000
+L2.E7.CAD_USANG_BAHAN,m=lisensi dan layanan cloud proyek,450000
+L2.E7.SALDO_PENGEMBANGAN,,0
+L1.11.HARGA,a=server dan perangkat jaringan,3600000000
+L1.11.AKUM,a=server dan perangkat jaringan,2160000000
+L1.11.ADP,a=server dan perangkat jaringan,0
+L1.11.HARGA,a=laptop konsultan,2400000000
+L1.11.AKUM,a=laptop konsultan,1200000000
+L1.11.ADP,a=laptop konsultan,0
+L1.11.HARGA,a=perangkat lab pengujian baru,0
+L1.11.AKUM,a=perangkat lab pengujian baru,0
+L1.11.ADP,a=perangkat lab pengujian baru,0
+L1.11.HARGA,a=kendaraan pemasaran,400000000
+L1.11.AKUM,a=kendaraan pemasaran,160000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=peralatan kantor,300000000
+L1.11.AKUM,a=peralatan kantor,112500000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,6000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=ruang kantor proyek,0
+L1.12.LIAB_SEWA,l=ruang kantor proyek,0
+L1.12.PREPAID_SALDO,,24000000
+L1.12.AKRUAL,,180000000
+L1.12.PROVISI,,30000000
+L1.14.UTANG_BAHAN,,900000000
+L1.14.UTANG_LAIN,,450000000
+L1.14.UM_PEMASOK,,15000000
+L1.9.UTANG_GAJI,k=LANGSUNG,335483871
+L1.9.UTANG_BPJS,k=LANGSUNG,67096774
+L1.9.UTANG_THR,k=LANGSUNG,1560000000
+L1.9.UTANG_BONUS,k=LANGSUNG,866666667
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,18064516
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,3612903
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,84000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,46666667
+L1.9.UTANG_GAJI,k=STAF_PABRIK,48387097
+L1.9.UTANG_BPJS,k=STAF_PABRIK,9677419
+L1.9.UTANG_THR,k=STAF_PABRIK,225000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,125000000
+L1.9.UTANG_GAJI,k=JUAL,18064516
+L1.9.UTANG_BPJS,k=JUAL,3612903
+L1.9.UTANG_THR,k=JUAL,84000000
+L1.9.UTANG_BONUS,k=JUAL,46666667
+L1.9.UTANG_GAJI,k=UMUM,42580645
+L1.9.UTANG_BPJS,k=UMUM,8516129
+L1.9.UTANG_THR,k=UMUM,198000000
+L1.9.UTANG_BONUS,k=UMUM,110000000
+L1.9.LIAB_IMBALAN,,1200000000
+L1.13.SALDO_PPN,,350000000
+L1.13.UTANG_PPH,,300000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,38000000
+L1.13.MODAL,,2000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,1893641646

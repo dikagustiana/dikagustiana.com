@@ -1,0 +1,25 @@
+nama,id,lama,baru
+faktor serap E3 tanpa batas atas 1,L2.E3.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL)",L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL
+bagian mengikuti kegiatan tidak masuk overhead per produk,L2.E3.OVH_PRODUK, + L2.E3.OVH_GERAK[p],
+tarif listrik instalasi memakai jam orang,L2.E3.POOL_LISTRIK_GERAK,L2.E3.JAM_MESIN_P[p],L2.E3.JAM_ORANG_P[p]
+upah harian terminal tanpa indeks upah,L2.E3.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+refaksi mengalikan harga bahan,L2.E3.HARGA_BAHAN,(L2.E3.HARGA_LOKAL[m] + L2.E3.HARGA_USD[m] * L1.1.KURS) / (L1.0.SATU - L2.E3.REFAKSI_PCT[m]),(L2.E3.HARGA_LOKAL[m] + L2.E3.HARGA_USD[m] * L1.1.KURS) * (L1.0.SATU - L2.E3.REFAKSI_PCT[m])
+proses ulang air tidak mengurangi bahan,L2.E3.PAKAI_STD, * (L1.0.SATU - L2.E3.REWORK_PCT[p]),
+energi proses tidak diindeks inflasi,L2.E3.ENERGI, * L1.1.IDX_INFL,
+upah langsung E3 tanpa porsi biaya bersama,L2.E3.UPAH_PRODUK,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E3.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+barang dalam proses dibagi hari kerja,L2.E3.SALDO_WIP,L2.E3.HARI_WIP[p] / L1.1.HARI_KAL,L2.E3.HARI_WIP[p] / L1.1.HARI_KERJA
+penambahan provisi pembongkaran tidak masuk beban pokok,L2.E3.IF_HPP, + L2.E3.BEBAN_PROVISI,
+akresi provisi tidak dibebankan,L2.E3.IF_BEBAN_KEUANGAN,L2.E3.AKRESI_LAIN + ,
+pengeluaran aset kelolaan tanpa PPN masukan,L2.E3.IF_DASAR_PPN_MASUKAN,L2.E3.IF_CAPEX_LAIN,L1.0.NOL
+harga transfer gas dari biaya produksi sebelum barang dalam proses,L3.OPS78.HARGA_TRANSFER_GAS,L2.E3.HPP_UNIT[p=gas bumi olahan],(L2.E3.BIAYA_PROD[p=gas bumi olahan] / L2.E3.VOL_PROD[p=gas bumi olahan])
+biaya pasokan per m3 dibagi volume tertagih,L3.OPS78.BIAYA_PASOKAN_RITEL,L2.E3.IF_PDPT_INTERNAL / L2.E10.VOL_DISTRIBUSI,L2.E3.IF_PDPT_INTERNAL / L2.E10.VOL_TERTAGIH_TOTAL
+penjualan internal tidak dieliminasi dari beban pokok,L1.15.HPP, - L2.IF.PDPT_INTERNAL,
+harga alokasi pipa sambung tanpa imbalan komitmen,L2.E10.ALOK_PERANGKAT,"(L2.E10.BAYAR_PERANGKAT[o,v] + L2.E10.KOMITMEN_KONTRAK[o])","L2.E10.BAYAR_PERANGKAT[o,v]"
+biaya sambung diakui pada bulan ditagih,L2.E10.PDPT_AKTIVASI,"AWAL(L2.E10.SALDO_AKTIVASI[o,c])","(AWAL(L2.E10.SALDO_AKTIVASI[o,c]) + L2.E10.TAGIH_AKTIVASI[o,c])"
+kompensasi tarif tidak masuk pendapatan belum ditagih,L2.E10.PDPT_PASCA," + L2.E10.PDPT_KOMPENSASI[o,c]",
+batas atas blok tarif diabaikan,L2.E10.TARIF_PAKAI,"MIN_BATAS(L2.E10.VOL_PEL[o,c], L2.E10.BATAS_ATAS[o,t])","L2.E10.VOL_PEL[o,c]"
+kredit SLA tanpa batas nol di bawah target,L2.E10.KREDIT_SLA,"MAKS(L1.0.NOL, L2.E10.MENIT_HENTI[o] - L2.E10.MENIT_TARGET[o])",(L2.E10.MENIT_HENTI[o] - L2.E10.MENIT_TARGET[o])
+penyusutan perangkat dipasang mulai bulan pengadaan,L2.E10.PENY_PERANGKAT,AWAL(L2.E10.ASET_PERANGKAT[v]),(AWAL(L2.E10.ASET_PERANGKAT[v]) + L2.E10.CAPEX_PERANGKAT[v])
+iuran badan pengatur dari pendapatan neto,L2.E10.PUNGUTAN,"L2.E10.PDPT_KOTOR[o,c]","L2.E10.PDPT_NETO[o,c]"
+faktor serap E10 tanpa batas atas 1,L2.E10.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E10.UTIL_PENENTU / L2.E10.KAP_NORMAL)",L2.E10.UTIL_PENENTU / L2.E10.KAP_NORMAL
+biaya konversi diserap tanpa energi proses,L2.E3.BIAYA_KONVERSI, + L2.E3.ENERGI[p],

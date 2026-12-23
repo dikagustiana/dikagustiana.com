@@ -1,0 +1,279 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L1.9.HC_DASAR,k=LANGSUNG,*,28
+L1.9.GAJI_POKOK,k=LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,10
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4800000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,8
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,9000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,3
+L1.9.GAJI_POKOK,k=JUAL,*,9000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,10
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,15000000
+L1.9.IMBALAN_KERJA,,2027-02,15000000
+L1.9.IMBALAN_KERJA,,2027-03,15000000
+L1.9.BAYAR_PESANGON,,2027-02,20000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,60000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,4000000
+L1.8.PROMOSI_DASAR,,*,5000000
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=crusher dan conveyor,*,PABRIK
+L1.11.UMUR,a=crusher dan conveyor,*,120
+L1.11.TGL,a=crusher dan conveyor,*,2022-06
+L1.11.HARGA_AWAL,a=crusher dan conveyor,*,25000000000
+L1.11.AKUM_AWAL,a=crusher dan conveyor,*,8000000000
+L1.11.TUJUAN,a=genset baru,*,PABRIK
+L1.11.UMUR,a=genset baru,*,96
+L1.11.NILAI_SISA,a=genset baru,*,100000000
+L1.11.TUJUAN,a=kendaraan sarana tambang,*,JUAL
+L1.11.UMUR,a=kendaraan sarana tambang,*,60
+L1.11.NILAI_SISA,a=kendaraan sarana tambang,*,200000000
+L1.11.TGL,a=kendaraan sarana tambang,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan sarana tambang,*,2000000000
+L1.11.AKUM_AWAL,a=kendaraan sarana tambang,*,800000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,300000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,150000000
+L1.11.BULAN_SIAP,a=genset baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan sarana tambang,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan sarana tambang,2027-03,1100000000
+L1.12.TUJUAN_SEWA,l=lahan stockpile pelabuhan sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=lahan stockpile pelabuhan sewaan,*,2027-02
+L1.12.MASA_SEWA,l=lahan stockpile pelabuhan sewaan,*,24
+L1.12.DISKONTO,l=lahan stockpile pelabuhan sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=lahan stockpile pelabuhan sewaan,2027-02,120000000
+L1.12.BAYAR_SEWA,l=lahan stockpile pelabuhan sewaan,2027-03,120000000
+L1.12.PREPAID_BAYAR,,2027-01,240000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,500000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,500000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,500000000
+L1.12.PLAFON,f=rekening koran,*,15000000000
+L1.12.KAS_MIN,,*,3000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,30000000
+L1.13.PPH25,,2027-01,400000000
+L1.15.PDPT_BUNGA,,2027-01,6000000
+L1.13.KOREKSI,,2027-02,30000000
+L1.13.PPH25,,2027-02,400000000
+L1.15.PDPT_BUNGA,,2027-02,6000000
+L1.13.KOREKSI,,2027-03,30000000
+L1.13.PPH25,,2027-03,400000000
+L1.15.PDPT_BUNGA,,2027-03,6000000
+L1.15.LAIN_LAIN,,2027-02,10000000
+L1.13.DIVIDEN,,2027-03,8000000000
+L1.11.CAPEX,a=genset baru,2027-01,1000000000
+L1.11.CAPEX,a=genset baru,2027-02,500000000
+L1.8.KIRIM_UNIT,c=kontrak pembeli utama,*,15000
+L1.14.CKPN_PCT,c=kontrak pembeli utama,*,0.005
+L1.14.DSO,c=kontrak pembeli utama,*,30
+L1.13.PORSI_KENA_PPN,c=kontrak pembeli utama,*,1
+L1.8.KIRIM_UNIT,c=pembeli spot,*,25000
+L1.8.KOMISI_PCT,c=pembeli spot,*,0.01
+L1.14.CKPN_PCT,c=pembeli spot,*,0.01
+L1.14.DSO,c=pembeli spot,*,15
+L1.13.PORSI_KENA_PPN,c=pembeli spot,*,1
+L3.PRD45.TARGET_JUAL,p=produk kualitas utama|c=kontrak pembeli utama,2027-01,14000
+L3.PRD45.TARGET_JUAL,p=produk kualitas utama|c=kontrak pembeli utama,2027-02,11000
+L3.PRD45.TARGET_JUAL,p=produk kualitas utama|c=kontrak pembeli utama,2027-03,16000
+L3.PRD45.TARGET_JUAL,p=produk kualitas utama|c=pembeli spot,2027-01,3000
+L3.PRD45.TARGET_JUAL,p=produk kualitas utama|c=pembeli spot,2027-02,2000
+L3.PRD45.TARGET_JUAL,p=produk kualitas utama|c=pembeli spot,2027-03,4000
+L3.PRD45.TARGET_JUAL,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-01,4000
+L3.PRD45.TARGET_JUAL,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-02,3500
+L3.PRD45.TARGET_JUAL,p=produk blending kualitas rendah|c=kontrak pembeli utama,2027-03,4500
+L3.PRD45.TARGET_JUAL,p=produk blending kualitas rendah|c=pembeli spot,2027-01,2000
+L3.PRD45.TARGET_JUAL,p=produk blending kualitas rendah|c=pembeli spot,2027-02,1500
+L3.PRD45.TARGET_JUAL,p=produk blending kualitas rendah|c=pembeli spot,2027-03,2500
+L3.PRD45.HARGA_ACUAN,,2027-01,1050000
+L3.PRD45.HARGA_ACUAN,,2027-02,1020000
+L3.PRD45.HARGA_ACUAN,,2027-03,1080000
+L3.PRD45.KUALITAS_ACUAN,,*,6000
+L3.PRD45.KUALITAS_RENCANA,p=produk kualitas utama,*,5300
+L3.PRD45.KUALITAS_JUAL,p=produk kualitas utama,*,5200
+L2.E3.DISKON_PCT,p=produk kualitas utama|c=kontrak pembeli utama,*,0.005
+L3.PRD45.PREMI_KANAL,p=produk kualitas utama|c=pembeli spot,*,0.03
+L2.E3.KLAIM_PCT,p=produk kualitas utama|c=pembeli spot,*,0.008
+L3.PRD45.KUALITAS_RENCANA,p=produk blending kualitas rendah,*,4400
+L3.PRD45.KUALITAS_JUAL,p=produk blending kualitas rendah,*,4300
+L3.PRD45.PREMI_KANAL,p=produk blending kualitas rendah|c=kontrak pembeli utama,*,-0.02
+L2.E3.DISKON_PCT,p=produk blending kualitas rendah|c=kontrak pembeli utama,*,0.005
+L3.PRD45.PREMI_KANAL,p=produk blending kualitas rendah|c=pembeli spot,*,0.01
+L2.E3.KLAIM_PCT,p=produk blending kualitas rendah|c=pembeli spot,*,0.008
+L3.PRD45.TARIF_ROYALTI,,*,0.07
+L3.PRD45.HARI_BAYAR_ROYALTI,,*,20
+L3.PRD45.KUOTA_RKAB,,*,30000
+L3.PRD45.KAP_ANGKUT,,*,32000
+L3.PRD45.CADANGAN_TON,,2027-01,5000000
+L3.PRD45.CADANGAN_TON,,2027-02,4975000
+L3.PRD45.CADANGAN_TON,,2027-03,4955000
+L3.PRD45.STRIP_RATIO,,2027-01,7
+L3.PRD45.STRIP_RATIO,,2027-02,7.4
+L3.PRD45.STRIP_RATIO,,2027-03,6.8
+L3.PRD45.TARIF_OB,,*,32000
+L3.PRD45.ESKALASI_BBM,,2027-01,0.02
+L3.PRD45.ESKALASI_BBM,,2027-02,0.02
+L3.PRD45.ESKALASI_BBM,,2027-03,0.035
+L3.PRD45.TARIF_GALI,,*,22000
+L3.PRD45.TARIF_ANGKUT,,*,95000
+L2.E3.HARGA_IKUTAN,b=low grade dan fines terjual,*,350000
+L2.E3.BIAYA_IKUTAN_PCT,b=low grade dan fines terjual,*,0.1
+L2.E3.DIO_IKUTAN,b=low grade dan fines terjual,*,15
+L2.E3.LINI,s=penggalian dan grade control,*,3
+L2.E3.SHIFT,s=penggalian dan grade control,*,2
+L2.E3.JAM_SHIFT,s=penggalian dan grade control,*,10
+L2.E3.KAP_JAM,s=penggalian dan grade control,*,200
+L2.E3.ORANG_PER_LINI,s=penggalian dan grade control,*,2
+L2.E3.BASIS_UPAH,s=penggalian dan grade control,*,BULANAN
+L3.PRD45.HENTI_GALI,,2027-01,0.2
+L3.PRD45.HENTI_GALI,,2027-02,0.3
+L3.PRD45.HENTI_GALI,,2027-03,0.2
+L3.PRD45.JAM_ORANG_TAHAP,p=produk kualitas utama|s=penggalian dan grade control,*,0.002
+L3.PRD45.JAM_ORANG_TAHAP,p=produk blending kualitas rendah|s=penggalian dan grade control,*,0.002
+L2.E3.LINI,s=crushing screening dan blending,*,1
+L2.E3.SHIFT,s=crushing screening dan blending,*,1
+L2.E3.JAM_SHIFT,s=crushing screening dan blending,*,10
+L2.E3.KAP_JAM,s=crushing screening dan blending,*,130
+L2.E3.ORANG_PER_LINI,s=crushing screening dan blending,*,6
+L2.E3.BASIS_UPAH,s=crushing screening dan blending,*,BULANAN
+L3.PRD45.HENTI_CRUSH,,2027-01,0.15
+L3.PRD45.HENTI_CRUSH,,2027-02,0.2
+L3.PRD45.HENTI_CRUSH,,2027-03,0.15
+L3.PRD45.JAM_ORANG_TAHAP,p=produk kualitas utama|s=crushing screening dan blending,*,0.012
+L3.PRD45.JAM_ORANG_TAHAP,p=produk blending kualitas rendah|s=crushing screening dan blending,*,0.012
+L2.E3.LINI,s=hauling dan stockpile pelabuhan,*,1
+L2.E3.SHIFT,s=hauling dan stockpile pelabuhan,*,1
+L2.E3.JAM_SHIFT,s=hauling dan stockpile pelabuhan,*,10
+L2.E3.KAP_JAM,s=hauling dan stockpile pelabuhan,*,400
+L2.E3.ORANG_PER_LINI,s=hauling dan stockpile pelabuhan,*,4
+L2.E3.BASIS_UPAH,s=hauling dan stockpile pelabuhan,*,JAM
+L3.PRD45.HENTI_HAUL,,*,0.1
+L3.PRD45.JAM_ORANG_TAHAP,p=produk kualitas utama|s=hauling dan stockpile pelabuhan,*,0.004
+L3.PRD45.JAM_ORANG_TAHAP,p=produk blending kualitas rendah|s=hauling dan stockpile pelabuhan,*,0.004
+L2.E3.LINI,s=pemuatan dan tonase final,*,1
+L2.E3.SHIFT,s=pemuatan dan tonase final,*,1
+L2.E3.JAM_SHIFT,s=pemuatan dan tonase final,*,10
+L2.E3.KAP_JAM,s=pemuatan dan tonase final,*,800
+L2.E3.ORANG_PER_LINI,s=pemuatan dan tonase final,*,5
+L2.E3.BASIS_UPAH,s=pemuatan dan tonase final,*,BORONG
+L3.PRD45.HENTI_LOAD,,*,0.1
+L3.PRD45.JAM_ORANG_TAHAP,p=produk kualitas utama|s=pemuatan dan tonase final,*,0.003
+L3.PRD45.JAM_ORANG_TAHAP,p=produk blending kualitas rendah|s=pemuatan dan tonase final,*,0.003
+L2.E3.HC_HARIAN,,*,15
+L2.E3.SHIFT_CADANGAN,s=crushing screening dan blending,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=crushing screening dan blending,*,60000000
+L2.E3.TARIF_BORONG,s=pemuatan dan tonase final,*,1200
+L3.PRD45.KAP_NORMAL_L3,,*,0.85
+L3.PRD45.RESEP_JASA,p=produk kualitas utama,*,1
+L3.PRD45.RESEP_JASA,p=produk blending kualitas rendah,*,1
+L3.PRD45.ANGKUT_TON,p=produk kualitas utama,*,1
+L3.PRD45.ANGKUT_TON,p=produk blending kualitas rendah,*,1
+L3.PRD45.REND_GALI,p=produk kualitas utama,*,0.95
+L3.PRD45.REND_GALI,p=produk blending kualitas rendah,*,0.93
+L3.PRD45.KOEF_LOWGRADE,p=produk kualitas utama,*,0.03
+L3.PRD45.KOEF_LOWGRADE,p=produk blending kualitas rendah,*,0.05
+L3.PRD45.REND_CRUSH,p=produk kualitas utama,*,0.92
+L3.PRD45.REND_CRUSH,p=produk blending kualitas rendah,*,0.9
+L3.PRD45.KOEF_FINES,p=produk kualitas utama,*,0.04
+L3.PRD45.KOEF_FINES,p=produk blending kualitas rendah,*,0.06
+L3.PRD45.REND_HAUL,p=produk kualitas utama,*,0.995
+L3.PRD45.REND_HAUL,p=produk blending kualitas rendah,*,0.993
+L3.PRD45.REND_LOAD,p=produk kualitas utama,*,0.998
+L3.PRD45.REND_LOAD,p=produk blending kualitas rendah,*,0.997
+L3.PRD45.SOLAR_CRUSH,p=produk kualitas utama,*,0.9
+L3.PRD45.SOLAR_CRUSH,p=produk blending kualitas rendah,*,1
+L3.PRD45.LISTRIK_CRUSH,p=produk kualitas utama,*,2.5
+L3.PRD45.LISTRIK_CRUSH,p=produk blending kualitas rendah,*,2.8
+L3.PRD45.JAM_CRUSH,p=produk kualitas utama,*,0.007692307692
+L3.PRD45.JAM_CRUSH,p=produk blending kualitas rendah,*,0.008333333333
+L3.PRD45.JAM_HAUL,p=produk kualitas utama,*,0.0025
+L3.PRD45.JAM_HAUL,p=produk blending kualitas rendah,*,0.0025
+L3.PRD45.JAM_LOAD,p=produk kualitas utama,*,0.00125
+L3.PRD45.JAM_LOAD,p=produk blending kualitas rendah,*,0.00125
+L3.PRD45.HARI_ROM,p=produk kualitas utama,*,3
+L3.PRD45.HARI_ROM,p=produk blending kualitas rendah,*,3
+L3.PRD45.HARI_STOK_JADI,p=produk kualitas utama,*,10
+L3.PRD45.HARI_STOK_JADI,p=produk blending kualitas rendah,*,12
+L3.PRD45.SUSUT_OPNAME,p=produk kualitas utama,*,0.003
+L3.PRD45.SUSUT_OPNAME,p=produk blending kualitas rendah,*,0.005
+L2.E3.LUAS_PRODUK,p=produk kualitas utama,*,20000
+L2.E3.LUAS_PRODUK,p=produk blending kualitas rendah,*,8000
+L3.PRD45.HARGA_SOLAR,,2027-01,13500
+L3.PRD45.HARGA_SOLAR,,2027-02,13500
+L3.PRD45.HARGA_SOLAR,,2027-03,14200
+L3.PRD45.HARGA_LISTRIK,,*,1450
+L3.PRD45.CAPEX_TAMBANG,,2027-01,800000000
+L3.PRD45.CAPEX_TAMBANG,,2027-02,500000000
+L3.PRD45.CAPEX_TAMBANG,,2027-03,1200000000
+L3.PRD45.ESTIMASI_TUTUP,,*,42000000000
+L3.PRD45.LUAS_LAHAN,,2027-01,318
+L3.PRD45.LUAS_LAHAN,,2027-02,322
+L3.PRD45.LUAS_LAHAN,,2027-03,327
+L3.PRD45.REALISASI_RECL,,2027-01,150000000
+L3.PRD45.REALISASI_RECL,,2027-02,100000000
+L3.PRD45.REALISASI_RECL,,2027-03,250000000
+L3.PRD45.TARIF_AKRESI,,*,0.0055
+L2.E3.PORSI_BERSAMA,,*,1
+L2.E3.POOL_LISTRIK_DASAR,,*,60000000
+L2.E3.POOL_AIR_DASAR,,*,8000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,150000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,20000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,30000000
+L2.E3.POOL_MUTU_DASAR,,*,45000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,25000000
+L2.E3.POOL_LISTRIK_TARIF,,*,150000
+L2.E3.POOL_AIR_TARIF,,*,10000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,400000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3

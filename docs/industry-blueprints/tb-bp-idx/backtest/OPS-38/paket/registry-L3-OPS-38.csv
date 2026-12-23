@@ -1,0 +1,69 @@
+id,lapis,bagian,label_id,label_en,satuan,tipe,arus_saldo,rumus,dimensi,sifat,basis_alokasi,masuk_ke,ue_node,fsli_ref,tie_ref,langkah,fsli,akun_penampung,sumber_aktual,catatan,pemilik,jenis_link
+L3.OPS38.ARMADA,3,2,Anggota kelas kapal,Vessel class members,daftar,DIMENSI,TEKS,,v,,,L2.E6.ARMADA,,,,OP-E2.1,,,,tug dan tongkang; kapal kontainer; kapal kargo umum,Staf operasi,
+L3.OPS38.KANAL,3,3,Anggota kontrak angkut,Freight contract members,daftar,DIMENSI,TEKS,,c,,,L2.E6.KANAL,,,,OP-E1.1,,,,kontrak angkut per ton; sewa berjangka per hari; voyage spot,Staf komersial,
+L3.OPS38.BAHAN,3,5,Anggota input operasi,Operating input members,daftar,DIMENSI,TEKS,,m,,,L2.E6.BAHAN_OPS,,,,OP-E2.3,,,,bunker; pelumas,Nakhoda,
+L3.OPS38.KELOMPOK_INPUT,3,5,Kelompok input,Input group,teks,ASUMSI,TEKS,,m,,,L2.E6.JENIS_INPUT,,,,OP-E2.3,,,,Bunker masuk BBM; pelumas masuk PERAWATAN,Nakhoda,
+L3.OPS38.PEMBELIAN_KAPAL,3,2,Kapal baru masuk armada,Vessels added,unit,ASUMSI,KUANTITAS,,v,,,L2.E6.UNIT_BELI,,,,OP-E2.1,,,,,Staf operasi,
+L3.OPS38.PELEPASAN_KAPAL,3,2,Kapal dilepas,Vessels disposed,unit,ASUMSI,KUANTITAS,,v,,,L2.E6.UNIT_LEPAS,,,,OP-E2.1,,,,,Staf operasi,
+L3.OPS38.AWAK_PER_KAPAL,3,2,Awak per kapal,Crew per vessel,orang/unit,ASUMSI,TARIF,,v,,,L2.E6.AWAK_UNIT,,,,OP-E2.1,,,,,Staf operasi,
+L3.OPS38.HARI_LIBUR_OPERASI,3,2,Hari libur yang tetap berlayar,Holidays operated,hari,ASUMSI,KUANTITAS,,v,,,L2.E6.HARI_LIBUR_JALAN,,,,OP-E2.1,,,,,Staf operasi,
+L3.OPS38.VOL_VOYAGE,3,3,Voyage terjual,Voyages sold,voyage,ASUMSI,KUANTITAS,,"v,c",,,L2.E6.VOL_LAYANAN,,,,OP-E1.1,,,Kontrak angkut,,Staf komersial,
+L3.OPS38.TON_MUAT,3,3,Tonase muat per voyage,Loaded tonnage per voyage,t/voyage,ASUMSI,TARIF,,"v,c",,,L2.E6.MUATAN_LAYANAN,,,,OP-E1.1; OP-E3.2,,,,,Staf komersial,
+L3.OPS38.KAP_TON,3,2,Kapasitas muat kapal,Vessel load capacity,t,ASUMSI,KUANTITAS,,v,,,L2.E6.KAP_MUATAN,,,,OP-E3.2,,,,,Surveyor independen,
+L3.OPS38.TARIF_TON,3,3,Tarif per ton,Rate per tonne,Rp/t,ASUMSI,TARIF,,"v,c",,,,,,,OP-E1.4,,,,,Staf komersial,
+L3.OPS38.TARIF_SEWA_HARI,3,3,Tarif sewa per hari,Charter rate per day,Rp/hari,ASUMSI,TARIF,,"v,c",,,,,,,OP-E1.3,,,,Diisi untuk sewa berjangka; kosong untuk kontrak per ton,Staf komersial,
+L3.OPS38.JAM_PER_HARI,3,2,Jam per hari kalender,Hours per day,jam/hari,ASUMSI,TARIF,,-,,,,,,,OP-E3.3,,,,Konversi jam ke hari,Agen,
+L3.OPS38.MIL_VOYAGE,3,5,Mil per voyage,Miles per voyage,mil,ASUMSI,TARIF,,"v,c",,,,,,,OP-E4.1,,,,,Nakhoda,
+L3.OPS38.MIL_PER_HARI,3,5,Mil per hari layar,Miles per sailing day,mil/hari,ASUMSI,TARIF,,v,,,,,,,OP-E4.1,,,,,Nakhoda,
+L3.OPS38.HARI_LAYAR,3,5,Hari layar per voyage,Sailing days per voyage,hari,RUMUS,TARIF,"JIKA(L3.OPS38.MIL_PER_HARI[v], L3.OPS38.MIL_VOYAGE[v,c] / L3.OPS38.MIL_PER_HARI[v], L1.0.NOL)","v,c",,,L2.E6.JARAK_LAYANAN,,,,OP-E4.1,,,,,Nakhoda,DEFINISI
+L3.OPS38.BALLAST_PCT,3,5,Porsi hari layar tanpa muatan,Ballast share of sailing,%,ASUMSI,TARIF,,v,,,L2.E6.KOSONG_PCT,,,,OP-E4.1,,,,,Nakhoda,
+L3.OPS38.JAM_NOR,3,5,Jam dari NOR sampai mulai muat,Hours from NOR to loading start,jam,ASUMSI,TARIF,,"v,c",,,,,,,OP-E3.1,,,,,Nakhoda,
+L3.OPS38.JAM_MUAT,3,5,Jam muat,Loading hours,jam,ASUMSI,TARIF,,"v,c",,,,,,,OP-E3.3,,,,,Agen,
+L3.OPS38.JAM_TUNGGU,3,5,Jam tunggu,Waiting hours,jam,ASUMSI,TARIF,,"v,c",,,,,,,OP-E3.3,,,,,Agen,
+L3.OPS38.JAM_BONGKAR,3,5,Jam bongkar,Discharge hours,jam,ASUMSI,TARIF,,"v,c",,,,,,,OP-E5.2,,,,,Surveyor independen,
+L3.OPS38.JAM_TUNDA,3,5,Jam tunda,Towing delay hours,jam,ASUMSI,TARIF,,"v,c",,,,,,,OP-E4.3,,,,,Staf operasi,
+L3.OPS38.HARI_PELABUHAN,3,5,Hari pelabuhan per voyage,Port days per voyage,hari,RUMUS,TARIF,"JIKA(L3.OPS38.JAM_PER_HARI, (L3.OPS38.JAM_NOR[v,c] + L3.OPS38.JAM_MUAT[v,c] + L3.OPS38.JAM_TUNGGU[v,c] + L3.OPS38.JAM_BONGKAR[v,c]) / L3.OPS38.JAM_PER_HARI, L1.0.NOL)","v,c",,,,,,,OP-E3.3,,,,,Agen,DEFINISI
+L3.OPS38.HARI_TUNDA,3,5,Hari tunda per voyage,Delay days per voyage,hari,RUMUS,TARIF,"JIKA(L3.OPS38.JAM_PER_HARI, L3.OPS38.JAM_TUNDA[v,c] / L3.OPS38.JAM_PER_HARI, L1.0.NOL)","v,c",,,,,,,OP-E4.3,,,,,Staf operasi,DEFINISI
+L3.OPS38.HARI_VOYAGE,3,5,Hari voyage,Voyage days,hari,RUMUS,TARIF,"L3.OPS38.HARI_LAYAR[v,c] + L3.OPS38.HARI_PELABUHAN[v,c] + L3.OPS38.HARI_TUNDA[v,c]","v,c",,,,days,,,OP-E3.3; OP-E4.3,,,,,Agen,DEFINISI
+L3.OPS38.HARI_VOYAGE_RATA,3,5,Hari voyage rata-rata tertimbang,Weighted average voyage days,hari,RUMUS,TARIF,"JIKA(L2.E6.VOL_SENDIRI_V[v], JUMLAH_c(L2.E6.VOL_SENDIRI[v,c] * L3.OPS38.HARI_VOYAGE[v,c]) / L2.E6.VOL_SENDIRI_V[v], L1.0.NOL)",v,,,,,,,OP-E2.2,,,,,Staf operasi,DEFINISI
+L3.OPS38.VOYAGE_PER_HARI,3,2,Voyage per hari kapal,Voyages per vessel-day,voyage/hari,RUMUS,TARIF,"JIKA(L3.OPS38.HARI_VOYAGE_RATA[v], L1.0.SATU / L3.OPS38.HARI_VOYAGE_RATA[v], L1.0.NOL)",v,,,L2.E6.LAYANAN_HARI,,,,OP-E2.2,,,,,Staf operasi,DEFINISI
+L3.OPS38.HARGA_VOYAGE,3,3,Freight atau sewa per voyage,Freight or hire per voyage,Rp/voyage,RUMUS,TARIF,"JIKA(KOSONG(L3.OPS38.TARIF_SEWA_HARI[v,c]), L3.OPS38.TARIF_TON[v,c] * L2.E6.MUATAN_EFEKTIF[v,c], L3.OPS38.TARIF_SEWA_HARI[v,c] * L3.OPS38.HARI_VOYAGE[v,c])","v,c",,,L2.E6.HARGA,fr,F1,,OP-E1.3; OP-E1.4; OP-E5.5,,,,,Staf komersial,DEFINISI
+L3.OPS38.JAM_IZIN,3,3,Laytime yang diizinkan,Allowed laytime,jam,ASUMSI,TARIF,,"v,c",,,,,,,OP-E1.4,,,,,Staf komersial,
+L3.OPS38.LAYTIME_PAKAI,3,3,Laytime terpakai,Laytime used,jam,RUMUS,TARIF,"L3.OPS38.JAM_NOR[v,c] + L3.OPS38.JAM_MUAT[v,c] + L3.OPS38.JAM_TUNGGU[v,c] + L3.OPS38.JAM_BONGKAR[v,c]","v,c",,,,,,,OP-E5.2,,,,,Surveyor independen,DEFINISI
+L3.OPS38.JAM_LEWAT_LAYTIME,3,3,Jam melewati laytime,Hours beyond laytime,jam,RUMUS,TARIF,"MAKS(L1.0.NOL, L3.OPS38.LAYTIME_PAKAI[v,c] - L3.OPS38.JAM_IZIN[v,c])","v,c",,,L2.E6.JAM_LEWAT,,,,OP-E5.2,,,,,Surveyor independen,DEFINISI
+L3.OPS38.TARIF_DEM_HARI,3,3,Tarif demurrage per hari,Demurrage rate per day,Rp/hari,ASUMSI,TARIF,,"v,c",,,,,,,OP-E1.4,,,,,Staf komersial,
+L3.OPS38.TARIF_DEM_JAM,3,3,Tarif demurrage per jam,Demurrage rate per hour,Rp/jam,RUMUS,TARIF,"JIKA(L3.OPS38.JAM_PER_HARI, L3.OPS38.TARIF_DEM_HARI[v,c] / L3.OPS38.JAM_PER_HARI, L1.0.NOL)","v,c",,,L2.E6.TARIF_JAM_LEWAT,,,,OP-E5.4,,,,,Staf komersial,DEFINISI
+L3.OPS38.DEMURRAGE_VOYAGE,3,3,Demurrage per voyage,Demurrage charge per voyage,Rp/voyage,RUMUS,TARIF,"L2.E6.JAM_LEWAT[v,c] * L2.E6.TARIF_JAM_LEWAT[v,c]","v,c",,,,dem,F2,,OP-E5.4,,,,,Staf komersial,DEFINISI
+L3.OPS38.JAM_OFF_HIRE,3,2,Jam off-hire per kapal per bulan,Off-hire hours per vessel-month,jam,ASUMSI,TARIF,,v,,,,,,,OP-E4.3,,,,,Staf operasi,
+L3.OPS38.HARI_DOCKING,3,2,Hari docking per kapal per bulan,Dry-dock days per vessel-month,hari,ASUMSI,TARIF,,v,,,,,,,OP-E6.2,,,,,Superintendent,
+L3.OPS38.HARI_TIDAK_SIAP,3,2,Hari kapal tidak siap,Vessel unavailable days,hari,RUMUS,TARIF,"JIKA(L3.OPS38.JAM_PER_HARI, L3.OPS38.JAM_OFF_HIRE[v] / L3.OPS38.JAM_PER_HARI, L1.0.NOL) + L3.OPS38.HARI_DOCKING[v]",v,,,L2.E6.HARI_OFF,,,,OP-E4.3; OP-E6.2,,,,,Staf operasi,DEFINISI
+L3.OPS38.BBM_PER_HARI,3,6,Bunker per hari layar,Bunker per sailing day,ton/hari,ASUMSI,TARIF,,v,,,"L2.E6.STANDAR[v,m=bunker]",,,,OP-E2.2; OP-E4.1,,,,,Staf operasi,
+L3.OPS38.HARGA_BUNKER,3,6,Harga bunker,Bunker price,Rp/ton,ASUMSI,TARIF,,-,,,L2.E6.HARGA_LOKAL[m=bunker],,,,OP-E2.2,,,,,Staf operasi,
+L3.OPS38.HARI_ROB,3,6,Hari stok bunker di kapal,ROB days,hari,ASUMSI,KUANTITAS,,m,,,L2.E6.DIO_INPUT,,,,OP-E2.3,,,,,Nakhoda,
+L3.OPS38.PELABUHAN_VOYAGE,3,5,Biaya pelabuhan dan agen per voyage,Port and agency cost per voyage,Rp/voyage,ASUMSI,TARIF,,"v,c",,,L2.E6.RUTE_LAYANAN,,F4,,OP-E2.4; OP-E5.5,,,,,Staf operasi,
+L3.OPS38.BBM_VOYAGE,3,6,BBM per voyage,Fuel per voyage,Rp/voyage,RUMUS,TARIF,"JIKA(L1.0.SATU - L2.E6.KOSONG_PCT[v], L3.OPS38.HARI_LAYAR[v,c] / (L1.0.SATU - L2.E6.KOSONG_PCT[v]), L1.0.NOL) * L2.E6.STANDAR[v,m=bunker] * L2.E6.HARGA_RATA[m=bunker]","v,c",,,,,F3,,OP-E2.4; OP-E4.1,,,,,Staf operasi,DEFINISI
+L3.OPS38.BIAYA_VOYAGE,3,6,Biaya voyage,Voyage cost,Rp/voyage,RUMUS,TARIF,"L3.OPS38.BBM_VOYAGE[v,c] + L2.E6.RUTE_LAYANAN[v,c]","v,c",,,,vc,,,OP-E2.4; OP-E4.1,,,,,Staf operasi,DEFINISI
+L3.OPS38.SUSUT_PCT,3,6,Susut muatan,Cargo shortage,%,ASUMSI,TARIF,,"v,c",,,,,,,OP-E5.1,,,,,Surveyor independen,
+L3.OPS38.PORSI_TANGGUNG,3,3,Rasio klaim terhadap freight per satuan susut,Claim ratio per shortage unit,x,ASUMSI,TARIF,,"v,c",,,,,,,OP-E5.1,,,,,Surveyor independen,
+L3.OPS38.KLAIM_SUSUT_PCT,3,3,Klaim susut terhadap pendapatan,Shortage claim ratio,%,RUMUS,TARIF,"L3.OPS38.SUSUT_PCT[v,c] * L3.OPS38.PORSI_TANGGUNG[v,c]","v,c",,,L2.E6.KLAIM_PCT,,,,OP-E5.1,,,,,Surveyor independen,DEFINISI
+L3.OPS38.TON_BONGKAR,3,6,Tonase bongkar per voyage,Discharged tonnage per voyage,t/voyage,RUMUS,TARIF,"L3.OPS38.TON_MUAT[v,c] * (L1.0.SATU - L3.OPS38.SUSUT_PCT[v,c])","v,c",,,,,,,OP-E5.1,,,,,Surveyor independen,DEFINISI
+L3.OPS38.SERVIS_BULAN_KAPAL,3,5,Perawatan kapal per bulan,Vessel upkeep per month,Rp/unit,ASUMSI,TARIF,,v,,,L2.E6.SERVIS_BULAN_UNIT,,,,OP-E6.3,,,,,Superintendent,
+L3.OPS38.PREMI_KAPAL,3,5,Premi asuransi kapal per tahun,Hull insurance premium per year,Rp/unit,ASUMSI,TARIF,,v,,,L2.E6.PREMI_UNIT_TAHUN,,,,OP-E6.3,,,,,Superintendent,
+L3.OPS38.ANGGARAN_DOCKING,3,11,Anggaran docking,Dry-dock budget,Rp,ASUMSI,ARUS,,v,,,L2.E6.DOCKING_BAYAR,,,,OP-E6.1,Aset tetap – biaya docking,TB:Aset tetap – biaya docking dan perawatan besar,,,Superintendent,
+L3.OPS38.INTERVAL_DOCK,3,11,Interval manfaat docking,Dry-dock interval,bulan,ASUMSI,KUANTITAS,,v,,,L2.E6.INTERVAL_DOCKING,,,,OP-E6.3,,,,,Superintendent,
+L3.OPS38.DOCKING_DIKAPITALISASI,3,11,Saldo docking dikapitalisasi,Capitalised dry-dock balance,Rp,RUMUS,MEMO,JUMLAH_v(L2.E6.DOCKING_SALDO[v]),-,,,,,F7,,OP-E6.2,Aset tetap – kapal dan biaya docking,,,,Superintendent,DEFINISI
+L3.OPS38.AWAK_HARI,3,9,Gaji awak per hari kapal,Crew cost per vessel-day,Rp/unit-hari,RUMUS,TARIF,"JIKA(L2.E6.UNIT_HARI_SIAP[v], L2.E6.UPAH_ARMADA[v] / L2.E6.UNIT_HARI_SIAP[v], L1.0.NOL)",v,,,,,F5,,PAY P-A,,,,,SDM dan penggajian,DEFINISI
+L3.OPS38.PENY_HARI,3,11,Penyusutan kapal dan docking per hari,Vessel and dock depreciation per day,Rp/unit-hari,RUMUS,TARIF,"JIKA(L2.E6.UNIT_HARI_SIAP[v], (L2.E6.ALOKASI[g=penyusutan armada,v] + L2.E6.DOCKING_AMORT[v]) / L2.E6.UNIT_HARI_SIAP[v], L1.0.NOL)",v,,,,,F6,,OP-E6.3,,,,,Superintendent,DEFINISI
+L3.OPS38.BIAYA_KAPAL_HARI,3,6,Biaya kapal per hari,Vessel cost per day,Rp/unit-hari,RUMUS,TARIF,"JIKA(L2.E6.UNIT_HARI_SIAP[v], (L2.E6.UPAH_ARMADA[v] + L2.E6.BEBAN_SERVIS[v] + L2.E6.OVH_ARMADA[v] + L2.E6.DOCKING_AMORT[v]) / L2.E6.UNIT_HARI_SIAP[v], L1.0.NOL)",v,,,,kc,,,OP-E6.3,,,,,Superintendent,DEFINISI
+L3.OPS38.TCE_HARI,3,6,TCE per hari voyage,TCE per voyage day,Rp/hari,RUMUS,TARIF,"JIKA(L2.E6.HARI_JALAN[v], (JUMLAH_c(L2.E6.PDPT_KOTOR[v,c] + L2.E6.PDPT_TAMBAHAN[v,c] + L2.E6.PDPT_LEWAT[v,c]) - L2.E6.BEBAN_BBM[v] - L2.E6.BEBAN_RUTE[v]) / L2.E6.HARI_JALAN[v], L1.0.NOL)",v,,,,tce,,,OP-E2.2; OP-E5.5,,,,,Staf operasi,DEFINISI
+L3.OPS38.TCE_AKTUAL,3,6,TCE aktual per hari,Actual TCE per day,Rp/hari,AKTUAL,TARIF,,v,,,,,,,OP-E4.4,,,Voyage account dan laporan noon,,Staf operasi,
+L3.OPS38.CEK_TCE,3,6,Cek TCE estimasi vs aktual,TCE estimate vs actual check,Rp/hari,CEK,MEMO,L3.OPS38.TCE_HARI[v] - L3.OPS38.TCE_AKTUAL[v],v,,,,,,,OP-E4.4,,,,,Staf operasi,
+L3.OPS38.UTIL_KALENDER,3,2,Hari kapal bekerja terhadap kalender,Working days over calendar,%,RUMUS,TARIF,"JIKA(L2.E6.UNIT_TERSEDIA[v] * L1.1.HARI_KAL, L2.E6.HARI_JALAN[v] / (L2.E6.UNIT_TERSEDIA[v] * L1.1.HARI_KAL), L1.0.NOL)",v,,,,util,,,OP-E4.3; OP-E6.2,,,,,Staf operasi,DEFINISI
+L3.OPS38.MARGIN_HARI_KAPAL,3,6,Margin per hari kapal,Margin per vessel-day,Rp/unit-hari,RUMUS,TARIF,L2.E6.MARGIN_HARI[v],v,,,,m,,,OP-E5.5,,,,,Staf komersial,DEFINISI
+L3.OPS38.VOYAGE_FAKTUR,3,3,Voyage ditagih menurut faktur,Voyages invoiced,voyage,AKTUAL,KUANTITAS,,c,,,,,,,OP-E5.5,,,Faktur R2C,,Staf komersial,
+L3.OPS38.CEK_VOYAGE_FAKTUR,3,3,Cek voyage ditutup vs faktur,Closed vs invoiced voyage check,voyage,CEK,MEMO,"JUMLAH_v(L2.E6.VOL_BP[v,c]) - L3.OPS38.VOYAGE_FAKTUR[c]",c,,,,,,T1,OP-E5.5,,,,,Staf komersial,
+L3.OPS38.HARI_KERJA_AKTUAL,3,2,Hari kapal bekerja menurut voyage account,Vessel working days per voyage account,unit-hari,AKTUAL,KUANTITAS,,v,,,,,,,OP-E4.1,,,Voyage account dan laporan noon,,Nakhoda,
+L3.OPS38.CEK_HARI_KAPAL,3,2,Cek hari kapal bekerja model vs voyage account,Vessel working days vs voyage account check,unit-hari,CEK,MEMO,L2.E6.HARI_JALAN[v] - L3.OPS38.HARI_KERJA_AKTUAL[v],v,,,,,,T2,OP-E6.2,,,,,Superintendent,
+L3.OPS38.BBM_NOON,3,6,Bunker terpakai menurut laporan noon,Bunker used per noon report,satuan,AKTUAL,KUANTITAS,,m,,,,,,,OP-E4.1,,,Laporan noon,,Nakhoda,
+L3.OPS38.CEK_BBM_NOON,3,6,Cek bunker model vs noon,Bunker usage check,satuan,CEK,MEMO,L2.E6.PAKAI_M[m] - L3.OPS38.BBM_NOON[m],m,,,,,,T3,OP-E4.1,,,,,Nakhoda,
+L3.OPS38.PIUTANG_VOYAGE,3,14,Piutang voyage ditutup belum tertagih,Closed voyage receivables,Rp,RUMUS,MEMO,JUMLAH_c(L1.14.PIUTANG[c]),-,,,,,F8,,OP-E5.5,Piutang usaha,,,,Staf komersial,DEFINISI

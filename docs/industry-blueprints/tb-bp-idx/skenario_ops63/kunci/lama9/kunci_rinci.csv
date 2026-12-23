@@ -1,0 +1,283 @@
+id,indeks,periode,nilai
+L3.OPS63.HARGA_EFEKTIF_HW,,2027-01,66400000.000000
+L3.OPS63.HARGA_EFEKTIF_LIS,,2027-01,1450000.000000
+L3.OPS63.FSLI_5,,2027-01,442975800.000000
+L3.OPS63.FSLI_10,,2027-01,3769774130.291328
+L3.OPS63.FSLI_11,,2027-01,1260000000.000000
+L2.E8.VOL_KERJA_P,p=jam konsultasi dan implementasi,2027-01,9950.000000
+L2.E8.VOL_KERJA_P,p=perangkat keras pihak ketiga,2027-01,20.000000
+L2.E8.VOL_KERJA_P,p=lisensi pihak ketiga,2027-01,300.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-01,3871098000.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=perangkat dan lisensi pihak ketiga,2027-01,0.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=proyek harga tetap dan milestone,2027-01,0.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=layanan terkelola berlangganan,2027-01,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=jam orang (T&M),2027-01,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-01,1301440000.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=proyek harga tetap dan milestone,2027-01,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=layanan terkelola berlangganan,2027-01,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=jam orang (T&M),2027-01,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-01,435000000.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=proyek harga tetap dan milestone,2027-01,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=layanan terkelola berlangganan,2027-01,0.000000
+L2.E8.IF_PDPT_INTERNAL,,2027-01,387109800.000000
+L2.E8.ASET_BELUM_TAGIH,c=jam orang (T&M),2027-01,1498489548.387097
+L2.E8.ASET_BELUM_TAGIH,c=perangkat dan lisensi pihak ketiga,2027-01,168042580.645161
+L2.E8.ASET_BELUM_TAGIH,c=proyek harga tetap dan milestone,2027-01,0.000000
+L2.E8.ASET_BELUM_TAGIH,c=layanan terkelola berlangganan,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=jam orang (T&M),2027-01,900000000.000000
+L2.E8.DIAKUI_DARI_MUKA,c=perangkat dan lisensi pihak ketiga,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=proyek harga tetap dan milestone,2027-01,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=layanan terkelola berlangganan,2027-01,0.000000
+L2.E8.TAGIHAN,c=jam orang (T&M),2027-01,2772608451.612903
+L2.E8.TAGIHAN,c=perangkat dan lisensi pihak ketiga,2027-01,1618397419.354839
+L2.E8.TAGIHAN,c=proyek harga tetap dan milestone,2027-01,0.000000
+L2.E8.TAGIHAN,c=layanan terkelola berlangganan,2027-01,0.000000
+L2.E8.JAM_TERSEDIA,r=konsultan senior,2027-01,2501.200000
+L2.E8.JAM_TERSEDIA,r=konsultan menengah,2027-01,4347.200000
+L2.E8.JAM_TERSEDIA,r=konsultan junior,2027-01,6384.000000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan senior,2027-01,2228.800000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan menengah,2027-01,3920.800000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan junior,2027-01,5226.000000
+L2.E8.TERSERAP_PCT,,2027-01,0.844363
+L2.E8.JAM_ORANG_P,p=jam konsultasi dan implementasi,2027-01,11144.000000
+L2.E8.JAM_ORANG_P,p=perangkat keras pihak ketiga,2027-01,81.600000
+L2.E8.JAM_ORANG_P,p=lisensi pihak ketiga,2027-01,150.000000
+L2.E8.PAKAI,p=jam konsultasi dan implementasi|m=perangkat keras untuk dijual kembali,2027-01,0.000000
+L2.E8.PAKAI,p=jam konsultasi dan implementasi|m=lisensi untuk dijual kembali,2027-01,0.000000
+L2.E8.PAKAI,p=perangkat keras pihak ketiga|m=perangkat keras untuk dijual kembali,2027-01,16.483200
+L2.E8.PAKAI,p=perangkat keras pihak ketiga|m=lisensi untuk dijual kembali,2027-01,0.000000
+L2.E8.PAKAI,p=lisensi pihak ketiga|m=perangkat keras untuk dijual kembali,2027-01,0.000000
+L2.E8.PAKAI,p=lisensi pihak ketiga|m=lisensi untuk dijual kembali,2027-01,75.000000
+L2.E8.BELI_RP,m=perangkat keras untuk dijual kembali,2027-01,1174267870.967742
+L2.E8.BELI_RP,m=lisensi untuk dijual kembali,2027-01,217161290.322581
+L2.E8.SALDO_BAHAN,m=perangkat keras untuk dijual kembali,2027-01,325410270.967742
+L2.E8.SALDO_BAHAN,m=lisensi untuk dijual kembali,2027-01,30161290.322581
+L2.E8.BIAYA_DINAS,p=jam konsultasi dan implementasi,2027-01,149697750.000000
+L2.E8.BIAYA_DINAS,p=perangkat keras pihak ketiga,2027-01,4814400.000000
+L2.E8.BIAYA_DINAS,p=lisensi pihak ketiga,2027-01,0.000000
+L2.E8.AMORT_PENGEMBANGAN,,2027-01,1451609.835000
+L2.E8.UPAH_VARIABEL,,2027-01,58550400.000000
+L2.E8.FAKTOR_SERAP,,2027-01,1.000000
+L2.E8.OVH_PRODUK,p=jam konsultasi dan implementasi,2027-01,593800241.052160
+L2.E8.OVH_PRODUK,p=perangkat keras pihak ketiga,2027-01,9016137.949196
+L2.E8.OVH_PRODUK,p=lisensi pihak ketiga,2027-01,7338561.271977
+L2.E8.UPAH_PRODUK,p=jam konsultasi dan implementasi,2027-01,1535776024.065794
+L2.E8.UPAH_PRODUK,p=perangkat keras pihak ketiga,2027-01,11245452.581099
+L2.E8.UPAH_PRODUK,p=lisensi pihak ketiga,2027-01,20671787.832903
+L2.E8.BENCH,,2027-01,288964031.520204
+L2.E8.UTANG_GAJI,,2027-01,231815845.161290
+L2.E8.HPP,p=jam konsultasi dan implementasi,2027-01,2279274015.117954
+L2.E8.HPP,p=perangkat keras pihak ketiga,2027-01,1176023590.530296
+L2.E8.HPP,p=lisensi pihak ketiga,2027-01,283010349.104879
+L2.E7.NILAI_EFEKTIF,r=proyek harga tetap per milestone,2027-01,14000000000.000000
+L2.E7.NILAI_EFEKTIF,r=layanan terkelola berlangganan,2027-01,7000000000.000000
+L2.E7.EV_BULAN,r=proyek harga tetap per milestone,2027-01,1238720000.000000
+L2.E7.EV_BULAN,r=layanan terkelola berlangganan,2027-01,217800000.000000
+L2.E7.PROGRES_KUM,r=proyek harga tetap per milestone,2027-01,0.222982
+L2.E7.PROGRES_KUM,r=layanan terkelola berlangganan,2027-01,0.073881
+L2.E7.EAC,r=proyek harga tetap per milestone,2027-01,12083004993.850396
+L2.E7.EAC,r=layanan terkelola berlangganan,2027-01,3817864655.242688
+L2.E7.POC_KUM,r=proyek harga tetap per milestone,2027-01,0.229818
+L2.E7.POC_KUM,r=layanan terkelola berlangganan,2027-01,0.090828
+L2.E7.PDPT_POC,r=proyek harga tetap per milestone,2027-01,1847558484.668713
+L2.E7.PDPT_POC,r=layanan terkelola berlangganan,2027-01,635796223.590357
+L2.E7.TAGIH_PIUTANG,r=proyek harga tetap per milestone,2027-01,0.000000
+L2.E7.TAGIH_PIUTANG,r=layanan terkelola berlangganan,2027-01,297500000.000000
+L2.E7.BELI_RP,m=lisensi dan layanan cloud proyek,2027-01,91689600.000000
+L2.E7.BIAYA_SUBKON_SEWA,r=proyek harga tetap per milestone,2027-01,410293800.000000
+L2.E7.BIAYA_SUBKON_SEWA,r=layanan terkelola berlangganan,2027-01,2592000.000000
+L2.E7.UPAH_PROYEK,r=proyek harga tetap per milestone,2027-01,815234506.488038
+L2.E7.UPAH_PROYEK,r=layanan terkelola berlangganan,2027-01,184504037.511962
+L2.E7.IDLE,,2027-01,0.000000
+L2.E7.OVH_PROYEK,r=proyek harga tetap per milestone,2027-01,329078348.572491
+L2.E7.OVH_PROYEK,r=layanan terkelola berlangganan,2027-01,67757931.480842
+L2.E7.BIAYA_KONTRAK,r=proyek harga tetap per milestone,2027-01,1616534671.358138
+L2.E7.BIAYA_KONTRAK,r=layanan terkelola berlangganan,2027-01,346769132.854629
+L3.OPS63.HARGA_EFEKTIF_HW,,2027-02,66400000.000000
+L3.OPS63.HARGA_EFEKTIF_LIS,,2027-02,1450000.000000
+L3.OPS63.FSLI_5,,2027-02,312489216.000000
+L3.OPS63.FSLI_10,,2027-02,2974754643.905428
+L3.OPS63.FSLI_11,,2027-02,1050000000.000000
+L2.E8.VOL_KERJA_P,p=jam konsultasi dan implementasi,2027-02,7120.000000
+L2.E8.VOL_KERJA_P,p=perangkat keras pihak ketiga,2027-02,12.000000
+L2.E8.VOL_KERJA_P,p=lisensi pihak ketiga,2027-02,220.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-02,2765070000.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=perangkat dan lisensi pihak ketiga,2027-02,0.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=proyek harga tetap dan milestone,2027-02,0.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=layanan terkelola berlangganan,2027-02,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=jam orang (T&M),2027-02,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-02,780864000.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=proyek harga tetap dan milestone,2027-02,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=layanan terkelola berlangganan,2027-02,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=jam orang (T&M),2027-02,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-02,319000000.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=proyek harga tetap dan milestone,2027-02,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=layanan terkelola berlangganan,2027-02,0.000000
+L2.E8.IF_PDPT_INTERNAL,,2027-02,276507000.000000
+L2.E8.ASET_BELUM_TAGIH,c=jam orang (T&M),2027-02,1185030000.000000
+L2.E8.ASET_BELUM_TAGIH,c=perangkat dan lisensi pihak ketiga,2027-02,117842571.428571
+L2.E8.ASET_BELUM_TAGIH,c=proyek harga tetap dan milestone,2027-02,0.000000
+L2.E8.ASET_BELUM_TAGIH,c=layanan terkelola berlangganan,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=jam orang (T&M),2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=perangkat dan lisensi pihak ketiga,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=proyek harga tetap dan milestone,2027-02,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=layanan terkelola berlangganan,2027-02,0.000000
+L2.E8.TAGIHAN,c=jam orang (T&M),2027-02,3078529548.387097
+L2.E8.TAGIHAN,c=perangkat dan lisensi pihak ketiga,2027-02,1150064009.216590
+L2.E8.TAGIHAN,c=proyek harga tetap dan milestone,2027-02,0.000000
+L2.E8.TAGIHAN,c=layanan terkelola berlangganan,2027-02,0.000000
+L2.E8.JAM_TERSEDIA,r=konsultan senior,2027-02,2366.000000
+L2.E8.JAM_TERSEDIA,r=konsultan menengah,2027-02,4118.400000
+L2.E8.JAM_TERSEDIA,r=konsultan junior,2027-02,6048.000000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan senior,2027-02,1594.880000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan menengah,2027-02,2803.280000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan junior,2027-02,3735.200000
+L2.E8.TERSERAP_PCT,,2027-02,0.636792
+L2.E8.JAM_ORANG_P,p=jam konsultasi dan implementasi,2027-02,7974.400000
+L2.E8.JAM_ORANG_P,p=perangkat keras pihak ketiga,2027-02,48.960000
+L2.E8.JAM_ORANG_P,p=lisensi pihak ketiga,2027-02,110.000000
+L2.E8.PAKAI,p=jam konsultasi dan implementasi|m=perangkat keras untuk dijual kembali,2027-02,0.000000
+L2.E8.PAKAI,p=jam konsultasi dan implementasi|m=lisensi untuk dijual kembali,2027-02,0.000000
+L2.E8.PAKAI,p=perangkat keras pihak ketiga|m=perangkat keras untuk dijual kembali,2027-02,9.889920
+L2.E8.PAKAI,p=perangkat keras pihak ketiga|m=lisensi untuk dijual kembali,2027-02,0.000000
+L2.E8.PAKAI,p=lisensi pihak ketiga|m=perangkat keras untuk dijual kembali,2027-02,0.000000
+L2.E8.PAKAI,p=lisensi pihak ketiga|m=lisensi untuk dijual kembali,2027-02,55.000000
+L2.E8.BELI_RP,m=perangkat keras untuk dijual kembali,2027-02,1127701546.175115
+L2.E8.BELI_RP,m=lisensi untuk dijual kembali,2027-02,214517281.105991
+L2.E8.SALDO_BAHAN,m=perangkat keras untuk dijual kembali,2027-02,780597257.142857
+L2.E8.SALDO_BAHAN,m=lisensi untuk dijual kembali,2027-02,57678571.428571
+L2.E8.BIAYA_DINAS,p=jam konsultasi dan implementasi,2027-02,107548881.600000
+L2.E8.BIAYA_DINAS,p=perangkat keras pihak ketiga,2027-02,2900194.560000
+L2.E8.BIAYA_DINAS,p=lisensi pihak ketiga,2027-02,0.000000
+L2.E8.AMORT_PENGEMBANGAN,,2027-02,2903219.670000
+L2.E8.UPAH_VARIABEL,,2027-02,55468800.000000
+L2.E8.FAKTOR_SERAP,,2027-02,0.907563
+L2.E8.OVH_PRODUK,p=jam konsultasi dan implementasi,2027-02,570950413.663250
+L2.E8.OVH_PRODUK,p=perangkat keras pihak ketiga,2027-02,7905152.868888
+L2.E8.OVH_PRODUK,p=lisensi pihak ketiga,2027-02,6827350.354172
+L2.E8.UPAH_PRODUK,p=jam konsultasi dan implementasi,2027-02,1157946423.463593
+L2.E8.UPAH_PRODUK,p=perangkat keras pihak ketiga,2027-02,7109382.134427
+L2.E8.UPAH_PRODUK,p=lisensi pihak ketiga,2027-02,15972876.527512
+L2.E8.BENCH,,2027-02,673625573.874467
+L2.E8.UTANG_GAJI,,2027-02,256323085.714286
+L2.E8.HPP,p=jam konsultasi dan implementasi,2027-02,1856445718.726844
+L2.E8.HPP,p=perangkat keras pihak ketiga,2027-02,708555505.563315
+L2.E8.HPP,p=lisensi pihak ketiga,2027-02,209800226.881685
+L2.E7.NILAI_EFEKTIF,r=proyek harga tetap per milestone,2027-02,14000000000.000000
+L2.E7.NILAI_EFEKTIF,r=layanan terkelola berlangganan,2027-02,7000000000.000000
+L2.E7.EV_BULAN,r=proyek harga tetap per milestone,2027-02,904640000.000000
+L2.E7.EV_BULAN,r=layanan terkelola berlangganan,2027-02,192200000.000000
+L2.E7.PROGRES_KUM,r=proyek harga tetap per milestone,2027-02,0.307869
+L2.E7.PROGRES_KUM,r=layanan terkelola berlangganan,2027-02,0.139077
+L2.E7.EAC,r=proyek harga tetap per milestone,2027-02,12457553725.325951
+L2.E7.EAC,r=layanan terkelola berlangganan,2027-02,3886099435.211125
+L2.E7.POC_KUM,r=proyek harga tetap per milestone,2027-02,0.334584
+L2.E7.POC_KUM,r=layanan terkelola berlangganan,2027-02,0.169672
+L2.E7.PDPT_POC,r=proyek harga tetap per milestone,2027-02,1466734016.310363
+L2.E7.PDPT_POC,r=layanan terkelola berlangganan,2027-02,551906054.907424
+L2.E7.TAGIH_PIUTANG,r=proyek harga tetap per milestone,2027-02,1785000000.000000
+L2.E7.TAGIH_PIUTANG,r=layanan terkelola berlangganan,2027-02,297500000.000000
+L2.E7.BELI_RP,m=lisensi dan layanan cloud proyek,2027-02,110106450.000000
+L2.E7.BIAYA_SUBKON_SEWA,r=proyek harga tetap per milestone,2027-02,291915000.000000
+L2.E7.BIAYA_SUBKON_SEWA,r=layanan terkelola berlangganan,2027-02,2448000.000000
+L2.E7.UPAH_PROYEK,r=proyek harga tetap per milestone,2027-02,797087543.175077
+L2.E7.UPAH_PROYEK,r=layanan terkelola berlangganan,2027-02,201572440.824923
+L2.E7.IDLE,,2027-02,81902220.850781
+L2.E7.OVH_PROYEK,r=proyek harga tetap per milestone,2027-02,262459174.484117
+L2.E7.OVH_PROYEK,r=layanan terkelola berlangganan,2027-02,61246564.230849
+L2.E7.BIAYA_KONTRAK,r=proyek harga tetap per milestone,2027-02,1391214860.254760
+L2.E7.BIAYA_KONTRAK,r=layanan terkelola berlangganan,2027-02,312592174.812399
+L3.OPS63.HARGA_EFEKTIF_HW,,2027-03,66100000.000000
+L3.OPS63.HARGA_EFEKTIF_LIS,,2027-03,1450000.000000
+L3.OPS63.FSLI_5,,2027-03,504471688.404000
+L3.OPS63.FSLI_10,,2027-03,4071015258.482108
+L3.OPS63.FSLI_11,,2027-03,908080000.000000
+L2.E8.VOL_KERJA_P,p=jam konsultasi dan implementasi,2027-03,10580.000000
+L2.E8.VOL_KERJA_P,p=perangkat keras pihak ketiga,2027-03,26.000000
+L2.E8.VOL_KERJA_P,p=lisensi pihak ketiga,2027-03,380.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=jam orang (T&M),2027-03,4108104000.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=perangkat dan lisensi pihak ketiga,2027-03,0.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=proyek harga tetap dan milestone,2027-03,0.000000
+L2.E8.PDPT_NETO,p=jam konsultasi dan implementasi|c=layanan terkelola berlangganan,2027-03,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=jam orang (T&M),2027-03,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-03,1684228000.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=proyek harga tetap dan milestone,2027-03,0.000000
+L2.E8.PDPT_NETO,p=perangkat keras pihak ketiga|c=layanan terkelola berlangganan,2027-03,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=jam orang (T&M),2027-03,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=perangkat dan lisensi pihak ketiga,2027-03,551000000.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=proyek harga tetap dan milestone,2027-03,0.000000
+L2.E8.PDPT_NETO,p=lisensi pihak ketiga|c=layanan terkelola berlangganan,2027-03,0.000000
+L2.E8.IF_PDPT_INTERNAL,,2027-03,410810400.000000
+L2.E8.ASET_BELUM_TAGIH,c=jam orang (T&M),2027-03,1590233806.451613
+L2.E8.ASET_BELUM_TAGIH,c=perangkat dan lisensi pihak ketiga,2027-03,216312387.096774
+L2.E8.ASET_BELUM_TAGIH,c=proyek harga tetap dan milestone,2027-03,0.000000
+L2.E8.ASET_BELUM_TAGIH,c=layanan terkelola berlangganan,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=jam orang (T&M),2027-03,400000000.000000
+L2.E8.DIAKUI_DARI_MUKA,c=perangkat dan lisensi pihak ketiga,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=proyek harga tetap dan milestone,2027-03,0.000000
+L2.E8.DIAKUI_DARI_MUKA,c=layanan terkelola berlangganan,2027-03,0.000000
+L2.E8.TAGIHAN,c=jam orang (T&M),2027-03,3302900193.548387
+L2.E8.TAGIHAN,c=perangkat dan lisensi pihak ketiga,2027-03,2136758184.331797
+L2.E8.TAGIHAN,c=proyek harga tetap dan milestone,2027-03,0.000000
+L2.E8.TAGIHAN,c=layanan terkelola berlangganan,2027-03,0.000000
+L2.E8.JAM_TERSEDIA,r=konsultan senior,2027-03,2771.600000
+L2.E8.JAM_TERSEDIA,r=konsultan menengah,2027-03,4804.800000
+L2.E8.JAM_TERSEDIA,r=konsultan junior,2027-03,7056.000000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan senior,2027-03,2369.920000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan menengah,2027-03,4173.880000
+L2.E8.JAM_DIBUTUHKAN,r=konsultan junior,2027-03,5601.880000
+L2.E8.TERSERAP_PCT,,2027-03,0.816659
+L2.E8.JAM_ORANG_P,p=jam konsultasi dan implementasi,2027-03,11849.600000
+L2.E8.JAM_ORANG_P,p=perangkat keras pihak ketiga,2027-03,106.080000
+L2.E8.JAM_ORANG_P,p=lisensi pihak ketiga,2027-03,190.000000
+L2.E8.PAKAI,p=jam konsultasi dan implementasi|m=perangkat keras untuk dijual kembali,2027-03,0.000000
+L2.E8.PAKAI,p=jam konsultasi dan implementasi|m=lisensi untuk dijual kembali,2027-03,0.000000
+L2.E8.PAKAI,p=perangkat keras pihak ketiga|m=perangkat keras untuk dijual kembali,2027-03,21.428160
+L2.E8.PAKAI,p=perangkat keras pihak ketiga|m=lisensi untuk dijual kembali,2027-03,0.000000
+L2.E8.PAKAI,p=lisensi pihak ketiga|m=perangkat keras untuk dijual kembali,2027-03,0.000000
+L2.E8.PAKAI,p=lisensi pihak ketiga|m=lisensi untuk dijual kembali,2027-03,95.000000
+L2.E8.BELI_RP,m=perangkat keras untuk dijual kembali,2027-03,1412049089.585253
+L2.E8.BELI_RP,m=lisensi untuk dijual kembali,2027-03,317418202.764977
+L2.E8.SALDO_BAHAN,m=perangkat keras untuk dijual kembali,2027-03,714993373.933080
+L2.E8.SALDO_BAHAN,m=lisensi untuk dijual kembali,2027-03,52096774.193548
+L2.E8.BIAYA_DINAS,p=jam konsultasi dan implementasi,2027-03,160292242.813200
+L2.E8.BIAYA_DINAS,p=perangkat keras pihak ketiga,2027-03,6302606.144640
+L2.E8.BIAYA_DINAS,p=lisensi pihak ketiga,2027-03,0.000000
+L2.E8.AMORT_PENGEMBANGAN,,2027-03,4354829.505000
+L2.E8.UPAH_VARIABEL,,2027-03,64713600.000000
+L2.E8.FAKTOR_SERAP,,2027-03,1.000000
+L2.E8.OVH_PRODUK,p=jam konsultasi dan implementasi,2027-03,628023832.920579
+L2.E8.OVH_PRODUK,p=perangkat keras pihak ketiga,2027-03,11638244.916328
+L2.E8.OVH_PRODUK,p=lisensi pihak ketiga,2027-03,8635347.464152
+L2.E8.UPAH_PRODUK,p=jam konsultasi dan implementasi,2027-03,1482485458.987763
+L2.E8.UPAH_PRODUK,p=perangkat keras pihak ketiga,2027-03,13271507.687131
+L2.E8.UPAH_PRODUK,p=lisensi pihak ketiga,2027-03,23770611.430569
+L2.E8.BENCH,,2027-03,341135797.894538
+L2.E8.UTANG_GAJI,,2027-03,232412283.870968
+L2.E8.HPP,p=jam konsultasi dan implementasi,2027-03,2270801534.721542
+L2.E8.HPP,p=perangkat keras pihak ketiga,2027-03,1548256619.947130
+L2.E8.HPP,p=lisensi pihak ketiga,2027-03,355405958.894722
+L2.E7.NILAI_EFEKTIF,r=proyek harga tetap per milestone,2027-03,14192000000.000000
+L2.E7.NILAI_EFEKTIF,r=layanan terkelola berlangganan,2027-03,7000000000.000000
+L2.E7.EV_BULAN,r=proyek harga tetap per milestone,2027-03,1500210000.000000
+L2.E7.EV_BULAN,r=layanan terkelola berlangganan,2027-03,141000000.000000
+L2.E7.PROGRES_KUM,r=proyek harga tetap per milestone,2027-03,0.442857
+L2.E7.PROGRES_KUM,r=layanan terkelola berlangganan,2027-03,0.186906
+L2.E7.EAC,r=proyek harga tetap per milestone,2027-03,12793963279.449857
+L2.E7.EAC,r=layanan terkelola berlangganan,2027-03,3901426882.600708
+L2.E7.POC_KUM,r=proyek harga tetap per milestone,2027-03,0.472202
+L2.E7.POC_KUM,r=layanan terkelola berlangganan,2027-03,0.218882
+L2.E7.PDPT_POC,r=proyek harga tetap per milestone,2027-03,2017315512.371331
+L2.E7.PDPT_POC,r=layanan terkelola berlangganan,2027-03,344471480.085533
+L2.E7.TAGIH_PIUTANG,r=proyek harga tetap per milestone,2027-03,1206320000.000000
+L2.E7.TAGIH_PIUTANG,r=layanan terkelola berlangganan,2027-03,297500000.000000
+L2.E7.BELI_RP,m=lisensi dan layanan cloud proyek,2027-03,140497728.387097
+L2.E7.BIAYA_SUBKON_SEWA,r=proyek harga tetap per milestone,2027-03,461480400.000000
+L2.E7.BIAYA_SUBKON_SEWA,r=layanan terkelola berlangganan,2027-03,3600000.000000
+L2.E7.UPAH_PROYEK,r=proyek harga tetap per milestone,2027-03,905094150.570048
+L2.E7.UPAH_PROYEK,r=layanan terkelola berlangganan,2027-03,96801513.429952
+L2.E7.IDLE,,2027-03,0.000000
+L2.E7.OVH_PROYEK,r=proyek harga tetap per milestone,2027-03,380038724.765818
+L2.E7.OVH_PROYEK,r=layanan terkelola berlangganan,2027-03,46117363.072032
+L2.E7.BIAYA_KONTRAK,r=proyek harga tetap per milestone,2027-03,1873237593.729032
+L2.E7.BIAYA_KONTRAK,r=layanan terkelola berlangganan,2027-03,194590676.697588

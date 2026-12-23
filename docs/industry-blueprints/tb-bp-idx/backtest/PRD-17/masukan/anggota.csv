@@ -1,0 +1,47 @@
+dimensi,lingkup,anggota,atribut
+p,E2,ember dan tutup,
+p,E2,botol dan jeriken,
+p,E2,kantong film cetak,
+c,E2,distributor dan grosir,
+c,E2,pabrik pengguna kemasan,
+c,E2,ritel modern,
+s,E2,pencampuran,L3.PRD17.GRUP_STASIUN=LAIN;L3.PRD17.BASIS_UPAH_L3=BULANAN
+s,E2,molding,L3.PRD17.GRUP_STASIUN=SIKLUS;L3.PRD17.BASIS_UPAH_L3=BULANAN
+s,E2,ekstrusi film,L3.PRD17.GRUP_STASIUN=LAIN;L3.PRD17.BASIS_UPAH_L3=BULANAN
+s,E2,cetak dan laminasi,L3.PRD17.GRUP_STASIUN=LAIN;L3.PRD17.BASIS_UPAH_L3=BULANAN
+s,E2,potong dan kantong,L3.PRD17.GRUP_STASIUN=LAIN;L3.PRD17.BASIS_UPAH_L3=BORONG
+s,E2,uji dan kemas,L3.PRD17.GRUP_STASIUN=LAIN;L3.PRD17.BASIS_UPAH_L3=BORONG
+m,E2,resin,L3.PRD17.KELOMPOK_BAHAN=CAMPURAN
+m,E2,masterbatch,L3.PRD17.KELOMPOK_BAHAN=CAMPURAN
+m,E2,tinta cetak,L3.PRD17.KELOMPOK_BAHAN=PENOLONG
+m,E2,film laminasi,L3.PRD17.KELOMPOK_BAHAN=LAMINASI
+m,E2,perekat,L3.PRD17.KELOMPOK_BAHAN=PENOLONG
+j,E2,listrik,
+j,E2,gas,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan sanitasi,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,mesin injeksi dan tiup,L1.11.TUJUAN=PABRIK
+a,L1,cetakan dan silinder cetak,L1.11.TUJUAN=PABRIK;L3.PRD17.KELAS_CETAKAN=CETAKAN
+a,L1,mesin ekstrusi baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang barang jadi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

@@ -1,0 +1,31 @@
+nama,id,lama,baru
+tiket di muka tidak dikurangi refund,L3.OPS79.TIKET_DIMUKA_NETO, * (L1.0.SATU - L3.OPS79.REFUND_PCT[c]),
+dasar piutang tidak dikurangi tiket di muka yang diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+dasar PPN keluaran lupa tiket di muka yang diterima,L2.E5.IF_DASAR_PPN, + L2.E5.TERIMA_MUKA[c],
+pungutan penumpang dihitung sebelum potongan,L2.E5.PUNGUT," - L2.E5.DISKON[t,c]",
+beban penjualan kanal lupa biaya pembayaran,L3.OPS79.BEBAN_PENJUALAN_KANAL, + L3.OPS79.BIAYA_PEMBAYARAN[c],
+aset kontrak dibagi hari kerja,L2.E5.ASET_KONTRAK,L1.1.HARI_KAL,L1.1.HARI_KERJA
+penyisihan kondisi pengembalian lupa bagian yang diklaim dari deposit,L3.OPS79.PENYISIHAN_KEMBALI, - L3.OPS79.DEPOSIT_DIKLAIM_DIHARAPKAN,
+akresi provisi setahun dibebankan sebulan,L2.E5.AKRESI_PROVISI, / L1.0.BULAN_PER_TAHUN,
+kompensasi penumpang tidak masuk laba rugi,L2.E5.BLOK_PL_LAIN, - JUMLAH_o(L2.E5.BEBAN_DENDA[o]),
+PPN masukan lupa pekerjaan kondisi pengembalian,L2.E5.BLOK_PPN_MASUKAN, + L2.E5.PAKAI_PROVISI[o],
+tarif air dikalikan jam alat,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+listrik langsung terminal lupa indeks inflasi,L2.E5.ENERGI_T, * L1.1.IDX_INFL,
+km posisi kosong sebagai tambahan persen atas km bermuatan,L2.E6.JARAK_TOTAL,L2.E6.JARAK_MUAT[v] / (L1.0.SATU - L2.E6.KOSONG_PCT[v]),L2.E6.JARAK_MUAT[v] * (L1.0.SATU + L2.E6.KOSONG_PCT[v])
+target stok input armada memakai pemakaian bulan itu,L2.E6.STOK_TARGET,BERIKUT(L2.E6.PAKAI_M[m]),L2.E6.PAKAI_M[m]
+beban input armada dinilai harga beli bulan itu,L2.E6.BIAYA_INPUT,L2.E6.HARGA_RATA[m],L2.E6.HARGA_INPUT[m]
+kapal baru langsung tersedia di bulan pembelian,L2.E6.UNIT_TERSEDIA,AWAL(L2.E6.UNIT_AKHIR[v]),L2.E6.UNIT_AKHIR[v]
+amortisasi docking pembuka dihitung dari sisa saldo,L2.E6.DOCKING_AMORT_BUKA,L2.E6.DOCKING_BUKA_ASAL[v] / ,L2.E6.DOCKING_BUKA_AWAL[v] / 
+premi asuransi armada setahun dibebankan sebulan,L2.E6.POOL_ASURANSI, / L1.0.BULAN_PER_TAHUN,
+tarif bengkel dikalikan unit-hari terpakai,L2.E6.POOL_BENGKEL_GERAK,L2.E6.UNIT_HARI_SIAP[v],L2.E6.HARI_JALAN[v]
+upah awak armada tanpa porsi biaya bersama,L2.E6.UPAH_ARMADA,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E6.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+penyusutan hak guna di armada lupa porsi biaya bersama,L2.E6.POOL_PENY,(L1.12.PENY_ROU_TUJUAN[u=PABRIK] * L2.E6.PORSI_BERSAMA),L1.12.PENY_ROU_TUJUAN[u=PABRIK]
+overhead tunai armada lupa jasa prasarana,L2.E6.IF_OVH_TUNAI, + L2.E6.BEBAN_RUTE[v],
+PPN masukan lupa pembelian kapal dan docking,L2.E6.IF_DASAR_PPN_MASUKAN,L2.E6.IF_CAPEX_LAIN,L1.0.NOL
+uang jalan ikut overhead tunai,L2.E6.IF_OVH_TUNAI,L2.E6.BEBAN_SERVIS[v],L2.E6.BEBAN_SERVIS[v] + L2.E6.BEBAN_UJ[v]
+dasar penyusutan kapal baru memakai harga perolehan kumulatif,L2.E6.CAPEX_SUSUT,L2.E6.CAPEX_UNIT[v] - L2.E6.BRUTO_LEPAS[v],L2.E6.BRUTO_BARU[v]
+kapal baru memakai sisa umur kapal pembuka,L2.E6.PENY_UNIT_BARU,L2.E6.UMUR_UNIT[v],L2.E6.UNIT_SISA_UMUR[v]
+piutang klaim tidak dibatasi sebesar klaimnya,L2.E6.PIUTANG_KLAIM,"MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KAL)",L2.E6.HARI_KLAIM / L1.1.HARI_KAL
+piutang klaim lupa sisa klaim bulan lalu,L2.E6.PIUTANG_KLAIM,AWAL(JUMLAH_v(L2.E6.KLAIM_PULIH[v])),L1.0.NOL
+sisa klaim bulan lalu dibagi hari kalender bulan itu,L2.E6.PIUTANG_KLAIM,AWAL(L1.1.HARI_KAL),L1.1.HARI_KAL
+biaya makanan dinilai harga beli bulan itu,L2.E5.BIAYA_BAHAN_Q,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]

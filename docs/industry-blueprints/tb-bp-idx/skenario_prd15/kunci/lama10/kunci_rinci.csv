@@ -1,0 +1,388 @@
+id,indeks,periode,nilai
+L3.PRD15.HARGA_SERI,p=ubin keramik,2027-01,62000.000000
+L3.PRD15.HARGA_SERI,p=ubin granit porselen,2027-01,115000.000000
+L3.PRD15.REND_SORTIR,p=ubin keramik,2027-01,0.928000
+L3.PRD15.REND_SORTIR,p=ubin granit porselen,2027-01,0.913000
+L3.PRD15.REWORK_E3,p=ubin keramik,2027-01,0.026000
+L3.PRD15.REWORK_E3,p=ubin granit porselen,2027-01,0.036000
+L3.PRD15.HARGA_LANDED_E3,m=tanah liat,2027-01,390.000000
+L3.PRD15.HARGA_LANDED_E3,m=feldspar,2027-01,950.000000
+L3.PRD15.HARGA_LANDED_E3,m=pasir silika dan frit,2027-01,1210.000000
+L3.PRD15.HARGA_LANDED_E3,m=glasir,2027-01,9020.000000
+L3.PRD15.HARGA_LANDED_E3,m=tinta digital,2027-01,180000.000000
+L3.PRD15.HARGA_LANDED_E3,m=kemasan dan karton ubin,2027-01,3450.000000
+L3.PRD15.HARGA_LANDED_E2,m=slip tanah liat dan kaolin,2027-01,918.367347
+L3.PRD15.HARGA_LANDED_E2,m=feldspar dan silika sanitasi,2027-01,1696.969697
+L3.PRD15.HARGA_LANDED_E2,m=glasir sanitasi,2027-01,14950.000000
+L3.PRD15.HARGA_LANDED_E2,m=cetakan gips,2027-01,1500000.000000
+L3.PRD15.HARGA_LANDED_E2,m=kemasan sanitasi,2027-01,22500.000000
+L3.PRD15.HARGA_LANDED_E2,m=ubin lantai paket proyek,2027-01,49600.000000
+L3.PRD15.RESEP_CETAKAN,p=kloset,2027-01,0.011111
+L3.PRD15.RESEP_CETAKAN,p=wastafel dan perlengkapan,2027-01,0.009091
+L3.PRD15.RESEP_CETAKAN,p=paket kloset dan ubin proyek,2027-01,0.011111
+L2.E3.PDPT_NETO,p=ubin keramik|c=toko bangunan dan distributor,2027-01,1620432000.000000
+L2.E3.PDPT_NETO,p=ubin keramik|c=proyek dan pengembang,2027-01,699360000.000000
+L2.E3.PDPT_NETO,p=ubin keramik|c=transfer ke lini sanitasi,2027-01,50439244.239631
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=toko bangunan dan distributor,2027-01,704149600.000000
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=proyek dan pengembang,2027-01,535463000.000000
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=transfer ke lini sanitasi,2027-01,0.000000
+L2.E3.VOL_PROD,p=ubin keramik,2027-01,33114.006889
+L2.E3.VOL_PROD,p=ubin granit porselen,2027-01,9193.548387
+L2.E3.INPUT_UNIT,p=ubin keramik,2027-01,39722.667424
+L2.E3.INPUT_UNIT,p=ubin granit porselen,2027-01,11447.444572
+L2.E3.UTIL_PENENTU,,2027-01,0.761993
+L2.E3.BIAYA_SHIFT,s=giling dan spray dryer,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=press,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=glasir dan dekorasi,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=kiln,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=sortir,2027-01,0.000000
+L2.E3.UPAH_VARIABEL,,2027-01,22170624.314417
+L2.E3.BELI_RP,m=tanah liat,2027-01,88574216.462258
+L2.E3.BELI_RP,m=feldspar,2027-01,276027559.803720
+L2.E3.BELI_RP,m=pasir silika dan frit,2027-01,169673904.342884
+L2.E3.BELI_RP,m=glasir,2027-01,139066741.609837
+L2.E3.BELI_RP,m=tinta digital,2027-01,61045884.684416
+L2.E3.BELI_RP,m=kemasan dan karton ubin,2027-01,101264723.732563
+L2.E3.ENERGI,p=ubin keramik,2027-01,515220466.175028
+L2.E3.ENERGI,p=ubin granit porselen,2027-01,192411319.505432
+L2.E3.VOL_IKUTAN,b=ubin grade kedua,2027-01,2388.336090
+L2.E3.VOL_IKUTAN,b=afal dan pecahan,2027-01,477.667218
+L2.E3.KREDIT_IKUTAN,p=ubin keramik,2027-01,54666657.924762
+L2.E3.KREDIT_IKUTAN,p=ubin granit porselen,2027-01,18511959.862912
+L2.E3.PDPT_IKUTAN,b=ubin grade kedua,2027-01,86635395.612468
+L2.E3.PDPT_IKUTAN,b=afal dan pecahan,2027-01,839353.830385
+L2.E3.HPP_IKUTAN,b=ubin grade kedua,2027-01,81749785.821006
+L2.E3.HPP_IKUTAN,b=afal dan pecahan,2027-01,671483.064308
+L2.E3.IDLE,,2027-01,26126143.718052
+L2.E3.OVH_PRODUK,p=ubin keramik,2027-01,247280112.446793
+L2.E3.OVH_PRODUK,p=ubin granit porselen,2027-01,85023598.526558
+L2.E3.UPAH_PRODUK,p=ubin keramik,2027-01,238961865.888485
+L2.E3.UPAH_PRODUK,p=ubin granit porselen,2027-01,79942381.455975
+L2.E3.HPP_UNIT,p=ubin keramik,2027-01,48115.258870
+L2.E3.HPP_UNIT,p=ubin granit porselen,2027-01,67696.929921
+L2.E3.HPP,p=ubin keramik,2027-01,2069770253.466763
+L2.E3.HPP,p=ubin granit porselen,2027-01,812363159.052493
+L2.E3.IF_PDPT_INTERNAL,,2027-01,50439244.239631
+L2.E3.IF_HPP,,2027-01,2990680825.122622
+L2.E2.PDPT_NETO,p=kloset|c=toko bangunan dan distributor,2027-01,774950400.000000
+L2.E2.PDPT_NETO,p=kloset|c=proyek dan pengembang,2027-01,390698000.000000
+L2.E2.PDPT_NETO,p=wastafel dan perlengkapan|c=toko bangunan dan distributor,2027-01,299376000.000000
+L2.E2.PDPT_NETO,p=wastafel dan perlengkapan|c=proyek dan pengembang,2027-01,125875000.000000
+L2.E2.PDPT_NETO,p=paket kloset dan ubin proyek|c=toko bangunan dan distributor,2027-01,0.000000
+L2.E2.PDPT_NETO,p=paket kloset dan ubin proyek|c=proyek dan pengembang,2027-01,340560000.000000
+L2.E2.VOL_PROD,p=kloset,2027-01,1583.870968
+L2.E2.VOL_PROD,p=wastafel dan perlengkapan,2027-01,1327.419355
+L2.E2.VOL_PROD,p=paket kloset dan ubin proyek,2027-01,346.774194
+L2.E2.INPUT_STASIUN,p=kloset|s=slip casting,2027-01,1943.566015
+L2.E2.INPUT_STASIUN,p=kloset|s=pengeringan dan rapikan,2027-01,1865.823374
+L2.E2.INPUT_STASIUN,p=kloset|s=glasir sanitasi,2027-01,1772.532206
+L2.E2.INPUT_STASIUN,p=kloset|s=pembakaran sanitasi,2027-01,1737.081561
+L2.E2.INPUT_STASIUN,p=kloset|s=sortir sanitasi,2027-01,1632.856668
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=slip casting,2027-01,1522.408282
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=pengeringan dan rapikan,2027-01,1476.736034
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=glasir sanitasi,2027-01,1432.433953
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=pembakaran sanitasi,2027-01,1410.947443
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=sortir sanitasi,2027-01,1354.509546
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=slip casting,2027-01,421.184060
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=pengeringan dan rapikan,2027-01,404.336698
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=glasir sanitasi,2027-01,384.119863
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=pembakaran sanitasi,2027-01,376.437466
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=sortir sanitasi,2027-01,353.851218
+L2.E2.UTIL_PENENTU,,2027-01,0.902846
+L2.E2.BIAYA_SHIFT,s=slip casting,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=pengeringan dan rapikan,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=glasir sanitasi,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=pembakaran sanitasi,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=sortir sanitasi,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=kloset,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=wastafel dan perlengkapan,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=paket kloset dan ubin proyek,2027-01,0.000000
+L2.E2.UPAH_VARIABEL,,2027-01,36392374.593017
+L2.E2.UPAH_PRODUK,p=kloset,2027-01,117516672.970802
+L2.E2.UPAH_PRODUK,p=wastafel dan perlengkapan,2027-01,69107557.538133
+L2.E2.UPAH_PRODUK,p=paket kloset dan ubin proyek,2027-01,25978601.054039
+L2.E2.PAKAI_M,m=slip tanah liat dan kaolin,2027-01,49367.979650
+L2.E2.PAKAI_M,m=feldspar dan silika sanitasi,2027-01,19008.573023
+L2.E2.PAKAI_M,m=glasir sanitasi,2027-01,3818.495506
+L2.E2.PAKAI_M,m=cetakan gips,2027-01,37.915773
+L2.E2.PAKAI_M,m=kemasan sanitasi,2027-01,3676.764980
+L2.E2.PAKAI_M,m=ubin lantai paket proyek,2027-01,1050.725806
+L2.E2.BELI_RP,m=slip tanah liat dan kaolin,2027-01,40532275.568916
+L2.E2.BELI_RP,m=feldspar dan silika sanitasi,2027-01,34471451.098732
+L2.E2.BELI_RP,m=glasir sanitasi,2027-01,62908952.172697
+L2.E2.BELI_RP,m=cetakan gips,2027-01,65183336.837285
+L2.E2.BELI_RP,m=kemasan sanitasi,2027-01,101887416.477753
+L2.E2.BELI_RP,m=ubin lantai paket proyek,2027-01,50439244.239631
+L2.E2.ENERGI,p=kloset,2027-01,71801417.160209
+L2.E2.ENERGI,p=wastafel dan perlengkapan,2027-01,27909470.805538
+L2.E2.ENERGI,p=paket kloset dan ubin proyek,2027-01,15559858.627501
+L2.E2.PDPT_GRADE2,p=kloset,2027-01,47839441.269931
+L2.E2.PDPT_GRADE2,p=wastafel dan perlengkapan,2027-01,8189534.952001
+L2.E2.PDPT_GRADE2,p=paket kloset dan ubin proyek,2027-01,9896512.296457
+L2.E2.OVH_PRODUK,p=kloset,2027-01,119660132.996122
+L2.E2.OVH_PRODUK,p=wastafel dan perlengkapan,2027-01,68065533.246629
+L2.E2.OVH_PRODUK,p=paket kloset dan ubin proyek,2027-01,26522033.821159
+L2.E2.HPP_UNIT,p=kloset,2027-01,323341.944865
+L2.E2.HPP_UNIT,p=wastafel dan perlengkapan,2027-01,163159.737055
+L2.E2.HPP_UNIT,p=paket kloset dan ubin proyek,2027-01,451792.076408
+L2.E2.HPP,p=kloset,2027-01,679018084.216237
+L2.E2.HPP,p=wastafel dan perlengkapan,2027-01,277371552.993374
+L2.E2.HPP,p=paket kloset dan ubin proyek,2027-01,180716830.563054
+L3.PRD15.HARGA_SERI,p=ubin keramik,2027-02,62000.000000
+L3.PRD15.HARGA_SERI,p=ubin granit porselen,2027-02,115000.000000
+L3.PRD15.REND_SORTIR,p=ubin keramik,2027-02,0.928000
+L3.PRD15.REND_SORTIR,p=ubin granit porselen,2027-02,0.913000
+L3.PRD15.REWORK_E3,p=ubin keramik,2027-02,0.026000
+L3.PRD15.REWORK_E3,p=ubin granit porselen,2027-02,0.036000
+L3.PRD15.HARGA_LANDED_E3,m=tanah liat,2027-02,390.000000
+L3.PRD15.HARGA_LANDED_E3,m=feldspar,2027-02,950.000000
+L3.PRD15.HARGA_LANDED_E3,m=pasir silika dan frit,2027-02,1210.000000
+L3.PRD15.HARGA_LANDED_E3,m=glasir,2027-02,9020.000000
+L3.PRD15.HARGA_LANDED_E3,m=tinta digital,2027-02,180000.000000
+L3.PRD15.HARGA_LANDED_E3,m=kemasan dan karton ubin,2027-02,3450.000000
+L3.PRD15.HARGA_LANDED_E2,m=slip tanah liat dan kaolin,2027-02,918.367347
+L3.PRD15.HARGA_LANDED_E2,m=feldspar dan silika sanitasi,2027-02,1696.969697
+L3.PRD15.HARGA_LANDED_E2,m=glasir sanitasi,2027-02,14950.000000
+L3.PRD15.HARGA_LANDED_E2,m=cetakan gips,2027-02,1500000.000000
+L3.PRD15.HARGA_LANDED_E2,m=kemasan sanitasi,2027-02,22500.000000
+L3.PRD15.HARGA_LANDED_E2,m=ubin lantai paket proyek,2027-02,49600.000000
+L3.PRD15.RESEP_CETAKAN,p=kloset,2027-02,0.011111
+L3.PRD15.RESEP_CETAKAN,p=wastafel dan perlengkapan,2027-02,0.009091
+L3.PRD15.RESEP_CETAKAN,p=paket kloset dan ubin proyek,2027-02,0.011111
+L2.E3.PDPT_NETO,p=ubin keramik|c=toko bangunan dan distributor,2027-02,1296345600.000000
+L2.E3.PDPT_NETO,p=ubin keramik|c=proyek dan pengembang,2027-02,559488000.000000
+L2.E3.PDPT_NETO,p=ubin keramik|c=transfer ke lini sanitasi,2027-02,63016021.066491
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=toko bangunan dan distributor,2027-02,563319680.000000
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=proyek dan pengembang,2027-02,428370400.000000
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=transfer ke lini sanitasi,2027-02,0.000000
+L2.E3.VOL_PROD,p=ubin keramik,2027-02,46913.113929
+L2.E3.VOL_PROD,p=ubin granit porselen,2027-02,12977.880184
+L2.E3.INPUT_UNIT,p=ubin keramik,2027-02,56275.703170
+L2.E3.INPUT_UNIT,p=ubin granit porselen,2027-02,16159.545566
+L2.E3.UTIL_PENENTU,,2027-02,1.172216
+L2.E3.BIAYA_SHIFT,s=giling dan spray dryer,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=press,2027-02,47250000.000000
+L2.E3.BIAYA_SHIFT,s=glasir dan dekorasi,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=kiln,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=sortir,2027-02,0.000000
+L2.E3.UPAH_VARIABEL,,2027-02,31384717.855009
+L2.E3.BELI_RP,m=tanah liat,2027-02,326749688.292736
+L2.E3.BELI_RP,m=feldspar,2027-02,375515591.735122
+L2.E3.BELI_RP,m=pasir silika dan frit,2027-02,254628633.359973
+L2.E3.BELI_RP,m=glasir,2027-02,287604678.221441
+L2.E3.BELI_RP,m=tinta digital,2027-02,101399941.537825
+L2.E3.BELI_RP,m=kemasan dan karton ubin,2027-02,159320564.191125
+L2.E3.ENERGI,p=ubin keramik,2027-02,733570222.769188
+L2.E3.ENERGI,p=ubin granit porselen,2027-02,272971479.589551
+L2.E3.VOL_IKUTAN,b=ubin grade kedua,2027-02,3380.518964
+L2.E3.VOL_IKUTAN,b=afal dan pecahan,2027-02,676.103793
+L2.E3.KREDIT_IKUTAN,p=ubin keramik,2027-02,77447080.322738
+L2.E3.KREDIT_IKUTAN,p=ubin granit porselen,2027-02,26132020.734803
+L2.E3.PDPT_IKUTAN,b=ubin grade kedua,2027-02,103796228.048833
+L2.E3.PDPT_IKUTAN,b=afal dan pecahan,2027-02,993622.663582
+L2.E3.HPP_IKUTAN,b=ubin grade kedua,2027-02,98346202.828171
+L2.E3.HPP_IKUTAN,b=afal dan pecahan,2027-02,794898.130865
+L2.E3.IDLE,,2027-02,0.000000
+L2.E3.OVH_PRODUK,p=ubin keramik,2027-02,303760222.092523
+L2.E3.OVH_PRODUK,p=ubin granit porselen,2027-02,104155051.154682
+L2.E3.UPAH_PRODUK,p=ubin keramik,2027-02,282587718.844163
+L2.E3.UPAH_PRODUK,p=ubin granit porselen,2027-02,94197598.867727
+L2.E3.HPP_UNIT,p=ubin keramik,2027-02,48369.297878
+L2.E3.HPP_UNIT,p=ubin granit porselen,2027-02,63635.586247
+L2.E3.HPP,p=ubin keramik,2027-02,1686660842.044298
+L2.E3.HPP,p=ubin granit porselen,2027-02,610901627.968001
+L2.E3.IF_PDPT_INTERNAL,,2027-02,63016021.066491
+L2.E3.IF_HPP,,2027-02,2396703570.971336
+L2.E2.PDPT_NETO,p=kloset|c=toko bangunan dan distributor,2027-02,619960320.000000
+L2.E2.PDPT_NETO,p=kloset|c=proyek dan pengembang,2027-02,312558400.000000
+L2.E2.PDPT_NETO,p=wastafel dan perlengkapan|c=toko bangunan dan distributor,2027-02,239500800.000000
+L2.E2.PDPT_NETO,p=wastafel dan perlengkapan|c=proyek dan pengembang,2027-02,100700000.000000
+L2.E2.PDPT_NETO,p=paket kloset dan ubin proyek|c=toko bangunan dan distributor,2027-02,0.000000
+L2.E2.PDPT_NETO,p=paket kloset dan ubin proyek|c=proyek dan pengembang,2027-02,255420000.000000
+L2.E2.VOL_PROD,p=kloset,2027-02,2274.700461
+L2.E2.VOL_PROD,p=wastafel dan perlengkapan,2027-02,1839.723502
+L2.E2.VOL_PROD,p=paket kloset dan ubin proyek,2027-02,374.654378
+L2.E2.INPUT_STASIUN,p=kloset|s=slip casting,2027-02,2791.281992
+L2.E2.INPUT_STASIUN,p=kloset|s=pengeringan dan rapikan,2027-02,2679.630712
+L2.E2.INPUT_STASIUN,p=kloset|s=glasir sanitasi,2027-02,2545.649177
+L2.E2.INPUT_STASIUN,p=kloset|s=pembakaran sanitasi,2027-02,2494.736193
+L2.E2.INPUT_STASIUN,p=kloset|s=sortir sanitasi,2027-02,2345.052021
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=slip casting,2027-02,2109.966445
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=pengeringan dan rapikan,2027-02,2046.667452
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=glasir sanitasi,2027-02,1985.267428
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=pembakaran sanitasi,2027-02,1955.488417
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=sortir sanitasi,2027-02,1877.268880
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=slip casting,2027-02,455.046699
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=pengeringan dan rapikan,2027-02,436.844831
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=glasir sanitasi,2027-02,415.002590
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=pembakaran sanitasi,2027-02,406.702538
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=sortir sanitasi,2027-02,382.300386
+L2.E2.UTIL_PENENTU,,2027-02,1.348293
+L2.E2.BIAYA_SHIFT,s=slip casting,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=pengeringan dan rapikan,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=glasir sanitasi,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=pembakaran sanitasi,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=sortir sanitasi,2027-02,26250000.000000
+L2.E2.SHIFT_PRODUK,p=kloset,2027-02,15348257.671152
+L2.E2.SHIFT_PRODUK,p=wastafel dan perlengkapan,2027-02,8191092.343349
+L2.E2.SHIFT_PRODUK,p=paket kloset dan ubin proyek,2027-02,2710649.985499
+L2.E2.UPAH_VARIABEL,,2027-02,50146731.664809
+L2.E2.UPAH_PRODUK,p=kloset,2027-02,144307611.150226
+L2.E2.UPAH_PRODUK,p=wastafel dan perlengkapan,2027-02,82749734.194137
+L2.E2.UPAH_PRODUK,p=paket kloset dan ubin proyek,2027-02,24132866.463565
+L2.E2.PAKAI_M,m=slip tanah liat dan kaolin,2027-02,67911.284424
+L2.E2.PAKAI_M,m=feldspar dan silika sanitasi,2027-02,26148.459349
+L2.E2.PAKAI_M,m=glasir sanitasi,2027-02,5253.664800
+L2.E2.PAKAI_M,m=cetakan gips,2027-02,52.224445
+L2.E2.PAKAI_M,m=kemasan sanitasi,2027-02,5066.566924
+L2.E2.PAKAI_M,m=ubin lantai paket proyek,2027-02,1135.202765
+L2.E2.BELI_RP,m=slip tanah liat dan kaolin,2027-02,67303986.727752
+L2.E2.BELI_RP,m=feldspar dan silika sanitasi,2027-02,48587783.260961
+L2.E2.BELI_RP,m=glasir sanitasi,2027-02,83476821.196228
+L2.E2.BELI_RP,m=cetakan gips,2027-02,85336562.888055
+L2.E2.BELI_RP,m=kemasan sanitasi,2027-02,118979472.634548
+L2.E2.BELI_RP,m=ubin lantai paket proyek,2027-02,63016021.066491
+L2.E2.ENERGI,p=kloset,2027-02,103634294.477954
+L2.E2.ENERGI,p=wastafel dan perlengkapan,2027-02,38874254.572685
+L2.E2.ENERGI,p=paket kloset dan ubin proyek,2027-02,16894904.836517
+L2.E2.PDPT_GRADE2,p=kloset,2027-02,68705343.628894
+L2.E2.PDPT_GRADE2,p=wastafel dan perlengkapan,2027-02,11350203.588050
+L2.E2.PDPT_GRADE2,p=paket kloset dan ubin proyek,2027-02,10692178.733581
+L2.E2.OVH_PRODUK,p=kloset,2027-02,141637849.534308
+L2.E2.OVH_PRODUK,p=wastafel dan perlengkapan,2027-02,77660539.455393
+L2.E2.OVH_PRODUK,p=paket kloset dan ubin proyek,2027-02,23797874.524492
+L2.E2.HPP_UNIT,p=kloset,2027-02,279508.895683
+L2.E2.HPP_UNIT,p=wastafel dan perlengkapan,2027-02,164511.504868
+L2.E2.HPP_UNIT,p=paket kloset dan ubin proyek,2027-02,422367.642227
+L2.E2.HPP,p=kloset,2027-02,469574944.746737
+L2.E2.HPP,p=wastafel dan perlengkapan,2027-02,223735646.620828
+L2.E2.HPP,p=paket kloset dan ubin proyek,2027-02,126710292.667998
+L3.PRD15.HARGA_SERI,p=ubin keramik,2027-03,62000.000000
+L3.PRD15.HARGA_SERI,p=ubin granit porselen,2027-03,115000.000000
+L3.PRD15.REND_SORTIR,p=ubin keramik,2027-03,0.928000
+L3.PRD15.REND_SORTIR,p=ubin granit porselen,2027-03,0.913000
+L3.PRD15.REWORK_E3,p=ubin keramik,2027-03,0.026000
+L3.PRD15.REWORK_E3,p=ubin granit porselen,2027-03,0.036000
+L3.PRD15.HARGA_LANDED_E3,m=tanah liat,2027-03,390.000000
+L3.PRD15.HARGA_LANDED_E3,m=feldspar,2027-03,990.000000
+L3.PRD15.HARGA_LANDED_E3,m=pasir silika dan frit,2027-03,1210.000000
+L3.PRD15.HARGA_LANDED_E3,m=glasir,2027-03,9020.000000
+L3.PRD15.HARGA_LANDED_E3,m=tinta digital,2027-03,180000.000000
+L3.PRD15.HARGA_LANDED_E3,m=kemasan dan karton ubin,2027-03,3450.000000
+L3.PRD15.HARGA_LANDED_E2,m=slip tanah liat dan kaolin,2027-03,948.979592
+L3.PRD15.HARGA_LANDED_E2,m=feldspar dan silika sanitasi,2027-03,1696.969697
+L3.PRD15.HARGA_LANDED_E2,m=glasir sanitasi,2027-03,14950.000000
+L3.PRD15.HARGA_LANDED_E2,m=cetakan gips,2027-03,1500000.000000
+L3.PRD15.HARGA_LANDED_E2,m=kemasan sanitasi,2027-03,22500.000000
+L3.PRD15.HARGA_LANDED_E2,m=ubin lantai paket proyek,2027-03,49600.000000
+L3.PRD15.RESEP_CETAKAN,p=kloset,2027-03,0.011111
+L3.PRD15.RESEP_CETAKAN,p=wastafel dan perlengkapan,2027-03,0.009091
+L3.PRD15.RESEP_CETAKAN,p=paket kloset dan ubin proyek,2027-03,0.011111
+L2.E3.PDPT_NETO,p=ubin keramik|c=toko bangunan dan distributor,2027-03,1814883840.000000
+L2.E3.PDPT_NETO,p=ubin keramik|c=proyek dan pengembang,2027-03,780952000.000000
+L2.E3.PDPT_NETO,p=ubin keramik|c=transfer ke lini sanitasi,2027-03,67237898.196182
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=toko bangunan dan distributor,2027-03,784623840.000000
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=proyek dan pengembang,2027-03,599718560.000000
+L2.E3.PDPT_NETO,p=ubin granit porselen|c=transfer ke lini sanitasi,2027-03,0.000000
+L2.E3.VOL_PROD,p=ubin keramik,2027-03,45013.049598
+L2.E3.VOL_PROD,p=ubin granit porselen,2027-03,12473.732719
+L2.E3.INPUT_UNIT,p=ubin keramik,2027-03,53996.437367
+L2.E3.INPUT_UNIT,p=ubin granit porselen,2027-03,15531.800987
+L2.E3.UTIL_PENENTU,,2027-03,0.995443
+L2.E3.BIAYA_SHIFT,s=giling dan spray dryer,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=press,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=glasir dan dekorasi,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=kiln,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=sortir,2027-03,0.000000
+L2.E3.UPAH_VARIABEL,,2027-03,30124946.284525
+L2.E3.BELI_RP,m=tanah liat,2027-03,272741181.995078
+L2.E3.BELI_RP,m=feldspar,2027-03,317414132.196897
+L2.E3.BELI_RP,m=pasir silika dan frit,2027-03,206534501.318004
+L2.E3.BELI_RP,m=glasir,2027-03,246976376.448554
+L2.E3.BELI_RP,m=tinta digital,2027-03,82247555.397848
+L2.E3.BELI_RP,m=kemasan dan karton ubin,2027-03,140733818.166246
+L2.E3.ENERGI,p=ubin keramik,2027-03,707378624.141126
+L2.E3.ENERGI,p=ubin granit porselen,2027-03,263679283.061488
+L2.E3.VOL_IKUTAN,b=ubin grade kedua,2027-03,3245.013540
+L2.E3.VOL_IKUTAN,b=afal dan pecahan,2027-03,649.002708
+L2.E3.KREDIT_IKUTAN,p=ubin keramik,2027-03,74310336.190175
+L2.E3.KREDIT_IKUTAN,p=ubin granit porselen,2027-03,25116878.675153
+L2.E3.PDPT_IKUTAN,b=ubin grade kedua,2027-03,111018343.414259
+L2.E3.PDPT_IKUTAN,b=afal dan pecahan,2027-03,1007150.515753
+L2.E3.HPP_IKUTAN,b=ubin grade kedua,2027-03,105351459.814357
+L2.E3.HPP_IKUTAN,b=afal dan pecahan,2027-03,805720.412602
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.OVH_PRODUK,p=ubin keramik,2027-03,302423871.652626
+L2.E3.OVH_PRODUK,p=ubin granit porselen,2027-03,103872197.349510
+L2.E3.UPAH_PRODUK,p=ubin keramik,2027-03,260306475.698427
+L2.E3.UPAH_PRODUK,p=ubin granit porselen,2027-03,86920060.254994
+L2.E3.HPP_UNIT,p=ubin keramik,2027-03,49011.426378
+L2.E3.HPP_UNIT,p=ubin granit porselen,2027-03,63607.847713
+L2.E3.HPP,p=ubin keramik,2027-03,2369977065.916286
+L2.E3.HPP,p=ubin granit porselen,2027-03,852345159.347795
+L2.E3.IF_PDPT_INTERNAL,,2027-03,67237898.196182
+L2.E3.IF_HPP,,2027-03,3328479405.491040
+L2.E2.PDPT_NETO,p=kloset|c=toko bangunan dan distributor,2027-03,869051520.000000
+L2.E2.PDPT_NETO,p=kloset|c=proyek dan pengembang,2027-03,435349200.000000
+L2.E2.PDPT_NETO,p=wastafel dan perlengkapan|c=toko bangunan dan distributor,2027-03,334303200.000000
+L2.E2.PDPT_NETO,p=wastafel dan perlengkapan|c=proyek dan pengembang,2027-03,140980000.000000
+L2.E2.PDPT_NETO,p=paket kloset dan ubin proyek|c=toko bangunan dan distributor,2027-03,0.000000
+L2.E2.PDPT_NETO,p=paket kloset dan ubin proyek|c=proyek dan pengembang,2027-03,408672000.000000
+L2.E2.VOL_PROD,p=kloset,2027-03,2187.557604
+L2.E2.VOL_PROD,p=wastafel dan perlengkapan,2027-03,1768.663594
+L2.E2.VOL_PROD,p=paket kloset dan ubin proyek,2027-03,463.410138
+L2.E2.INPUT_STASIUN,p=kloset|s=slip casting,2027-03,2684.349105
+L2.E2.INPUT_STASIUN,p=kloset|s=pengeringan dan rapikan,2027-03,2576.975140
+L2.E2.INPUT_STASIUN,p=kloset|s=glasir sanitasi,2027-03,2448.126383
+L2.E2.INPUT_STASIUN,p=kloset|s=pembakaran sanitasi,2027-03,2399.163856
+L2.E2.INPUT_STASIUN,p=kloset|s=sortir sanitasi,2027-03,2255.214024
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=slip casting,2027-03,2028.468317
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=pengeringan dan rapikan,2027-03,1967.614268
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=glasir sanitasi,2027-03,1908.585840
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=pembakaran sanitasi,2027-03,1879.957052
+L2.E2.INPUT_STASIUN,p=wastafel dan perlengkapan|s=sortir sanitasi,2027-03,1804.758770
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=slip casting,2027-03,562.847430
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=pengeringan dan rapikan,2027-03,540.333533
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=glasir sanitasi,2027-03,513.316856
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=pembakaran sanitasi,2027-03,503.050519
+L2.E2.INPUT_STASIUN,p=paket kloset dan ubin proyek|s=sortir sanitasi,2027-03,472.867488
+L2.E2.UTIL_PENENTU,,2027-03,1.180807
+L2.E2.BIAYA_SHIFT,s=slip casting,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=pengeringan dan rapikan,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=glasir sanitasi,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=pembakaran sanitasi,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=sortir sanitasi,2027-03,26250000.000000
+L2.E2.SHIFT_PRODUK,p=kloset,2027-03,14909202.340187
+L2.E2.SHIFT_PRODUK,p=wastafel dan perlengkapan,2027-03,7954164.108544
+L2.E2.SHIFT_PRODUK,p=paket kloset dan ubin proyek,2027-03,3386633.551269
+L2.E2.UPAH_VARIABEL,,2027-03,49391866.971176
+L2.E2.UPAH_PRODUK,p=kloset,2027-03,129222425.872949
+L2.E2.UPAH_PRODUK,p=wastafel dan perlengkapan,2027-03,74461631.190745
+L2.E2.UPAH_PRODUK,p=paket kloset dan ubin proyek,2027-03,27800300.238586
+L2.E2.PAKAI_M,m=slip tanah liat dan kaolin,2027-03,67359.537011
+L2.E2.PAKAI_M,m=feldspar dan silika sanitasi,2027-03,25936.015351
+L2.E2.PAKAI_M,m=glasir sanitasi,2027-03,5207.342309
+L2.E2.PAKAI_M,m=cetakan gips,2027-03,51.525957
+L2.E2.PAKAI_M,m=kemasan sanitasi,2027-03,4989.551986
+L2.E2.PAKAI_M,m=ubin lantai paket proyek,2027-03,1404.132719
+L2.E2.BELI_RP,m=slip tanah liat dan kaolin,2027-03,58399540.287563
+L2.E2.BELI_RP,m=feldspar dan silika sanitasi,2027-03,39449110.347775
+L2.E2.BELI_RP,m=glasir sanitasi,2027-03,72468447.182046
+L2.E2.BELI_RP,m=cetakan gips,2027-03,69275105.680257
+L2.E2.BELI_RP,m=kemasan sanitasi,2027-03,106444733.745982
+L2.E2.BELI_RP,m=ubin lantai paket proyek,2027-03,67237898.196182
+L2.E2.ENERGI,p=kloset,2027-03,100162426.990191
+L2.E2.ENERGI,p=wastafel dan perlengkapan,2027-03,37559587.694808
+L2.E2.ENERGI,p=paket kloset dan ubin proyek,2027-03,21001800.596703
+L2.E2.PDPT_GRADE2,p=kloset,2027-03,66073269.627106
+L2.E2.PDPT_GRADE2,p=wastafel dan perlengkapan,2027-03,10911798.349516
+L2.E2.PDPT_GRADE2,p=paket kloset dan ubin proyek,2027-03,13225159.821019
+L2.E2.OVH_PRODUK,p=kloset,2027-03,138002510.872946
+L2.E2.OVH_PRODUK,p=wastafel dan perlengkapan,2027-03,75659643.816571
+L2.E2.OVH_PRODUK,p=paket kloset dan ubin proyek,2027-03,29586436.765452
+L2.E2.HPP_UNIT,p=kloset,2027-03,276110.960612
+L2.E2.HPP_UNIT,p=wastafel dan perlengkapan,2027-03,168188.979707
+L2.E2.HPP_UNIT,p=paket kloset dan ubin proyek,2027-03,415572.862880
+L2.E2.HPP,p=kloset,2027-03,648860757.437189
+L2.E2.HPP,p=wastafel dan perlengkapan,2027-03,319559061.443153
+L2.E2.HPP,p=paket kloset dan ubin proyek,2027-03,199474974.182588

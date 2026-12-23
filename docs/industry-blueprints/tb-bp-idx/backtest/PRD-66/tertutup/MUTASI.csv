@@ -1,0 +1,29 @@
+nama,id,lama,baru
+shift tambahan tidak dibulatkan ke atas,L2.E2.SHIFT_AKTIF,BULAT_ATAS(L2.E2.KURANG_JAM[s] / L2.E2.JAM_PER_SHIFT[s]),(L2.E2.KURANG_JAM[s] / L2.E2.JAM_PER_SHIFT[s])
+biaya shift tanpa indeks upah,L2.E2.BIAYA_SHIFT, * L1.1.IDX_UPAH,
+biaya shift tidak dibayar lewat upah,L2.E2.IF_UPAH_VARIABEL, + JUMLAH_s(L2.E2.BIAYA_SHIFT[s]),
+overhead tetap diserap lebih dari 100%,L2.E2.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E2.UTIL_PENENTU / L2.E2.KAP_NORMAL)",(L2.E2.UTIL_PENENTU / L2.E2.KAP_NORMAL)
+energi per unit masuk stasiun,L2.E2.ENERGI,"L2.E2.OUTPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT","L2.E2.INPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT"
+tarif listrik memakai jam orang,L2.E2.POOL_LISTRIK_GERAK,JUMLAH_p(L2.E2.JAM_MESIN_P[p]),JUMLAH_p(L2.E2.JAM_ORANG_P[p])
+bagian mengikuti kegiatan tidak masuk overhead per produk,L2.E2.OVH_PRODUK, + L2.E2.OVH_GERAK[p],
+sisa upah langsung dibagi menurut jam mesin,L2.E2.UPAH_PRODUK,L2.E2.JAM_ORANG_P[p] / JUMLAH_p(L2.E2.JAM_ORANG_P[p]),L2.E2.JAM_MESIN_P[p] / JUMLAH_p(L2.E2.JAM_MESIN_P[p])
+borongan dibayar per unit masuk,L2.E2.UPAH_VARIABEL,"L2.E2.OUTPUT_STASIUN[p,s: L2.E2.BASIS_UPAH=BORONG] * L2.E2.TARIF_BORONG_SELISIH[p,s]","L2.E2.INPUT_STASIUN[p,s: L2.E2.BASIS_UPAH=BORONG] * L2.E2.TARIF_BORONG_SELISIH[p,s]"
+bahan PROSES dari unit masuk stasiun titik pakai,L2.E2.PAKAI_STD,"JUMLAH_s(L2.E2.OUTPUT_STASIUN[p,s: L2.E2.STASIUN_PROSES=YA])","JUMLAH_s(L2.E2.INPUT_STASIUN[p,s: L2.E2.STASIUN_PROSES=YA])"
+bahan basis BAGUS dari input produksi,L2.E2.PAKAI_STD,"JIKA(SAMA(L2.E2.BASIS_PAKAI[m], BAGUS), L2.E2.VOL_PROD[p]","JIKA(SAMA(L2.E2.BASIS_PAKAI[m], BAGUS), L2.E2.INPUT_UNIT[p]"
+target stok bahan memakai bulan berjalan,L2.E2.STOK_TARGET,BERIKUT(L2.E2.PAKAI_M[m]),L2.E2.PAKAI_M[m]
+retur dihitung dari pendapatan kotor,L2.E2.RETUR,"(L2.E2.PDPT_KOTOR[p,c] - L2.E2.DISKON[p,c]) * ","L2.E2.PDPT_KOTOR[p,c] * "
+penghapusan dari target stok akhir,L2.E2.UNIT_HAPUS,AWAL(L2.E2.STOK_JADI_UNIT[p]),L2.E2.STOK_JADI_TARGET[p]
+pita rusak tidak ikut terpakai,L2.E2.PITA_PAKAI_UNIT, * (L1.0.SATU + L2.E2.PUNGUT_RUSAK_PCT[p]),
+porsi lunas keluar tetap memakai pita,L2.E2.PITA_PAKAI_UNIT, * (L1.0.SATU - L2.E2.PUNGUT_PORSI_KELUAR[p]),
+nilai pita tanpa pajak rokok,L2.E2.PUNGUT_NILAI_UNIT, * (L1.0.SATU + L2.E2.PUNGUT_PAJAK_PCT[p]),
+pengembalian cukai barang musnah diabaikan,L2.E2.BEBAN_CUKAI_HAPUS, * (L1.0.SATU - L2.E2.PUNGUT_REFUND_PCT[p]),
+utang cukai tanpa porsi ditunda,L2.E2.UTANG_CUKAI, * L2.E2.PUNGUT_TUNDA_PCT[p],
+jaminan hanya atas utang cukai,L2.E2.BEBAN_JAMINAN_CUKAI, + L2.E2.UTANG_PAJAK_ROKOK[p],
+NRV dibanding biaya tanpa cukai melekat,L2.E2.CAD_TARGET, + L2.E2.RATA_JADI_PUNGUT[p],
+dasar PPN hasil tembakau tanpa dibagi tarif umum,L2.E2.PPN_HT_SELISIH, / L1.13.TARIF_PPN,
+tarif borongan per pak tanpa batang per pak,L3.PRD66.TARIF_PAK_BORONG,L3.PRD66.TARIF_SATUAN_BORONG[p] * L3.PRD66.ISI_PAK[p] / ,L3.PRD66.TARIF_SATUAN_BORONG[p] / 
+resep daun mengabaikan porsi cengkeh,L3.PRD66.RESEP_DAUN, * (L1.0.SATU - L3.PRD66.PORSI_CENGKEH[p]),
+hari persediaan daun tanpa hari pematangan,L3.PRD66.DIO_DAUN, + L3.PRD66.HARI_MATANG,
+upah borongan dibebankan ke semua produk dengan tarif rata-rata stasiun,L2.E2.UPAH_VAR_PRODUK,"(L2.E2.TARIF_BORONG[s] + L2.E2.TARIF_BORONG_SELISIH[p,s])",L3.PRD66.TARIF_BORONG_LINTING
+tarif rata-rata linting dibobot unit masuk,L3.PRD66.TARIF_BORONG_LINTING,"L2.E2.OUTPUT_STASIUN[p,s=linting] * L3.PRD66.TARIF_PAK_BORONG[p]","L2.E2.INPUT_STASIUN[p,s=linting] * L3.PRD66.TARIF_PAK_BORONG[p]"
+energi proses tidak ikut biaya konversi diserap,L2.E2.BIAYA_KONVERSI, + L2.E2.ENERGI[p],

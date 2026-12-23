@@ -1,0 +1,41 @@
+dimensi,lingkup,anggota,atribut
+p,E8,survei kargo,
+p,E8,inspeksi teknis dan riksa uji keselamatan kerja,
+p,E8,pengujian tanpa rusak,
+p,E8,sertifikasi sistem,
+c,E8,kontrak kerangka,
+c,E8,penugasan sekali jalan,
+r,E8,inspektur lapangan,
+r,E8,penyusun laporan dan reviewer,
+s,E8,alat ultrasonik,
+s,E8,kalibrator,
+s,E8,alat ukur lapangan,
+m,E8,bahan habis pakai pengujian,
+g,E8,upah tidak langsung,
+g,E8,gaji staf penyelia,
+g,E8,penyusutan peralatan layanan,
+g,E8,pemeliharaan dan kalibrasi peralatan,
+g,E8,kendaraan operasional,
+g,E8,akreditasi dan lisensi layanan,
+g,E8,utilitas operasi,
+g,E8,asuransi operasi dan tanggung gugat,
+g,E8,pelatihan dan sertifikasi personel,
+g,E8,pemeliharaan fasilitas operasi,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+a,L1,peralatan uji lama,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasi,L1.11.TUJUAN=PABRIK
+a,L1,peralatan laboratorium baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gedung laboratorium,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

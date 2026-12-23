@@ -1,0 +1,106 @@
+id,indeks,nilai
+L1.15.KAS,,85000000000
+L1.14.PIUTANG,c=pengguna tunai,450000000
+L1.14.CKPN_SALDO,c=pengguna tunai,0
+L1.14.PIUTANG,c=pengguna uang elektronik,1500000000
+L1.14.CKPN_SALDO,c=pengguna uang elektronik,0
+L1.14.PIUTANG,c=maskapai dan operator kereta,13000000000
+L1.14.CKPN_SALDO,c=maskapai dan operator kereta,130000000
+L1.14.PIUTANG,c=penyewa komersial,1300000000
+L1.14.CKPN_SALDO,c=penyewa komersial,26000000
+L1.14.PIUTANG,c=pemberi konsesi,0
+L1.14.CKPN_SALDO,c=pemberi konsesi,0
+L1.14.PIUTANG,c=konstruksi,0
+L1.14.CKPN_SALDO,c=konstruksi,0
+L2.E5.STOK_UNIT,m=material pemeliharaan jalan dan rel,15000
+L2.E5.SALDO_BAHAN,m=material pemeliharaan jalan dan rel,225000000
+L2.E5.ASET_KONTRAK,c=pengguna tunai,0
+L2.E5.SALDO_MUKA,c=pengguna tunai,0
+L2.E5.SALDO_DEPOSIT,c=pengguna tunai,0
+L2.E5.ASET_KONTRAK,c=pengguna uang elektronik,0
+L2.E5.SALDO_MUKA,c=pengguna uang elektronik,0
+L2.E5.SALDO_DEPOSIT,c=pengguna uang elektronik,0
+L2.E5.ASET_KONTRAK,c=maskapai dan operator kereta,3600000000
+L2.E5.SALDO_MUKA,c=maskapai dan operator kereta,0
+L2.E5.SALDO_DEPOSIT,c=maskapai dan operator kereta,0
+L2.E5.ASET_KONTRAK,c=penyewa komersial,330000000
+L2.E5.SALDO_MUKA,c=penyewa komersial,800000000
+L2.E5.SALDO_DEPOSIT,c=penyewa komersial,3000000000
+L2.E5.ASET_KONTRAK,c=pemberi konsesi,0
+L2.E5.SALDO_MUKA,c=pemberi konsesi,0
+L2.E5.SALDO_DEPOSIT,c=pemberi konsesi,0
+L2.E5.ASET_KONTRAK,c=konstruksi,0
+L2.E5.SALDO_MUKA,c=konstruksi,0
+L2.E5.SALDO_DEPOSIT,c=konstruksi,0
+L2.E5.SALDO_HAK,o=konsesi jalan tol,2600000000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi jalan tol,0
+L2.E5.SALDO_UTANG_BAGI,o=konsesi jalan tol,300000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi jalan tol,0
+L2.E5.SALDO_PROVISI,o=konsesi jalan tol,18000000000
+L2.E5.SALDO_PIUT_KOMP,o=konsesi jalan tol,0
+L2.E5.UTANG_KONTRAKTOR,o=konsesi jalan tol,0
+L2.E5.SALDO_HAK,o=konsesi jalur rel,0
+L2.E5.SALDO_PIUT_KONS,o=konsesi jalur rel,150000000000
+L2.E5.SALDO_UTANG_BAGI,o=konsesi jalur rel,0
+L2.E5.SALDO_LIAB_KONS,o=konsesi jalur rel,0
+L2.E5.SALDO_PROVISI,o=konsesi jalur rel,0
+L2.E5.SALDO_PIUT_KOMP,o=konsesi jalur rel,4000000000
+L2.E5.UTANG_KONTRAKTOR,o=konsesi jalur rel,11280000000
+L2.E5.SALDO_HAK,o=konsesi bandara,320000000000
+L2.E5.SALDO_PIUT_KONS,o=konsesi bandara,60000000000
+L2.E5.SALDO_UTANG_BAGI,o=konsesi bandara,290000000
+L2.E5.SALDO_LIAB_KONS,o=konsesi bandara,85000000000
+L2.E5.SALDO_PROVISI,o=konsesi bandara,5000000000
+L2.E5.SALDO_PIUT_KOMP,o=konsesi bandara,0
+L2.E5.UTANG_KONTRAKTOR,o=konsesi bandara,17720000000
+L1.11.HARGA,a=gedung kantor dan gerbang,180000000000
+L1.11.AKUM,a=gedung kantor dan gerbang,72000000000
+L1.11.ADP,a=gedung kantor dan gerbang,0
+L1.11.HARGA,a=peralatan tol dan sistem,95000000000
+L1.11.AKUM,a=peralatan tol dan sistem,54000000000
+L1.11.ADP,a=peralatan tol dan sistem,0
+L1.11.HARGA,a=peralatan gerbang baru,0
+L1.11.AKUM,a=peralatan gerbang baru,0
+L1.11.ADP,a=peralatan gerbang baru,0
+L1.11.HARGA,a=kendaraan operasional,6000000000
+L1.11.AKUM,a=kendaraan operasional,2850000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,4000000000
+L1.11.AKUM,a=peralatan kantor,2500000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,1700000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=kendaraan patroli sewa,0
+L1.12.LIAB_SEWA,l=kendaraan patroli sewa,0
+L1.12.PREPAID_SALDO,,300000000
+L1.12.AKRUAL,,4000000000
+L1.12.PROVISI,,400000000
+L1.14.UTANG_BAHAN,,250000000
+L1.14.UTANG_LAIN,,6000000000
+L1.9.UTANG_GAJI,k=LANGSUNG,70838710
+L1.9.UTANG_BPJS,k=LANGSUNG,23376774
+L1.9.UTANG_THR,k=LANGSUNG,411750000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,42580645
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,14051613
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,247500000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,41935484
+L1.9.UTANG_BPJS,k=STAF_PABRIK,13838710
+L1.9.UTANG_THR,k=STAF_PABRIK,243750000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,11354839
+L1.9.UTANG_BPJS,k=JUAL,3747097
+L1.9.UTANG_THR,k=JUAL,66000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,69677419
+L1.9.UTANG_BPJS,k=UMUM,22993548
+L1.9.UTANG_THR,k=UMUM,405000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,12000000000
+L1.13.SALDO_PPN,,3000000000
+L1.13.UTANG_PPH,,4000000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,200000000
+L1.13.MODAL,,900000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,620670605161

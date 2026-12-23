@@ -1,0 +1,107 @@
+id,indeks,nilai
+L1.15.KAS,,400000000
+L1.14.PIUTANG,c=pedagang ternak dan jagal,60000000
+L1.14.CKPN_SALDO,c=pedagang ternak dan jagal,300000
+L1.14.PIUTANG,c=rumah potong dan pengolah daging,90000000
+L1.14.CKPN_SALDO,c=rumah potong dan pengolah daging,0
+L1.14.PIUTANG,c=pengolah susu dan koperasi,180000000
+L1.14.CKPN_SALDO,c=pengolah susu dan koperasi,0
+L1.14.PIUTANG,c=ritel dan horeka,150000000
+L1.14.CKPN_SALDO,c=ritel dan horeka,1500000
+L2.E4.POP,h=kelompok penggemukan sapi,200
+L2.E4.MASUK_KUM,h=kelompok penggemukan sapi,220
+L2.E4.UMUR,h=kelompok penggemukan sapi,400
+L2.E4.BOBOT,h=kelompok penggemukan sapi,350
+L2.E4.KG_HIDUP,h=kelompok penggemukan sapi,70000
+L2.E4.BIO_BIAYA,h=kelompok penggemukan sapi,3200000000
+L2.E4.ADJ_NW,h=kelompok penggemukan sapi,240000000
+L2.E4.POP,h=kelompok induk perah,120
+L2.E4.MASUK_KUM,h=kelompok induk perah,130
+L2.E4.UMUR,h=kelompok induk perah,1500
+L2.E4.BOBOT,h=kelompok induk perah,450
+L2.E4.KG_HIDUP,h=kelompok induk perah,54000
+L2.E4.BIO_BIAYA,h=kelompok induk perah,2400000000
+L2.E4.ADJ_NW,h=kelompok induk perah,0
+L2.E4.POP,h=kelompok kambing dan domba,400
+L2.E4.MASUK_KUM,h=kelompok kambing dan domba,450
+L2.E4.UMUR,h=kelompok kambing dan domba,300
+L2.E4.BOBOT,h=kelompok kambing dan domba,30
+L2.E4.KG_HIDUP,h=kelompok kambing dan domba,12000
+L2.E4.BIO_BIAYA,h=kelompok kambing dan domba,600000000
+L2.E4.ADJ_NW,h=kelompok kambing dan domba,0
+L2.E4.STOK_UNIT,m=hijauan,25000
+L2.E4.SALDO_BAHAN,m=hijauan,14500000
+L2.E4.STOK_UNIT,m=konsentrat,24000
+L2.E4.SALDO_BAHAN,m=konsentrat,117600000
+L2.E4.STOK_UNIT,m=silase,160000
+L2.E4.SALDO_BAHAN,m=silase,184000000
+L2.E4.STOK_UNIT,m=mineral dan premiks,2000
+L2.E4.SALDO_BAHAN,m=mineral dan premiks,23000000
+L2.E4.STOK_UNIT,m=obat dan vitamin,300
+L2.E4.SALDO_BAHAN,m=obat dan vitamin,2340000
+L2.E4.STOK_UNIT,m=vaksin,20
+L2.E4.SALDO_BAHAN,m=vaksin,480000
+L2.E4.STOK_UNIT,m=alas kandang,2000
+L2.E4.SALDO_BAHAN,m=alas kandang,2900000
+L2.E4.STOK_KG,p=ternak hidup jual,0
+L2.E4.SALDO_HASIL,p=ternak hidup jual,0
+L2.E4.STOK_KG,p=karkas dan daging,800
+L2.E4.SALDO_HASIL,p=karkas dan daging,76000000
+L2.E4.STOK_KG,p=susu segar mutu baik,1500
+L2.E4.SALDO_HASIL,p=susu segar mutu baik,10500000
+L2.E4.STOK_KG,p=susu segar mutu standar,400
+L2.E4.SALDO_HASIL,p=susu segar mutu standar,2800000
+L2.E4.UTANG_PLASMA,,2000000
+L1.11.HARGA,a=kandang dan instalasi farm,3600000000
+L1.11.AKUM,a=kandang dan instalasi farm,900000000
+L1.11.ADP,a=kandang dan instalasi farm,0
+L1.11.HARGA,a=mesin perah baru,0
+L1.11.AKUM,a=mesin perah baru,0
+L1.11.ADP,a=mesin perah baru,0
+L1.11.HARGA,a=kendaraan angkut lama,240000000
+L1.11.AKUM,a=kendaraan angkut lama,96000000
+L1.11.ADP,a=kendaraan angkut lama,0
+L1.11.HARGA,a=peralatan kantor,36000000
+L1.11.AKUM,a=peralatan kantor,18000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,1200000000
+L1.12.PINJAMAN,f=rekening koran,200000000
+L1.12.ROU,l=lahan hijauan,0
+L1.12.LIAB_SEWA,l=lahan hijauan,0
+L1.12.PREPAID_SALDO,,6000000
+L1.12.AKRUAL,,8000000
+L1.12.PROVISI,,5000000
+L1.14.UTANG_BAHAN,,350000000
+L1.14.UTANG_LAIN,,60000000
+L1.14.UM_PELANGGAN,c=pedagang ternak dan jagal,0
+L1.14.UM_PELANGGAN,c=rumah potong dan pengolah daging,0
+L1.14.UM_PELANGGAN,c=pengolah susu dan koperasi,0
+L1.14.UM_PELANGGAN,c=ritel dan horeka,5000000
+L1.14.UM_PEMASOK,,10000000
+L1.9.UTANG_GAJI,k=LANGSUNG,6000000
+L1.9.UTANG_BPJS,k=LANGSUNG,1000000
+L1.9.UTANG_THR,k=LANGSUNG,24000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,1500000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,300000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,6750000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,4000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,800000
+L1.9.UTANG_THR,k=STAF_PABRIK,18000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,2500000
+L1.9.UTANG_BPJS,k=JUAL,500000
+L1.9.UTANG_THR,k=JUAL,11250000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,8000000
+L1.9.UTANG_BPJS,k=UMUM,1500000
+L1.9.UTANG_THR,k=UMUM,37500000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,100000000
+L1.13.SALDO_PPN,,30000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,10000000
+L1.13.MODAL,,5000000000
+L1.13.SALDO_LABA,,3556720000
+L1.13.AKUM_OCI,,0

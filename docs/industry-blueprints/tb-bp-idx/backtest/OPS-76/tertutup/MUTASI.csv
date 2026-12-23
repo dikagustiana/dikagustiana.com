@@ -1,0 +1,26 @@
+nama,id,lama,baru
+minimum kontrak jalur sewa diabaikan,L2.E5.TAGIH,"MAKS(L2.E5.TERJUAL[t,c], L2.E5.MIN_TAGIH[t,c])","L2.E5.TERJUAL[t,c]"
+klaim dihitung dari pendapatan kotor sebelum potongan,L2.E5.KLAIM,"(L2.E5.PDPT_KOTOR[t,c] - L2.E5.DISKON[t,c])","L2.E5.PDPT_KOTOR[t,c]"
+amortisasi insentif tidak mengurangi pendapatan kanal,L2.E5.PDPT_NETO_KANAL, - L2.E5.INSENTIF_AMORT[c],
+selisih sewa garis lurus tidak mengurangi dasar piutang,L2.E5.IF_DASAR_PIUTANG, - L2.E5.SELISIH_SEWA[c],
+uang muka E5 diterima tidak masuk dasar PPN,L2.E5.IF_DASAR_PPN, + L2.E5.TERIMA_MUKA[c],
+pungutan pihak ketiga disetor di bulan yang sama,L2.E5.SETOR_PUNGUT,AWAL(L2.E5.SALDO_PUNGUT[c]),L2.E5.PUNGUT[c]
+pungutan pihak ketiga dari pendapatan neto sesudah klaim,L2.E5.PUNGUT,"L2.E5.PDPT_KOTOR[t,c] - L2.E5.DISKON[t,c]","L2.E5.PDPT_NETO[t,c]"
+properti investasi tanpa PPN masukan,L2.E5.IF_DASAR_PPN_MASUKAN,L2.E5.CAPEX_PROPERTI + ,
+faktor serap E5 tanpa batas atas 1,L2.E5.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL)",L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL
+harga suku cadang USD tanpa kurs,L2.E5.HARGA_BAHAN,L2.E5.HARGA_USD[m] * L1.1.KURS,L2.E5.HARGA_USD[m]
+target stok suku cadang dari pemakaian bulan itu,L2.E5.STOK_TARGET,BERIKUT(L2.E5.PAKAI_M[m]),L2.E5.PAKAI_M[m]
+upah borongan tanpa indeks upah,L2.E5.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+energi langsung E5 tidak diindeks inflasi,L2.E5.ENERGI_T, * L1.1.IDX_INFL,
+amortisasi hak tanpa penambahan bulan itu,L2.E5.AMORT_HAK,(AWAL(L2.E5.SALDO_HAK[o]) + L2.E5.TAMBAH_HAK[o]),AWAL(L2.E5.SALDO_HAK[o])
+akresi liabilitas konsesi tidak dibagi 12,L2.E5.AKRESI_LIAB, / L1.0.BULAN_PER_TAHUN,
+pungutan regulator grosir disetor di bulan yang sama,L2.E5.SETOR_BAGI,AWAL(L2.E5.SALDO_UTANG_BAGI[o]),L2.E5.BAGI_HASIL[o]
+realisasi aset bundel tidak mengurangi pendapatan,L2.E10.PDPT_NETO," - L2.E10.REALISASI_BUNDEL[o,c]",
+pemakaian berjenjang tanpa batas bawah,L2.E10.TARIF_PAKAI," - L2.E10.BATAS_BAWAH[o,t]",
+alokasi harga perangkat tanpa imbalan masa komitmen,L2.E10.ALOK_PERANGKAT, + L2.E10.KOMITMEN_KONTRAK[o],
+pungutan regulator E10 dari pendapatan neto,L2.E10.PUNGUTAN,"L2.E10.PDPT_KOTOR[o,c]","L2.E10.PDPT_NETO[o,c]"
+penyusutan perangkat dipasang termasuk pengadaan bulan itu,L2.E10.PENY_PERANGKAT,AWAL(L2.E10.ASET_PERANGKAT[v]),(AWAL(L2.E10.ASET_PERANGKAT[v]) + L2.E10.CAPEX_PERANGKAT[v])
+sewa situs tanpa porsi paket,L3.OPS76.PAKAI_SEWA,L3.OPS76.SITUS_DISEWA * L3.OPS76.PORSI_SITUS[o],L3.OPS76.SITUS_DISEWA
+kas prabayar tanpa menutup kedaluwarsa,L2.E10.TERIMA_MUKA," + L2.E10.KEDALUWARSA[o,c]",
+tarif pemeliharaan jaringan dikali jam server,L2.E10.POOL_PEML_PLATFORM_GERAK,JUMLAH_o(L2.E10.PEL_TAGIH_O[o]),JUMLAH_o(L2.E10.JAM_MESIN_PLAN[o])
+biaya suku cadang per tipe dinilai harga beli bulan itu,L2.E5.BIAYA_BAHAN_T,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]

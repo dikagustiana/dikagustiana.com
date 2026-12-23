@@ -1,0 +1,52 @@
+dimensi,lingkup,anggota,atribut
+c,L1,pembeli tunggal tenaga listrik,
+p,E3,listrik neto terkirim,
+s,E3,unit pembangkit,L2.E3.BASIS_UPAH=BULANAN
+c,E3,pembeli tunggal tenaga listrik,
+m,E3,bahan bakar utama,
+m,E3,bahan kimia dan penolong,
+j,E3,air baku pendingin,
+b,E3,abu sisa pembakaran,
+g,E3,SDM tidak langsung,
+g,E3,staf pembangkit,
+g,E3,penyusutan pembangkit,
+g,E3,listrik pembangkit,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,keamanan dan rumah tangga,
+g,E3,pemantauan emisi dan laboratorium,
+g,E3,asuransi pembangkit,
+t,E5,kapasitas kontrak tersedia,L2.E5.BASIS_UPAH=BULANAN
+t,E5,energi neto terkirim,L2.E5.BASIS_UPAH=BULANAN
+c,E5,pembeli tunggal tenaga listrik,
+m,E5,perlengkapan baca meter dan dokumen tagihan,
+j,E5,listrik kantor penagihan,
+o,E5,perjanjian jual beli tenaga listrik,L2.E5.MODE_KONSESI=CAMPURAN
+g,E5,SDM tidak langsung,
+g,E5,staf penagihan,
+g,E5,penyusutan bersama,
+g,E5,listrik kantor,
+g,E5,air dan utilitas,
+g,E5,pemeliharaan perangkat,
+g,E5,pemeliharaan ruang,
+g,E5,kebersihan dan keamanan,
+g,E5,mutu layanan,
+g,E5,asuransi operasi,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,fasilitas pendukung dan jaringan interkoneksi,L1.11.TUJUAN=PABRIK
+a,L1,peralatan bengkel dan laboratorium,L1.11.TUJUAN=PABRIK
+a,L1,sistem pemantauan emisi baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,alat angkat sewa,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

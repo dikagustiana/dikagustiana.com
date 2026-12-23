@@ -1,0 +1,51 @@
+dimensi,lingkup,anggota,atribut
+p,E2,komponen logam,
+p,E2,ban baru,
+p,E2,ban vulkanisir,
+c,E2,OEM,
+c,E2,aftermarket dan distributor,
+c,E2,ekspor,
+c,E2,daring,
+s,E2,mixing compound,L3.PRD22.BASIS_UPAH_L3=BULANAN
+s,E2,komponen dan building,L3.PRD22.BASIS_UPAH_L3=BULANAN
+s,E2,curing,L3.PRD22.BASIS_UPAH_L3=BULANAN
+s,E2,stamping dan machining,L3.PRD22.BASIS_UPAH_L3=JAM
+s,E2,pelapisan,L3.PRD22.BASIS_UPAH_L3=BULANAN
+s,E2,inspeksi dan kemas,L3.PRD22.BASIS_UPAH_L3=BORONG
+m,E2,baja coil,L3.PRD22.KELOMPOK_BAHAN=BOM
+m,E2,karet dan polimer,L3.PRD22.KELOMPOK_BAHAN=BOM
+m,E2,bahan kimia karet,L3.PRD22.KELOMPOK_BAHAN=BOM
+m,E2,kain ban dan bead,L3.PRD22.KELOMPOK_BAHAN=BOM
+m,E2,cat dan pelapis,L3.PRD22.KELOMPOK_BAHAN=LAIN
+m,E2,jasa subkon,L3.PRD22.KELOMPOK_BAHAN=LAIN
+m,E2,kemasan,L3.PRD22.KELOMPOK_BAHAN=LAIN
+j,E2,listrik,
+j,E2,uap,
+j,E2,gas,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan sanitasi,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,mesin mixing building dan press,L1.11.TUJUAN=PABRIK
+a,L1,mesin stamping dan cetakan ban,L1.11.TUJUAN=PABRIK
+a,L1,press curing baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang barang jadi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

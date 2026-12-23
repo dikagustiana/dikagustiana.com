@@ -1,0 +1,307 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,10
+L1.1.HARI_LIBUR,,2027-02,8
+L1.1.HARI_LIBUR,,2027-03,13
+L1.1.INFLASI,,2027-01,0.003
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.003
+L1.1.NAIK_UPAH,,2027-01,0.065
+L1.1.KURS,,2027-01,16200
+L1.1.KURS,,2027-02,16350
+L1.1.KURS,,2027-03,16300
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=distributor,2027-01,210000
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=distributor,2027-02,250000
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=distributor,2027-03,260000
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-01,80000
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-02,95000
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=rumah sakit dan program jaminan,2027-03,105000
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=apotek dan klinik,2027-01,55000
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=apotek dan klinik,2027-02,65000
+L3.PRD71.VOL_JUAL_PC,p=obat produksi sendiri|c=apotek dan klinik,2027-03,70000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=distributor,2027-01,48000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=distributor,2027-02,60000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=distributor,2027-03,64000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-01,28000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-02,34000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,2027-03,38000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=apotek dan klinik,2027-01,14000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=apotek dan klinik,2027-02,18000
+L3.PRD71.VOL_JUAL_PC,p=obat lisensi prinsipal|c=apotek dan klinik,2027-03,20000
+L3.PRD71.VOL_JUAL_PC,p=jasa produksi maklon|c=pemberi maklon,2027-01,150000
+L3.PRD71.VOL_JUAL_PC,p=jasa produksi maklon|c=pemberi maklon,2027-02,180000
+L3.PRD71.VOL_JUAL_PC,p=jasa produksi maklon|c=pemberi maklon,2027-03,190000
+L3.PRD71.HARGA_SALURAN,p=obat produksi sendiri|c=distributor,*,32000
+L3.PRD71.HARGA_SALURAN,p=obat produksi sendiri|c=rumah sakit dan program jaminan,*,28000
+L3.PRD71.HARGA_SALURAN,p=obat produksi sendiri|c=apotek dan klinik,*,36000
+L3.PRD71.HARGA_SALURAN,p=obat lisensi prinsipal|c=distributor,*,85000
+L3.PRD71.HARGA_SALURAN,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,*,78000
+L3.PRD71.HARGA_SALURAN,p=obat lisensi prinsipal|c=apotek dan klinik,*,92000
+L3.PRD71.HARGA_SALURAN,p=jasa produksi maklon|c=pemberi maklon,*,8000
+L3.PRD71.HARGA_SALURAN,p=obat produksi sendiri|c=apotek dan klinik,2027-03,37000
+L3.PRD71.RABAT_SALURAN,p=obat produksi sendiri|c=distributor,*,0.08
+L3.PRD71.RABAT_SALURAN,p=obat produksi sendiri|c=rumah sakit dan program jaminan,*,0.05
+L3.PRD71.RABAT_SALURAN,p=obat produksi sendiri|c=apotek dan klinik,*,0.03
+L3.PRD71.RABAT_SALURAN,p=obat lisensi prinsipal|c=distributor,*,0.08
+L3.PRD71.RABAT_SALURAN,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,*,0.05
+L3.PRD71.RABAT_SALURAN,p=obat lisensi prinsipal|c=apotek dan klinik,*,0.03
+L3.PRD71.RABAT_SALURAN,p=obat produksi sendiri|c=distributor,2027-01,0.1
+L3.PRD71.RABAT_SALURAN,p=obat produksi sendiri|c=distributor,2027-02,0.08
+L3.PRD71.RABAT_SALURAN,p=obat produksi sendiri|c=distributor,2027-03,0.08
+L3.PRD71.HARI_RABAT,p=obat produksi sendiri,*,60
+L3.PRD71.HARI_RABAT,p=obat lisensi prinsipal,*,60
+L3.PRD71.RETUR_SALURAN,p=obat produksi sendiri|c=distributor,*,0.015
+L3.PRD71.RETUR_SALURAN,p=obat produksi sendiri|c=rumah sakit dan program jaminan,*,0.005
+L3.PRD71.RETUR_SALURAN,p=obat produksi sendiri|c=apotek dan klinik,*,0.01
+L3.PRD71.RETUR_SALURAN,p=obat lisensi prinsipal|c=distributor,*,0.015
+L3.PRD71.RETUR_SALURAN,p=obat lisensi prinsipal|c=rumah sakit dan program jaminan,*,0.005
+L3.PRD71.RETUR_SALURAN,p=obat lisensi prinsipal|c=apotek dan klinik,*,0.01
+L3.PRD71.HARI_RETUR,p=obat produksi sendiri,*,45
+L3.PRD71.HARI_RETUR,p=obat lisensi prinsipal,*,45
+L3.PRD71.HAK_KEMBALI,p=obat produksi sendiri,*,0.2
+L3.PRD71.HAK_KEMBALI,p=obat lisensi prinsipal,*,0.25
+L3.PRD71.ROYALTI_LISENSI,,*,0.06
+L3.PRD71.ROYALTI_MINIMUM,,*,450000000
+L3.PRD71.HARI_BAYAR_ROYALTI_LS,,*,45
+L3.PRD71.LINI_TAHAP,s=granulasi dan pencampuran,*,2
+L3.PRD71.SHIFT_TAHAP,s=granulasi dan pencampuran,*,2
+L3.PRD71.JAM_SHIFT_TAHAP,s=granulasi dan pencampuran,*,7.5
+L3.PRD71.KAP_JAM_TAHAP,s=granulasi dan pencampuran,*,2500
+L3.PRD71.HENTI_TAHAP,s=granulasi dan pencampuran,*,0.15
+L3.PRD71.ORANG_TAHAP,s=granulasi dan pencampuran,*,4
+L3.PRD71.LINI_TAHAP,s=kompresi dan pengisian,*,2
+L3.PRD71.SHIFT_TAHAP,s=kompresi dan pengisian,*,2
+L3.PRD71.JAM_SHIFT_TAHAP,s=kompresi dan pengisian,*,7.5
+L3.PRD71.KAP_JAM_TAHAP,s=kompresi dan pengisian,*,2000
+L3.PRD71.HENTI_TAHAP,s=kompresi dan pengisian,*,0.12
+L3.PRD71.ORANG_TAHAP,s=kompresi dan pengisian,*,3
+L3.PRD71.LINI_TAHAP,s=kemas,*,2
+L3.PRD71.SHIFT_TAHAP,s=kemas,*,2
+L3.PRD71.JAM_SHIFT_TAHAP,s=kemas,*,7.5
+L3.PRD71.KAP_JAM_TAHAP,s=kemas,*,1666.666666666667
+L3.PRD71.HENTI_TAHAP,s=kemas,*,0.1
+L3.PRD71.ORANG_TAHAP,s=kemas,*,8
+L3.PRD71.KAP_NORMAL_PABRIK,,*,0.8
+L3.PRD71.JAM_MESIN_UNIT_PS,p=obat produksi sendiri|s=granulasi dan pencampuran,*,0.0004
+L3.PRD71.JAM_ORANG_UNIT_PS,p=obat produksi sendiri|s=granulasi dan pencampuran,*,0.0016
+L3.PRD71.REJECT_PS,p=obat produksi sendiri|s=granulasi dan pencampuran,*,0.01
+L3.PRD71.JAM_MESIN_UNIT_PS,p=obat produksi sendiri|s=kompresi dan pengisian,*,0.0005
+L3.PRD71.JAM_ORANG_UNIT_PS,p=obat produksi sendiri|s=kompresi dan pengisian,*,0.0015
+L3.PRD71.REJECT_PS,p=obat produksi sendiri|s=kompresi dan pengisian,*,0.015
+L3.PRD71.JAM_MESIN_UNIT_PS,p=obat produksi sendiri|s=kemas,*,0.0006
+L3.PRD71.JAM_ORANG_UNIT_PS,p=obat produksi sendiri|s=kemas,*,0.0048
+L3.PRD71.REJECT_PS,p=obat produksi sendiri|s=kemas,*,0.005
+L3.PRD71.JAM_MESIN_UNIT_PS,p=obat lisensi prinsipal|s=granulasi dan pencampuran,*,0.0004
+L3.PRD71.JAM_ORANG_UNIT_PS,p=obat lisensi prinsipal|s=granulasi dan pencampuran,*,0.0016
+L3.PRD71.REJECT_PS,p=obat lisensi prinsipal|s=granulasi dan pencampuran,*,0.01
+L3.PRD71.JAM_MESIN_UNIT_PS,p=obat lisensi prinsipal|s=kompresi dan pengisian,*,0.0005
+L3.PRD71.JAM_ORANG_UNIT_PS,p=obat lisensi prinsipal|s=kompresi dan pengisian,*,0.0015
+L3.PRD71.REJECT_PS,p=obat lisensi prinsipal|s=kompresi dan pengisian,*,0.015
+L3.PRD71.JAM_MESIN_UNIT_PS,p=obat lisensi prinsipal|s=kemas,*,0.0006
+L3.PRD71.JAM_ORANG_UNIT_PS,p=obat lisensi prinsipal|s=kemas,*,0.0048
+L3.PRD71.REJECT_PS,p=obat lisensi prinsipal|s=kemas,*,0.005
+L3.PRD71.JAM_MESIN_UNIT_PS,p=jasa produksi maklon|s=granulasi dan pencampuran,*,0.0004
+L3.PRD71.JAM_ORANG_UNIT_PS,p=jasa produksi maklon|s=granulasi dan pencampuran,*,0.0016
+L3.PRD71.REJECT_PS,p=jasa produksi maklon|s=granulasi dan pencampuran,*,0.005
+L3.PRD71.JAM_MESIN_UNIT_PS,p=jasa produksi maklon|s=kompresi dan pengisian,*,0.0005
+L3.PRD71.JAM_ORANG_UNIT_PS,p=jasa produksi maklon|s=kompresi dan pengisian,*,0.0015
+L3.PRD71.REJECT_PS,p=jasa produksi maklon|s=kompresi dan pengisian,*,0.0075
+L3.PRD71.JAM_MESIN_UNIT_PS,p=jasa produksi maklon|s=kemas,*,0.0006
+L3.PRD71.JAM_ORANG_UNIT_PS,p=jasa produksi maklon|s=kemas,*,0.0048
+L3.PRD71.REJECT_PS,p=jasa produksi maklon|s=kemas,*,0.0025
+L3.PRD71.REWORK_PRODUK,p=obat produksi sendiri,*,0.005
+L3.PRD71.REWORK_PRODUK,p=obat lisensi prinsipal,*,0.004
+L2.E2.LUAS_PRODUK,p=obat produksi sendiri,*,2400
+L2.E2.LUAS_PRODUK,p=obat lisensi prinsipal,*,1400
+L2.E2.LUAS_PRODUK,p=jasa produksi maklon,*,1200
+L3.PRD71.ENERGI_PS,p=obat produksi sendiri|s=granulasi dan pencampuran|j=listrik dan gas ruang bersih,*,0.08
+L3.PRD71.ENERGI_PS,p=obat produksi sendiri|s=kompresi dan pengisian|j=listrik dan gas ruang bersih,*,0.06
+L3.PRD71.ENERGI_PS,p=obat produksi sendiri|s=kemas|j=listrik dan gas ruang bersih,*,0.03
+L3.PRD71.ENERGI_PS,p=obat lisensi prinsipal|s=granulasi dan pencampuran|j=listrik dan gas ruang bersih,*,0.08
+L3.PRD71.ENERGI_PS,p=obat lisensi prinsipal|s=kompresi dan pengisian|j=listrik dan gas ruang bersih,*,0.06
+L3.PRD71.ENERGI_PS,p=obat lisensi prinsipal|s=kemas|j=listrik dan gas ruang bersih,*,0.03
+L3.PRD71.ENERGI_PS,p=jasa produksi maklon|s=granulasi dan pencampuran|j=listrik dan gas ruang bersih,*,0.08
+L3.PRD71.ENERGI_PS,p=jasa produksi maklon|s=kompresi dan pengisian|j=listrik dan gas ruang bersih,*,0.06
+L3.PRD71.ENERGI_PS,p=jasa produksi maklon|s=kemas|j=listrik dan gas ruang bersih,*,0.03
+L3.PRD71.HARGA_ENERGI_J,j=listrik dan gas ruang bersih,*,1600
+L3.PRD71.RESEP_SENDIRI_API,,*,0.0031
+L3.PRD71.RESEP_SENDIRI_EKS,,*,0.006
+L3.PRD71.RESEP_SENDIRI_KMS,,*,1
+L3.PRD71.RESEP_LISENSI_API,,*,0.009
+L3.PRD71.RESEP_LISENSI_EKS,,*,0.008
+L3.PRD71.RESEP_LISENSI_KMS,,*,1
+L3.PRD71.RESEP_MAKLON_KMS,,*,0.25
+L3.PRD71.SELISIH_PAKAI_M,m=bahan aktif impor,*,0.005
+L3.PRD71.SELISIH_PAKAI_M,m=eksipien dan bahan pembantu,*,0.01
+L3.PRD71.SELISIH_PAKAI_M,m=kemasan primer dan sekunder,*,0.015
+L3.PRD71.HARGA_PABEAN_API,,*,80
+L3.PRD71.TARIF_BEA_API,,*,0.05
+L3.PRD71.KURS_CATAT,,*,16100
+L3.PRD71.HARGA_EKSIPIEN,,*,90000
+L3.PRD71.HARGA_KEMASAN,,2027-01,2200
+L3.PRD71.HARGA_KEMASAN,,2027-02,2200
+L3.PRD71.HARGA_KEMASAN,,2027-03,2300
+L3.PRD71.DIO_BAHAN_M,m=bahan aktif impor,*,75
+L3.PRD71.DIO_BAHAN_M,m=eksipien dan bahan pembantu,*,30
+L3.PRD71.DIO_BAHAN_M,m=kemasan primer dan sekunder,*,30
+L3.PRD71.USANG_BAHAN,m=bahan aktif impor,*,0.01
+L3.PRD71.USANG_BAHAN,m=eksipien dan bahan pembantu,*,0.005
+L3.PRD71.USANG_BAHAN,m=kemasan primer dan sekunder,*,0.02
+L3.PRD71.DIO_JADI_PRODUK,p=obat produksi sendiri,*,35
+L3.PRD71.DIO_JADI_PRODUK,p=obat lisensi prinsipal,*,45
+L3.PRD71.DIO_JADI_PRODUK,p=jasa produksi maklon,*,6
+L3.PRD71.HARI_WIP_PRODUK,p=obat produksi sendiri,*,4
+L3.PRD71.HARI_WIP_PRODUK,p=obat lisensi prinsipal,*,4
+L3.PRD71.HARI_WIP_PRODUK,p=jasa produksi maklon,*,3
+L3.PRD71.USANG_JADI,p=obat produksi sendiri,*,0.01
+L3.PRD71.USANG_JADI,p=obat lisensi prinsipal,*,0.015
+L3.PRD71.KEDALUWARSA_PRODUK,p=obat produksi sendiri,*,0.002
+L3.PRD71.KEDALUWARSA_PRODUK,p=obat lisensi prinsipal,*,0.003
+L3.PRD71.HARI_RILIS_QA,p=obat produksi sendiri,*,10
+L3.PRD71.HARI_RILIS_QA,p=obat lisensi prinsipal,*,12
+L3.PRD71.HARI_RILIS_QA,p=jasa produksi maklon,*,3
+L3.PRD71.ENERGI_POOL,,*,450000000
+L3.PRD71.PEML_MESIN_POOL,,*,220000000
+L3.PRD71.MUTU_POOL,,*,650000000
+L3.PRD71.ASURANSI_POOL,,*,90000000
+L3.PRD71.PORSI_BERSAMA_PABRIK,,*,1
+L2.E2.POOL_AIR_DASAR,,*,70000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,60000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,90000000
+L2.E2.POOL_LISTRIK_TARIF,,*,120000
+L2.E2.POOL_AIR_TARIF,,*,25000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,60000
+L2.E2.POOL_VAR_PCT,g=listrik pabrik,*,0.4
+L2.E2.POOL_VAR_PCT,g=air dan utilitas,*,0.3
+L2.E2.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.3
+L3.PRD71.PORSI_KAPITAL_PENG,,*,0.15
+L3.PRD71.MASA_AMORT_PENG,,*,60
+L2.E2.SISA_MASA_PENGEMBANGAN_AWAL,,*,40
+L1.9.HC_DASAR,k=LANGSUNG,*,70
+L1.9.GAJI_POKOK,k=LANGSUNG,*,5000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.08
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,45
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,30
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,12000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1500000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,80
+L1.9.GAJI_POKOK,k=JUAL,*,8500000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,35
+L1.9.GAJI_POKOK,k=UMUM,*,12000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,45000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,70000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,110000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,15000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,60000000
+L1.8.KIRIM_UNIT,c=distributor,*,300
+L1.8.KIRIM_UNIT,c=rumah sakit dan program jaminan,*,450
+L1.8.KIRIM_UNIT,c=apotek dan klinik,*,600
+L1.8.KOMISI_PCT,c=rumah sakit dan program jaminan,*,0.01
+L1.8.PROMOSI_DASAR,,*,2200000000
+L1.8.LISTING,c=apotek dan klinik,2027-01,60000000
+L1.8.LISTING,c=apotek dan klinik,2027-02,60000000
+L1.8.LISTING,c=apotek dan klinik,2027-03,90000000
+L1.14.DSO,c=distributor,*,45
+L1.14.CKPN_PCT,c=distributor,*,0.005
+L1.13.PORSI_KENA_PPN,c=distributor,*,1
+L1.14.DSO,c=rumah sakit dan program jaminan,*,90
+L1.14.CKPN_PCT,c=rumah sakit dan program jaminan,*,0.02
+L1.13.PORSI_KENA_PPN,c=rumah sakit dan program jaminan,*,1
+L1.14.DSO,c=apotek dan klinik,*,30
+L1.14.CKPN_PCT,c=apotek dan klinik,*,0.01
+L1.13.PORSI_KENA_PPN,c=apotek dan klinik,*,1
+L1.14.DSO,c=pemberi maklon,*,30
+L1.14.CKPN_PCT,c=pemberi maklon,*,0.005
+L1.13.PORSI_KENA_PPN,c=pemberi maklon,*,1
+L1.14.DPO_BAHAN,,*,60
+L1.14.DPO_LAIN,,*,30
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,30000000
+L1.13.PPH25,,2027-01,450000000
+L1.15.PDPT_BUNGA,,2027-01,12000000
+L1.13.KOREKSI,,2027-02,30000000
+L1.13.PPH25,,2027-02,450000000
+L1.15.PDPT_BUNGA,,2027-02,12000000
+L1.13.KOREKSI,,2027-03,30000000
+L1.13.PPH25,,2027-03,450000000
+L1.15.PDPT_BUNGA,,2027-03,12000000
+L1.13.DIVIDEN,,2027-03,5000000000
+L1.11.TUJUAN,a=bangunan pabrik dan ruang bersih,*,PABRIK
+L1.11.UMUR,a=bangunan pabrik dan ruang bersih,*,240
+L1.11.TGL,a=bangunan pabrik dan ruang bersih,*,2020-01
+L1.11.HARGA_AWAL,a=bangunan pabrik dan ruang bersih,*,60000000000
+L1.11.AKUM_AWAL,a=bangunan pabrik dan ruang bersih,*,21000000000
+L1.11.TUJUAN,"a=mesin granulasi, cetak, dan kemas",*,PABRIK
+L1.11.UMUR,"a=mesin granulasi, cetak, dan kemas",*,120
+L1.11.TGL,"a=mesin granulasi, cetak, dan kemas",*,2021-07
+L1.11.HARGA_AWAL,"a=mesin granulasi, cetak, dan kemas",*,36000000000
+L1.11.AKUM_AWAL,"a=mesin granulasi, cetak, dan kemas",*,19800000000
+L1.11.TUJUAN,a=peralatan laboratorium mutu,*,PABRIK
+L1.11.UMUR,a=peralatan laboratorium mutu,*,96
+L1.11.TGL,a=peralatan laboratorium mutu,*,2023-01
+L1.11.HARGA_AWAL,a=peralatan laboratorium mutu,*,8000000000
+L1.11.AKUM_AWAL,a=peralatan laboratorium mutu,*,4000000000
+L1.11.TUJUAN,a=mesin kemas tambahan,*,PABRIK
+L1.11.UMUR,a=mesin kemas tambahan,*,120
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,240000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,2400000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,960000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,1200000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,600000000
+L1.11.CAPEX,a=mesin kemas tambahan,2027-01,2500000000
+L1.11.CAPEX,a=mesin kemas tambahan,2027-02,1500000000
+L1.11.BULAN_SIAP,a=mesin kemas tambahan,*,2027-03
+L1.12.TUJUAN_SEWA,l=gudang karantina bahan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang karantina bahan,*,2027-02
+L1.12.MASA_SEWA,l=gudang karantina bahan,*,36
+L1.12.DISKONTO,l=gudang karantina bahan,*,0.11
+L1.12.BAYAR_SEWA,l=gudang karantina bahan,2027-02,85000000
+L1.12.BAYAR_SEWA,l=gudang karantina bahan,2027-03,85000000
+L1.12.PREPAID_BAYAR,,2027-01,960000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.BUNGA_PCT,f=rekening koran,*,0.115
+L1.12.CAIR,f=kredit investasi,2027-01,3000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,500000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,500000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,500000000
+L1.12.PLAFON,f=rekening koran,*,20000000000
+L1.12.KAS_MIN,,*,5000000000

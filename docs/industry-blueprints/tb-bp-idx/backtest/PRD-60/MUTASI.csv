@@ -1,0 +1,29 @@
+nama,id,lama,baru
+denda memakai yang lebih besar antara batas dan denda harian,L3.PRD60.DENDA_ESTIMASI,"MIN(L3.PRD60.BATAS_DENDA[r], L3.PRD60.HARI_TERLAMBAT[r] * L3.PRD60.TARIF_DENDA_HARI[r])","MAKS(L3.PRD60.BATAS_DENDA[r], L3.PRD60.HARI_TERLAMBAT[r] * L3.PRD60.TARIF_DENDA_HARI[r])"
+denda tidak mengurangi harga kontrak,L3.PRD60.HARGA_KONTRAK_NETO, - L3.PRD60.DENDA_ESTIMASI[r],
+termin dihitung dari harga nominal sebelum denda,L2.E7.TERMIN_BRUTO,L2.E7.NILAI_EFEKTIF[r] * L2.E7.TERMIN_PCT[r],L3.PRD60.HARGA_NOMINAL[r] * L2.E7.TERMIN_PCT[r]
+harga bahan impor memakai kurs pencatatan,L2.E7.HARGA_BAHAN,L2.E7.HARGA_USD[m] * L1.1.KURS,L2.E7.HARGA_USD[m] * L3.PRD60.KURS_CATAT
+target stok bahan dibagi hari kerja,L2.E7.STOK_TARGET,/ L1.1.HARI_KAL,/ L1.1.HARI_KERJA
+utilisasi memakai jam dibutuhkan termasuk sewa,L2.E7.JAM_SENDIRI, * (L1.0.SATU - L2.E7.PORSI_SEWA[s]),
+faktor serap tanpa batas atas 1,L2.E7.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E7.UTIL_PENENTU / L2.E7.KAP_NORMAL)",L2.E7.UTIL_PENENTU / L2.E7.KAP_NORMAL
+jam orang tidak dikurangi porsi subkontrak,L2.E7.JAM_ORANG," * (L1.0.SATU - L2.E7.PORSI_SUBKON[r,i])",
+upah harian tanpa indeks upah,L2.E7.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+pool SDM tidak langsung tidak dikurangi kapitalisasi,L2.E7.POOL_SDM_TL, - L2.E7.KAPITAL_SDM_TL,
+kapitalisasi pengembangan tanpa SDM staf,L2.E7.KAPITAL_PENGEMBANGAN, + L2.E7.KAPITAL_STAF,
+amortisasi pengembangan hanya dari kapitalisasi bulan itu,L2.E7.AMORT_PENGEMBANGAN,"GARIS_LURUS(L2.E7.KAPITAL_PENGEMBANGAN, L2.E7.MASA_AMORT_PENGEMBANGAN, L1.1.PERIODE)",L2.E7.KAPITAL_PENGEMBANGAN / L2.E7.MASA_AMORT_PENGEMBANGAN
+amortisasi pengembangan tidak masuk laba rugi lain,L2.E7.IF_PL_LAIN,(L1.0.NOL - L2.E7.AMORT_PENGEMBANGAN),L1.0.NOL
+amortisasi pengembangan tidak masuk penyusutan total,L2.E7.IF_PENY_LAIN,L2.E7.AMORT_PENGEMBANGAN,L1.0.NOL
+kapitalisasi pengembangan dikenai PPN masukan,L2.E7.IF_DASAR_PPN_MASUKAN, - L2.E7.KAPITAL_PENGEMBANGAN,
+pool penyusutan fasilitas tanpa aset hak guna,L2.E7.POOL_PENY, + (L1.12.PENY_ROU_TUJUAN[u=PABRIK] * L2.E7.PORSI_BERSAMA),
+tarif pool inspeksi mutu tanpa indeks inflasi,L2.E7.POOL_UJI_MUTU_GERAK, * L1.1.IDX_INFL,
+bagian mengikuti kegiatan tidak masuk overhead kontrak,L2.E7.OVH_PROYEK, + L2.E7.OVH_GERAK[r],
+sisa overhead tidak dikurangi progres,L2.E7.SISA_OVH,L2.E7.RAP_OVH[r] * (L1.0.SATU - L2.E7.PROGRES_KUM[r]),L2.E7.RAP_OVH[r]
+retensi ditagih tanpa retensi ditahan bulan itu,L2.E7.RETENSI_CAIR,AWAL(L2.E7.RETENSI_SALDO[r]) + L2.E7.RETENSI_DITAHAN[r],AWAL(L2.E7.RETENSI_SALDO[r])
+dasar PPN keluaran tanpa uang muka diterima,L2.E7.IF_DASAR_PPN,L2.E7.UM_DITERIMA[r: L2.E7.PEMILIK=c] + ,
+beban garansi dari termin bruto,L2.E7.BEBAN_PEML,L2.E7.PDPT_POC[r] * L2.E7.GARANSI_PCT[r],L2.E7.TERMIN_BRUTO[r] * L2.E7.GARANSI_PCT[r]
+pool staf program tidak dikurangi kapitalisasi,L2.E7.POOL_STAF, - L2.E7.KAPITAL_STAF,
+bagian tenaga tidak langsung dikapitalisasi tanpa porsi kapitalisasi,L2.E7.KAPITAL_SDM_TL, * L2.E7.PORSI_KAPITAL,
+bagian staf yang dikapitalisasi memakai biaya SDM umum,L2.E7.KAPITAL_STAF,L1.9.BIAYA_SDM[k=STAF_PABRIK],L1.9.BIAYA_SDM[k=UMUM]
+nilai kontrak langsung ikut terkunci sejak kontrak berlaku,L2.E7.NILAI_KONTRAK_AWAL,"L2.E7.DISKON_NEGO[r])), L2.E7.NILAI_KONTRAK_LANGSUNG[r])","L2.E7.DISKON_NEGO[r])), JIKA(AWAL(L2.E7.KONTRAK_BERLAKU[r]), AWAL(L2.E7.NILAI_KONTRAK_AWAL[r]), L2.E7.NILAI_KONTRAK_LANGSUNG[r]))"
+biaya perbaikan garansi tidak mengurangi provisi,L2.E7.PROVISI_PEML, - L2.E7.BIAYA_PERBAIKAN[r],
+tenaga langsung masuk beban menganggur walau ada jam orang,L2.E7.SDM_TANPA_JAM,"L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA, L1.0.NOL)","L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA, L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA)"

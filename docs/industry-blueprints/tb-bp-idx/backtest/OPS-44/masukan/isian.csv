@@ -1,0 +1,372 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,6
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.06
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.15
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0174
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,6
+L1.9.IMBALAN_KERJA,,2027-01,15000000
+L1.9.IMBALAN_KERJA,,2027-02,15000000
+L1.9.IMBALAN_KERJA,,2027-03,15000000
+L1.9.BAYAR_PESANGON,,2027-02,40000000
+L1.9.UKUR_ULANG,,2027-03,20000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,7000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,5000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,3000000
+L1.10.PERJALANAN_DASAR,d=keuangan,*,8000000
+L1.10.IZIN_DASAR,d=SDM dan umum,*,4000000
+L1.10.TI_DASAR,d=keuangan,*,9000000
+L1.10.TI_DASAR,d=SDM dan umum,*,3000000
+L1.10.BANK_DASAR,d=keuangan,*,2000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.12.TUJUAN_SEWA,l=mess dan base camp,*,PABRIK
+L1.12.MULAI_SEWA,l=mess dan base camp,*,2027-02
+L1.12.MASA_SEWA,l=mess dan base camp,*,24
+L1.12.DISKONTO,l=mess dan base camp,*,0.12
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,3
+L1.12.PROVISI_BEBAN,,2027-01,5000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,10000000
+L1.15.PDPT_BUNGA,,2027-01,2000000
+L1.13.KOREKSI,,2027-02,10000000
+L1.15.PDPT_BUNGA,,2027-02,2000000
+L1.13.KOREKSI,,2027-03,10000000
+L1.15.PDPT_BUNGA,,2027-03,2000000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.9.HC_DASAR,k=LANGSUNG,*,115
+L1.9.GAJI_POKOK,k=LANGSUNG,*,6000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1200000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,30
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,7000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1000000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,22
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,11000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1500000
+L1.9.HC_DASAR,k=JUAL,*,4
+L1.9.GAJI_POKOK,k=JUAL,*,12000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.HC_DASAR,k=UMUM,*,14
+L1.9.GAJI_POKOK,k=UMUM,*,12000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,45000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,60000000
+L1.18.BIAYA_BERSAMA,,*,80000000
+L1.8.PROMOSI_DASAR,,*,10000000
+L1.14.CKPN_PCT,c=pemilik tambang swasta,*,0.005
+L1.14.DSO,c=pemilik tambang swasta,*,45
+L1.13.PORSI_KENA_PPN,c=pemilik tambang swasta,*,1
+L1.14.CKPN_PCT,c=pemilik tambang badan usaha,*,0.002
+L1.14.DSO,c=pemilik tambang badan usaha,*,60
+L1.13.PORSI_KENA_PPN,c=pemilik tambang badan usaha,*,1
+L1.14.UM_PEMASOK,,2027-01,300000000
+L1.14.UM_PEMASOK,,2027-02,250000000
+L1.14.UM_PEMASOK,,2027-03,350000000
+L1.11.TUJUAN,a=armada alat berat,*,PABRIK
+L1.11.UMUR,a=armada alat berat,*,72
+L1.11.NILAI_SISA,a=armada alat berat,*,9500000000
+L1.11.TGL,a=armada alat berat,*,2023-01
+L1.11.HARGA_AWAL,a=armada alat berat,*,95000000000
+L1.11.AKUM_AWAL,a=armada alat berat,*,38000000000
+L1.11.TUJUAN,a=bengkel dan workshop,*,PABRIK
+L1.11.UMUR,a=bengkel dan workshop,*,120
+L1.11.TGL,a=bengkel dan workshop,*,2023-01
+L1.11.HARGA_AWAL,a=bengkel dan workshop,*,3600000000
+L1.11.AKUM_AWAL,a=bengkel dan workshop,*,1080000000
+L1.11.TUJUAN,a=peralatan bengkel baru,*,PABRIK
+L1.11.UMUR,a=peralatan bengkel baru,*,60
+L1.11.NILAI_SISA,a=peralatan bengkel baru,*,50000000
+L1.11.TUJUAN,a=kendaraan sarana lapangan,*,PABRIK
+L1.11.UMUR,a=kendaraan sarana lapangan,*,48
+L1.11.NILAI_SISA,a=kendaraan sarana lapangan,*,100000000
+L1.11.TGL,a=kendaraan sarana lapangan,*,2023-07
+L1.11.HARGA_AWAL,a=kendaraan sarana lapangan,*,1800000000
+L1.11.AKUM_AWAL,a=kendaraan sarana lapangan,*,1200000000
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,360000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,180000000
+L1.11.CAPEX,a=peralatan bengkel baru,2027-01,750000000
+L1.11.BULAN_SIAP,a=peralatan bengkel baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan sarana lapangan,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan sarana lapangan,2027-03,650000000
+L1.12.BAYAR_SEWA,l=mess dan base camp,2027-02,60000000
+L1.12.BAYAR_SEWA,l=mess dan base camp,2027-03,60000000
+L1.12.CAIR,f=kredit investasi,2027-02,8000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,1250000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,1250000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,1400000000
+L1.12.PLAFON,f=rekening koran,*,15000000000
+L1.12.KAS_MIN,,*,5000000000
+L1.13.PPH25,,2027-01,280000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,38000000
+L1.13.PPH25,,2027-02,280000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,35000000
+L1.13.PPH25,,2027-03,280000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,30000000
+L1.13.BAYAR_PPH29,,2027-03,150000000
+L1.13.DIVIDEN,,2027-03,2500000000
+L3.OPS44.PORSI_BERSAMA_E7,,*,0.15
+L3.OPS44.INDEKS_SOLAR,,2027-01,1.04
+L3.OPS44.INDEKS_SOLAR,,2027-02,1.04
+L3.OPS44.INDEKS_SOLAR,,2027-03,1.08
+L3.OPS44.PORSI_BBM_TARIF,i=pengupasan overburden,*,0.3
+L3.OPS44.PORSI_BBM_TARIF,i=coal getting,*,0.25
+L3.OPS44.PORSI_BBM_TARIF,i=hauling batubara,*,0.35
+L3.OPS44.VOL_KONTRAK,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,*,10000000
+L3.OPS44.TARIF_DASAR,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,*,28000
+L3.OPS44.RAP_BIAYA_E7,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,*,21000
+L3.OPS44.VOL_KONTRAK,r=kontrak pengupasan dan penambangan|i=coal getting,*,2000000
+L3.OPS44.TARIF_DASAR,r=kontrak pengupasan dan penambangan|i=coal getting,*,9500
+L3.OPS44.RAP_BIAYA_E7,r=kontrak pengupasan dan penambangan|i=coal getting,*,6300
+L3.OPS44.VOL_KONTRAK,r=kontrak hauling|i=hauling batubara,*,1500000
+L3.OPS44.TARIF_DASAR,r=kontrak hauling|i=hauling batubara,*,39000
+L3.OPS44.RAP_BIAYA_E7,r=kontrak hauling|i=hauling batubara,*,31000
+L3.OPS44.VOL_KONTRAK,r=kontrak hauling|i=mobilisasi,*,1
+L3.OPS44.TARIF_DASAR,r=kontrak hauling|i=mobilisasi,*,2500000000
+L3.OPS44.VOL_KONTRAK,r=kontrak sewa alat|i=pengupasan overburden,*,900000
+L3.OPS44.TARIF_DASAR,r=kontrak sewa alat|i=pengupasan overburden,*,29000
+L3.OPS44.RAP_BIAYA_E7,r=kontrak sewa alat|i=pengupasan overburden,*,10500
+L3.OPS44.PORSI_SUBKON_ALAT,r=kontrak pengupasan dan penambangan|i=coal getting,*,0.1
+L3.OPS44.TARIF_SEWA_PER_SATUAN,r=kontrak pengupasan dan penambangan|i=coal getting,*,9000
+L3.OPS44.RAP_SEWA_ALAT,r=kontrak pengupasan dan penambangan|i=coal getting,*,900
+L3.OPS44.PORSI_SUBKON_ALAT,r=kontrak sewa alat|i=pengupasan overburden,*,0.5
+L3.OPS44.TARIF_SEWA_PER_SATUAN,r=kontrak sewa alat|i=pengupasan overburden,*,24000
+L3.OPS44.RAP_SEWA_ALAT,r=kontrak sewa alat|i=pengupasan overburden,*,12000
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,2027-01,0.04
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,2027-02,0.03
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,2027-03,0.044
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak pengupasan dan penambangan|i=coal getting,2027-01,0.042
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak pengupasan dan penambangan|i=coal getting,2027-02,0.032
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak pengupasan dan penambangan|i=coal getting,2027-03,0.046
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak hauling|i=hauling batubara,2027-01,0.035
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak hauling|i=hauling batubara,2027-02,0.03
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak hauling|i=hauling batubara,2027-03,0.045
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak hauling|i=mobilisasi,2027-01,1
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak sewa alat|i=pengupasan overburden,2027-01,0.07
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak sewa alat|i=pengupasan overburden,2027-02,0.05
+L3.OPS44.PORSI_VOL_BULAN,r=kontrak sewa alat|i=pengupasan overburden,2027-03,0.06
+L3.OPS44.RAP_OVH_LAP,r=kontrak pengupasan dan penambangan,*,7200000000
+L3.OPS44.BULAN_TTD,r=kontrak pengupasan dan penambangan,*,2026-04
+L3.OPS44.BULAN_SERAH_AKHIR,r=kontrak pengupasan dan penambangan,*,2028-04
+L3.OPS44.PORSI_TERMIN,r=kontrak pengupasan dan penambangan,2027-01,0.036
+L3.OPS44.PORSI_TERMIN,r=kontrak pengupasan dan penambangan,2027-02,0.036
+L3.OPS44.PORSI_TERMIN,r=kontrak pengupasan dan penambangan,2027-03,0.03
+L3.OPS44.PORSI_RETENSI,r=kontrak pengupasan dan penambangan,*,0.05
+L3.OPS44.BIAYA_MOBILISASI,r=kontrak pengupasan dan penambangan,*,3000000000
+L2.E7.PEMILIK,r=kontrak pengupasan dan penambangan,*,pemilik tambang swasta
+L3.OPS44.RAP_OVH_LAP,r=kontrak hauling,*,2700000000
+L3.OPS44.BULAN_TTD,r=kontrak hauling,*,2027-01
+L3.OPS44.BULAN_SERAH_AKHIR,r=kontrak hauling,*,2028-07
+L3.OPS44.PORSI_TERMIN,r=kontrak hauling,2027-01,0.04
+L3.OPS44.PORSI_TERMIN,r=kontrak hauling,2027-02,0.028
+L3.OPS44.PORSI_TERMIN,r=kontrak hauling,2027-03,0.042
+L3.OPS44.PORSI_RETENSI,r=kontrak hauling,*,0.05
+L3.OPS44.BIAYA_MOBILISASI,r=kontrak hauling,*,1800000000
+L2.E7.PEMILIK,r=kontrak hauling,*,pemilik tambang badan usaha
+L3.OPS44.RAP_OVH_LAP,r=kontrak sewa alat,*,450000000
+L3.OPS44.BULAN_TTD,r=kontrak sewa alat,*,2026-10
+L3.OPS44.BULAN_SERAH_AKHIR,r=kontrak sewa alat,*,2027-03
+L3.OPS44.PORSI_TERMIN,r=kontrak sewa alat,2027-01,0.07
+L3.OPS44.PORSI_TERMIN,r=kontrak sewa alat,2027-02,0.05
+L3.OPS44.PORSI_TERMIN,r=kontrak sewa alat,2027-03,0.065
+L3.OPS44.PORSI_RETENSI,r=kontrak sewa alat,*,0.05
+L3.OPS44.BIAYA_MOBILISASI,r=kontrak sewa alat,*,600000000
+L2.E7.PEMILIK,r=kontrak sewa alat,*,pemilik tambang badan usaha
+L3.OPS44.BIAYA_DEMOB,r=kontrak sewa alat,*,350000000
+L3.OPS44.VOL_KLAIM,r=kontrak pengupasan dan penambangan|i=pengupasan overburden,2027-02,30000
+L3.OPS44.VO_SAH,r=kontrak pengupasan dan penambangan,*,0.7
+L2.E7.UM_PCT,r=kontrak pengupasan dan penambangan,*,0.05
+L2.E7.UM_PCT,r=kontrak hauling,*,0.1
+L2.E7.GARANSI_PCT,r=kontrak sewa alat,*,0.005
+L2.E7.OVERRUN_SISA,r=kontrak pengupasan dan penambangan,*,0.02
+L2.E7.NILAI_DITAWAR,c=pemilik tambang swasta,2027-02,180000000000
+L2.E7.NILAI_DILEWATI,c=pemilik tambang swasta,2027-01,60000000000
+L2.E7.WIN_RATE,c=pemilik tambang swasta,*,0.3
+L2.E7.TARIF_TELAAH,c=pemilik tambang swasta,*,0.0002
+L2.E7.TARIF_AWAL,c=pemilik tambang swasta,*,0.001
+L2.E7.NILAI_DITAWAR,c=pemilik tambang badan usaha,2027-01,90000000000
+L2.E7.NILAI_DITAWAR,c=pemilik tambang badan usaha,2027-03,120000000000
+L2.E7.NILAI_DILEWATI,c=pemilik tambang badan usaha,2027-03,40000000000
+L2.E7.WIN_RATE,c=pemilik tambang badan usaha,*,0.25
+L2.E7.TARIF_TELAAH,c=pemilik tambang badan usaha,*,0.0002
+L2.E7.TARIF_AWAL,c=pemilik tambang badan usaha,*,0.001
+L2.E7.UNIT_SD,s=regu survei,*,3
+L2.E7.SHIFT,s=regu survei,*,1
+L2.E7.JAM_SHIFT,s=regu survei,*,8
+L2.E7.UNIT_SD,s=regu pengawas lapangan,*,4
+L2.E7.SHIFT,s=regu pengawas lapangan,*,2
+L2.E7.JAM_SHIFT,s=regu pengawas lapangan,*,8
+L2.E7.JAM_SD_UNIT,i=pengupasan overburden|s=regu survei,*,0.0008
+L2.E7.JAM_SD_UNIT,i=coal getting|s=regu survei,*,0.0008
+L2.E7.JAM_SD_UNIT,i=hauling batubara|s=regu survei,*,0.0004
+L2.E7.JAM_SD_UNIT,i=pengupasan overburden|s=regu pengawas lapangan,*,0.0016
+L2.E7.JAM_SD_UNIT,i=coal getting|s=regu pengawas lapangan,*,0.0014
+L2.E7.JAM_SD_UNIT,i=hauling batubara|s=regu pengawas lapangan,*,0.001
+L2.E7.JAM_ORANG_UNIT,i=pengupasan overburden,*,0.004
+L2.E7.BASIS_UPAH,i=pengupasan overburden,*,BULANAN
+L2.E7.JAM_ORANG_UNIT,i=coal getting,*,0.004
+L2.E7.BASIS_UPAH,i=coal getting,*,BULANAN
+L2.E7.JAM_ORANG_UNIT,i=hauling batubara,*,0.002
+L2.E7.BASIS_UPAH,i=hauling batubara,*,BULANAN
+L2.E7.BASIS_UPAH,i=mobilisasi,*,BULANAN
+L2.E7.JAM_HARI_ORANG,,*,8
+L2.E7.POOL_KANTOR_LAP_DASAR,,*,90000000
+L2.E7.POOL_KESELAMATAN_DASAR,,*,60000000
+L2.E7.POOL_PENGAMANAN_DASAR,,*,45000000
+L2.E7.POOL_UJI_MUTU_DASAR,,*,25000000
+L2.E7.POOL_UJI_MUTU_TARIF,,*,0.0004
+L2.E7.POOL_VAR_PCT,g=sdm tidak langsung lapangan,*,0.2
+L2.E7.POOL_VAR_PCT,g=survei dan uji mutu,*,0.5
+L2.E7.KAP_NORMAL,,*,0.7
+L2.E7.LUAS_LOKASI,r=kontrak pengupasan dan penambangan,*,1200
+L2.E7.LUAS_LOKASI,r=kontrak hauling,*,300
+L2.E7.LUAS_LOKASI,r=kontrak sewa alat,*,200
+L3.OPS44.PORSI_BERSAMA_E6,,*,0.85
+L3.OPS44.VOL_BCM,v=excavator|c=pengupasan,2027-01,431500
+L3.OPS44.VOL_BCM,v=excavator|c=pengupasan,2027-02,352500
+L3.OPS44.VOL_BCM,v=excavator|c=pengupasan,2027-03,467000
+L3.OPS44.PRODUKTIVITAS,v=excavator|c=pengupasan,*,280
+L3.OPS44.VOL_BCM,v=dump truck|c=pengupasan,2027-01,431500
+L3.OPS44.VOL_BCM,v=dump truck|c=pengupasan,2027-02,352500
+L3.OPS44.VOL_BCM,v=dump truck|c=pengupasan,2027-03,467000
+L3.OPS44.PRODUKTIVITAS,v=dump truck|c=pengupasan,*,45
+L3.OPS44.VOL_BCM,v=alat bantu|c=pengupasan,2027-01,431500
+L3.OPS44.VOL_BCM,v=alat bantu|c=pengupasan,2027-02,352500
+L3.OPS44.VOL_BCM,v=alat bantu|c=pengupasan,2027-03,467000
+L3.OPS44.PRODUKTIVITAS,v=alat bantu|c=pengupasan,*,600
+L3.OPS44.VOL_BCM,v=excavator|c=coal getting,2027-01,75600
+L3.OPS44.VOL_BCM,v=excavator|c=coal getting,2027-02,57600
+L3.OPS44.VOL_BCM,v=excavator|c=coal getting,2027-03,82800
+L3.OPS44.PRODUKTIVITAS,v=excavator|c=coal getting,*,200
+L3.OPS44.VOL_BCM,v=dump truck|c=hauling,2027-01,52500
+L3.OPS44.VOL_BCM,v=dump truck|c=hauling,2027-02,45000
+L3.OPS44.VOL_BCM,v=dump truck|c=hauling,2027-03,67500
+L3.OPS44.PRODUKTIVITAS,v=dump truck|c=hauling,*,26
+L3.OPS44.HARI_BREAKDOWN,v=excavator,2027-01,2
+L3.OPS44.HARI_BREAKDOWN,v=excavator,2027-02,2.5
+L3.OPS44.HARI_BREAKDOWN,v=excavator,2027-03,1.5
+L3.OPS44.HARI_LIBUR_KERJA,v=excavator,*,4
+L3.OPS44.JAM_HARI,v=excavator,*,20
+L3.OPS44.UT_FLEET,v=excavator,*,0.75
+L3.OPS44.OPERATOR_UNIT,v=excavator,*,2.5
+L3.OPS44.LITER_JAM,v=excavator,*,62
+L3.OPS44.OLI_JAM,v=excavator,*,0.25
+L3.OPS44.BIAYA_WO,v=excavator,*,45000000
+L3.OPS44.JAM_ANTAR_SERVIS,v=excavator,*,250
+L3.OPS44.PORSI_KLAIM_RUSAK,v=excavator,*,0.5
+L3.OPS44.HARI_BREAKDOWN,v=dump truck,2027-01,2
+L3.OPS44.HARI_BREAKDOWN,v=dump truck,2027-02,3
+L3.OPS44.HARI_BREAKDOWN,v=dump truck,2027-03,2
+L3.OPS44.HARI_LIBUR_KERJA,v=dump truck,*,4
+L3.OPS44.JAM_HARI,v=dump truck,*,20
+L3.OPS44.UT_FLEET,v=dump truck,*,0.7
+L3.OPS44.OPERATOR_UNIT,v=dump truck,*,2.2
+L3.OPS44.LITER_JAM,v=dump truck,*,30
+L3.OPS44.OLI_JAM,v=dump truck,*,0.12
+L3.OPS44.BAN_JAM,v=dump truck,*,0.0015
+L3.OPS44.BIAYA_WO,v=dump truck,*,12000000
+L3.OPS44.JAM_ANTAR_SERVIS,v=dump truck,*,250
+L3.OPS44.PORSI_KLAIM_RUSAK,v=dump truck,*,0.6
+L3.OPS44.HARI_BREAKDOWN,v=alat bantu,2027-01,3
+L3.OPS44.HARI_BREAKDOWN,v=alat bantu,2027-02,3
+L3.OPS44.HARI_BREAKDOWN,v=alat bantu,2027-03,2.5
+L3.OPS44.HARI_LIBUR_KERJA,v=alat bantu,*,3
+L3.OPS44.JAM_HARI,v=alat bantu,*,20
+L3.OPS44.UT_FLEET,v=alat bantu,*,0.55
+L3.OPS44.OPERATOR_UNIT,v=alat bantu,*,2
+L3.OPS44.LITER_JAM,v=alat bantu,*,26
+L3.OPS44.OLI_JAM,v=alat bantu,*,0.15
+L3.OPS44.BAN_JAM,v=alat bantu,*,0.0004
+L3.OPS44.BIAYA_WO,v=alat bantu,*,20000000
+L3.OPS44.JAM_ANTAR_SERVIS,v=alat bantu,*,250
+L3.OPS44.KELOMPOK_INPUT,m=solar,*,BBM
+L3.OPS44.KELOMPOK_INPUT,m=ban,*,PERAWATAN
+L3.OPS44.KELOMPOK_INPUT,m=pelumas,*,PERAWATAN
+L3.OPS44.UNIT_MASUK,v=dump truck,2027-02,4
+L3.OPS44.UNIT_KELUAR,v=alat bantu,2027-03,1
+L3.OPS44.BIAYA_BREAKDOWN,v=dump truck,2027-02,160000000
+L3.OPS44.BIAYA_BREAKDOWN,v=excavator,2027-03,220000000
+L3.OPS44.HARGA_SOLAR,,2027-01,13500
+L3.OPS44.HARGA_SOLAR,,2027-02,13500
+L3.OPS44.HARGA_SOLAR,,2027-03,14200
+L3.OPS44.HARGA_BAN,,*,18000000
+L3.OPS44.HARGA_OLI,,*,45000
+L2.E6.HARGA_UNIT,v=dump truck,*,2400000000
+L2.E6.UMUR_UNIT,v=dump truck,*,60
+L2.E6.JAM_ORANG_LAYANAN,v=dump truck|c=hauling,*,0.1
+L2.E6.PREMI_LAYANAN,v=excavator|c=pengupasan,*,15000
+L2.E6.PREMI_LAYANAN,v=dump truck|c=pengupasan,*,8000
+L2.E6.PREMI_LAYANAN,v=alat bantu|c=pengupasan,*,9000
+L2.E6.PREMI_LAYANAN,v=excavator|c=coal getting,*,15000
+L2.E6.PREMI_LAYANAN,v=dump truck|c=hauling,*,8000
+L2.E6.HC_HARIAN,,*,12
+L2.E6.DIO_INPUT,m=solar,*,5
+L2.E6.DIO_INPUT,m=ban,*,30
+L2.E6.DIO_INPUT,m=pelumas,*,20
+L2.E6.SELISIH_PAKAI,m=solar,*,0.02
+L2.E6.PORSI_ENERGI,m=solar,*,1
+L2.E6.HARI_KLAIM,,*,60
+L2.E6.PREMI_UNIT_TAHUN,v=excavator,*,60000000
+L2.E6.PREMI_UNIT_TAHUN,v=dump truck,*,18000000
+L2.E6.PREMI_UNIT_TAHUN,v=alat bantu,*,30000000
+L2.E6.POOL_IZIN_DASAR,,*,30000000
+L2.E6.POOL_BENGKEL_DASAR,,*,60000000
+L2.E6.POOL_TELEMATIKA_DASAR,,*,25000000
+L2.E6.POOL_UTILITAS_DASAR,,*,20000000
+L2.E6.POOL_RT_DASAR,,*,15000000
+L2.E6.POOL_BENGKEL_TARIF,,*,25000
+L2.E6.POOL_UTILITAS_TARIF,,2027-01,8000
+L2.E6.POOL_UTILITAS_TARIF,,2027-02,8000
+L2.E6.POOL_UTILITAS_TARIF,,2027-03,8500
+L2.E6.POOL_VAR_PCT,g=sdm tidak langsung,*,0.2
+L2.E6.POOL_VAR_PCT,g=pemeliharaan pool,*,0.4
+L2.E6.POOL_VAR_PCT,g=utilitas pool,*,0.5
+L2.E6.KAP_NORMAL,,*,0.78
+L2.E6.LUAS_ARMADA,v=excavator,*,1500
+L2.E6.LUAS_ARMADA,v=dump truck,*,7000
+L2.E6.LUAS_ARMADA,v=alat bantu,*,1500

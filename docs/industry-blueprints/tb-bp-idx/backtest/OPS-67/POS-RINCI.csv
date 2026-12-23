@@ -1,0 +1,40 @@
+id,dimensi,satuan,label_id
+L2.E12.VOL_JUAL_BP,c,unit,Unit terjual setelah skenario
+L2.E12.GTV,c,Rp,Nilai transaksi bruto (GTV)
+L2.E12.KOMISI,c,Rp,Komisi dan take rate
+L2.E12.LAYANAN,c,Rp,Biaya layanan dan perubahan
+L2.E12.PAKET,c,Rp,Penjualan paket bruto
+L2.E12.KOMISI_BATAL,c,Rp,Komisi batal
+L2.E12.REFUND_PRINS,c,Rp,Refund paket peran prinsipal
+L2.E12.LIAB_POIN,c,Rp,Liabilitas poin loyalitas
+L2.E12.PDPT_POIN,c,Rp,Pendapatan dari poin kedaluwarsa
+L2.E12.PENGURANG_PROMO,c,Rp,Pengurang pendapatan: promo dan insentif kepada pelanggan
+L2.E12.BEBAN_PROMO,c,Rp,Beban pemasaran: kelebihan promo dan insentif di luar pengurang pendapatan
+L2.E12.PDPT_NETO,c,Rp,Pendapatan neto
+L2.E12.TAGIH_KREDIT,c,Rp,Tagihan kepada pelanggan korporat berkredit
+L2.E12.SETOR_T,c,Rp,Setoran ke pemasok dari dana titipan
+L2.E12.DANA_TITIPAN,c,Rp,Dana titipan pelanggan
+L2.E12.PIUT_REFUND,c,Rp,Piutang refund dari pemasok
+L2.E12.UTANG_PEMASOK,c,Rp,Utang pemasok dan merchant
+L2.E12.KAS_DIBATASI_E,c,Rp,Kas dibatasi di rekening penampung
+L2.E12.DANA_JAMAAH,c,Rp,Dana jamaah ibadah (titipan jangka panjang)
+L2.E12.UM_PELANGGAN,c,Rp,Uang muka pelanggan atas keberangkatan berikutnya
+L2.E12.UTANG_PUNGUTAN,c,Rp,Utang pungutan dan pajak tiket
+L2.E12.BELI_UNIT,c,unit,Pembelian blok
+L2.E12.HARGA_RATA,c,Rp/unit,Harga rata-rata tertimbang blok
+L2.E12.HPP_BLOK_RP,c,Rp,Beban pokok blok terjual
+L2.E12.HANGUS_RP,c,Rp,Kerugian blok hangus
+L2.E12.SALDO_BLOK,c,Rp,Saldo persediaan blok
+L2.E12.DEPOSIT,c,Rp,Uang muka dan deposit ke pemasok
+L2.E12.BIAYA_TUR,c,Rp,Biaya tur dan akomodasi
+L2.E12.BIAYA_PIHAK3,c,Rp,Biaya pihak ketiga
+L2.E12.BIAYA_PEMBAYARAN,c,Rp,Biaya pembayaran
+L2.E12.UTANG_BIAYA,c,Rp,Utang pemasok blok dan biaya langsung (termasuk PPN)
+L2.E12.UPAH_VARIABEL,-,Rp,Upah pemandu dan tenaga lepas harian
+L2.E12.UPAH_KANAL,c,Rp,Upah layanan langsung per kanal
+L2.E12.POOL_SISTEM_GERAK,-,Rp,"Sistem reservasi dan distribusi, bagian mengikuti kegiatan"
+L2.E12.POOL_PUSAT_LAYANAN_GERAK,-,Rp,"Pusat layanan pelanggan, bagian mengikuti kegiatan"
+L2.E12.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E12.IDLE,-,Rp,Beban kapasitas layanan menganggur
+L2.E12.OVH_KANAL,c,Rp,Overhead per kanal
+L2.E12.BIAYA_LANGSUNG,c,Rp,Biaya langsung per kanal

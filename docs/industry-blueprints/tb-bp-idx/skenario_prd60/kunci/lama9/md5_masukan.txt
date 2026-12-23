@@ -1,0 +1,5 @@
+8f1670c2d743854919195ca453711fd2  /home/claude/backtest/PRD-60/masukan/anggota.csv
+69ad59431487261805a501bc7c0bd141  /home/claude/backtest/PRD-60/masukan/isian.csv
+8bebc78d0ab49635eadbc0e1015b3705  /home/claude/backtest/PRD-60/masukan/periode.csv
+006b47ef60b776c767ef913d2683d07c  /home/claude/backtest/PRD-60/masukan/saldo_awal.csv
+d3954f03ddb2455e82be1eac30741508  /home/claude/backtest/PRD-60/masukan/tb_awal.csv

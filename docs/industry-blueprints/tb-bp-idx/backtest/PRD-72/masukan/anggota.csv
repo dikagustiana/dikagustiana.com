@@ -1,0 +1,57 @@
+dimensi,lingkup,anggota,atribut
+r,E11,kluster rumah tapak tahap awal,
+r,E11,kluster rumah tapak tahap lanjutan,
+r,E11,kawasan apartemen dan ruko,
+y,E11,rumah tapak subsidi,
+y,E11,rumah tapak komersial,
+y,E11,unit apartemen,
+y,E11,ruko,
+c,E11,penjualan rumah tapak,
+c,E11,penjualan apartemen dan ruko,
+g,E11,SDM langsung proyek,
+g,E11,SDM tidak langsung proyek,
+g,E11,staf proyek,
+g,E11,penyusutan alat dan fasilitas proyek,
+g,E11,perizinan dan legalitas,
+g,E11,keamanan dan kebersihan lokasi,
+g,E11,asuransi pekerjaan konstruksi,
+g,E11,pemeliharaan lokasi dan fasilitas sementara,
+t,E5,ruang sewa ritel,L2.E5.BASIS_UPAH=BULANAN
+t,E5,ruang sewa perkantoran,L2.E5.BASIS_UPAH=BULANAN
+c,E5,sewa ritel,
+c,E5,sewa perkantoran,
+q,E5,service charge area bersama,
+q,E5,parkir,
+m,E5,bahan pemeliharaan gedung,
+j,E5,listrik area bersama,
+g,E5,SDM tidak langsung,
+g,E5,staf operasi,
+g,E5,penyusutan aset operasi,
+g,E5,listrik fasilitas,
+g,E5,air dan utilitas,
+g,E5,pemeliharaan peralatan,
+g,E5,pemeliharaan bangunan,
+g,E5,kebersihan dan keamanan,
+g,E5,keselamatan dan mutu,
+g,E5,asuransi operasi,
+c,L1,penjualan rumah tapak,
+c,L1,penjualan apartemen dan ruko,
+c,L1,sewa ritel,
+c,L1,sewa perkantoran,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,kantor proyek dan galeri pemasaran,L1.11.TUJUAN=JUAL
+a,L1,alat berat proyek,L1.11.TUJUAN=PABRIK
+a,L1,alat berat baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,kendaraan proyek sewa,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

@@ -1,0 +1,367 @@
+id,indeks,periode,nilai
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-01,3168.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=penjualan precast putus,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=pasokan ke kontrak precast,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-01,2364.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=penjualan precast putus,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=pasokan ke kontrak precast,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=penjualan ready mix,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=penjualan precast putus,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=pasokan ke kontrak precast,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=penjualan ready mix,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=penjualan precast putus,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=pasokan ke kontrak precast,2027-01,0.000000
+L3.PRD47.PASOK_STRUKTUR,,2027-01,96.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=batching,2027-01,3206.477733
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=pencetakan precast,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=curing dan finishing,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=batching,2027-01,2400.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=pencetakan precast,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=curing dan finishing,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=precast struktur|s=batching,2027-01,233.000808
+L2.E2.INPUT_STASIUN,p=precast struktur|s=pencetakan precast,2027-01,231.835804
+L2.E2.INPUT_STASIUN,p=precast struktur|s=curing dan finishing,2027-01,227.199088
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=batching,2027-01,579.450297
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=pencetakan precast,2027-01,576.553045
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=curing dan finishing,2027-01,562.139219
+L2.E2.VOL_PROD,p=beton siap pakai mutu rendah,2027-01,3168.000000
+L2.E2.VOL_PROD,p=beton siap pakai mutu tinggi,2027-01,2364.000000
+L2.E2.VOL_PROD,p=precast struktur,2027-01,224.927097
+L2.E2.VOL_PROD,p=precast pelat dan dinding,2027-01,555.393548
+L2.E2.UTIL_PENENTU,,2027-01,0.664916
+L2.E2.FAKTOR_SERAP,,2027-01,0.886555
+L2.E2.SHIFT_AKTIF,s=batching,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=pencetakan precast,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=curing dan finishing,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=batching,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=pencetakan precast,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=curing dan finishing,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=beton siap pakai mutu rendah,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=beton siap pakai mutu tinggi,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=precast struktur,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=precast pelat dan dinding,2027-01,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-01,3533904000.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=penjualan precast putus,2027-01,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=pasokan ke kontrak precast,2027-01,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-01,3342105000.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=penjualan precast putus,2027-01,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=pasokan ke kontrak precast,2027-01,0.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=penjualan ready mix,2027-01,0.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=penjualan precast putus,2027-01,948192000.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=pasokan ke kontrak precast,2027-01,501169516.839138
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=penjualan ready mix,2027-01,0.000000
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=penjualan precast putus,2027-01,925120000.000000
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=pasokan ke kontrak precast,2027-01,531888873.066061
+L3.PRD47.KIRIM_TOTAL,c=penjualan ready mix,2027-01,525540000.000000
+L3.PRD47.KIRIM_TOTAL,c=penjualan precast putus,2027-01,82800000.000000
+L3.PRD47.KIRIM_TOTAL,c=pasokan ke kontrak precast,2027-01,0.000000
+L2.E2.BELI_RP,m=semen,2027-01,3045165983.433406
+L2.E2.BELI_RP,m=agregat,2027-01,3005266577.278168
+L2.E2.BELI_RP,m=admixture dan air,2027-01,497555289.532377
+L2.E2.BELI_RP,m=besi tulangan,2027-01,1314760724.259349
+L2.E2.HARGA_RATA,m=semen,2027-01,1298299.341041
+L2.E2.HARGA_RATA,m=agregat,2027-01,245000.000000
+L2.E2.HARGA_RATA,m=admixture dan air,2027-01,26000.000000
+L2.E2.HARGA_RATA,m=besi tulangan,2027-01,13458.181413
+L2.E2.UPAH_VARIABEL,,2027-01,108138503.367554
+L2.E2.IF_UPAH_VARIABEL,,2027-01,108138503.367554
+L2.E2.UPAH_PRODUK,p=beton siap pakai mutu rendah,2027-01,37112277.587382
+L2.E2.UPAH_PRODUK,p=beton siap pakai mutu tinggi,2027-01,27716921.466919
+L2.E2.UPAH_PRODUK,p=precast struktur,2027-01,110474397.076902
+L2.E2.UPAH_PRODUK,p=precast pelat dan dinding,2027-01,143440501.826085
+L2.E2.ENERGI,p=beton siap pakai mutu rendah,2027-01,39599366.400000
+L2.E2.ENERGI,p=beton siap pakai mutu tinggi,2027-01,30237829.440000
+L2.E2.ENERGI,p=precast struktur,2027-01,20395735.748002
+L2.E2.ENERGI,p=precast pelat dan dinding,2027-01,25357777.795910
+L2.E2.POOL_LISTRIK_GERAK,,2027-01,22056202.989488
+L2.E2.IDLE,,2027-01,35880102.655806
+L2.E2.OVH_PRODUK,p=beton siap pakai mutu rendah,2027-01,30602653.366879
+L2.E2.OVH_PRODUK,p=beton siap pakai mutu tinggi,2027-01,23091610.537771
+L2.E2.OVH_PRODUK,p=precast struktur,2027-01,149565863.172059
+L2.E2.OVH_PRODUK,p=precast pelat dan dinding,2027-01,189161680.366040
+L2.E2.HPP_UNIT,p=beton siap pakai mutu rendah,2027-01,965771.932524
+L2.E2.HPP_UNIT,p=beton siap pakai mutu tinggi,2027-01,1156718.677907
+L2.E2.HPP_UNIT,p=precast struktur,2027-01,5220515.800408
+L2.E2.HPP_UNIT,p=precast pelat dan dinding,2027-01,2216203.637775
+L2.E2.HPP,p=beton siap pakai mutu rendah,2027-01,3059565482.235928
+L2.E2.HPP,p=beton siap pakai mutu tinggi,2027-01,2734482954.572207
+L2.E2.HPP,p=precast struktur,2027-01,1232041728.896213
+L2.E2.HPP,p=precast pelat dan dinding,2027-01,1241074037.154143
+L2.E2.SALDO_JADI,p=beton siap pakai mutu rendah,2027-01,0.000000
+L2.E2.SALDO_JADI,p=beton siap pakai mutu tinggi,2027-01,0.000000
+L2.E2.SALDO_JADI,p=precast struktur,2027-01,879067499.294455
+L2.E2.SALDO_JADI,p=precast pelat dan dinding,2027-01,651992812.145494
+L2.E2.IF_PDPT_INTERNAL,,2027-01,1033058389.905199
+L2.E7.RAP_TOTAL,r=kontrak precast gedung,2027-01,16712507691.149832
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak precast gedung,2027-01,19500000000.000000
+L2.E7.NILAI_VO_SAH,r=kontrak precast gedung,2027-01,0.000000
+L2.E7.PROGRES_KUM,r=kontrak precast gedung,2027-01,0.829006
+L2.E7.EAC,r=kontrak precast gedung,2027-01,16818842903.014477
+L2.E7.POC_KUM,r=kontrak precast gedung,2027-01,0.826974
+L2.E7.PDPT_POC,r=kontrak precast gedung,2027-01,1735993142.933054
+L2.E7.POTONG_UM,r=kontrak precast gedung,2027-01,195000000.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak precast gedung,2027-01,1657500000.000000
+L2.E7.ASET_KONTRAK,r=kontrak precast gedung,2027-01,915993142.933055
+L2.E7.RAP_TOTAL,r=kontrak precast infrastruktur,2027-01,12488140040.807323
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak precast infrastruktur,2027-01,14230671209.292065
+L2.E7.NILAI_VO_SAH,r=kontrak precast infrastruktur,2027-01,0.000000
+L2.E7.PROGRES_KUM,r=kontrak precast infrastruktur,2027-01,0.000000
+L2.E7.EAC,r=kontrak precast infrastruktur,2027-01,12488140040.807323
+L2.E7.POC_KUM,r=kontrak precast infrastruktur,2027-01,0.000000
+L2.E7.PDPT_POC,r=kontrak precast infrastruktur,2027-01,0.000000
+L2.E7.POTONG_UM,r=kontrak precast infrastruktur,2027-01,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak precast infrastruktur,2027-01,0.000000
+L2.E7.ASET_KONTRAK,r=kontrak precast infrastruktur,2027-01,0.000000
+L2.E7.BELI_RP,m=elemen struktur,2027-01,501169516.839138
+L2.E7.BELI_RP,m=elemen pelat dan dinding,2027-01,531888873.066061
+L2.E7.BELI_RP,m=grout dan bahan sambung,2027-01,161332004.516129
+L2.E7.UPAH_VARIABEL,,2027-01,41689800.000000
+L2.E7.UPAH_PROYEK,r=kontrak precast gedung,2027-01,136604613.410266
+L2.E7.UPAH_PROYEK,r=kontrak precast infrastruktur,2027-01,0.000000
+L2.E7.IDLE,,2027-01,40574737.257600
+L2.E7.BIAYA_KONTRAK,r=kontrak precast gedung,2027-01,1508745914.157934
+L2.E7.BIAYA_KONTRAK,r=kontrak precast infrastruktur,2027-01,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-02,2722.500000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=penjualan precast putus,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=pasokan ke kontrak precast,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-02,2019.250000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=penjualan precast putus,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=pasokan ke kontrak precast,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=penjualan ready mix,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=penjualan precast putus,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=pasokan ke kontrak precast,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=penjualan ready mix,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=penjualan precast putus,2027-02,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=pasokan ke kontrak precast,2027-02,0.000000
+L3.PRD47.PASOK_STRUKTUR,,2027-02,141.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=batching,2027-02,2755.566802
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=pencetakan precast,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=curing dan finishing,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=batching,2027-02,2050.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=pencetakan precast,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=curing dan finishing,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=precast struktur|s=batching,2027-02,359.133840
+L2.E2.INPUT_STASIUN,p=precast struktur|s=pencetakan precast,2027-02,357.338171
+L2.E2.INPUT_STASIUN,p=precast struktur|s=curing dan finishing,2027-02,350.191407
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=batching,2027-02,745.579953
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=pencetakan precast,2027-02,741.852053
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=curing dan finishing,2027-02,723.305752
+L2.E2.VOL_PROD,p=beton siap pakai mutu rendah,2027-02,2722.500000
+L2.E2.VOL_PROD,p=beton siap pakai mutu tinggi,2027-02,2019.250000
+L2.E2.VOL_PROD,p=precast struktur,2027-02,346.689493
+L2.E2.VOL_PROD,p=precast pelat dan dinding,2027-02,714.626083
+L2.E2.UTIL_PENENTU,,2027-02,1.011978
+L2.E2.FAKTOR_SERAP,,2027-02,1.000000
+L2.E2.SHIFT_AKTIF,s=batching,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=pencetakan precast,2027-02,1.000000
+L2.E2.SHIFT_AKTIF,s=curing dan finishing,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=batching,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=pencetakan precast,2027-02,47700000.000000
+L2.E2.BIAYA_SHIFT,s=curing dan finishing,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=beton siap pakai mutu rendah,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=beton siap pakai mutu tinggi,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=precast struktur,2027-02,23405009.886800
+L2.E2.SHIFT_PRODUK,p=precast pelat dan dinding,2027-02,24294990.113200
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-02,3036948750.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=penjualan precast putus,2027-02,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=pasokan ke kontrak precast,2027-02,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-02,2854714687.500000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=penjualan precast putus,2027-02,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=pasokan ke kontrak precast,2027-02,0.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=penjualan ready mix,2027-02,0.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=penjualan precast putus,2027-02,812736000.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=pasokan ke kontrak precast,2027-02,746170929.099428
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=penjualan ready mix,2027-02,0.000000
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=penjualan precast putus,2027-02,809480000.000000
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=pasokan ke kontrak precast,2027-02,748028781.288697
+L3.PRD47.KIRIM_TOTAL,c=penjualan ready mix,2027-02,450466250.000000
+L3.PRD47.KIRIM_TOTAL,c=penjualan precast putus,2027-02,72000000.000000
+L3.PRD47.KIRIM_TOTAL,c=pasokan ke kontrak precast,2027-02,0.000000
+L2.E2.BELI_RP,m=semen,2027-02,3052028832.905757
+L2.E2.BELI_RP,m=agregat,2027-02,3057631874.073661
+L2.E2.BELI_RP,m=admixture dan air,2027-02,577428609.965177
+L2.E2.BELI_RP,m=besi tulangan,2027-02,1623914805.513421
+L2.E2.HARGA_RATA,m=semen,2027-02,1299705.077283
+L2.E2.HARGA_RATA,m=agregat,2027-02,245000.000000
+L2.E2.HARGA_RATA,m=admixture dan air,2027-02,26000.000000
+L2.E2.HARGA_RATA,m=besi tulangan,2027-02,13652.303798
+L2.E2.UPAH_VARIABEL,,2027-02,124920584.958866
+L2.E2.IF_UPAH_VARIABEL,,2027-02,172620584.958866
+L2.E2.UPAH_PRODUK,p=beton siap pakai mutu rendah,2027-02,29262046.239479
+L2.E2.UPAH_PRODUK,p=beton siap pakai mutu tinggi,2027-02,21717305.650483
+L2.E2.UPAH_PRODUK,p=precast struktur,2027-02,153530050.324861
+L2.E2.UPAH_PRODUK,p=precast pelat dan dinding,2027-02,168300638.856382
+L2.E2.ENERGI,p=beton siap pakai mutu rendah,2027-02,34132797.616500
+L2.E2.ENERGI,p=beton siap pakai mutu tinggi,2027-02,25905630.417940
+L2.E2.ENERGI,p=precast struktur,2027-02,31531106.528286
+L2.E2.ENERGI,p=precast pelat dan dinding,2027-02,32725791.395361
+L2.E2.POOL_LISTRIK_GERAK,,2027-02,29362955.302130
+L2.E2.IDLE,,2027-02,0.000000
+L2.E2.OVH_PRODUK,p=beton siap pakai mutu rendah,2027-02,26003439.446676
+L2.E2.OVH_PRODUK,p=beton siap pakai mutu tinggi,2027-02,19561638.861564
+L2.E2.OVH_PRODUK,p=precast struktur,2027-02,206651781.132026
+L2.E2.OVH_PRODUK,p=precast pelat dan dinding,2027-02,219984918.865007
+L2.E2.HPP_UNIT,p=beton siap pakai mutu rendah,2027-02,965165.416399
+L2.E2.HPP_UNIT,p=beton siap pakai mutu tinggi,2027-02,1156312.545344
+L2.E2.HPP_UNIT,p=precast struktur,2027-02,5291992.404960
+L2.E2.HPP_UNIT,p=precast pelat dan dinding,2027-02,2280575.552709
+L2.E2.HPP,p=beton siap pakai mutu rendah,2027-02,2627662846.146378
+L2.E2.HPP,p=beton siap pakai mutu tinggi,2027-02,2334884107.186056
+L2.E2.HPP,p=precast struktur,2027-02,1381210017.694685
+L2.E2.HPP,p=precast pelat dan dinding,2027-02,1386589936.047342
+L2.E2.SALDO_JADI,p=beton siap pakai mutu rendah,2027-02,0.000000
+L2.E2.SALDO_JADI,p=beton siap pakai mutu tinggi,2027-02,0.000000
+L2.E2.SALDO_JADI,p=precast struktur,2027-02,1341898074.114979
+L2.E2.SALDO_JADI,p=precast pelat dan dinding,2027-02,911415729.814953
+L2.E2.IF_PDPT_INTERNAL,,2027-02,1494199710.388125
+L2.E7.RAP_TOTAL,r=kontrak precast gedung,2027-02,16952772212.455240
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak precast gedung,2027-02,19500000000.000000
+L2.E7.NILAI_VO_SAH,r=kontrak precast gedung,2027-02,110357119.711184
+L2.E7.PROGRES_KUM,r=kontrak precast gedung,2027-02,0.908783
+L2.E7.EAC,r=kontrak precast gedung,2027-02,17131970129.381071
+L2.E7.POC_KUM,r=kontrak precast gedung,2027-02,0.907483
+L2.E7.PDPT_POC,r=kontrak precast gedung,2027-02,1670079278.829540
+L2.E7.POTONG_UM,r=kontrak precast gedung,2027-02,196103571.197112
+L2.E7.TAGIH_PIUTANG,r=kontrak precast gedung,2027-02,1666880355.175451
+L2.E7.ASET_KONTRAK,r=kontrak precast gedung,2027-02,625036709.791476
+L2.E7.RAP_TOTAL,r=kontrak precast infrastruktur,2027-02,12655464048.799541
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak precast infrastruktur,2027-02,14421342753.283199
+L2.E7.NILAI_VO_SAH,r=kontrak precast infrastruktur,2027-02,0.000000
+L2.E7.PROGRES_KUM,r=kontrak precast infrastruktur,2027-02,0.039549
+L2.E7.EAC,r=kontrak precast infrastruktur,2027-02,12810975425.722330
+L2.E7.POC_KUM,r=kontrak precast infrastruktur,2027-02,0.051207
+L2.E7.PDPT_POC,r=kontrak precast infrastruktur,2027-02,738479523.746932
+L2.E7.POTONG_UM,r=kontrak precast infrastruktur,2027-02,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak precast infrastruktur,2027-02,0.000000
+L2.E7.ASET_KONTRAK,r=kontrak precast infrastruktur,2027-02,738479523.746932
+L2.E7.BELI_RP,m=elemen struktur,2027-02,746170929.099428
+L2.E7.BELI_RP,m=elemen pelat dan dinding,2027-02,748028781.288697
+L2.E7.BELI_RP,m=grout dan bahan sambung,2027-02,153857902.983871
+L2.E7.UPAH_VARIABEL,,2027-02,54444780.000000
+L2.E7.UPAH_PROYEK,r=kontrak precast gedung,2027-02,132234231.378661
+L2.E7.UPAH_PROYEK,r=kontrak precast infrastruktur,2027-02,27541500.508999
+L2.E7.IDLE,,2027-02,0.000000
+L2.E7.BIAYA_KONTRAK,r=kontrak precast gedung,2027-02,1638231598.224526
+L2.E7.BIAYA_KONTRAK,r=kontrak precast infrastruktur,2027-02,656016793.510247
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-03,3415.500000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=penjualan precast putus,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu rendah|c=pasokan ke kontrak precast,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-03,2610.250000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=penjualan precast putus,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=beton siap pakai mutu tinggi|c=pasokan ke kontrak precast,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=penjualan ready mix,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=penjualan precast putus,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast struktur|c=pasokan ke kontrak precast,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=penjualan ready mix,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=penjualan precast putus,2027-03,0.000000
+L3.PRD47.VOL_DITERIMA,p=precast pelat dan dinding|c=pasokan ke kontrak precast,2027-03,0.000000
+L3.PRD47.PASOK_STRUKTUR,,2027-03,180.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=batching,2027-03,3456.983806
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=pencetakan precast,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu rendah|s=curing dan finishing,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=batching,2027-03,2650.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=pencetakan precast,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=beton siap pakai mutu tinggi|s=curing dan finishing,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=precast struktur|s=batching,2027-03,343.110672
+L2.E2.INPUT_STASIUN,p=precast struktur|s=pencetakan precast,2027-03,341.395118
+L2.E2.INPUT_STASIUN,p=precast struktur|s=curing dan finishing,2027-03,334.567216
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=batching,2027-03,739.630318
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=pencetakan precast,2027-03,735.932167
+L2.E2.INPUT_STASIUN,p=precast pelat dan dinding|s=curing dan finishing,2027-03,717.533863
+L2.E2.VOL_PROD,p=beton siap pakai mutu rendah,2027-03,3415.500000
+L2.E2.VOL_PROD,p=beton siap pakai mutu tinggi,2027-03,2610.250000
+L2.E2.VOL_PROD,p=precast struktur,2027-03,331.221544
+L2.E2.VOL_PROD,p=precast pelat dan dinding,2027-03,708.923456
+L2.E2.UTIL_PENENTU,,2027-03,0.906854
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=batching,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=pencetakan precast,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=curing dan finishing,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=batching,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=pencetakan precast,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=curing dan finishing,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=beton siap pakai mutu rendah,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=beton siap pakai mutu tinggi,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=precast struktur,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=precast pelat dan dinding,2027-03,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=penjualan ready mix,2027-03,3809990250.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=penjualan precast putus,2027-03,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu rendah|c=pasokan ke kontrak precast,2027-03,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=penjualan ready mix,2027-03,3690240937.500000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=penjualan precast putus,2027-03,0.000000
+L2.E2.PDPT_NETO,p=beton siap pakai mutu tinggi|c=pasokan ke kontrak precast,2027-03,0.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=penjualan ready mix,2027-03,0.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=penjualan precast putus,2027-03,1185240000.000000
+L2.E2.PDPT_NETO,p=precast struktur|c=pasokan ke kontrak precast,2027-03,978007391.440748
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=penjualan ready mix,2027-03,0.000000
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=penjualan precast putus,2027-03,1185310000.000000
+L2.E2.PDPT_NETO,p=precast pelat dan dinding|c=pasokan ke kontrak precast,2027-03,785376946.325895
+L3.PRD47.KIRIM_TOTAL,c=penjualan ready mix,2027-03,572446250.000000
+L3.PRD47.KIRIM_TOTAL,c=penjualan precast putus,2027-03,105300000.000000
+L3.PRD47.KIRIM_TOTAL,c=pasokan ke kontrak precast,2027-03,0.000000
+L2.E2.BELI_RP,m=semen,2027-03,3446647596.413148
+L2.E2.BELI_RP,m=agregat,2027-03,3226033176.112076
+L2.E2.BELI_RP,m=admixture dan air,2027-03,532689250.887415
+L2.E2.BELI_RP,m=besi tulangan,2027-03,1358214700.536686
+L2.E2.HARGA_RATA,m=semen,2027-03,1331781.956551
+L2.E2.HARGA_RATA,m=agregat,2027-03,245000.000000
+L2.E2.HARGA_RATA,m=admixture dan air,2027-03,26000.000000
+L2.E2.HARGA_RATA,m=besi tulangan,2027-03,13726.999645
+L2.E2.UPAH_VARIABEL,,2027-03,133818007.367188
+L2.E2.IF_UPAH_VARIABEL,,2027-03,133818007.367188
+L2.E2.UPAH_PRODUK,p=beton siap pakai mutu rendah,2027-03,37474964.936144
+L2.E2.UPAH_PRODUK,p=beton siap pakai mutu tinggi,2027-03,28659550.240905
+L2.E2.UPAH_PRODUK,p=precast struktur,2027-03,133202446.596672
+L2.E2.UPAH_PRODUK,p=precast pelat dan dinding,2027-03,152173445.983311
+L2.E2.ENERGI,p=beton siap pakai mutu rendah,2027-03,43035251.831203
+L2.E2.ENERGI,p=beton siap pakai mutu tinggi,2027-03,33655204.980770
+L2.E2.ENERGI,p=precast struktur,2027-03,30274931.601717
+L2.E2.ENERGI,p=precast pelat dan dinding,2027-03,32626966.893042
+L2.E2.POOL_LISTRIK_GERAK,,2027-03,29481839.919062
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.OVH_PRODUK,p=beton siap pakai mutu rendah,2027-03,30980273.587069
+L2.E2.OVH_PRODUK,p=beton siap pakai mutu tinggi,2027-03,23944244.215092
+L2.E2.OVH_PRODUK,p=precast struktur,2027-03,198774647.570977
+L2.E2.OVH_PRODUK,p=precast pelat dan dinding,2027-03,219374520.050676
+L2.E2.HPP_UNIT,p=beton siap pakai mutu rendah,2027-03,974808.433175
+L2.E2.HPP_UNIT,p=beton siap pakai mutu tinggi,2027-03,1169900.986593
+L2.E2.HPP_UNIT,p=precast struktur,2027-03,5433374.396893
+L2.E2.HPP_UNIT,p=precast pelat dan dinding,2027-03,2337431.387875
+L2.E2.HPP,p=beton siap pakai mutu rendah,2027-03,3329458203.510211
+L2.E2.HPP,p=beton siap pakai mutu tinggi,2027-03,3053734050.254598
+L2.E2.HPP,p=precast struktur,2027-03,1928847910.897032
+L2.E2.HPP,p=precast pelat dan dinding,2027-03,1743723815.354518
+L2.E2.SALDO_JADI,p=beton siap pakai mutu rendah,2027-03,0.000000
+L2.E2.SALDO_JADI,p=beton siap pakai mutu tinggi,2027-03,0.000000
+L2.E2.SALDO_JADI,p=precast struktur,2027-03,1244418007.030343
+L2.E2.SALDO_JADI,p=precast pelat dan dinding,2027-03,843737330.010251
+L2.E2.IF_PDPT_INTERNAL,,2027-03,1763384337.766644
+L2.E7.RAP_TOTAL,r=kontrak precast gedung,2027-03,17258884607.170910
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak precast gedung,2027-03,19500000000.000000
+L2.E7.NILAI_VO_SAH,r=kontrak precast gedung,2027-03,0.000000
+L2.E7.PROGRES_KUM,r=kontrak precast gedung,2027-03,0.987340
+L2.E7.EAC,r=kontrak precast gedung,2027-03,17417975736.512062
+L2.E7.POC_KUM,r=kontrak precast gedung,2027-03,0.987142
+L2.E7.PDPT_POC,r=kontrak precast gedung,2027-03,1562134246.317472
+L2.E7.POTONG_UM,r=kontrak precast gedung,2027-03,156882856.957689
+L2.E7.TAGIH_PIUTANG,r=kontrak precast gedung,2027-03,2270497498.217761
+L2.E7.ASET_KONTRAK,r=kontrak precast gedung,2027-03,618342386.532054
+L2.E7.RAP_TOTAL,r=kontrak precast infrastruktur,2027-03,12873677177.803244
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak precast infrastruktur,2027-03,14670004225.868814
+L2.E7.NILAI_VO_SAH,r=kontrak precast infrastruktur,2027-03,0.000000
+L2.E7.PROGRES_KUM,r=kontrak precast infrastruktur,2027-03,0.108391
+L2.E7.EAC,r=kontrak precast infrastruktur,2027-03,12963885773.729591
+L2.E7.POC_KUM,r=kontrak precast infrastruktur,2027-03,0.114596
+L2.E7.PDPT_POC,r=kontrak precast infrastruktur,2027-03,942637505.898850
+L2.E7.POTONG_UM,r=kontrak precast infrastruktur,2027-03,110025031.694016
+L2.E7.TAGIH_PIUTANG,r=kontrak precast infrastruktur,2027-03,586800169.034752
+L2.E7.ASET_KONTRAK,r=kontrak precast infrastruktur,2027-03,947616818.352341
+L2.E7.BELI_RP,m=elemen struktur,2027-03,978007391.440748
+L2.E7.BELI_RP,m=elemen pelat dan dinding,2027-03,785376946.325895
+L2.E7.BELI_RP,m=grout dan bahan sambung,2027-03,148502982.822581
+L2.E7.UPAH_VARIABEL,,2027-03,62819310.000000
+L2.E7.UPAH_PROYEK,r=kontrak precast gedung,2027-03,108210691.447497
+L2.E7.UPAH_PROYEK,r=kontrak precast infrastruktur,2027-03,42436626.162660
+L2.E7.IDLE,,2027-03,0.000000
+L2.E7.BIAYA_KONTRAK,r=kontrak precast gedung,2027-03,1647037465.962338
+L2.E7.BIAYA_KONTRAK,r=kontrak precast infrastruktur,2027-03,829586673.881310

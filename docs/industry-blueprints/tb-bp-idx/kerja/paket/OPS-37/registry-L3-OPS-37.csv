@@ -1,0 +1,68 @@
+id,lapis,bagian,label_id,label_en,satuan,tipe,arus_saldo,rumus,dimensi,sifat,basis_alokasi,masuk_ke,ue_node,fsli_ref,tie_ref,langkah,fsli,akun_penampung,sumber_aktual,catatan,pemilik,jenis_link
+L3.OPS37.ARMADA,3,2,Anggota kelas armada,Fleet class members,daftar,DIMENSI,TEKS,,v,,,L2.E6.ARMADA,,,,OP-E2.1,,,,truk engkel; truk tronton; trailer kontainer; truk tangki,Dispatcher,
+L3.OPS37.KANAL,3,3,Anggota kontrak dan order,Contract and order members,daftar,DIMENSI,TEKS,,c,,,L2.E6.KANAL,,,,OP-E1.1,,,,kontrak dedicated; order spot; muatan balik,Admin order,
+L3.OPS37.BAHAN,3,5,Anggota input operasi,Operating input members,daftar,DIMENSI,TEKS,,m,,,L2.E6.BAHAN_OPS,,,,OP-E3.2,,,,solar; ban; pelumas,Admin BBM,
+L3.OPS37.KELOMPOK_INPUT,3,5,Kelompok input,Input group,teks,ASUMSI,TEKS,,m,,,L2.E6.JENIS_INPUT,,,,OP-E3.2,,,,Solar masuk BBM; ban dan pelumas masuk PERAWATAN,Admin BBM,
+L3.OPS37.PEMBELIAN_TRUK,3,2,Truk baru masuk armada,New trucks added,unit,ASUMSI,KUANTITAS,,v,,,L2.E6.UNIT_BELI,,,,OP-E2.1,,,,,Dispatcher,
+L3.OPS37.PELEPASAN_TRUK,3,2,Truk dilepas,Trucks disposed,unit,ASUMSI,KUANTITAS,,v,,,L2.E6.UNIT_LEPAS,,,,OP-E2.1,,,,,Dispatcher,
+L3.OPS37.SOPIR_PER_TRUK,3,2,Sopir per truk,Drivers per truck,orang/unit,ASUMSI,TARIF,,v,,,L2.E6.AWAK_UNIT,,,,OP-E2.1,,,,,Dispatcher,
+L3.OPS37.TRIP_PER_HARI,3,2,Trip per hari jalan,Trips per running day,trip/hari,ASUMSI,TARIF,,v,,,L2.E6.LAYANAN_HARI,,,,OP-E2.1,,,,,Dispatcher,
+L3.OPS37.HARI_LIBUR_OPERASI,3,2,Hari libur yang tetap jalan,Holidays operated,hari,ASUMSI,KUANTITAS,,v,,,L2.E6.HARI_LIBUR_JALAN,,,,OP-E2.1,,,,,Dispatcher,
+L3.OPS37.HARI_SERVIS,3,2,Hari truk tidak jalan karena servis,Service-off days,hari,ASUMSI,KUANTITAS,,v,,,L2.E6.HARI_OFF,,,,OP-E7.3,,,,,Kepala bengkel,
+L3.OPS37.VOL_TRIP,3,3,Trip terjual,Trips sold,trip,ASUMSI,KUANTITAS,,"v,c",,,L2.E6.VOL_LAYANAN,,,,OP-E1.1,,,Order angkut,,Admin order,
+L3.OPS37.TONASE_TRIP,3,3,Tonase per trip,Tonnage per trip,t/trip,ASUMSI,TARIF,,"v,c",,,L2.E6.MUATAN_LAYANAN,,,,OP-E1.1; OP-E3.3,,,,,Admin order,
+L3.OPS37.KAP_TONASE,3,2,Kapasitas muat truk,Truck load capacity,t,ASUMSI,KUANTITAS,,v,,,L2.E6.KAP_MUATAN,,,,OP-E3.3,,,,,Sopir,
+L3.OPS37.JARAK_TRIP,3,5,Jarak bermuatan per trip,Loaded distance per trip,km/trip,ASUMSI,TARIF,,"v,c",,,L2.E6.JARAK_LAYANAN,,,,OP-E1.1; OP-E4.1,,,,,Admin order,
+L3.OPS37.TARIF_TON,3,3,Tarif per ton,Rate per tonne,Rp/t,ASUMSI,TARIF,,"v,c",,,,,,,OP-E1.2,,,,,Admin order,
+L3.OPS37.TARIF_TRIP_KONTRAK,3,3,Tarif per trip kontrak,Contract rate per trip,Rp/trip,ASUMSI,TARIF,,"v,c",,,,,,,OP-E1.2,,,,Diisi bila kontrak per trip; kosong bila per ton,Admin order,
+L3.OPS37.HARGA_TRIP,3,3,Tarif per trip,Rate per trip,Rp/trip,RUMUS,TARIF,"JIKA(KOSONG(L3.OPS37.TARIF_TRIP_KONTRAK[v,c]), L3.OPS37.TARIF_TON[v,c] * L2.E6.MUATAN_EFEKTIF[v,c], L3.OPS37.TARIF_TRIP_KONTRAK[v,c])","v,c",,,L2.E6.HARGA,rev,F1,,OP-E1.2; OP-E5.4,,,,,Admin order,DEFINISI
+L3.OPS37.SURCHARGE_TRIP,3,3,Surcharge BBM per trip,Fuel surcharge per trip,Rp/trip,ASUMSI,TARIF,,"v,c",,,L2.E6.TAMBAHAN_UNIT,,,,OP-E1.4,,,,,Admin order,
+L3.OPS37.SHARE_SURCHARGE,3,3,Porsi BBM yang diteruskan ke pelanggan,Fuel pass-through share,%,RUMUS,TARIF,"JIKA(L2.E6.BEBAN_BBM[v], JUMLAH_c(L2.E6.PDPT_TAMBAHAN[v,c]) / L2.E6.BEBAN_BBM[v], L1.0.NOL)",v,,,,,,,OP-E1.4,,,,,Admin order,DEFINISI
+L3.OPS37.PORSI_VENDOR,3,3,Porsi trip dengan truk vendor,Vendor trip share,%,ASUMSI,TARIF,,"v,c",,,L2.E6.SUBKON_PCT,,,,OP-E2.4,,,,,Dispatcher,
+L3.OPS37.TARIF_VENDOR_TRIP,3,5,Tarif vendor per trip,Vendor rate per trip,Rp/trip,ASUMSI,TARIF,,"v,c",,,L2.E6.TARIF_VENDOR,vend,F4,,OP-E2.4,,,,,Dispatcher,
+L3.OPS37.MARGIN_VENDOR_TRIP,3,3,Margin trip vendor,Vendor trip margin,Rp/trip,RUMUS,TARIF,"L2.E6.HARGA_BP[v,c] - L2.E6.TARIF_VENDOR[v,c]","v,c",,,,,,,OP-E2.4,,,,,Dispatcher,DEFINISI
+L3.OPS37.UJ_TRIP,3,5,Uang jalan dan tol per trip,Allowance and toll per trip,Rp/trip,ASUMSI,TARIF,,"v,c",,,L2.E6.UJ_LAYANAN,uj,F3,,OP-E3.1,,,,,Kasir operasional,
+L3.OPS37.HARI_KASBON_SOPIR,3,14,Hari kasbon belum dipertanggungjawabkan,Advance outstanding days,hari,ASUMSI,KUANTITAS,,-,,,L2.E6.HARI_KASBON,,F7,,OP-E3.1,,,,,Kasir operasional,
+L3.OPS37.KASBON_BUKU,3,14,Saldo kasbon menurut buku,Advance balance per ledger,Rp,AKTUAL,SALDO,,-,,,,,,,OP-E3.1,Uang muka operasional,TB:Uang muka operasional (kasbon sopir),Buku kasbon sopir,,Kasir operasional,
+L3.OPS37.CEK_KASBON,3,14,Cek kasbon model vs buku,Advance balance check,Rp,CEK,MEMO,L2.E6.KASBON_SALDO - L3.OPS37.KASBON_BUKU,-,,,,,,T3,OP-E3.1,,,,Harus kosong setelah trip ditutup,Kasir operasional,
+L3.OPS37.PREMI_SOPIR_TRIP,3,9,Premi sopir per trip,Driver premium per trip,Rp/trip,ASUMSI,TARIF,,"v,c",,,L2.E6.PREMI_LAYANAN,,,,OP-E3.1,,,,,Kasir operasional,
+L3.OPS37.UPAH_TRIP,3,9,Upah sopir per trip,Driver cost per trip,Rp/trip,RUMUS,TARIF,"JIKA(L2.E6.VOL_JUAL_V[v], L2.E6.UPAH_ARMADA[v] / L2.E6.VOL_JUAL_V[v], L1.0.NOL)",v,,,,drv,,,OP-E3.1,,,,,Kasir operasional,DEFINISI
+L3.OPS37.KONSUMSI_BBM,3,6,Solar per km,Diesel per km,liter/km,ASUMSI,TARIF,,v,,,"L2.E6.STANDAR[v,m=solar]",,,,OP-E3.2; OP-E4.4,,,,,Admin BBM,
+L3.OPS37.HARGA_SOLAR,3,6,Harga solar,Diesel price,Rp/liter,ASUMSI,TARIF,,-,,,L2.E6.HARGA_LOKAL[m=solar],,,,OP-E3.2,,,,,Admin BBM,
+L3.OPS37.BBM_TRIP,3,6,BBM per trip,Fuel per trip,Rp/trip,RUMUS,TARIF,"JIKA(L1.0.SATU - L2.E6.KOSONG_PCT[v], L3.OPS37.JARAK_TRIP[v,c] / (L1.0.SATU - L2.E6.KOSONG_PCT[v]), L1.0.NOL) * L2.E6.STANDAR[v,m=solar] * L2.E6.HARGA_RATA[m=solar]","v,c",,,,fuel,F2,,OP-E3.2; OP-E4.4,,,,,Admin BBM,DEFINISI
+L3.OPS37.LITER_VOUCHER,3,6,Liter solar menurut voucher,Diesel litres per voucher,liter,AKTUAL,KUANTITAS,,v,,,,,,,OP-E4.4,,,Voucher BBM,,Kepala operasional,
+L3.OPS37.KM_GPS,3,6,Km menurut pelacak,Distance per tracker,km,AKTUAL,KUANTITAS,,v,,,,,,,OP-E4.1,,,Data pelacak GPS,,Kepala operasional,
+L3.OPS37.CEK_BBM_KM,3,6,Cek solar per km vs standar,Diesel per km check,liter/km,CEK,MEMO,"JIKA(L3.OPS37.KM_GPS[v], L3.OPS37.LITER_VOUCHER[v] / L3.OPS37.KM_GPS[v], L1.0.NOL) - L2.E6.STANDAR[v,m=solar]",v,,,,,,T2,OP-E4.4,,,,,Kepala operasional,
+L3.OPS37.JAM_JALAN_TRIP,3,5,Jam jalan per trip,Driving hours per trip,jam/trip,ASUMSI,TARIF,,"v,c",,,,,,,OP-E4.1,,,,,Kepala operasional,
+L3.OPS37.JAM_HENTI_TRIP,3,5,Jam henti per trip,Stop hours per trip,jam/trip,ASUMSI,TARIF,,"v,c",,,,,,,OP-E4.1,,,,,Kepala operasional,
+L3.OPS37.JAM_AWAK_TRIP,3,9,Jam awak per trip,Crew hours per trip,jam/trip,RUMUS,TARIF,"L3.OPS37.JAM_JALAN_TRIP[v,c] + L3.OPS37.JAM_HENTI_TRIP[v,c]","v,c",,,L2.E6.JAM_ORANG_LAYANAN,,,,OP-E4.1,,,,,Kepala operasional,DEFINISI
+L3.OPS37.KECEPATAN,3,5,Kecepatan rata-rata,Average speed,km/jam,RUMUS,TARIF,"JIKA(L3.OPS37.JAM_JALAN_TRIP[v,c], L3.OPS37.JARAK_TRIP[v,c] / L3.OPS37.JAM_JALAN_TRIP[v,c], L1.0.NOL)","v,c",,,,,,,OP-E4.1,,,,,Kepala operasional,DEFINISI
+L3.OPS37.DARURAT_JALAN,3,5,Biaya darurat di jalan,On-road emergency cost,Rp,ASUMSI,ARUS,,v,,,L2.E6.DARURAT,,,,OP-E4.3,Beban pokok – perbaikan darurat,TB:Beban pokok – perbaikan darurat dan kerusakan,,,Kepala operasional,
+L3.OPS37.KLAIM_ASURANSI_PCT,3,14,Porsi biaya darurat yang diklaim,Claimed share of emergency cost,%,ASUMSI,TARIF,,v,,,L2.E6.KLAIM_PULIH_PCT,,,,OP-E4.3,,,,,Kepala operasional,
+L3.OPS37.HARI_KLAIM_ASURANSI,3,14,Hari klaim asuransi cair,Insurance claim days,hari,ASUMSI,KUANTITAS,,-,,,L2.E6.HARI_KLAIM,,,,OP-E4.3,,,,,Kepala operasional,
+L3.OPS37.SUSUT_PCT,3,6,Susut muatan,Cargo shrinkage,%,ASUMSI,TARIF,,"v,c",,,,,,,OP-E5.1,,,,,Sopir,
+L3.OPS37.PORSI_TANGGUNG,3,3,Rasio klaim terhadap tarif per satuan susut,Claim ratio per shrinkage unit,x,ASUMSI,TARIF,,"v,c",,,,,,,OP-E5.3,,,,,Kepala operasional,
+L3.OPS37.KLAIM_SUSUT_PCT,3,3,Klaim susut terhadap pendapatan,Shrinkage claim ratio,%,RUMUS,TARIF,"L3.OPS37.SUSUT_PCT[v,c] * L3.OPS37.PORSI_TANGGUNG[v,c]","v,c",,,L2.E6.KLAIM_PCT,,,,OP-E5.1; OP-E5.3,,,,,Sopir,DEFINISI
+L3.OPS37.TON_BONGKAR,3,6,Tonase bongkar per trip,Unloaded tonnage per trip,t/trip,RUMUS,TARIF,"L3.OPS37.TONASE_TRIP[v,c] * (L1.0.SATU - L3.OPS37.SUSUT_PCT[v,c])","v,c",,,,,,,OP-E5.1,,,,,Sopir,DEFINISI
+L3.OPS37.LF,3,3,Muatan terhadap kapasitas truk,Load factor,%,RUMUS,TARIF,"JIKA(L2.E6.KAP_MUATAN[v], L3.OPS37.TON_BONGKAR[v,c] / L2.E6.KAP_MUATAN[v], L1.0.NOL)","v,c",,,,lf,,,OP-E3.3; OP-E5.1,,,,,Sopir,DEFINISI
+L3.OPS37.TRIP_FAKTUR,3,3,Trip ditagih menurut faktur,Trips invoiced,trip,AKTUAL,KUANTITAS,,c,,,,,,,OP-E5.4,,,Faktur R2C,,Admin order,
+L3.OPS37.CEK_TRIP_FAKTUR,3,3,Cek trip POD vs faktur,POD vs invoice trip check,trip,CEK,MEMO,"JUMLAH_v(L2.E6.VOL_BP[v,c]) - L3.OPS37.TRIP_FAKTUR[c]",c,,,,,,T1,OP-E5.4; OP-E2.5,,,,,Admin order,
+L3.OPS37.PIUTANG_POD,3,14,Piutang trip POD belum tertagih,POD receivables,Rp,RUMUS,MEMO,JUMLAH_c(L1.14.PIUTANG[c]),-,,,,,F8,,OP-E5.4,Piutang usaha,,,,Admin order,DEFINISI
+L3.OPS37.ORDER_BALIK_PCT,3,3,Porsi perjalanan balik yang dapat muatan,Backhaul loaded share,%,ASUMSI,TARIF,,v,,,,,,,OP-E6.1,,,,,Dispatcher,
+L3.OPS37.PORSI_JARAK_BALIK,3,5,Porsi jarak perjalanan balik,Return-leg distance share,%,ASUMSI,TARIF,,v,,,,,,,OP-E6.4,,,,,Sopir,
+L3.OPS37.KOSONG_BALIK,3,5,Porsi jarak kosong,Empty distance share,%,RUMUS,TARIF,L3.OPS37.PORSI_JARAK_BALIK[v] * (L1.0.SATU - L3.OPS37.ORDER_BALIK_PCT[v]),v,,,L2.E6.KOSONG_PCT,,,,OP-E6.4,,,,,Sopir,DEFINISI
+L3.OPS37.KAKI_KOSONG,3,5,Kaki kosong,Empty leg share,%,RUMUS,TARIF,"JIKA(L2.E6.JARAK_TOTAL[v], L2.E6.JARAK_KOSONG[v] / L2.E6.JARAK_TOTAL[v], L1.0.NOL)",v,,,,empty,,,OP-E6.4,,,,,Sopir,DEFINISI
+L3.OPS37.PDPT_PER_KM,3,3,Pendapatan per km total,Revenue per total km,Rp/km,RUMUS,TARIF,"JIKA(L2.E6.JARAK_TOTAL[v], JUMLAH_c(L2.E6.PDPT_NETO[v,c]) / L2.E6.JARAK_TOTAL[v], L1.0.NOL)",v,,,,,,,OP-E6.5,,,,,Sopir,DEFINISI
+L3.OPS37.BIAYA_SERVIS_EVENT,3,5,Biaya per kejadian servis,Cost per service event,Rp/servis,ASUMSI,TARIF,,v,,,,,,,OP-E7.2,,,,,Mekanik,
+L3.OPS37.KM_INTERVAL_SERVIS,3,5,Km antar servis,Km between services,km/servis,ASUMSI,TARIF,,v,,,,,,,OP-E7.1,,,,,Kepala bengkel,
+L3.OPS37.SERVIS_KM,3,5,Servis dan suku cadang per km,Service and parts per km,Rp/km,RUMUS,TARIF,"JIKA(L3.OPS37.KM_INTERVAL_SERVIS[v], L3.OPS37.BIAYA_SERVIS_EVENT[v] / L3.OPS37.KM_INTERVAL_SERVIS[v], L1.0.NOL)",v,,,L2.E6.SERVIS_KM,,,,OP-E7.1; OP-E7.2,,,,,Kepala bengkel,DEFINISI
+L3.OPS37.JUMLAH_BAN,3,5,Ban terpasang per truk,Tyres per truck,ban/unit,ASUMSI,TARIF,,v,,,,,,,OP-E7.2,,,,,Mekanik,
+L3.OPS37.UMUR_BAN_KM,3,5,Umur ban,Tyre life,km/ban,ASUMSI,TARIF,,v,,,,,,,OP-E7.2,,,,,Mekanik,
+L3.OPS37.BAN_PER_KM,3,5,Ban per km,Tyres per km,ban/km,RUMUS,TARIF,"JIKA(L3.OPS37.UMUR_BAN_KM[v], L3.OPS37.JUMLAH_BAN[v] / L3.OPS37.UMUR_BAN_KM[v], L1.0.NOL)",v,,,"L2.E6.STANDAR[v,m=ban]",,,,OP-E7.2,,,,,Mekanik,DEFINISI
+L3.OPS37.HARGA_BAN,3,5,Harga ban,Tyre price,Rp/ban,ASUMSI,TARIF,,-,,,L2.E6.HARGA_LOKAL[m=ban],,,,OP-E7.2,,,,,Mekanik,
+L3.OPS37.BAN_KM,3,5,Ban per km dalam rupiah,Tyre cost per km,Rp/km,RUMUS,TARIF,"L2.E6.STANDAR[v,m=ban] * L2.E6.HARGA_RATA[m=ban]",v,,,,,,,OP-E7.2,,,,,Mekanik,DEFINISI
+L3.OPS37.PENY_KM,3,11,Penyusutan armada per km,Depreciation per km,Rp/km,RUMUS,TARIF,"JIKA(L2.E6.JARAK_TOTAL[v], L2.E6.ALOKASI[g=penyusutan armada,v] / L2.E6.JARAK_TOTAL[v], L1.0.NOL)",v,,,,,F6,,OP-E7.4,,,,,Kepala bengkel,DEFINISI
+L3.OPS37.MT_KM,3,5,"Ban, servis, penyusutan per km","Tyre, service, depreciation per km",Rp/km,RUMUS,TARIF,L3.OPS37.BAN_KM[v] + L2.E6.SERVIS_KM[v] + L3.OPS37.PENY_KM[v],v,,,,mt,F5,,OP-E7.2; OP-E7.4,,,,,Mekanik,DEFINISI
+L3.OPS37.BIAYA_TRIP,3,6,Biaya per trip,Cost per trip,Rp/trip,RUMUS,TARIF,L2.E6.HPP_UNIT[v],v,,,,cost,,,OP-E5.4,,,,,Admin order,DEFINISI
+L3.OPS37.MARGIN_TRIP,3,6,Margin per trip,Trip margin,Rp/trip,RUMUS,TARIF,L2.E6.MARGIN_LAYANAN[v],v,,,,m,,,OP-E5.4,,,,,Admin order,DEFINISI
+L3.OPS37.TRIP_PER_TRUK,3,2,Trip per truk per bulan,Trips per truck-month,trip/unit,RUMUS,TARIF,"JIKA(L2.E6.UNIT_TERSEDIA[v], L2.E6.VOL_SENDIRI_V[v] / L2.E6.UNIT_TERSEDIA[v], L1.0.NOL)",v,,,,eff,,,OP-E2.1; OP-E7.3,,,,,Dispatcher,DEFINISI

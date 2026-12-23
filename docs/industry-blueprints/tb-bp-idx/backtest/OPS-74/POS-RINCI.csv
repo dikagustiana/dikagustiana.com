@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E8.JAM_TERSEDIA,r,jam,Jam tersedia reguler
+L2.E8.VOL_KERJA_P,p,unit,Unit dikerjakan per lini jasa
+L2.E8.PDPT_NETO,"p,c",Rp,Pendapatan bersih jasa
+L2.E8.PDPT_TAGIH_DINAS,p,Rp,Pendapatan penagihan ulang biaya perjalanan
+L2.E8.ASET_BELUM_TAGIH,c,Rp,Aset kontrak – pekerjaan belum ditagih
+L2.E8.DIAKUI_DARI_MUKA,c,Rp,Pendapatan diakui dari uang muka
+L2.E8.TAGIHAN,c,Rp,Dasar tagihan ke pelanggan
+L2.E8.JAM_DIBUTUHKAN,r,jam,Jam dibutuhkan
+L2.E8.UTIL_PENENTU,-,%,Utilisasi peran penentu
+L2.E8.TERSERAP_PCT,-,%,Porsi kapasitas orang terserap
+L2.E8.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E8.KAPITAL_PENGEMBANGAN,-,Rp,Biaya pengembangan dikapitalisasi dari pool SDM
+L2.E8.AMORT_PENGEMBANGAN,-,Rp,Amortisasi aset pengembangan
+L2.E8.UPAH_VARIABEL,-,Rp,Upah harian dan pengganti
+L2.E8.OVH_GERAK,p,Rp,Overhead mengikuti kegiatan per objek biaya
+L2.E8.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E8.UPAH_PRODUK,p,Rp,Upah langsung per lini jasa
+L2.E8.BENCH,-,Rp,Beban tenaga menganggur
+L2.E8.IF_DASAR_PPN,c,Rp,"Ekspor: dasar PPN keluaran per kanal, termasuk uang muka diterima"
+L2.E8.HPP,p,Rp,Beban pokok jasa per lini jasa
+L2.E8.IF_PDPT_INTERNAL,-,Rp,Ekspor: penjualan ke engine lain dalam paket
+L2.E10.PEL_TAGIH,"o,c",pelanggan,Pelanggan ditagih bulan ini
+L2.E10.PDPT_PAKAI,"o,c",Rp,Pendapatan pemakaian berjenjang
+L2.E10.PDPT_KOMPENSASI,"o,c",Rp,Pendapatan kompensasi tarif
+L2.E10.PDPT_PEMELIHARAAN,"o,c",Rp,Pendapatan pemeliharaan sepanjang periode dukungan
+L2.E10.PDPT_PERANGKAT,"o,c",Rp,Pendapatan perangkat bundel pada penyerahan
+L2.E10.ASET_BUNDEL,"o,c",Rp,Aset kontrak bundel perangkat
+L2.E10.PDPT_AKTIVASI,"o,c",Rp,Pendapatan aktivasi diakui bertahap
+L2.E10.PDPT_NETO,"o,c",Rp,Pendapatan bersih
+L2.E10.SALDO_MUKA,"o,c",Rp,Liabilitas kontrak prabayar
+L2.E10.TAGIH,"o,c",Rp,Tagihan terbit selain prabayar
+L2.E10.ASET_KOMISI,"o,c",Rp,Aset biaya memperoleh kontrak
+L2.E10.PUNGUTAN,"o,c",Rp,Beban pungutan regulator
+L2.E10.HPP_PERANGKAT,v,Rp,Beban pokok perangkat bundel terjual
+L2.E10.ASET_PERANGKAT,v,Rp,Nilai buku perangkat di lokasi pelanggan
+L2.E10.KAPITAL_TOTAL,-,Rp,Total biaya pengembangan dikapitalisasi
+L2.E10.RD_TOTAL,-,Rp,Total beban penelitian dan pengembangan
+L2.E10.ASET_PL_SIAP,-,Rp,Perangkat lunak siap pakai
+L2.E10.OVH_PLAN,o,Rp,Overhead per plan
+L2.E10.IDLE,-,Rp,Beban kapasitas menganggur

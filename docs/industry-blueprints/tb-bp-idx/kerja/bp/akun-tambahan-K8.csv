@@ -1,0 +1,23 @@
+kunci,nama,lapis,jenis
+K8_PDPT_JASA,Pendapatan jasa jam orang – per lini jasa,2,pendapatan
+K8_POT_SLA,Potongan SLA dan KPI jasa jam orang,2,pendapatan
+K8_PDPT_ULANG,Pendapatan penagihan ulang biaya perjalanan jasa jam orang,2,pendapatan
+K8_ASET_KONTRAK,Aset kontrak – pekerjaan jasa belum ditagih,2,aset
+K8_LIAB_MUKA,Liabilitas kontrak – pendapatan jasa diterima di muka,2,liabilitas
+K8_UM_DINAS,Uang muka dinas jasa,2,aset
+K8_PERS_HABIS,"Persediaan reagen, material, dan perlengkapan habis pakai jasa",2,aset
+K8_HPP,Beban pokok jasa – per lini jasa,2,beban
+K8_BENCH,Beban pokok jasa – tenaga menganggur,2,beban
+K8_DINAS,Beban pokok jasa – perjalanan dinas,2,beban
+K8_SUBKON,Beban pokok jasa – subkontraktor,2,beban
+K8_LAIN,Beban pokok jasa – biaya langsung lain,2,beban
+K8_OVH_PEML_ALAT,Overhead jasa jam orang – pemeliharaan dan kalibrasi peralatan,2,beban
+K8_OVH_KENDARAAN,Overhead jasa jam orang – kendaraan operasional,2,beban
+K8_OVH_LISENSI,Overhead jasa jam orang – akreditasi dan lisensi layanan,2,beban
+K8_OVH_UTIL_OPS,Overhead jasa jam orang – utilitas operasi,2,beban
+K8_OVH_ASURANSI_OPS,Overhead jasa jam orang – asuransi operasi dan tanggung gugat,2,beban
+K8_OVH_PELATIHAN,Overhead jasa jam orang – pelatihan dan sertifikasi personel,2,beban
+K8_OVH_PEML_FASILITAS,Overhead jasa jam orang – pemeliharaan fasilitas operasi,2,beban
+KAPITALISASI_BIAYA,Pengurang beban – biaya dikapitalisasi ke aset,2,beban
+KAPITALISASI_BUNGA,Pengurang beban bunga – bunga dikapitalisasi ke aset,2,beban
+BIAYA_DISERAP,Pengurang beban – biaya konversi diserap ke persediaan dan aset biologis,2,beban

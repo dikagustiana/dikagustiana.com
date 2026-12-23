@@ -1,0 +1,40 @@
+id,dimensi,satuan,label_id
+L2.E3.INPUT_STASIUN,"p,s",unit,Unit masuk tahap
+L2.E3.VOL_PROD,p,unit,Produksi barang bagus
+L2.E3.STOK_JADI_UNIT,p,unit,Stok barang jadi akhir
+L2.E3.JAM_MESIN,s,jam,Jam mesin dibutuhkan
+L2.E3.JAM_TERSEDIA,s,jam,Jam mesin tersedia
+L2.E3.JAM_ORANG_P,p,jam,Jam orang per produk
+L2.E3.UTIL_PENENTU,-,%,Utilisasi tahap penentu
+L2.E3.SHIFT_AKTIF,s,shift,Shift tambahan yang dibuka
+L2.E3.BIAYA_SHIFT,s,Rp,Biaya shift tambahan
+L2.E3.VOL_IKUTAN,b,unit,Produk ikutan terbentuk
+L2.E3.KREDIT_IKUTAN,p,Rp,Kredit produk ikutan ke biaya produk utama
+L2.E3.VOL_JUAL_IKUTAN,b,unit,Produk ikutan terjual
+L2.E3.PDPT_IKUTAN,b,Rp,Penjualan produk ikutan
+L2.E3.BEBAN_JUAL_IKUTAN,b,Rp,Beban olah dan jual produk ikutan
+L2.E3.HPP_IKUTAN,b,Rp,Beban pokok produk ikutan terjual
+L2.E3.SALDO_IKUTAN,b,Rp,Saldo persediaan produk ikutan
+L2.E3.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E3.HARGA_BAHAN,m,Rp/satuan,"Harga bahan setelah refaksi, kurs, dan skenario"
+L2.E3.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E3.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E3.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E3.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E3.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E3.POOL_LISTRIK_GERAK,-,Rp,"Listrik pabrik, bagian mengikuti kegiatan"
+L2.E3.POOL_AIR_GERAK,-,Rp,"Air dan utilitas pabrik, bagian mengikuti kegiatan"
+L2.E3.POOL_PEML_MESIN_GERAK,-,Rp,"Pemeliharaan mesin, bagian mengikuti kegiatan"
+L2.E3.OVH_GERAK,p,Rp,Overhead mengikuti kegiatan per objek biaya
+L2.E3.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E3.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E3.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E3.BIAYA_PROD,p,Rp,Biaya produksi setelah kredit produk ikutan
+L2.E3.SALDO_WIP,p,Rp,Saldo barang dalam proses
+L2.E3.HPP,p,Rp,Beban pokok penjualan per produk
+L2.E3.AFKIR,p,Rp,Penghapusan barang jadi
+L2.E3.SALDO_JADI,p,Rp,Saldo barang jadi
+L2.E3.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L3.PRD02.KEMASAN_KG,p,satuan/unit,Kemasan primer per kg barang jadi
+L3.PRD02.HARGA_JUAL,p,Rp/pak,Harga jual bersih per pak
+L3.PRD02.BIAYA_UNIT,p,Rp/pak,Biaya per pak barang jadi

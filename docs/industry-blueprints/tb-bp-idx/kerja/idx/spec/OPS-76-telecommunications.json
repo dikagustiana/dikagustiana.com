@@ -1,0 +1,1200 @@
+{
+ "slug": "ops76",
+ "file_code": "OPS-76-telecommunications",
+ "title": "Telekomunikasi (Telecommunications)",
+ "summary": {
+  "ringkasan": "Telekomunikasi kabel, terintegrasi, dan nirkabel: perencanaan jaringan dan spektrum, pembangunan dan aktivasi, penjualan dan aktivasi pelanggan lewat distributor, rating dan penagihan penggunaan, piutang dan pulsa prabayar, interkoneksi dan roaming, operasi dan perawatan jaringan dengan sewa menara, pungutan regulator atas pendapatan kotor, serta layanan grosir, korporasi, dan sewa menara dan serat sebagai pesewa.",
+  "batas": "Mulai dari rencana jaringan dan penjualan kartu atau paket; berhenti saat pendapatan penggunaan diakui, interkoneksi diselesaikan, dan piutang dicadangkan. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), aset non-jaringan (FA).",
+  "varian": "Seluler (prabayar dan pascabayar) · telekomunikasi kabel tetap dan fixed broadband · terintegrasi (seluler + tetap + konten) · layanan korporasi dan grosir · penyedia menara dan serat sebagai pesewa (kanal grosir). Kombinasi lazim pada operator terintegrasi.",
+  "sumber": "Proses disusun generik dari praktik operator telekomunikasi, PSAK 115 (pendapatan, aset kontrak bundel, biaya memperoleh kontrak, prabayar), PSAK 116 (sewa menara sebagai penyewa dan pesewa), PSAK 237 (provisi pembongkaran), PSAK 109 (kerugian kredit), PSAK 238 (izin spektrum), PSAK 223 (biaya pinjaman aset kualifikasi), dan peraturan Komdigi tentang spektrum, interkoneksi, dan pungutan atas pendapatan. Kode IDX-IC: J311 Jasa Telekomunikasi Kabel, J312 Jasa Telekomunikasi Terintegrasi, J321 Jasa Telekomunikasi Nirkabel. Penyedia menara dan serat dimasukkan sebagai varian; klasifikasi kodenya belum diverifikasi. Tidak ada nama perusahaan atau data klien.",
+  "cara_baca": "Engine final (KEPUTUSAN-P6): E10 dan E5. E10 (pelanggan × tarif × penggunaan) memiliki pendapatan ritel: prabayar, pascabayar, fixed broadband, dan pendapatan interkoneksi (usulan: dihitung menit × tarif seperti penggunaan; perlu dikonfirmasi mandor). E5 (kapasitas × waktu) memiliki pendapatan grosir: sewa kapasitas, jalur, hak guna, serta varian sewa menara dan serat (situs × penyewa per situs × tarif sewa); biaya situs dan penyusutan jaringan mengikuti aset kelolaan E5. Satu kanal satu engine pemilik pendapatan; engine lain mengekspor nol untuk kanal itu. Aturan engine: pungutan regulator (biaya hak penyelenggaraan dan kontribusi layanan universal) dihitung atas pendapatan kotor sebelum pengurang, masuk beban HPP dan utang pungutan. Komisi inkremental atas perolehan kontrak pascabayar dikapitalisasi dan diamortisasi; kanal E10 memakai KOMISI_PCT nol di L1.8 dan amortisasi keluar lewat IF_BEBAN_JUAL_ENGINE, sedangkan komisi distributor atas voucher prabayar tetap pengurang pendapatan. Prabayar: IF_DASAR_PIUTANG nol, dasar PPN atas kas diterima; pascabayar: dasar piutang hanya tagihan terbit. Bunga pinjaman aset kualifikasi memakai BUNGA_DIKAPITALISASI. Yang perlu ada di lapis 1: aset izin spektrum, aset hak guna menara dan liabilitas sewa, provisi pembongkaran aset, pendapatan diterima di muka prabayar, piutang dan utang interkoneksi, aset kontrak bundel, dan cadangan kerugian kredit ekspektasian. Batas HPP untuk akar laba kotor: HPP = biaya situs (sewa, listrik, perawatan) + beban interkoneksi + penyusutan dan amortisasi jaringan dan izin + biaya hak penggunaan frekuensi + pungutan regulator atas pendapatan + beban pokok perangkat bundel; di luar HPP = amortisasi komisi inkremental, pemasaran, umum dan administrasi, bunga, dan pajak. Pendapatan sudah neto komisi distributor."
+ },
+ "connections": [
+  "P2P kontraktor, perangkat, dan sewa situs -> OP-E2, OP-E7",
+  "FA aset tetap jaringan dan aset izin -> UE (penyusutan per situs)",
+  "LSE sewa menara -> OP-E7 (aset hak guna dan liabilitas sewa)",
+  "OP-E3 penjualan distributor -> R2C (piutang distributor)",
+  "OP-E6 penyelesaian interkoneksi -> TRS"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Perencanaan jaringan dan perolehan spektrum",
+   "varian": "seluler · kabel tetap · terintegrasi",
+   "tujuan": "Merencanakan kapasitas dan cakupan jaringan, memperoleh izin dan spektrum, serta menetapkan anggaran belanja modal",
+   "pemicu": "Siklus perencanaan tahunan; lelang atau perpanjangan spektrum",
+   "frek": "Tahunan, per kuartal",
+   "ue_ringkas": "Capex per situs dan biaya hak penggunaan spektrum menentukan penyusutan dan amortisasi seumur izin.",
+   "start": "Data trafik dan peta cakupan",
+   "end": "Anggaran capex dan izin disetujui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana jaringan",
+     "text": "Memproyeksikan trafik data dan suara per area; menetapkan kebutuhan situs baru dan kapasitas.",
+     "doc": "Rencana kapasitas",
+     "data": "trafik (TB), situs baru",
+     "ue": "capex per situs",
+     "sistem": "Alat perencanaan jaringan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Direksi",
+     "text": "Menyetujui anggaran capex dan komitmen pembelian perangkat; komitmen di atas ambang butuh persetujuan dewan.",
+     "doc": "Keputusan anggaran capex",
+     "data": "capex (Rp)",
+     "sistem": "ERP",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Legal dan regulasi",
+     "text": "Memperoleh atau memperpanjang izin penyelenggaraan, hak penggunaan pita frekuensi, dan izin lokasi menara.",
+     "doc": "Izin dari regulator",
+     "data": "biaya spektrum (Rp), masa izin (tahun)",
+     "sistem": "Manajemen kepatuhan",
+     "fsli": "Aset izin spektrum",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengkapitalisasi biaya izin dan spektrum yang dibayar di muka dan mengamortisasi sepanjang masa izin; biaya hak tahunan variabel dibebankan.",
+     "doc": "Jurnal izin dan spektrum",
+     "data": "biaya kapitalisasi (Rp)",
+     "ue": "amortisasi izin per tahun",
+     "sistem": "ERP",
+     "fsli": "Aset izin spektrum; Beban hak penggunaan frekuensi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Menyusun jadwal capex dan pendanaan; kebutuhan kas dibandingkan proyeksi arus kas operasi.",
+     "doc": "Jadwal capex",
+     "data": "capex per kuartal (Rp)",
+     "ue": "intensitas capex = capex ÷ pendapatan",
+     "sistem": "ERP",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Pembangunan dan aktivasi jaringan",
+   "varian": "situs seluler · serat optik · pusat data",
+   "tujuan": "Membangun menara, perangkat radio, serat optik, dan inti jaringan, lalu mengaktifkan layanan",
+   "pemicu": "Anggaran disetujui; izin lokasi terbit",
+   "frek": "Per situs, per proyek",
+   "ue_ringkas": "Biaya per situs dan waktu aktivasi menentukan nilai aset dan awal penyusutan; kewajiban pembongkaran menambah nilai aset.",
+   "start": "Izin dan anggaran per situs",
+   "end": "Situs aktif dan aset dikapitalisasi",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer proyek",
+     "text": "Mengontrak kontraktor sipil dan pemasang perangkat; harga per situs atau per kilometer serat.",
+     "doc": "Kontrak pembangunan",
+     "data": "nilai kontrak (Rp), situs",
+     "ue": "biaya per situs",
+     "sistem": "Sistem manajemen proyek",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Kontraktor",
+     "text": "Membangun fondasi, menara, dan instalasi perangkat; kemajuan diverifikasi per tonggak.",
+     "doc": "Berita acara kemajuan",
+     "data": "situs selesai, kilometer serat",
+     "sistem": "Sistem manajemen proyek",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakumulasi biaya sebagai aset dalam pembangunan; biaya pinjaman pada aset kualifikasi dikapitalisasi.",
+     "doc": "Jurnal capex",
+     "data": "biaya terkumpul (Rp)",
+     "sistem": "ERP",
+     "fsli": "Aset dalam pembangunan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengestimasi biaya pembongkaran situs dan pemulihan lokasi dan mengakui provisi pada nilai kini sebagai bagian biaya aset.",
+     "doc": "Perhitungan provisi pembongkaran",
+     "data": "provisi pembongkaran (Rp)",
+     "sistem": "ERP",
+     "fsli": "Provisi pembongkaran aset",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Memindahkan ke aset jaringan saat situs aktif dan memulai penyusutan sepanjang umur manfaat (10 sampai 20 tahun).",
+     "doc": "Berita acara aktivasi",
+     "data": "nilai aset aktif (Rp)",
+     "ue": "penyusutan per situs",
+     "sistem": "ERP",
+     "fsli": "Aset tetap jaringan; Beban penyusutan dan amortisasi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Penjualan dan aktivasi pelanggan",
+   "varian": "prabayar · pascabayar · fixed broadband · korporasi",
+   "tujuan": "Menjual paket dan kartu, mendaftarkan pelanggan, dan mengaktifkan layanan lewat distributor dan gerai",
+   "pemicu": "Pelanggan membeli kartu atau paket; kontrak berlangganan",
+   "frek": "Harian",
+   "ue_ringkas": "Biaya akuisisi per pelanggan dan subsidi perangkat menentukan payback; komisi distributor mengurangi pendapatan neto kartu.",
+   "start": "Pelanggan atau distributor memesan",
+   "end": "Pelanggan aktif tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim penjualan",
+     "text": "Menetapkan paket, harga, dan komisi distributor; promo bundel perangkat dan layanan disetujui.",
+     "doc": "Daftar harga dan komisi",
+     "data": "harga paket (Rp), komisi (%)",
+     "ue": "biaya akuisisi per pelanggan",
+     "sistem": "Sistem katalog produk",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Distributor",
+     "text": "Membeli kartu perdana dan voucher isi ulang dengan diskon distributor; pembayaran di muka atau tempo.",
+     "doc": "Pesanan distributor",
+     "data": "nilai penjualan ke distributor (Rp), diskon (%)",
+     "sistem": "Sistem distribusi",
+     "fsli": "Piutang distributor",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Gerai atau kanal",
+     "text": "Mendaftarkan pelanggan dengan identitas sesuai ketentuan registrasi dan mengaktifkan nomor.",
+     "doc": "Formulir registrasi",
+     "data": "aktivasi baru",
+     "sistem": "Sistem registrasi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui penjualan kartu dan voucher ke distributor sebagai pendapatan diterima di muka sampai pulsa dipakai; komisi distributor dicatat sebagai pengurang pendapatan.",
+     "doc": "Jurnal penjualan ke distributor",
+     "data": "penjualan voucher (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan diterima di muka – prabayar; Pengurang pendapatan – komisi distributor",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Untuk bundel dengan perangkat: alokasi harga ke perangkat dan layanan berdasar harga jual berdiri sendiri; perangkat diakui sebagai pendapatan dan beban pokok perangkat saat diserahkan, selisih menjadi aset kontrak.",
+     "doc": "Perhitungan alokasi bundel",
+     "data": "porsi perangkat, porsi layanan (%)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan penjualan perangkat; Beban pokok perangkat; Aset kontrak; Persediaan perangkat",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengkapitalisasi komisi yang timbul hanya karena kontrak pascabayar atau berlangganan diperoleh sebagai aset biaya memperoleh kontrak dan mengamortisasinya sepanjang masa kontrak atau umur pelanggan yang diperkirakan; komisi atas voucher prabayar tetap pengurang pendapatan.",
+     "doc": "Jadwal amortisasi komisi",
+     "data": "komisi dikapitalisasi (Rp), masa amortisasi (bulan)",
+     "ue": "amortisasi komisi per pelanggan",
+     "sistem": "ERP",
+     "_t": "S",
+     "fsli": "Aset biaya memperoleh kontrak; Beban amortisasi biaya memperoleh kontrak"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Penggunaan, rating, dan penagihan",
+   "varian": "suara · SMS · data · konten",
+   "tujuan": "Mencatat penggunaan layanan, menghitung tarif, dan menghasilkan tagihan atau memotong saldo",
+   "pemicu": "Pelanggan memakai layanan",
+   "frek": "Real time, bulanan",
+   "ue_ringkas": "Pendapatan = penggunaan × tarif; mix suara, SMS, dan data serta tarif per GB menentukan ARPU.",
+   "start": "Panggilan, sesi data, atau pesan",
+   "end": "Pendapatan penggunaan terhitung",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "",
+     "text": "Elemen jaringan menghasilkan catatan penggunaan (CDR) per panggilan, SMS, dan sesi data.",
+     "auto": true,
+     "data": "CDR, menit, MB",
+     "sistem": "Elemen jaringan, mediasi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Sistem rating",
+     "text": "Mencocokkan tiap CDR ke tarif paket: kuota terpakai, di luar kuota, roaming, dan layanan nilai tambah.",
+     "doc": "Catatan hasil rating",
+     "data": "menit, MB, SMS",
+     "ue": "tarif per MB, per menit",
+     "sistem": "Sistem rating dan billing",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Sistem pengisian",
+     "text": "Untuk prabayar, mengurangi saldo pulsa atau kuota secara langsung; untuk pascabayar, mengakumulasi pemakaian ke tagihan.",
+     "doc": "Catatan saldo",
+     "data": "saldo terpotong (Rp)",
+     "ue": "ARPU = pendapatan ÷ pelanggan aktif",
+     "sistem": "Sistem pengisian online",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Pendapatan",
+     "text": "Memeriksa kebocoran pendapatan: CDR tanpa rating, tarif salah, dan penipuan; hasil dirangkum untuk koreksi.",
+     "doc": "Laporan jaminan pendapatan",
+     "data": "CDR tidak terrating (%)",
+     "sistem": "Sistem revenue assurance",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan prabayar saat pulsa dipakai atau kedaluwarsa dan pendapatan pascabayar saat layanan diberikan.",
+     "doc": "Jurnal pendapatan penggunaan",
+     "data": "pendapatan prabayar, pascabayar (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan seluler – prabayar; Pendapatan pascabayar dan fixed broadband",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi dan regulasi",
+     "text": "Menghitung pungutan regulator atas pendapatan kotor (biaya hak penyelenggaraan telekomunikasi dan kontribusi kewajiban pelayanan universal) sebagai persentase dari pendapatan kotor menurut ketentuan; dasarnya pendapatan sebelum pengurang yang tidak diizinkan, dan dibayar berjangka.",
+     "doc": "Perhitungan pungutan, surat tagihan regulator",
+     "data": "pendapatan kotor (Rp), tarif pungutan (%)",
+     "ue": "pungutan = pendapatan kotor × tarif",
+     "sistem": "ERP",
+     "_t": "S",
+     "fsli": "Beban pungutan regulator atas pendapatan; Utang pungutan regulator"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Penagihan, pembayaran, dan piutang pelanggan",
+   "varian": "pascabayar · fixed · korporasi",
+   "tujuan": "Menerbitkan tagihan, menerima pembayaran, dan menagih tunggakan",
+   "pemicu": "Tanggal siklus tagihan",
+   "frek": "Bulanan",
+   "ue_ringkas": "Hari piutang dan kerugian kredit pascabayar menentukan modal kerja; pulsa prabayar tak terpakai menjadi pendapatan saat kedaluwarsa.",
+   "start": "Siklus tagihan tutup",
+   "end": "Piutang tertagih atau dihapus",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Sistem",
+     "text": "Menutup siklus dan menerbitkan tagihan per pelanggan: biaya bulanan + pemakaian + biaya lain + PPN.",
+     "data": "tagihan (Rp), PPN (Rp)",
+     "sistem": "Sistem billing",
+     "fsli": "Piutang usaha – pascabayar; Pendapatan pascabayar dan fixed broadband",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Piutang",
+     "text": "Mencocokkan pembayaran dari bank, gerai, dan dompet dengan tagihan; selisih dialokasikan.",
+     "doc": "Laporan rekonsiliasi pembayaran",
+     "data": "pembayaran (Rp)",
+     "sistem": "ERP, sistem billing",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Tim penagihan",
+     "text": "Mengirim peringatan dan memutus layanan sementara pada tunggakan 30 hari; pemutusan permanen setelah 90 hari.",
+     "doc": "Catatan penagihan",
+     "data": "pelanggan menunggak",
+     "sistem": "Sistem billing",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Menghitung cadangan kerugian kredit ekspektasian dari matriks umur tunggakan dan menghapus piutang tak tertagih.",
+     "doc": "Perhitungan cadangan",
+     "data": "cadangan (Rp)",
+     "ue": "tingkat kerugian historis",
+     "sistem": "ERP",
+     "fsli": "Cadangan kerugian kredit ekspektasian",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan dari pulsa dan kuota prabayar yang melewati masa aktif sebagai pendapatan kedaluwarsa saat hak pelanggan gugur.",
+     "doc": "Jurnal kedaluwarsa",
+     "data": "pulsa kedaluwarsa (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan seluler – prabayar; Pendapatan diterima di muka – prabayar",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Interkoneksi dan roaming",
+   "varian": "suara · SMS · data roaming",
+   "tujuan": "Menghitung dan menyelesaikan trafik antar-operator dan antarnegara",
+   "pemicu": "Trafik keluar atau masuk ke jaringan lain; siklus penyelesaian bulanan",
+   "frek": "Bulanan",
+   "ue_ringkas": "Biaya interkoneksi per menit keluar dan pendapatan per menit masuk menentukan margin trafik antar-operator.",
+   "start": "CDR trafik antar-jaringan",
+   "end": "Selisih bersih terselesaikan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim interkoneksi",
+     "text": "Menetapkan tarif interkoneksi sesuai perjanjian dan penetapan regulator; tarif roaming sesuai perjanjian bilateral.",
+     "doc": "Perjanjian interkoneksi",
+     "data": "tarif per menit (Rp)",
+     "sistem": "Sistem manajemen kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Sistem mediasi",
+     "text": "Memilah CDR trafik keluar dan masuk per mitra dan per arah.",
+     "doc": "Rangkuman trafik per mitra",
+     "data": "menit keluar, menit masuk",
+     "sistem": "Sistem interkoneksi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Tim interkoneksi",
+     "text": "Mencocokkan laporan trafik sendiri dengan laporan mitra; selisih menit di atas batas dirundingkan.",
+     "doc": "Berita acara rekonsiliasi trafik",
+     "data": "menit disepakati",
+     "sistem": "Sistem interkoneksi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan interkoneksi dan beban interkoneksi sesuai menit disepakati; saldo bersih dengan satu mitra ditampilkan terpisah.",
+     "doc": "Jurnal interkoneksi",
+     "data": "pendapatan, beban interkoneksi (Rp)",
+     "ue": "margin per menit",
+     "sistem": "ERP",
+     "fsli": "Pendapatan interkoneksi; Beban interkoneksi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Menyelesaikan saldo bersih lewat bank dan mengelola risiko kurs untuk roaming internasional.",
+     "doc": "Bukti penyelesaian",
+     "data": "saldo bersih (Rp)",
+     "sistem": "Internet banking",
+     "fsli": "Piutang interkoneksi; Utang interkoneksi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Operasi dan perawatan jaringan",
+   "varian": "menara · inti jaringan · serat",
+   "tujuan": "Mengoperasikan, memantau, dan merawat jaringan serta membayar sewa situs dan listrik",
+   "pemicu": "Operasi harian; jadwal perawatan; gangguan",
+   "frek": "Harian, bulanan",
+   "ue_ringkas": "Sewa menara, listrik, dan perawatan adalah biaya tetap dan semi-variabel per situs; ketersediaan menentukan klaim SLA.",
+   "start": "Jaringan beroperasi",
+   "end": "Biaya jaringan dialokasikan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Pusat operasi jaringan",
+     "text": "Memantau alarm dan kinerja 24 jam; gangguan diklasifikasi dan dieskalasi.",
+     "doc": "Log gangguan",
+     "data": "jumlah gangguan, ketersediaan (%)",
+     "ue": "ketersediaan jaringan",
+     "sistem": "Sistem manajemen jaringan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim lapangan",
+     "text": "Melakukan perawatan preventif dan korektif di situs; suku cadang diambil dari persediaan.",
+     "doc": "Perintah kerja",
+     "data": "perintah kerja selesai",
+     "ue": "biaya perawatan per situs",
+     "sistem": "Sistem manajemen aset",
+     "fsli": "Beban perawatan jaringan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui sewa situs dan lahan pihak lain: untuk sewa jangka panjang, aset hak guna dan liabilitas sewa; untuk sewa pendek atau bernilai rendah, beban sewa.",
+     "doc": "Jurnal sewa",
+     "data": "sewa per situs (Rp), jumlah situs",
+     "ue": "sewa per situs",
+     "sistem": "ERP",
+     "fsli": "Aset hak guna – menara; Liabilitas sewa; Beban sewa situs",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mencatat beban listrik situs per meter atau tagihan; biaya genset dan bahan bakar dicatat terpisah.",
+     "doc": "Tagihan listrik",
+     "data": "kWh, biaya listrik (Rp)",
+     "ue": "listrik per situs",
+     "sistem": "ERP",
+     "fsli": "Beban listrik dan energi jaringan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Menghitung penyusutan aset jaringan dan amortisasi izin; mencocokkan dengan daftar aset.",
+     "doc": "Jadwal penyusutan",
+     "data": "penyusutan (Rp)",
+     "sistem": "ERP",
+     "fsli": "Beban penyusutan dan amortisasi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E8",
+   "name": "Layanan grosir, sewa kapasitas, menara, dan serat",
+   "varian": "jalur sewa · hak guna tak dapat dicabut (IRU) · layanan terkelola · sewa menara dan ruang situs · sewa serat",
+   "tujuan": "Menjual kapasitas jaringan, sewa menara dan serat, dan layanan korporasi lewat kontrak jangka panjang",
+   "pemicu": "Permintaan korporasi atau operator lain",
+   "frek": "Per kontrak",
+   "ue_ringkas": "Pendapatan sewa stabil per kontrak; rasio penyewaan (penyewa per menara) menentukan pendapatan per situs dengan biaya tambahan kecil; hak guna jangka panjang dibayar di muka diakui sepanjang masa kontrak.",
+   "start": "Permintaan kapasitas",
+   "end": "Pendapatan kontrak diakui sepanjang masa",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim penjualan korporasi",
+     "text": "Menyusun penawaran kapasitas: kecepatan, ketersediaan, masa kontrak, dan biaya pemasangan.",
+     "doc": "Penawaran korporasi",
+     "data": "kapasitas (Mbps), jangka kontrak (bulan)",
+     "ue": "pendapatan per Mbps",
+     "sistem": "CRM",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Legal",
+     "text": "Menandatangani kontrak dengan SLA; kredit layanan diatur bila ketersediaan di bawah target.",
+     "doc": "Kontrak",
+     "data": "nilai kontrak (Rp)",
+     "sistem": "Manajemen kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Tim pemasangan",
+     "text": "Memasang sambungan dan uji penerimaan; biaya pemasangan dicatat.",
+     "doc": "Berita acara pemasangan",
+     "data": "sambungan aktif",
+     "sistem": "Sistem manajemen pekerjaan",
+     "fsli": "Aset kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui biaya pemasangan yang tidak menyerahkan layanan terpisah sepanjang masa kontrak; pembayaran hak guna di muka diakui merata.",
+     "doc": "Jurnal pendapatan kontrak",
+     "data": "pendapatan sewa (Rp), pendapatan diterima di muka (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan kapasitas dan sewa; Pendapatan diterima di muka – kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Melaporkan backlog kontrak dan pendapatan berulang korporasi.",
+     "doc": "Laporan backlog",
+     "data": "backlog (Rp)",
+     "sistem": "BI",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Sebagai pesewa menara dan serat: mengakui pendapatan sewa merata sepanjang masa sewa (kenaikan tarif tetap diratakan garis lurus) dan memantau rasio penyewaan = jumlah penyewa ÷ jumlah menara; sewa lahan yang dibayar ke pemilik lahan dicatat di OP-E7.3.",
+     "doc": "Jadwal sewa dan daftar penyewa",
+     "data": "situs, penyewa per situs, tarif sewa (Rp)",
+     "ue": "pendapatan per situs = penyewa per situs × tarif sewa",
+     "sistem": "ERP, sistem manajemen aset",
+     "_t": "S",
+     "fsli": "Pendapatan sewa menara dan serat"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan neto (ritel + interkoneksi + kapasitas, sewa menara, dan serat − komisi distributor) − HPP (situs + interkoneksi + penyusutan dan amortisasi + frekuensi + pungutan regulator + perangkat)",
+  "contoh": "",
+  "nodes": [
+   {
+    "id": "g",
+    "parent": null,
+    "label": "Laba kotor per pelanggan",
+    "formula": "(pendapatan neto − HPP) ÷ pelanggan",
+    "unit": "Rp/pelanggan",
+    "lever": "hasil",
+    "steps": null,
+    "i": "g",
+    "_t": "N",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "rev",
+    "parent": "g",
+    "label": "Pendapatan neto",
+    "formula": "ritel + interkoneksi + kapasitas dan sewa − komisi distributor",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": null,
+    "i": "rev",
+    "_t": "N"
+   },
+   {
+    "id": "sub",
+    "parent": "rev",
+    "label": "Pelanggan aktif",
+    "formula": "pelanggan awal + aktivasi − berhenti",
+    "unit": "pelanggan",
+    "lever": "volume",
+    "steps": "OP-E3.3; OP-E5.3",
+    "i": "sub",
+    "_t": "N"
+   },
+   {
+    "id": "arpu",
+    "parent": "rev",
+    "label": "ARPU (kanal ritel E10)",
+    "formula": "pendapatan penggunaan ÷ pelanggan aktif",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E4.3; OP-E4.5",
+    "i": "arpu",
+    "_t": "N"
+   },
+   {
+    "id": "use",
+    "parent": "arpu",
+    "label": "Pemakaian data per pelanggan",
+    "formula": "MB ÷ pelanggan",
+    "unit": "MB",
+    "lever": "volume",
+    "steps": "OP-E4.2",
+    "i": "use",
+    "_t": "N"
+   },
+   {
+    "id": "tar",
+    "parent": "arpu",
+    "label": "Tarif per MB",
+    "formula": "pendapatan data ÷ MB",
+    "unit": "Rp/MB",
+    "lever": "harga",
+    "steps": "OP-E4.2",
+    "i": "tar",
+    "_t": "N"
+   },
+   {
+    "id": "pre",
+    "parent": "arpu",
+    "label": "Pendapatan prabayar",
+    "formula": "pulsa terpakai + kedaluwarsa",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E4.5; OP-E5.5",
+    "i": "pre",
+    "_t": "N",
+    "fsli": "Pendapatan seluler – prabayar"
+   },
+   {
+    "id": "post",
+    "parent": "arpu",
+    "label": "Pendapatan pascabayar dan fixed broadband",
+    "formula": "tagihan penggunaan + biaya bulanan",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E5.1",
+    "i": "post",
+    "_t": "N",
+    "fsli": "Pendapatan pascabayar dan fixed broadband"
+   },
+   {
+    "id": "ic",
+    "parent": "rev",
+    "label": "Pendapatan interkoneksi",
+    "formula": "menit masuk × tarif interkoneksi",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E6.4",
+    "i": "ic",
+    "_t": "N",
+    "fsli": "Pendapatan interkoneksi"
+   },
+   {
+    "id": "cap",
+    "parent": "rev",
+    "label": "Pendapatan kapasitas dan sewa (kanal grosir E5)",
+    "formula": "kapasitas × tarif × bulan",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E8.4",
+    "i": "cap",
+    "_t": "N",
+    "fsli": "Pendapatan kapasitas dan sewa"
+   },
+   {
+    "id": "twr",
+    "parent": "cap",
+    "label": "Pendapatan sewa menara dan serat",
+    "formula": "situs × penyewa per situs × tarif sewa",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E8.6",
+    "i": "twr",
+    "_t": "N",
+    "fsli": "Pendapatan sewa menara dan serat"
+   },
+   {
+    "id": "cdist",
+    "parent": "rev",
+    "label": "Komisi distributor",
+    "formula": "penjualan voucher × komisi %",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.1; OP-E3.4",
+    "i": "cdist",
+    "_t": "N",
+    "fsli": "Pengurang pendapatan – komisi distributor"
+   },
+   {
+    "id": "hpp",
+    "parent": "g",
+    "label": "Harga pokok pendapatan",
+    "formula": "situs + interkoneksi + penyusutan + frekuensi + pungutan + perangkat",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": null,
+    "i": "hpp",
+    "_t": "N"
+   },
+   {
+    "id": "site",
+    "parent": "hpp",
+    "label": "Biaya situs per situs",
+    "formula": "sewa + listrik + perawatan",
+    "unit": "Rp/situs",
+    "lever": "biaya",
+    "steps": "OP-E7.2; OP-E7.3; OP-E7.4",
+    "i": "site",
+    "_t": "N",
+    "fsli": "Beban sewa situs"
+   },
+   {
+    "id": "icx",
+    "parent": "hpp",
+    "label": "Beban interkoneksi",
+    "formula": "menit keluar × tarif interkoneksi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E6.4",
+    "i": "icx",
+    "_t": "N",
+    "fsli": "Beban interkoneksi"
+   },
+   {
+    "id": "dep",
+    "parent": "hpp",
+    "label": "Penyusutan dan amortisasi",
+    "formula": "aset jaringan ÷ umur + izin ÷ masa",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E2.5; OP-E7.5",
+    "i": "dep",
+    "_t": "N",
+    "fsli": "Beban penyusutan dan amortisasi"
+   },
+   {
+    "id": "frq",
+    "parent": "hpp",
+    "label": "Hak penggunaan frekuensi",
+    "formula": "lebar pita × tarif per MHz",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E1.4",
+    "i": "frq",
+    "_t": "N",
+    "fsli": "Beban hak penggunaan frekuensi"
+   },
+   {
+    "id": "lev",
+    "parent": "hpp",
+    "label": "Pungutan regulator atas pendapatan kotor",
+    "formula": "pendapatan kotor × tarif pungutan",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E4.6",
+    "i": "lev",
+    "_t": "N",
+    "fsli": "Beban pungutan regulator atas pendapatan"
+   },
+   {
+    "id": "dvc",
+    "parent": "hpp",
+    "label": "Beban pokok perangkat bundel",
+    "formula": "unit perangkat diserahkan × biaya per unit",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.5",
+    "i": "dvc",
+    "_t": "N",
+    "fsli": "Beban pokok perangkat"
+   },
+   {
+    "id": "memo",
+    "parent": "g",
+    "label": "Memo di luar laba kotor",
+    "formula": "tidak mengurangi laba kotor",
+    "unit": "Rp",
+    "lever": "memo",
+    "steps": null,
+    "i": "memo",
+    "_t": "N"
+   },
+   {
+    "id": "cacu",
+    "parent": "memo",
+    "label": "Amortisasi komisi inkremental",
+    "formula": "komisi dikapitalisasi ÷ masa amortisasi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.6",
+    "i": "cacu",
+    "_t": "N",
+    "fsli": "Beban amortisasi biaya memperoleh kontrak"
+   },
+   {
+    "id": "cx",
+    "parent": "memo",
+    "label": "Intensitas capex",
+    "formula": "capex ÷ pendapatan",
+    "unit": "%",
+    "lever": "modal",
+    "steps": "OP-E1.5; OP-E2.3",
+    "i": "cx",
+    "_t": "N",
+    "fsli": "Aset dalam pembangunan"
+   },
+   {
+    "id": "dso",
+    "parent": "memo",
+    "label": "Hari piutang pascabayar",
+    "formula": "piutang ÷ pendapatan harian",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "OP-E5.4",
+    "i": "dso",
+    "_t": "N",
+    "fsli": "Cadangan kerugian kredit ekspektasian"
+   }
+  ],
+  "catatan": "Akar pohon adalah laba kotor. Batas HPP: biaya situs, beban interkoneksi, penyusutan dan amortisasi jaringan, biaya hak penggunaan frekuensi, pungutan regulator atas pendapatan kotor, dan beban pokok perangkat bundel. Amortisasi komisi inkremental, intensitas capex, dan hari piutang adalah memo di luar laba kotor. Pendapatan prabayar bergantung pada pola pemakaian dan kedaluwarsa; biaya jaringan hampir tetap per situs sehingga margin sangat sensitif terhadap pelanggan per situs."
+ },
+ "fsli_map": {
+  "contoh": "",
+  "rows": [
+   {
+    "fsli": "Pendapatan seluler – prabayar",
+    "lk": "P&L",
+    "steps": "OP-E4.5, OP-E5.5",
+    "driver": "pulsa dan kuota terpakai atau kedaluwarsa × tarif",
+    "var": "ARPU, tarif_per_MB",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan pascabayar dan fixed broadband",
+    "lk": "P&L",
+    "steps": "OP-E4.5, OP-E5.1",
+    "driver": "biaya bulanan + pemakaian",
+    "var": "ARPU",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan interkoneksi",
+    "lk": "P&L",
+    "steps": "OP-E6.4",
+    "driver": "menit masuk × tarif interkoneksi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan kapasitas dan sewa",
+    "lk": "P&L",
+    "steps": "OP-E8.4",
+    "driver": "kapasitas × tarif × bulan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan sewa menara dan serat",
+    "lk": "P&L",
+    "steps": "OP-E8.6",
+    "driver": "situs × penyewa per situs × tarif sewa",
+    "var": "rasio_penyewaan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka – kontrak",
+    "lk": "BS",
+    "steps": "OP-E8.4",
+    "driver": "pembayaran di muka − porsi diakui",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan penjualan perangkat",
+    "lk": "P&L",
+    "steps": "OP-E3.5",
+    "driver": "unit diserahkan × harga alokasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pengurang pendapatan – komisi distributor",
+    "lk": "P&L",
+    "steps": "OP-E3.4",
+    "driver": "penjualan voucher × komisi %",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka – prabayar",
+    "lk": "BS",
+    "steps": "OP-E3.4, OP-E5.5",
+    "driver": "voucher terjual − pulsa terpakai dan kedaluwarsa",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha – pascabayar",
+    "lk": "BS",
+    "steps": "OP-E5.1",
+    "driver": "tagihan − pembayaran",
+    "var": "DSO",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang distributor",
+    "lk": "BS",
+    "steps": "OP-E3.2",
+    "driver": "penjualan voucher tempo − pembayaran",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Cadangan kerugian kredit ekspektasian",
+    "lk": "BS",
+    "steps": "OP-E5.4",
+    "driver": "matriks umur tunggakan × tingkat kerugian",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang interkoneksi",
+    "lk": "BS",
+    "steps": "OP-E6.5",
+    "driver": "menit bersih × tarif, posisi piutang",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang interkoneksi",
+    "lk": "BS",
+    "steps": "OP-E6.5",
+    "driver": "menit bersih × tarif, posisi utang",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset izin spektrum",
+    "lk": "BS",
+    "steps": "OP-E1.3, OP-E1.4",
+    "driver": "biaya izin dibayar di muka − amortisasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban hak penggunaan frekuensi",
+    "lk": "P&L",
+    "steps": "OP-E1.4",
+    "driver": "lebar pita × tarif per MHz",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset dalam pembangunan",
+    "lk": "BS",
+    "steps": "OP-E2.3",
+    "driver": "biaya terkumpul per situs, termasuk bunga dikapitalisasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset tetap jaringan",
+    "lk": "BS",
+    "steps": "OP-E2.5",
+    "driver": "nilai aset aktif − penyusutan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi pembongkaran aset",
+    "lk": "BS",
+    "steps": "OP-E2.4",
+    "driver": "estimasi biaya pembongkaran × faktor diskonto",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset hak guna – menara",
+    "lk": "BS",
+    "steps": "OP-E7.3",
+    "driver": "nilai kini sewa jangka panjang",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas sewa",
+    "lk": "BS",
+    "steps": "OP-E7.3",
+    "driver": "nilai kini sewa − pembayaran",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban sewa situs",
+    "lk": "P&L",
+    "steps": "OP-E7.3",
+    "driver": "sewa per situs × jumlah situs (sewa pendek dan bernilai rendah)",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban interkoneksi",
+    "lk": "P&L",
+    "steps": "OP-E6.4",
+    "driver": "menit keluar × tarif",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban listrik dan energi jaringan",
+    "lk": "P&L",
+    "steps": "OP-E7.4",
+    "driver": "kWh × tarif per situs",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban perawatan jaringan",
+    "lk": "P&L",
+    "steps": "OP-E7.2",
+    "driver": "perintah kerja × biaya per perintah",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penyusutan dan amortisasi",
+    "lk": "P&L",
+    "steps": "OP-E7.5, OP-E2.5",
+    "driver": "aset ÷ umur manfaat",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan perangkat",
+    "lk": "BS",
+    "steps": "OP-E3.5",
+    "driver": "unit × biaya",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok perangkat",
+    "lk": "P&L",
+    "steps": "OP-E3.5",
+    "driver": "unit diserahkan × biaya per unit",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset kontrak",
+    "lk": "BS",
+    "steps": "OP-E3.5, OP-E8.3",
+    "driver": "subsidi bundel dialokasikan; biaya pemasangan korporasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset biaya memperoleh kontrak",
+    "lk": "BS",
+    "steps": "OP-E3.6",
+    "driver": "komisi inkremental − amortisasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban amortisasi biaya memperoleh kontrak",
+    "lk": "P&L",
+    "steps": "OP-E3.6",
+    "driver": "komisi dikapitalisasi ÷ masa amortisasi",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pungutan regulator atas pendapatan",
+    "lk": "P&L",
+    "steps": "OP-E4.6",
+    "driver": "pendapatan kotor × tarif pungutan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang pungutan regulator",
+    "lk": "BS",
+    "steps": "OP-E4.6",
+    "driver": "pungutan terutang − pembayaran",
+    "var": "—",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Pendapatan prabayar model (CDR terrating) sama dengan pendapatan di buku besar dan saldo sistem pengisian",
+    "model": "Σ CDR terrating prabayar × tarif",
+    "lapor": "Pendapatan prabayar di buku besar dan laporan sistem pengisian online",
+    "selisih": "Selisih adalah CDR tidak terrating atau kedaluwarsa belum diakui",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan diterima di muka prabayar sama dengan saldo pulsa aktif di sistem pengisian",
+    "model": "Voucher terjual menurut laporan distributor − pemakaian CDR − kedaluwarsa",
+    "lapor": "Saldo pulsa dan kuota aktif sistem pengisian online dan saldo di buku besar",
+    "selisih": "Selisih adalah voucher belum teraktivasi atau kedaluwarsa belum diproses",
+    "status": "usulan"
+   },
+   {
+    "cek": "Beban interkoneksi model (menit keluar × tarif) sama dengan laporan penyelesaian mitra",
+    "model": "Menit keluar hasil rekonsiliasi × tarif",
+    "lapor": "Laporan penyelesaian mitra dan tagihan",
+    "selisih": "Selisih adalah menit disengketakan dan perbedaan tarif",
+    "status": "usulan"
+   },
+   {
+    "cek": "Beban sewa situs model (situs × sewa per situs) sama dengan tagihan pemilik menara",
+    "model": "Situs aktif × tarif kontrak",
+    "lapor": "Tagihan pemilik situs",
+    "selisih": "Selisih adalah situs tanpa tagihan atau situs sudah dibongkar",
+    "status": "usulan"
+   },
+   {
+    "cek": "Biaya hak penggunaan frekuensi model sama dengan tagihan regulator",
+    "model": "Lebar pita × tarif per MHz",
+    "lapor": "Surat tagihan regulator",
+    "selisih": "Selisih adalah perubahan alokasi pita dan koreksi periode",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pungutan regulator atas pendapatan kotor model sama dengan surat tagihan dan bukti setor regulator",
+    "model": "Pendapatan kotor menurut buku besar × tarif pungutan",
+    "lapor": "Surat tagihan dan bukti setor ke regulator",
+    "selisih": "Selisih adalah dasar pendapatan yang berbeda menurut regulator dan koreksi periode",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan sewa menara model (situs × penyewa × tarif) sama dengan daftar penyewa dan faktur sewa",
+    "model": "Situs × penyewa per situs × tarif sewa",
+    "lapor": "Faktur sewa terbit, kontrak penyewa, dan pendapatan sewa di buku besar",
+    "selisih": "Selisih adalah penyewa belum ditagih, kenaikan tarif belum diterapkan, dan penyewa yang berhenti",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Bila operator hanya kabel tetap, baris prabayar, distributor, dan roaming tidak dipakai. Operator seluler murni tidak memakai baris kapasitas korporasi dan sewa menara. Varian penyedia menara dan serat hanya memakai baris sewa, penyusutan, sewa lahan, dan pungutan."
+ }
+}

@@ -1,0 +1,100 @@
+id,indeks,nilai
+L1.15.KAS,,12000000000
+L1.14.PIUTANG,c=langganan perusahaan,7500000000
+L1.14.CKPN_SALDO,c=langganan perusahaan,75000000
+L1.14.PIUTANG,c=langganan usaha kecil dan menengah,600000000
+L1.14.CKPN_SALDO,c=langganan usaha kecil dan menengah,18000000
+L1.14.PIUTANG,c=lisensi perpetual,2200000000
+L1.14.CKPN_SALDO,c=lisensi perpetual,22000000
+L1.14.PIUTANG,c=pemeliharaan dan dukungan berulang,1300000000
+L1.14.CKPN_SALDO,c=pemeliharaan dan dukungan berulang,13000000
+L1.14.PIUTANG,c=implementasi dan kustomisasi,2800000000
+L1.14.CKPN_SALDO,c=implementasi dan kustomisasi,56000000
+L1.14.PIUTANG,c=dukungan berbayar berbasis jam,500000000
+L1.14.CKPN_SALDO,c=dukungan berbayar berbasis jam,5000000
+L2.E10.PEL_AKHIR,o=paket langganan perusahaan|c=langganan perusahaan,420
+L2.E10.PEL_AKHIR,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,6500
+L2.E10.PEL_AKHIR,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,160
+L2.E10.ARPU_BP,o=paket langganan perusahaan|c=langganan perusahaan,16000000
+L2.E10.ARPU_BP,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,450000
+L2.E10.LIS_TERPASANG,o=paket lisensi perpetual dengan pemeliharaan|c=pemeliharaan dan dukungan berulang,160
+L2.E10.LIS_TERPASANG,o=paket lisensi perpetual dengan pemeliharaan|c=lisensi perpetual,0
+L2.E10.ASET_BUNDEL,o=paket langganan perusahaan|c=langganan perusahaan,600000000
+L2.E10.ASET_BUNDEL,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,150000000
+L2.E10.SALDO_AKTIVASI,o=paket langganan perusahaan|c=langganan perusahaan,900000000
+L2.E10.SALDO_AKTIVASI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,120000000
+L2.E10.SALDO_MUKA,o=paket langganan perusahaan|c=langganan perusahaan,7600000000
+L2.E10.SALDO_MUKA,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,1500000000
+L2.E10.ASET_BELUM_TAGIH,o=paket langganan perusahaan|c=langganan perusahaan,1900000000
+L2.E10.ASET_BELUM_TAGIH,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,250000000
+L2.E10.ASET_KOMISI,o=paket langganan perusahaan|c=langganan perusahaan,3200000000
+L2.E10.ASET_KOMISI,o=paket langganan usaha kecil dan menengah|c=langganan usaha kecil dan menengah,500000000
+L2.E10.SALDO_PUNGUTAN,,50000000
+L2.E10.STOK_UNIT,v=perangkat gerbang pelanggan,15
+L2.E10.SALDO_PERANGKAT,v=perangkat gerbang pelanggan,102060000
+L2.E10.STOK_UNIT,v=perangkat akses pelanggan,400
+L2.E10.SALDO_PERANGKAT,v=perangkat akses pelanggan,100000000
+L2.E10.ASET_PERANGKAT,v=perangkat gerbang pelanggan,2500000000
+L2.E10.ASET_PERANGKAT,v=perangkat akses pelanggan,600000000
+L2.E10.ASET_PL_SIAP,,7200000000
+L2.E10.ASET_PL_DEV,,2500000000
+L2.E10.SALDO_GARANSI,,60000000
+L2.E10.PROVISI_RUGI,,0
+L2.E8.ASET_BELUM_TAGIH,c=implementasi dan kustomisasi,900000000
+L2.E8.ASET_BELUM_TAGIH,c=dukungan berbayar berbasis jam,250000000
+L2.E8.PDPT_MUKA,c=implementasi dan kustomisasi,400000000
+L2.E8.STOK_UNIT,m=lisensi alat bantu proyek,20
+L2.E8.SALDO_BAHAN,m=lisensi alat bantu proyek,48600000
+L2.E8.UM_DINAS,,25000000
+L2.E8.SALDO_PENGEMBANGAN,,0
+L1.11.HARGA,a=server dan perangkat jaringan,14000000000
+L1.11.AKUM,a=server dan perangkat jaringan,5000000000
+L1.11.ADP,a=server dan perangkat jaringan,0
+L1.11.HARGA,a=perangkat kerja konsultan,4000000000
+L1.11.AKUM,a=perangkat kerja konsultan,2500000000
+L1.11.ADP,a=perangkat kerja konsultan,0
+L1.11.HARGA,a=kluster server baru,0
+L1.11.AKUM,a=kluster server baru,0
+L1.11.ADP,a=kluster server baru,0
+L1.11.HARGA,a=kendaraan operasional,1100000000
+L1.11.AKUM,a=kendaraan operasional,550000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,800000000
+L1.11.AKUM,a=peralatan kantor,400000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,15000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=kantor operasi sewa,0
+L1.12.LIAB_SEWA,l=kantor operasi sewa,0
+L1.12.PREPAID_SALDO,,90000000
+L1.12.AKRUAL,,900000000
+L1.12.PROVISI,,100000000
+L1.14.UTANG_BAHAN,,1600000000
+L1.14.UTANG_LAIN,,1100000000
+L1.9.UTANG_GAJI,k=LANGSUNG,283870968
+L1.9.UTANG_BPJS,k=LANGSUNG,93677419
+L1.9.UTANG_THR,k=LANGSUNG,1650000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,29677419
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,9793548
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,172500000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,48000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,15840000
+L1.9.UTANG_THR,k=STAF_PABRIK,279000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,70193548
+L1.9.UTANG_BPJS,k=JUAL,23163871
+L1.9.UTANG_THR,k=JUAL,408000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,68645161
+L1.9.UTANG_BPJS,k=UMUM,22652903
+L1.9.UTANG_THR,k=UMUM,399000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,3000000000
+L1.13.SALDO_PPN,,1100000000
+L1.13.UTANG_PPH,,800000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,300000000
+L1.13.MODAL,,15000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,6572645163

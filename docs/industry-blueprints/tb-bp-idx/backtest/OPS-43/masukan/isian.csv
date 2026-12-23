@@ -1,0 +1,255 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.12.HARI_AKRUAL,,*,6
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,5000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.12.TUJUAN_SEWA,l=alat angkat sewa,*,PABRIK
+L1.12.MULAI_SEWA,l=alat angkat sewa,*,2027-02
+L1.12.MASA_SEWA,l=alat angkat sewa,*,24
+L1.12.DISKONTO,l=alat angkat sewa,*,0.12
+L1.12.BAYAR_SEWA,l=alat angkat sewa,2027-02,12000000
+L1.12.BAYAR_SEWA,l=alat angkat sewa,2027-03,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,8000000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,9500000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,9000000
+L1.9.HC_DASAR,k=LANGSUNG,*,14
+L1.9.GAJI_POKOK,k=LANGSUNG,*,5000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,600000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,400000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,6
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,9000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1500000
+L1.9.HC_DASAR,k=JUAL,*,4
+L1.9.GAJI_POKOK,k=JUAL,*,7000000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.HC_DASAR,k=UMUM,*,8
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.9.TARIF_JAM_HARIAN,,*,25000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,15000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,4000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,25000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2500000
+L1.10.TI_DASAR,d=keuangan dan umum,*,8000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,3000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,6000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,5000000
+L1.18.BIAYA_BERSAMA,,2027-01,40000000
+L1.18.BIAYA_BERSAMA,,2027-02,40000000
+L1.18.BIAYA_BERSAMA,,2027-03,40000000
+L1.12.PROVISI_BEBAN,,2027-01,15000000
+L1.12.PROVISI_PAKAI,,2027-03,6000000
+L1.15.LAIN_LAIN,,2027-02,2500000
+L1.8.KOMISI_PCT,c=pemilik barang spot,*,0.015
+L1.8.PROMOSI_DASAR,,*,12000000
+L1.8.LISTING,c=pemilik barang kontrak,2027-02,8000000
+L1.14.CKPN_PCT,c=pemilik barang kontrak,*,0.01
+L1.14.DSO,c=pemilik barang kontrak,*,30
+L1.13.PORSI_KENA_PPN,c=pemilik barang kontrak,*,1
+L1.14.CKPN_PCT,c=pemilik barang spot,*,0.025
+L1.14.DSO,c=pemilik barang spot,*,14
+L1.13.PORSI_KENA_PPN,c=pemilik barang spot,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,25
+L1.11.TUJUAN,a=dermaga dan lapangan,*,PABRIK
+L1.11.UMUR,a=dermaga dan lapangan,*,300
+L1.11.TGL,a=dermaga dan lapangan,*,2020-01
+L1.11.HARGA_AWAL,a=dermaga dan lapangan,*,18000000000
+L1.11.AKUM_AWAL,a=dermaga dan lapangan,*,5040000000
+L1.11.TUJUAN,a=alat bongkar muat utama,*,PABRIK
+L1.11.UMUR,a=alat bongkar muat utama,*,120
+L1.11.NILAI_SISA,a=alat bongkar muat utama,*,1200000000
+L1.11.TGL,a=alat bongkar muat utama,*,2022-01
+L1.11.HARGA_AWAL,a=alat bongkar muat utama,*,12000000000
+L1.11.AKUM_AWAL,a=alat bongkar muat utama,*,5400000000
+L1.11.TUJUAN,a=perlengkapan lapangan baru,*,PABRIK
+L1.11.UMUR,a=perlengkapan lapangan baru,*,60
+L1.11.NILAI_SISA,a=perlengkapan lapangan baru,*,30000000
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,48000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,60000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,30000000
+L1.11.CAPEX,a=perlengkapan lapangan baru,2027-01,400000000
+L1.11.CAPEX,a=perlengkapan lapangan baru,2027-02,200000000
+L1.11.BULAN_SIAP,a=perlengkapan lapangan baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,150000000
+L1.12.PREPAID_BAYAR,,2027-01,60000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.105
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.13
+L1.12.ANGSURAN,f=kredit investasi,2027-01,150000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,150000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,150000000
+L1.12.PLAFON,f=rekening koran,*,2000000000
+L1.12.KAS_MIN,,*,1000000000
+L1.13.PPH25,,2027-01,150000000
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-02,150000000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-03,150000000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.BAYAR_PPH29,,2027-03,100000000
+L1.13.DIVIDEN,,2027-03,2500000000
+L2.E5.HARI_TUTUP,t=lapangan penumpukan,2027-03,2
+L2.E5.BASIS_UPAH,t=dermaga tambat,*,BULANAN
+L2.E5.BASIS_UPAH,t=alat bongkar muat,*,JAM
+L2.E5.BASIS_UPAH,t=lapangan penumpukan,*,BULANAN
+L2.E5.JAM_ORANG_UNIT,t=dermaga tambat,*,0.002
+L2.E5.JAM_ORANG_UNIT,t=lapangan penumpukan,*,0.0005
+L2.E5.JAM_ALAT_UNIT,t=alat bongkar muat,*,1
+L2.E5.JAM_ORANG_HARI,,*,8
+L2.E5.HC_HARIAN,,*,25
+L2.E5.HARGA_LOKAL,m=air bersih,2027-01,30000
+L2.E5.HARGA_LOKAL,m=air bersih,2027-02,30000
+L2.E5.HARGA_LOKAL,m=air bersih,2027-03,32000
+L2.E5.DIO_BAHAN,m=air bersih,*,5
+L2.E5.DIO_BAHAN,m=suku cadang alat,*,45
+L2.E5.TERIMA_MUKA,c=pemilik barang kontrak,2027-01,300000000
+L2.E5.MASA_MUKA,c=pemilik barang kontrak,*,3
+L2.E5.DEPOSIT_TERIMA,c=pemilik barang spot,2027-01,100000000
+L2.E5.DEPOSIT_KEMBALI,c=pemilik barang spot,2027-02,40000000
+L2.E5.DEPOSIT_POTONG,c=pemilik barang spot,2027-03,10000000
+L2.E5.BEBAN_JUAL_LAIN,c=pemilik barang kontrak,2027-01,5000000
+L2.E5.BEBAN_JUAL_LAIN,c=pemilik barang kontrak,2027-02,5000000
+L2.E5.BEBAN_JUAL_LAIN,c=pemilik barang kontrak,2027-03,6000000
+L2.E5.PORSI_BERSAMA,,*,1
+L2.E5.POOL_LISTRIK_DASAR,,*,80000000
+L2.E5.POOL_AIR_DASAR,,*,15000000
+L2.E5.POOL_PEML_ALAT_DASAR,,*,60000000
+L2.E5.POOL_PEML_BANG_DASAR,,*,40000000
+L2.E5.POOL_KEBERSIHAN_DASAR,,*,50000000
+L2.E5.POOL_MUTU_DASAR,,*,15000000
+L2.E5.POOL_ASURANSI_DASAR,,*,40000000
+L2.E5.POOL_LISTRIK_TARIF,,*,15000
+L2.E5.POOL_AIR_TARIF,,*,2
+L2.E5.POOL_PEML_ALAT_TARIF,,*,40000
+L2.E5.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E5.POOL_VAR_PCT,g=listrik fasilitas,*,0.5
+L2.E5.POOL_VAR_PCT,g=air dan utilitas,*,0.4
+L2.E5.POOL_VAR_PCT,g=pemeliharaan peralatan,*,0.3
+L2.E5.OKUPANSI_NORMAL,,*,0.75
+L3.OPS43.KAPASITAS_FISIK,t=dermaga tambat,*,250
+L3.OPS43.JAM_OPERASI_HARI,t=dermaga tambat,*,24
+L3.OPS43.LUAS_PER_UNIT,t=dermaga tambat,*,20
+L3.OPS43.KAPASITAS_FISIK,t=alat bongkar muat,*,3
+L3.OPS43.JAM_OPERASI_HARI,t=alat bongkar muat,*,20
+L3.OPS43.LUAS_PER_UNIT,t=alat bongkar muat,*,200
+L3.OPS43.KAPASITAS_FISIK,t=lapangan penumpukan,*,12000
+L3.OPS43.JAM_OPERASI_HARI,t=lapangan penumpukan,*,1
+L3.OPS43.LUAS_PER_UNIT,t=lapangan penumpukan,*,1
+L3.OPS43.JAM_TURUN_ALAT,t=alat bongkar muat,2027-01,40
+L3.OPS43.JAM_TURUN_ALAT,t=alat bongkar muat,2027-02,25
+L3.OPS43.JAM_TURUN_ALAT,t=alat bongkar muat,2027-03,60
+L3.OPS43.JAM_TURUN_ALAT,t=dermaga tambat,2027-02,24
+L3.OPS43.JAM_HENTI_ALAT,t=alat bongkar muat,2027-01,30
+L3.OPS43.JAM_HENTI_ALAT,t=alat bongkar muat,2027-02,20
+L3.OPS43.JAM_HENTI_ALAT,t=alat bongkar muat,2027-03,35
+L3.OPS43.PORSI_HENTI_PELANGGAN,t=alat bongkar muat,*,0.4
+L3.OPS43.JAM_DIMINTA,t=dermaga tambat|c=pemilik barang kontrak,2027-01,95000
+L3.OPS43.JAM_DIMINTA,t=dermaga tambat|c=pemilik barang kontrak,2027-02,100000
+L3.OPS43.JAM_DIMINTA,t=dermaga tambat|c=pemilik barang kontrak,2027-03,80000
+L3.OPS43.JAM_DIMINTA,t=dermaga tambat|c=pemilik barang spot,2027-01,50000
+L3.OPS43.JAM_DIMINTA,t=dermaga tambat|c=pemilik barang spot,2027-02,60000
+L3.OPS43.JAM_DIMINTA,t=dermaga tambat|c=pemilik barang spot,2027-03,35000
+L3.OPS43.JAM_DIMINTA,t=alat bongkar muat|c=pemilik barang kontrak,2027-01,850
+L3.OPS43.JAM_DIMINTA,t=alat bongkar muat|c=pemilik barang kontrak,2027-02,900
+L3.OPS43.JAM_DIMINTA,t=alat bongkar muat|c=pemilik barang kontrak,2027-03,700
+L3.OPS43.JAM_DIMINTA,t=alat bongkar muat|c=pemilik barang spot,2027-01,450
+L3.OPS43.JAM_DIMINTA,t=alat bongkar muat|c=pemilik barang spot,2027-02,500
+L3.OPS43.JAM_DIMINTA,t=alat bongkar muat|c=pemilik barang spot,2027-03,300
+L3.OPS43.JAM_DIMINTA,t=lapangan penumpukan|c=pemilik barang kontrak,2027-01,200000
+L3.OPS43.JAM_DIMINTA,t=lapangan penumpukan|c=pemilik barang kontrak,2027-02,210000
+L3.OPS43.JAM_DIMINTA,t=lapangan penumpukan|c=pemilik barang kontrak,2027-03,160000
+L3.OPS43.JAM_DIMINTA,t=lapangan penumpukan|c=pemilik barang spot,2027-01,130000
+L3.OPS43.JAM_DIMINTA,t=lapangan penumpukan|c=pemilik barang spot,2027-02,150000
+L3.OPS43.JAM_DIMINTA,t=lapangan penumpukan|c=pemilik barang spot,2027-03,90000
+L3.OPS43.PRODUKTIVITAS_ALAT,,*,120
+L3.OPS43.METER_PER_KAPAL,,*,120
+L3.OPS43.GT_PER_METER,t=dermaga tambat,*,65
+L3.OPS43.JAM_TAMBAT_KUNJUNGAN,,*,30
+L3.OPS43.JAM_ETMAL,,*,24
+L3.OPS43.TARIF_JASA_KAPAL,c=pemilik barang kontrak,*,3000000
+L3.OPS43.TARIF_TAMBAT,c=pemilik barang kontrak,*,110
+L3.OPS43.TARIF_BONGKAR_MUAT,c=pemilik barang kontrak,*,15000
+L3.OPS43.TARIF_GERBANG,c=pemilik barang kontrak,*,50000
+L3.OPS43.TARIF_JASA_KAPAL,c=pemilik barang spot,*,3500000
+L3.OPS43.TARIF_TAMBAT,c=pemilik barang spot,*,130
+L3.OPS43.TARIF_BONGKAR_MUAT,c=pemilik barang spot,*,18000
+L3.OPS43.TARIF_GERBANG,c=pemilik barang spot,*,60000
+L3.OPS43.AIR_PER_KUNJUNGAN,,*,20
+L3.OPS43.ORANG_PER_REGU,,*,4
+L3.OPS43.JAM_MEKANIK_PER_JAM,,*,0.3
+L3.OPS43.TARIF_TKBM,,*,6000
+L3.OPS43.SOLAR_PER_JAM,,*,20
+L3.OPS43.HARGA_SOLAR,,*,13000
+L3.OPS43.SUKU_CADANG_PER_JAM,,*,0.5
+L3.OPS43.HARGA_SUKU_CADANG,,*,250000
+L3.OPS43.TON_PER_TRUK,,*,30
+L3.OPS43.KEPADATAN_TUMPUK,,*,2
+L3.OPS43.DWELL_RATA,,*,7
+L3.OPS43.HARI_BEBAS,c=pemilik barang kontrak,*,3
+L3.OPS43.PORSI_HARI_LANJUT,c=pemilik barang kontrak,*,0.3
+L3.OPS43.TARIF_TUMPUK_DASAR,t=lapangan penumpukan|c=pemilik barang kontrak,*,1500
+L3.OPS43.TARIF_TUMPUK_LANJUT,t=lapangan penumpukan|c=pemilik barang kontrak,*,3000
+L3.OPS43.HARI_BEBAS,c=pemilik barang spot,*,2
+L3.OPS43.PORSI_HARI_LANJUT,c=pemilik barang spot,*,0.4
+L3.OPS43.TARIF_TUMPUK_DASAR,t=lapangan penumpukan|c=pemilik barang spot,*,1800
+L3.OPS43.TARIF_TUMPUK_LANJUT,t=lapangan penumpukan|c=pemilik barang spot,*,3600
+L3.OPS43.DISKON_NOTA,t=dermaga tambat|c=pemilik barang kontrak,*,0.05
+L3.OPS43.DISKON_NOTA,t=lapangan penumpukan|c=pemilik barang kontrak,*,0.05
+L3.OPS43.HARI_BELUM_NOTA,c=pemilik barang kontrak,*,4
+L3.OPS43.HARI_BELUM_NOTA,c=pemilik barang spot,*,2
+L3.OPS43.KLAIM_SUSUT_PCT,t=lapangan penumpukan|c=pemilik barang kontrak,*,0.003
+L3.OPS43.KLAIM_SUSUT_PCT,t=lapangan penumpukan|c=pemilik barang spot,*,0.005

@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.PRD15.HARGA_SERI,p,Rp/m²,Harga daftar per meter persegi setelah premi seri
+L3.PRD15.REND_SORTIR,p,%,Rendemen sortir grade utama
+L3.PRD15.REWORK_E3,p,%,Porsi daur ulang menggantikan bahan baru
+L3.PRD15.HARGA_LANDED_E3,m,Rp/satuan,Harga bahan landed per satuan
+L3.PRD15.HARGA_LANDED_E2,m,Rp/satuan,Harga bahan landed per satuan setelah susut terima
+L3.PRD15.RESEP_CETAKAN,p,cetakan/unit,Cetakan gips terpakai per unit dituang
+L2.E3.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E3.VOL_PROD,p,unit,Produksi barang bagus
+L2.E3.INPUT_UNIT,p,unit,Input produksi pada tahap pertama
+L2.E3.UTIL_PENENTU,-,%,Utilisasi tahap penentu
+L2.E3.BIAYA_SHIFT,s,Rp,Biaya shift tambahan
+L2.E3.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E3.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E3.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E3.VOL_IKUTAN,b,unit,Produk ikutan terbentuk
+L2.E3.KREDIT_IKUTAN,p,Rp,Kredit produk ikutan ke biaya produk utama
+L2.E3.PDPT_IKUTAN,b,Rp,Penjualan produk ikutan
+L2.E3.HPP_IKUTAN,b,Rp,Beban pokok produk ikutan terjual
+L2.E3.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E3.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E3.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E3.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E3.HPP,p,Rp,Beban pokok penjualan per produk
+L2.E3.IF_PDPT_INTERNAL,-,Rp,Ekspor: penjualan ke engine lain dalam paket
+L2.E3.IF_HPP,-,Rp,Ekspor: beban pokok penjualan total
+L2.E2.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E2.VOL_PROD,p,unit,Produksi barang bagus
+L2.E2.INPUT_STASIUN,"p,s",unit,Unit masuk stasiun
+L2.E2.UTIL_PENENTU,-,%,Utilisasi stasiun penentu
+L2.E2.BIAYA_SHIFT,s,Rp,Biaya shift tambahan
+L2.E2.SHIFT_PRODUK,p,Rp,Biaya shift tambahan per produk
+L2.E2.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E2.UPAH_PRODUK,p,Rp,Upah langsung per produk
+L2.E2.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E2.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E2.ENERGI,p,Rp,Biaya energi proses per produk
+L2.E2.PDPT_GRADE2,p,Rp,Penjualan produk KW
+L2.E2.OVH_PRODUK,p,Rp,Overhead per produk
+L2.E2.HPP_UNIT,p,Rp/unit,Biaya rata-rata per unit barang jadi
+L2.E2.HPP,p,Rp,Beban pokok penjualan per produk

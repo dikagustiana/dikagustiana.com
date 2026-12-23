@@ -1,0 +1,59 @@
+dimensi,lingkup,anggota,atribut
+c,L1,jasa limbah umum,
+c,L1,jasa limbah industri berbahaya,
+c,L1,material pulihan dan energi,
+t,E5,jalur penimbunan dan insinerasi,L2.E5.BASIS_UPAH=BULANAN
+t,E5,jalur sortir dan daur ulang,L2.E5.BASIS_UPAH=JAM
+c,E5,jasa limbah umum,
+c,E5,jasa limbah industri berbahaya,
+c,E5,material pulihan dan energi,
+q,E5,retainer bulanan pelanggan,
+q,E5,surcharge limbah khusus,
+m,E5,bahan kimia pengolahan,
+m,E5,solar alat berat,
+j,E5,listrik proses,
+o,E5,penutupan lahan urug,
+o,E5,sanksi lingkungan,
+g,E5,SDM tidak langsung,
+g,E5,staf operasi,
+g,E5,penyusutan aset operasi,
+g,E5,listrik fasilitas,
+g,E5,air dan utilitas,
+g,E5,pemeliharaan peralatan,
+g,E5,pemeliharaan bangunan,
+g,E5,kebersihan dan keamanan,
+g,E5,keselamatan dan mutu,
+g,E5,asuransi operasi,
+v,E6,truk angkut limbah umum,
+v,E6,truk khusus limbah berbahaya,
+c,E6,jasa limbah umum,
+c,E6,jasa limbah industri berbahaya,
+c,E6,material pulihan dan energi,
+m,E6,BBM,
+m,E6,ban dan pelumas,
+g,E6,sdm tidak langsung,
+g,E6,staf armada,
+g,E6,penyusutan armada,
+g,E6,asuransi armada,
+g,E6,izin dan uji berkala,
+g,E6,pemeliharaan pool,
+g,E6,telematika,
+g,E6,utilitas pool,
+g,E6,rumah tangga pool,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,sel penimbunan dan lahan urug,L1.11.TUJUAN=PABRIK
+a,L1,insinerator dan instalasi olah,L1.11.TUJUAN=PABRIK
+a,L1,alat berat baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,ekskavator sewa,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

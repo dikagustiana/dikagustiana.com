@@ -1,0 +1,338 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.12.HARI_AKRUAL,,*,6
+L1.12.TUJUAN_SEWA,l=ruang pusat data sewa,*,PABRIK
+L1.12.DISKONTO,l=ruang pusat data sewa,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.9.HC_DASAR,k=LANGSUNG,*,200
+L1.9.GAJI_POKOK,k=LANGSUNG,*,13000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,2000000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,30
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,8000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1000000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,25
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,16000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,3000000
+L1.9.HC_DASAR,k=JUAL,*,45
+L1.9.GAJI_POKOK,k=JUAL,*,12000000
+L1.9.TUNJANGAN,k=JUAL,*,2500000
+L1.9.HC_DASAR,k=UMUM,*,50
+L1.9.GAJI_POKOK,k=UMUM,*,15000000
+L1.9.TUNJANGAN,k=UMUM,*,3500000
+L1.9.TARIF_JAM_HARIAN,,*,28000
+L1.9.IMBALAN_KERJA,,2027-01,45000000
+L1.9.IMBALAN_KERJA,,2027-02,45000000
+L1.9.IMBALAN_KERJA,,2027-03,45000000
+L1.9.BAYAR_PESANGON,,2027-02,80000000
+L1.9.UKUR_ULANG,,2027-03,25000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,160000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,180000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,6000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,140000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,30000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,35000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,20000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,15000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,10000000
+L1.18.BIAYA_BERSAMA,,2027-01,400000000
+L1.18.BIAYA_BERSAMA,,2027-02,400000000
+L1.18.BIAYA_BERSAMA,,2027-03,400000000
+L1.12.PROVISI_BEBAN,,2027-02,120000000
+L1.12.PROVISI_PAKAI,,2027-03,40000000
+L1.15.LAIN_LAIN,,2027-03,20000000
+L1.15.PDPT_BUNGA,,2027-01,30000000
+L1.15.PDPT_BUNGA,,2027-02,30000000
+L1.15.PDPT_BUNGA,,2027-03,30000000
+L1.8.PROMOSI_DASAR,,2027-01,1500000000
+L1.8.PROMOSI_DASAR,,2027-02,1100000000
+L1.8.PROMOSI_DASAR,,2027-03,1800000000
+L1.8.KOMISI_PCT,c=iklan tayang,*,0.03
+L1.14.CKPN_PCT,c=komisi transaksi platform,*,0.01
+L1.14.DSO,c=komisi transaksi platform,*,30
+L1.13.PORSI_KENA_PPN,c=komisi transaksi platform,*,1
+L1.14.CKPN_PCT,c=langganan konsumen,*,0.002
+L1.14.DSO,c=langganan konsumen,*,3
+L1.13.PORSI_KENA_PPN,c=langganan konsumen,*,1
+L1.14.CKPN_PCT,c=iklan tayang,*,0.02
+L1.14.DSO,c=iklan tayang,*,45
+L1.13.PORSI_KENA_PPN,c=iklan tayang,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=server dan perangkat jaringan,*,PABRIK
+L1.11.UMUR,a=server dan perangkat jaringan,*,48
+L1.11.TGL,a=server dan perangkat jaringan,*,2024-07
+L1.11.HARGA_AWAL,a=server dan perangkat jaringan,*,14000000000
+L1.11.AKUM_AWAL,a=server dan perangkat jaringan,*,7000000000
+L1.11.TUJUAN,a=perangkat keamanan dan penyimpanan data,*,PABRIK
+L1.11.UMUR,a=perangkat keamanan dan penyimpanan data,*,60
+L1.11.NILAI_SISA,a=perangkat keamanan dan penyimpanan data,*,200000000
+L1.11.TGL,a=perangkat keamanan dan penyimpanan data,*,2025-01
+L1.11.HARGA_AWAL,a=perangkat keamanan dan penyimpanan data,*,6000000000
+L1.11.AKUM_AWAL,a=perangkat keamanan dan penyimpanan data,*,2400000000
+L1.11.TUJUAN,a=klaster server baru,*,PABRIK
+L1.11.UMUR,a=klaster server baru,*,48
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,100000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,900000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,450000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-01
+L1.11.HARGA_AWAL,a=peralatan kantor,*,1200000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,600000000
+L1.11.CAPEX,a=klaster server baru,2027-01,2400000000
+L1.11.CAPEX,a=klaster server baru,2027-02,1600000000
+L1.11.BULAN_SIAP,a=klaster server baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,500000000
+L1.12.PREPAID_BAYAR,,2027-01,900000000
+L1.12.MULAI_SEWA,l=ruang pusat data sewa,*,2027-02
+L1.12.MASA_SEWA,l=ruang pusat data sewa,*,36
+L1.12.BAYAR_SEWA,l=ruang pusat data sewa,2027-02,120000000
+L1.12.BAYAR_SEWA,l=ruang pusat data sewa,2027-03,120000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.095
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.11
+L1.12.ANGSURAN,f=kredit investasi,2027-01,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,400000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,400000000
+L1.12.PLAFON,f=rekening koran,*,10000000000
+L1.12.KAS_MIN,,*,5000000000
+L1.13.PPH25,,2027-01,700000000
+L1.13.KOREKSI,,2027-01,60000000
+L1.13.PPH25,,2027-02,700000000
+L1.13.KOREKSI,,2027-02,60000000
+L1.13.PPH25,,2027-03,700000000
+L1.13.KOREKSI,,2027-03,60000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,350000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,365000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,380000000
+L1.13.BAYAR_PPH29,,2027-03,600000000
+L1.13.DIVIDEN,,2027-03,5000000000
+L3.OPS73.PERAN_E12,c=komisi transaksi platform,*,AGEN
+L3.OPS73.PELANGGAN_KONTRAK_E12,c=komisi transaksi platform,*,MERCHANT
+L3.OPS73.VOL_JUAL_E12,c=komisi transaksi platform,2027-01,1100000
+L3.OPS73.VOL_JUAL_E12,c=komisi transaksi platform,2027-02,820000
+L3.OPS73.VOL_JUAL_E12,c=komisi transaksi platform,2027-03,1250000
+L3.OPS73.HARGA_E12,c=komisi transaksi platform,2027-01,135000
+L3.OPS73.HARGA_E12,c=komisi transaksi platform,2027-02,132000
+L3.OPS73.HARGA_E12,c=komisi transaksi platform,2027-03,140000
+L3.OPS73.TAKE_RATE_E12,c=komisi transaksi platform,*,0.045
+L3.OPS73.REFUND_PCT_E12,c=komisi transaksi platform,*,0.025
+L3.OPS73.PORSI_KOMISI_BALIK_E12,c=komisi transaksi platform,*,1
+L3.OPS73.PROMO_PCT_E12,c=komisi transaksi platform,2027-01,0.006
+L3.OPS73.PROMO_PCT_E12,c=komisi transaksi platform,2027-02,0.006
+L3.OPS73.PROMO_PCT_E12,c=komisi transaksi platform,2027-03,0.012
+L3.OPS73.INSENTIF_MITRA_PCT_E12,c=komisi transaksi platform,*,0.004
+L3.OPS73.DOMPET_PCT_E12,c=komisi transaksi platform,*,0.15
+L3.OPS73.HARI_DOMPET_E12,c=komisi transaksi platform,*,10
+L3.OPS73.KARTU_PCT_E12,c=komisi transaksi platform,*,0.007
+L3.OPS73.FRAUD_PCT_E12,c=komisi transaksi platform,*,0.0006
+L3.OPS73.PUNGUTAN_PCT_E12,c=komisi transaksi platform,*,0.002
+L3.OPS73.HARI_SETOR_PUNGUTAN_E12,c=komisi transaksi platform,*,15
+L3.OPS73.HARI_TITIP_E12,c=komisi transaksi platform,*,5
+L3.OPS73.HARI_UTANG_PEMASOK_E12,c=komisi transaksi platform,*,10
+L3.OPS73.PORSI_PENAMPUNG_E12,c=komisi transaksi platform,*,1
+L3.OPS73.JAM_LAYANAN_UNIT_E12,c=komisi transaksi platform,*,0.0135
+L3.OPS73.PORSI_BERSAMA_E12,,*,0.45
+L2.E12.PORSI_INTERNAL,c=komisi transaksi platform,*,0.03
+L2.E12.LAYANAN_UNIT,c=komisi transaksi platform,*,1000
+L2.E12.PORSI_KREDIT,c=komisi transaksi platform,*,0.05
+L2.E12.HARI_REFUND,c=komisi transaksi platform,*,7
+L2.E12.POIN_PCT,c=komisi transaksi platform,*,0.002
+L2.E12.TEBUS_POIN_PCT,c=komisi transaksi platform,*,0.3
+L2.E12.HANGUS_POIN_PCT,c=komisi transaksi platform,*,0.02
+L2.E12.KOMP_PCT,c=komisi transaksi platform,*,0.0002
+L2.E12.BEBAN_JUAL_LAIN,c=komisi transaksi platform,2027-01,150000000
+L2.E12.BEBAN_JUAL_LAIN,c=komisi transaksi platform,2027-02,100000000
+L2.E12.BEBAN_JUAL_LAIN,c=komisi transaksi platform,2027-03,250000000
+L2.E12.JAM_KERJA_ORANG,,*,8
+L2.E12.HC_HARIAN,,*,20
+L2.E12.POOL_SISTEM_DASAR,,*,450000000
+L2.E12.POOL_PUSAT_LAYANAN_DASAR,,*,300000000
+L2.E12.POOL_GATEWAY_DASAR,,*,150000000
+L2.E12.POOL_PLATFORM_DASAR,,*,500000000
+L2.E12.POOL_JAMINAN_DASAR,,*,50000000
+L2.E12.POOL_RUANG_DASAR,,*,90000000
+L2.E12.POOL_SISTEM_TARIF,,*,350
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,,2027-01,22000
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,,2027-02,22000
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,,2027-03,24000
+L2.E12.POOL_VAR_PCT,g=upah tidak langsung,*,0.3
+L2.E12.POOL_VAR_PCT,g=sistem reservasi dan distribusi,*,0.4
+L2.E12.POOL_VAR_PCT,g=pusat layanan pelanggan,*,0.4
+L2.E12.KAP_NORMAL,,*,0.65
+L2.E12.JAM_SISTEM_UNIT,c=komisi transaksi platform,*,0.002
+L2.E12.LUAS_KANAL,c=komisi transaksi platform,*,400
+L3.OPS73.PEL_BARU_E10,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,21000
+L3.OPS73.PEL_BARU_E10,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,16000
+L3.OPS73.PEL_BARU_E10,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,24000
+L3.OPS73.PEL_BARU_E10,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,6000
+L3.OPS73.PEL_BARU_E10,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,3500
+L3.OPS73.PEL_BARU_E10,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,5000
+L3.OPS73.PEL_BARU_E10,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,260000
+L3.OPS73.PEL_BARU_E10,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,200000
+L3.OPS73.PEL_BARU_E10,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,280000
+L3.OPS73.CHURN_PCT_E10,o=langganan konsumen bulanan,2027-01,0.07
+L3.OPS73.CHURN_PCT_E10,o=langganan konsumen bulanan,2027-02,0.08
+L3.OPS73.CHURN_PCT_E10,o=langganan konsumen bulanan,2027-03,0.065
+L3.OPS73.CHURN_PCT_E10,o=langganan konsumen tahunan prabayar,*,0.01
+L3.OPS73.CHURN_PCT_E10,o=pengguna gratis dengan iklan,*,0.08
+L3.OPS73.PORSI_AKTIF_BARU_E10,o=langganan konsumen bulanan,*,0.5
+L3.OPS73.PORSI_AKTIF_BARU_E10,o=langganan konsumen tahunan prabayar,*,0.5
+L3.OPS73.PORSI_AKTIF_BARU_E10,o=pengguna gratis dengan iklan,*,0.5
+L3.OPS73.ARPU_E10,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,39000
+L3.OPS73.ARPU_E10,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,39000
+L3.OPS73.ARPU_E10,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,42000
+L3.OPS73.ARPU_E10,o=langganan konsumen tahunan prabayar|c=langganan konsumen,*,37500
+L3.OPS73.VOL_PEL_E10,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,150
+L3.OPS73.VOL_PEL_E10,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,130
+L3.OPS73.VOL_PEL_E10,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,160
+L3.OPS73.BATAS_BAWAH_E10,o=pengguna gratis dengan iklan|t=jenjang tayang dasar,*,0
+L3.OPS73.BATAS_ATAS_E10,o=pengguna gratis dengan iklan|t=jenjang tayang dasar,*,100
+L3.OPS73.TARIF_JENJANG_E10,o=pengguna gratis dengan iklan|t=jenjang tayang dasar,*,12
+L3.OPS73.BATAS_BAWAH_E10,o=pengguna gratis dengan iklan|t=jenjang tayang volume,*,100
+L3.OPS73.TARIF_JENJANG_E10,o=pengguna gratis dengan iklan|t=jenjang tayang volume,*,8
+L3.OPS73.DISKON_PCT_E10,o=langganan konsumen bulanan|c=langganan konsumen,*,0.04
+L3.OPS73.DISKON_PCT_E10,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,0.1
+L3.OPS73.DISKON_PCT_E10,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,0.06
+L3.OPS73.DISKON_PCT_E10,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,0.06
+L3.OPS73.DISKON_PCT_E10,o=pengguna gratis dengan iklan|c=iklan tayang,*,0.12
+L3.OPS73.MENIT_HENTI_E10,o=langganan konsumen bulanan,2027-01,20
+L3.OPS73.MENIT_HENTI_E10,o=langganan konsumen bulanan,2027-02,150
+L3.OPS73.MENIT_HENTI_E10,o=langganan konsumen bulanan,2027-03,30
+L3.OPS73.MENIT_HENTI_E10,o=langganan konsumen tahunan prabayar,2027-01,20
+L3.OPS73.MENIT_HENTI_E10,o=langganan konsumen tahunan prabayar,2027-02,150
+L3.OPS73.MENIT_HENTI_E10,o=langganan konsumen tahunan prabayar,2027-03,30
+L3.OPS73.MENIT_TARGET_E10,o=langganan konsumen bulanan,*,45
+L3.OPS73.TARIF_KREDIT_E10,o=langganan konsumen bulanan,*,3
+L3.OPS73.MENIT_TARGET_E10,o=langganan konsumen tahunan prabayar,*,45
+L3.OPS73.TARIF_KREDIT_E10,o=langganan konsumen tahunan prabayar,*,3
+L3.OPS73.UMUR_PELANGGAN_E10,o=langganan konsumen bulanan,*,18
+L3.OPS73.UMUR_PELANGGAN_E10,o=langganan konsumen tahunan prabayar,*,30
+L3.OPS73.UMUR_PELANGGAN_E10,o=pengguna gratis dengan iklan,*,12
+L3.OPS73.PORSI_PRABAYAR_E10,o=langganan konsumen bulanan,*,1
+L3.OPS73.PORSI_PRABAYAR_E10,o=langganan konsumen tahunan prabayar,*,1
+L3.OPS73.HARI_MUKA_E10,o=langganan konsumen bulanan,*,12
+L3.OPS73.HARI_MUKA_E10,o=langganan konsumen tahunan prabayar,*,170
+L3.OPS73.PORSI_KEDALUWARSA_E10,o=langganan konsumen bulanan,*,0.005
+L3.OPS73.HARI_BELUM_TAGIH_E10,o=pengguna gratis dengan iklan,*,12
+L3.OPS73.JAM_FASE_E10,h=riset,2027-01,1500
+L3.OPS73.JAM_FASE_E10,h=riset,2027-02,1400
+L3.OPS73.JAM_FASE_E10,h=riset,2027-03,1500
+L3.OPS73.JAM_FASE_E10,h=pengembangan,2027-01,5200
+L3.OPS73.JAM_FASE_E10,h=pengembangan,2027-02,5000
+L3.OPS73.JAM_FASE_E10,h=pengembangan,2027-03,5400
+L3.OPS73.JAM_FASE_E10,h=pemeliharaan,*,1800
+L3.OPS73.JAM_OPERASI_E10,,2027-01,8800
+L3.OPS73.JAM_OPERASI_E10,,2027-02,8600
+L3.OPS73.JAM_OPERASI_E10,,2027-03,8800
+L3.OPS73.JAM_PRODUKTIF_E10,,*,160
+L3.OPS73.PORSI_KAPITAL_E10,h=pengembangan,*,0.75
+L3.OPS73.PORSI_RILIS_E10,,2027-01,0
+L3.OPS73.PORSI_RILIS_E10,,2027-02,0
+L3.OPS73.PORSI_RILIS_E10,,2027-03,0.6
+L3.OPS73.UMUR_MANFAAT_E10,,*,36
+L3.OPS73.PAKAI_BIAYA_E10,o=langganan konsumen bulanan|y=hosting dan cloud,*,8
+L3.OPS73.PAKAI_BIAYA_E10,o=langganan konsumen bulanan|y=verifikasi akun,*,0.02
+L3.OPS73.PAKAI_BIAYA_E10,o=langganan konsumen bulanan|y=moderasi dan keamanan konten,*,0.1
+L3.OPS73.PAKAI_BIAYA_E10,o=langganan konsumen tahunan prabayar|y=hosting dan cloud,*,8
+L3.OPS73.PAKAI_BIAYA_E10,o=langganan konsumen tahunan prabayar|y=verifikasi akun,*,0.02
+L3.OPS73.PAKAI_BIAYA_E10,o=langganan konsumen tahunan prabayar|y=moderasi dan keamanan konten,*,0.1
+L3.OPS73.PAKAI_BIAYA_E10,o=pengguna gratis dengan iklan|y=hosting dan cloud,*,2.5
+L3.OPS73.PAKAI_BIAYA_E10,o=pengguna gratis dengan iklan|y=verifikasi akun,*,0.01
+L3.OPS73.PAKAI_BIAYA_E10,o=pengguna gratis dengan iklan|y=moderasi dan keamanan konten,*,0.3
+L3.OPS73.HARGA_BIAYA_E10,y=hosting dan cloud,*,150
+L3.OPS73.HARGA_BIAYA_E10,y=verifikasi akun,*,2500
+L3.OPS73.HARGA_BIAYA_E10,y=moderasi dan keamanan konten,*,300
+L3.OPS73.TIKET_PER_PEL_E10,o=langganan konsumen bulanan,*,0.02
+L3.OPS73.BIAYA_TIKET_E10,o=langganan konsumen bulanan,*,15000
+L3.OPS73.TIKET_PER_PEL_E10,o=langganan konsumen tahunan prabayar,*,0.015
+L3.OPS73.BIAYA_TIKET_E10,o=langganan konsumen tahunan prabayar,*,15000
+L3.OPS73.TIKET_PER_PEL_E10,o=pengguna gratis dengan iklan,*,0.002
+L3.OPS73.BIAYA_TIKET_E10,o=pengguna gratis dengan iklan,*,8000
+L3.OPS73.MUATAN_PEL_E10,o=langganan konsumen bulanan,*,1
+L3.OPS73.PORSI_SEGMEN_E10,o=langganan konsumen bulanan|w=kapasitas komputasi dan penyimpanan,*,1
+L3.OPS73.MUATAN_PEL_E10,o=langganan konsumen tahunan prabayar,*,1
+L3.OPS73.PORSI_SEGMEN_E10,o=langganan konsumen tahunan prabayar|w=kapasitas komputasi dan penyimpanan,*,1
+L3.OPS73.MUATAN_PEL_E10,o=pengguna gratis dengan iklan,*,0.3
+L3.OPS73.PORSI_SEGMEN_E10,o=pengguna gratis dengan iklan|w=kapasitas komputasi dan penyimpanan,*,1
+L3.OPS73.KAP_JARINGAN_E10,w=kapasitas komputasi dan penyimpanan,2027-01,1350000
+L3.OPS73.KAP_JARINGAN_E10,w=kapasitas komputasi dan penyimpanan,2027-02,1350000
+L3.OPS73.KAP_JARINGAN_E10,w=kapasitas komputasi dan penyimpanan,2027-03,2100000
+L3.OPS73.JAM_ORANG_PLAN_E10,o=langganan konsumen bulanan,*,2600
+L3.OPS73.JAM_MESIN_PLAN_E10,o=langganan konsumen bulanan,2027-01,9000
+L3.OPS73.JAM_MESIN_PLAN_E10,o=langganan konsumen bulanan,2027-02,8600
+L3.OPS73.JAM_MESIN_PLAN_E10,o=langganan konsumen bulanan,2027-03,9400
+L3.OPS73.LUAS_PLAN_E10,o=langganan konsumen bulanan,*,500
+L3.OPS73.JAM_ORANG_PLAN_E10,o=langganan konsumen tahunan prabayar,*,1200
+L3.OPS73.JAM_MESIN_PLAN_E10,o=langganan konsumen tahunan prabayar,2027-01,3600
+L3.OPS73.JAM_MESIN_PLAN_E10,o=langganan konsumen tahunan prabayar,2027-02,3500
+L3.OPS73.JAM_MESIN_PLAN_E10,o=langganan konsumen tahunan prabayar,2027-03,3700
+L3.OPS73.LUAS_PLAN_E10,o=langganan konsumen tahunan prabayar,*,200
+L3.OPS73.JAM_ORANG_PLAN_E10,o=pengguna gratis dengan iklan,*,1800
+L3.OPS73.JAM_MESIN_PLAN_E10,o=pengguna gratis dengan iklan,2027-01,21000
+L3.OPS73.JAM_MESIN_PLAN_E10,o=pengguna gratis dengan iklan,2027-02,19000
+L3.OPS73.JAM_MESIN_PLAN_E10,o=pengguna gratis dengan iklan,2027-03,22500
+L3.OPS73.LUAS_PLAN_E10,o=pengguna gratis dengan iklan,*,700
+L3.OPS73.POOL_PUSAT_DATA_DASAR_E10,,*,900000000
+L3.OPS73.POOL_KEAMANAN_DASAR_E10,,*,300000000
+L3.OPS73.POOL_PEML_PLATFORM_DASAR_E10,,*,250000000
+L3.OPS73.POOL_ASURANSI_DASAR_E10,,*,60000000
+L3.OPS73.POOL_VAR_PCT_E10,g=pusat data dan kolokasi,*,0.4
+L3.OPS73.POOL_VAR_PCT_E10,g=pemeliharaan platform dan jaringan,*,0.3
+L3.OPS73.POOL_VAR_PCT_E10,g=upah tidak langsung,*,0.1
+L3.OPS73.KAP_NORMAL_E10,,*,0.75
+L3.OPS73.PORSI_BERSAMA_E10,,*,0.55
+L2.E10.KOMISI_UNIT,o=langganan konsumen bulanan|c=langganan konsumen,*,8000
+L2.E10.KOMISI_UNIT,o=langganan konsumen tahunan prabayar|c=langganan konsumen,*,30000
+L2.E10.PORSI_PERPANJANG,o=langganan konsumen tahunan prabayar,*,0.02
+L2.E10.KOMISI_PERP_UNIT,o=langganan konsumen tahunan prabayar,*,10000
+L2.E10.BEBAN_RUGI_KONTRAK,,2027-02,90000000
+L2.E10.PAKAI_RUGI_KONTRAK,,2027-03,30000000
+L2.E10.POOL_PUSAT_DATA_TARIF,,*,12000
+L2.E10.POOL_PEML_PLATFORM_TARIF,,*,25
+L2.E10.SSP_PERANGKAT,v=perangkat pelanggan tidak dipakai,*,1
+L2.E10.UMUR_PERANGKAT,v=perangkat pelanggan tidak dipakai,*,1
+L2.E10.VOL_DISTRIBUSI,,2027-01,105411.5625
+L2.E10.VOL_DISTRIBUSI,,2027-02,77191.35
+L2.E10.VOL_DISTRIBUSI,,2027-03,123589.023
+L2.E10.BIAYA_PASOKAN_UNIT,,*,2000

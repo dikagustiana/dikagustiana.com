@@ -1,0 +1,875 @@
+{
+  "slug": "ops58",
+  "file_code": "OPS-58-drilling-services",
+  "title": "Jasa pengeboran (Drilling services)",
+  "summary": {
+    "ringkasan": "Kontraktor jasa pengeboran minyak dan gas menengah dengan rig darat dan atau lepas pantai: dari tender dan penetapan tarif, mobilisasi dan serah terima rig, operasi pengeboran harian dengan kode waktu, layanan tambahan dan bahan ditagih ulang, perawatan rig dan crew, sampai penagihan hari rig dan pengakuan pendapatan. Kapasitas yang dijual adalah hari rig; pendapatan = hari rig tertagih × tarif harian ditambah layanan tambahan.",
+    "batas": "Mulai dari undangan tender dan penetapan tarif; berhenti saat tagihan terbit dan pendapatan diakui. Bukan bagian siklus ini: pembelian rig dan suku cadang (P2P), penagihan dan kas (R2C), pengadaan rig dan akuntansi aset tetap umum (FA; hanya penyusutan rig dan perawatan besar dibaca di OP-E5), sewa rig dari pihak lain (LSE, PSAK 116). Mata uang fungsional USD adalah batas templat Rupiah.",
+    "varian": "rig darat · rig lepas pantai (jack-up, swamp barge) · jasa pengeboran integrasi dengan layanan sumur (cementing, lumpur) · jasa workover dan well service",
+    "sumber": "Engine E5 kapasitas × waktu (hari rig). Rujukan standar: PSAK 115 (pendapatan dari kontrak dengan pelanggan), PSAK 216 (aset tetap), PSAK 116 (sewa). Tidak ada angka benchmark.",
+    "cara_baca": "OP-E1 menjual kapasitas hari rig; OP-E2 sampai E4 menghasilkan hari rig tertagih dan layanan tambahan; OP-E5 biaya tetap, perawatan, penyusutan rig, dan asuransi; OP-E6 pendapatan. Engine final: E5 (kapasitas × waktu), pemilik pendapatan semua kanal; E6 tidak dipakai di paket ini (E6 adalah armada, bukan kontrak berjalan). Batas tertulis laba kotor (akar ue_tree): HPP memuat upah crew, perawatan rig, bahan dan BBM, sub-kontrak dan sewa alat, penyusutan rig (termasuk perawatan besar yang dikapitalisasi), asuransi rig, dan amortisasi biaya mobilisasi; di luar HPP: overhead kantor, beban keuangan, pajak. Usul penambahan lapis 1: pendapatan masih harus ditagih dan liabilitas kontrak mobilisasi. Biaya mobilisasi ditangguhkan belum didukung E5 (E5 hanya punya insentif dan terima di muka); sampai ada blok kapitalisasi biaya memperoleh kontrak, biaya mobilisasi dibebankan sebagai HPP dan hanya pendapatan mobilisasi yang ditangguhkan. Kompensasi berbasis saham tidak dimodelkan."
+  },
+  "connections": [
+    "P2P suku cadang, BBM, lumpur, mata bor, sub-kontrak -> OP-E3, OP-E4, OP-E5",
+    "FA perolehan rig dan perawatan besar dikapitalisasi -> OP-E5",
+    "R2C tagihan hari rig -> OP-E6",
+    "LSE sewa rig atau peralatan dari pihak lain -> OP-E5",
+    "HRM upah dan tunjangan crew -> OP-E5"
+  ],
+  "pages": [
+    {
+      "pid": "OP-E1",
+      "name": "Tender, kontrak, dan penetapan tarif rig",
+      "varian": "semua varian",
+      "tujuan": "Memenangkan kontrak pengeboran, menetapkan tarif harian dan paket mobilisasi, dan menetapkan kapasitas rig yang dijual",
+      "pemicu": "Undangan tender dari operator migas",
+      "frek": "Per tender; per perpanjangan kontrak",
+      "ue_ringkas": "Tarif harian × hari rig kontrak menentukan pendapatan; rig yang belum berkontrak adalah kapasitas menganggur.",
+      "start": "Undangan tender diterima",
+      "end": "Kontrak ditandatangani dan rig dialokasikan",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer komersial",
+          "text": "Menerima undangan tender, memeriksa kesesuaian rig (kedalaman, tekanan, jenis darat atau lepas pantai) dan kualifikasi keselamatan.",
+          "doc": "Dokumen tender, daftar spesifikasi rig",
+          "data": "kedalaman sumur, jenis rig, kontrak lain",
+          "ue": "ketersediaan rig = rig tak berkontrak ÷ rig dimiliki [%]",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Estimator",
+          "text": "Menyusun harga: tarif operasi per hari, tarif siaga, tarif pindah, mobilisasi dan demobilisasi, dan layanan tambahan (crew, katering).",
+          "doc": "Lembar estimasi tender",
+          "data": "tarif operasi, siaga, mobilisasi (Rp)",
+          "ue": "tarif harian rata-rata = pendapatan ÷ hari rig operasi",
+          "sistem": "Lembar estimasi",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Margin harga setelah biaya hari rig memenuhi batas kebijakan perusahaan?",
+          "yes": 5,
+          "no": 4,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Direktur komersial",
+          "text": "Menyesuaikan tarif atau lingkup, atau mundur dari tender; sebab dicatat.",
+          "doc": "Keputusan penawaran",
+          "data": "selisih margin (%), sebab",
+          "ue": "porsi tender dimenangkan [%]",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer kontrak",
+          "text": "Menegosiasikan dan menandatangani kontrak: masa, tarif, klausul bonus kinerja, denda, dan tanggungan penggantian peralatan hilang di dalam sumur.",
+          "doc": "Kontrak pengeboran",
+          "data": "masa kontrak (hari), tarif, bonus, klausul",
+          "ue": "backlog = hari kontrak tersisa × tarif",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer operasi",
+          "text": "Mengalokasikan rig dan crew ke kontrak dan menjadwalkan mobilisasi.",
+          "doc": "Jadwal alokasi rig",
+          "data": "rig terkontrak, tanggal mulai",
+          "ue": "utilisasi rencana = hari rig terkontrak ÷ hari rig tersedia",
+          "sistem": "Papan perencanaan rig",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E2",
+      "name": "Mobilisasi dan persiapan lokasi",
+      "varian": "semua varian",
+      "tujuan": "Memindahkan rig ke lokasi, merakit, dan menerima serah terima sebelum tarif operasi berjalan",
+      "pemicu": "Perintah kerja dari operator",
+      "frek": "Per sumur",
+      "ue_ringkas": "Biaya dan hari mobilisasi menentukan margin kontrak pendek; bayaran mobilisasi bisa tetap atau per hari.",
+      "start": "Perintah mobilisasi",
+      "end": "Rig siap spud",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Koordinator logistik",
+          "text": "Menyusun rencana pindah rig: angkut, crane, dan izin jalan atau kapal.",
+          "doc": "Rencana mobilisasi",
+          "data": "jarak, jumlah muatan, hari rencana",
+          "ue": "biaya mobilisasi per kontrak",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Pengawas rig",
+          "text": "Mencatat hari pindah, rakit, dan uji peralatan; waktu pindah dan rakit biasanya ditagih tarif pindah.",
+          "doc": "Laporan harian pindah rig",
+          "data": "hari pindah, jam rakit",
+          "ue": "hari rig pindah ÷ hari rig total [%]",
+          "sistem": "Aplikasi laporan rig",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Inspektur keselamatan",
+          "text": "Memeriksa peralatan pencegah semburan liar dan sistem keselamatan sesuai standar sebelum diterima operator.",
+          "doc": "Daftar periksa serah terima, sertifikat peralatan",
+          "data": "hasil periksa, temuan terbuka",
+          "ue": "temuan terbuka sebelum spud",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Operator menerima rig tanpa catatan?",
+          "yes": 6,
+          "no": 5,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Pengawas rig",
+          "text": "Memperbaiki temuan; hari tertunda dicatat sebagai hari tanpa tarif penuh bila kontrak menetapkan.",
+          "doc": "Catatan temuan dan perbaikan",
+          "data": "hari tertunda, sebab",
+          "ue": "hari tertunda berpotong tarif",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan proyek",
+          "text": "Mencatat pendapatan mobilisasi yang diterima di muka sebagai liabilitas kontrak dan mengakuinya sepanjang masa kontrak; biaya mobilisasi dibebankan sebagai beban pokok (biaya memperoleh kontrak belum didukung blok kapitalisasi).",
+          "doc": "Jurnal mobilisasi, jadwal amortisasi",
+          "data": "biaya dan pendapatan mobilisasi (Rp)",
+          "ue": "pendapatan mobilisasi diamortisasi per hari kontrak",
+          "sistem": "ERP kontrak",
+          "fsli": "Liabilitas kontrak – pendapatan mobilisasi ditangguhkan; Beban pokok pendapatan – mobilisasi",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E3",
+      "name": "Operasi pengeboran dan hari rig",
+      "varian": "semua varian",
+      "tujuan": "Mengebor sesuai program dan mencatat jam operasi, siaga, dan henti agar dasar tagihan jelas",
+      "pemicu": "Spud sumur",
+      "frek": "Harian (laporan 24 jam)",
+      "ue_ringkas": "Setiap hari rig terpilah ke operasi, siaga, atau henti; hanya operasi dan siaga ditagih penuh.",
+      "start": "Spud",
+      "end": "Sumur mencapai kedalaman total",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Pengawas pengeboran operator",
+          "text": "Memberi perintah operasi harian dan menyetujui laporan harian bersama pengawas rig.",
+          "doc": "Program dan laporan harian",
+          "data": "kedalaman awal, rencana hari ini",
+          "ue": "hari rig rencana vs aktual",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Pengawas rig",
+          "text": "Mencatat jam per kegiatan (mengebor, tripping, sirkulasi, menunggu) dan kode waktu: operasi, siaga, henti karena kontraktor, henti karena operator.",
+          "doc": "Laporan harian pengeboran, log waktu",
+          "data": "jam per kode waktu",
+          "ue": "hari rig dapat ditagih = jam operasi + siaga ÷ 24; non-productive time [%]",
+          "sistem": "Aplikasi laporan pengeboran",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Pengawas rig",
+          "text": "Mencatat konsumsi bahan bakar, air, lumpur, mata bor, dan bahan pemakaian habis; yang ditagih ulang dipisahkan.",
+          "doc": "Bon bahan harian",
+          "data": "liter, mata bor, bahan (unit)",
+          "ue": "biaya bahan per hari rig; BBM per hari rig",
+          "fsli": "Persediaan suku cadang dan bahan berkurang; Beban pokok pendapatan – bahan",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Henti karena kontraktor melebihi batas kontrak?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer operasi",
+          "text": "Menyelidiki sebab (peralatan, crew) dan menghitung potongan tarif sesuai klausul.",
+          "doc": "Laporan penyebab henti",
+          "data": "jam henti kontraktor, potongan (Rp)",
+          "ue": "potongan tarif = jam henti ÷ 24 × tarif",
+          "fsli": "Pendapatan usaha – potongan karena henti",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Pengawas rig",
+          "text": "Menutup laporan harian dan mengirim ke operator untuk disetujui sebagai dasar tagihan.",
+          "doc": "Laporan harian disetujui operator",
+          "data": "jam ditagih, kedalaman akhir",
+          "ue": "hari rig operasi = Σ jam operasi ÷ 24",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E4",
+      "name": "Layanan tambahan dan penagihan ulang",
+      "varian": "semua varian",
+      "tujuan": "Mencatat layanan di luar tarif harian: katering, crew tambahan, pengangkutan, peralatan khusus, dan bahan ditagih ulang",
+      "pemicu": "Permintaan layanan tambahan dari operator",
+      "frek": "Harian; per layanan",
+      "ue_ringkas": "Pendapatan tambahan per hari rig menaikkan yield, tetapi biaya terkait harus tercatat satu per satu.",
+      "start": "Permintaan operator",
+      "end": "Layanan tambahan tercatat dan dapat ditagih",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Pengawas operator",
+          "text": "Meminta layanan tambahan (crew khusus, peralatan sewa, katering, angkut) melalui perintah kerja tertulis.",
+          "doc": "Perintah kerja tambahan",
+          "data": "jenis layanan, jumlah, tarif kontrak",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Pengawas rig",
+          "text": "Mencatat penggunaan layanan dan mencocokkan dengan perintah kerja.",
+          "doc": "Lembar layanan tambahan",
+          "data": "kuantitas, tarif",
+          "ue": "pendapatan tambahan per hari rig = Σ layanan ÷ hari rig",
+          "fsli": "Pendapatan usaha – layanan tambahan",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Staf pembelian",
+          "text": "Mencatat biaya pihak ketiga yang diteruskan ke operator (sewa alat, angkutan, crew sub-kontrak) dan dasar mark-up.",
+          "doc": "Faktur vendor, daftar teruskan",
+          "data": "biaya vendor (Rp), mark-up (%)",
+          "ue": "porsi pendapatan ditagih ulang ÷ biaya vendor",
+          "fsli": "Beban pokok pendapatan – sub-kontrak dan sewa alat",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Layanan tanpa perintah kerja tertulis atau ditolak operator?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer kontrak",
+          "text": "Mengajukan klaim atau menurunkan tagihan; nilai yang ditolak operator dicatat sebagai pengurang pendapatan.",
+          "doc": "Daftar klaim terbuka",
+          "data": "nilai ditolak (Rp)",
+          "ue": "porsi layanan ditolak [%]",
+          "fsli": "Pengurang pendapatan – klaim ditolak",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan proyek",
+          "text": "Menyusun rekap layanan tambahan per sumur untuk lampiran tagihan.",
+          "doc": "Rekap layanan tambahan",
+          "data": "total layanan (Rp)",
+          "ue": "pendapatan tambahan ÷ pendapatan tarif harian [%]",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E5",
+      "name": "Perawatan rig, penyusutan, inspeksi, dan crew",
+      "varian": "semua varian",
+      "tujuan": "Menjaga rig tersedia dan aman: perawatan terencana, inspeksi regulasi, dan pengelolaan crew",
+      "pemicu": "Jadwal perawatan berbasis jam; jadwal rotasi crew",
+      "frek": "Mingguan; per perawatan besar; per rotasi",
+      "ue_ringkas": "Perawatan terencana menekan henti karena kontraktor; upah crew, penyusutan rig, dan asuransi adalah biaya tetap per hari rig.",
+      "start": "Jadwal perawatan",
+      "end": "Rig tersedia dan crew terjadwal",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer pemeliharaan",
+          "text": "Menyusun jadwal perawatan per komponen (draw works, pompa lumpur, top drive, pencegah semburan) menurut jam pakai.",
+          "doc": "Jadwal perawatan",
+          "data": "jam pakai komponen",
+          "ue": "ketersediaan teknis = 1 − jam henti ÷ jam kalender",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Teknisi",
+          "text": "Mencatat perintah kerja, suku cadang, dan jam kerja; perawatan rutin dibebankan, perawatan besar dan sertifikasi ulang yang menambah umur rig dikapitalisasi ke aset rig dan disusutkan pada OP-E5.7.",
+          "doc": "Perintah kerja, bon suku cadang",
+          "data": "jam kerja, suku cadang (Rp)",
+          "ue": "biaya perawatan per hari rig",
+          "sistem": "Sistem pemeliharaan",
+          "fsli": "Beban pokok pendapatan – perawatan rig; Persediaan suku cadang dan bahan; Aset tetap – rig dan peralatan pengeboran",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Staf SDM lapangan",
+          "text": "Mencatat jam kerja, lembur, dan tunjangan lapangan crew; rotasi berdasar pola kerja.",
+          "doc": "Daftar hadir, rekap upah",
+          "data": "orang-hari, lembur (jam)",
+          "ue": "biaya crew per hari rig",
+          "sistem": "Sistem SDM",
+          "fsli": "Beban pokok pendapatan – upah crew",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Inspeksi atau sertifikasi rig mendekati kedaluwarsa?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer pemeliharaan",
+          "text": "Menjadwalkan henti inspeksi dan mengatur pengganti sementara bila perlu.",
+          "doc": "Rencana inspeksi",
+          "data": "hari henti terencana",
+          "ue": "hari henti inspeksi ÷ hari tersedia",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer pemeliharaan",
+          "text": "Melaporkan ketersediaan, biaya perawatan, dan hari tak ditagih karena rig.",
+          "doc": "Laporan kinerja rig bulanan",
+          "data": "ketersediaan, NPT kontraktor",
+          "ue": "margin per hari rig = tarif − biaya langsung per hari",
+          "_t": "S"
+        },
+        {
+          "n": 7,
+          "lane": "Pencatatan",
+          "actor": "Akuntan aset tetap",
+          "text": "Menghitung penyusutan rig dan komponen perawatan besar yang dikapitalisasi (garis lurus atau jam operasi sepanjang umur manfaat per komponen) dan mengamortisasi premi asuransi rig (semua risiko dan tanggung gugat pihak ketiga) tiap bulan.",
+          "doc": "Jadwal penyusutan, polis asuransi",
+          "data": "nilai tercatat rig (Rp), umur manfaat (tahun), premi (Rp)",
+          "ue": "penyusutan dan asuransi per hari rig = beban ÷ hari rig",
+          "sistem": "ERP aset tetap",
+          "fsli": "Beban pokok pendapatan – penyusutan rig; Beban pokok pendapatan – asuransi rig",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E6",
+      "name": "Penagihan hari rig dan pengakuan pendapatan",
+      "varian": "semua varian",
+      "tujuan": "Menyusun tagihan dari laporan harian disetujui dan mengakui pendapatan sepanjang waktu",
+      "pemicu": "Akhir periode tagihan (biasanya bulanan)",
+      "frek": "Bulanan; per akhir kontrak",
+      "ue_ringkas": "Pendapatan = hari rig tertagih × tarif dikurangi potongan; tagihan tertunda menjadi pendapatan masih harus ditagih.",
+      "start": "Laporan harian disetujui",
+      "end": "Tagihan terbit dan pendapatan diakui",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Staf penagihan",
+          "text": "Mengumpulkan laporan harian disetujui, lembar layanan tambahan, dan kontrak berlaku.",
+          "doc": "Paket dasar tagihan",
+          "data": "hari per kode waktu, layanan tambahan",
+          "ue": "hari rig operasi, siaga, pindah",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Staf penagihan",
+          "text": "Menghitung tagihan: hari operasi × tarif operasi + hari siaga × tarif siaga + hari pindah × tarif pindah + layanan tambahan − potongan.",
+          "doc": "Lembar hitung tagihan",
+          "data": "hari, tarif, potongan (Rp)",
+          "ue": "pendapatan per hari rig = tagihan ÷ hari rig",
+          "sistem": "ERP penagihan",
+          "fsli": "Pendapatan usaha – jasa pengeboran (tarif harian)",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Operator menyetujui jumlah hari dan layanan tanpa sengketa?",
+          "yes": 5,
+          "no": 4,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Manajer kontrak",
+          "text": "Mencatat selisih dan menyiapkan penyelesaian; bagian tagihan yang disengketakan tidak diakui sebagai pendapatan karena belum sangat mungkin tidak berbalik (pembatas pendapatan); liabilitas kontrak timbul hanya bila kas sudah diterima.",
+          "doc": "Daftar sengketa tagihan",
+          "data": "nilai sengketa (Rp)",
+          "ue": "porsi tagihan disengketakan [%]",
+          "fsli": "Pendapatan usaha – pembatas atas tagihan disengketakan",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Mengakui pendapatan harian sepanjang jasa diberikan; layanan selesai yang belum ditagih dicatat sebagai pendapatan masih harus ditagih, dan jasa mobilisasi diamortisasi.",
+          "doc": "Jurnal pengakuan pendapatan",
+          "data": "hari rig belum ditagih, pendapatan masuk",
+          "ue": "unbilled = hari rig × tarif belum bernota",
+          "fsli": "Pendapatan masih harus ditagih",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer keuangan",
+          "text": "Menyerahkan tagihan ke piutang; umur piutang per operator dilaporkan dan backlog kontrak diperbarui.",
+          "doc": "Faktur, laporan backlog",
+          "data": "tagihan (Rp), backlog (hari × tarif)",
+          "ue": "backlog = Σ hari tersisa × tarif; umur piutang",
+          "fsli": "Piutang usaha",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    }
+  ],
+  "ue_tree": {
+    "inti": "Laba kotor per hari rig = (tarif operasi × hari tertagih + layanan tambahan − potongan) ÷ hari rig − biaya langsung per hari rig; batas HPP: crew, perawatan, bahan, sub-kontrak, penyusutan rig, asuransi, amortisasi mobilisasi. Margin naik bila utilisasi naik karena biaya tetap tersebar ke lebih banyak hari.",
+    "nodes": [
+      {
+        "id": "m",
+        "parent": null,
+        "label": "Laba kotor per hari rig",
+        "formula": "tarif per hari rig tertagih − biaya langsung per hari rig (dalam batas HPP)",
+        "unit": "Rp/hari",
+        "lever": "hasil",
+        "steps": "OP-E6.2",
+        "fsli": "Laba kotor",
+        "_t": "N",
+        "i": "m"
+      },
+      {
+        "id": "tf",
+        "parent": "m",
+        "label": "Pendapatan per hari rig",
+        "formula": "pendapatan ÷ hari rig",
+        "unit": "Rp/hari",
+        "lever": "harga",
+        "steps": "OP-E6.2",
+        "fsli": "Pendapatan usaha",
+        "_t": "N",
+        "i": "tf"
+      },
+      {
+        "id": "rt",
+        "parent": "tf",
+        "label": "Tarif operasi",
+        "formula": "tarif kontrak operasi",
+        "unit": "Rp/hari",
+        "lever": "harga",
+        "steps": "OP-E1.2",
+        "_t": "N",
+        "i": "rt"
+      },
+      {
+        "id": "sb",
+        "parent": "tf",
+        "label": "Tarif siaga dan pindah",
+        "formula": "tarif siaga atau pindah ÷ tarif operasi",
+        "unit": "%",
+        "lever": "harga",
+        "steps": "OP-E2.2, OP-E3.2",
+        "_t": "N",
+        "i": "sb"
+      },
+      {
+        "id": "ad",
+        "parent": "tf",
+        "label": "Pendapatan layanan tambahan per hari rig",
+        "formula": "Σ layanan ÷ hari rig",
+        "unit": "Rp/hari",
+        "lever": "harga",
+        "steps": "OP-E4.2",
+        "_t": "N",
+        "i": "ad"
+      },
+      {
+        "id": "pt",
+        "parent": "tf",
+        "label": "Potongan henti dan sengketa",
+        "formula": "potongan ÷ pendapatan kotor",
+        "unit": "%",
+        "lever": "harga",
+        "steps": "OP-E3.5, OP-E6.4",
+        "_t": "N",
+        "i": "pt"
+      },
+      {
+        "id": "dy",
+        "parent": "m",
+        "label": "Hari rig tertagih",
+        "formula": "hari operasi + siaga + pindah",
+        "unit": "hari",
+        "lever": "volume",
+        "steps": "OP-E3.2",
+        "_t": "N",
+        "i": "dy"
+      },
+      {
+        "id": "ut",
+        "parent": "dy",
+        "label": "Utilisasi rig",
+        "formula": "hari rig berkontrak ÷ hari rig tersedia",
+        "unit": "%",
+        "lever": "kapasitas",
+        "steps": "OP-E1.1, OP-E1.6",
+        "_t": "N",
+        "i": "ut"
+      },
+      {
+        "id": "npt",
+        "parent": "dy",
+        "label": "Non-productive time kontraktor",
+        "formula": "jam henti kontraktor ÷ jam total",
+        "unit": "%",
+        "lever": "volume",
+        "steps": "OP-E3.2",
+        "_t": "N",
+        "i": "npt"
+      },
+      {
+        "id": "av",
+        "parent": "dy",
+        "label": "Ketersediaan teknis rig",
+        "formula": "1 − jam henti ÷ jam kalender",
+        "unit": "%",
+        "lever": "kapasitas",
+        "steps": "OP-E5.1",
+        "_t": "N",
+        "i": "av"
+      },
+      {
+        "id": "c",
+        "parent": "m",
+        "label": "Biaya langsung per hari rig (dalam batas HPP)",
+        "formula": "crew + perawatan + bahan + sub-kontrak + penyusutan rig + asuransi + amortisasi mobilisasi",
+        "unit": "Rp/hari",
+        "lever": "biaya",
+        "steps": "OP-E5.3; OP-E5.7",
+        "fsli": "Beban pokok pendapatan",
+        "_t": "N",
+        "i": "c"
+      },
+      {
+        "id": "cw",
+        "parent": "c",
+        "label": "Biaya crew per hari rig",
+        "formula": "upah dan tunjangan ÷ hari rig",
+        "unit": "Rp/hari",
+        "lever": "biaya",
+        "steps": "OP-E5.3",
+        "_t": "N",
+        "i": "cw"
+      },
+      {
+        "id": "mt",
+        "parent": "c",
+        "label": "Biaya perawatan per hari rig",
+        "formula": "biaya perawatan ÷ hari rig",
+        "unit": "Rp/hari",
+        "lever": "biaya",
+        "steps": "OP-E5.2",
+        "_t": "N",
+        "i": "mt"
+      },
+      {
+        "id": "fu",
+        "parent": "c",
+        "label": "Biaya BBM dan bahan per hari rig",
+        "formula": "bahan terpakai ÷ hari rig",
+        "unit": "Rp/hari",
+        "lever": "biaya",
+        "steps": "OP-E3.3",
+        "_t": "N",
+        "i": "fu"
+      },
+      {
+        "id": "sub",
+        "parent": "c",
+        "label": "Biaya sub-kontrak dan sewa alat",
+        "formula": "biaya vendor ÷ hari rig",
+        "unit": "Rp/hari",
+        "lever": "biaya",
+        "steps": "OP-E4.3",
+        "_t": "N",
+        "i": "sub"
+      },
+      {
+        "id": "mb",
+        "parent": "c",
+        "label": "Biaya mobilisasi per hari kontrak",
+        "formula": "biaya mobilisasi dibebankan ÷ hari kontrak",
+        "unit": "Rp/hari",
+        "lever": "biaya",
+        "steps": "OP-E2.6",
+        "_t": "N",
+        "i": "mb"
+      },
+      {
+        "id": "bk",
+        "parent": "dy",
+        "label": "Backlog",
+        "formula": "hari kontrak tersisa × tarif",
+        "unit": "Rp",
+        "lever": "volume",
+        "steps": "OP-E1.5",
+        "_t": "N",
+        "i": "bk"
+      },
+      {
+        "id": "dep",
+        "parent": "c",
+        "label": "Penyusutan rig per hari rig",
+        "formula": "penyusutan rig dan perawatan besar ÷ hari rig",
+        "unit": "Rp/hari",
+        "lever": "biaya",
+        "steps": "OP-E5.7",
+        "_t": "N",
+        "i": "dep"
+      },
+      {
+        "id": "ins",
+        "parent": "c",
+        "label": "Asuransi rig per hari rig",
+        "formula": "premi diamortisasi ÷ hari rig",
+        "unit": "Rp/hari",
+        "lever": "biaya",
+        "steps": "OP-E5.7",
+        "_t": "N",
+        "i": "ins"
+      }
+    ]
+  },
+  "fsli_map": {
+    "rows": [
+      {
+        "fsli": "Pendapatan usaha – jasa pengeboran (tarif harian)",
+        "lk": "P&L",
+        "steps": "OP-E6.2",
+        "driver": "hari operasi × tarif + hari siaga × tarif siaga",
+        "var": "tarif harian, hari rig"
+      },
+      {
+        "fsli": "Pendapatan usaha – layanan tambahan",
+        "lk": "P&L",
+        "steps": "OP-E4.2",
+        "driver": "layanan × tarif kontrak",
+        "var": "pendapatan layanan tambahan"
+      },
+      {
+        "fsli": "Pendapatan usaha – potongan karena henti",
+        "lk": "P&L",
+        "steps": "OP-E3.5",
+        "driver": "jam henti kontraktor ÷ 24 × tarif",
+        "var": "jam henti"
+      },
+      {
+        "fsli": "Pengurang pendapatan – klaim ditolak",
+        "lk": "P&L",
+        "steps": "OP-E4.5",
+        "driver": "nilai layanan ditolak operator",
+        "var": "—"
+      },
+      {
+        "fsli": "Pendapatan masih harus ditagih",
+        "lk": "BS",
+        "steps": "OP-E6.5",
+        "driver": "hari rig selesai belum bernota × tarif",
+        "var": "unbilled"
+      },
+      {
+        "fsli": "Pendapatan usaha – pembatas atas tagihan disengketakan",
+        "lk": "P&L",
+        "steps": "OP-E6.4",
+        "driver": "tagihan disengketakan × peluang berbalik",
+        "var": "porsi sengketa"
+      },
+      {
+        "fsli": "Liabilitas kontrak – pendapatan mobilisasi ditangguhkan",
+        "lk": "BS",
+        "steps": "OP-E2.6",
+        "driver": "mobilisasi diterima di muka ÷ masa kontrak",
+        "var": "hari kontrak"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – mobilisasi",
+        "lk": "P&L",
+        "steps": "OP-E2.6",
+        "driver": "biaya mobilisasi dibebankan saat terjadi",
+        "var": "biaya mobilisasi per kontrak"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – bahan, BBM, dan bahan pemakaian habis",
+        "lk": "P&L",
+        "steps": "OP-E3.3",
+        "driver": "bon bahan × harga",
+        "var": "biaya per hari rig"
+      },
+      {
+        "fsli": "Persediaan suku cadang dan bahan",
+        "lk": "BS",
+        "steps": "OP-E3.3, OP-E5.2",
+        "driver": "terima − pakai",
+        "var": "bon bahan"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – sub-kontrak dan sewa alat",
+        "lk": "P&L",
+        "steps": "OP-E4.3",
+        "driver": "faktur vendor diteruskan",
+        "var": "biaya vendor"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – upah crew",
+        "lk": "P&L",
+        "steps": "OP-E5.3",
+        "driver": "orang-hari × upah + lembur",
+        "var": "biaya crew per hari rig"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – perawatan rig",
+        "lk": "P&L",
+        "steps": "OP-E5.2",
+        "driver": "perintah kerja × biaya",
+        "var": "biaya perawatan per hari rig"
+      },
+      {
+        "fsli": "Piutang usaha",
+        "lk": "BS",
+        "steps": "OP-E6.6",
+        "driver": "tagihan terbit − diterima",
+        "var": "umur piutang"
+      },
+      {
+        "fsli": "Aset tetap – rig dan peralatan pengeboran",
+        "lk": "BS",
+        "steps": "OP-E5.2, OP-E5.7",
+        "driver": "perolehan + perawatan besar dikapitalisasi − penyusutan",
+        "var": "nilai tercatat per rig"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – penyusutan rig",
+        "lk": "P&L",
+        "steps": "OP-E5.7",
+        "driver": "nilai tercatat ÷ umur manfaat atau jam operasi",
+        "var": "penyusutan per hari rig"
+      },
+      {
+        "fsli": "Beban pokok pendapatan – asuransi rig",
+        "lk": "P&L",
+        "steps": "OP-E5.7",
+        "driver": "premi polis ÷ masa pertanggungan",
+        "var": "asuransi per hari rig"
+      }
+    ],
+    "tie": [
+      {
+        "cek": "Hari rig tertagih lawan laporan harian operator dan faktur",
+        "model": "Σ jam operasi dan siaga ÷ 24 dari laporan harian model (OP-E3.2, OP-E3.6)",
+        "lapor": "Laporan harian pengeboran yang ditandatangani operator dan hari pada faktur penagihan",
+        "selisih": "Dijelaskan oleh hari disengketakan dan potongan henti",
+        "status": "Pembanding eksternal: dokumen operator"
+      },
+      {
+        "cek": "Pendapatan model lawan buku besar",
+        "model": "Hari tertagih × tarif kontrak + layanan tambahan − potongan (OP-E6.2)",
+        "lapor": "Saldo akun pendapatan jasa pengeboran di buku besar",
+        "selisih": "Dijelaskan oleh pendapatan masih harus ditagih dan pembatas sengketa",
+        "status": "Rekonsiliasi model lawan GL"
+      },
+      {
+        "cek": "Konsumsi BBM model lawan tagihan pemasok",
+        "model": "Konsumsi BBM per hari rig × hari rig (OP-E3.3)",
+        "lapor": "Faktur dan surat jalan pemasok BBM serta mutasi persediaan di buku besar",
+        "selisih": "Dijelaskan oleh selisih opname tangki dan stok di lokasi",
+        "status": "Pembanding eksternal: dokumen pemasok"
+      },
+      {
+        "cek": "Biaya crew model lawan penggajian",
+        "model": "Orang-hari × upah + lembur dari daftar hadir (OP-E5.3)",
+        "lapor": "Rekap penggajian dan beban upah crew di buku besar",
+        "selisih": "Dijelaskan oleh lembur dan tunjangan yang tercatat",
+        "status": "Pembanding: payroll lawan model"
+      },
+      {
+        "cek": "Penyusutan rig model lawan register aset tetap",
+        "model": "Nilai tercatat ÷ umur manfaat atau jam operasi (OP-E5.7)",
+        "lapor": "Register aset tetap per rig dan beban penyusutan di buku besar",
+        "selisih": "Dijelaskan oleh tambahan perawatan besar dikapitalisasi",
+        "status": "Rekonsiliasi model lawan register dan GL"
+      },
+      {
+        "cek": "Pendapatan masih harus ditagih lawan penagihan periode berikut",
+        "model": "Daftar hari selesai tanpa faktur (OP-E6.5)",
+        "lapor": "Faktur yang diterbitkan periode berikut dan persetujuan operator",
+        "selisih": "Dijelaskan oleh hari yang belum disetujui operator",
+        "status": "Pembanding: penagihan setelah tanggal neraca"
+      }
+    ],
+    "catatan": "Kontrak yang menyewakan rig dengan crew adalah jasa berjalan sepanjang waktu; bila kontrak dibayar per sumur atau turnkey, pendapatan mengikuti kemajuan penyelesaian (kontrak konstruksi) dan harus dibaca di file kontraktor OPS-46. Tagihan yang disengketakan adalah pembatas pendapatan, bukan liabilitas, kecuali kas sudah diterima."
+  }
+}

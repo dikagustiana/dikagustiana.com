@@ -1,0 +1,59 @@
+dimensi,lingkup,anggota,atribut
+c,L1,pelanggan kontrak,
+c,L1,pelanggan spot,
+v,E6,laut FCL,
+v,E6,laut LCL konsolidasi,
+v,E6,udara,
+v,E6,darat dan domestik,
+v,E6,pickup dan trucking lokal,
+c,E6,pelanggan kontrak,
+c,E6,pelanggan spot,
+m,E6,solar,L2.E6.JENIS_INPUT=BBM
+m,E6,pelumas dan ban,L2.E6.JENIS_INPUT=PERAWATAN
+g,E6,sdm tidak langsung,
+g,E6,staf operasi,
+g,E6,penyusutan operasi,
+g,E6,asuransi armada,
+g,E6,izin dan lisensi,
+g,E6,pemeliharaan armada,
+g,E6,sistem pelacakan,
+g,E6,utilitas operasi,
+g,E6,rumah tangga operasi,
+p,E1,kargo konsolidasi,
+c,E1,pelanggan kontrak,
+c,E1,pelanggan spot,
+s,E1,terima dan cek,L2.E1.BASIS_UPAH=BULANAN
+s,E1,simpan dan konsolidasi,L2.E1.BASIS_UPAH=BULANAN
+s,E1,stuffing dan muat,L2.E1.BASIS_UPAH=BORONG
+v,E1,jasa kepabeanan dan dokumen,
+v,E1,jasa agen tujuan,
+v,E1,jasa handling konsolidasi,
+g,E1,SDM tidak langsung,
+g,E1,staf gudang,
+g,E1,penyusutan gudang,
+g,E1,listrik,
+g,E1,air dan utilitas,
+g,E1,pemeliharaan alat,
+g,E1,pemeliharaan bangunan,
+g,E1,keamanan dan kebersihan,
+g,E1,mutu dan opname,
+g,E1,asuransi gudang dan kargo,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER
+a,L1,armada pickup,L1.11.TUJUAN=PABRIK
+a,L1,bangunan gudang konsolidasi,L1.11.TUJUAN=PABRIK
+a,L1,forklift dan rak gudang,L1.11.TUJUAN=PABRIK
+a,L1,forklift baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor dan sistem,L1.11.TUJUAN=UMUM
+l,L1,perluasan gudang konsolidasi,L1.12.TUJUAN_SEWA=PABRIK

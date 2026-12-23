@@ -1,0 +1,1004 @@
+{
+ "slug": "ops70",
+ "file_code": "OPS-70-online-retail-and-marketplaces",
+ "title": "Ritel online dan marketplace (Online retail and marketplaces)",
+ "summary": {
+  "ringkasan": "Ritel online dan marketplace: onboarding penjual dan katalog, pengadaan dan persediaan untuk penjualan langsung, pesanan dan pembayaran dengan dana tertahan, fulfillment dan pengiriman, retur dan sengketa, promosi dan iklan, penyelesaian ke penjual, serta poin loyalitas dan saldo dompet.",
+  "batas": "Mulai dari pendaftaran penjual atau pengadaan; berhenti saat pendapatan (komisi atau penjualan langsung) diakui dan dana tersalur. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), sewa gudang (LSE), pengembangan aplikasi (OPS-73).",
+  "varian": "Marketplace (pendapatan komisi, prinsipal vs agen) · penjualan langsung (1P) dengan gudang sendiri · homeshop dan live commerce · kombinasi. Penjualan langsung dimiliki engine dagang (E1); marketplace dimiliki engine perantara transaksi (E12).",
+  "sumber": "Proses disusun generik dari praktik e-commerce, PSAK 115 (prinsipal atau agen, kewajiban kontrak poin), PSAK 109 (kerugian kredit atas piutang dari mitra pembayaran), dan ketentuan BI tentang uang elektronik dan pemrosesan pembayaran. Kode IDX-IC: E721 Ritel Internet & Homeshop. Tidak ada nama perusahaan atau data klien.",
+  "cara_baca": "Engine final (KEPUTUSAN-P6): E1 dan E12. E1 (dagang: persediaan, HPP, susut) memiliki pendapatan penjualan langsung; E12 (perantara transaksi: GMV, take rate, dana titipan) memiliki pendapatan marketplace, yaitu komisi dan biaya layanan serta iklan penjual. Satu kanal satu engine pemilik pendapatan: E1 mengekspor nol untuk komisi dan iklan, E12 mengekspor nol untuk penjualan langsung. Aturan antarmuka E12 (mengelola utang sendiri): IF_BELI = NOL, dasar PPN masukan lewat DASAR_PPN_MASUKAN, utang kepada penjual di IF_LIAB_OPS_LAIN, IF_DASAR_PIUTANG hanya tagihan yang belum dibayar (mode AGEN: dasar piutang atas komisi, bukan GMV bruto). Dana rekening penampung dan dompet diekspor lewat KAS_DIBATASI. Yang perlu ada di lapis 1: piutang dari mitra pembayaran, utang kepada penjual, saldo dompet pelanggan, kewajiban kontrak poin, provisi retur, dan utang pajak dipungut sebagai akun generik. Batas HPP untuk akar laba kotor: HPP = harga pokok barang dagang terjual (termasuk susut dan penurunan nilai persediaan) + beban pengiriman + beban biaya pembayaran; pendapatan sudah neto subsidi ongkir, voucher, retur, dan refund. Di luar HPP = beban pemasaran, biaya akuisisi penjual dan pembeli, umum dan administrasi, bunga, dan pajak."
+ },
+ "connections": [
+  "P2P pembelian barang dagang dan tagihan kurir -> OP-E2, OP-E4",
+  "TRS rekening penampung dan pencairan penjual -> OP-E3, OP-E7",
+  "OP-E3 pembayaran -> R2C (piutang dari mitra pembayaran)",
+  "OP-E4 pengiriman -> UE (biaya per pesanan)",
+  "LSE sewa gudang -> UE (biaya fulfillment per paket)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Onboarding penjual dan pengelolaan katalog",
+   "varian": "marketplace · toko resmi merek · homeshop",
+   "tujuan": "Menerima penjual atau pemasok, memverifikasi identitas, dan menayangkan katalog dengan harga dan stok",
+   "pemicu": "Penjual mendaftar; pemasok baru ditunjuk",
+   "frek": "Harian",
+   "ue_ringkas": "Jumlah penjual aktif dan listing berkualitas menentukan GMV; kualitas katalog menentukan konversi.",
+   "start": "Pendaftaran penjual atau pemasok",
+   "end": "Listing tayang dan penjual aktif",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Penjual",
+     "text": "Mendaftar dengan identitas, rekening bank, dan NPWP; kategori berisiko (obat, elektronik) butuh dokumen izin.",
+     "doc": "Formulir pendaftaran, dokumen izin",
+     "data": "penjual baru",
+     "ue": "biaya akuisisi per penjual",
+     "sistem": "Portal penjual",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim verifikasi",
+     "text": "Memverifikasi identitas, rekening, dan izin; penjual ditolak atau diminta melengkapi.",
+     "doc": "Hasil verifikasi",
+     "data": "penjual lolos, ditolak",
+     "sistem": "Sistem verifikasi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Penjual",
+     "text": "Mengunggah listing: judul, foto, harga, stok, berat, dan kategori.",
+     "doc": "Listing produk",
+     "data": "jumlah SKU, harga (Rp)",
+     "sistem": "Portal penjual",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "",
+     "text": "Sistem memeriksa listing terhadap daftar barang terlarang dan pelanggaran kekayaan intelektual sebelum tayang.",
+     "auto": true,
+     "data": "listing diblokir",
+     "sistem": "Mesin moderasi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajemen kategori",
+     "text": "Menetapkan tarif komisi per kategori dan biaya layanan; perubahan tarif diumumkan 30 hari sebelumnya.",
+     "doc": "Daftar tarif komisi",
+     "data": "tarif komisi (%)",
+     "ue": "take rate = komisi ÷ GMV",
+     "sistem": "Sistem tarif",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Pengadaan dan persediaan penjualan langsung",
+   "varian": "penjualan langsung (1P) · konsinyasi · homeshop",
+   "tujuan": "Membeli barang untuk dijual sendiri, menerima di gudang, dan menjaga stok",
+   "pemicu": "Stok di bawah titik pesan ulang; kampanye promo",
+   "frek": "Harian, mingguan",
+   "ue_ringkas": "Hari persediaan dan susut menentukan modal kerja dan margin kotor penjualan langsung.",
+   "start": "Perencanaan permintaan",
+   "end": "Barang siap dijual dengan biaya tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim pengadaan",
+     "text": "Menyusun usulan pembelian dari penjualan 8 minggu terakhir, kalender kampanye, dan stok pengaman.",
+     "doc": "Usulan pembelian",
+     "data": "penjualan harian (unit), stok (unit)",
+     "ue": "hari persediaan = stok ÷ jual harian",
+     "sistem": "Sistem perencanaan permintaan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim pengadaan",
+     "text": "Menerbitkan PO dan menyepakati harga, rabat, dan hak retur ke pemasok.",
+     "doc": "PO, perjanjian pemasok",
+     "data": "nilai PO (Rp)",
+     "sistem": "ERP",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Menerima barang, mencocokkan dengan PO dan surat jalan, dan menyimpan per lokasi bin.",
+     "doc": "Surat jalan, laporan penerimaan",
+     "data": "unit diterima, unit ditolak",
+     "sistem": "WMS",
+     "fsli": "Persediaan barang dagang",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui persediaan sebesar harga beli ditambah biaya angkut masuk; rabat pemasok mengurangi biaya persediaan.",
+     "doc": "Jurnal penerimaan",
+     "data": "biaya per unit (Rp)",
+     "ue": "landed cost per unit",
+     "sistem": "ERP",
+     "fsli": "Persediaan barang dagang",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Staf gudang",
+     "text": "Menghitung stok siklik harian per zona dan opname penuh tiap semester; selisih dibukukan sebagai susut.",
+     "doc": "Berita acara opname",
+     "data": "selisih stok (unit, Rp)",
+     "ue": "susut = selisih ÷ rata-rata persediaan",
+     "sistem": "WMS",
+     "fsli": "Beban pokok penjualan – susut dan penurunan nilai persediaan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Pesanan, pembayaran, dan dana tertahan",
+   "varian": "semua varian",
+   "tujuan": "Menerima pesanan, memproses pembayaran lewat mitra pembayaran, dan menahan dana sampai pesanan selesai",
+   "pemicu": "Pembeli menyelesaikan checkout",
+   "frek": "Per transaksi",
+   "ue_ringkas": "GMV, biaya payment gateway, dan lama dana tertahan menentukan beban pembayaran dan saldo utang ke penjual.",
+   "start": "Pembeli checkout",
+   "end": "Pembayaran terkonfirmasi dan dana tertahan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Pembeli",
+     "text": "Memilih barang, ongkos kirim, voucher, dan metode pembayaran (transfer virtual account, dompet digital, kartu, cicilan, bayar di tempat).",
+     "doc": "Keranjang dan pesanan",
+     "data": "nilai pesanan (Rp), diskon (Rp)",
+     "ue": "average order value = GMV ÷ pesanan",
+     "sistem": "Aplikasi, situs",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "",
+     "text": "Sistem memeriksa stok dan fraud scoring sebelum pembayaran diminta; pesanan berisiko ditahan untuk tinjauan.",
+     "auto": true,
+     "data": "pesanan ditahan",
+     "sistem": "Mesin fraud",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Mitra pembayaran",
+     "text": "Memproses pembayaran dan mengirim notifikasi lunas; biaya per metode dipotong saat penyelesaian.",
+     "doc": "Notifikasi pembayaran",
+     "data": "pembayaran (Rp), biaya gateway (%)",
+     "ue": "biaya gateway per pesanan",
+     "sistem": "Gateway pembayaran",
+     "fsli": "Beban biaya pembayaran",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui dana diterima mitra pembayaran sebagai piutang dari mitra dan kewajiban kepada penjual dan pembeli; dana belum menjadi pendapatan.",
+     "doc": "Jurnal pembayaran masuk",
+     "data": "dana tertahan (Rp)",
+     "sistem": "ERP",
+     "fsli": "Piutang dari mitra pembayaran; Utang kepada penjual",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Keuangan",
+     "text": "Mencocokkan dana dari mitra pembayaran ke rekening penampung (escrow) dan mencatat saldo yang dibatasi penggunaannya.",
+     "doc": "Rekonsiliasi bank dan gateway",
+     "data": "dana di rekening penampung (Rp)",
+     "sistem": "ERP, mutasi bank",
+     "fsli": "Kas dan setara kas yang dibatasi penggunaannya",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Fulfillment dan pengiriman",
+   "varian": "pengiriman penjual · gudang platform · kurir mitra",
+   "tujuan": "Memenuhi pesanan lewat gudang platform atau penjual dan mengirim ke pembeli lewat kurir",
+   "pemicu": "Pesanan lunas",
+   "frek": "Harian",
+   "ue_ringkas": "Ongkos kirim per paket dan subsidi ongkir menentukan biaya fulfillment per pesanan.",
+   "start": "Pesanan berstatus lunas",
+   "end": "Pesanan diterima pembeli",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Penjual atau gudang",
+     "text": "Memproses pesanan: pick, pack, dan cetak resi dalam batas waktu 2 hari kerja.",
+     "doc": "Resi pengiriman",
+     "data": "paket dikemas, waktu proses (jam)",
+     "sistem": "WMS, portal penjual",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Kurir",
+     "text": "Menjemput dan mengantar paket; status pelacakan dikirim ke platform.",
+     "doc": "Bukti pengiriman",
+     "data": "paket terkirim, paket gagal",
+     "ue": "tarif per paket",
+     "sistem": "Sistem kurir",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mencatat biaya pengiriman; porsi yang ditanggung platform sebagai subsidi ongkir diakui sebagai pengurang pendapatan atau beban pemasaran.",
+     "doc": "Tagihan kurir",
+     "data": "ongkir (Rp), subsidi (Rp)",
+     "ue": "subsidi ongkir per pesanan",
+     "sistem": "ERP",
+     "fsli": "Beban pengiriman; Pengurang pendapatan – voucher dan subsidi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Pembeli",
+     "text": "Mengonfirmasi penerimaan atau sistem mengonfirmasi otomatis setelah 3 hari dari status terkirim.",
+     "doc": "Konfirmasi penerimaan",
+     "data": "pesanan selesai",
+     "sistem": "Aplikasi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Untuk penjualan langsung, mengakui pendapatan dan HPP saat barang diterima pembeli; untuk marketplace, pesanan selesai memicu penyelesaian ke penjual dan komisi diakui di OP-E7.",
+     "doc": "Jurnal pesanan selesai (penjualan langsung)",
+     "data": "pendapatan penjualan langsung (Rp), HPP (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan penjualan langsung; Beban pokok penjualan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Retur, refund, dan sengketa",
+   "varian": "semua varian",
+   "tujuan": "Menangani permintaan retur dan refund, memutuskan sengketa pembeli dan penjual, dan mencatat provisi",
+   "pemicu": "Pembeli mengajukan retur atau komplain",
+   "frek": "Harian",
+   "ue_ringkas": "Tingkat retur dan biaya retur per pesanan mengurangi pendapatan dan menambah biaya logistik balik.",
+   "start": "Pengajuan retur",
+   "end": "Refund dibayar atau pengajuan ditolak",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Pembeli",
+     "text": "Mengajukan retur dengan alasan dan foto dalam 7 hari setelah penerimaan.",
+     "doc": "Pengajuan retur",
+     "data": "retur diajukan",
+     "ue": "tingkat retur = retur ÷ pesanan",
+     "sistem": "Aplikasi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Tim penyelesaian sengketa",
+     "text": "Memutuskan dalam 3 hari berdasarkan bukti: refund penuh, sebagian, atau tolak.",
+     "doc": "Keputusan sengketa",
+     "data": "nilai sengketa (Rp)",
+     "sistem": "Sistem sengketa",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Gudang",
+     "text": "Menerima barang retur, memeriksa kondisi, dan menetapkan layak jual, perbaikan, atau pembuangan.",
+     "doc": "Laporan penerimaan retur",
+     "data": "unit layak jual, rusak",
+     "sistem": "WMS",
+     "fsli": "Persediaan barang dagang",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Membukukan refund sebagai pengurang pendapatan dan membalik komisi; persediaan layak jual kembali ke stok.",
+     "doc": "Jurnal refund",
+     "data": "refund (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pengurang pendapatan – retur dan refund",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntansi",
+     "text": "Menghitung provisi retur atas penjualan yang masih dalam jendela retur: tingkat retur historis × penjualan 7 hari terakhir.",
+     "doc": "Perhitungan provisi retur",
+     "data": "provisi retur (Rp)",
+     "sistem": "ERP",
+     "fsli": "Provisi retur",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Promosi, voucher, dan iklan penjual",
+   "varian": "semua varian",
+   "tujuan": "Menjalankan kampanye diskon dan voucher serta menjual iklan di dalam platform kepada penjual",
+   "pemicu": "Kalender kampanye; penjual membeli iklan",
+   "frek": "Per kampanye",
+   "ue_ringkas": "Subsidi promo mengurangi pendapatan; pendapatan iklan penjual bergantung pada traffic dan tarif per klik.",
+   "start": "Kalender kampanye disetujui",
+   "end": "Pendapatan iklan diakui dan subsidi tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim pemasaran",
+     "text": "Menetapkan anggaran voucher dan subsidi per kampanye: batas nilai per pembeli dan total.",
+     "doc": "Anggaran kampanye",
+     "data": "anggaran subsidi (Rp)",
+     "ue": "subsidi per pesanan",
+     "sistem": "Sistem promo",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Penjual",
+     "text": "Membeli iklan (per klik atau per tayang) dengan saldo prabayar di akun iklan.",
+     "doc": "Pembelian iklan",
+     "data": "saldo iklan (Rp), klik",
+     "ue": "tarif per klik",
+     "sistem": "Portal iklan",
+     "fsli": "Pendapatan diterima di muka – saldo iklan penjual",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "",
+     "text": "Sistem memotong saldo iklan per klik atau tayang valid dan mengakui pendapatan iklan; klik tidak valid dikembalikan.",
+     "auto": true,
+     "data": "klik valid, pendapatan iklan (Rp)",
+     "ue": "pendapatan iklan per 1000 tayang",
+     "sistem": "Mesin iklan",
+     "fsli": "Pendapatan iklan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui voucher yang dibiayai platform sebagai pengurang pendapatan atau beban pemasaran sesuai peran sebagai prinsipal atau agen; voucher yang dibiayai penjual tidak dicatat.",
+     "doc": "Jurnal voucher",
+     "data": "voucher dipakai (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pengurang pendapatan – voucher dan subsidi; Beban pemasaran",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Menutup kampanye: realisasi terhadap anggaran, kenaikan GMV, dan biaya per pesanan tambahan.",
+     "doc": "Laporan kampanye",
+     "data": "realisasi subsidi (Rp), GMV tambahan (Rp)",
+     "sistem": "BI dan ERP",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Penyelesaian ke penjual dan pajak",
+   "varian": "marketplace · penjual",
+   "tujuan": "Mencairkan dana penjualan setelah dipotong komisi dan biaya, serta memungut dan menyetor pajak atas transaksi",
+   "pemicu": "Pesanan selesai; siklus pencairan",
+   "frek": "Harian atau mingguan",
+   "ue_ringkas": "Selisih antara dana diterima dan dana dibayar ke penjual adalah take rate; hari tertahan menentukan saldo utang penjual.",
+   "start": "Pesanan selesai",
+   "end": "Dana tersalur ke rekening penjual",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Sistem",
+     "text": "Menghitung dana penjual per pesanan selesai: harga − komisi − biaya layanan − biaya pembayaran − refund.",
+     "doc": "Laporan penyelesaian penjual",
+     "data": "dana penjual (Rp)",
+     "ue": "dana penjual = GMV selesai − komisi − biaya − refund",
+     "sistem": "Sistem penyelesaian",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Keuangan",
+     "text": "Menyetujui batch pencairan dan memeriksa penjual yang disengketakan atau diblokir.",
+     "doc": "Persetujuan batch",
+     "data": "batch (Rp), penjual ditahan",
+     "sistem": "ERP",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Keuangan",
+     "text": "Mentransfer dana ke rekening penjual dan memperbarui saldo utang kepada penjual.",
+     "doc": "Bukti transfer batch",
+     "data": "dana dicairkan (Rp)",
+     "sistem": "Internet banking",
+     "fsli": "Utang kepada penjual",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Perpajakan",
+     "text": "Memungut pajak yang diwajibkan atas penjual sesuai peraturan DJP dan menyetor sesuai tenggat.",
+     "doc": "Bukti potong, SSP",
+     "data": "pajak dipungut (Rp)",
+     "sistem": "ERP, e-bupot",
+     "fsli": "Utang pajak dipungut dari penjual",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan komisi dan biaya layanan atas pesanan selesai sebesar jumlah neto bila platform berperan sebagai agen.",
+     "doc": "Jurnal pendapatan komisi",
+     "data": "komisi (Rp), biaya layanan (Rp)",
+     "sistem": "ERP",
+     "fsli": "Pendapatan komisi dan biaya layanan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E8",
+   "name": "Poin loyalitas dan saldo dompet pelanggan",
+   "varian": "semua varian",
+   "tujuan": "Memberi poin dan kredit kepada pembeli, mencatat kewajibannya, dan mengakui pemakaian atau kedaluwarsa",
+   "pemicu": "Pesanan selesai; pembeli menukar poin",
+   "frek": "Per transaksi",
+   "ue_ringkas": "Kewajiban poin dan saldo dompet adalah uang pelanggan yang belum menjadi pendapatan; tingkat penukaran menentukan biaya.",
+   "start": "Pesanan memenuhi syarat poin",
+   "end": "Poin dipakai atau kedaluwarsa dan saldo diperbarui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim loyalitas",
+     "text": "Menetapkan aturan poin: 1 poin per Rp10.000 belanja, nilai tukar, dan masa berlaku 12 bulan.",
+     "doc": "Aturan program",
+     "data": "poin diberikan",
+     "ue": "nilai poin per Rp",
+     "sistem": "Sistem loyalitas",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengalokasikan sebagian harga transaksi ke poin sebagai kewajiban kontrak berdasarkan nilai wajar poin dikali tingkat penukaran yang diperkirakan.",
+     "doc": "Perhitungan kewajiban poin",
+     "data": "kewajiban poin (Rp)",
+     "sistem": "ERP",
+     "fsli": "Kewajiban kontrak – poin loyalitas",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Pembeli",
+     "text": "Menukar poin atau saldo dompet sebagai pembayaran; dompet berizin uang elektronik dikelola sesuai ketentuan BI.",
+     "doc": "Transaksi tukar poin",
+     "data": "poin dipakai, saldo dompet dipakai (Rp)",
+     "ue": "tingkat penukaran = poin dipakai ÷ poin diberikan",
+     "sistem": "Sistem dompet",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntansi",
+     "text": "Mengakui pendapatan saat poin ditukar atau kedaluwarsa; saldo dompet tetap kewajiban sampai dipakai.",
+     "doc": "Jurnal penukaran dan kedaluwarsa",
+     "data": "pendapatan dari poin (Rp)",
+     "sistem": "ERP",
+     "fsli": "Saldo dompet pelanggan; Kewajiban kontrak – poin loyalitas",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Keuangan",
+     "text": "Menjaga dana saldo dompet di rekening terpisah sebesar kewajiban kepada pemegang dompet.",
+     "doc": "Rekonsiliasi dana dompet",
+     "data": "saldo dompet (Rp), dana di rekening (Rp)",
+     "sistem": "Mutasi bank, ERP",
+     "fsli": "Kas dan setara kas yang dibatasi penggunaannya",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan neto (penjualan langsung + komisi + iklan − voucher, subsidi, retur) − HPP (barang dagang terjual + pengiriman + biaya pembayaran)",
+  "contoh": "",
+  "nodes": [
+   {
+    "id": "g",
+    "parent": null,
+    "label": "Laba kotor per pesanan",
+    "formula": "(pendapatan neto − HPP) ÷ pesanan",
+    "unit": "Rp/pesanan",
+    "lever": "hasil",
+    "steps": null,
+    "i": "g",
+    "_t": "N",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "rev",
+    "parent": "g",
+    "label": "Pendapatan neto",
+    "formula": "penjualan langsung + komisi + iklan − voucher, subsidi, retur",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": null,
+    "i": "rev",
+    "_t": "N"
+   },
+   {
+    "id": "dirrev",
+    "parent": "rev",
+    "label": "Pendapatan penjualan langsung (kanal E1)",
+    "formula": "unit terkirim × harga jual",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E4.5",
+    "i": "dirrev",
+    "_t": "N",
+    "fsli": "Pendapatan penjualan langsung"
+   },
+   {
+    "id": "mkt",
+    "parent": "rev",
+    "label": "Pendapatan marketplace (kanal E12)",
+    "formula": "komisi dan biaya layanan + iklan penjual",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": null,
+    "i": "mkt",
+    "_t": "N"
+   },
+   {
+    "id": "gmv",
+    "parent": "mkt",
+    "label": "Nilai transaksi bruto (GMV)",
+    "formula": "pesanan × nilai pesanan rata-rata",
+    "unit": "Rp",
+    "lever": "volume",
+    "steps": "OP-E3.1",
+    "i": "gmv",
+    "_t": "N"
+   },
+   {
+    "id": "ord",
+    "parent": "gmv",
+    "label": "Pesanan",
+    "formula": "pengunjung × tingkat konversi",
+    "unit": "pesanan",
+    "lever": "volume",
+    "steps": "OP-E3.1",
+    "i": "ord",
+    "_t": "N"
+   },
+   {
+    "id": "aov",
+    "parent": "gmv",
+    "label": "Nilai pesanan rata-rata",
+    "formula": "GMV ÷ pesanan",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E3.1",
+    "i": "aov",
+    "_t": "N"
+   },
+   {
+    "id": "take",
+    "parent": "mkt",
+    "label": "Take rate marketplace",
+    "formula": "(komisi + biaya layanan) ÷ GMV marketplace",
+    "unit": "%",
+    "lever": "harga",
+    "steps": "OP-E1.5; OP-E7.5",
+    "i": "take",
+    "_t": "N",
+    "fsli": "Pendapatan komisi dan biaya layanan"
+   },
+   {
+    "id": "ads",
+    "parent": "mkt",
+    "label": "Pendapatan iklan per 1000 tayang",
+    "formula": "klik valid × tarif per klik ÷ tayang × 1000",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E6.3",
+    "i": "ads",
+    "_t": "N",
+    "fsli": "Pendapatan iklan"
+   },
+   {
+    "id": "sub",
+    "parent": "rev",
+    "label": "Voucher dan subsidi ongkir per pesanan",
+    "formula": "voucher dan diskon dibiayai platform ÷ pesanan",
+    "unit": "Rp/pesanan",
+    "lever": "biaya",
+    "steps": "OP-E6.1; OP-E6.4",
+    "i": "sub",
+    "_t": "N",
+    "fsli": "Pengurang pendapatan – voucher dan subsidi"
+   },
+   {
+    "id": "ret",
+    "parent": "rev",
+    "label": "Tingkat retur",
+    "formula": "retur ÷ pesanan",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E5.1; OP-E5.4",
+    "i": "ret",
+    "_t": "N",
+    "fsli": "Pengurang pendapatan – retur dan refund"
+   },
+   {
+    "id": "hpp",
+    "parent": "g",
+    "label": "Harga pokok pendapatan",
+    "formula": "HPP barang dagang + pengiriman + biaya pembayaran",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": null,
+    "i": "hpp",
+    "_t": "N"
+   },
+   {
+    "id": "cogs",
+    "parent": "hpp",
+    "label": "HPP barang dagang terjual",
+    "formula": "unit terjual × biaya per unit",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E4.5",
+    "i": "cogs",
+    "_t": "N",
+    "fsli": "Beban pokok penjualan"
+   },
+   {
+    "id": "inv",
+    "parent": "cogs",
+    "label": "Hari persediaan",
+    "formula": "stok ÷ jual harian",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "OP-E2.1; OP-E2.5",
+    "i": "inv",
+    "_t": "N",
+    "fsli": "Persediaan barang dagang"
+   },
+   {
+    "id": "shr",
+    "parent": "cogs",
+    "label": "Susut persediaan",
+    "formula": "selisih opname ÷ rata-rata persediaan",
+    "unit": "%",
+    "lever": "biaya",
+    "steps": "OP-E2.5",
+    "i": "shr",
+    "_t": "N",
+    "fsli": "Beban pokok penjualan – susut dan penurunan nilai persediaan"
+   },
+   {
+    "id": "ship",
+    "parent": "hpp",
+    "label": "Biaya pengiriman per pesanan",
+    "formula": "tarif kurir + subsidi ongkir",
+    "unit": "Rp/pesanan",
+    "lever": "biaya",
+    "steps": "OP-E4.3",
+    "i": "ship",
+    "_t": "N",
+    "fsli": "Beban pengiriman"
+   },
+   {
+    "id": "pay",
+    "parent": "hpp",
+    "label": "Biaya pembayaran per pesanan",
+    "formula": "GMV × biaya gateway %",
+    "unit": "Rp/pesanan",
+    "lever": "biaya",
+    "steps": "OP-E3.3",
+    "i": "pay",
+    "_t": "N",
+    "fsli": "Beban biaya pembayaran"
+   },
+   {
+    "id": "memo",
+    "parent": "g",
+    "label": "Memo di luar laba kotor",
+    "formula": "tidak mengurangi laba kotor",
+    "unit": "Rp",
+    "lever": "memo",
+    "steps": null,
+    "i": "memo",
+    "_t": "N"
+   },
+   {
+    "id": "esc",
+    "parent": "memo",
+    "label": "Dana tertahan",
+    "formula": "GMV belum selesai + belum dicairkan",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E3.5; OP-E7.3",
+    "i": "esc",
+    "_t": "N",
+    "fsli": "Utang kepada penjual"
+   },
+   {
+    "id": "mke",
+    "parent": "memo",
+    "label": "Beban pemasaran",
+    "formula": "voucher dibiayai platform sebagai beban pemasaran",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E6.4",
+    "i": "mke",
+    "_t": "N",
+    "fsli": "Beban pemasaran"
+   }
+  ],
+  "catatan": "Akar pohon adalah laba kotor. Batas HPP: harga pokok barang dagang terjual termasuk susut, beban pengiriman, dan beban biaya pembayaran. Beban pemasaran dan dana tertahan adalah memo di luar laba kotor. Marketplace mengakui pendapatan neto (komisi) bila berperan sebagai agen; GMV bukan pendapatan. Penjualan langsung mengakui bruto dan HPP."
+ },
+ "fsli_map": {
+  "contoh": "",
+  "rows": [
+   {
+    "fsli": "Pendapatan penjualan langsung",
+    "lk": "P&L",
+    "steps": "OP-E4.5",
+    "driver": "unit terkirim × harga jual",
+    "var": "aov, margin_kotor",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan komisi dan biaya layanan",
+    "lk": "P&L",
+    "steps": "OP-E7.5",
+    "driver": "GMV selesai × tarif komisi",
+    "var": "take_rate",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan iklan",
+    "lk": "P&L",
+    "steps": "OP-E6.3",
+    "driver": "klik valid × tarif per klik",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pengurang pendapatan – voucher dan subsidi",
+    "lk": "P&L",
+    "steps": "OP-E6.4, OP-E4.3",
+    "driver": "voucher dan subsidi ongkir dibiayai platform",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pengurang pendapatan – retur dan refund",
+    "lk": "P&L",
+    "steps": "OP-E5.4",
+    "driver": "refund dibayar atau dibukukan",
+    "var": "tingkat_retur",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok penjualan",
+    "lk": "P&L",
+    "steps": "OP-E4.5",
+    "driver": "unit terjual × biaya per unit (landed cost)",
+    "var": "margin_kotor",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok penjualan – susut dan penurunan nilai persediaan",
+    "lk": "P&L",
+    "steps": "OP-E2.5",
+    "driver": "selisih opname × biaya per unit",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang dagang",
+    "lk": "BS",
+    "steps": "OP-E2.3, OP-E2.4, OP-E5.3",
+    "driver": "unit × biaya per unit; retur layak jual kembali ke stok",
+    "var": "hari_persediaan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Kas dan setara kas yang dibatasi penggunaannya",
+    "lk": "BS",
+    "steps": "OP-E3.5, OP-E8.5",
+    "driver": "dana di rekening penampung dan dompet",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang dari mitra pembayaran",
+    "lk": "BS",
+    "steps": "OP-E3.4",
+    "driver": "pembayaran lunas belum disetor mitra",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang kepada penjual",
+    "lk": "BS",
+    "steps": "OP-E3.4, OP-E7.3",
+    "driver": "GMV selesai − komisi − dicairkan",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban biaya pembayaran",
+    "lk": "P&L",
+    "steps": "OP-E3.3",
+    "driver": "GMV × biaya gateway %",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pengiriman",
+    "lk": "P&L",
+    "steps": "OP-E4.3",
+    "driver": "paket × tarif kurir",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi retur",
+    "lk": "BS",
+    "steps": "OP-E5.5",
+    "driver": "tingkat retur × penjualan dalam jendela retur",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Kewajiban kontrak – poin loyalitas",
+    "lk": "BS",
+    "steps": "OP-E8.2, OP-E8.4",
+    "driver": "poin belum ditukar × nilai wajar",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Saldo dompet pelanggan",
+    "lk": "BS",
+    "steps": "OP-E8.4",
+    "driver": "pengisian − pemakaian",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka – saldo iklan penjual",
+    "lk": "BS",
+    "steps": "OP-E6.2",
+    "driver": "saldo iklan belum terpakai",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang pajak dipungut dari penjual",
+    "lk": "BS",
+    "steps": "OP-E7.4",
+    "driver": "pajak dipungut − disetor",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pemasaran",
+    "lk": "P&L",
+    "steps": "OP-E6.4",
+    "driver": "voucher dibiayai platform dan iklan",
+    "var": "—",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Kas dibatasi di buku besar sama dengan saldo rekening penampung menurut bank",
+    "model": "Dana tertahan menurut sub-ledger pesanan",
+    "lapor": "Mutasi dan saldo rekening penampung dari bank",
+    "selisih": "Selisih adalah dana dalam perjalanan dari mitra pembayaran atau salah alokasi",
+    "status": "usulan"
+   },
+   {
+    "cek": "Dana yang dicairkan ke penjual menurut model sama dengan mutasi keluar rekening bank",
+    "model": "Σ batch pencairan: GMV selesai − komisi − biaya − refund",
+    "lapor": "Mutasi rekening bank dan bukti transfer batch",
+    "selisih": "Selisih berasal dari batch belum dikirim, transfer gagal, dan sengketa ditahan",
+    "status": "usulan"
+   },
+   {
+    "cek": "Piutang dari mitra pembayaran model sama dengan laporan penyelesaian mitra",
+    "model": "Pembayaran lunas − dana sudah disetor",
+    "lapor": "Laporan penyelesaian mitra pembayaran dan mutasi bank",
+    "selisih": "Selisih adalah biaya gateway yang berbeda dan transaksi gagal",
+    "status": "usulan"
+   },
+   {
+    "cek": "Beban pengiriman model (paket × tarif kurir) sama dengan tagihan kurir",
+    "model": "Paket terkirim × tarif per zona dan berat",
+    "lapor": "Tagihan dan rekonsiliasi kurir",
+    "selisih": "Selisih adalah koreksi berat dan paket gagal ditagih",
+    "status": "usulan"
+   },
+   {
+    "cek": "Persediaan model (unit × biaya per unit) sama dengan hasil opname",
+    "model": "Saldo unit × biaya rata-rata dari WMS",
+    "lapor": "Berita acara stock opname dan buku besar",
+    "selisih": "Selisih adalah susut atau barang dalam perjalanan",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Bila hanya penjualan langsung, baris komisi, iklan, dan utang kepada penjual tidak dipakai. Peran prinsipal atau agen menentukan bruto atau neto dan perlu penilaian per kategori."
+ }
+}

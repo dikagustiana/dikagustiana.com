@@ -1,0 +1,25 @@
+nama,id,lama,baru
+bagian mengikuti kegiatan tidak masuk overhead per produk,L2.E3.OVH_PRODUK, + L2.E3.OVH_GERAK[p],
+tarif listrik memakai jam orang,L2.E3.POOL_LISTRIK_GERAK,L2.E3.JAM_MESIN_P[p],L2.E3.JAM_ORANG_P[p]
+bagian mengikuti kegiatan ikut nilai pool,L2.E3.POOL_NILAI,L2.E3.POOL_PEML_MESIN_POKOK,L2.E3.POOL_PEML_MESIN
+shift tambahan tidak dibulatkan ke atas,L2.E3.SHIFT_AKTIF,BULAT_ATAS(L2.E3.KURANG_JAM[s] / L2.E3.JAM_PER_SHIFT[s]),(L2.E3.KURANG_JAM[s] / L2.E3.JAM_PER_SHIFT[s])
+biaya shift tanpa indeks upah,L2.E3.BIAYA_SHIFT, * L1.1.IDX_UPAH,
+faktor serap tanpa batas atas 1,L2.E3.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL)","MAKS(L1.0.NOL, L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL)"
+jam tersedia tanpa waktu henti,L2.E3.JAM_TERSEDIA, * (L1.0.SATU - L2.E3.HENTI_PCT[s]),
+rendemen thawing sama dengan drip,L3.PRD02.REND_THAWING,L1.0.SATU - L3.PRD02.DRIP[p],L3.PRD02.DRIP[p]
+rendemen kemas memasukkan turun kelas,L3.PRD02.REND_KEMAS,L1.0.SATU - L3.PRD02.REJECT_KEMAS[p],L1.0.SATU - L3.PRD02.REJECT_KEMAS[p] + L3.PRD02.KOEF_TURUN_KELAS[p]
+kemasan per kg dikali berat bukan dibagi,L3.PRD02.KEMASAN_KG,L3.PRD02.KEMASAN_PAK[p] / (L3.PRD02.BERAT_PAK[p] / L1.0.GRAM_PER_KG),L3.PRD02.KEMASAN_PAK[p] * (L3.PRD02.BERAT_PAK[p] / L1.0.GRAM_PER_KG)
+rework tidak mengurangi protein,L2.E3.PAKAI_STD, * (L1.0.SATU - L2.E3.REWORK_PCT[p]),
+glazing dikalikan bukan pembagi,L2.E3.HARGA_BAHAN,/ (L1.0.SATU - L2.E3.REFAKSI_PCT[m]),* (L1.0.SATU + L2.E3.REFAKSI_PCT[m])
+stok bahan target memakai pemakaian bulan itu,L2.E3.STOK_TARGET,BERIKUT(L2.E3.PAKAI_M[m]),L2.E3.PAKAI_M[m]
+stok barang jadi target dibagi hari kerja,L2.E3.STOK_JADI_TARGET,/ L1.1.HARI_KAL,/ L1.1.HARI_KERJA
+kedaluwarsa dari volume jual bukan stok awal,L2.E3.UNIT_HAPUS,AWAL(L2.E3.STOK_JADI_UNIT[p]),L2.E3.VOL_JUAL_P[p]
+NRV ikutan tanpa biaya olah dan jual,L2.E3.NRV_IKUTAN, * (L1.0.SATU - L2.E3.BIAYA_IKUTAN_PCT[b]),
+kredit ikutan tidak mengurangi biaya produksi,L2.E3.BIAYA_PROD, - L2.E3.KREDIT_IKUTAN[p],
+energi tanpa indeks inflasi,L2.E3.ENERGI, * L1.1.IDX_INFL,
+borongan dari kg masuk bukan kg keluar,L2.E3.UPAH_VARIABEL,"JUMLAH_p(L2.E3.OUTPUT_STASIUN[p,s: L2.E3.BASIS_UPAH=BORONG]) * L2.E3.TARIF_BORONG[s]","JUMLAH_p(L2.E3.INPUT_STASIUN[p,s: L2.E3.BASIS_UPAH=BORONG]) * L2.E3.TARIF_BORONG[s]"
+upah harian dari jam mesin bukan jam orang,L2.E3.UPAH_VARIABEL,L2.E3.JAM_ORANG[s: L2.E3.BASIS_UPAH=JAM],L2.E3.JAM_MESIN[s: L2.E3.BASIS_UPAH=JAM]
+alokasi pool memakai nilai pool penuh,L2.E3.ALOKASI,"(L2.E3.POOL_VAR[g] + L2.E3.TETAP_DISERAP[g]) * L2.E3.DRIVER_PRODUK[g,p]","L2.E3.POOL_NILAI[g] * L2.E3.DRIVER_PRODUK[g,p]"
+basis jam orang dan jam mesin tertukar,L2.E3.DRIVER_PRODUK,"L2.E3.JAM_ORANG_P[p], L2.E3.JAM_MESIN_P[p]","L2.E3.JAM_MESIN_P[p], L2.E3.JAM_ORANG_P[p]"
+biaya rata-rata barang jadi tanpa saldo awal,L2.E3.HPP_UNIT,(AWAL(L2.E3.SALDO_JADI[p]) + L2.E3.BIAYA_SELESAI[p]) / (AWAL(L2.E3.STOK_JADI_UNIT[p]) + L2.E3.VOL_PROD[p]),L2.E3.BIAYA_SELESAI[p] / L2.E3.VOL_PROD[p]
+biaya konversi diserap tanpa energi proses,L2.E3.BIAYA_KONVERSI, + L2.E3.ENERGI[p],

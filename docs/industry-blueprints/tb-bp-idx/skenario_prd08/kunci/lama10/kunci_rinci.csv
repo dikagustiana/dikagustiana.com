@@ -1,0 +1,331 @@
+id,indeks,periode,nilai
+L3.PRD08.TEBAR,h=kohort kolam udang intensif,2027-01,0.000000
+L2.E4.EKOR_HARI,h=kohort kolam udang intensif,2027-01,44175000.000000
+L2.E4.PANEN_KG,h=kohort kolam udang intensif,2027-01,70643.520000
+L2.E4.OVH_H,h=kohort kolam udang intensif,2027-01,46490977.444366
+L2.E4.UPAH_H,h=kohort kolam udang intensif,2027-01,58234116.168851
+L2.E4.BELI_MASUK,h=kohort kolam udang intensif,2027-01,0.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam udang intensif,2027-01,129056781.594529
+L2.E4.BIO_BIAYA,h=kohort kolam udang intensif,2027-01,0.000000
+L2.E4.PDPT_AFKIR,h=kohort kolam udang intensif,2027-01,11185224.000000
+L3.PRD08.TEBAR,h=kohort kolam udang tradisional,2027-01,1800000.000000
+L2.E4.EKOR_HARI,h=kohort kolam udang tradisional,2027-01,22529250.000000
+L2.E4.PANEN_KG,h=kohort kolam udang tradisional,2027-01,0.000000
+L2.E4.OVH_H,h=kohort kolam udang tradisional,2027-01,62783415.044657
+L2.E4.UPAH_H,h=kohort kolam udang tradisional,2027-01,50913255.850481
+L2.E4.BELI_MASUK,h=kohort kolam udang tradisional,2027-01,72000000.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam udang tradisional,2027-01,48723869.241189
+L2.E4.BIO_BIAYA,h=kohort kolam udang tradisional,2027-01,204387139.803949
+L2.E4.PDPT_AFKIR,h=kohort kolam udang tradisional,2027-01,0.000000
+L3.PRD08.TEBAR,h=kohort kolam ikan,2027-01,0.000000
+L2.E4.EKOR_HARI,h=kohort kolam ikan,2027-01,2215260.000000
+L2.E4.PANEN_KG,h=kohort kolam ikan,2027-01,17004.960000
+L2.E4.OVH_H,h=kohort kolam ikan,2027-01,24092702.698293
+L2.E4.UPAH_H,h=kohort kolam ikan,2027-01,97342922.606459
+L2.E4.BELI_MASUK,h=kohort kolam ikan,2027-01,0.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam ikan,2027-01,17335424.766095
+L2.E4.BIO_BIAYA,h=kohort kolam ikan,2027-01,509661488.123194
+L2.E4.PDPT_AFKIR,h=kohort kolam ikan,2027-01,0.000000
+L2.E4.UTIL_RATA,,2027-01,0.556610
+L2.E4.JAM_KURANG,s=kolam udang intensif,2027-01,0.000000
+L2.E4.JAM_KURANG,s=kolam udang tradisional,2027-01,0.000000
+L2.E4.JAM_KURANG,s=kolam ikan,2027-01,425.341000
+L2.E4.UPAH_VARIABEL,,2027-01,9825377.100000
+L2.E4.BELI_RP,m=pakan pelet,2027-01,218401277.278065
+L2.E4.BELI_RP,m=kapur dan probiotik persiapan,2027-01,31572580.645161
+L2.E4.BELI_RP,m=obat dan kimia tambak,2027-01,0.000000
+L2.E4.FAKTOR_SERAP,,2027-01,0.856324
+L2.E4.IDLE,,2027-01,16882400.825517
+L2.E4.PROD_KG_P,p=udang panen segar,2027-01,69937.084800
+L2.E4.JUAL_P,p=udang panen segar,2027-01,69151.049806
+L2.E4.HPP_KG,p=udang panen segar,2027-01,44407.785776
+L2.E4.SALDO_HASIL,p=udang panen segar,2027-01,100185518.696920
+L2.E4.PDPT_NETO,p=udang panen segar|c=pabrik pengolahan sendiri,2027-01,2288277923.311070
+L2.E4.PDPT_NETO,p=udang panen segar|c=pasar segar dan pengepul,2027-01,1291009301.087772
+L2.E4.PROD_KG_P,p=ikan panen segar,2027-01,17004.960000
+L2.E4.JUAL_P,p=ikan panen segar,2027-01,16946.412903
+L2.E4.HPP_KG,p=ikan panen segar,2027-01,19952.877665
+L2.E4.SALDO_HASIL,p=ikan panen segar,2027-01,10945093.115575
+L2.E4.PDPT_NETO,p=ikan panen segar|c=pabrik pengolahan sendiri,2027-01,286677188.068465
+L2.E4.PDPT_NETO,p=ikan panen segar|c=pasar segar dan pengepul,2027-01,66375776.468120
+L3.PRD08.HARGA_TRANSFER_UDANG,,2027-01,44407.785776
+L3.PRD08.HARGA_TRANSFER_IKAN,,2027-01,19952.877665
+L2.E4.IF_PDPT_INTERNAL,,2027-01,2574955111.379536
+L2.E4.IF_HPP,,2027-01,3622504948.298986
+L2.E3.PDPT_NETO,p=udang beku headless ukuran besar|c=pembeli ekspor,2027-01,4609920000.000000
+L2.E3.PDPT_NETO,p=udang beku headless ukuran besar|c=distributor dalam negeri,2027-01,598393000.000000
+L2.E3.INPUT_UNIT,p=udang beku headless ukuran besar,2027-01,45273.801607
+L2.E3.PDPT_NETO,p=udang beku headless ukuran kecil|c=pembeli ekspor,2027-01,2003120000.000000
+L2.E3.PDPT_NETO,p=udang beku headless ukuran kecil|c=distributor dalam negeri,2027-01,799144200.000000
+L2.E3.INPUT_UNIT,p=udang beku headless ukuran kecil,2027-01,29200.553632
+L2.E3.PDPT_NETO,p=udang beku kupas|c=pembeli ekspor,2027-01,1684350000.000000
+L2.E3.PDPT_NETO,p=udang beku kupas|c=distributor dalam negeri,2027-01,343593400.000000
+L2.E3.INPUT_UNIT,p=udang beku kupas,2027-01,19214.290624
+L2.E3.PDPT_NETO,p=fillet ikan beku|c=pembeli ekspor,2027-01,323080000.000000
+L2.E3.PDPT_NETO,p=fillet ikan beku|c=distributor dalam negeri,2027-01,220054200.000000
+L2.E3.INPUT_UNIT,p=fillet ikan beku,2027-01,17959.639261
+L2.E3.UTIL_PENENTU,,2027-01,0.781683
+L2.E3.FAKTOR_SERAP,,2027-01,0.919627
+L2.E3.IDLE,,2027-01,21576415.461796
+L2.E3.UPAH_VARIABEL,,2027-01,81275577.403164
+L2.E3.BIAYA_SHIFT,s=cuci dan potong kepala atau kupas,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=sortir ukuran,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pembekuan,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=glazing dan kemas,2027-01,0.000000
+L2.E3.BELI_UNIT,m=udang segar tambak sendiri,2027-01,51528.755224
+L2.E3.BELI_RP,m=udang segar tambak sendiri,2027-01,2288277923.311070
+L2.E3.BELI_UNIT,m=udang segar pemasok,2027-01,42980.352157
+L2.E3.BELI_RP,m=udang segar pemasok,2027-01,3420885171.640304
+L2.E3.BELI_UNIT,m=ikan segar tambak sendiri,2027-01,14367.711409
+L2.E3.BELI_RP,m=ikan segar tambak sendiri,2027-01,286677188.068465
+L2.E3.BELI_UNIT,m=ikan segar pemasok,2027-01,3055.960800
+L2.E3.BELI_RP,m=ikan segar pemasok,2027-01,72460926.184037
+L2.E3.BELI_UNIT,m=karton dan kemasan,2027-01,5145.587331
+L2.E3.BELI_RP,m=karton dan kemasan,2027-01,61747047.976215
+L2.E3.BELI_UNIT,m=air dan es glazing,2027-01,3958.274517
+L2.E3.BELI_RP,m=air dan es glazing,2027-01,1583309.806944
+L2.E3.ENERGI,p=udang beku headless ukuran besar,2027-01,27860527.771255
+L2.E3.KREDIT_IKUTAN,p=udang beku headless ukuran besar,2027-01,60508435.847391
+L2.E3.OVH_PRODUK,p=udang beku headless ukuran besar,2027-01,128401983.892856
+L2.E3.UPAH_PRODUK,p=udang beku headless ukuran besar,2027-01,210281350.294278
+L2.E3.BIAYA_PROD,p=udang beku headless ukuran besar,2027-01,3069558646.014790
+L2.E3.HPP_UNIT,p=udang beku headless ukuran besar,2027-01,113762.412918
+L2.E3.ENERGI,p=udang beku headless ukuran kecil,2027-01,17442676.935774
+L2.E3.KREDIT_IKUTAN,p=udang beku headless ukuran kecil,2027-01,41391784.773372
+L2.E3.OVH_PRODUK,p=udang beku headless ukuran kecil,2027-01,87200350.823462
+L2.E3.UPAH_PRODUK,p=udang beku headless ukuran kecil,2027-01,161988043.869812
+L2.E3.BIAYA_PROD,p=udang beku headless ukuran kecil,2027-01,2007114932.523879
+L2.E3.HPP_UNIT,p=udang beku headless ukuran kecil,2027-01,105613.878323
+L2.E3.ENERGI,p=udang beku kupas,2027-01,10091130.215728
+L2.E3.KREDIT_IKUTAN,p=udang beku kupas,2027-01,33461687.121077
+L2.E3.OVH_PRODUK,p=udang beku kupas,2027-01,62187435.688787
+L2.E3.UPAH_PRODUK,p=udang beku kupas,2027-01,145622123.413911
+L2.E3.BIAYA_PROD,p=udang beku kupas,2027-01,1355196340.009645
+L2.E3.HPP_UNIT,p=udang beku kupas,2027-01,135579.234288
+L2.E3.ENERGI,p=fillet ikan beku,2027-01,7326492.647358
+L2.E3.KREDIT_IKUTAN,p=fillet ikan beku,2027-01,22225053.585391
+L2.E3.OVH_PRODUK,p=fillet ikan beku,2027-01,43811964.861040
+L2.E3.UPAH_PRODUK,p=fillet ikan beku,2027-01,101579366.299372
+L2.E3.BIAYA_PROD,p=fillet ikan beku,2027-01,511536551.005795
+L2.E3.HPP_UNIT,p=fillet ikan beku,2027-01,64583.329222
+L2.E3.IF_HPP,,2027-01,7888197098.270730
+L3.PRD08.TEBAR,h=kohort kolam udang intensif,2027-02,3600000.000000
+L2.E4.EKOR_HARI,h=kohort kolam udang intensif,2027-02,45954720.000000
+L2.E4.PANEN_KG,h=kohort kolam udang intensif,2027-02,0.000000
+L2.E4.OVH_H,h=kohort kolam udang intensif,2027-02,102879570.816386
+L2.E4.UPAH_H,h=kohort kolam udang intensif,2027-02,72177600.274296
+L2.E4.BELI_MASUK,h=kohort kolam udang intensif,2027-02,198000000.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam udang intensif,2027-02,39305723.675334
+L2.E4.BIO_BIAYA,h=kohort kolam udang intensif,2027-02,406337401.895347
+L2.E4.PDPT_AFKIR,h=kohort kolam udang intensif,2027-02,0.000000
+L3.PRD08.TEBAR,h=kohort kolam udang tradisional,2027-02,0.000000
+L2.E4.EKOR_HARI,h=kohort kolam udang tradisional,2027-02,39477060.000000
+L2.E4.PANEN_KG,h=kohort kolam udang tradisional,2027-02,0.000000
+L2.E4.OVH_H,h=kohort kolam udang tradisional,2027-02,49721187.013117
+L2.E4.UPAH_H,h=kohort kolam udang tradisional,2027-02,106291937.182055
+L2.E4.BELI_MASUK,h=kohort kolam udang tradisional,2027-02,0.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam udang tradisional,2027-02,25208217.071467
+L2.E4.BIO_BIAYA,h=kohort kolam udang tradisional,2027-02,394928734.119654
+L2.E4.PDPT_AFKIR,h=kohort kolam udang tradisional,2027-02,0.000000
+L3.PRD08.TEBAR,h=kohort kolam ikan,2027-02,0.000000
+L2.E4.EKOR_HARI,h=kohort kolam ikan,2027-02,740880.000000
+L2.E4.PANEN_KG,h=kohort kolam ikan,2027-02,28335.484800
+L2.E4.OVH_H,h=kohort kolam ikan,2027-02,15006699.492693
+L2.E4.UPAH_H,h=kohort kolam ikan,2027-02,38788137.896912
+L2.E4.BELI_MASUK,h=kohort kolam ikan,2027-02,0.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam ikan,2027-02,18218103.495384
+L2.E4.BIO_BIAYA,h=kohort kolam ikan,2027-02,0.000000
+L2.E4.PDPT_AFKIR,h=kohort kolam ikan,2027-02,0.000000
+L2.E4.UTIL_RATA,,2027-02,0.670083
+L2.E4.JAM_KURANG,s=kolam udang intensif,2027-02,0.000000
+L2.E4.JAM_KURANG,s=kolam udang tradisional,2027-02,0.000000
+L2.E4.JAM_KURANG,s=kolam ikan,2027-02,0.000000
+L2.E4.UPAH_VARIABEL,,2027-02,0.000000
+L2.E4.BELI_RP,m=pakan pelet,2027-02,245706104.482370
+L2.E4.BELI_RP,m=kapur dan probiotik persiapan,2027-02,13695276.497696
+L2.E4.BELI_RP,m=obat dan kimia tambak,2027-02,0.000000
+L2.E4.FAKTOR_SERAP,,2027-02,1.000000
+L2.E4.IDLE,,2027-02,0.000000
+L2.E4.PROD_KG_P,p=udang panen segar,2027-02,0.000000
+L2.E4.JUAL_P,p=udang panen segar,2027-02,2210.914294
+L2.E4.HPP_KG,p=udang panen segar,2027-02,44407.785776
+L2.E4.SALDO_HASIL,p=udang panen segar,2027-02,0.000000
+L2.E4.PDPT_NETO,p=udang panen segar|c=pabrik pengolahan sendiri,2027-02,80092467.060517
+L2.E4.PDPT_NETO,p=udang panen segar|c=pasar segar dan pengepul,2027-02,29842180.098087
+L2.E4.PROD_KG_P,p=ikan panen segar,2027-02,28335.484800
+L2.E4.JUAL_P,p=ikan panen segar,2027-02,27861.079355
+L2.E4.HPP_KG,p=ikan panen segar,2027-02,20772.623028
+L2.E4.SALDO_HASIL,p=ikan panen segar,2027-02,21021512.288513
+L2.E4.PDPT_NETO,p=ikan panen segar|c=pabrik pengolahan sendiri,2027-02,371106907.523657
+L2.E4.PDPT_NETO,p=ikan panen segar|c=pasar segar dan pengepul,2027-02,257294129.637647
+L3.PRD08.HARGA_TRANSFER_UDANG,,2027-02,44407.785776
+L3.PRD08.HARGA_TRANSFER_IKAN,,2027-02,20772.623028
+L2.E4.IF_PDPT_INTERNAL,,2027-02,451199374.584174
+L2.E4.IF_HPP,,2027-02,761893156.783583
+L2.E3.PDPT_NETO,p=udang beku headless ukuran besar|c=pembeli ekspor,2027-02,3951360000.000000
+L2.E3.PDPT_NETO,p=udang beku headless ukuran besar|c=distributor dalam negeri,2027-02,523593875.000000
+L2.E3.INPUT_UNIT,p=udang beku headless ukuran besar,2027-02,58096.694143
+L2.E3.PDPT_NETO,p=udang beku headless ukuran kecil|c=pembeli ekspor,2027-02,1716960000.000000
+L2.E3.PDPT_NETO,p=udang beku headless ukuran kecil|c=distributor dalam negeri,2027-02,665953500.000000
+L2.E3.INPUT_UNIT,p=udang beku headless ukuran kecil,2027-02,37064.994933
+L2.E3.PDPT_NETO,p=udang beku kupas|c=pembeli ekspor,2027-02,1497200000.000000
+L2.E3.PDPT_NETO,p=udang beku kupas|c=distributor dalam negeri,2027-02,309234060.000000
+L2.E3.INPUT_UNIT,p=udang beku kupas,2027-02,25076.186124
+L2.E3.PDPT_NETO,p=fillet ikan beku|c=pembeli ekspor,2027-02,363465000.000000
+L2.E3.PDPT_NETO,p=fillet ikan beku|c=distributor dalam negeri,2027-02,256729900.000000
+L2.E3.INPUT_UNIT,p=fillet ikan beku,2027-02,19850.213803
+L2.E3.UTIL_PENENTU,,2027-02,1.072685
+L2.E3.FAKTOR_SERAP,,2027-02,1.000000
+L2.E3.IDLE,,2027-02,0.000000
+L2.E3.UPAH_VARIABEL,,2027-02,102670477.413053
+L2.E3.BIAYA_SHIFT,s=cuci dan potong kepala atau kupas,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=sortir ukuran,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pembekuan,2027-02,31500000.000000
+L2.E3.BIAYA_SHIFT,s=glazing dan kemas,2027-02,0.000000
+L2.E3.BELI_UNIT,m=udang segar tambak sendiri,2027-02,1803.568128
+L2.E3.BELI_RP,m=udang segar tambak sendiri,2027-02,80092467.060517
+L2.E3.BELI_UNIT,m=udang segar pemasok,2027-02,118690.769531
+L2.E3.BELI_RP,m=udang segar pemasok,2027-02,9446816350.388508
+L2.E3.BELI_UNIT,m=ikan segar tambak sendiri,2027-02,17865.192423
+L2.E3.BELI_RP,m=ikan segar tambak sendiri,2027-02,371106907.523657
+L2.E3.BELI_UNIT,m=ikan segar pemasok,2027-02,2508.962654
+L2.E3.BELI_RP,m=ikan segar pemasok,2027-02,59490867.043218
+L2.E3.BELI_UNIT,m=karton dan kemasan,2027-02,8581.225808
+L2.E3.BELI_RP,m=karton dan kemasan,2027-02,102974709.696102
+L2.E3.BELI_UNIT,m=air dan es glazing,2027-02,10553.471538
+L2.E3.BELI_RP,m=air dan es glazing,2027-02,4221388.615109
+L2.E3.ENERGI,p=udang beku headless ukuran besar,2027-02,35930218.485146
+L2.E3.KREDIT_IKUTAN,p=udang beku headless ukuran besar,2027-02,77646231.721677
+L2.E3.OVH_PRODUK,p=udang beku headless ukuran besar,2027-02,163521753.534483
+L2.E3.UPAH_PRODUK,p=udang beku headless ukuran besar,2027-02,226124286.472481
+L2.E3.BIAYA_PROD,p=udang beku headless ukuran besar,2027-02,4987733790.451335
+L2.E3.HPP_UNIT,p=udang beku headless ukuran besar,2027-02,126686.064787
+L2.E3.ENERGI,p=udang beku headless ukuran kecil,2027-02,22251129.348004
+L2.E3.KREDIT_IKUTAN,p=udang beku headless ukuran kecil,2027-02,52539630.317164
+L2.E3.OVH_PRODUK,p=udang beku headless ukuran kecil,2027-02,108697984.507058
+L2.E3.UPAH_PRODUK,p=udang beku headless ukuran kecil,2027-02,172304974.429433
+L2.E3.BIAYA_PROD,p=udang beku headless ukuran kecil,2027-02,3210177337.273032
+L2.E3.HPP_UNIT,p=udang beku headless ukuran kecil,2027-02,127740.898327
+L2.E3.ENERGI,p=udang beku kupas,2027-02,13235580.733667
+L2.E3.KREDIT_IKUTAN,p=udang beku kupas,2027-02,43670178.135083
+L2.E3.OVH_PRODUK,p=udang beku kupas,2027-02,77747999.217880
+L2.E3.UPAH_PRODUK,p=udang beku kupas,2027-02,159259916.632358
+L2.E3.BIAYA_PROD,p=udang beku kupas,2027-02,2206520456.299287
+L2.E3.HPP_UNIT,p=udang beku kupas,2027-02,152864.132134
+L2.E3.ENERGI,p=fillet ikan beku,2027-02,8138226.251580
+L2.E3.KREDIT_IKUTAN,p=fillet ikan beku,2027-02,24564639.580978
+L2.E3.OVH_PRODUK,p=fillet ikan beku,2027-02,46580728.886660
+L2.E3.UPAH_PRODUK,p=fillet ikan beku,2027-02,94083848.525518
+L2.E3.BIAYA_PROD,p=fillet ikan beku,2027-02,552585222.249291
+L2.E3.HPP_UNIT,p=fillet ikan beku,2027-02,66470.800638
+L2.E3.IF_HPP,,2027-02,7892431591.367973
+L3.PRD08.TEBAR,h=kohort kolam udang intensif,2027-03,0.000000
+L2.E4.EKOR_HARI,h=kohort kolam udang intensif,2027-03,99467350.200000
+L2.E4.PANEN_KG,h=kohort kolam udang intensif,2027-03,0.000000
+L2.E4.OVH_H,h=kohort kolam udang intensif,2027-03,65416783.757905
+L2.E4.UPAH_H,h=kohort kolam udang intensif,2027-03,97500485.944655
+L2.E4.BELI_MASUK,h=kohort kolam udang intensif,2027-03,0.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam udang intensif,2027-03,38486678.116378
+L2.E4.BIO_BIAYA,h=kohort kolam udang intensif,2027-03,816772835.580916
+L2.E4.PDPT_AFKIR,h=kohort kolam udang intensif,2027-03,2967677.038080
+L3.PRD08.TEBAR,h=kohort kolam udang tradisional,2027-03,0.000000
+L2.E4.EKOR_HARI,h=kohort kolam udang tradisional,2027-03,38278322.212500
+L2.E4.PANEN_KG,h=kohort kolam udang tradisional,2027-03,1742.532109
+L2.E4.OVH_H,h=kohort kolam udang tradisional,2027-03,37087224.523146
+L2.E4.UPAH_H,h=kohort kolam udang tradisional,2027-03,64322413.495953
+L2.E4.BELI_MASUK,h=kohort kolam udang tradisional,2027-03,0.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam udang tradisional,2027-03,28145602.773589
+L2.E4.BIO_BIAYA,h=kohort kolam udang tradisional,2027-03,454551484.793464
+L2.E4.PDPT_AFKIR,h=kohort kolam udang tradisional,2027-03,0.000000
+L3.PRD08.TEBAR,h=kohort kolam ikan,2027-03,100000.000000
+L2.E4.EKOR_HARI,h=kohort kolam ikan,2027-03,1443050.000000
+L2.E4.PANEN_KG,h=kohort kolam ikan,2027-03,0.000000
+L2.E4.OVH_H,h=kohort kolam ikan,2027-03,70336288.111291
+L2.E4.UPAH_H,h=kohort kolam ikan,2027-03,47150505.822440
+L2.E4.BELI_MASUK,h=kohort kolam ikan,2027-03,45000000.000000
+L2.E4.KEMATIAN_RP,h=kohort kolam ikan,2027-03,16575958.850809
+L2.E4.BIO_BIAYA,h=kohort kolam ikan,2027-03,223655328.842069
+L2.E4.PDPT_AFKIR,h=kohort kolam ikan,2027-03,0.000000
+L2.E4.UTIL_RATA,,2027-03,0.750667
+L2.E4.JAM_KURANG,s=kolam udang intensif,2027-03,0.000000
+L2.E4.JAM_KURANG,s=kolam udang tradisional,2027-03,0.000000
+L2.E4.JAM_KURANG,s=kolam ikan,2027-03,141.067500
+L2.E4.UPAH_VARIABEL,,2027-03,3258659.250000
+L2.E4.BELI_RP,m=pakan pelet,2027-03,400272889.382361
+L2.E4.BELI_RP,m=kapur dan probiotik persiapan,2027-03,7111175.115207
+L2.E4.BELI_RP,m=obat dan kimia tambak,2027-03,8984897.596875
+L2.E4.FAKTOR_SERAP,,2027-03,1.000000
+L2.E4.IDLE,,2027-03,0.000000
+L2.E4.PROD_KG_P,p=udang panen segar,2027-03,1725.106788
+L2.E4.JUAL_P,p=udang panen segar,2027-03,1669.458182
+L2.E4.HPP_KG,p=udang panen segar,2027-03,46498.552135
+L2.E4.SALDO_HASIL,p=udang panen segar,2027-03,2587579.609830
+L2.E4.PDPT_NETO,p=udang panen segar|c=pabrik pengolahan sendiri,2027-03,64469511.003250
+L2.E4.PDPT_NETO,p=udang panen segar|c=pasar segar dan pengepul,2027-03,19610092.238186
+L2.E4.PROD_KG_P,p=ikan panen segar,2027-03,0.000000
+L2.E4.JUAL_P,p=ikan panen segar,2027-03,991.741968
+L2.E4.HPP_KG,p=ikan panen segar,2027-03,20772.623028
+L2.E4.SALDO_HASIL,p=ikan panen segar,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ikan panen segar|c=pabrik pengolahan sendiri,2027-03,17999235.348951
+L2.E4.PDPT_NETO,p=ikan panen segar|c=pasar segar dan pengepul,2027-03,3224028.752003
+L3.PRD08.HARGA_TRANSFER_UDANG,,2027-03,46498.552135
+L3.PRD08.HARGA_TRANSFER_IKAN,,2027-03,20772.623028
+L2.E4.IF_PDPT_INTERNAL,,2027-03,82468746.352201
+L2.E4.IF_HPP,,2027-03,181857140.324188
+L2.E3.PDPT_NETO,p=udang beku headless ukuran besar|c=pembeli ekspor,2027-03,5433120000.000000
+L2.E3.PDPT_NETO,p=udang beku headless ukuran besar|c=distributor dalam negeri,2027-03,747991250.000000
+L2.E3.INPUT_UNIT,p=udang beku headless ukuran besar,2027-03,55723.450855
+L2.E3.PDPT_NETO,p=udang beku headless ukuran kecil|c=pembeli ekspor,2027-03,2360820000.000000
+L2.E3.PDPT_NETO,p=udang beku headless ukuran kecil|c=distributor dalam negeri,2027-03,932334900.000000
+L2.E3.INPUT_UNIT,p=udang beku headless ukuran kecil,2027-03,35554.541012
+L2.E3.PDPT_NETO,p=udang beku kupas|c=pembeli ekspor,2027-03,2152225000.000000
+L2.E3.PDPT_NETO,p=udang beku kupas|c=distributor dalam negeri,2027-03,429491750.000000
+L2.E3.INPUT_UNIT,p=udang beku kupas,2027-03,24262.363770
+L2.E3.PDPT_NETO,p=fillet ikan beku|c=pembeli ekspor,2027-03,363465000.000000
+L2.E3.PDPT_NETO,p=fillet ikan beku|c=distributor dalam negeri,2027-03,220054200.000000
+L2.E3.INPUT_UNIT,p=fillet ikan beku,2027-03,17329.766515
+L2.E3.UTIL_PENENTU,,2027-03,0.903312
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.UPAH_VARIABEL,,2027-03,97774737.802190
+L2.E3.BIAYA_SHIFT,s=cuci dan potong kepala atau kupas,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=sortir ukuran,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=pembekuan,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=glazing dan kemas,2027-03,0.000000
+L2.E3.BELI_UNIT,m=udang segar tambak sendiri,2027-03,1386.484268
+L2.E3.BELI_RP,m=udang segar tambak sendiri,2027-03,64469511.003250
+L2.E3.BELI_UNIT,m=udang segar pemasok,2027-03,113759.330339
+L2.E3.BELI_RP,m=udang segar pemasok,2027-03,9286475946.022865
+L2.E3.BELI_UNIT,m=ikan segar tambak sendiri,2027-03,866.488326
+L2.E3.BELI_RP,m=ikan segar tambak sendiri,2027-03,17999235.348951
+L2.E3.BELI_UNIT,m=ikan segar pemasok,2027-03,16406.377458
+L2.E3.BELI_RP,m=ikan segar pemasok,2027-03,389017197.453520
+L2.E3.BELI_UNIT,m=karton dan kemasan,2027-03,7151.914951
+L2.E3.BELI_RP,m=karton dan kemasan,2027-03,85822979.408699
+L2.E3.BELI_UNIT,m=air dan es glazing,2027-03,9973.911951
+L2.E3.BELI_RP,m=air dan es glazing,2027-03,3989564.780583
+L2.E3.ENERGI,p=udang beku headless ukuran besar,2027-03,34634785.550087
+L2.E3.KREDIT_IKUTAN,p=udang beku headless ukuran besar,2027-03,74474392.068229
+L2.E3.OVH_PRODUK,p=udang beku headless ukuran besar,2027-03,164508803.878197
+L2.E3.UPAH_PRODUK,p=udang beku headless ukuran besar,2027-03,219875573.268595
+L2.E3.BIAYA_PROD,p=udang beku headless ukuran besar,2027-03,4910561322.030461
+L2.E3.HPP_UNIT,p=udang beku headless ukuran besar,2027-03,133751.889933
+L2.E3.ENERGI,p=udang beku headless ukuran kecil,2027-03,21451084.395237
+L2.E3.KREDIT_IKUTAN,p=udang beku headless ukuran kecil,2027-03,50398561.883847
+L2.E3.OVH_PRODUK,p=udang beku headless ukuran kecil,2027-03,109402397.786468
+L2.E3.UPAH_PRODUK,p=udang beku headless ukuran kecil,2027-03,167560689.705959
+L2.E3.BIAYA_PROD,p=udang beku headless ukuran kecil,2027-03,3160729520.463215
+L2.E3.HPP_UNIT,p=udang beku headless ukuran kecil,2027-03,137425.013957
+L2.E3.ENERGI,p=udang beku kupas,2027-03,12870063.463286
+L2.E3.KREDIT_IKUTAN,p=udang beku kupas,2027-03,42252906.504709
+L2.E3.OVH_PRODUK,p=udang beku kupas,2027-03,78979321.884319
+L2.E3.UPAH_PRODUK,p=udang beku kupas,2027-03,156214485.030824
+L2.E3.BIAYA_PROD,p=udang beku kupas,2027-03,2191249391.027783
+L2.E3.HPP_UNIT,p=udang beku kupas,2027-03,161719.929549
+L2.E3.ENERGI,p=fillet ikan beku,2027-03,7140413.196300
+L2.E3.KREDIT_IKUTAN,p=fillet ikan beku,2027-03,21445586.061843
+L2.E3.OVH_PRODUK,p=fillet ikan beku,2027-03,42775936.434983
+L2.E3.UPAH_PRODUK,p=fillet ikan beku,2027-03,83269467.783765
+L2.E3.BIAYA_PROD,p=fillet ikan beku,2027-03,528986891.110496
+L2.E3.HPP_UNIT,p=fillet ikan beku,2027-03,71717.993234
+L2.E3.IF_HPP,,2027-03,11320232669.192545

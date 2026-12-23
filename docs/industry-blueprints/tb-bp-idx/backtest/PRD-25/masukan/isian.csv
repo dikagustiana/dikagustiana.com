@@ -1,0 +1,407 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,7
+L1.1.INFLASI,,2027-01,0.003
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.003
+L1.1.NAIK_UPAH,,2027-01,0.065
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-01,27900
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-02,34200
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-03,36000
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-01,24800
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-02,30400
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-03,32000
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=daring,2027-01,9300
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=daring,2027-02,11400
+L2.E2.VOL_JUAL,p=produk cair (sampo dan sabun cair)|c=daring,2027-03,12000
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=ritel modern,2027-01,19200
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=ritel modern,2027-02,23200
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=ritel modern,2027-03,24000
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=distributor dan grosir,2027-01,26400
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=distributor dan grosir,2027-02,31900
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=distributor dan grosir,2027-03,33000
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=daring,2027-01,2400
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=daring,2027-02,2900
+L2.E2.VOL_JUAL,p=deterjen bubuk|c=daring,2027-03,3000
+L2.E2.VOL_JUAL,p=sabun batangan|c=ritel modern,2027-01,70000
+L2.E2.VOL_JUAL,p=sabun batangan|c=ritel modern,2027-02,84000
+L2.E2.VOL_JUAL,p=sabun batangan|c=ritel modern,2027-03,87500
+L2.E2.VOL_JUAL,p=sabun batangan|c=distributor dan grosir,2027-01,120000
+L2.E2.VOL_JUAL,p=sabun batangan|c=distributor dan grosir,2027-02,144000
+L2.E2.VOL_JUAL,p=sabun batangan|c=distributor dan grosir,2027-03,150000
+L2.E2.VOL_JUAL,p=sabun batangan|c=daring,2027-01,10000
+L2.E2.VOL_JUAL,p=sabun batangan|c=daring,2027-02,12000
+L2.E2.VOL_JUAL,p=sabun batangan|c=daring,2027-03,12500
+L2.E2.VOL_JUAL,p=maklon private label|c=pemilik merek maklon,2027-01,20000
+L2.E2.VOL_JUAL,p=maklon private label|c=pemilik merek maklon,2027-02,22000
+L2.E2.VOL_JUAL,p=maklon private label|c=pemilik merek maklon,2027-03,26000
+L3.PRD25.HARGA_DAFTAR,p=produk cair (sampo dan sabun cair)|c=ritel modern,*,23000
+L3.PRD25.HARGA_DAFTAR,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,*,21000
+L3.PRD25.HARGA_DAFTAR,p=produk cair (sampo dan sabun cair)|c=daring,*,24000
+L3.PRD25.HARGA_DAFTAR,p=deterjen bubuk|c=ritel modern,*,16000
+L3.PRD25.HARGA_DAFTAR,p=deterjen bubuk|c=distributor dan grosir,*,14500
+L3.PRD25.HARGA_DAFTAR,p=deterjen bubuk|c=daring,*,16500
+L3.PRD25.HARGA_DAFTAR,p=sabun batangan|c=ritel modern,*,4900
+L3.PRD25.HARGA_DAFTAR,p=sabun batangan|c=distributor dan grosir,*,4500
+L3.PRD25.HARGA_DAFTAR,p=sabun batangan|c=daring,*,5100
+L3.PRD25.HARGA_DAFTAR,p=maklon private label|c=pemilik merek maklon,*,20000
+L3.PRD25.HARGA_DAFTAR,p=maklon private label|c=pemilik merek maklon,2027-03,20500
+L3.PRD25.DISKON_KANAL,c=ritel modern,*,0.1
+L3.PRD25.DISKON_KANAL,c=distributor dan grosir,*,0.05
+L3.PRD25.DISKON_KANAL,c=daring,*,0.08
+L3.PRD25.RETUR_KANAL,p=produk cair (sampo dan sabun cair)|c=ritel modern,*,0.01
+L3.PRD25.RETUR_KANAL,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,*,0.005
+L3.PRD25.RETUR_KANAL,p=produk cair (sampo dan sabun cair)|c=daring,*,0.02
+L3.PRD25.RETUR_KANAL,p=deterjen bubuk|c=ritel modern,*,0.01
+L3.PRD25.RETUR_KANAL,p=deterjen bubuk|c=distributor dan grosir,*,0.004
+L3.PRD25.RETUR_KANAL,p=sabun batangan|c=ritel modern,*,0.008
+L3.PRD25.RETUR_KANAL,p=sabun batangan|c=distributor dan grosir,*,0.003
+L3.PRD25.RETUR_KANAL,p=sabun batangan|c=daring,*,0.01
+L3.PRD25.RETUR_KANAL,p=maklon private label|c=pemilik merek maklon,*,0.003
+L2.E2.KLAIM_PCT,p=produk cair (sampo dan sabun cair)|c=ritel modern,*,0.003
+L3.PRD25.AFAL_JUAL_PCT,p=deterjen bubuk,*,0.3
+L3.PRD25.AFAL_JUAL_PCT,p=sabun batangan,*,0.5
+L3.PRD25.NRV_AFAL,p=deterjen bubuk,*,3000
+L3.PRD25.NRV_AFAL,p=sabun batangan,*,800
+L3.PRD25.BASIS_UPAH_L3,s=penimbangan dan mixing bulk,*,BULANAN
+L3.PRD25.LINI_L3,s=penimbangan dan mixing bulk,*,2
+L3.PRD25.SHIFT_L3,s=penimbangan dan mixing bulk,*,2
+L3.PRD25.JAM_SHIFT_L3,s=penimbangan dan mixing bulk,*,7
+L3.PRD25.KAP_JAM_L3,s=penimbangan dan mixing bulk,*,1500
+L3.PRD25.HENTI_LAIN_PCT,s=penimbangan dan mixing bulk,*,0.05
+L3.PRD25.ORANG_LINI,s=penimbangan dan mixing bulk,*,3
+L3.PRD25.SETUP_JAM,s=penimbangan dan mixing bulk,*,1
+L3.PRD25.SETUP_KALI,s=penimbangan dan mixing bulk,*,30
+L3.PRD25.BASIS_UPAH_L3,s=filling dan capping,*,JAM
+L3.PRD25.LINI_L3,s=filling dan capping,*,1
+L3.PRD25.SHIFT_L3,s=filling dan capping,*,2
+L3.PRD25.JAM_SHIFT_L3,s=filling dan capping,*,7
+L3.PRD25.KAP_JAM_L3,s=filling dan capping,*,600
+L3.PRD25.HENTI_LAIN_PCT,s=filling dan capping,*,0.06
+L3.PRD25.ORANG_LINI,s=filling dan capping,*,6
+L3.PRD25.SETUP_JAM,s=filling dan capping,*,1.5
+L3.PRD25.SETUP_KALI,s=filling dan capping,*,24
+L3.PRD25.BASIS_UPAH_L3,s=plodding dan stamping,*,BULANAN
+L3.PRD25.LINI_L3,s=plodding dan stamping,*,1
+L3.PRD25.SHIFT_L3,s=plodding dan stamping,*,2
+L3.PRD25.JAM_SHIFT_L3,s=plodding dan stamping,*,7
+L3.PRD25.KAP_JAM_L3,s=plodding dan stamping,*,1100
+L3.PRD25.HENTI_LAIN_PCT,s=plodding dan stamping,*,0.07
+L3.PRD25.ORANG_LINI,s=plodding dan stamping,*,4
+L3.PRD25.SETUP_JAM,s=plodding dan stamping,*,2
+L3.PRD25.SETUP_KALI,s=plodding dan stamping,*,8
+L3.PRD25.BASIS_UPAH_L3,s=labeling dan packing,*,BORONG
+L3.PRD25.LINI_L3,s=labeling dan packing,*,2
+L3.PRD25.SHIFT_L3,s=labeling dan packing,*,1
+L3.PRD25.JAM_SHIFT_L3,s=labeling dan packing,*,8
+L3.PRD25.KAP_JAM_L3,s=labeling dan packing,*,2000
+L3.PRD25.HENTI_LAIN_PCT,s=labeling dan packing,*,0.03
+L3.PRD25.ORANG_LINI,s=labeling dan packing,*,10
+L3.PRD25.SETUP_JAM,s=labeling dan packing,*,0.5
+L3.PRD25.SETUP_KALI,s=labeling dan packing,*,20
+L3.PRD25.BASIS_UPAH_L3,s=uji dan rilis,*,BULANAN
+L3.PRD25.LINI_L3,s=uji dan rilis,*,1
+L3.PRD25.SHIFT_L3,s=uji dan rilis,*,1
+L3.PRD25.JAM_SHIFT_L3,s=uji dan rilis,*,8
+L3.PRD25.KAP_JAM_L3,s=uji dan rilis,*,6000
+L3.PRD25.HENTI_LAIN_PCT,s=uji dan rilis,*,0.02
+L3.PRD25.ORANG_LINI,s=uji dan rilis,*,3
+L2.E2.SHIFT_CADANGAN,s=filling dan capping,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=filling dan capping,*,60000000
+L2.E2.HC_HARIAN,,*,10
+L3.PRD25.UTIL_NORMAL,,*,0.85
+L2.E2.TIDAK_LEWAT,p=sabun batangan|s=penimbangan dan mixing bulk,*,YA
+L2.E2.TIDAK_LEWAT,p=sabun batangan|s=filling dan capping,*,YA
+L2.E2.TIDAK_LEWAT,p=produk cair (sampo dan sabun cair)|s=plodding dan stamping,*,YA
+L2.E2.TIDAK_LEWAT,p=deterjen bubuk|s=plodding dan stamping,*,YA
+L2.E2.TIDAK_LEWAT,p=maklon private label|s=plodding dan stamping,*,YA
+L3.PRD25.JAM_MESIN_STD,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,*,0.0006
+L3.PRD25.JAM_MESIN_STD,p=produk cair (sampo dan sabun cair)|s=filling dan capping,*,0.0016
+L3.PRD25.JAM_MESIN_STD,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,*,0.0004
+L3.PRD25.JAM_MESIN_STD,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,*,0.00002
+L3.PRD25.JAM_MESIN_STD,p=deterjen bubuk|s=penimbangan dan mixing bulk,*,0.0012
+L3.PRD25.JAM_MESIN_STD,p=deterjen bubuk|s=filling dan capping,*,0.0018
+L3.PRD25.JAM_MESIN_STD,p=deterjen bubuk|s=labeling dan packing,*,0.0004
+L3.PRD25.JAM_MESIN_STD,p=deterjen bubuk|s=uji dan rilis,*,0.00002
+L3.PRD25.JAM_MESIN_STD,p=sabun batangan|s=plodding dan stamping,*,0.001
+L3.PRD25.JAM_MESIN_STD,p=sabun batangan|s=labeling dan packing,*,0.0001
+L3.PRD25.JAM_MESIN_STD,p=sabun batangan|s=uji dan rilis,*,0.00001
+L3.PRD25.JAM_MESIN_STD,p=maklon private label|s=penimbangan dan mixing bulk,*,0.0015
+L3.PRD25.JAM_MESIN_STD,p=maklon private label|s=filling dan capping,*,0.002
+L3.PRD25.JAM_MESIN_STD,p=maklon private label|s=labeling dan packing,*,0.0005
+L3.PRD25.JAM_MESIN_STD,p=maklon private label|s=uji dan rilis,*,0.00002
+L3.PRD25.JAM_ORANG_STD,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,*,0.004
+L3.PRD25.JAM_ORANG_STD,p=produk cair (sampo dan sabun cair)|s=filling dan capping,*,0.008
+L3.PRD25.JAM_ORANG_STD,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,*,0.006
+L3.PRD25.JAM_ORANG_STD,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,*,0.0008
+L3.PRD25.JAM_ORANG_STD,p=deterjen bubuk|s=penimbangan dan mixing bulk,*,0.006
+L3.PRD25.JAM_ORANG_STD,p=deterjen bubuk|s=filling dan capping,*,0.009
+L3.PRD25.JAM_ORANG_STD,p=deterjen bubuk|s=labeling dan packing,*,0.006
+L3.PRD25.JAM_ORANG_STD,p=deterjen bubuk|s=uji dan rilis,*,0.0008
+L3.PRD25.JAM_ORANG_STD,p=sabun batangan|s=plodding dan stamping,*,0.004
+L3.PRD25.JAM_ORANG_STD,p=sabun batangan|s=labeling dan packing,*,0.003
+L3.PRD25.JAM_ORANG_STD,p=sabun batangan|s=uji dan rilis,*,0.0003
+L3.PRD25.JAM_ORANG_STD,p=maklon private label|s=penimbangan dan mixing bulk,*,0.007
+L3.PRD25.JAM_ORANG_STD,p=maklon private label|s=filling dan capping,*,0.01
+L3.PRD25.JAM_ORANG_STD,p=maklon private label|s=labeling dan packing,*,0.008
+L3.PRD25.JAM_ORANG_STD,p=maklon private label|s=uji dan rilis,*,0.0008
+L3.PRD25.REJECT_STASIUN,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,*,0.005
+L3.PRD25.REJECT_STASIUN,p=produk cair (sampo dan sabun cair)|s=filling dan capping,*,0.01
+L3.PRD25.REJECT_STASIUN,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,*,0.003
+L3.PRD25.REJECT_STASIUN,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,*,0.001
+L3.PRD25.REJECT_STASIUN,p=deterjen bubuk|s=penimbangan dan mixing bulk,*,0.003
+L3.PRD25.REJECT_STASIUN,p=deterjen bubuk|s=filling dan capping,*,0.012
+L3.PRD25.REJECT_STASIUN,p=deterjen bubuk|s=labeling dan packing,*,0.004
+L3.PRD25.REJECT_STASIUN,p=deterjen bubuk|s=uji dan rilis,*,0.001
+L3.PRD25.REJECT_STASIUN,p=sabun batangan|s=plodding dan stamping,*,0.02
+L3.PRD25.REJECT_STASIUN,p=sabun batangan|s=labeling dan packing,*,0.005
+L3.PRD25.REJECT_STASIUN,p=sabun batangan|s=uji dan rilis,*,0.001
+L3.PRD25.REJECT_STASIUN,p=maklon private label|s=penimbangan dan mixing bulk,*,0.005
+L3.PRD25.REJECT_STASIUN,p=maklon private label|s=filling dan capping,*,0.01
+L3.PRD25.REJECT_STASIUN,p=maklon private label|s=labeling dan packing,*,0.003
+L3.PRD25.REJECT_STASIUN,p=maklon private label|s=uji dan rilis,*,0.002
+L3.PRD25.TARIF_BORONG_L3,s=labeling dan packing,*,45
+L1.9.TARIF_JAM_HARIAN,,*,24000
+L3.PRD25.TAKARAN_ISI,p=produk cair (sampo dan sabun cair),*,0.4
+L3.PRD25.RENDEMEN_BULK,p=produk cair (sampo dan sabun cair),*,0.97
+L3.PRD25.OVERFILL,p=produk cair (sampo dan sabun cair),*,0.015
+L3.PRD25.TAKARAN_ISI,p=deterjen bubuk,*,0.5
+L3.PRD25.RENDEMEN_BULK,p=deterjen bubuk,*,0.98
+L3.PRD25.OVERFILL,p=deterjen bubuk,*,0.01
+L3.PRD25.TAKARAN_ISI,p=maklon private label,*,0.8
+L3.PRD25.RENDEMEN_BULK,p=maklon private label,*,0.97
+L3.PRD25.OVERFILL,p=maklon private label,*,0.012
+L3.PRD25.NOODLE_PCS,p=sabun batangan,*,0.09
+L3.PRD25.PEWANGI_PCS,p=produk cair (sampo dan sabun cair),*,0.004
+L3.PRD25.PEWANGI_PCS,p=deterjen bubuk,*,0.002
+L3.PRD25.PEWANGI_PCS,p=sabun batangan,*,0.0012
+L3.PRD25.PEWANGI_PCS,p=maklon private label,*,0.003
+L3.PRD25.KEMASAN_PCS,p=produk cair (sampo dan sabun cair),*,1.62
+L3.PRD25.KEMASAN_PCS,p=deterjen bubuk,*,0.61
+L3.PRD25.KEMASAN_PCS,p=maklon private label,*,1.11
+L3.PRD25.LABEL_PCS,p=produk cair (sampo dan sabun cair),*,1.01
+L3.PRD25.LABEL_PCS,p=sabun batangan,*,1.02
+L3.PRD25.LABEL_PCS,p=maklon private label,*,1.01
+L3.PRD25.PCS_PER_KARTON,p=produk cair (sampo dan sabun cair),*,24
+L3.PRD25.PCS_PER_KARTON,p=deterjen bubuk,*,12
+L3.PRD25.PCS_PER_KARTON,p=sabun batangan,*,144
+L3.PRD25.PCS_PER_KARTON,p=maklon private label,*,12
+L3.PRD25.BERAT_BATANG_STD,p=sabun batangan,*,0.085
+L3.PRD25.REWORK_L3,p=produk cair (sampo dan sabun cair),*,0.005
+L3.PRD25.REWORK_L3,p=sabun batangan,*,0.04
+L3.PRD25.SELISIH_PAKAI_STD,m=bahan baku bulk,*,0.01
+L3.PRD25.SELISIH_PAKAI_STD,m=noodle sabun,*,0.015
+L3.PRD25.SELISIH_PAKAI_STD,m=pewangi dan aktif,*,0.02
+L3.PRD25.SELISIH_PAKAI_STD,m=kemasan primer,*,0.005
+L3.PRD25.SELISIH_PAKAI_STD,m=label,*,0.01
+L3.PRD25.SELISIH_PAKAI_STD,m=karton,*,0.005
+L2.E2.BASIS_PAKAI,m=bahan baku bulk,*,MASUK
+L2.E2.BASIS_PAKAI,m=noodle sabun,*,MASUK
+L2.E2.BASIS_PAKAI,m=pewangi dan aktif,*,MASUK
+L2.E2.BASIS_PAKAI,m=kemasan primer,*,BAGUS
+L2.E2.BASIS_PAKAI,m=label,*,BAGUS
+L2.E2.BASIS_PAKAI,m=karton,*,BAGUS
+L3.PRD25.HARGA_PO,m=bahan baku bulk,2027-01,11000
+L3.PRD25.HARGA_PO,m=bahan baku bulk,2027-02,11000
+L3.PRD25.HARGA_PO,m=bahan baku bulk,2027-03,11600
+L3.PRD25.ONGKOS_ANGKUT,m=bahan baku bulk,*,250
+L3.PRD25.POTONGAN_LOT,m=bahan baku bulk,*,0.005
+L3.PRD25.SUSUT_TERIMA,m=bahan baku bulk,*,0.003
+L3.PRD25.HARI_STOK,m=bahan baku bulk,*,20
+L3.PRD25.HARGA_PO,m=noodle sabun,2027-01,21000
+L3.PRD25.HARGA_PO,m=noodle sabun,2027-02,21500
+L3.PRD25.HARGA_PO,m=noodle sabun,2027-03,21500
+L3.PRD25.ONGKOS_ANGKUT,m=noodle sabun,*,300
+L3.PRD25.SUSUT_TERIMA,m=noodle sabun,*,0.002
+L3.PRD25.HARI_STOK,m=noodle sabun,*,25
+L3.PRD25.HARGA_PO,m=pewangi dan aktif,*,240000
+L3.PRD25.ONGKOS_ANGKUT,m=pewangi dan aktif,*,2000
+L3.PRD25.SUSUT_TERIMA,m=pewangi dan aktif,*,0.001
+L3.PRD25.HARI_STOK,m=pewangi dan aktif,*,45
+L3.PRD25.HARGA_PO,m=kemasan primer,*,1000
+L3.PRD25.ONGKOS_ANGKUT,m=kemasan primer,*,15
+L3.PRD25.POTONGAN_LOT,m=kemasan primer,*,0.01
+L3.PRD25.HARI_STOK,m=kemasan primer,*,30
+L3.PRD25.HARGA_PO,m=label,*,150
+L3.PRD25.ONGKOS_ANGKUT,m=label,*,2
+L3.PRD25.HARI_STOK,m=label,*,30
+L3.PRD25.HARGA_PO,m=karton,*,6000
+L3.PRD25.ONGKOS_ANGKUT,m=karton,*,60
+L3.PRD25.SUSUT_TERIMA,m=karton,*,0.002
+L3.PRD25.HARI_STOK,m=karton,*,20
+L3.PRD25.ENERGI_STD,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk|j=listrik,*,0.05
+L3.PRD25.ENERGI_STD,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk|j=uap,*,0.3
+L3.PRD25.ENERGI_STD,p=produk cair (sampo dan sabun cair)|s=filling dan capping|j=listrik,*,0.02
+L3.PRD25.ENERGI_STD,p=produk cair (sampo dan sabun cair)|s=labeling dan packing|j=listrik,*,0.005
+L3.PRD25.ENERGI_STD,p=produk cair (sampo dan sabun cair)|s=uji dan rilis|j=listrik,*,0.001
+L3.PRD25.ENERGI_STD,p=deterjen bubuk|s=penimbangan dan mixing bulk|j=listrik,*,0.08
+L3.PRD25.ENERGI_STD,p=deterjen bubuk|s=filling dan capping|j=listrik,*,0.03
+L3.PRD25.ENERGI_STD,p=deterjen bubuk|s=labeling dan packing|j=listrik,*,0.005
+L3.PRD25.ENERGI_STD,p=deterjen bubuk|s=uji dan rilis|j=listrik,*,0.001
+L3.PRD25.ENERGI_STD,p=sabun batangan|s=plodding dan stamping|j=listrik,*,0.02
+L3.PRD25.ENERGI_STD,p=sabun batangan|s=plodding dan stamping|j=uap,*,0.02
+L3.PRD25.ENERGI_STD,p=sabun batangan|s=labeling dan packing|j=listrik,*,0.002
+L3.PRD25.ENERGI_STD,p=sabun batangan|s=uji dan rilis|j=listrik,*,0.0005
+L3.PRD25.ENERGI_STD,p=maklon private label|s=penimbangan dan mixing bulk|j=listrik,*,0.08
+L3.PRD25.ENERGI_STD,p=maklon private label|s=penimbangan dan mixing bulk|j=uap,*,0.5
+L3.PRD25.ENERGI_STD,p=maklon private label|s=filling dan capping|j=listrik,*,0.03
+L3.PRD25.ENERGI_STD,p=maklon private label|s=labeling dan packing|j=listrik,*,0.005
+L3.PRD25.ENERGI_STD,p=maklon private label|s=uji dan rilis|j=listrik,*,0.001
+L3.PRD25.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD25.HARGA_ENERGI_L3,j=uap,*,450
+L3.PRD25.HARI_FG,p=produk cair (sampo dan sabun cair),*,15
+L3.PRD25.HARI_FG,p=deterjen bubuk,*,15
+L3.PRD25.HARI_FG,p=sabun batangan,*,20
+L3.PRD25.HARI_FG,p=maklon private label,*,7
+L3.PRD25.HARI_BDP,p=produk cair (sampo dan sabun cair),*,2
+L3.PRD25.HARI_BDP,p=deterjen bubuk,*,1
+L3.PRD25.HARI_BDP,p=sabun batangan,*,2
+L3.PRD25.HARI_BDP,p=maklon private label,*,2
+L3.PRD25.HAPUS_PCT,p=produk cair (sampo dan sabun cair),*,0.002
+L3.PRD25.HAPUS_PCT,p=deterjen bubuk,*,0.003
+L3.PRD25.HAPUS_PCT,p=sabun batangan,*,0.002
+L3.PRD25.HAPUS_PCT,p=maklon private label,*,0.001
+L2.E2.LUAS_PRODUK,p=produk cair (sampo dan sabun cair),*,400
+L2.E2.LUAS_PRODUK,p=deterjen bubuk,*,350
+L2.E2.LUAS_PRODUK,p=sabun batangan,*,300
+L2.E2.LUAS_PRODUK,p=maklon private label,*,150
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,40000000
+L2.E2.POOL_AIR_DASAR,,*,15000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,25000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,8000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,8000000
+L2.E2.POOL_MUTU_DASAR,,*,20000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,6000000
+L2.E2.POOL_LISTRIK_TARIF,,*,20000
+L2.E2.POOL_AIR_TARIF,,*,6000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,10000
+L3.PRD25.POOL_VAR_L3,g=listrik pabrik,*,0.5
+L3.PRD25.POOL_VAR_L3,g=air dan utilitas,*,0.4
+L3.PRD25.POOL_VAR_L3,g=pemeliharaan mesin,*,0.3
+L1.9.HC_DASAR,k=LANGSUNG,*,50
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.08
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,16
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4100000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,8
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1200000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,12
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,10
+L1.9.GAJI_POKOK,k=UMUM,*,9000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,8000000
+L1.9.BAYAR_PESANGON,,2027-02,10000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,12000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,20000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,3000000
+L1.8.KIRIM_UNIT,c=ritel modern,*,250
+L1.8.KIRIM_UNIT,c=distributor dan grosir,*,150
+L1.8.KIRIM_UNIT,c=pemilik merek maklon,*,200
+L1.8.KIRIM_UNIT,c=daring,*,900
+L1.8.KOMISI_PCT,c=daring,*,0.05
+L1.8.PROMOSI_DASAR,,*,90000000
+L1.8.LISTING,c=ritel modern,*,15000000
+L1.14.DSO,c=ritel modern,*,45
+L1.13.PORSI_KENA_PPN,c=ritel modern,*,1
+L1.14.CKPN_PCT,c=ritel modern,*,0.01
+L1.14.DSO,c=distributor dan grosir,*,30
+L1.13.PORSI_KENA_PPN,c=distributor dan grosir,*,1
+L1.14.CKPN_PCT,c=distributor dan grosir,*,0.01
+L1.14.DSO,c=pemilik merek maklon,*,45
+L1.13.PORSI_KENA_PPN,c=pemilik merek maklon,*,1
+L1.14.CKPN_PCT,c=pemilik merek maklon,*,0.005
+L1.14.DSO,c=daring,*,7
+L1.13.PORSI_KENA_PPN,c=daring,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,40000000
+L1.15.PDPT_BUNGA,,2027-01,500000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,40000000
+L1.15.PDPT_BUNGA,,2027-02,500000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,40000000
+L1.15.PDPT_BUNGA,,2027-03,500000
+L1.15.LAIN_LAIN,,2027-02,2000000
+L1.13.DIVIDEN,,2027-03,400000000
+L1.11.TUJUAN,a=tangki mixing dan lini filling,*,PABRIK
+L1.11.UMUR,a=tangki mixing dan lini filling,*,120
+L1.11.TGL,a=tangki mixing dan lini filling,*,2021-01
+L1.11.HARGA_AWAL,a=tangki mixing dan lini filling,*,4800000000
+L1.11.AKUM_AWAL,a=tangki mixing dan lini filling,*,2880000000
+L1.11.TUJUAN,a=lini plodding dan stamping,*,PABRIK
+L1.11.UMUR,a=lini plodding dan stamping,*,96
+L1.11.TGL,a=lini plodding dan stamping,*,2023-01
+L1.11.HARGA_AWAL,a=lini plodding dan stamping,*,1920000000
+L1.11.AKUM_AWAL,a=lini plodding dan stamping,*,960000000
+L1.11.TUJUAN,a=mesin filling tambahan,*,PABRIK
+L1.11.UMUR,a=mesin filling tambahan,*,96
+L1.11.NILAI_SISA,a=mesin filling tambahan,*,40000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,80000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,400000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,160000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,60000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,30000000
+L1.11.CAPEX,a=mesin filling tambahan,2027-02,350000000
+L1.11.BULAN_SIAP,a=mesin filling tambahan,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,250000000
+L1.12.TUJUAN_SEWA,l=gudang bahan kemasan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang bahan kemasan,*,2027-02
+L1.12.MASA_SEWA,l=gudang bahan kemasan,*,24
+L1.12.DISKONTO,l=gudang bahan kemasan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang bahan kemasan,2027-02,12000000
+L1.12.BAYAR_SEWA,l=gudang bahan kemasan,2027-03,12000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.14
+L1.12.CAIR,f=kredit investasi,2027-02,250000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,40000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,40000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,40000000
+L1.12.PLAFON,f=rekening koran,*,2000000000
+L1.12.KAS_MIN,,*,600000000

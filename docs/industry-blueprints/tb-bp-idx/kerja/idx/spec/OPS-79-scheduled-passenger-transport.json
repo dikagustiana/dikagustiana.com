@@ -1,0 +1,1038 @@
+{
+ "slug": "ops79",
+ "file_code": "OPS-79-scheduled-passenger-transport",
+ "title": "Angkutan penumpang berjadwal: udara, kapal penumpang, kereta (Scheduled passenger transport)",
+ "summary": {
+  "ringkasan": "Perusahaan angkutan penumpang berjadwal dengan armada sendiri atau sewa: pesawat udara, kapal penumpang (penumpang dan kendaraan), dan kereta (penumpang dan barang). Siklusnya: perencanaan jaringan dan jadwal, penjualan tiket dan manajemen pendapatan, operasi perjalanan (bahan bakar, awak, jasa prasarana), perawatan armada, pengakuan pendapatan saat perjalanan, pendanaan armada (milik atau sewa), serta program loyalitas, pendapatan tambahan, dan kompensasi kewajiban layanan publik. Uang digerakkan oleh armada: kapasitas-km yang tersedia, faktor muat, yield per penumpang-km, dan biaya per kapasitas-km.",
+  "batas": "Mulai dari perencanaan jaringan dan jadwal; berhenti saat perjalanan dilaksanakan dan pendapatan penumpang, barang, atau kompensasi layanan diakui. Bukan bagian siklus ini: penagihan korporat dan piutang (R2C), pembelian suku cadang dan barang konsumsi (P2P), gaji (PAY); operator bandara, pelabuhan, dan prasarana kereta (paket konsesi); carter penuh dan angkutan niaga tidak berjadwal. Batas HPP untuk pohon UE: HPP = bahan bakar atau energi traksi, jasa prasarana, awak, perawatan, penyusutan armada dan hak guna, penyisihan kondisi pengembalian, kompensasi penumpang; di luar HPP = komisi agen dan biaya pembayaran (beban penjualan), bunga dan selisih kurs, overhead, pajak.",
+  "varian": "udara: layanan penuh · bertarif rendah · kargo udara berjadwal · penerbangan perintis bersubsidi · kapal penumpang: penumpang dan kendaraan (ro-ro), docking berkala, lintas perintis bersubsidi · kereta: kewajiban layanan publik (kompensasi per unit layanan), biaya akses prasarana, angkutan barang",
+  "sumber": "Engine final: E5 (kapasitas × waktu) pemilik pendapatan semua kanal (penumpang, barang dan kendaraan, tambahan, loyalitas, dan kanal pemerintah untuk kompensasi layanan publik); E6 (armada dan trip) hanya menggerakkan biaya armada (bahan bakar per jam atau km, perawatan per jam, jasa prasarana per perjalanan) dengan harga nol. Kapasitas yang tidak terjual tidak dapat dijual kemudian. Archetype transport_logistics sebagai pembanding struktur. Tidak ada modul IDX yang sudah jadi; angka contoh dikosongkan. Standar: PSAK 115 (pendapatan, liabilitas kontrak tiket, program loyalitas), PSAK 116 (sewa armada), PSAK 216 (aset tetap dan komponen perawatan berat), PSAK 237 (provisi kondisi pengembalian), PSAK 220 (hibah bila subsidi bukan imbalan layanan).",
+  "cara_baca": "Tiap halaman OP-E adalah satu tahap operasi; istilah netral kapasitas-km berlaku untuk pesawat, kapal, dan kereta. Engine final: E5 memiliki pendapatan (kapasitas-km × faktor muat × yield, barang dan kendaraan, tambahan, loyalitas, kompensasi layanan publik sebagai kanal pemerintah); E6 hanya biaya armada dengan harga nol, sehingga pendapatan tidak dihitung dua kali. Usul tambahan lapis 1: pendapatan penumpang diterima di muka dan breakage; refund sebelum perjalanan mengurangi liabilitas itu, bukan pendapatan; utang pungutan jasa penumpang dan iuran wajib (E5.PUNGUT); liabilitas poin loyalitas; aset hak guna dan liabilitas sewa; komponen perawatan berat dan docking yang dikapitalisasi; dana perawatan yang dibayar ke lessor sebagai aset (deposit), provisi kondisi pengembalian dengan beban penyisihan; deposit sewa dan uang muka pembelian armada; revaluasi liabilitas sewa valas (nonkas) dan derivatif lindung nilai bahan bakar. Mata uang fungsional USD dinyatakan sebagai batas templat Rupiah. Akar pohon UE adalah laba kotor dengan batas HPP tertulis di batas; FSLI map memuat pembanding model lawan buku besar, tagihan pemasok, sistem boarding, dan dokumen pemerintah dan lessor."
+ },
+ "connections": [
+  "OP-E2 penjualan tiket -> R2C (agen dan korporat) dan TRS (penerimaan kartu dan transfer)",
+  "OP-E3 bahan bakar dan jasa prasarana -> P2P (utang vendor)",
+  "OP-E4 perawatan -> P2P, FA (komponen rotable dan perawatan berat)",
+  "OP-E6 sewa dan penyusutan armada -> FA dan TRS",
+  "OP-E5 pendapatan diakui -> UE (yield per kapasitas-km)",
+  "OP-E5 kompensasi layanan publik -> R2C (piutang pemerintah)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Jaringan, jadwal, dan kapasitas",
+   "varian": "semua varian",
+   "tujuan": "Menetapkan rute atau lintasan, frekuensi, dan armada sebagai dasar kapasitas yang dijual",
+   "pemicu": "Musim jadwal atau perubahan armada",
+   "frek": "Per musim jadwal",
+   "ue_ringkas": "Kapasitas-km yang dijadwalkan adalah persediaan yang tidak dapat disimpan; perjalanan yang tidak laku langsung menjadi biaya tetap berjalan kosong.",
+   "start": "Perencanaan musim jadwal",
+   "end": "Jadwal, izin, dan slot disetujui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana jaringan",
+     "text": "Menilai permintaan per rute, lintasan, atau relasi dan mengusulkan frekuensi, jenis armada (pesawat, kapal penumpang, rangkaian kereta), dan jam operasi.",
+     "doc": "Usulan jadwal",
+     "data": "frekuensi, kapasitas (tempat duduk, tempat tidur, ruang kendaraan), jarak (km)",
+     "ue": "kapasitas-km tersedia = kapasitas × jarak × perjalanan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Perencana jaringan",
+     "text": "Menghitung proyeksi faktor muat dan margin per perjalanan; rute atau lintasan rugi ditinjau.",
+     "doc": "Lembar profitabilitas rute",
+     "data": "faktor muat target, margin per perjalanan",
+     "ue": "margin per perjalanan = pendapatan − biaya langsung perjalanan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf perizinan",
+     "text": "Mengajukan izin rute dan slot bandara (udara), izin trayek dan jadwal sandar pelabuhan (kapal), atau alokasi jalur dan slot perjalanan pada prasarana (kereta) ke regulator dan pengelola prasarana.",
+     "doc": "Persetujuan rute, trayek, atau slot",
+     "data": "slot, izin",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Perencana armada",
+     "text": "Mencocokkan jadwal dengan armada dan jam operasi yang tersedia; menyisakan waktu perawatan, docking berkala, atau pemeriksaan rangkaian.",
+     "doc": "Rencana rotasi armada",
+     "data": "armada, jam operasi rencana",
+     "ue": "utilisasi armada = jam operasi per armada per hari",
+     "sistem": "Sistem penjadwalan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Manajer kewajiban layanan",
+     "text": "Pada lintas perintis, kapal perintis, atau kereta kewajiban layanan publik, menyepakati dengan pemerintah standar layanan, tarif yang ditetapkan, dan dasar kompensasi per unit layanan.",
+     "doc": "Perjanjian kewajiban layanan publik",
+     "data": "frekuensi wajib, tarif ditetapkan, kompensasi per unit",
+     "ue": "kompensasi = unit layanan × tarif kompensasi",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Direktur komersial",
+     "text": "Menetapkan jadwal akhir dan membuka penjualan.",
+     "doc": "Jadwal terbit",
+     "data": "perjalanan, kapasitas",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Penjualan tiket dan manajemen pendapatan",
+   "varian": "semua varian",
+   "tujuan": "Menjual tiket melalui kanal dan mengatur harga dan jumlah kapasitas per kelas tarif",
+   "pemicu": "Jadwal dibuka untuk penjualan",
+   "frek": "Real time",
+   "ue_ringkas": "Harga dan faktor muat menentukan pendapatan per perjalanan; tiket terjual belum dipakai adalah liabilitas, bukan pendapatan; pungutan wajib yang ditagih bersama tiket adalah titipan.",
+   "start": "Penjualan dibuka",
+   "end": "Tiket terjual dan dana diterima",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer manajemen pendapatan",
+     "text": "Menetapkan kelas tarif dan batas kapasitas per kelas (kelas tarif, golongan penumpang dan kendaraan, kelas kereta), menyesuaikan harian menurut laju pemesanan; tarif lintas layanan publik mengikuti tarif yang ditetapkan.",
+     "doc": "Papan tarif",
+     "data": "tarif per kelas, kapasitas per kelas",
+     "ue": "yield = pendapatan ÷ penumpang-km",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Sistem reservasi",
+     "text": "Mencatat penjualan tiket per kanal (situs, agen, korporat, loket) dan komisi agen.",
+     "doc": "Laporan penjualan tiket",
+     "data": "tiket terjual, komisi (Rp)",
+     "sistem": "Sistem reservasi",
+     "fsli": "Beban penjualan – komisi agen dan kanal",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan",
+     "text": "Menerima pembayaran (kartu, transfer, agen) dan mencatatnya sebagai pendapatan diterima di muka sampai perjalanan terjadi.",
+     "doc": "Rekap penerimaan tiket",
+     "data": "penerimaan (Rp)",
+     "fsli": "Pendapatan penumpang diterima di muka",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf keuangan",
+     "text": "Mencatat biaya payment gateway dan chargeback.",
+     "doc": "Laporan settlement pembayaran",
+     "data": "biaya pembayaran (Rp), chargeback (Rp)",
+     "fsli": "Beban penjualan – biaya pembayaran",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan",
+     "text": "Memisahkan pungutan yang ditagih bersama tiket dan diteruskan ke pihak lain (pungutan jasa penumpang bandara, pelabuhan, atau stasiun, dan iuran wajib dana pertanggungan penumpang) sebagai utang pungutan, bukan pendapatan.",
+     "doc": "Rincian komponen tiket",
+     "data": "pungutan dipungut (Rp), disetor (Rp)",
+     "ue": "pungutan = penumpang × tarif pungutan",
+     "fsli": "Utang pungutan dan iuran wajib penumpang",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Manajer manajemen pendapatan",
+     "text": "Merekap faktor muat sementara dan harga rata-rata per rute dan hari keberangkatan.",
+     "doc": "Laporan laju pemesanan",
+     "data": "faktor muat on the books",
+     "ue": "faktor muat = penumpang ÷ kapasitas tersedia",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Operasi perjalanan",
+   "varian": "semua varian",
+   "tujuan": "Menjalankan armada dan mencatat biaya langsung per perjalanan",
+   "pemicu": "Hari keberangkatan",
+   "frek": "Per perjalanan",
+   "ue_ringkas": "Bahan bakar, awak, dan jasa prasarana (bandara dan navigasi, pelabuhan, akses jalur) adalah biaya langsung terbesar per perjalanan; sebagian besar tidak berubah dengan jumlah penumpang.",
+   "start": "Perjalanan dijadwalkan",
+   "end": "Perjalanan selesai dan biaya tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Dispatcher operasi",
+     "text": "Menyusun rencana perjalanan: rute, bahan bakar atau tenaga yang dibutuhkan, dan awak.",
+     "doc": "Rencana perjalanan",
+     "data": "bahan bakar rencana, jam operasi",
+     "sistem": "Sistem operasi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf bahan bakar",
+     "text": "Mencatat bahan bakar (avtur, solar kapal) atau energi traksi per perjalanan dan harganya (harga kontrak atau pasar).",
+     "doc": "Tiket pengisian bahan bakar atau meter energi",
+     "data": "liter, kg, atau kWh; harga",
+     "ue": "konsumsi per jam atau per km operasi",
+     "fsli": "Beban operasi – bahan bakar armada",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan operasi",
+     "text": "Mencatat biaya jasa prasarana per perjalanan: pendaratan, parkir, navigasi, dan layanan darat (udara); labuh, tambat, pandu, dan tunda (kapal); biaya akses jalur dan stasiun (kereta).",
+     "doc": "Faktur pengelola prasarana",
+     "data": "biaya per perjalanan (Rp)",
+     "fsli": "Beban operasi – jasa prasarana (bandara, pelabuhan, akses jalur)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf awak",
+     "text": "Mencatat jam kerja awak (kokpit dan kabin, anjungan dan dek, masinis dan pelayan), tunjangan, dan akomodasi awak.",
+     "doc": "Laporan jam awak",
+     "data": "jam awak, tunjangan",
+     "fsli": "Beban operasi – awak armada",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Dispatcher operasi",
+     "text": "Menutup perjalanan: jam operasi aktual, penumpang diangkut, dan keterlambatan; kompensasi keterlambatan atau pembatalan dicatat bila ada.",
+     "doc": "Laporan perjalanan",
+     "data": "penumpang, jam operasi, keterlambatan",
+     "ue": "biaya per kapasitas-km tersedia",
+     "fsli": "Beban operasi – kompensasi penumpang",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Perawatan armada",
+   "varian": "semua varian",
+   "tujuan": "Merawat armada dan komponen sesuai program perawatan wajib",
+   "pemicu": "Jam operasi, siklus, atau jadwal docking mencapai batas",
+   "frek": "Per armada; per komponen",
+   "ue_ringkas": "Perawatan berat, docking, dan komponen berumur terbatas menciptakan biaya besar bergelombang yang harus dibagi ke jam operasi agar margin per perjalanan tidak menyesatkan.",
+   "start": "Batas perawatan tercapai",
+   "end": "Armada laik operasi",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana perawatan",
+     "text": "Menjadwalkan pemeriksaan berkala (check pesawat, docking kapal, perawatan berkala rangkaian) menurut jam operasi, siklus, atau km; menjaga kelaikan sesuai ketentuan regulator.",
+     "doc": "Program perawatan",
+     "data": "jam operasi, siklus, km",
+     "ue": "biaya perawatan per jam atau per km operasi",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Teknisi",
+     "text": "Memakai suku cadang dan komponen dari gudang; komponen berumur terbatas dicatat dan dipantau.",
+     "doc": "Kartu kerja",
+     "data": "suku cadang, jam teknisi",
+     "sistem": "Sistem perawatan",
+     "fsli": "Beban operasi – perawatan dan suku cadang",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan aset",
+     "text": "Mengkapitalisasi perawatan berat atau docking armada milik sendiri sebagai komponen aset dan menyusutkannya sampai perawatan berikut.",
+     "doc": "Jurnal kapitalisasi perawatan berat",
+     "data": "biaya perawatan berat, jam atau bulan sampai berikut",
+     "ue": "penyusutan perawatan per jam = biaya ÷ jam sampai berikut",
+     "fsli": "Aset tetap – komponen perawatan berat dan docking",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Untuk armada sewa: dana perawatan yang dibayar ke lessor dicatat sebagai aset (uang muka atau deposit perawatan yang dapat diklaim saat perawatan), bukan cadangan; provisi kondisi pengembalian diakui sebesar kewajiban yang melampaui dana itu dan penyisihannya dibebankan.",
+     "doc": "Kertas kerja kondisi pengembalian",
+     "data": "provisi (Rp), dana perawatan dibayar (Rp), diklaim (Rp)",
+     "fsli": "Provisi kondisi pengembalian armada; Deposit perawatan dibayar ke lessor; Beban operasi – penyisihan kondisi pengembalian",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Perencana perawatan",
+     "text": "Merekap ketersediaan armada, waktu di galangan atau darat, dan biaya perawatan per armada.",
+     "doc": "Laporan ketersediaan",
+     "data": "hari siap, waktu tidak beroperasi",
+     "ue": "ketersediaan = hari siap ÷ hari kalender",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Pengakuan pendapatan angkutan",
+   "varian": "semua varian",
+   "tujuan": "Mengakui pendapatan saat perjalanan dilaksanakan, mengakui kompensasi layanan publik, dan menangani tiket tidak terpakai",
+   "pemicu": "Perjalanan selesai",
+   "frek": "Harian",
+   "ue_ringkas": "Pendapatan diakui saat perjalanan terjadi; tiket tidak terpakai diakui pada akhir masa berlaku (breakage); barang dan kendaraan diakui saat pengangkutan; kompensasi layanan publik diakui menurut unit layanan.",
+   "start": "Perjalanan selesai",
+   "end": "Pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pendapatan",
+     "text": "Mencocokkan manifest penumpang yang naik (boarding) dengan tiket terjual per perjalanan.",
+     "doc": "Manifest penumpang",
+     "data": "penumpang terangkut, tiket",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf pendapatan",
+     "text": "Mengakui pendapatan penumpang dari tiket yang terpakai dengan memindahkan dari pendapatan diterima di muka.",
+     "doc": "Jurnal pendapatan perjalanan",
+     "data": "pendapatan tiket (Rp)",
+     "fsli": "Pendapatan usaha – penumpang; Pendapatan penumpang diterima di muka",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf pendapatan",
+     "text": "Mengakui pendapatan angkutan barang, kendaraan (kapal), dan pos dari dokumen muat saat pengangkutan selesai.",
+     "doc": "Dokumen muat (airway bill, manifest kendaraan, surat muatan)",
+     "data": "berat atau unit, tarif",
+     "ue": "yield barang = pendapatan ÷ tonase-km",
+     "fsli": "Pendapatan usaha – angkutan barang, kendaraan, dan pos",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf pendapatan",
+     "text": "Mengakui tiket yang kedaluwarsa atau tidak terpakai sebagai pendapatan sesuai kebijakan dan masa berlaku.",
+     "doc": "Laporan tiket kedaluwarsa",
+     "data": "tiket kedaluwarsa (Rp)",
+     "ue": "breakage % = tiket tak terpakai ÷ tiket terjual",
+     "fsli": "Pendapatan usaha – tiket tidak terpakai (breakage)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Akuntan pendapatan",
+     "text": "Mengakui kompensasi kewajiban layanan publik (kompensasi per unit layanan dari pemerintah) sebagai pendapatan kanal pemerintah sesuai layanan yang diberikan, dan piutang sampai dibayar.",
+     "doc": "Berita acara layanan dan penagihan kompensasi",
+     "data": "unit layanan, tarif kompensasi (Rp)",
+     "ue": "kompensasi = unit layanan × tarif kompensasi",
+     "fsli": "Pendapatan usaha – kompensasi kewajiban layanan publik; Piutang subsidi dari pemerintah",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Staf pendapatan",
+     "text": "Menyelesaikan tiket yang diterbitkan satu pengangkut dan diangkut pengangkut lain (antarpengangkut): bagian pendapatan pengangkut lain menjadi utang, bagian yang diangkut untuk pengangkut lain menjadi piutang.",
+     "doc": "Laporan penyelesaian antarpengangkut",
+     "data": "bagian pendapatan (Rp)",
+     "fsli": "Piutang (utang) antarpengangkut",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pelaporan",
+     "actor": "Akuntan pendapatan",
+     "text": "Menyusun laporan pendapatan per perjalanan dan merekonsiliasi dengan saldo diterima di muka.",
+     "doc": "Laporan pendapatan per perjalanan",
+     "data": "pendapatan per perjalanan (Rp)",
+     "ue": "pendapatan per kapasitas-km = pendapatan ÷ kapasitas-km tersedia",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Pendanaan dan kepemilikan armada",
+   "varian": "semua varian",
+   "tujuan": "Menyediakan armada melalui pembelian atau sewa dan mencatat biaya kepemilikan",
+   "pemicu": "Keputusan armada",
+   "frek": "Per armada; bulanan",
+   "ue_ringkas": "Biaya kepemilikan armada (penyusutan atau sewa dan bunga) bersifat tetap bulanan dan sering dalam dolar; margin tertekan bila faktor muat rendah.",
+   "start": "Keputusan armada",
+   "end": "Armada masuk dan biaya kepemilikan tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Direktur keuangan",
+     "text": "Memutuskan pembelian atau sewa dan mengajukan pembiayaan; uang muka pembelian atau deposit sewa dibayar.",
+     "doc": "Perjanjian sewa atau pembelian",
+     "data": "nilai armada, sewa bulanan, deposit",
+     "fsli": "Uang muka pembelian armada; Deposit sewa armada",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Akuntan aset",
+     "text": "Mengakui aset hak guna dan liabilitas sewa pada awal sewa sebesar nilai kini pembayaran sewa (PSAK 116).",
+     "doc": "Kertas kerja sewa",
+     "data": "nilai kini, suku bunga, tenor",
+     "ue": "penyusutan hak guna = nilai ÷ masa sewa",
+     "fsli": "Aset hak guna armada; Liabilitas sewa",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntan aset",
+     "text": "Mencatat penyusutan armada milik sendiri dan aset hak guna.",
+     "doc": "Jadwal penyusutan",
+     "data": "penyusutan (Rp)",
+     "fsli": "Beban operasi – penyusutan armada",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mencatat beban bunga atas pinjaman dan liabilitas sewa dengan suku bunga efektif.",
+     "doc": "Jadwal bunga",
+     "data": "bunga (Rp)",
+     "ue": "bunga = saldo × suku bunga efektif",
+     "fsli": "Beban bunga dan keuangan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Treasuri",
+     "text": "Merevaluasi pinjaman dan liabilitas sewa valas pada kurs akhir periode (nonkas) dan melindungi bahan bakar dan kurs dengan derivatif bila kebijakan memperbolehkan.",
+     "doc": "Kontrak lindung nilai dan jadwal revaluasi",
+     "data": "nilai nosional, nilai wajar, saldo valas",
+     "ue": "selisih kurs = saldo valas × perubahan kurs",
+     "fsli": "Keuntungan (kerugian) selisih kurs dan derivatif",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "Treasuri",
+     "text": "Membayar cicilan sewa dan pinjaman sesuai jadwal.",
+     "doc": "Bukti pembayaran",
+     "data": "pembayaran sewa, pokok, bunga",
+     "fsli": "Utang pinjaman bank; Liabilitas sewa",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Program loyalitas, pendapatan tambahan, dan refund",
+   "varian": "semua varian",
+   "tujuan": "Mengelola poin loyalitas, pendapatan tambahan (bagasi, kursi, kabin, makanan), dan refund tiket",
+   "pemicu": "Poin diberikan atau diklaim; penumpang meminta refund",
+   "frek": "Per transaksi",
+   "ue_ringkas": "Poin yang diberikan adalah kewajiban penyerahan; pendapatan tambahan mengubah yield efektif per penumpang; refund sebelum perjalanan mengurangi liabilitas diterima di muka, hanya biaya administrasi yang menjadi pendapatan.",
+   "start": "Penjualan tiket atau permintaan refund",
+   "end": "Poin, tambahan, dan refund dicatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf loyalitas",
+     "text": "Memberikan poin pada perjalanan dan mitra; mengalokasikan sebagian harga tiket ke poin berdasarkan nilai wajar poin.",
+     "doc": "Laporan poin diberikan",
+     "data": "poin diberikan, nilai wajar per poin",
+     "fsli": "Liabilitas program loyalitas",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf loyalitas",
+     "text": "Mengakui pendapatan loyalitas saat poin ditukar atau kedaluwarsa.",
+     "doc": "Laporan penukaran poin",
+     "data": "poin ditukar, poin kedaluwarsa",
+     "ue": "penukaran % = poin ditukar ÷ poin diberikan",
+     "fsli": "Pendapatan usaha – program loyalitas; Liabilitas program loyalitas",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf pendapatan",
+     "text": "Mencatat pendapatan tambahan: bagasi, pilihan kursi atau kabin, makanan dalam perjalanan, dan perubahan tiket.",
+     "doc": "Laporan pendapatan tambahan",
+     "data": "tambahan per penumpang (Rp)",
+     "ue": "tambahan per penumpang",
+     "fsli": "Pendapatan usaha – pendapatan tambahan (ancillary)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf layanan pelanggan",
+     "text": "Memproses refund tiket menurut syarat tarif: refund sebelum perjalanan mengurangi pendapatan diterima di muka; biaya administrasi dan penalti diakui sebagai pendapatan.",
+     "doc": "Nota refund",
+     "data": "refund (Rp), biaya admin (Rp)",
+     "fsli": "Pendapatan usaha – biaya administrasi dan penalti refund; Pendapatan penumpang diterima di muka",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Direktur keuangan",
+     "text": "Meninjau pendapatan dan biaya per perjalanan dan margin per kapasitas-km.",
+     "doc": "Laporan margin perjalanan",
+     "data": "margin per perjalanan",
+     "ue": "margin = pendapatan per kapasitas-km − biaya per kapasitas-km",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor per perjalanan = (penumpang × yield + barang dan kendaraan + tambahan + kompensasi layanan publik) − HPP (bahan bakar + jasa prasarana + awak + perawatan + kepemilikan armada); di luar HPP: komisi agen, biaya pembayaran, bunga, selisih kurs; faktor muat dan utilisasi armada adalah penggerak utama",
+  "nodes": [
+   {
+    "id": "m",
+    "parent": null,
+    "label": "Laba kotor per perjalanan",
+    "formula": "pendapatan perjalanan − HPP perjalanan",
+    "unit": "Rp/perjalanan",
+    "lever": "hasil",
+    "steps": "OP-E7.5",
+    "fsli": "Laba kotor",
+    "_t": "N",
+    "i": "m"
+   },
+   {
+    "id": "rev",
+    "parent": "m",
+    "label": "Pendapatan per perjalanan",
+    "formula": "penumpang × yield + barang + tambahan + kompensasi layanan publik",
+    "unit": "Rp/perjalanan",
+    "lever": "harga",
+    "steps": "OP-E5.2, OP-E5.3",
+    "fsli": "Pendapatan usaha",
+    "_t": "N",
+    "i": "rev"
+   },
+   {
+    "id": "lf",
+    "parent": "rev",
+    "label": "Faktor muat",
+    "formula": "penumpang ÷ kapasitas tersedia",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E2.6, OP-E5.1",
+    "fsli": null,
+    "_t": "N",
+    "i": "lf"
+   },
+   {
+    "id": "yield",
+    "parent": "rev",
+    "label": "Yield penumpang",
+    "formula": "pendapatan ÷ penumpang-km",
+    "unit": "Rp/pkm",
+    "lever": "harga",
+    "steps": "OP-E2.1, OP-E5.7",
+    "fsli": null,
+    "_t": "N",
+    "i": "yield"
+   },
+   {
+    "id": "pax",
+    "parent": "rev",
+    "label": "Pendapatan penumpang",
+    "formula": "penumpang-km × yield",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E5.2",
+    "fsli": "Pendapatan usaha – penumpang",
+    "_t": "N",
+    "i": "pax"
+   },
+   {
+    "id": "anc",
+    "parent": "rev",
+    "label": "Pendapatan tambahan per penumpang",
+    "formula": "bagasi + kursi + makanan",
+    "unit": "Rp/penumpang",
+    "lever": "harga",
+    "steps": "OP-E7.3",
+    "fsli": "Pendapatan usaha – pendapatan tambahan (ancillary)",
+    "_t": "N",
+    "i": "anc"
+   },
+   {
+    "id": "cargo",
+    "parent": "rev",
+    "label": "Pendapatan angkutan barang dan kendaraan",
+    "formula": "tonase atau unit × tarif",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E5.3",
+    "fsli": "Pendapatan usaha – angkutan barang, kendaraan, dan pos",
+    "_t": "N",
+    "i": "cargo"
+   },
+   {
+    "id": "pso",
+    "parent": "rev",
+    "label": "Kompensasi kewajiban layanan publik",
+    "formula": "unit layanan × tarif kompensasi",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E1.5, OP-E5.5",
+    "fsli": "Pendapatan usaha – kompensasi kewajiban layanan publik",
+    "_t": "N",
+    "i": "pso"
+   },
+   {
+    "id": "cost",
+    "parent": "m",
+    "label": "HPP per perjalanan",
+    "formula": "bahan bakar + jasa prasarana + awak + perawatan + kepemilikan armada",
+    "unit": "Rp/perjalanan",
+    "lever": "biaya",
+    "steps": null,
+    "fsli": "Beban operasi",
+    "_t": "N",
+    "i": "cost"
+   },
+   {
+    "id": "fuel",
+    "parent": "cost",
+    "label": "Bahan bakar per perjalanan",
+    "formula": "jam operasi × konsumsi per jam × harga",
+    "unit": "Rp/perjalanan",
+    "lever": "biaya",
+    "steps": "OP-E3.2",
+    "fsli": "Beban operasi – bahan bakar armada",
+    "_t": "N",
+    "i": "fuel"
+   },
+   {
+    "id": "apt",
+    "parent": "cost",
+    "label": "Jasa prasarana per perjalanan",
+    "formula": "tarif pendaratan atau labuh atau akses jalur + layanan",
+    "unit": "Rp/perjalanan",
+    "lever": "biaya",
+    "steps": "OP-E3.3",
+    "fsli": "Beban operasi – jasa prasarana (bandara, pelabuhan, akses jalur)",
+    "_t": "N",
+    "i": "apt"
+   },
+   {
+    "id": "crew",
+    "parent": "cost",
+    "label": "Awak per perjalanan",
+    "formula": "jam awak × tarif + tunjangan",
+    "unit": "Rp/perjalanan",
+    "lever": "biaya",
+    "steps": "OP-E3.4",
+    "fsli": "Beban operasi – awak armada",
+    "_t": "N",
+    "i": "crew"
+   },
+   {
+    "id": "mx",
+    "parent": "cost",
+    "label": "Perawatan per perjalanan",
+    "formula": "biaya perawatan per jam operasi × jam operasi",
+    "unit": "Rp/perjalanan",
+    "lever": "biaya",
+    "steps": "OP-E4.2, OP-E4.3",
+    "fsli": "Beban operasi – perawatan dan suku cadang",
+    "_t": "N",
+    "i": "mx"
+   },
+   {
+    "id": "own",
+    "parent": "cost",
+    "label": "Kepemilikan armada per perjalanan",
+    "formula": "(penyusutan + sewa operasi) ÷ perjalanan",
+    "unit": "Rp/perjalanan",
+    "lever": "modal",
+    "steps": "OP-E6.3",
+    "fsli": "Beban operasi – penyusutan armada",
+    "_t": "N",
+    "i": "own"
+   },
+   {
+    "id": "below",
+    "parent": "m",
+    "label": "Memo: pos di bawah laba kotor",
+    "formula": "beban penjualan + bunga + selisih kurs; utilisasi",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": null,
+    "fsli": null,
+    "_t": "N",
+    "i": "below"
+   },
+   {
+    "id": "sell",
+    "parent": "below",
+    "label": "Memo: beban penjualan per perjalanan",
+    "formula": "komisi + biaya pembayaran",
+    "unit": "Rp/perjalanan",
+    "lever": "biaya",
+    "steps": "OP-E2.2, OP-E2.4",
+    "fsli": "Beban penjualan – komisi agen dan kanal",
+    "_t": "N",
+    "i": "sell"
+   },
+   {
+    "id": "int",
+    "parent": "below",
+    "label": "Memo: bunga armada",
+    "formula": "saldo pinjaman dan liabilitas sewa × suku bunga efektif",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E6.4",
+    "fsli": "Beban bunga dan keuangan",
+    "_t": "N",
+    "i": "int"
+   },
+   {
+    "id": "fx",
+    "parent": "below",
+    "label": "Memo: selisih kurs dan lindung nilai",
+    "formula": "saldo valas × perubahan kurs",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E6.5",
+    "fsli": "Keuntungan (kerugian) selisih kurs dan derivatif",
+    "_t": "N",
+    "i": "fx"
+   },
+   {
+    "id": "util",
+    "parent": "below",
+    "label": "Memo: utilisasi armada",
+    "formula": "jam operasi per armada per hari",
+    "unit": "jam",
+    "lever": "kapasitas",
+    "steps": "OP-E1.4, OP-E4.5",
+    "fsli": null,
+    "_t": "N",
+    "i": "util"
+   }
+  ]
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan usaha – penumpang",
+    "lk": "P&L",
+    "steps": "OP-E5.2",
+    "driver": "penumpang terangkut × yield",
+    "var": "yield_per_unit"
+   },
+   {
+    "fsli": "Pendapatan usaha – angkutan barang, kendaraan, dan pos",
+    "lk": "P&L",
+    "steps": "OP-E5.3",
+    "driver": "tonase atau unit × tarif",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – tiket tidak terpakai (breakage)",
+    "lk": "P&L",
+    "steps": "OP-E5.4",
+    "driver": "tiket kedaluwarsa",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – kompensasi kewajiban layanan publik",
+    "lk": "P&L",
+    "steps": "OP-E5.5",
+    "driver": "unit layanan × tarif kompensasi (kanal pemerintah)",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – pendapatan tambahan (ancillary)",
+    "lk": "P&L",
+    "steps": "OP-E7.3",
+    "driver": "tambahan per penumpang × penumpang",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – program loyalitas",
+    "lk": "P&L",
+    "steps": "OP-E7.2",
+    "driver": "poin ditukar × nilai per poin",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – biaya administrasi dan penalti refund",
+    "lk": "P&L",
+    "steps": "OP-E7.4",
+    "driver": "refund × biaya administrasi",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban operasi – bahan bakar armada",
+    "lk": "P&L",
+    "steps": "OP-E3.2",
+    "driver": "jam operasi × konsumsi × harga",
+    "var": "fuel_cost_per_unit"
+   },
+   {
+    "fsli": "Beban operasi – jasa prasarana (bandara, pelabuhan, akses jalur)",
+    "lk": "P&L",
+    "steps": "OP-E3.3",
+    "driver": "perjalanan × tarif",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban operasi – awak armada",
+    "lk": "P&L",
+    "steps": "OP-E3.4",
+    "driver": "jam awak × tarif + tunjangan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban operasi – perawatan dan suku cadang",
+    "lk": "P&L",
+    "steps": "OP-E4.2",
+    "driver": "jam operasi × biaya per jam",
+    "var": "cost_per_capacity_unit_ex_fuel"
+   },
+   {
+    "fsli": "Beban operasi – penyusutan armada",
+    "lk": "P&L",
+    "steps": "OP-E4.3, OP-E6.3",
+    "driver": "nilai ÷ umur; penyusutan hak guna; komponen perawatan berat",
+    "var": "depreciation"
+   },
+   {
+    "fsli": "Beban operasi – penyisihan kondisi pengembalian",
+    "lk": "P&L",
+    "steps": "OP-E4.4",
+    "driver": "estimasi biaya × jam berjalan, dikurangi dana perawatan dibayar",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban operasi – kompensasi penumpang",
+    "lk": "P&L",
+    "steps": "OP-E3.5",
+    "driver": "kompensasi keterlambatan atau pembatalan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban penjualan – komisi agen dan kanal",
+    "lk": "P&L",
+    "steps": "OP-E2.2",
+    "driver": "komisi % × penjualan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban penjualan – biaya pembayaran",
+    "lk": "P&L",
+    "steps": "OP-E2.4",
+    "driver": "biaya % × penerimaan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban bunga dan keuangan",
+    "lk": "P&L",
+    "steps": "OP-E6.4",
+    "driver": "saldo pinjaman dan liabilitas sewa × suku bunga efektif",
+    "var": "—"
+   },
+   {
+    "fsli": "Keuntungan (kerugian) selisih kurs dan derivatif",
+    "lk": "P&L",
+    "steps": "OP-E6.5",
+    "driver": "saldo valas × perubahan kurs; nilai wajar derivatif",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan penumpang diterima di muka",
+    "lk": "BS",
+    "steps": "OP-E2.3, OP-E5.2, OP-E7.4",
+    "driver": "tiket terjual − tiket terpakai − refund − kedaluwarsa",
+    "var": "—"
+   },
+   {
+    "fsli": "Utang pungutan dan iuran wajib penumpang",
+    "lk": "BS",
+    "steps": "OP-E2.5",
+    "driver": "pungutan dipungut − disetor",
+    "var": "—"
+   },
+   {
+    "fsli": "Liabilitas program loyalitas",
+    "lk": "BS",
+    "steps": "OP-E7.1, OP-E7.2",
+    "driver": "poin diberikan − ditukar atau kedaluwarsa",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang subsidi dari pemerintah",
+    "lk": "BS",
+    "steps": "OP-E5.5",
+    "driver": "kompensasi diakui − dibayar",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang (utang) antarpengangkut",
+    "lk": "BS",
+    "steps": "OP-E5.6",
+    "driver": "bagian pendapatan antarpengangkut belum diselesaikan",
+    "var": "—"
+   },
+   {
+    "fsli": "Aset hak guna armada",
+    "lk": "BS",
+    "steps": "OP-E6.2",
+    "driver": "nilai kini sewa − penyusutan",
+    "var": "—"
+   },
+   {
+    "fsli": "Liabilitas sewa",
+    "lk": "BS",
+    "steps": "OP-E6.2, OP-E6.6",
+    "driver": "nilai kini − pembayaran pokok; revaluasi valas",
+    "var": "—"
+   },
+   {
+    "fsli": "Aset tetap – komponen perawatan berat dan docking",
+    "lk": "BS",
+    "steps": "OP-E4.3",
+    "driver": "biaya perawatan berat dikapitalisasi − penyusutan",
+    "var": "—"
+   },
+   {
+    "fsli": "Provisi kondisi pengembalian armada",
+    "lk": "BS",
+    "steps": "OP-E4.4",
+    "driver": "estimasi biaya × jam berjalan − dana perawatan dibayar",
+    "var": "—"
+   },
+   {
+    "fsli": "Deposit perawatan dibayar ke lessor",
+    "lk": "BS",
+    "steps": "OP-E4.4",
+    "driver": "dana dibayar − diklaim kembali (aset)",
+    "var": "—"
+   },
+   {
+    "fsli": "Uang muka pembelian armada",
+    "lk": "BS",
+    "steps": "OP-E6.1",
+    "driver": "uang muka dibayar",
+    "var": "—"
+   },
+   {
+    "fsli": "Deposit sewa armada",
+    "lk": "BS",
+    "steps": "OP-E6.1",
+    "driver": "deposit dibayar",
+    "var": "—"
+   },
+   {
+    "fsli": "Utang pinjaman bank",
+    "lk": "BS",
+    "steps": "OP-E6.6",
+    "driver": "pokok − pelunasan",
+    "var": "—"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Pendapatan penumpang model lawan buku besar",
+    "model": "Σ penumpang terangkut × tarif per tiket per perjalanan (OP-E5.2)",
+    "lapor": "saldo akun pendapatan penumpang di buku besar",
+    "selisih": "selisih di luar pembulatan = tiket belum diakui atau refund belum dicatat",
+    "status": "Pembanding model lawan GL, harian dan bulanan"
+   },
+   {
+    "cek": "Bahan bakar model lawan tagihan pemasok",
+    "model": "konsumsi per jam operasi × jam operasi × harga (OP-E3.2)",
+    "lapor": "tagihan pemasok bahan bakar atau energi",
+    "selisih": "selisih di luar toleransi = diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar, bulanan"
+   },
+   {
+    "cek": "Penumpang terangkut vs tiket diakui",
+    "model": "Σ penumpang di sistem boarding atau pemindai (OP-E5.1)",
+    "lapor": "Σ tiket yang diakui pendapatannya (OP-E5.2)",
+    "selisih": "selisih = tiket belum diakui atau tak terpakai",
+    "status": "Pembanding data terukur lawan pencatatan, harian"
+   },
+   {
+    "cek": "Kompensasi layanan publik lawan penetapan pemerintah",
+    "model": "unit layanan × tarif kompensasi (OP-E5.5)",
+    "lapor": "berita acara verifikasi dan pembayaran dari pemerintah",
+    "selisih": "selisih = unit tidak diverifikasi atau tarif berbeda, diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar, per periode tagih"
+   },
+   {
+    "cek": "Liabilitas sewa lawan konfirmasi lessor",
+    "model": "nilai kini − pembayaran pokok (OP-E6.2, OP-E6.6)",
+    "lapor": "konfirmasi saldo atau jadwal pembayaran lessor",
+    "selisih": "selisih = pembayaran dalam perjalanan atau perubahan sewa, diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar, triwulanan"
+   },
+   {
+    "cek": "Roll-forward pendapatan diterima di muka",
+    "model": "saldo awal + penjualan tiket − tiket terpakai − refund − kedaluwarsa (OP-E2.3, OP-E5.2, OP-E5.4, OP-E7.4)",
+    "lapor": "saldo pendapatan diterima di muka di buku besar",
+    "selisih": "harus 0 setelah jurnal penyesuaian",
+    "status": "Cek sub-ledger lawan GL, bulanan"
+   },
+   {
+    "cek": "Poin loyalitas beredar vs liabilitas",
+    "model": "poin diberikan − ditukar − kedaluwarsa (OP-E7.1, OP-E7.2)",
+    "lapor": "saldo liabilitas loyalitas di buku besar",
+    "selisih": "harus 0",
+    "status": "Cek sub-ledger lawan GL, bulanan"
+   }
+  ],
+  "catatan": "Belum ada angka klien dan tidak ada modul IDX untuk sub-industri ini. Perlakuan armada sewa (hak guna, provisi kondisi pengembalian, dana perawatan sebagai aset) bergantung kebijakan pemilik. Subsidi yang merupakan imbalan atas layanan yang ditetapkan (kewajiban layanan publik) diakui sebagai pendapatan kanal pemerintah; subsidi lain mengikuti PSAK 220. Penyelesaian antarpengangkut dan selisih kurs liabilitas sewa memakai kebijakan pemilik."
+ }
+}

@@ -1,0 +1,1051 @@
+id,indeks,periode,kunci,model,selisih,status
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=distribusi ritel sendiri,2027-01,13998548088.611601,13998548088.61160163317885602,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=distribusi ritel sendiri,2027-01,5482339742.315924,5482339742.315924029364848401,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=pengguna transmisi pihak ketiga,2027-01,3455480000.000000,3455480000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=pengguna transmisi pihak ketiga,2027-01,1100000000.000000,1100000000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=penyewa terminal pihak ketiga,2027-01,3852408000.000000,3852408000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=penyewa terminal pihak ketiga,2027-01,2238510000.000000,2238510000,0.0,OK
+L2.E3.INPUT_UNIT,p=gas bumi olahan,2027-01,3200998.565221,3200998.565220985966090633256,-1.3969838619232178e-08,OK
+L2.E3.INPUT_UNIT,p=air bersih olahan,2027-01,3493052.350920,3493052.350920371224939752859,3.711320459842682e-07,OK
+L2.E3.INPUT_UNIT,p=jasa transmisi gas per volume,2027-01,8200000.000000,8200000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa transmisi gas kapasitas dipesan,2027-01,10000000.000000,10000000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa sewa tangki,2027-01,42000.000000,42000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa lewat terminal,2027-01,155000.000000,155000,0.0,OK
+L2.E3.UTIL_PENENTU,,2027-01,0.826401,0.8264014100533492095388702849,4.1005334916466296e-07,OK
+L2.E3.FAKTOR_SERAP,,2027-01,1.000000,1,0.0,OK
+L2.E3.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E3.UPAH_VARIABEL,,2027-01,39424000.000000,39424000,0.0,OK
+L2.E3.PAKAI_M,m=gas dari pemasok,2027-01,3200998.565221,3200998.565220985966090633256,-1.3969838619232178e-08,OK
+L2.E3.PAKAI_M,m=air baku,2027-01,3388260.780393,3388260.780392760088191560273,-2.4028122425079346e-07,OK
+L2.E3.PAKAI_M,m=bahan kimia olah,2027-01,111878.031872,111878.0318720196892785725274,1.968874130398035e-08,OK
+L2.E3.PAKAI_M,m=material pipa dan meter,2027-01,0.000000,0,0.0,OK
+L2.E3.BELI_RP,m=gas dari pemasok,2027-01,12508022534.250446,12508022534.25044566448279608,0.0,OK
+L2.E3.BELI_RP,m=air baku,2027-01,508239117.058914,508239117.058914013228734041,0.0,OK
+L2.E3.BELI_RP,m=bahan kimia olah,2027-01,1068622703.811986,1068622703.811985914491236254,0.0,OK
+L2.E3.BELI_RP,m=material pipa dan meter,2027-01,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=gas dari pemasok,2027-01,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=air baku,2027-01,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=bahan kimia olah,2027-01,670781401.027799,670781401.027798866344797244,-1.1920928955078125e-07,OK
+L2.E3.SALDO_BAHAN,m=material pipa dan meter,2027-01,378000000.000000,378000000,0.0,OK
+L2.E3.ENERGI,p=gas bumi olahan,2027-01,115345221.796276,115345221.796276013143483023,1.4901161193847656e-08,OK
+L2.E3.ENERGI,p=air bersih olahan,2027-01,2384301148.489976,2384301148.489975901143413834,0.0,OK
+L2.E3.ENERGI,p=jasa transmisi gas per volume,2027-01,154365000.000000,154365000,0.0,OK
+L2.E3.ENERGI,p=jasa transmisi gas kapasitas dipesan,2027-01,0.000000,0,0.0,OK
+L2.E3.ENERGI,p=jasa sewa tangki,2027-01,24457440.000000,24457440,0.0,OK
+L2.E3.ENERGI,p=jasa lewat terminal,2027-01,135389400.000000,135389400,0.0,OK
+L2.E3.POOL_GERAK_TOTAL,,2027-01,300614708.845521,300614708.845521421982423001,4.76837158203125e-07,OK
+L2.E3.OVH_PRODUK,p=gas bumi olahan,2027-01,1145110916.943197,1145110916.943196561644957743,-4.76837158203125e-07,OK
+L2.E3.OVH_PRODUK,p=air bersih olahan,2027-01,1231761533.340144,1231761533.340143954186913882,0.0,OK
+L2.E3.OVH_PRODUK,p=jasa transmisi gas per volume,2027-01,734720152.470831,734720152.470831255472753424,2.384185791015625e-07,OK
+L2.E3.OVH_PRODUK,p=jasa transmisi gas kapasitas dipesan,2027-01,87920514.718560,87920514.71855952787519396077,-4.6193599700927734e-07,OK
+L2.E3.OVH_PRODUK,p=jasa sewa tangki,2027-01,266139368.834521,266139368.8345212306821612904,2.384185791015625e-07,OK
+L2.E3.OVH_PRODUK,p=jasa lewat terminal,2027-01,644291111.427158,644291111.4271577810093315898,-2.384185791015625e-07,OK
+L2.E3.UPAH_PRODUK,p=gas bumi olahan,2027-01,223207730.482798,223207730.4827976902269623954,-3.2782554626464844e-07,OK
+L2.E3.UPAH_PRODUK,p=air bersih olahan,2027-01,300723085.598702,300723085.5987018672390992462,-1.1920928955078125e-07,OK
+L2.E3.UPAH_PRODUK,p=jasa transmisi gas per volume,2027-01,71688749.903315,71688749.90331518904746859445,1.9371509552001953e-07,OK
+L2.E3.UPAH_PRODUK,p=jasa transmisi gas kapasitas dipesan,2027-01,0.000000,0,0.0,OK
+L2.E3.UPAH_PRODUK,p=jasa sewa tangki,2027-01,97916341.331357,97916341.33135733138190832412,3.2782554626464844e-07,OK
+L2.E3.UPAH_PRODUK,p=jasa lewat terminal,2027-01,722715852.683828,722715852.6838279221045614399,-1.1920928955078125e-07,OK
+L2.E3.BIAYA_PROD,p=gas bumi olahan,2027-01,14003895803.472715,14003895803.47271592949819924,0.0,OK
+L2.E3.BIAYA_PROD,p=air bersih olahan,2027-01,5475656787.271923,5475656787.271922783944600013,0.0,OK
+L2.E3.BIAYA_PROD,p=jasa transmisi gas per volume,2027-01,960773902.374146,960773902.3741464445202220184,4.76837158203125e-07,OK
+L2.E3.BIAYA_PROD,p=jasa transmisi gas kapasitas dipesan,2027-01,87920514.718560,87920514.71855952787519396077,-4.6193599700927734e-07,OK
+L2.E3.BIAYA_PROD,p=jasa sewa tangki,2027-01,388513150.165879,388513150.1658785620640696145,-4.76837158203125e-07,OK
+L2.E3.BIAYA_PROD,p=jasa lewat terminal,2027-01,1502396364.110986,1502396364.11098570311389303,-2.384185791015625e-07,OK
+L2.E3.SALDO_WIP,p=gas bumi olahan,2027-01,90347714.861114,90347714.8611142963193432209,2.980232238769531e-07,OK
+L2.E3.SALDO_WIP,p=air bersih olahan,2027-01,88317044.955999,88317044.9559987545797516131,-2.5331974029541016e-07,OK
+L2.E3.SALDO_WIP,p=jasa transmisi gas per volume,2027-01,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa transmisi gas kapasitas dipesan,2027-01,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa sewa tangki,2027-01,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa lewat terminal,2027-01,0.000000,0,0.0,OK
+L2.E3.HPP_UNIT,p=gas bumi olahan,2027-01,4443.983520,4443.98352019415924862820826,1.941598384291865e-07,OK
+L2.E3.HPP_UNIT,p=air bersih olahan,2027-01,1676.556496,1676.556496121077684821054557,1.2107784641557373e-07,OK
+L2.E3.HPP_UNIT,p=jasa transmisi gas per volume,2027-01,117.167549,117.1675490700178590878319535,7.001786173077562e-08,OK
+L2.E3.HPP_UNIT,p=jasa transmisi gas kapasitas dipesan,2027-01,8.792051,8.792051471855952787519396077,4.71855951644784e-07,OK
+L2.E3.HPP_UNIT,p=jasa sewa tangki,2027-01,9250.313099,9250.313099187584811049276536,1.8758328224066645e-07,OK
+L2.E3.HPP_UNIT,p=jasa lewat terminal,2027-01,9692.879768,9692.879768457972278154148581,4.579724190989509e-07,OK
+L2.E3.HPP,p=gas bumi olahan,2027-01,13998548088.611601,13998548088.61160163317885602,0.0,OK
+L2.E3.HPP,p=air bersih olahan,2027-01,5482339742.315924,5482339742.315924029364848401,0.0,OK
+L2.E3.HPP,p=jasa transmisi gas per volume,2027-01,960773902.374146,960773902.3741464445202220187,4.76837158203125e-07,OK
+L2.E3.HPP,p=jasa transmisi gas kapasitas dipesan,2027-01,87920514.718560,87920514.71855952787519396077,-4.6193599700927734e-07,OK
+L2.E3.HPP,p=jasa sewa tangki,2027-01,388513150.165879,388513150.1658785620640696145,-4.76837158203125e-07,OK
+L2.E3.HPP,p=jasa lewat terminal,2027-01,1502396364.110986,1502396364.11098570311389303,-2.384185791015625e-07,OK
+L3.OPS78.RETRIBUSI_AIR,,2027-01,372708685.843204,372708685.84320360970107163,-4.172325134277344e-07,OK
+L2.E3.SALDO_ASET_LAIN,,2027-01,35850000000.000000,35850000000,0.0,OK
+L2.E3.SALDO_PROVISI_LAIN,,2027-01,6045000000.000000,6045000000,0.0,OK
+L2.E3.IF_PDPT_INTERNAL,,2027-01,19480887830.927525,19480887830.92752566254370442,0.0,OK
+L2.E3.IF_HPP,,2027-01,22943200448.140301,22943200448.14029950981815467,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=ritel gas,2027-01,45165.000000,45165,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=ritel gas,2027-01,600.100000,600.1,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=ritel air,2027-01,120270.000000,120270,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=ritel air,2027-01,6002.000000,6002,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=ritel gas,2027-01,3387375000.000000,3387375000,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=ritel gas,2027-01,16862810000.000000,16862810000,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=ritel air,2027-01,6855390000.000000,6855390000,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=ritel air,2027-01,3271090000.000000,3271090000,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=ritel air,2027-01,974187000.000000,974187000,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=ritel gas,2027-01,212680851.063830,212680851.0638297872340425532,-2.086162567138672e-07,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=ritel gas,2027-01,6510638.297872,6510638.297872340425531914894,3.3993273973464966e-07,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=ritel air,2027-01,291428571.428571,291428571.4285714285714285714,4.172325134277344e-07,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=ritel air,2027-01,20961467.889908,20961467.88990825688073394496,2.5704503059387207e-07,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=ritel gas,2027-01,109930851.063830,109930851.0638297872340425532,-2.086162567138672e-07,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=ritel gas,2027-01,142948138.297872,142948138.2978723404255319149,3.2782554626464844e-07,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=ritel air,2027-01,51428571.428571,51428571.4285714285714285714,4.246830940246582e-07,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=ritel air,2027-01,1761467.889908,1761467.88990825688073394496,2.5704503059387207e-07,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=ritel gas,2027-01,22500000.000000,22500000,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=ritel gas,2027-01,3125000.000000,3125000,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=ritel air,2027-01,29861111.111111,29861111.11111111111111111111,1.1175870895385742e-07,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=ritel air,2027-01,4000000.000000,4000000,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=ritel gas,2027-01,4299280851.063829,4299280851.063829787234042553,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=ritel gas,2027-01,16765715613.297873,16765715613.29787234042553191,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=ritel air,2027-01,9354326682.539682,9354326682.539682539682539682,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=ritel air,2027-01,3536131467.889908,3536131467.889908256880733945,4.76837158203125e-07,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=ritel air,2027-01,1299691935.483871,1299691935.483870967741935484,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=ritel gas,2027-01,1966500000.000000,1966500000,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=ritel gas,2027-01,8107780633.064516,8107780633.064516129032258065,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=ritel air,2027-01,3395687661.290323,3395687661.29032258064516129,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=ritel air,2027-01,1698953225.806452,1698953225.806451612903225806,-4.76837158203125e-07,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=ritel gas,2027-01,4490350000.000000,4490350000,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=ritel gas,2027-01,16186861841.935484,16186861841.93548387096774193,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=ritel air,2027-01,7612066838.709678,7612066838.70967741935483871,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=ritel air,2027-01,3371416774.193548,3371416774.193548387096774194,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=ritel gas,2027-01,287833333.333333,287833333.3333333333333333333,2.980232238769531e-07,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=ritel gas,2027-01,700208333.333333,700208333.3333333333333333333,3.5762786865234375e-07,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=ritel air,2027-01,452152777.777778,452152777.7777777777777777778,-2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=ritel air,2027-01,65500000.000000,65500000,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=ritel gas,2027-01,12900092.553191,12900092.55319148936170212766,4.880130290985107e-07,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=ritel gas,2027-01,51067411.914894,51067411.91489361702127659573,-3.7997961044311523e-07,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=ritel gas,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=ritel air,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=distribusi ritel sendiri,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-01,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=meter pelanggan,2027-01,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=pipa sambung pelanggan,2027-01,326040000.000000,326040000,0.0,OK
+L2.E10.ASET_PERANGKAT,v=meter pelanggan,2027-01,96246083333.333328,96246083333.33333333333333333,0.0,OK
+L2.E10.ASET_PERANGKAT,v=pipa sambung pelanggan,2027-01,141540216666.666656,141540216666.6666666666666667,0.0,OK
+L2.E10.OVH_PLAN,o=rumah tangga gas,2027-01,1205544170.877660,1205544170.877660388194899891,2.384185791015625e-07,OK
+L2.E10.OVH_PLAN,o=komersial dan industri gas,2027-01,358095677.898637,358095677.898636843164223412,-1.7881393432617188e-07,OK
+L2.E10.OVH_PLAN,o=rumah tangga air,2027-01,2380385556.721119,2380385556.721118735085918235,0.0,OK
+L2.E10.OVH_PLAN,o=niaga dan industri air,2027-01,329228758.062584,329228758.0625840335549584616,5.960464477539063e-08,OK
+L2.E10.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E10.IF_HPP,,2027-01,27036461613.232208,27036461613.23220651360753421,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=distribusi ritel sendiri,2027-02,13417591371.613367,13417591371.61336650011414588,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=distribusi ritel sendiri,2027-02,5531804255.159944,5531804255.159943370430286698,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=pengguna transmisi pihak ketiga,2027-02,1938440000.000000,1938440000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=pengguna transmisi pihak ketiga,2027-02,1100000000.000000,1100000000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=penyewa terminal pihak ketiga,2027-02,3852408000.000000,3852408000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=penyewa terminal pihak ketiga,2027-02,1733040000.000000,1733040000,0.0,OK
+L2.E3.INPUT_UNIT,p=gas bumi olahan,2027-02,3033327.211805,3033327.211804648605962076276,-3.5157427191734314e-07,OK
+L2.E3.INPUT_UNIT,p=air bersih olahan,2027-02,3418277.529953,3418277.529952656856210155703,-3.4319236874580383e-07,OK
+L2.E3.INPUT_UNIT,p=jasa transmisi gas per volume,2027-02,4600000.000000,4600000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa transmisi gas kapasitas dipesan,2027-02,10000000.000000,10000000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa sewa tangki,2027-02,42000.000000,42000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa lewat terminal,2027-02,120000.000000,120000,0.0,OK
+L2.E3.UTIL_PENENTU,,2027-02,0.725923,0.7259233822502456517661012534,3.8225024567850596e-07,OK
+L2.E3.FAKTOR_SERAP,,2027-02,0.907404,0.9074042278128070647076265668,2.2781280706318796e-07,OK
+L2.E3.IDLE,,2027-02,312137195.138462,312137195.138461694049823805,-2.980232238769531e-07,OK
+L2.E3.UPAH_VARIABEL,,2027-02,32847360.000000,32847360,0.0,OK
+L2.E3.PAKAI_M,m=gas dari pemasok,2027-02,3033327.211805,3033327.211804648605962076276,-3.5157427191734314e-07,OK
+L2.E3.PAKAI_M,m=air baku,2027-02,3315729.204054,3315729.204054077150523851032,7.729977369308472e-08,OK
+L2.E3.PAKAI_M,m=bahan kimia olah,2027-02,109443.281220,109443.2812203250781930984977,3.250752342864871e-07,OK
+L2.E3.PAKAI_M,m=material pipa dan meter,2027-02,0.000000,0,0.0,OK
+L2.E3.BELI_RP,m=gas dari pemasok,2027-02,11852840401.503994,11852840401.50399374872417343,0.0,OK
+L2.E3.BELI_RP,m=air baku,2027-02,497359380.608112,497359380.6081115725785776548,-4.172325134277344e-07,OK
+L2.E3.BELI_RP,m=bahan kimia olah,2027-02,1162720303.968941,1162720303.968941561867712187,4.76837158203125e-07,OK
+L2.E3.BELI_RP,m=material pipa dan meter,2027-02,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=gas dari pemasok,2027-02,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=air baku,2027-02,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=bahan kimia olah,2027-02,793790533.403652,793790533.403652185378073703,2.384185791015625e-07,OK
+L2.E3.SALDO_BAHAN,m=material pipa dan meter,2027-02,378000000.000000,378000000,0.0,OK
+L2.E3.ENERGI,p=gas bumi olahan,2027-02,109631239.213673,109631239.2136728733114275283,-1.1920928955078125e-07,OK
+L2.E3.ENERGI,p=air bersih olahan,2027-02,2340260845.930712,2340260845.930711514467859646,-4.76837158203125e-07,OK
+L2.E3.ENERGI,p=jasa transmisi gas per volume,2027-02,86854785.000000,86854785,0.0,OK
+L2.E3.ENERGI,p=jasa transmisi gas kapasitas dipesan,2027-02,0.000000,0,0.0,OK
+L2.E3.ENERGI,p=jasa sewa tangki,2027-02,24530812.320000,24530812.32,0.0,OK
+L2.E3.ENERGI,p=jasa lewat terminal,2027-02,105132052.800000,105132052.8,0.0,OK
+L2.E3.POOL_GERAK_TOTAL,,2027-02,261420109.776381,261420109.7763812285422733767,2.384185791015625e-07,OK
+L2.E3.OVH_PRODUK,p=gas bumi olahan,2027-02,1190996755.014500,1190996755.014499886809284257,0.0,OK
+L2.E3.OVH_PRODUK,p=air bersih olahan,2027-02,1317620416.442323,1317620416.442322664225801916,-2.384185791015625e-07,OK
+L2.E3.OVH_PRODUK,p=jasa transmisi gas per volume,2027-02,457855624.222753,457855624.2227530631577242055,5.960464477539063e-08,OK
+L2.E3.OVH_PRODUK,p=jasa transmisi gas kapasitas dipesan,2027-02,97108686.443745,97108686.44374469969993380249,-2.980232238769531e-07,OK
+L2.E3.OVH_PRODUK,p=jasa sewa tangki,2027-02,279627438.747443,279627438.7474431110472467232,1.1920928955078125e-07,OK
+L2.E3.OVH_PRODUK,p=jasa lewat terminal,2027-02,552859731.967118,552859731.9671176362636939974,-3.5762786865234375e-07,OK
+L2.E3.UPAH_PRODUK,p=gas bumi olahan,2027-02,258084851.788088,258084851.7880875093657073957,-4.76837158203125e-07,OK
+L2.E3.UPAH_PRODUK,p=air bersih olahan,2027-02,359077750.360691,359077750.3606914329411425976,4.172325134277344e-07,OK
+L2.E3.UPAH_PRODUK,p=jasa transmisi gas per volume,2027-02,49069822.580897,49069822.58089745445348985,4.544854164123535e-07,OK
+L2.E3.UPAH_PRODUK,p=jasa transmisi gas kapasitas dipesan,2027-02,0.000000,0,0.0,OK
+L2.E3.UPAH_PRODUK,p=jasa sewa tangki,2027-02,119474350.631750,119474350.6317503238867578956,3.2782554626464844e-07,OK
+L2.E3.UPAH_PRODUK,p=jasa lewat terminal,2027-02,682710575.038573,682710575.0385732793529022608,2.384185791015625e-07,OK
+L2.E3.BIAYA_PROD,p=gas bumi olahan,2027-02,13423123107.520254,13423123107.52025401821059261,0.0,OK
+L2.E3.BIAYA_PROD,p=air bersih olahan,2027-02,5542459704.934925,5542459704.934925427047817543,0.0,OK
+L2.E3.BIAYA_PROD,p=jasa transmisi gas per volume,2027-02,593780231.803650,593780231.8036505176112140555,4.76837158203125e-07,OK
+L2.E3.BIAYA_PROD,p=jasa transmisi gas kapasitas dipesan,2027-02,97108686.443745,97108686.44374469969993380249,-2.980232238769531e-07,OK
+L2.E3.BIAYA_PROD,p=jasa sewa tangki,2027-02,423632601.699193,423632601.6991934349340046188,4.172325134277344e-07,OK
+L2.E3.BIAYA_PROD,p=jasa lewat terminal,2027-02,1340702359.805691,1340702359.805690915616596258,0.0,OK
+L2.E3.SALDO_WIP,p=gas bumi olahan,2027-02,95879450.768002,95879450.76800181441578994721,-1.9371509552001953e-07,OK
+L2.E3.SALDO_WIP,p=air bersih olahan,2027-02,98972494.730981,98972494.73098081119728245614,-1.9371509552001953e-07,OK
+L2.E3.SALDO_WIP,p=jasa transmisi gas per volume,2027-02,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa transmisi gas kapasitas dipesan,2027-02,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa sewa tangki,2027-02,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa lewat terminal,2027-02,0.000000,0,0.0,OK
+L2.E3.HPP_UNIT,p=gas bumi olahan,2027-02,4495.005485,4495.005484627593467374923243,-3.7240624806145206e-07,OK
+L2.E3.HPP_UNIT,p=air bersih olahan,2027-02,1728.688830,1728.688829737482303259464593,-2.625176875881152e-07,OK
+L2.E3.HPP_UNIT,p=jasa transmisi gas per volume,2027-02,129.082659,129.0826590877501125241769685,8.77500951901311e-08,OK
+L2.E3.HPP_UNIT,p=jasa transmisi gas kapasitas dipesan,2027-02,9.710869,9.710868644374469969993380249,-3.5562553080126236e-07,OK
+L2.E3.HPP_UNIT,p=jasa sewa tangki,2027-02,10086.490517,10086.4905166474627365239195,-3.5253833630122244e-07,OK
+L2.E3.HPP_UNIT,p=jasa lewat terminal,2027-02,11172.519665,11172.51966504742429680496882,4.742469172924757e-08,OK
+L2.E3.HPP,p=gas bumi olahan,2027-02,13417591371.613367,13417591371.61336650011414588,0.0,OK
+L2.E3.HPP,p=air bersih olahan,2027-02,5531804255.159944,5531804255.159943370430286698,0.0,OK
+L2.E3.HPP,p=jasa transmisi gas per volume,2027-02,593780231.803650,593780231.8036505176112140551,4.76837158203125e-07,OK
+L2.E3.HPP,p=jasa transmisi gas kapasitas dipesan,2027-02,97108686.443745,97108686.44374469969993380249,-2.980232238769531e-07,OK
+L2.E3.HPP,p=jasa sewa tangki,2027-02,423632601.699193,423632601.699193434934004619,4.172325134277344e-07,OK
+L2.E3.HPP,p=jasa lewat terminal,2027-02,1340702359.805691,1340702359.805690915616596258,0.0,OK
+L3.OPS78.RETRIBUSI_AIR,,2027-02,364730212.445948,364730212.4459484865576236135,4.76837158203125e-07,OK
+L2.E3.SALDO_ASET_LAIN,,2027-02,38200000000.000000,38200000000,0.0,OK
+L2.E3.SALDO_PROVISI_LAIN,,2027-02,6490000000.000000,6490000000,0.0,OK
+L2.E3.IF_PDPT_INTERNAL,,2027-02,18949395626.773312,18949395626.77330987054443258,0.0,OK
+L2.E3.IF_HPP,,2027-02,22631486914.110001,22631486914.10999961901362873,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=ritel gas,2027-02,45603.605000,45603.605,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=ritel gas,2027-02,602.189600,602.1896,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=ritel air,2027-02,121185.920000,121185.92,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=ritel air,2027-02,6021.434000,6021.434,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=ritel gas,2027-02,3146648745.000000,3146648745,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=ritel gas,2027-02,16054374736.000000,16054374736,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=ritel air,2027-02,6665225600.000000,6665225600,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=ritel air,2027-02,3167274284.000000,3167274284,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=ritel air,2027-02,954339120.000000,954339120,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=ritel gas,2027-02,194957446.808511,194957446.8085106382978723404,-3.5762786865234375e-07,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=ritel gas,2027-02,5208510.638298,5208510.638297872340425531915,-1.2759119272232056e-07,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=ritel air,2027-02,252571428.571429,252571428.5714285714285714286,-4.470348358154297e-07,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=ritel air,2027-02,18341284.403670,18341284.40366972477064220184,-2.7567148208618164e-07,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=ritel gas,2027-02,127972207.446809,127972207.4468085106382978723,-4.76837158203125e-07,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=ritel gas,2027-02,137067605.828901,137067605.828900709219858156,-2.980232238769531e-07,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=ritel air,2027-02,95642857.142857,95642857.14285714285714285714,1.4901161193847656e-07,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=ritel air,2027-02,3288073.394495,3288073.394495412844036697259,4.12575900554657e-07,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=ritel gas,2027-02,24812500.000000,24812500,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=ritel gas,2027-02,3352864.583333,3352864.583333333333333333333,3.334134817123413e-07,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=ritel air,2027-02,32778742.283951,32778742.28395061728395061728,-3.8370490074157715e-07,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=ritel air,2027-02,4300000.000000,4300000,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=ritel gas,2027-02,4049556676.382979,4049556676.382978723404255319,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=ritel gas,2027-02,15806329444.074362,15806329444.07436170212765957,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=ritel air,2027-02,9119016331.869204,9119016331.869204073505148774,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=ritel air,2027-02,3430758249.504587,3430758249.504587155963302752,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=ritel air,2027-02,1406558510.204082,1406558510.204081632653061224,-4.76837158203125e-07,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=ritel gas,2027-02,2051671462.272037,2051671462.272036474164133739,-4.76837158203125e-07,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=ritel gas,2027-02,8463090036.885391,8463090036.885391337386018236,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=ritel air,2027-02,3676009747.959184,3676009747.959183673469387754,-4.76837158203125e-07,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=ritel air,2027-02,1825776945.589777,1825776945.589777195281782438,2.384185791015625e-07,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=ritel gas,2027-02,4196531357.727963,4196531357.727963525835866261,4.76837158203125e-07,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=ritel gas,2027-02,15473547708.139124,15473547708.13912479164623983,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=ritel air,2027-02,7179919919.045424,7179919919.045424621461487822,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=ritel air,2027-02,3333107924.216674,3333107924.216674417621443368,4.76837158203125e-07,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=ritel gas,2027-02,312934722.222222,312934722.2222222222222222222,2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=ritel gas,2027-02,698914496.527778,698914496.5277777777777777777,-2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=ritel air,2027-02,488012827.932099,488012827.9320987654320987655,-2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=ritel air,2027-02,70204166.666667,70204166.66666666666666666667,-3.2782554626464844e-07,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=ritel gas,2027-02,12151418.300426,12151418.30042553191489361702,-4.6938657760620117e-07,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=ritel gas,2027-02,48640450.533665,48640450.53366489361702127658,-1.043081283569336e-07,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=ritel gas,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=ritel air,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=distribusi ritel sendiri,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-02,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=meter pelanggan,2027-02,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=pipa sambung pelanggan,2027-02,287128000.000000,287128000,0.0,OK
+L2.E10.ASET_PERANGKAT,v=meter pelanggan,2027-02,97238582638.888885,97238582638.88888888888888889,0.0,OK
+L2.E10.ASET_PERANGKAT,v=pipa sambung pelanggan,2027-02,142820575763.888885,142820575763.8888888888888889,0.0,OK
+L2.E10.OVH_PLAN,o=rumah tangga gas,2027-02,1250152695.126605,1250152695.126604947494226682,0.0,OK
+L2.E10.OVH_PLAN,o=komersial dan industri gas,2027-02,373134723.856899,373134723.8568994220113720798,4.172325134277344e-07,OK
+L2.E10.OVH_PLAN,o=rumah tangga air,2027-02,2464129887.305534,2464129887.305534019706553315,0.0,OK
+L2.E10.OVH_PLAN,o=niaga dan industri air,2027-02,342222954.730933,342222954.7309331944606768283,1.7881393432617188e-07,OK
+L2.E10.IDLE,,2027-02,0.000000,0,0.0,OK
+L2.E10.IF_HPP,,2027-02,26645199859.737450,26645199859.7374486324678525,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=distribusi ritel sendiri,2027-03,14319096601.271614,14319096601.27161339502084146,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=gas bumi olahan|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=distribusi ritel sendiri,2027-03,5747891797.899243,5747891797.899243364297028244,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=air bersih olahan|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=pengguna transmisi pihak ketiga,2027-03,3624040000.000000,3624040000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas per volume|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=pengguna transmisi pihak ketiga,2027-03,1100000000.000000,1100000000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa transmisi gas kapasitas dipesan|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa sewa tangki|c=penyewa terminal pihak ketiga,2027-03,3852408000.000000,3852408000,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E3.PDPT_NETO,p=jasa lewat terminal|c=penyewa terminal pihak ketiga,2027-03,2455140000.000000,2455140000,0.0,OK
+L2.E3.INPUT_UNIT,p=gas bumi olahan,2027-03,3272131.866670,3272131.866670341209781536218,3.413297235965729e-07,OK
+L2.E3.INPUT_UNIT,p=air bersih olahan,2027-03,3653284.110137,3653284.110136902015074603907,-9.825453162193298e-08,OK
+L2.E3.INPUT_UNIT,p=jasa transmisi gas per volume,2027-03,8600000.000000,8600000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa transmisi gas kapasitas dipesan,2027-03,10000000.000000,10000000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa sewa tangki,2027-03,42000.000000,42000,0.0,OK
+L2.E3.INPUT_UNIT,p=jasa lewat terminal,2027-03,170000.000000,170000,0.0,OK
+L2.E3.UTIL_PENENTU,,2027-03,0.828235,0.828234751542194512043450946,-2.4845780555171615e-07,OK
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000,1,0.0,OK
+L2.E3.IDLE,,2027-03,0.000000,0,0.0,OK
+L2.E3.UPAH_VARIABEL,,2027-03,44495360.000000,44495360,0.0,OK
+L2.E3.PAKAI_M,m=gas dari pemasok,2027-03,3272131.866670,3272131.866670341209781536218,3.413297235965729e-07,OK
+L2.E3.PAKAI_M,m=air baku,2027-03,3543685.586833,3543685.58683279495462236579,-2.05356627702713e-07,OK
+L2.E3.PAKAI_M,m=bahan kimia olah,2027-03,116979.657554,116979.6575542224273188740193,2.2242602426558733e-07,OK
+L2.E3.PAKAI_M,m=material pipa dan meter,2027-03,0.000000,0,0.0,OK
+L2.E3.BELI_RP,m=gas dari pemasok,2027-03,12785978590.567122,12785978590.567122234804636,0.0,OK
+L2.E3.BELI_RP,m=air baku,2027-03,531552838.024919,531552838.0249192431933548685,2.980232238769531e-07,OK
+L2.E3.BELI_RP,m=bahan kimia olah,2027-03,1034488308.048631,1034488308.048630589976586373,-3.5762786865234375e-07,OK
+L2.E3.BELI_RP,m=material pipa dan meter,2027-03,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=gas dari pemasok,2027-03,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=air baku,2027-03,0.000000,0,0.0,OK
+L2.E3.SALDO_BAHAN,m=bahan kimia olah,2027-03,716972094.687170,716972094.687169715825356892,-3.5762786865234375e-07,OK
+L2.E3.SALDO_BAHAN,m=material pipa dan meter,2027-03,378000000.000000,378000000,0.0,OK
+L2.E3.ENERGI,p=gas bumi olahan,2027-03,118853485.165617,118853485.1656170135085797736,1.4901161193847656e-08,OK
+L2.E3.ENERGI,p=air bersih olahan,2027-03,2513659547.983890,2513659547.983890170742962621,0.0,OK
+L2.E3.ENERGI,p=jasa transmisi gas per volume,2027-03,163192588.425000,163192588.425,0.0,OK
+L2.E3.ENERGI,p=jasa transmisi gas kapasitas dipesan,2027-03,0.000000,0,0.0,OK
+L2.E3.ENERGI,p=jasa sewa tangki,2027-03,24653466.381600,24653466.3816,0.0,OK
+L2.E3.ENERGI,p=jasa lewat terminal,2027-03,149681760.174000,149681760.174,0.0,OK
+L2.E3.POOL_GERAK_TOTAL,,2027-03,315133989.176063,315133989.1760626100272036318,-4.172325134277344e-07,OK
+L2.E3.OVH_PRODUK,p=gas bumi olahan,2027-03,1175180393.233726,1175180393.233725838048115422,-2.384185791015625e-07,OK
+L2.E3.OVH_PRODUK,p=air bersih olahan,2027-03,1289978347.960657,1289978347.960656930805267894,0.0,OK
+L2.E3.OVH_PRODUK,p=jasa transmisi gas per volume,2027-03,773384810.257259,773384810.2572592411298914564,2.384185791015625e-07,OK
+L2.E3.OVH_PRODUK,p=jasa transmisi gas kapasitas dipesan,2027-03,86488601.047038,86488601.04703781853595195586,-1.7881393432617188e-07,OK
+L2.E3.OVH_PRODUK,p=jasa sewa tangki,2027-03,266345414.992741,266345414.9927412619301017913,2.682209014892578e-07,OK
+L2.E3.OVH_PRODUK,p=jasa lewat terminal,2027-03,693858773.884603,693858773.8846030462891104406,0.0,OK
+L2.E3.UPAH_PRODUK,p=gas bumi olahan,2027-03,223082514.462495,223082514.4624946213905063662,-3.8743019104003906e-07,OK
+L2.E3.UPAH_PRODUK,p=air bersih olahan,2027-03,307507776.911851,307507776.9118513874042628876,4.172325134277344e-07,OK
+L2.E3.UPAH_PRODUK,p=jasa transmisi gas per volume,2027-03,73510027.890350,73510027.89034964687113745701,-3.5762786865234375e-07,OK
+L2.E3.UPAH_PRODUK,p=jasa transmisi gas kapasitas dipesan,2027-03,0.000000,0,0.0,OK
+L2.E3.UPAH_PRODUK,p=jasa sewa tangki,2027-03,95733989.810688,95733989.81068791220427203703,-8.940696716308594e-08,OK
+L2.E3.UPAH_PRODUK,p=jasa lewat terminal,2027-03,774989441.324616,774989441.3246164321298212522,4.76837158203125e-07,OK
+L2.E3.BIAYA_PROD,p=gas bumi olahan,2027-03,14315575703.428959,14315575703.42895970775183756,0.0,OK
+L2.E3.BIAYA_PROD,p=air bersih olahan,2027-03,5741524537.646431,5741524537.646430791675151455,0.0,OK
+L2.E3.BIAYA_PROD,p=jasa transmisi gas per volume,2027-03,1010087426.572609,1010087426.572608888001028913,-1.1920928955078125e-07,OK
+L2.E3.BIAYA_PROD,p=jasa transmisi gas kapasitas dipesan,2027-03,86488601.047038,86488601.04703781853595195586,-1.7881393432617188e-07,OK
+L2.E3.BIAYA_PROD,p=jasa sewa tangki,2027-03,386732871.185029,386732871.1850291741343738283,1.7881393432617188e-07,OK
+L2.E3.BIAYA_PROD,p=jasa lewat terminal,2027-03,1618529975.383219,1618529975.383219478418931693,4.76837158203125e-07,OK
+L2.E3.SALDO_WIP,p=gas bumi olahan,2027-03,92358552.925348,92358552.92534812714678604877,1.341104507446289e-07,OK
+L2.E3.SALDO_WIP,p=air bersih olahan,2027-03,92605234.478168,92605234.47816823857540566865,2.384185791015625e-07,OK
+L2.E3.SALDO_WIP,p=jasa transmisi gas per volume,2027-03,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa transmisi gas kapasitas dipesan,2027-03,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa sewa tangki,2027-03,0.000000,0,0.0,OK
+L2.E3.SALDO_WIP,p=jasa lewat terminal,2027-03,0.000000,0,0.0,OK
+L2.E3.HPP_UNIT,p=gas bumi olahan,2027-03,4446.924410,4446.924410332799191000261323,3.327995727886446e-07,OK
+L2.E3.HPP_UNIT,p=air bersih olahan,2027-03,1680.670116,1680.670116344808001256441007,3.4480808608350344e-07,OK
+L2.E3.HPP_UNIT,p=jasa transmisi gas per volume,2027-03,117.452026,117.4520263456521962791894085,3.456521966427317e-07,OK
+L2.E3.HPP_UNIT,p=jasa transmisi gas kapasitas dipesan,2027-03,8.648860,8.648860104703781853595195586,1.0470378164484373e-07,OK
+L2.E3.HPP_UNIT,p=jasa sewa tangki,2027-03,9207.925504,9207.925504405456527008900669,4.054563760291785e-07,OK
+L2.E3.HPP_UNIT,p=jasa lewat terminal,2027-03,9520.764561,9520.764561077761637758421724,7.776179700158536e-08,OK
+L2.E3.HPP,p=gas bumi olahan,2027-03,14319096601.271614,14319096601.27161339502084146,0.0,OK
+L2.E3.HPP,p=air bersih olahan,2027-03,5747891797.899243,5747891797.899243364297028244,0.0,OK
+L2.E3.HPP,p=jasa transmisi gas per volume,2027-03,1010087426.572609,1010087426.572608888001028913,-1.1920928955078125e-07,OK
+L2.E3.HPP,p=jasa transmisi gas kapasitas dipesan,2027-03,86488601.047038,86488601.04703781853595195586,-1.7881393432617188e-07,OK
+L2.E3.HPP,p=jasa sewa tangki,2027-03,386732871.185029,386732871.1850291741343738281,1.7881393432617188e-07,OK
+L2.E3.HPP,p=jasa lewat terminal,2027-03,1618529975.383219,1618529975.383219478418931693,4.76837158203125e-07,OK
+L3.OPS78.RETRIBUSI_AIR,,2027-03,389805414.551607,389805414.5516074450084602369,4.172325134277344e-07,OK
+L2.E3.SALDO_ASET_LAIN,,2027-03,38050000000.000000,38050000000,0.0,OK
+L2.E3.SALDO_PROVISI_LAIN,,2027-03,6235000000.000000,6235000000,0.0,OK
+L2.E3.IF_PDPT_INTERNAL,,2027-03,20066988399.170856,20066988399.1708567593178697,0.0,OK
+L2.E3.IF_HPP,,2027-03,23708632687.910358,23708632687.91035956341661633,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=ritel gas,2027-03,46090.969185,46090.969185,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=ritel gas,2027-03,605.772842,605.7728416,-3.9999997625272954e-07,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=ritel air,2027-03,122198.576320,122198.57632,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=ritel air,2027-03,6043.317198,6043.317198,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=ritel gas,2027-03,3456822688.875000,3456822688.875,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=ritel gas,2027-03,17458373294.911999,17458373294.912,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=ritel air,2027-03,7209716002.880000,7209716002.88,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=ritel air,2027-03,3408430899.672000,3408430899.672,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=ritel air,2027-03,1017303147.864000,1017303147.864,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_KOMPENSASI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=ritel gas,2027-03,248127659.574468,248127659.5744680851063829787,8.940696716308594e-08,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=ritel gas,2027-03,10417021.276596,10417021.27659574468085106383,-2.551823854446411e-07,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=ritel air,2027-03,330285714.285714,330285714.2857142857142857143,2.980232238769531e-07,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=ritel air,2027-03,23581651.376147,23581651.37614678899082568808,-2.086162567138672e-07,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PERANGKAT,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=ritel gas,2027-03,151033431.959220,151033431.9592198581560283687,-1.1920928955078125e-07,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=ritel gas,2027-03,126856839.544779,126856839.5447787381796690307,-2.682209014892578e-07,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=ritel air,2027-03,153264384.920635,153264384.9206349206349206349,-8.940696716308594e-08,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=ritel air,2027-03,5242324.159021,5242324.159021406727828746196,4.0605664253234863e-07,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BUNDEL,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=ritel gas,2027-03,26897395.833333,26897395.83333333333333333333,3.3155083656311035e-07,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=ritel gas,2027-03,3526272.243924,3526272.243923611111111111111,-3.888271749019623e-07,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=ritel air,2027-03,35259445.462534,35259445.46253429355281207133,2.905726432800293e-07,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=ritel air,2027-03,4555833.333333,4555833.333333333333333333333,3.334134817123413e-07,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_AKTIVASI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=ritel gas,2027-03,4422145846.995745,4422145846.99574468085106383,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=ritel gas,2027-03,17358184763.692123,17358184763.69212164007092198,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=ritel air,2027-03,9938897580.524721,9938897580.52472023459589597,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=ritel air,2027-03,3678273671.689859,3678273671.689859327217125382,4.76837158203125e-07,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=ritel air,2027-03,1379554218.692268,1379554218.692268305171530978,4.76837158203125e-07,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=ritel gas,2027-03,2006671350.768360,2006671350.768359643102264928,-2.384185791015625e-07,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=ritel gas,2027-03,8392374904.921743,8392374904.921743040780141845,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=ritel air,2027-03,3596240450.701475,3596240450.701474654377880184,-4.76837158203125e-07,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=ritel air,2027-03,1766194929.184054,1766194929.184054453980467594,4.76837158203125e-07,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=ritel gas,2027-03,4767187338.153677,4767187338.153676831061868812,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=ritel gas,2027-03,17475584389.695969,17475584389.69596829660587639,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=ritel air,2027-03,8294663748.548693,8294663748.548693146075634553,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=ritel air,2027-03,3776345603.997723,3776345603.997722741301314844,-4.76837158203125e-07,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=ritel gas,2027-03,345326932.870370,345326932.8703703703703703703,4.172325134277344e-07,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=ritel gas,2027-03,703634137.188947,703634137.1889467592592592592,-2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=ritel air,2027-03,535623849.960348,535623849.9603480795610425241,5.960464477539063e-08,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=ritel air,2027-03,76369131.944444,76369131.94444444444444444445,4.470348358154297e-07,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=ritel gas,2027-03,13269636.846173,13269636.84617340425531914894,4.041939973831177e-07,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=ritel gas,2027-03,52871279.396498,52871279.39649755806737588651,-4.470348358154297e-07,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=komersial dan industri gas|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=rumah tangga air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=ritel gas,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=ritel air,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=distribusi ritel sendiri,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=pengguna transmisi pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.PUNGUTAN,o=niaga dan industri air|c=penyewa terminal pihak ketiga,2027-03,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=meter pelanggan,2027-03,0.000000,0,0.0,OK
+L2.E10.HPP_PERANGKAT,v=pipa sambung pelanggan,2027-03,377925687.030075,377925687.030075187969924812,1.7881393432617188e-07,OK
+L2.E10.ASET_PERANGKAT,v=meter pelanggan,2027-03,98758611116.898148,98758611116.89814814814814815,0.0,OK
+L2.E10.ASET_PERANGKAT,v=pipa sambung pelanggan,2027-03,144653960031.539337,144653960031.5393518518518519,0.0,OK
+L2.E10.OVH_PLAN,o=rumah tangga gas,2027-03,1141175287.440175,1141175287.440174876635221326,-2.384185791015625e-07,OK
+L2.E10.OVH_PLAN,o=komersial dan industri gas,2027-03,337925733.752236,337925733.7522356057475409714,-4.172325134277344e-07,OK
+L2.E10.OVH_PLAN,o=rumah tangga air,2027-03,2256474981.420163,2256474981.420162834267054493,-4.76837158203125e-07,OK
+L2.E10.OVH_PLAN,o=niaga dan industri air,2027-03,311032149.314903,311032149.3149026506679865206,-3.5762786865234375e-07,OK
+L2.E10.IDLE,,2027-03,408735514.609302,408735514.609302272343425595,2.980232238769531e-07,OK
+L2.E10.IF_HPP,,2027-03,27910113280.043659,27910113280.04365996004173264,0.0,OK

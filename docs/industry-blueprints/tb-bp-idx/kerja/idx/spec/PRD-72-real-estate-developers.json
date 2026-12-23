@@ -1,0 +1,1133 @@
+{
+ "slug": "prd72",
+ "file_code": "PRD-72-real-estate-developers",
+ "title": "Pengembang real estat (Real estate developers)",
+ "summary": {
+  "ringkasan": "Pengembang real estat yang membeli lahan, mengurus izin, membangun kawasan dan unit (rumah tapak, apartemen, ruko, kawasan industri) lewat kontraktor, lalu menjual unit dengan uang muka dan KPR, dan sebagian menyewakan properti miliknya. Uang bergerak dari lahan dan biaya pembangunan yang menumpuk sebagai persediaan properti, uang muka pembeli yang menjadi liabilitas kontrak (dengan komponen pendanaan bila panjang), pendapatan yang diakui saat serah terima (bawaan) atau sepanjang waktu (mode), pajak final yang disetor atas kas diterima, dan pendapatan sewa berulang.",
+  "batas": "Mulai dari akuisisi lahan; berhenti saat unit diserahkan, pajak final dibayar, dan proyek ditutup. Pendapatan sewa berulang dicakup sebagai ujung perjalanan properti milik sendiri. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), penyusutan alat (FA), pendanaan proyek (TRS), penagihan dan kas (R2C), pajak penghasilan badan (TAX).",
+  "varian": "Perumahan tapak (kavling, rumah) · apartemen dan kondominium (tahap, tower) · ruko dan komersial · kawasan industri (penjualan kavling) · properti sewa milik sendiri (mal, perkantoran, apartemen sewa). Kerja sama dengan pemilik lahan (bagi hasil atau bagi unit) sebagai varian di luar paket ini.",
+  "sumber": "Disusun dari pola proses pengembangan properti yang lazim dan standar akuntansi umum: PSAK 115 (kontrak dengan pelanggan, komponen pendanaan, biaya memperoleh kontrak), PSAK 202 (persediaan), PSAK 223 (biaya pinjaman), PSAK 237 (provisi garansi), PSAK 116 (sewa sebagai lessor) dan properti investasi. Tidak memakai data entitas nyata. Pembanding bentuk: OPS-56, OPS-46.",
+  "cara_baca": "Engine: E11 (properti dijual dengan uang muka) pemilik pendapatan penjualan unit; E5 (kapasitas × waktu) pemilik pendapatan sewa berulang. E7 tidak dipakai. E11 mengelola utang kontraktornya sendiri (IF_BELI nol, dasar PPN masukan lewat DASAR_PPN_MASUKAN, utang di IF_LIAB_OPS_LAIN); komisi dikapitalisasi lewat engine (KOMISI_PCT nol di L1.8). Bawaan pengakuan: titik waktu saat serah terima (berita acara); sepanjang waktu (% penyelesaian) adalah mode untuk kontrak yang memenuhi syarat hak bayar. Bunga dikapitalisasi hanya untuk unit yang belum terjual pada mode sepanjang waktu; pada mode titik waktu sampai serah terima. Pajak final: dua jenis (pengalihan hak dan sewa), dihitung engine sendiri. Disetor atas setiap kas diterima (uang muka, cicilan, KPR cair) lewat PPH_FINAL_SETOR; beban PPH_FINAL_BEBAN diakui saat pendapatan diakui; selisihnya saldo pajak final dibayar di muka (aset, bukan utang). Tarif final harus dikonfirmasi ke aturan berlaku. Batas HPP (akar laba kotor): lahan, konstruksi, biaya bersama, bunga dikapitalisasi, beban garansi, dan beban operasi properti sewa; di luar HPP: pajak final, amortisasi komisi, pemasaran, bunga lain. Lapis 1 yang mungkin perlu ditambah: liabilitas dan aset kontrak, persediaan properti dalam pengembangan, bunga dikapitalisasi, aset biaya memperoleh kontrak, utang retensi, uang jaminan sewa, pajak final dibayar di muka, dan beban bunga komponen pendanaan. Kandidat lapis 2: keluarga proyek bersama OPS-46 dan keluarga sewa bersama OPS-56."
+ },
+ "connections": [
+  "P2P kontraktor, material, dan perizinan -> PR-E1, PR-E4",
+  "PAY gaji staf proyek -> UE (biaya tidak langsung)",
+  "TRS pinjaman proyek dan bunga dikapitalisasi -> PR-E4.6",
+  "PR-E3 uang muka pembeli dan PR-E6 pencairan KPR -> R2C",
+  "TAX PPh final, BPHTB, dan PPN -> PR-E6"
+ ],
+ "pages": [
+  {
+   "pid": "PR-E1",
+   "name": "Perolehan lahan dan perizinan",
+   "varian": "bank tanah (land bank) · pembebasan lahan · izin lokasi dan persetujuan bangunan",
+   "tujuan": "Membeli atau membebaskan lahan, mengurus izin lokasi dan rencana tapak, serta mencatat lahan sebagai persediaan untuk dikembangkan",
+   "pemicu": "Keputusan akuisisi lahan",
+   "frek": "Per bidang lahan; izin per proyek",
+   "ue_ringkas": "Harga lahan per m² dan biaya perizinan menjadi dasar biaya per unit jual; lahan tanpa izin tidak bisa dijual.",
+   "start": "Bidang lahan teridentifikasi",
+   "end": "Lahan dikuasai dengan izin lokasi",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Tim akuisisi lahan",
+     "text": "Menilai bidang lahan: luas, status hukum, peruntukan, dan harga per m² dibanding potensi hasil proyek.",
+     "doc": "Kajian kelayakan lahan",
+     "data": "luas (m²), harga per m²",
+     "ue": "harga lahan = luas × harga per m²",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf legal",
+     "text": "Memeriksa sertifikat, sengketa, dan peruntukan tata ruang, lalu menandatangani perjanjian jual beli dan membayar bertahap.",
+     "doc": "Perjanjian jual beli lahan, bukti bayar",
+     "data": "termin bayar, status hukum",
+     "ue": "uang muka lahan dilunasi bertahap",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat lahan yang dibayar sebagai aset sampai peralihan hak selesai.",
+     "data": "nilai bayar lahan",
+     "ue": "saldo = bayar − nilai lahan teralih",
+     "sistem": "ERP properti",
+     "fsli": "Uang muka pembelian lahan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf perizinan",
+     "text": "Mengurus izin lokasi, persetujuan lingkungan, dan rencana tapak; biaya perizinan dan pembebasan dikapitalisasi ke biaya perolehan lahan.",
+     "doc": "Izin lokasi, persetujuan lingkungan",
+     "data": "biaya izin, biaya pembebasan",
+     "ue": "biaya perolehan lahan = harga + izin + pembebasan",
+     "_t": "S",
+     "fsli": "Persediaan lahan yang akan dikembangkan"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menggolongkan lahan yang akan dijual sebagai persediaan lahan dan lahan yang akan disewakan sebagai properti investasi.",
+     "data": "nilai lahan per peruntukan",
+     "ue": "persediaan = lahan untuk dijual",
+     "sistem": "ERP properti",
+     "fsli": "Persediaan lahan yang akan dikembangkan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E2",
+   "name": "Perencanaan proyek, anggaran, dan harga",
+   "varian": "kavling siap bangun · rumah tapak · apartemen · ruko dan komersial · kawasan industri",
+   "tujuan": "Menyusun rencana tapak, jumlah dan tipe unit, anggaran biaya (RAB), dan harga jual per tipe dan tahap",
+   "pemicu": "Lahan siap dan izin terbit",
+   "frek": "Per proyek dan per tahap",
+   "ue_ringkas": "Luas jual dan harga per m² dikurangi biaya per m² menentukan margin; anggaran menjadi dasar alokasi biaya ke unit.",
+   "start": "Izin lokasi terbit",
+   "end": "Anggaran biaya dan daftar harga ditetapkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana proyek",
+     "text": "Menyusun rencana tapak dan jumlah unit per tipe, luas bangunan, dan luas tanah.",
+     "doc": "Rencana tapak, daftar unit",
+     "data": "unit per tipe, luas m²",
+     "ue": "luas jual = Σ unit × luas per tipe",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Quantity surveyor",
+     "text": "Menyusun RAB: lahan, pengembangan lahan (jalan, drainase, utilitas), bangunan, fasilitas umum, dan biaya tidak langsung.",
+     "doc": "Anggaran biaya proyek",
+     "data": "biaya per elemen",
+     "ue": "biaya per m² = Σ biaya ÷ luas jual",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Menentukan dasar alokasi biaya bersama (pengembangan lahan dan fasilitas umum) ke unit: luas atau nilai jual relatif.",
+     "doc": "Memo alokasi biaya",
+     "data": "dasar alokasi",
+     "ue": "biaya unit = biaya langsung + porsi biaya bersama",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf pemasaran",
+     "text": "Menetapkan daftar harga per tipe dan tahap peluncuran, dan skema bayar (tunai, bertahap, KPR).",
+     "doc": "Daftar harga, skema bayar",
+     "data": "harga per m², skema",
+     "ue": "harga unit = luas × harga per m²",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer proyek",
+     "text": "Menyetujui anggaran dan target margin proyek serta mengunci jadwal tahap.",
+     "doc": "Persetujuan proyek",
+     "data": "margin target",
+     "ue": "margin = (harga jual − biaya) ÷ harga jual",
+     "sistem": "ERP properti",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E3",
+   "name": "Pemasaran, pemesanan, dan uang muka",
+   "varian": "pemesanan (booking) · uang tanda jadi · perjanjian pendahuluan jual beli",
+   "tujuan": "Memasarkan unit, menerima pemesanan dan uang tanda jadi, dan menandatangani perjanjian jual beli dengan skema pembayaran",
+   "pemicu": "Peluncuran tahap",
+   "frek": "Harian selama penjualan",
+   "ue_ringkas": "Tingkat penjualan unit dan uang muka dari pembeli menentukan pendanaan proyek dan liabilitas kontrak.",
+   "start": "Tahap diluncurkan",
+   "end": "Unit terjual dengan perjanjian dan uang muka",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pemasaran",
+     "text": "Menerima pemesanan dan uang tanda jadi, serta mengunci unit di daftar ketersediaan.",
+     "doc": "Formulir pemesanan, kuitansi",
+     "data": "unit dipesan, uang tanda jadi",
+     "ue": "tingkat penjualan = unit terjual ÷ unit tersedia",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf legal",
+     "text": "Menyiapkan perjanjian pendahuluan jual beli dan menetapkan jadwal pembayaran serta sanksi pembatalan.",
+     "doc": "Perjanjian pendahuluan",
+     "data": "jadwal bayar, denda",
+     "ue": "pembatalan memicu pengembalian sebagian",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan",
+     "text": "Menerima uang muka dan cicilan pembeli serta mencatatnya per unit.",
+     "doc": "Kuitansi, mutasi bank",
+     "data": "uang diterima per unit",
+     "ue": "uang muka kumulatif = Σ penerimaan",
+     "_t": "S",
+     "fsli": "Liabilitas kontrak (uang muka pembeli)"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat uang muka sebagai liabilitas kontrak sampai pengendalian beralih.",
+     "data": "saldo uang muka",
+     "ue": "saldo = penerimaan − pendapatan diakui",
+     "sistem": "ERP properti",
+     "fsli": "Liabilitas kontrak (uang muka pembeli)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menghitung komisi penjualan yang timbul dari perolehan kontrak dan menentukan kapitalisasinya sebagai biaya memperoleh kontrak.",
+     "doc": "Kertas kerja komisi",
+     "data": "komisi, % pemasar",
+     "ue": "komisi = % × harga unit",
+     "fsli": "Aset biaya memperoleh kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Staf pemasaran",
+     "text": "Mencatat pembatalan dan pengembalian dana kepada pembeli beserta denda yang diperhitungkan.",
+     "doc": "Berita acara pembatalan",
+     "data": "unit batal, dana kembali",
+     "ue": "dana kembali = uang diterima − denda",
+     "fsli": "Utang pengembalian pembeli",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan pajak",
+     "text": "Menyetor PPh final atas setiap uang muka dan cicilan yang diterima (tarif × kas diterima); setoran dicatat sebagai pajak final dibayar di muka dan baru menjadi beban saat pendapatan diakui.",
+     "doc": "Bukti setor pajak",
+     "data": "kas diterima, tarif final",
+     "ue": "setor = tarif × kas diterima; saldo = setor − beban diakui",
+     "fsli": "Pajak final dibayar di muka",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E4",
+   "name": "Pembangunan: infrastruktur, bangunan, dan kontraktor",
+   "varian": "pengembangan lahan (jalan, drainase, utilitas) · bangunan oleh kontraktor · fasilitas umum dan sosial",
+   "tujuan": "Membangun kawasan dan unit lewat kontraktor, memantau kemajuan fisik, dan mencatat biaya pengembangan per proyek",
+   "pemicu": "Persetujuan proyek dan kontrak kontraktor",
+   "frek": "Bulanan (progres); tahap per tahap",
+   "ue_ringkas": "Biaya per m² dan kemajuan fisik menentukan biaya proyek terjadi dan persentase penyelesaian.",
+   "start": "Kontrak kontraktor ditandatangani",
+   "end": "Unit dan infrastruktur selesai",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer konstruksi",
+     "text": "Menunjuk kontraktor lewat tender dan menetapkan kontrak (harga tetap atau per satuan) dan jadwal.",
+     "doc": "Kontrak konstruksi",
+     "data": "nilai kontrak, jadwal",
+     "ue": "komitmen = Σ nilai kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Pengawas lapangan",
+     "text": "Memeriksa progres fisik bulanan per paket dan menyetujui sertifikat pembayaran.",
+     "doc": "Sertifikat progres",
+     "data": "% progres fisik",
+     "ue": "termin = % progres × nilai kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan proyek",
+     "text": "Menerima tagihan kontraktor, menahan retensi, dan mencatat uang muka kontraktor.",
+     "doc": "Tagihan kontraktor, retensi",
+     "data": "tagihan, retensi, uang muka",
+     "ue": "bayar neto = tagihan − retensi − porsi uang muka",
+     "fsli": "Utang retensi kontraktor",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem membebankan biaya konstruksi dan pengembangan lahan ke proyek sebagai persediaan properti dalam pengembangan.",
+     "data": "biaya terjadi",
+     "ue": "persediaan += biaya terjadi",
+     "sistem": "ERP properti",
+     "fsli": "Persediaan properti dalam pengembangan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Mengalokasikan biaya bersama (infrastruktur, fasum) ke unit memakai dasar yang ditetapkan, dan mengestimasi sisa biaya.",
+     "doc": "Kertas kerja alokasi, estimasi sisa",
+     "data": "biaya terjadi, sisa biaya",
+     "ue": "% penyelesaian = biaya terjadi ÷ estimasi biaya total",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Mengkapitalisasi bunga pinjaman proyek selama pembangunan aset kualifikasi: pada mode titik waktu sampai serah terima; pada mode sepanjang waktu hanya untuk unit yang belum terjual.",
+     "doc": "Kertas kerja bunga",
+     "data": "bunga, rata-rata pengeluaran",
+     "ue": "bunga kapitalisasi = tarif × pengeluaran rata-rata",
+     "fsli": "Bunga dikapitalisasi ke persediaan properti",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pencatatan",
+     "actor": "Pengawas lapangan",
+     "text": "Mencatat serah terima pekerjaan dan masa pemeliharaan; sisa retensi menunggu akhir masa.",
+     "doc": "Berita acara serah terima pekerjaan",
+     "data": "tanggal serah, masa pemeliharaan",
+     "ue": "retensi dibayar akhir masa pemeliharaan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E5",
+   "name": "Pengakuan pendapatan penjualan properti",
+   "varian": "pengakuan sepanjang waktu · pengakuan pada saat serah terima",
+   "tujuan": "Menentukan saat pendapatan penjualan unit diakui sesuai pengalihan pengendalian dan menghitung beban pokok per unit",
+   "pemicu": "Perubahan status unit atau akhir bulan",
+   "frek": "Bulanan",
+   "ue_ringkas": "Pendapatan = harga jual unit pada titik atau sepanjang waktu; beban pokok = biaya unit; selisih dengan uang muka membentuk aset atau liabilitas kontrak.",
+   "start": "Unit terjual dan progres tercatat",
+   "end": "Pendapatan dan beban pokok diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Akuntan proyek",
+     "text": "Menetapkan bawaan pengakuan: titik waktu saat serah terima unit (berita acara). Mode sepanjang waktu hanya bila syarat PSAK 115 terpenuhi (hak bayar atas pekerjaan selesai, aset tanpa penggunaan alternatif).",
+     "doc": "Memo pengakuan pendapatan",
+     "data": "jenis kontrak",
+     "ue": "bawaan: pendapatan = harga unit saat serah; mode sepanjang waktu: % penyelesaian × harga",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Menghitung pendapatan periode: unit yang sudah diserahkan × harga (bawaan titik waktu); pada mode sepanjang waktu % penyelesaian × harga kontrak dikurangi pendapatan lalu.",
+     "doc": "Kertas kerja pendapatan",
+     "data": "% penyelesaian, unit serah",
+     "ue": "bawaan: Σ unit serah × harga; mode: %selesai × harga − pendapatan lalu",
+     "fsli": "Pendapatan penjualan properti",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Menghitung beban pokok per unit dari biaya langsung dan porsi biaya bersama yang teralokasi.",
+     "doc": "Kertas kerja beban pokok",
+     "data": "biaya unit",
+     "ue": "beban pokok = biaya unit × % diakui",
+     "fsli": "Beban pokok penjualan properti",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Membandingkan pendapatan diakui dengan tagihan atau uang muka kumulatif untuk menentukan aset atau liabilitas kontrak.",
+     "doc": "Posisi kontrak",
+     "data": "pendapatan kumulatif, uang diterima",
+     "ue": "aset kontrak = pendapatan − uang muka bila positif",
+     "fsli": "Aset kontrak (tagihan belum ditagih)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menutup biaya persediaan properti yang sudah dibebankan dan menyajikan sisa persediaan.",
+     "data": "sisa persediaan",
+     "ue": "sisa = biaya terjadi − beban pokok",
+     "sistem": "ERP properti",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Mengamortisasi biaya memperoleh kontrak (komisi yang dikapitalisasi) sebanding dengan pengakuan pendapatan unit terkait.",
+     "doc": "Jadwal amortisasi komisi",
+     "data": "komisi dikapitalisasi, % diakui",
+     "ue": "amortisasi = komisi unit × % pendapatan diakui",
+     "fsli": "Amortisasi biaya memperoleh kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Menilai komponen pendanaan signifikan atas uang muka pembeli: bila jarak penerimaan dan pengakuan melebihi 12 bulan, liabilitas kontrak diakresi dengan tarif diskonto dan bunganya diakui sebagai beban pendanaan.",
+     "doc": "Kertas kerja komponen pendanaan",
+     "data": "uang muka, jarak waktu, tarif diskonto",
+     "ue": "beban pendanaan = saldo uang muka × tarif diskonto × waktu",
+     "fsli": "Beban bunga komponen pendanaan atas uang muka",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E6",
+   "name": "Serah terima, KPR, sertifikat, dan pajak final",
+   "varian": "pencairan KPR · serah terima unit · pemecahan sertifikat · pajak penghasilan final dan BPHTB",
+   "tujuan": "Menerima pencairan KPR dari bank, menyerahkan unit, memproses sertifikat, dan membayar pajak final atas pengalihan",
+   "pemicu": "Unit selesai dan pembeli memenuhi syarat",
+   "frek": "Per unit",
+   "ue_ringkas": "Pencairan KPR menutup piutang pembeli; pajak final mengikuti pengalihan; sertifikat menjadi syarat penagihan akhir.",
+   "start": "Unit selesai dibangun",
+   "end": "Unit diserahkan dan sertifikat diproses",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf KPR",
+     "text": "Mengajukan berkas pembeli ke bank dan memantau persetujuan kredit pemilikan rumah.",
+     "doc": "Berkas KPR",
+     "data": "unit, plafon",
+     "ue": "pencairan = plafon disetujui",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf keuangan",
+     "text": "Menerima pencairan KPR dari bank dan melunasi sisa harga unit.",
+     "doc": "Bukti pencairan",
+     "data": "dana KPR diterima",
+     "ue": "piutang pembeli = harga − uang muka − KPR cair",
+     "fsli": "Piutang pembeli unit",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf serah terima",
+     "text": "Menyerahkan unit setelah inspeksi bersama pembeli dan menandatangani berita acara serah terima.",
+     "doc": "Berita acara serah terima",
+     "data": "tanggal serah, cacat tercatat",
+     "ue": "pengendalian beralih saat serah terima",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan pajak",
+     "text": "Menghitung beban PPh final saat pendapatan diakui atas pengalihan hak (tarif × pendapatan) dan mengurangkannya dari saldo pajak final dibayar di muka; BPHTB menjadi beban pembeli.",
+     "doc": "Kertas kerja pajak final",
+     "data": "nilai pengalihan, tarif",
+     "ue": "beban final = tarif × pendapatan diakui; saldo = setor − beban",
+     "fsli": "Beban pajak final atas penjualan properti",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf legal",
+     "text": "Memproses pemecahan sertifikat dan akta jual beli, dan mencatat unit yang sertifikatnya belum terbit.",
+     "doc": "Daftar progres sertifikat",
+     "data": "unit bersertifikat",
+     "ue": "penahanan dana akhir sampai sertifikat terbit",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menutup uang muka dan mengurangi piutang pembeli seiring pembayaran.",
+     "data": "saldo piutang",
+     "ue": "saldo = harga − diterima",
+     "sistem": "ERP properti",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E7",
+   "name": "Properti investasi dan pendapatan sewa",
+   "varian": "mal dan perkantoran · apartemen sewa · gudang dan kawasan industri sewa",
+   "tujuan": "Memelihara dan menyewakan properti milik sendiri yang menghasilkan pendapatan berulang, termasuk service charge",
+   "pemicu": "Unit sewa tersedia",
+   "frek": "Bulanan",
+   "ue_ringkas": "Pendapatan sewa = luas terisi × tarif; okupansi dan tarif rata-rata menggerakkan pendapatan berulang (kapasitas × waktu).",
+   "start": "Unit sewa tersedia",
+   "end": "Sewa ditagih dan properti dinilai",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf leasing",
+     "text": "Memasarkan dan menandatangani perjanjian sewa dengan tarif, masa, dan deposit.",
+     "doc": "Perjanjian sewa",
+     "data": "luas, tarif, masa",
+     "ue": "sewa bulanan = luas × tarif",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf penagihan",
+     "text": "Menagih sewa dan service charge bulanan serta menerima deposit.",
+     "doc": "Faktur sewa, kuitansi deposit",
+     "data": "tagihan bulanan, deposit",
+     "ue": "pendapatan sewa = luas terisi × tarif efektif",
+     "fsli": "Pendapatan sewa dan service charge",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat uang jaminan sewa yang diterima sebagai liabilitas.",
+     "data": "saldo deposit",
+     "ue": "saldo = deposit diterima − dikembalikan",
+     "sistem": "ERP properti",
+     "fsli": "Liabilitas uang jaminan sewa",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menilai properti investasi dengan model biaya atau nilai wajar dan mencatat penyusutan atau perubahan nilai wajar ke laba rugi.",
+     "doc": "Memo penilaian",
+     "data": "nilai buku, nilai wajar",
+     "ue": "penyusutan = biaya ÷ umur manfaat",
+     "fsli": "Properti investasi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menghitung beban operasi properti (pemeliharaan, listrik, keamanan) dan pemulihan dari penyewa.",
+     "doc": "Kertas kerja beban operasi",
+     "data": "beban operasi, pemulihan",
+     "ue": "NOI = pendapatan − beban operasi",
+     "fsli": "Beban operasi properti",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan pajak",
+     "text": "Menghitung PPh final atas sewa tanah dan bangunan (tarif × sewa diterima) dan menyetornya; beban diakui bersama pendapatan sewa.",
+     "doc": "Bukti setor pajak sewa",
+     "data": "sewa diterima, tarif final",
+     "ue": "pajak final sewa = tarif × sewa diterima",
+     "fsli": "Beban pajak final atas sewa",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E8",
+   "name": "Garansi, pemeliharaan, dan penutupan proyek",
+   "varian": "garansi bangunan · pemeliharaan kawasan · penutupan tahap dan proyek",
+   "tujuan": "Menangani cacat selama masa garansi, mengelola iuran pengelolaan kawasan, dan menutup proyek dengan menghitung biaya sebenarnya",
+   "pemicu": "Masa garansi berjalan dan tahap selesai",
+   "frek": "Bulanan; saat penutupan proyek",
+   "ue_ringkas": "Provisi garansi dan sisa biaya proyek menutup margin akhir; selisih dengan anggaran menjadi pelajaran proyek berikutnya.",
+   "start": "Unit diserahkan",
+   "end": "Proyek ditutup dan margin akhir tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf layanan pembeli",
+     "text": "Menerima keluhan cacat bangunan dan menjadwalkan perbaikan selama masa garansi.",
+     "doc": "Formulir keluhan",
+     "data": "jumlah keluhan, jenis cacat",
+     "ue": "tingkat klaim = keluhan ÷ unit serah",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Mengestimasi provisi garansi bangunan dari riwayat klaim dan unit yang masih dalam masa garansi; beban garansi diakui saat unit diserahkan (beban pokok).",
+     "doc": "Memo provisi garansi",
+     "data": "estimasi biaya per unit",
+     "ue": "provisi = unit serah × biaya garansi per unit",
+     "fsli": "Provisi garansi bangunan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf pengelola kawasan",
+     "text": "Menagih iuran pengelolaan lingkungan dan mencatat biaya pemeliharaan fasilitas umum sebelum diserahkan ke pengelola.",
+     "doc": "Faktur iuran pengelolaan",
+     "data": "iuran, biaya pemeliharaan",
+     "ue": "defisit pengelolaan = biaya − iuran",
+     "_t": "S",
+     "fsli": "Pendapatan iuran pengelolaan lingkungan"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Menutup proyek: membandingkan biaya sebenarnya dengan anggaran, menyesuaikan beban pokok yang sudah diakui, dan melepas sisa retensi dan provisi.",
+     "doc": "Laporan penutupan proyek",
+     "data": "biaya sebenarnya, anggaran",
+     "ue": "selisih margin = anggaran − aktual",
+     "fsli": "Utang retensi kontraktor",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem melaporkan margin proyek akhir dan saldo yang tersisa per proyek.",
+     "data": "margin proyek",
+     "ue": "margin = pendapatan − beban pokok",
+     "sistem": "ERP properti",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan penjualan properti (bawaan titik waktu saat serah) − (lahan + konstruksi + biaya bersama + bunga dikapitalisasi + beban garansi) per m² × luas jual, ditambah NOI properti sewa. Di luar HPP: PPh final, amortisasi komisi, beban pendanaan, pemasaran, bunga lain.",
+  "nodes": [
+   {
+    "id": "gm",
+    "parent": null,
+    "label": "Laba kotor",
+    "formula": "pendapatan penjualan properti − beban pokok + NOI properti sewa",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E5.2; PR-E5.3",
+    "_t": "N",
+    "i": "gm",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "rev",
+    "parent": "gm",
+    "label": "Pendapatan penjualan properti",
+    "formula": "unit × harga ≈ luas jual × harga per m²",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "PR-E5.2",
+    "fsli": "Pendapatan penjualan properti",
+    "_t": "N",
+    "i": "rev"
+   },
+   {
+    "id": "psm",
+    "parent": "rev",
+    "label": "Harga per m²",
+    "formula": "harga unit ÷ luas",
+    "unit": "Rp/m²",
+    "lever": "harga",
+    "steps": "PR-E2.4; PR-E3.1",
+    "_t": "N",
+    "i": "psm"
+   },
+   {
+    "id": "area",
+    "parent": "rev",
+    "label": "Luas jual",
+    "formula": "Σ unit × luas per tipe",
+    "unit": "m²",
+    "lever": "volume",
+    "steps": "PR-E2.1",
+    "_t": "N",
+    "i": "area"
+   },
+   {
+    "id": "sell",
+    "parent": "rev",
+    "label": "Tingkat penjualan",
+    "formula": "unit terjual ÷ unit tersedia",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E3.1",
+    "_t": "N",
+    "i": "sell"
+   },
+   {
+    "id": "cogs",
+    "parent": "gm",
+    "label": "Beban pokok penjualan",
+    "formula": "biaya unit × % diakui",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E5.3",
+    "fsli": "Beban pokok penjualan properti",
+    "_t": "N",
+    "i": "cogs"
+   },
+   {
+    "id": "land",
+    "parent": "cogs",
+    "label": "Lahan per m²",
+    "formula": "biaya perolehan lahan ÷ luas jual",
+    "unit": "Rp/m²",
+    "lever": "biaya",
+    "steps": "PR-E1.4; PR-E1.5",
+    "fsli": "Persediaan lahan yang akan dikembangkan",
+    "_t": "N",
+    "i": "land"
+   },
+   {
+    "id": "con",
+    "parent": "cogs",
+    "label": "Konstruksi per m²",
+    "formula": "biaya kontraktor ÷ luas bangun",
+    "unit": "Rp/m²",
+    "lever": "biaya",
+    "steps": "PR-E4.2; PR-E4.4",
+    "fsli": "Persediaan properti dalam pengembangan",
+    "_t": "N",
+    "i": "con"
+   },
+   {
+    "id": "infra",
+    "parent": "cogs",
+    "label": "Biaya bersama per m²",
+    "formula": "(infrastruktur + fasum) ÷ luas jual",
+    "unit": "Rp/m²",
+    "lever": "biaya",
+    "steps": "PR-E2.3; PR-E4.5",
+    "_t": "N",
+    "i": "infra"
+   },
+   {
+    "id": "int",
+    "parent": "cogs",
+    "label": "Bunga kapitalisasi per m²",
+    "formula": "bunga kapitalisasi ÷ luas jual",
+    "unit": "Rp/m²",
+    "lever": "biaya",
+    "steps": "PR-E4.6",
+    "fsli": "Bunga dikapitalisasi ke persediaan properti",
+    "_t": "N",
+    "i": "int"
+   },
+   {
+    "id": "comm",
+    "parent": "gm",
+    "label": "Memo: komisi per unit (dikapitalisasi, diamortisasi sebanding pendapatan)",
+    "formula": "% × harga unit",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E3.5; PR-E5.6",
+    "fsli": "Aset biaya memperoleh kontrak",
+    "_t": "N",
+    "i": "comm"
+   },
+   {
+    "id": "pct",
+    "parent": "rev",
+    "label": "Persentase penyelesaian",
+    "formula": "biaya terjadi ÷ estimasi biaya total",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E4.5",
+    "_t": "N",
+    "i": "pct"
+   },
+   {
+    "id": "tax",
+    "parent": "gm",
+    "label": "Memo: pajak final (di bawah laba kotor)",
+    "formula": "tarif × pendapatan diakui; setor = tarif × kas diterima",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E3.7; PR-E6.4",
+    "fsli": "Beban pajak final atas penjualan properti",
+    "_t": "N",
+    "i": "tax"
+   },
+   {
+    "id": "wc",
+    "parent": "gm",
+    "label": "Memo: modal kerja proyek",
+    "formula": "persediaan properti + aset kontrak − uang muka pembeli",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "PR-E3.4; PR-E4.4; PR-E5.4",
+    "fsli": "Liabilitas kontrak (uang muka pembeli)",
+    "_t": "N",
+    "i": "wc"
+   },
+   {
+    "id": "rent",
+    "parent": "gm",
+    "label": "NOI properti sewa",
+    "formula": "luas terisi × tarif − beban operasi",
+    "unit": "Rp/bulan",
+    "lever": "hasil",
+    "steps": "PR-E7.2; PR-E7.5",
+    "fsli": "Pendapatan sewa dan service charge",
+    "_t": "N",
+    "i": "rent"
+   },
+   {
+    "id": "war",
+    "parent": "cogs",
+    "label": "Beban garansi per unit",
+    "formula": "provisi ÷ unit serah",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E8.2",
+    "fsli": "Beban garansi bangunan",
+    "_t": "N",
+    "i": "war"
+   },
+   {
+    "id": "fin",
+    "parent": "gm",
+    "label": "Memo: komponen pendanaan atas uang muka",
+    "formula": "saldo uang muka × tarif diskonto × waktu",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "PR-E5.7",
+    "fsli": "Beban bunga komponen pendanaan atas uang muka",
+    "_t": "N",
+    "i": "fin"
+   },
+   {
+    "id": "cx",
+    "parent": "rent",
+    "label": "Penyusutan atau perubahan nilai wajar properti investasi",
+    "formula": "biaya ÷ umur manfaat atau Δ nilai wajar",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E7.4",
+    "fsli": "Beban penyusutan atau perubahan nilai wajar properti investasi",
+    "_t": "N",
+    "i": "cx"
+   },
+   {
+    "id": "mgmt",
+    "parent": "gm",
+    "label": "Iuran pengelolaan dan uang hangus pembatalan",
+    "formula": "iuran − biaya pemeliharaan; denda pembatalan",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E8.3; PR-E3.6",
+    "fsli": "Pendapatan iuran pengelolaan lingkungan",
+    "_t": "N",
+    "i": "mgmt"
+   }
+  ],
+  "catatan": "Margin properti ditentukan harga per m² dan biaya per m² (lahan, konstruksi, biaya bersama); laju penjualan dan uang muka menentukan kebutuhan pendanaan, sehingga modal kerja dan liabilitas kontrak perlu dibaca bersama."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan penjualan properti",
+    "lk": "P&L",
+    "steps": "PR-E5.2",
+    "driver": "bawaan: unit serah × harga; mode sepanjang waktu: % penyelesaian × harga kontrak",
+    "var": "unit terjual, harga per m²",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok penjualan properti",
+    "lk": "P&L",
+    "steps": "PR-E5.3",
+    "driver": "biaya unit × % diakui",
+    "var": "biaya per m², unit serah",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan sewa dan service charge",
+    "lk": "P&L",
+    "steps": "PR-E7.2",
+    "driver": "luas terisi × tarif efektif",
+    "var": "okupansi, tarif sewa",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban operasi properti",
+    "lk": "P&L",
+    "steps": "PR-E7.5",
+    "driver": "pemeliharaan + utilitas + keamanan − pemulihan",
+    "var": "beban operasi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pajak final atas penjualan properti",
+    "lk": "P&L",
+    "steps": "PR-E6.4",
+    "driver": "tarif × nilai pengalihan",
+    "var": "tarif final",
+    "_t": "R"
+   },
+   {
+    "fsli": "Uang muka pembelian lahan",
+    "lk": "BS",
+    "steps": "PR-E1.3",
+    "driver": "uang bayar − lahan teralih",
+    "var": "uang muka lahan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan lahan yang akan dikembangkan",
+    "lk": "BS",
+    "steps": "PR-E1.4; PR-E1.5",
+    "driver": "luas × harga perolehan",
+    "var": "luas lahan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan properti dalam pengembangan",
+    "lk": "BS",
+    "steps": "PR-E4.4",
+    "driver": "biaya terjadi proyek",
+    "var": "biaya terjadi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Bunga dikapitalisasi ke persediaan properti",
+    "lk": "BS",
+    "steps": "PR-E4.6",
+    "driver": "tarif × pengeluaran rata-rata",
+    "var": "bunga pinjaman",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset biaya memperoleh kontrak",
+    "lk": "BS",
+    "steps": "PR-E3.5",
+    "driver": "% komisi × harga unit",
+    "var": "komisi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset kontrak (tagihan belum ditagih)",
+    "lk": "BS",
+    "steps": "PR-E5.4",
+    "driver": "pendapatan kumulatif − uang muka",
+    "var": "aset kontrak",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas kontrak (uang muka pembeli)",
+    "lk": "BS",
+    "steps": "PR-E3.3; PR-E3.4",
+    "driver": "uang diterima − pendapatan diakui + akresi pendanaan",
+    "var": "uang muka pembeli",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang pengembalian pembeli",
+    "lk": "BS",
+    "steps": "PR-E3.6",
+    "driver": "uang diterima − denda",
+    "var": "pembatalan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang retensi kontraktor",
+    "lk": "BS",
+    "steps": "PR-E4.3; PR-E8.4",
+    "driver": "% retensi × tagihan",
+    "var": "retensi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang pembeli unit",
+    "lk": "BS",
+    "steps": "PR-E6.2",
+    "driver": "harga − uang muka − KPR cair",
+    "var": "piutang KPR",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas uang jaminan sewa",
+    "lk": "BS",
+    "steps": "PR-E7.3",
+    "driver": "deposit diterima − dikembalikan",
+    "var": "deposit",
+    "_t": "R"
+   },
+   {
+    "fsli": "Properti investasi",
+    "lk": "BS",
+    "steps": "PR-E7.4",
+    "driver": "biaya − penyusutan atau nilai wajar",
+    "var": "nilai properti",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi garansi bangunan",
+    "lk": "BS",
+    "steps": "PR-E8.2",
+    "driver": "unit serah × biaya garansi per unit",
+    "var": "tingkat klaim",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pajak final dibayar di muka",
+    "lk": "BS",
+    "steps": "PR-E3.7; PR-E6.4",
+    "driver": "setor (tarif × kas diterima) − beban diakui",
+    "var": "kas diterima, tarif final",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pajak final atas sewa",
+    "lk": "P&L",
+    "steps": "PR-E7.6",
+    "driver": "tarif × sewa diterima",
+    "var": "tarif final sewa",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penyusutan atau perubahan nilai wajar properti investasi",
+    "lk": "P&L",
+    "steps": "PR-E7.4",
+    "driver": "biaya ÷ umur manfaat atau Δ nilai wajar",
+    "var": "umur manfaat, nilai wajar",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban garansi bangunan",
+    "lk": "P&L",
+    "steps": "PR-E8.2",
+    "driver": "unit serah × biaya garansi per unit",
+    "var": "tingkat klaim",
+    "_t": "R"
+   },
+   {
+    "fsli": "Amortisasi biaya memperoleh kontrak",
+    "lk": "P&L",
+    "steps": "PR-E3.5; PR-E5.6",
+    "driver": "komisi unit × % pendapatan diakui",
+    "var": "komisi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan uang hangus pembatalan",
+    "lk": "P&L",
+    "steps": "PR-E3.6",
+    "driver": "uang diterima yang tidak dikembalikan (denda)",
+    "var": "tingkat pembatalan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan iuran pengelolaan lingkungan",
+    "lk": "P&L",
+    "steps": "PR-E8.3",
+    "driver": "iuran × unit terhuni",
+    "var": "tarif iuran",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban bunga komponen pendanaan atas uang muka",
+    "lk": "P&L",
+    "steps": "PR-E5.7",
+    "driver": "saldo uang muka × tarif diskonto × waktu",
+    "var": "tarif diskonto, jarak waktu",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Pendapatan model = pendapatan di buku besar",
+    "model": "Σ unit (% penyelesaian × harga) dari kertas kerja PR-E5.2",
+    "lapor": "Akun pendapatan penjualan properti di buku besar",
+    "selisih": "Selisih = unit atau tahap belum dimasukkan",
+    "status": "usulan"
+   },
+   {
+    "cek": "Uang muka pembeli = penerimaan bank dikurangi pendapatan",
+    "model": "Σ penerimaan per unit (PR-E3.3) − pendapatan diakui",
+    "lapor": "Saldo liabilitas kontrak dan mutasi rekening koran",
+    "selisih": "Selisih = penerimaan tak terpetakan ke unit",
+    "status": "usulan"
+   },
+   {
+    "cek": "Biaya persediaan properti = tagihan kontraktor dan biaya lain terbayar",
+    "model": "Σ biaya terjadi per proyek (PR-E4.4)",
+    "lapor": "Akun persediaan properti di buku besar dan sertifikat progres",
+    "selisih": "Selisih = tagihan belum dicatat atau biaya salah proyek",
+    "status": "usulan"
+   },
+   {
+    "cek": "Unit serah terima model = register berita acara",
+    "model": "Σ unit serah dasar pendapatan dan beban pokok (PR-E5.2)",
+    "lapor": "Register berita acara serah terima dan daftar sertifikat",
+    "selisih": "Selisih = unit diakui tanpa berita acara atau berita acara belum dicatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan sewa model = pendapatan di buku besar",
+    "model": "m² terisi × tarif efektif (PR-E7.2)",
+    "lapor": "Akun pendapatan sewa dan daftar penyewa",
+    "selisih": "Selisih = unit terisi tak ditagih",
+    "status": "usulan"
+   },
+   {
+    "cek": "KPR cair model = mutasi rekening koran",
+    "model": "Σ KPR cair per unit (PR-E6.2)",
+    "lapor": "Penerimaan dari bank pemberi KPR di rekening koran",
+    "selisih": "Selisih = pencairan belum dipetakan ke unit atau ditahan bank",
+    "status": "usulan"
+   },
+   {
+    "cek": "PPh final disetor model = bukti setor",
+    "model": "Tarif × kas diterima (PR-E3.7)",
+    "lapor": "Bukti setor pajak dan saldo pajak final dibayar di muka di buku besar",
+    "selisih": "Selisih = tarif atau dasar kas salah",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Belum ada angka klien. Persediaan properti disajikan per proyek; bunga dikapitalisasi terpisah dari biaya konstruksi. Pajak final disetor atas kas diterima dan menjadi beban saat pendapatan diakui; selisihnya adalah aset pajak final dibayar di muka. Tarif final dan syarat pengakuan sepanjang waktu perlu dikonfirmasi ke aturan berlaku."
+ }
+}

@@ -1,0 +1,13 @@
+# PRD-14 benih 2
+ASUMSI saldo pembuka (dikosongkan di fase A): 0: 
+Isian pembuka (ASUMSI/AKTUAL register cabang BULAN_PERTAMA) diisi dari akhir fase A di fase B: L1.11.AKUM_AWAL, L1.11.HARGA_AWAL
+FASE A (saldo awal nol, 2027-01..2027-06) CEK_NERACA: 2027-01=0.0000000008 ; 2027-02=0.000000007 ; 2027-03=0.000000007 ; 2027-04=0.00000001 ; 2027-05=-0.00000001 ; 2027-06=-0.00000002
+galat mode ketat (bagi nol = galat) di jalur CEK_NERACA: 1
+  galat | L2.E3.HARGA_RATA | batu kapur dan tanah liat | 2027-01 | pembagian dengan nol
+peringatan: 4
+  L2.E3.STOK_JADI_TARGET: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+  L2.E3.STOK_IKUTAN_TARGET: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+  L2.E3.STOK_TARGET: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+  L2.E3.PITA_TARGET_UNIT: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+FASE B (saldo awal = akhir fase A: 132 sel saldo, 4 sel ASUMSI pembuka; 2028-01..2028-06) CEK_NERACA: 2028-01=-0.00000002 ; 2028-02=-0.00000002 ; 2028-03=-0.00000002 ; 2028-04=-0.00000003 ; 2028-05=-0.00000003 ; 2028-06=0
+waktu 4.3 dtk

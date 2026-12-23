@@ -1,0 +1,484 @@
+id,indeks,periode,nilai
+L2.E4.POP,h=kelompok penggemukan sapi,2027-01,157.600000
+L2.E4.PANEN,h=kelompok penggemukan sapi,2027-01,39.400000
+L2.E4.EKOR_HARI,h=kelompok penggemukan sapi,2027-01,5542.800000
+L2.E4.UMUR,h=kelompok penggemukan sapi,2027-01,431.000000
+L2.E4.BOBOT,h=kelompok penggemukan sapi,2027-01,387.200000
+L2.E4.PANEN_KG,h=kelompok penggemukan sapi,2027-01,15255.680000
+L2.E4.HASIL_KG,h=kelompok penggemukan sapi,2027-01,0.000000
+L2.E4.OVH_GERAK,h=kelompok penggemukan sapi,2027-01,2225988.480000
+L2.E4.OVH_H,h=kelompok penggemukan sapi,2027-01,26426296.015862
+L2.E4.UPAH_H,h=kelompok penggemukan sapi,2027-01,9529164.429769
+L2.E4.BELI_MASUK,h=kelompok penggemukan sapi,2027-01,0.000000
+L2.E4.KAPITAL,h=kelompok penggemukan sapi,2027-01,277366985.702098
+L2.E4.BIAYA_EKOR,h=kelompok penggemukan sapi,2027-01,17386834.928510
+L2.E4.KEMATIAN_RP,h=kelompok penggemukan sapi,2027-01,52160504.785531
+L2.E4.PANEN_RP,h=kelompok penggemukan sapi,2027-01,685041296.183313
+L2.E4.AMORT,h=kelompok penggemukan sapi,2027-01,0.000000
+L2.E4.BIO_BIAYA,h=kelompok penggemukan sapi,2027-01,2740165184.733253
+L2.E4.ADJ_NW,h=kelompok penggemukan sapi,2027-01,229835586.266699
+L2.E4.UBAH_NW,h=kelompok penggemukan sapi,2027-01,47294482.833373
+L2.E4.BIAYA_PLASMA,h=kelompok penggemukan sapi,2027-01,0.000000
+L2.E4.PDPT_AFKIR,h=kelompok penggemukan sapi,2027-01,18585600.000000
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=hijauan,2027-01,78569.190000
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=konsentrat,2027-01,29257.669800
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=silase,2027-01,28015.528320
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=mineral dan premiks,2027-01,997.704000
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=obat dan vitamin,2027-01,110.856000
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=vaksin,2027-01,0.000000
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=alas kandang,2027-01,2771.400000
+L2.E4.POP,h=kelompok induk perah,2027-01,119.040000
+L2.E4.PANEN,h=kelompok induk perah,2027-01,0.000000
+L2.E4.EKOR_HARI,h=kelompok induk perah,2027-01,3705.120000
+L2.E4.UMUR,h=kelompok induk perah,2027-01,1531.000000
+L2.E4.BOBOT,h=kelompok induk perah,2027-01,451.550000
+L2.E4.PANEN_KG,h=kelompok induk perah,2027-01,0.000000
+L2.E4.HASIL_KG,h=kelompok induk perah,2027-01,51519.693600
+L2.E4.OVH_GERAK,h=kelompok induk perah,2027-01,1487976.192000
+L2.E4.OVH_H,h=kelompok induk perah,2027-01,41465285.029921
+L2.E4.UPAH_H,h=kelompok induk perah,2027-01,31849153.597484
+L2.E4.BELI_MASUK,h=kelompok induk perah,2027-01,0.000000
+L2.E4.KAPITAL,h=kelompok induk perah,2027-01,0.000000
+L2.E4.BIAYA_EKOR,h=kelompok induk perah,2027-01,20000000.000000
+L2.E4.KEMATIAN_RP,h=kelompok induk perah,2027-01,19200000.000000
+L2.E4.PANEN_RP,h=kelompok induk perah,2027-01,0.000000
+L2.E4.AMORT,h=kelompok induk perah,2027-01,42579692.307692
+L2.E4.BIO_BIAYA,h=kelompok induk perah,2027-01,2338220307.692307
+L2.E4.ADJ_NW,h=kelompok induk perah,2027-01,0.000000
+L2.E4.UBAH_NW,h=kelompok induk perah,2027-01,0.000000
+L2.E4.BIAYA_PLASMA,h=kelompok induk perah,2027-01,0.000000
+L2.E4.PDPT_AFKIR,h=kelompok induk perah,2027-01,0.000000
+L2.E4.PAKAI,h=kelompok induk perah|m=hijauan,2027-01,124492.032000
+L2.E4.PAKAI,h=kelompok induk perah|m=konsentrat,2027-01,24338.192256
+L2.E4.PAKAI,h=kelompok induk perah|m=silase,2027-01,42540.705792
+L2.E4.PAKAI,h=kelompok induk perah|m=mineral dan premiks,2027-01,1185.638400
+L2.E4.PAKAI,h=kelompok induk perah|m=obat dan vitamin,2027-01,111.153600
+L2.E4.PAKAI,h=kelompok induk perah|m=vaksin,2027-01,7.410240
+L2.E4.PAKAI,h=kelompok induk perah|m=alas kandang,2027-01,3705.120000
+L2.E4.POP,h=kelompok kambing dan domba,2027-01,351.000000
+L2.E4.PANEN,h=kelompok kambing dan domba,2027-01,39.000000
+L2.E4.EKOR_HARI,h=kelompok kambing dan domba,2027-01,11640.500000
+L2.E4.UMUR,h=kelompok kambing dan domba,2027-01,331.000000
+L2.E4.BOBOT,h=kelompok kambing dan domba,2027-01,32.480000
+L2.E4.PANEN_KG,h=kelompok kambing dan domba,2027-01,1266.720000
+L2.E4.HASIL_KG,h=kelompok kambing dan domba,2027-01,4358.203200
+L2.E4.OVH_GERAK,h=kelompok kambing dan domba,2027-01,4674824.800000
+L2.E4.OVH_H,h=kelompok kambing dan domba,2027-01,34577809.784693
+L2.E4.UPAH_H,h=kelompok kambing dan domba,2027-01,12007386.722746
+L2.E4.BELI_MASUK,h=kelompok kambing dan domba,2027-01,0.000000
+L2.E4.KAPITAL,h=kelompok kambing dan domba,2027-01,64551394.397278
+L2.E4.BIAYA_EKOR,h=kelompok kambing dan domba,2027-01,1661378.485993
+L2.E4.KEMATIAN_RP,h=kelompok kambing dan domba,2027-01,16613784.859932
+L2.E4.PANEN_RP,h=kelompok kambing dan domba,2027-01,64793760.953735
+L2.E4.AMORT,h=kelompok kambing dan domba,2027-01,4519364.826523
+L2.E4.BIO_BIAYA,h=kelompok kambing dan domba,2027-01,578624483.757088
+L2.E4.ADJ_NW,h=kelompok kambing dan domba,2027-01,0.000000
+L2.E4.UBAH_NW,h=kelompok kambing dan domba,2027-01,0.000000
+L2.E4.BIAYA_PLASMA,h=kelompok kambing dan domba,2027-01,3800160.000000
+L2.E4.PDPT_AFKIR,h=kelompok kambing dan domba,2027-01,2436000.000000
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=hijauan,2027-01,44001.090000
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=konsentrat,2027-01,4915.550340
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=silase,2027-01,3486.562560
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=mineral dan premiks,2027-01,279.372000
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=obat dan vitamin,2027-01,116.405000
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=vaksin,2027-01,11.640500
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=alas kandang,2027-01,1164.050000
+L2.E4.UTIL_RATA,,2027-01,0.751923
+L2.E4.JAM_KURANG,s=pen penggemukan,2027-01,0.000000
+L2.E4.JAM_KURANG,s=kandang induk perah,2027-01,198.280000
+L2.E4.JAM_KURANG,s=kandang kambing dan domba,2027-01,0.000000
+L2.E4.STOK_TARGET,m=hijauan,2027-01,21101.391737
+L2.E4.BELI_RP,m=hijauan,2027-01,145898222.242020
+L2.E4.HARGA_RATA,m=hijauan,2027-01,598.135467
+L2.E4.SALDO_BAHAN,m=hijauan,2027-01,12621490.806684
+L2.E4.STOK_TARGET,m=konsentrat,2027-01,23849.048625
+L2.E4.BELI_RP,m=konsentrat,2027-01,291802305.102845
+L2.E4.HARGA_RATA,m=konsentrat,2027-01,4970.859804
+L2.E4.SALDO_BAHAN,m=konsentrat,2027-01,118550277.164791
+L2.E4.STOK_TARGET,m=silase,2027-01,64536.918287
+L2.E4.BELI_RP,m=silase,2027-01,0.000000
+L2.E4.HARGA_RATA,m=silase,2027-01,1150.000000
+L2.E4.SALDO_BAHAN,m=silase,2027-01,98850783.827200
+L2.E4.STOK_TARGET,m=mineral dan premiks,2027-01,2131.548992
+L2.E4.BELI_RP,m=mineral dan premiks,2027-01,31131160.699417
+L2.E4.HARGA_RATA,m=mineral dan premiks,2027-01,11782.337251
+L2.E4.SALDO_BAHAN,m=mineral dan premiks,2027-01,25114629.086018
+L2.E4.STOK_TARGET,m=obat dan vitamin,2027-01,476.491612
+L2.E4.BELI_RP,m=obat dan vitamin,2027-01,4119249.695649
+L2.E4.HARGA_RATA,m=obat dan vitamin,2027-01,7926.371895
+L2.E4.SALDO_BAHAN,m=obat dan vitamin,2027-01,3776849.721294
+L2.E4.STOK_TARGET,m=vaksin,2027-01,111.832184
+L2.E4.BELI_RP,m=vaksin,2027-01,2772073.099335
+L2.E4.HARGA_RATA,m=vaksin,2027-01,24847.191678
+L2.E4.SALDO_BAHAN,m=vaksin,2027-01,2778715.710949
+L2.E4.STOK_TARGET,m=alas kandang,2027-01,2188.088955
+L2.E4.BELI_RP,m=alas kandang,2027-01,11742988.432065
+L2.E4.HARGA_RATA,m=alas kandang,2027-01,1489.825672
+L2.E4.SALDO_BAHAN,m=alas kandang,2027-01,3259871.097347
+L2.E4.UPAH_VARIABEL,,2027-01,7284264.750000
+L2.E4.POOL_LISTRIK_GERAK,,2027-01,6291592.104000
+L2.E4.POOL_SANITASI_GERAK,,2027-01,2097197.368000
+L2.E4.FAKTOR_SERAP,,2027-01,0.884615
+L2.E4.IDLE,,2027-01,10649008.641525
+L2.E4.PROD_KG_P,p=ternak hidup jual,2027-01,10040.112000
+L2.E4.BIAYA_MASUK_P,p=ternak hidup jual,2027-01,493515860.317607
+L2.E4.JUAL_P,p=ternak hidup jual,2027-01,9392.362839
+L2.E4.HPP_KG,p=ternak hidup jual,2027-01,49154.417831
+L2.E4.HPP,p=ternak hidup jual,2027-01,461676127.393890
+L2.E4.SALDO_HASIL,p=ternak hidup jual,2027-01,31839732.923717
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=pedagang ternak dan jagal,2027-01,446325082.095484
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=rumah potong dan pengolah daging,2027-01,114586826.632258
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=pengolah susu dan koperasi,2027-01,0.000000
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=ritel dan horeka,2027-01,0.000000
+L2.E4.PROD_KG_P,p=karkas dan daging,2027-01,3241.144000
+L2.E4.BIAYA_MASUK_P,p=karkas dan daging,2027-01,317578253.386116
+L2.E4.JUAL_P,p=karkas dan daging,2027-01,3510.378839
+L2.E4.HPP_KG,p=karkas dan daging,2027-01,97392.781199
+L2.E4.HPP,p=karkas dan daging,2027-01,341885558.164454
+L2.E4.SALDO_HASIL,p=karkas dan daging,2027-01,50913552.972068
+L2.E4.PDPT_NETO,p=karkas dan daging|c=pedagang ternak dan jagal,2027-01,0.000000
+L2.E4.PDPT_NETO,p=karkas dan daging|c=rumah potong dan pengolah daging,2027-01,261172185.600000
+L2.E4.PDPT_NETO,p=karkas dan daging|c=pengolah susu dan koperasi,2027-01,0.000000
+L2.E4.PDPT_NETO,p=karkas dan daging|c=ritel dan horeka,2027-01,179824632.203892
+L2.E4.PROD_KG_P,p=susu segar mutu baik,2027-01,43394.856480
+L2.E4.BIAYA_MASUK_P,p=susu segar mutu baik,2027-01,328429235.250479
+L2.E4.JUAL_P,p=susu segar mutu baik,2027-01,43487.522400
+L2.E4.HPP_KG,p=susu segar mutu baik,2027-01,7549.400128
+L2.E4.HPP,p=susu segar mutu baik,2027-01,328304707.166981
+L2.E4.SALDO_HASIL,p=susu segar mutu baik,2027-01,10567907.582538
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=pedagang ternak dan jagal,2027-01,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=rumah potong dan pengolah daging,2027-01,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=pengolah susu dan koperasi,2027-01,282305795.898408
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=ritel dan horeka,2027-01,131052815.319565
+L2.E4.PROD_KG_P,p=susu segar mutu standar,2027-01,12483.040320
+L2.E4.BIAYA_MASUK_P,p=susu segar mutu standar,2027-01,99939919.221885
+L2.E4.JUAL_P,p=susu segar mutu standar,2027-01,12480.361600
+L2.E4.HPP_KG,p=susu segar mutu standar,2027-01,7974.819349
+L2.E4.HPP,p=susu segar mutu standar,2027-01,99528629.174074
+L2.E4.SALDO_HASIL,p=susu segar mutu standar,2027-01,3211290.047812
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=pedagang ternak dan jagal,2027-01,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=rumah potong dan pengolah daging,2027-01,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=pengolah susu dan koperasi,2027-01,104204960.932039
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=ritel dan horeka,2027-01,0.000000
+L2.E4.POP,h=kelompok penggemukan sapi,2027-02,227.475900
+L2.E4.PANEN,h=kelompok penggemukan sapi,2027-02,25.275100
+L2.E4.EKOR_HARI,h=kelompok penggemukan sapi,2027-02,5195.410080
+L2.E4.UMUR,h=kelompok penggemukan sapi,2027-02,441.200000
+L2.E4.BOBOT,h=kelompok penggemukan sapi,2027-02,397.440000
+L2.E4.PANEN_KG,h=kelompok penggemukan sapi,2027-02,10045.335744
+L2.E4.HASIL_KG,h=kelompok penggemukan sapi,2027-02,0.000000
+L2.E4.OVH_GERAK,h=kelompok penggemukan sapi,2027-02,1574246.661193
+L2.E4.OVH_H,h=kelompok penggemukan sapi,2027-02,36265557.344419
+L2.E4.UPAH_H,h=kelompok penggemukan sapi,2027-02,10009066.781832
+L2.E4.BELI_MASUK,h=kelompok penggemukan sapi,2027-02,2000000000.000000
+L2.E4.KAPITAL,h=kelompok penggemukan sapi,2027-02,279957568.164018
+L2.E4.BIAYA_EKOR,h=kelompok penggemukan sapi,2027-02,19488054.164974
+L2.E4.KEMATIAN_RP,h=kelompok penggemukan sapi,2027-02,94497574.645958
+L2.E4.PANEN_RP,h=kelompok penggemukan sapi,2027-02,492562517.825131
+L2.E4.AMORT,h=kelompok penggemukan sapi,2027-02,0.000000
+L2.E4.BIO_BIAYA,h=kelompok penggemukan sapi,2027-02,4433062660.426182
+L2.E4.ADJ_NW,h=kelompok penggemukan sapi,2027-02,191160431.240215
+L2.E4.UBAH_NW,h=kelompok penggemukan sapi,2027-02,-17435107.110904
+L2.E4.BIAYA_PLASMA,h=kelompok penggemukan sapi,2027-02,0.000000
+L2.E4.PDPT_AFKIR,h=kelompok penggemukan sapi,2027-02,24475944.960000
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=hijauan,2027-02,73644.937884
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=konsentrat,2027-02,27423.972107
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=silase,2027-02,26259.680708
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=mineral dan premiks,2027-02,935.173814
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=obat dan vitamin,2027-02,303.908202
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=vaksin,2027-02,100.000000
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=alas kandang,2027-02,2597.705040
+L2.E4.POP,h=kelompok induk perah,2027-02,115.725926
+L2.E4.PANEN,h=kelompok induk perah,2027-02,2.361754
+L2.E4.EKOR_HARI,h=kelompok induk perah,2027-02,3286.722970
+L2.E4.UMUR,h=kelompok induk perah,2027-02,1559.000000
+L2.E4.BOBOT,h=kelompok induk perah,2027-02,452.950000
+L2.E4.PANEN_KG,h=kelompok induk perah,2027-02,1069.756293
+L2.E4.HASIL_KG,h=kelompok induk perah,2027-02,45701.882892
+L2.E4.OVH_GERAK,h=kelompok induk perah,2027-02,995900.724194
+L2.E4.OVH_H,h=kelompok induk perah,2027-02,51598515.115779
+L2.E4.UPAH_H,h=kelompok induk perah,2027-02,31659704.613834
+L2.E4.BELI_MASUK,h=kelompok induk perah,2027-02,0.000000
+L2.E4.KAPITAL,h=kelompok induk perah,2027-02,0.000000
+L2.E4.BIAYA_EKOR,h=kelompok induk perah,2027-02,19642307.692308
+L2.E4.KEMATIAN_RP,h=kelompok induk perah,2027-02,18705762.461538
+L2.E4.PANEN_RP,h=kelompok induk perah,2027-02,46390290.904615
+L2.E4.AMORT,h=kelompok induk perah,2027-02,37616713.428565
+L2.E4.BIO_BIAYA,h=kelompok induk perah,2027-02,2235507540.897589
+L2.E4.ADJ_NW,h=kelompok induk perah,2027-02,0.000000
+L2.E4.UBAH_NW,h=kelompok induk perah,2027-02,0.000000
+L2.E4.BIAYA_PLASMA,h=kelompok induk perah,2027-02,0.000000
+L2.E4.PDPT_AFKIR,h=kelompok induk perah,2027-02,0.000000
+L2.E4.PAKAI,h=kelompok induk perah|m=hijauan,2027-02,110433.891779
+L2.E4.PAKAI,h=kelompok induk perah|m=konsentrat,2027-02,21589.825843
+L2.E4.PAKAI,h=kelompok induk perah|m=silase,2027-02,37736.838448
+L2.E4.PAKAI,h=kelompok induk perah|m=mineral dan premiks,2027-02,1051.751350
+L2.E4.PAKAI,h=kelompok induk perah|m=obat dan vitamin,2027-02,98.601689
+L2.E4.PAKAI,h=kelompok induk perah|m=vaksin,2027-02,6.573446
+L2.E4.PAKAI,h=kelompok induk perah|m=alas kandang,2027-02,3286.722970
+L2.E4.POP,h=kelompok kambing dan domba,2027-02,290.891250
+L2.E4.PANEN,h=kelompok kambing dan domba,2027-02,51.333750
+L2.E4.EKOR_HARI,h=kelompok kambing dan domba,2027-02,8986.477500
+L2.E4.UMUR,h=kelompok kambing dan domba,2027-02,359.000000
+L2.E4.BOBOT,h=kelompok kambing dan domba,2027-02,34.720000
+L2.E4.PANEN_KG,h=kelompok kambing dan domba,2027-02,1782.307800
+L2.E4.HASIL_KG,h=kelompok kambing dan domba,2027-02,3364.537176
+L2.E4.OVH_GERAK,h=kelompok kambing dan domba,2027-02,2722967.385138
+L2.E4.OVH_H,h=kelompok kambing dan domba,2027-02,37157642.875429
+L2.E4.UPAH_H,h=kelompok kambing dan domba,2027-02,10387582.736984
+L2.E4.BELI_MASUK,h=kelompok kambing dan domba,2027-02,0.000000
+L2.E4.KAPITAL,h=kelompok kambing dan domba,2027-02,57081460.184005
+L2.E4.BIAYA_EKOR,h=kelompok kambing dan domba,2027-02,1811128.045416
+L2.E4.KEMATIAN_RP,h=kelompok kambing dan domba,2027-02,15892648.598527
+L2.E4.PANEN_RP,h=kelompok kambing dan domba,2027-02,92971994.301385
+L2.E4.AMORT,h=kelompok kambing dan domba,2027-02,3785685.995505
+L2.E4.BIO_BIAYA,h=kelompok kambing dan domba,2027-02,523055615.045676
+L2.E4.ADJ_NW,h=kelompok kambing dan domba,2027-02,0.000000
+L2.E4.UBAH_NW,h=kelompok kambing dan domba,2027-02,0.000000
+L2.E4.BIAYA_PLASMA,h=kelompok kambing dan domba,2027-02,5346923.400000
+L2.E4.PDPT_AFKIR,h=kelompok kambing dan domba,2027-02,2285010.000000
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=hijauan,2027-02,33968.884950
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=konsentrat,2027-02,3794.809719
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=silase,2027-02,2691.629741
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=mineral dan premiks,2027-02,215.675460
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=obat dan vitamin,2027-02,89.864775
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=vaksin,2027-02,8.986477
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=alas kandang,2027-02,898.647750
+L2.E4.UTIL_RATA,,2027-02,0.702397
+L2.E4.JAM_KURANG,s=pen penggemukan,2027-02,0.000000
+L2.E4.JAM_KURANG,s=kandang induk perah,2027-02,149.680742
+L2.E4.JAM_KURANG,s=kandang kambing dan domba,2027-02,0.000000
+L2.E4.STOK_TARGET,m=hijauan,2027-02,25567.066659
+L2.E4.BELI_RP,m=hijauan,2027-02,133508033.721125
+L2.E4.HARGA_RATA,m=hijauan,2027-02,599.838498
+L2.E4.SALDO_BAHAN,m=hijauan,2027-02,15336110.867309
+L2.E4.STOK_TARGET,m=konsentrat,2027-02,29684.698132
+L2.E4.BELI_RP,m=konsentrat,2027-02,299085711.597090
+L2.E4.HARGA_RATA,m=konsentrat,2027-02,5062.665203
+L2.E4.SALDO_BAHAN,m=konsentrat,2027-02,150283688.295270
+L2.E4.STOK_TARGET,m=silase,2027-02,79844.258082
+L2.E4.BELI_RP,m=silase,2027-02,72690244.380659
+L2.E4.HARGA_RATA,m=silase,2027-02,1170.669559
+L2.E4.SALDO_BAHAN,m=silase,2027-02,93471242.370452
+L2.E4.STOK_TARGET,m=mineral dan premiks,2027-02,2622.832948
+L2.E4.BELI_RP,m=mineral dan premiks,2027-02,32326614.966783
+L2.E4.HARGA_RATA,m=mineral dan premiks,2027-02,11903.851373
+L2.E4.SALDO_BAHAN,m=mineral dan premiks,2027-02,31221813.582972
+L2.E4.STOK_TARGET,m=obat dan vitamin,2027-02,335.979360
+L2.E4.BELI_RP,m=obat dan vitamin,2027-02,2814899.307644
+L2.E4.HARGA_RATA,m=obat dan vitamin,2027-02,7957.647125
+L2.E4.SALDO_BAHAN,m=obat dan vitamin,2027-02,2673605.186020
+L2.E4.STOK_TARGET,m=vaksin,2027-02,16.632519
+L2.E4.BELI_RP,m=vaksin,2027-02,509006.464746
+L2.E4.HARGA_RATA,m=vaksin,2027-02,24870.727191
+L2.E4.SALDO_BAHAN,m=vaksin,2027-02,413662.845633
+L2.E4.STOK_TARGET,m=alas kandang,2027-02,2670.071519
+L2.E4.BELI_RP,m=alas kandang,2027-02,10897587.485793
+L2.E4.HARGA_RATA,m=alas kandang,2027-02,1497.644982
+L2.E4.SALDO_BAHAN,m=alas kandang,2027-02,3998819.211201
+L2.E4.UPAH_VARIABEL,,2027-02,5954914.132650
+L2.E4.POOL_LISTRIK_GERAK,,2027-02,5293114.770525
+L2.E4.POOL_SANITASI_GERAK,,2027-02,0.000000
+L2.E4.FAKTOR_SERAP,,2027-02,1.000000
+L2.E4.IDLE,,2027-02,0.000000
+L2.E4.PROD_KG_P,p=ternak hidup jual,2027-02,7274.816906
+L2.E4.BIAYA_MASUK_P,p=ternak hidup jual,2027-02,377104781.835396
+L2.E4.JUAL_P,p=ternak hidup jual,2027-02,7402.936289
+L2.E4.HPP_KG,p=ternak hidup jual,2027-02,51617.684380
+L2.E4.HPP,p=ternak hidup jual,2027-02,382122428.830939
+L2.E4.SALDO_HASIL,p=ternak hidup jual,2027-02,26822085.928174
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=pedagang ternak dan jagal,2027-02,351787532.437206
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=rumah potong dan pengolah daging,2027-02,90315822.721673
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=pengolah susu dan koperasi,2027-02,0.000000
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=ritel dan horeka,2027-02,0.000000
+L2.E4.PROD_KG_P,p=karkas dan daging,2027-02,2811.291465
+L2.E4.BIAYA_MASUK_P,p=karkas dan daging,2027-02,281406992.511315
+L2.E4.JUAL_P,p=karkas dan daging,2027-02,2826.812642
+L2.E4.HPP_KG,p=karkas dan daging,2027-02,99674.535467
+L2.E4.HPP,p=karkas dan daging,2027-02,281761236.938491
+L2.E4.SALDO_HASIL,p=karkas dan daging,2027-02,50038244.798791
+L2.E4.PDPT_NETO,p=karkas dan daging|c=pedagang ternak dan jagal,2027-02,0.000000
+L2.E4.PDPT_NETO,p=karkas dan daging|c=rumah potong dan pengolah daging,2027-02,210314860.560144
+L2.E4.PDPT_NETO,p=karkas dan daging|c=pengolah susu dan koperasi,2027-02,0.000000
+L2.E4.PDPT_NETO,p=karkas dan daging|c=ritel dan horeka,2027-02,144807887.410966
+L2.E4.PROD_KG_P,p=susu segar mutu baik,2027-02,38243.774902
+L2.E4.BIAYA_MASUK_P,p=susu segar mutu baik,2027-02,308109772.983417
+L2.E4.JUAL_P,p=susu segar mutu baik,2027-02,38270.760708
+L2.E4.HPP_KG,p=susu segar mutu baik,2027-02,8038.563813
+L2.E4.HPP,p=susu segar mutu baik,2027-02,307641952.109963
+L2.E4.SALDO_HASIL,p=susu segar mutu baik,2027-02,10979465.178096
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=pedagang ternak dan jagal,2027-02,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=rumah potong dan pengolah daging,2027-02,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=pengolah susu dan koperasi,2027-02,248440402.326788
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=ritel dan horeka,2027-02,115331724.098813
+L2.E4.PROD_KG_P,p=susu segar mutu standar,2027-02,10822.645166
+L2.E4.BIAYA_MASUK_P,p=susu segar mutu standar,2027-02,92717440.540170
+L2.E4.JUAL_P,p=susu segar mutu standar,2027-02,10838.800845
+L2.E4.HPP_KG,p=susu segar mutu standar,2027-02,8545.742783
+L2.E4.HPP,p=susu segar mutu standar,2027-02,92625604.094313
+L2.E4.SALDO_HASIL,p=susu segar mutu standar,2027-02,3303126.493669
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=pedagang ternak dan jagal,2027-02,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=rumah potong dan pengolah daging,2027-02,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=pengolah susu dan koperasi,2027-02,90498725.500258
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=ritel dan horeka,2027-02,0.000000
+L2.E4.POP,h=kelompok penggemukan sapi,2027-03,168.047821
+L2.E4.PANEN,h=kelompok penggemukan sapi,2027-03,56.015940
+L2.E4.EKOR_HARI,h=kelompok penggemukan sapi,2027-03,6130.617677
+L2.E4.UMUR,h=kelompok penggemukan sapi,2027-03,472.200000
+L2.E4.BOBOT,h=kelompok penggemukan sapi,2027-03,434.640000
+L2.E4.PANEN_KG,h=kelompok penggemukan sapi,2027-03,24346.768325
+L2.E4.HASIL_KG,h=kelompok penggemukan sapi,2027-03,0.000000
+L2.E4.OVH_GERAK,h=kelompok penggemukan sapi,2027-03,2489212.537593
+L2.E4.OVH_H,h=kelompok penggemukan sapi,2027-03,33720420.426785
+L2.E4.UPAH_H,h=kelompok penggemukan sapi,2027-03,12220179.342774
+L2.E4.BELI_MASUK,h=kelompok penggemukan sapi,2027-03,0.000000
+L2.E4.KAPITAL,h=kelompok penggemukan sapi,2027-03,318149852.328921
+L2.E4.BIAYA_EKOR,h=kelompok penggemukan sapi,2027-03,20886663.214675
+L2.E4.KEMATIAN_RP,h=kelompok penggemukan sapi,2027-03,71268187.691327
+L2.E4.PANEN_RP,h=kelompok penggemukan sapi,2027-03,1169986081.265944
+L2.E4.AMORT,h=kelompok penggemukan sapi,2027-03,0.000000
+L2.E4.BIO_BIAYA,h=kelompok penggemukan sapi,2027-03,3509958243.797832
+L2.E4.ADJ_NW,h=kelompok penggemukan sapi,2027-03,183036448.950942
+L2.E4.UBAH_NW,h=kelompok penggemukan sapi,2027-03,52888167.361040
+L2.E4.BIAYA_PLASMA,h=kelompok penggemukan sapi,2027-03,0.000000
+L2.E4.PDPT_AFKIR,h=kelompok penggemukan sapi,2027-03,23728830.042240
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=hijauan,2027-03,86901.505578
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=konsentrat,2027-03,32360.465410
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=silase,2027-03,30986.593989
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=mineral dan premiks,2027-03,1103.511182
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=obat dan vitamin,2027-03,122.612354
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=vaksin,2027-03,0.000000
+L2.E4.PAKAI,h=kelompok penggemukan sapi|m=alas kandang,2027-03,3065.308839
+L2.E4.POP,h=kelompok induk perah,2027-03,114.800119
+L2.E4.PANEN,h=kelompok induk perah,2027-03,0.000000
+L2.E4.EKOR_HARI,h=kelompok induk perah,2027-03,3573.153704
+L2.E4.UMUR,h=kelompok induk perah,2027-03,1590.000000
+L2.E4.BOBOT,h=kelompok induk perah,2027-03,454.500000
+L2.E4.PANEN_KG,h=kelompok induk perah,2027-03,0.000000
+L2.E4.HASIL_KG,h=kelompok induk perah,2027-03,49684.702248
+L2.E4.OVH_GERAK,h=kelompok induk perah,2027-03,1450806.340493
+L2.E4.OVH_H,h=kelompok induk perah,2027-03,43450974.331818
+L2.E4.UPAH_H,h=kelompok induk perah,2027-03,35611892.123928
+L2.E4.BELI_MASUK,h=kelompok induk perah,2027-03,0.000000
+L2.E4.KAPITAL,h=kelompok induk perah,2027-03,0.000000
+L2.E4.BIAYA_EKOR,h=kelompok induk perah,2027-03,19317257.683215
+L2.E4.KEMATIAN_RP,h=kelompok induk perah,2027-03,17884060.327181
+L2.E4.PANEN_RP,h=kelompok induk perah,2027-03,0.000000
+L2.E4.AMORT,h=kelompok induk perah,2027-03,41546934.668221
+L2.E4.BIO_BIAYA,h=kelompok induk perah,2027-03,2176076545.902187
+L2.E4.ADJ_NW,h=kelompok induk perah,2027-03,0.000000
+L2.E4.UBAH_NW,h=kelompok induk perah,2027-03,0.000000
+L2.E4.BIAYA_PLASMA,h=kelompok induk perah,2027-03,0.000000
+L2.E4.PDPT_AFKIR,h=kelompok induk perah,2027-03,0.000000
+L2.E4.PAKAI,h=kelompok induk perah|m=hijauan,2027-03,120057.964438
+L2.E4.PAKAI,h=kelompok induk perah|m=konsentrat,2027-03,23471.332048
+L2.E4.PAKAI,h=kelompok induk perah|m=silase,2027-03,41025.521562
+L2.E4.PAKAI,h=kelompok induk perah|m=mineral dan premiks,2027-03,1143.409185
+L2.E4.PAKAI,h=kelompok induk perah|m=obat dan vitamin,2027-03,107.194611
+L2.E4.PAKAI,h=kelompok induk perah|m=vaksin,2027-03,7.146307
+L2.E4.PAKAI,h=kelompok induk perah|m=alas kandang,2027-03,3573.153704
+L2.E4.POP,h=kelompok kambing dan domba,2027-03,249.584692
+L2.E4.PANEN,h=kelompok kambing dan domba,2027-03,34.034276
+L2.E4.EKOR_HARI,h=kelompok kambing dan domba,2027-03,8377.377109
+L2.E4.UMUR,h=kelompok kambing dan domba,2027-03,390.000000
+L2.E4.BOBOT,h=kelompok kambing dan domba,2027-03,37.200000
+L2.E4.PANEN_KG,h=kelompok kambing dan domba,2027-03,1266.075077
+L2.E4.HASIL_KG,h=kelompok kambing dan domba,2027-03,3136.489990
+L2.E4.OVH_GERAK,h=kelompok kambing dan domba,2027-03,3401463.478629
+L2.E4.OVH_H,h=kelompok kambing dan domba,2027-03,30103668.196449
+L2.E4.UPAH_H,h=kelompok kambing dan domba,2027-03,10019191.155998
+L2.E4.BELI_MASUK,h=kelompok kambing dan domba,2027-03,0.000000
+L2.E4.KAPITAL,h=kelompok kambing dan domba,2027-03,50774883.377979
+L2.E4.BIAYA_EKOR,h=kelompok kambing dan domba,2027-03,1972663.318074
+L2.E4.KEMATIAN_RP,h=kelompok kambing dan domba,2027-03,14345762.460591
+L2.E4.PANEN_RP,h=kelompok kambing dan domba,2027-03,67138168.315568
+L2.E4.AMORT,h=kelompok kambing dan domba,2027-03,4012991.305102
+L2.E4.BIO_BIAYA,h=kelompok kambing dan domba,2027-03,488333576.342394
+L2.E4.ADJ_NW,h=kelompok kambing dan domba,2027-03,0.000000
+L2.E4.UBAH_NW,h=kelompok kambing dan domba,2027-03,0.000000
+L2.E4.BIAYA_PLASMA,h=kelompok kambing dan domba,2027-03,3798225.229500
+L2.E4.PDPT_AFKIR,h=kelompok kambing dan domba,2027-03,2028966.468750
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=hijauan,2027-03,31666.485471
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=konsentrat,2027-03,3537.598805
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=silase,2027-03,2509.191992
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=mineral dan premiks,2027-03,201.057051
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=obat dan vitamin,2027-03,83.773771
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=vaksin,2027-03,8.377377
+L2.E4.PAKAI,h=kelompok kambing dan domba|m=alas kandang,2027-03,837.737711
+L2.E4.UTIL_RATA,,2027-03,0.650869
+L2.E4.JAM_KURANG,s=pen penggemukan,2027-03,193.852197
+L2.E4.JAM_KURANG,s=kandang induk perah,2027-03,165.288426
+L2.E4.JAM_KURANG,s=kandang kambing dan domba,2027-03,0.000000
+L2.E4.STOK_TARGET,m=hijauan,2027-03,23092.834402
+L2.E4.BELI_RP,m=hijauan,2027-03,141691033.937929
+L2.E4.HARGA_RATA,m=hijauan,2027-03,599.984223
+L2.E4.SALDO_BAHAN,m=hijauan,2027-03,13855336.306345
+L2.E4.STOK_TARGET,m=konsentrat,2027-03,26811.985409
+L2.E4.BELI_RP,m=konsentrat,2027-03,288133086.059766
+L2.E4.HARGA_RATA,m=konsentrat,2027-03,5087.140237
+L2.E4.SALDO_BAHAN,m=konsentrat,2027-03,136396329.799345
+L2.E4.STOK_TARGET,m=silase,2027-03,72117.394396
+L2.E4.BELI_RP,m=silase,2027-03,80153332.629050
+L2.E4.HARGA_RATA,m=silase,2027-03,1184.029678
+L2.E4.SALDO_BAHAN,m=silase,2027-03,85389135.245657
+L2.E4.STOK_TARGET,m=mineral dan premiks,2027-03,2369.010404
+L2.E4.BELI_RP,m=mineral dan premiks,2027-03,26329858.492436
+L2.E4.HARGA_RATA,m=mineral dan premiks,2027-03,11947.647410
+L2.E4.SALDO_BAHAN,m=mineral dan premiks,2027-03,28304101.020692
+L2.E4.STOK_TARGET,m=obat dan vitamin,2027-03,303.465228
+L2.E4.BELI_RP,m=obat dan vitamin,2027-03,2248532.833247
+L2.E4.HARGA_RATA,m=obat dan vitamin,2027-03,7976.939008
+L2.E4.SALDO_BAHAN,m=obat dan vitamin,2027-03,2420723.616033
+L2.E4.STOK_TARGET,m=vaksin,2027-03,15.022920
+L2.E4.BELI_RP,m=vaksin,2027-03,347852.147272
+L2.E4.HARGA_RATA,m=vaksin,2027-03,24929.611410
+L2.E4.SALDO_BAHAN,m=vaksin,2027-03,374515.570281
+L2.E4.STOK_TARGET,m=alas kandang,2027-03,2411.677501
+L2.E4.BELI_RP,m=alas kandang,2027-03,10826709.352733
+L2.E4.HARGA_RATA,m=alas kandang,2027-03,1499.364063
+L2.E4.SALDO_BAHAN,m=alas kandang,2027-03,3615982.576569
+L2.E4.UPAH_VARIABEL,,2027-03,11749822.622700
+L2.E4.POOL_LISTRIK_GERAK,,2027-03,5506111.767536
+L2.E4.POOL_SANITASI_GERAK,,2027-03,1835370.589179
+L2.E4.FAKTOR_SERAP,,2027-03,0.813587
+L2.E4.IDLE,,2027-03,20022275.366765
+L2.E4.PROD_KG_P,p=ternak hidup jual,2027-03,15494.313548
+L2.E4.BIAYA_MASUK_P,p=ternak hidup jual,2027-03,788254414.031302
+L2.E4.JUAL_P,p=ternak hidup jual,2027-03,15014.310195
+L2.E4.HPP_KG,p=ternak hidup jual,2027-03,50897.925845
+L2.E4.HPP,p=ternak hidup jual,2027-03,764197246.927240
+L2.E4.SALDO_HASIL,p=ternak hidup jual,2027-03,50879253.032236
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=pedagang ternak dan jagal,2027-03,713480020.475140
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=rumah potong dan pengolah daging,2027-03,183174584.381244
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=pengolah susu dan koperasi,2027-03,0.000000
+L2.E4.PDPT_NETO,p=ternak hidup jual|c=ritel dan horeka,2027-03,0.000000
+L2.E4.PROD_KG_P,p=karkas dan daging,2027-03,5059.264926
+L2.E4.BIAYA_MASUK_P,p=karkas dan daging,2027-03,513680210.430023
+L2.E4.JUAL_P,p=karkas dan daging,2027-03,4740.250624
+L2.E4.HPP_KG,p=karkas dan daging,2027-03,101364.852617
+L2.E4.HPP,p=karkas dan daging,2027-03,480494805.884764
+L2.E4.SALDO_HASIL,p=karkas dan daging,2027-03,82714781.227892
+L2.E4.PDPT_NETO,p=karkas dan daging|c=pedagang ternak dan jagal,2027-03,0.000000
+L2.E4.PDPT_NETO,p=karkas dan daging|c=rumah potong dan pengolah daging,2027-03,352674646.437737
+L2.E4.PDPT_NETO,p=karkas dan daging|c=pengolah susu dan koperasi,2027-03,0.000000
+L2.E4.PDPT_NETO,p=karkas dan daging|c=ritel dan horeka,2027-03,242826733.013730
+L2.E4.PROD_KG_P,p=susu segar mutu baik,2027-03,41316.006793
+L2.E4.BIAYA_MASUK_P,p=susu segar mutu baik,2027-03,323468917.549308
+L2.E4.JUAL_P,p=susu segar mutu baik,2027-03,41342.252238
+L2.E4.HPP_KG,p=susu segar mutu baik,2027-03,7835.844429
+L2.E4.HPP,p=susu segar mutu baik,2027-03,323951456.865882
+L2.E4.SALDO_HASIL,p=susu segar mutu baik,2027-03,10443412.956077
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=pedagang ternak dan jagal,2027-03,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=rumah potong dan pengolah daging,2027-03,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=pengolah susu dan koperasi,2027-03,268379451.811385
+L2.E4.PDPT_NETO,p=susu segar mutu baik|c=ritel dan horeka,2027-03,124587887.478090
+L2.E4.PROD_KG_P,p=susu segar mutu standar,2027-03,11505.185444
+L2.E4.BIAYA_MASUK_P,p=susu segar mutu standar,2027-03,95065821.971235
+L2.E4.JUAL_P,p=susu segar mutu standar,2027-03,11520.573472
+L2.E4.HPP_KG,p=susu segar mutu standar,2027-03,8272.061881
+L2.E4.HPP,p=susu segar mutu standar,2027-03,95298896.660197
+L2.E4.SALDO_HASIL,p=susu segar mutu standar,2027-03,3070051.804707
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=pedagang ternak dan jagal,2027-03,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=rumah potong dan pengolah daging,2027-03,0.000000
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=pengolah susu dan koperasi,2027-03,96191195.976408
+L2.E4.PDPT_NETO,p=susu segar mutu standar|c=ritel dan horeka,2027-03,0.000000

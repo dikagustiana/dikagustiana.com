@@ -1,0 +1,25 @@
+nama,id,lama,baru
+faktor serap kayu tanpa batas atas 1,L2.E3.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL)",L2.E3.UTIL_PENENTU / L2.E3.KAP_NORMAL
+susut terima kayu mengalikan harga,L2.E3.HARGA_BAHAN,/ (L1.0.SATU - L2.E3.REFAKSI_PCT[m]),* (L1.0.SATU - L2.E3.REFAKSI_PCT[m])
+potongan lot kayu tanpa porsi lot,L3.PRD20.HARGA_LANDED_E3, * L3.PRD20.PORSI_POTONG_E3[m],
+energi kayu dari m3 keluar tahap,L2.E3.ENERGI,"L2.E3.INPUT_STASIUN[p,s] * L2.E3.ENERGI_UNIT","L2.E3.OUTPUT_STASIUN[p,s] * L2.E3.ENERGI_UNIT"
+sebetan dinilai pada harga jual penuh,L2.E3.NRV_IKUTAN, * (L1.0.SATU - L2.E3.BIAYA_IKUTAN_PCT[b]),
+kredit sebetan tidak mengurangi biaya produksi,L2.E3.BIAYA_PROD, - L2.E3.KREDIT_IKUTAN[p],
+beban pokok sebetan tidak masuk beban pokok kayu,L2.E3.IF_HPP, + JUMLAH_b(L2.E3.HPP_IKUTAN[b]),
+barang dalam proses kayu dibagi hari kerja,L2.E3.SALDO_WIP,/ L1.1.HARI_KAL,/ L1.1.HARI_KERJA
+borongan gergaji dari m3 masuk,L2.E3.UPAH_VARIABEL,"JUMLAH_p(L2.E3.OUTPUT_STASIUN[p,s: L2.E3.BASIS_UPAH=BORONG]) * L2.E3.TARIF_BORONG[s]","JUMLAH_p(L2.E3.INPUT_STASIUN[p,s: L2.E3.BASIS_UPAH=BORONG]) * L2.E3.TARIF_BORONG[s]"
+tarif pool listrik kayu tanpa indeks inflasi,L2.E3.POOL_LISTRIK_GERAK, * L1.1.IDX_INFL,
+energi mebel dari unit masuk stasiun,L2.E2.ENERGI,"L2.E2.OUTPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT","L2.E2.INPUT_STASIUN[p,s] * L2.E2.ENERGI_UNIT"
+shift tambahan mebel tanpa pembulatan ke atas,L2.E2.SHIFT_AKTIF,BULAT_ATAS(L2.E2.KURANG_JAM[s] / L2.E2.JAM_PER_SHIFT[s]),(L2.E2.KURANG_JAM[s] / L2.E2.JAM_PER_SHIFT[s])
+biaya shift mebel tanpa indeks upah,L2.E2.BIAYA_SHIFT, * L1.1.IDX_UPAH,
+biaya shift mebel dibagi menurut jam orang,L2.E2.SHIFT_PRODUK,"L2.E2.JAM_MESIN_UNIT[p,s] / L2.E2.JAM_MESIN[s]","L2.E2.JAM_ORANG_UNIT[p,s] / L2.E2.JAM_ORANG[s]"
+sisa upah mebel tanpa mengurangi biaya shift,L2.E2.UPAH_PRODUK,- L2.E2.IF_UPAH_VARIABEL),- L2.E2.UPAH_VARIABEL)
+reject daur ulang tidak mengurangi bahan mebel,L2.E2.PAKAI_STD, * (L1.0.SATU - L2.E2.REWORK_PCT[p]),
+produk KW dari reject komponen saja,L2.E2.PDPT_GRADE2,(L2.E2.INPUT_UNIT[p] - L2.E2.VOL_PROD[p]),"(L2.E2.INPUT_STASIUN[p,s=komponen] - L2.E2.OUTPUT_STASIUN[p,s=komponen])"
+penjualan KW mengurangi biaya produksi mebel,L2.E2.BIAYA_PROD,+ L2.E2.BIAYA_KONVERSI[p],+ L2.E2.BIAYA_KONVERSI[p] - L2.E2.PDPT_GRADE2[p]
+kayu kotor tanpa faktor sisa,L3.PRD20.BOM_KOTOR, * L3.PRD20.FAKTOR_SISA[p],
+ulang finishing tidak menambah cat,L3.PRD20.CAT_TOTAL, * (L1.0.SATU + L3.PRD20.FINISH_ULANG[p]),
+volume transfer memakai pemakaian papan mebel,L3.PRD20.TRANSFER_VOL,L2.E2.BELI_UNIT[m=papan kayu kering],L2.E2.PAKAI_M[m=papan kayu kering]
+penjualan internal tidak dieliminasi dari beban pokok,L1.15.HPP, - L2.IF.PDPT_INTERNAL,
+energi mebel tidak ikut biaya konversi yang diserap,L2.E2.BIAYA_KONVERSI, + L2.E2.ENERGI[p],
+kredit sebetan mengurangi biaya konversi yang diserap,L2.E3.BIAYA_KONVERSI,+ L2.E3.OVH_PRODUK[p],+ L2.E3.OVH_PRODUK[p] - L2.E3.KREDIT_IKUTAN[p]

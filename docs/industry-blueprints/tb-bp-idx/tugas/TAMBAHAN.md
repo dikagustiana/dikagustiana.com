@@ -1,0 +1,9 @@
+Tambahan untuk semua agen paket:
+- Contoh paket satu engine yang sudah selesai: lihat `backtest/*/CATATAN-PAKET.md` dan `model/susunan_<kode>.py` dari paket yang engine-nya sama dengan milikmu (cari dengan `ls model/susunan_*.py` lalu baca yang mengimpor susunan engine yang sama).
+- Untuk engine E5, susunan paket memakai `perluas` dari `susunan_ops40.py` (jangan mengubah `susunan_ops40.py`).
+- Celah yang sudah dikenal, cukup dirujuk, tidak perlu diuraikan ulang: pembagi tanpa penjaga di pos memo; `CEK_KAP_UNIT` tidak mengenal rute dan shift tambahan (E2); `JAM_AWAK_UNIT` satu angka (E1); cek pembanding aktual tidak dijaga status bulan; Excel menulis 0 saat mesin galat bagi nol.
+- PENGGANTI format laporan akhir: paling banyak 8 baris (bisnis satu kalimat; sel Excel lawan mesin; jumlah kasus ubah; regresi; berkas bersama yang diubah dan mengapa; jumlah celah registry BARU). Rincian cukup di CATATAN-PAKET.md.
+- `uji.sh` (PRD-03) memakai berkas sementara bersama (m12x, k12); bila regresinya gagal aneh, agen lain mungkin sedang menjalankannya: ulangi sekali sebelum menyimpulkan.
+- Bila paketmu menghidupkan blok engine yang belum ada di `susunan_<engine>.py`, tambahkan sebagai blok PILIHAN di akhir berkas (pola `CUKAI`, `KEMASAN`, `ASET_LAIN`, `KEMBANG` yang sudah ada), tanpa mengubah baris lama.
+- Paket multi-engine: `kerja/LINGKUP-L3-SISA.md` memuat baris lapis khusus yang lingkup engine-nya masih salah di mesin (gugus AKTUAL/CEK tertutup); jangan diakali, cukup catat bila mengenai paketmu.
+- Paket multi-engine: pakai `MM.ringkas_cek` (bukan `U.ringkas_cek`); eliminasi penjualan antar-engine sudah ditangani `susunan_multi` sekali saja, jangan menyaring sendiri. Contoh terbaru yang selesai: PRD-15 (E2+E3), PRD-08 (E3+E4), PRD-47 (E2+E7), OPS-39 (E1+E6), OPS-49 (E5+E8), OPS-62 (E5+E6); baca `model/MULTI-ENGINE.md` versi terakhir.

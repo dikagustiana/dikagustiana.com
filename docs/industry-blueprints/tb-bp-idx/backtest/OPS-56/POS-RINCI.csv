@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.OPS56.SEWA_EFEKTIF,"t,c",Rp/unit-waktu,Sewa efektif garis lurus setelah bebas sewa
+L3.OPS56.TARIF_TAGIH,"t,c",Rp/unit-waktu,Tarif ditagih per m² per bulan
+L3.OPS56.TOR_TARIF,c,Rp/m²-bulan,Turnover rent sebagai tarif layanan
+L3.OPS56.M2_PERMINTAAN,"t,c",m²-bulan,Luas disewa menurut rencana
+L2.E5.KAP_BULAN,t,unit-waktu,Kapasitas per bulan dalam unit-waktu
+L2.E5.TERJUAL,"t,c",unit-waktu,Unit-waktu terjual
+L2.E5.DITOLAK,"t,c",unit-waktu,Permintaan ditolak karena penuh
+L2.E5.OKUPANSI_TOTAL,-,%,Okupansi seluruh tipe
+L2.E5.PDPT_KOTOR,"t,c",Rp,Pendapatan kotor kapasitas
+L2.E5.DISKON,"t,c",Rp,Potongan penjualan
+L2.E5.PDPT_NETO,"t,c",Rp,Pendapatan bersih kapasitas
+L2.E5.VOL_LAYANAN,"q,c",satuan layanan,Volume layanan per kanal
+L2.E5.PDPT_LAYANAN,"q,c",Rp,Pendapatan layanan tambahan
+L2.E5.PDPT_NETO_KANAL,c,Rp,Pendapatan bersih per kanal
+L2.E5.SELISIH_SEWA,c,Rp,Pendapatan diakui di atas tagihan
+L2.E5.SALDO_SEWA_GL,c,Rp,Aset sewa garis lurus
+L2.E5.INSENTIF_AMORT,c,Rp,Amortisasi insentif sebagai pengurang pendapatan
+L2.E5.SALDO_INSENTIF,c,Rp,Saldo insentif ditangguhkan
+L3.OPS56.MUKA_SEWA,c,Rp,Sewa dibayar di muka
+L2.E5.DIAKUI_MUKA,c,Rp,Pembayaran di muka diakui sebagai pendapatan
+L2.E5.SALDO_MUKA,c,Rp,Pendapatan diterima di muka
+L3.OPS56.DEPOSIT_MASUK,c,Rp,Deposit diterima dari perjanjian baru
+L3.OPS56.DEPOSIT_KELUAR,c,Rp,Deposit unit yang diserahkan kembali
+L2.E5.SALDO_DEPOSIT,c,Rp,Saldo uang jaminan pelanggan
+L2.E5.SALDO_PROPERTI,-,Rp,Saldo properti investasi pada harga perolehan
+L2.E5.ASET_KONTRAK,c,Rp,Pendapatan masih harus ditagih
+L3.OPS56.KOMISI_AGEN,c,Rp,Komisi agen atas perjanjian baru
+L2.E5.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E5.UPAH_T,t,Rp,Upah langsung per tipe
+L2.E5.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E5.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E5.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E5.ENERGI_T,t,Rp,Biaya energi langsung menurut tipe
+L2.E5.POOL_AIR_GERAK,-,Rp,"Air dan utilitas fasilitas, bagian mengikuti kegiatan"
+L2.E5.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.OVH_T,t,Rp,Overhead menurut tipe
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe
+L3.OPS56.BIAYA_OPS_GEDUNG,-,Rp,Biaya operasi gedung
+L3.OPS56.NOI_BULAN,-,Rp,NOI bulanan

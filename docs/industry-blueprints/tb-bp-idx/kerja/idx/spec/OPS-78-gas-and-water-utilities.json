@@ -1,0 +1,1121 @@
+{
+  "slug": "ops78",
+  "file_code": "OPS-78-gas-and-water-utilities",
+  "title": "Utilitas gas dan air (Gas and water utilities)",
+  "summary": {
+    "ringkasan": "Utilitas gas (distribusi gas bumi pipa ke rumah tangga, komersial, dan industri; transmisi gas dan terminal tangki) dan utilitas air (pengolahan dan distribusi air bersih) menengah: dari izin dan tarif per golongan, pasokan gas atau air baku (termasuk ambil-atau-bayar), pengolahan dan penyiapan produk, penyaluran dan kehilangan jaringan, sambungan baru dan meter, pembacaan meter dan tagihan, pengangkutan gas dan sewa tangki, sampai pendapatan, penyusutan jaringan, dan pemeliharaan. Pendapatan ritel = volume terjual × tarif ditambah abonemen; pendapatan transmisi dan terminal = kapasitas dipesan × tarif ditambah biaya lewat.",
+    "batas": "Mulai dari izin dan tarif; berhenti saat pendapatan diakui dan tagihan diserahkan ke piutang. Bukan bagian siklus ini: pembelian pipa, meter, dan kimia (P2P), penagihan dan kas korporasi (R2C), pembangunan jaringan besar (FA), pendanaan (TRS), pajak (TAX). Di luar paket: varian air curah dengan perjanjian bangun-operasi-serah (BOT, konsesi jasa ISAK 112) dan pengelolaan air limbah. Mata uang fungsional USD adalah batas templat Rupiah. Kompensasi berbasis saham tidak dimodelkan.",
+    "varian": "distribusi gas pipa (ke rumah tangga dan industri) · air bersih (instalasi dan jaringan) · transmisi gas dan terminal tangki (halaman OP-E8) · gas dan air dalam satu perusahaan daerah atau swasta",
+    "sumber": "Rujukan standar: PSAK 115 (pendapatan dari kontrak dengan pelanggan), PSAK 116 (sewa: sewa kapasitas tangki sebagai pendapatan sewa operasi), PSAK 216 (aset tetap), PSAK 237 (provisi pembongkaran), PSAK 109 (kerugian kredit piutang). Tidak ada angka benchmark.",
+    "cara_baca": "OP-E1 tarif; OP-E2 pasokan; OP-E3 pengolahan; OP-E4 jaringan dan kehilangan; OP-E5 sambungan baru; OP-E6 tagihan; OP-E7 pemeliharaan dan pendapatan; OP-E8 transmisi gas dan terminal tangki. Engine final: E10 (pelanggan aktif × pemakaian × tarif, abonemen) sebagai pemilik pendapatan kanal ritel; E3 (rendemen, kehilangan, biaya olah, transmisi, dan terminal) sebagai pemilik pendapatan kanal transmisi dan terminal, dan menjual ke E10 lewat PORSI_INTERNAL (angkut untuk unit ritel sendiri bukan pendapatan). E10 memerlukan masukan biaya pasokan per unit dan volume terdistribusi dari E3; cek silang volume E3 lawan E10 ditaruh di lapis 3. Kehilangan jaringan adalah memo: kehilangan menaikkan biaya per unit terjual, bukan beban tambahan di atas biaya pasokan dan olah yang sudah dibebankan penuh. Batas tertulis laba kotor (akar ue_tree): HPP memuat gas atau air baku, kekurangan ambil-atau-bayar yang tidak dapat ditebus, kimia dan energi olah, pemeliharaan jaringan, penyusutan jaringan dan instalasi, serta retribusi sumber daya; di luar HPP: beban penurunan nilai piutang dan beban keuangan. Usul penambahan lapis 1: aset hak ambil-atau-bayar dibayar di muka, pendapatan diterima di muka biaya sambung, uang jaminan pelanggan, pendapatan masih harus ditagih, provisi pembongkaran."
+  },
+  "connections": [
+    "P2P gas atau air baku, kimia, pipa, meter -> OP-E2, OP-E3, OP-E5",
+    "FA instalasi, jaringan, pipa transmisi, dan tangki -> OP-E7, OP-E8, UE (penyusutan per unit)",
+    "R2C tagihan dan penerimaan -> OP-E6, OP-E8",
+    "TAX pajak dan retribusi sumber daya -> OP-E7",
+    "TRS pendanaan jaringan -> UE"
+  ],
+  "pages": [
+    {
+      "pid": "OP-E1",
+      "name": "Izin, tarif, dan golongan pelanggan",
+      "varian": "utilitas gas, utilitas air, keduanya",
+      "tujuan": "Menetapkan dasar usaha: izin usaha, struktur tarif per golongan, dan struktur biaya tetap dan variabel per pelanggan",
+      "pemicu": "Penetapan atau perubahan tarif oleh regulator atau pemerintah daerah; perpanjangan izin",
+      "frek": "Per izin; per revisi tarif",
+      "ue_ringkas": "Tarif per golongan dikalikan volume menetapkan pendapatan; tarif yang tidak menutup biaya pokok memerlukan subsidi atau kompensasi.",
+      "start": "Izin atau usulan tarif diajukan",
+      "end": "Tarif aktif dan golongan terdaftar",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer regulasi",
+          "text": "Memetakan izin dan perjanjian: wilayah layanan, masa izin, kewajiban pelayanan minimal, dan rumus tarif.",
+          "doc": "Izin usaha, perjanjian pelayanan",
+          "data": "wilayah, masa izin, rumus tarif",
+          "ue": "sisa masa izin",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Staf tarif",
+          "text": "Menyusun tarif per golongan (rumah tangga, komersial, industri) berisi tarif per m³ atau MMBtu, abonemen, dan blok progresif.",
+          "doc": "Struktur tarif",
+          "data": "tarif blok, abonemen (Rp/bulan), golongan",
+          "ue": "tarif rata-rata = Σ tarif × proporsi volume",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Tarif disetujui dan berlaku pada tanggal jadwal?",
+          "yes": 5,
+          "no": 4,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Manajer regulasi",
+          "text": "Mencatat penundaan, menghitung selisih pendapatan yang tertahan, dan mengajukan kompensasi; piutang kompensasi diakui hanya bila perjanjian memberi hak kontraktual atas kompensasi, selain itu pendapatan tertahan tidak diakui.",
+          "doc": "Catatan penundaan tarif",
+          "data": "hari tertunda, selisih tarif",
+          "ue": "pendapatan tertahan = selisih tarif × volume",
+          "fsli": "Piutang kompensasi pemerintah",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Staf pelanggan",
+          "text": "Memuat tarif aktif dan golongan ke sistem tagihan dengan tanggal berlaku.",
+          "doc": "Tabel tarif aktif",
+          "data": "tarif per golongan, tanggal berlaku",
+          "ue": "jumlah pelanggan per golongan",
+          "sistem": "Sistem informasi pelanggan",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer keuangan",
+          "text": "Menyajikan tarif rata-rata dan proyeksi pendapatan per volume.",
+          "doc": "Laporan tarif efektif",
+          "data": "tarif rata-rata, volume",
+          "ue": "pendapatan per unit = tarif rata-rata",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E2",
+      "name": "Pasokan gas dan air baku",
+      "varian": "utilitas gas, utilitas air, keduanya",
+      "tujuan": "Menyediakan gas bumi dari pemasok atau air baku dari sumber sesuai kontrak dan hak pengambilan",
+      "pemicu": "Kontrak pasok; rencana kebutuhan",
+      "frek": "Harian; bulanan",
+      "ue_ringkas": "Harga gas atau air baku per unit adalah biaya terbesar; kontrak ambil-atau-bayar mengikat biaya terlepas dari volume.",
+      "start": "Kontrak pasok atau izin pengambilan air",
+      "end": "Volume masuk tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer pasokan",
+          "text": "Menyusun rencana pasokan dari proyeksi permintaan: volume gas dan air baku, pemasok, jalur pipa, dan hak ambil air.",
+          "doc": "Rencana pasokan",
+          "data": "kebutuhan (MMBtu, m³), kontrak",
+          "ue": "volume rencana ÷ kapasitas kontrak",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Petugas meter",
+          "text": "Mencatat volume diterima di titik serah dari meter pemasok atau intake; mutu air baku (kekeruhan) dan nilai kalor gas.",
+          "doc": "Berita acara meter, sertifikat mutu",
+          "data": "volume terima, kualitas",
+          "ue": "harga per unit = tagihan ÷ volume",
+          "sistem": "Meter fiskal, SCADA",
+          "fsli": "Beban pokok – gas dan air baku; Utang usaha",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan biaya",
+          "text": "Menghitung kewajiban ambil-atau-bayar: kekurangan pengambilan terhadap volume minimum kontrak; kekurangan yang dapat diambil kemudian dicatat sebagai aset muka.",
+          "doc": "Lembar ambil-atau-bayar",
+          "data": "volume minimum, volume aktual",
+          "ue": "kekurangan pengambilan = minimum − aktual",
+          "sistem": "ERP biaya",
+          "fsli": "Aset hak ambil-atau-bayar dibayar di muka; Beban pokok – kekurangan ambil-atau-bayar",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Volume terima di bawah volume minimum kontrak pada periode kontrak ini?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer pasokan",
+          "text": "Menyusun rencana penebusan volume di periode berikut atau memutuskan penghapusan hak; sebab dicatat.",
+          "doc": "Rencana penebusan",
+          "data": "volume kurang, sebab",
+          "ue": "porsi kekurangan ÷ kontrak [%]",
+          "fsli": "Beban pokok – kekurangan ambil-atau-bayar",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan biaya",
+          "text": "Mengurutkan biaya pasokan per sumber untuk perhitungan biaya per unit.",
+          "doc": "Rekap biaya pasokan",
+          "data": "biaya (Rp), volume",
+          "ue": "biaya pasokan per unit",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E3",
+      "name": "Pengolahan dan penyiapan produk",
+      "varian": "utilitas air; gas dengan kompresi atau regasifikasi",
+      "tujuan": "Mengolah air baku menjadi air bersih atau menyiapkan gas (kompresi, penurunan tekanan, odorisasi) sampai siap salur",
+      "pemicu": "Volume masuk dan jadwal operasi",
+      "frek": "Harian; per batch",
+      "ue_ringkas": "Rendemen air bersih terhadap air baku dan konsumsi bahan kimia dan energi per unit produksi menentukan biaya produksi.",
+      "start": "Volume masuk ke fasilitas",
+      "end": "Produk siap salur tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Superintenden produksi",
+          "text": "Menyusun rencana produksi harian dan dosis bahan kimia atau tekanan operasi.",
+          "doc": "Rencana operasi",
+          "data": "target volume, dosis, tekanan",
+          "ue": "kapasitas terpasang vs target",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Operator instalasi",
+          "text": "Mencatat air baku masuk, air bersih keluar, bahan kimia (koagulan, kaporit), dan energi; untuk gas: volume masuk, keluar, dan bahan odorisasi.",
+          "doc": "Log operasi instalasi",
+          "data": "volume masuk, keluar, bahan kimia (kg), kWh",
+          "ue": "rendemen = volume keluar ÷ volume masuk [%]; biaya olah per unit",
+          "sistem": "SCADA",
+          "fsli": "Persediaan bahan kimia berkurang; Beban pokok – bahan kimia dan energi",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Petugas laboratorium",
+          "text": "Menguji mutu air (kekeruhan, sisa klor, bakteri) atau mutu gas (nilai kalor, kadar air) terhadap baku mutu.",
+          "doc": "Hasil uji mutu",
+          "data": "hasil uji, status lolos",
+          "ue": "porsi batch lolos [%]",
+          "sistem": "LIMS",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Mutu produk di bawah baku mutu?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer produksi",
+          "text": "Menyesuaikan dosis atau proses, membuang atau mengolah ulang, dan melaporkan ke regulator bila perlu; biayanya sudah termasuk dalam biaya olah dan hanya menaikkan biaya per unit (memo), bukan beban tambahan.",
+          "doc": "Catatan penyimpangan mutu",
+          "data": "volume terbuang, sebab",
+          "ue": "porsi volume terbuang [%]",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan biaya",
+          "text": "Menghitung biaya produksi per unit (bahan baku, kimia, energi, tenaga kerja, penyusutan instalasi) sebagai rekapitulasi komponen yang sudah dibukukan, bukan beban tambahan.",
+          "doc": "Laporan biaya produksi bulanan",
+          "data": "biaya (Rp), volume produk",
+          "ue": "biaya produksi per unit = biaya ÷ volume keluar",
+          "sistem": "ERP biaya",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E4",
+      "name": "Jaringan, distribusi, dan kehilangan",
+      "varian": "utilitas gas, utilitas air, keduanya",
+      "tujuan": "Menyalurkan produk lewat jaringan pipa dan mengukur kehilangan air dan gas",
+      "pemicu": "Produk siap salur",
+      "frek": "Harian; bulanan",
+      "ue_ringkas": "Kehilangan (air tak berekening, susut gas) mengurangi volume yang dapat ditagih; menekan kehilangan setara menaikkan produksi tanpa biaya bahan baku.",
+      "start": "Produk masuk jaringan",
+      "end": "Volume salur dan terjual dirujukkan",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Pengatur jaringan",
+          "text": "Mencatat volume masuk jaringan per zona dari meter distribusi.",
+          "doc": "Rekap volume masuk",
+          "data": "volume masuk per zona",
+          "ue": "volume salur = Σ meter zona",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Petugas distribusi",
+          "text": "Mencatat volume terjual per zona dari meter pelanggan.",
+          "doc": "Rekap volume terjual",
+          "data": "volume terjual per zona",
+          "ue": "volume terjual per zona",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Insinyur jaringan",
+          "text": "Menghitung kehilangan = masuk − terjual per zona; memisahkan kebocoran fisik, meter lambat, dan sambungan liar.",
+          "doc": "Laporan kehilangan zona",
+          "data": "volume masuk, terjual",
+          "ue": "kehilangan = (masuk − terjual) ÷ masuk [%]",
+          "sistem": "Sistem manajemen distribusi",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Kehilangan zona melebihi batas rencana pemulihan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer distribusi",
+          "text": "Menjadwalkan pencarian kebocoran, penggantian meter, dan penertiban sambungan liar.",
+          "doc": "Rencana penekanan kehilangan",
+          "data": "volume diselamatkan",
+          "ue": "volume pulih per bulan; kehilangan hanya menaikkan biaya per unit terjual",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer distribusi",
+          "text": "Melaporkan kehilangan per zona dan biaya kehilangan (memo) = volume hilang × biaya produksi per unit; biaya ini sudah ada di beban pasokan dan olah dan tidak dibukukan lagi.",
+          "doc": "Laporan kehilangan bulanan",
+          "data": "volume hilang, biaya",
+          "ue": "biaya kehilangan = volume hilang × biaya per unit",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E5",
+      "name": "Sambungan baru dan pemasangan meter",
+      "varian": "utilitas gas, utilitas air, keduanya",
+      "tujuan": "Menyambung pelanggan baru, memasang meter, dan mencatat biaya sambung",
+      "pemicu": "Permohonan sambung baru",
+      "frek": "Per permohonan",
+      "ue_ringkas": "Biaya sambung baru dan jumlah pelanggan menggerakkan volume masa depan; biaya sambung adalah pendapatan ditangguhkan atau kontribusi pelanggan.",
+      "start": "Permohonan sambung diterima",
+      "end": "Sambungan aktif dan terdaftar",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Staf pelayanan",
+          "text": "Menerima permohonan, memeriksa kelayakan jaringan, dan menerbitkan biaya sambung dan uang jaminan.",
+          "doc": "Permohonan sambung, survei",
+          "data": "jarak ke jaringan, golongan, biaya sambung (Rp)",
+          "ue": "pelanggan baru per periode",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Teknisi lapangan",
+          "text": "Memasang pipa sambung dan meter; mencatat material dan jam kerja.",
+          "doc": "Berita acara pemasangan",
+          "data": "material (Rp), jam kerja, nomor meter",
+          "ue": "biaya sambung per pelanggan",
+          "sistem": "Sistem pekerjaan",
+          "fsli": "Aset jaringan dalam pengerjaan; Persediaan meter dan pipa berkurang",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Staf pelanggan",
+          "text": "Mengaktifkan pelanggan di sistem tagihan; mencatat biaya sambung dibayar dan uang jaminan.",
+          "doc": "Master pelanggan aktif",
+          "data": "tanggal aktif, jaminan (Rp)",
+          "ue": "pelanggan aktif",
+          "sistem": "Sistem tagihan",
+          "fsli": "Pendapatan diterima di muka – biaya sambung; Uang jaminan pelanggan",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Biaya sambung aktual melampaui biaya sambung yang ditagih?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer teknik",
+          "text": "Menjelaskan sebab dan memutuskan tambahan biaya ke pelanggan atau dibebankan ke proyek.",
+          "doc": "Catatan selisih biaya sambung",
+          "data": "selisih (Rp)",
+          "ue": "porsi biaya di atas tagihan [%]",
+          "fsli": "Beban pokok – sambung baru tidak tertagih",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan aset",
+          "text": "Mengkapitalisasi sambungan sebagai aset jaringan dan mengakui pendapatan sambung sepanjang masa layanan atau saat pasti.",
+          "doc": "Jurnal sambungan",
+          "data": "biaya (Rp), masa manfaat",
+          "ue": "pendapatan sambung per tahun",
+          "sistem": "ERP aset",
+          "fsli": "Aset jaringan; Pendapatan usaha – biaya sambung",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E6",
+      "name": "Pembacaan meter, tagihan, dan penerimaan",
+      "varian": "utilitas gas, utilitas air, keduanya",
+      "tujuan": "Membaca meter, menghitung tagihan per golongan, dan menerima pembayaran",
+      "pemicu": "Siklus baca bulanan",
+      "frek": "Bulanan",
+      "ue_ringkas": "Pelanggan aktif × volume × tarif adalah pendapatan; tunggakan dan sambungan terputus menurunkan kas.",
+      "start": "Tanggal baca meter",
+      "end": "Tagihan terbit dan pembayaran masuk",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Petugas baca meter",
+          "text": "Membaca meter atau menerima data meter pintar; meter rusak ditaksir dari rata-rata.",
+          "doc": "Daftar baca meter",
+          "data": "pembacaan, status meter",
+          "ue": "volume per pelanggan",
+          "sistem": "Sistem pembacaan meter",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Staf penagihan",
+          "text": "Menghitung tagihan: volume × tarif blok + abonemen + denda keterlambatan + pajak; menerbitkan rekening.",
+          "doc": "Rekening air atau gas",
+          "data": "volume, tarif, abonemen (Rp)",
+          "ue": "pendapatan per pelanggan = tagihan ÷ pelanggan",
+          "sistem": "Sistem tagihan",
+          "fsli": "Pendapatan usaha – penjualan air; Pendapatan usaha – penjualan gas; Piutang usaha – pelanggan",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Kasir atau mitra bayar",
+          "text": "Menerima pembayaran dan mencocokkan ke rekening pelanggan.",
+          "doc": "Bukti bayar",
+          "data": "pembayaran (Rp)",
+          "ue": "tingkat penagihan = bayar ÷ tagihan [%]",
+          "sistem": "Sistem pembayaran",
+          "fsli": "Kas",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Rekening lewat jatuh tempo melebihi batas kebijakan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Staf penagihan",
+          "text": "Mengirim peringatan, memutus sambungan, dan menyisihkan penurunan nilai piutang.",
+          "doc": "Daftar tunggakan",
+          "data": "tunggakan (Rp), umur",
+          "ue": "umur piutang; tunggakan [%]",
+          "fsli": "Beban penurunan nilai piutang pelanggan",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer pelanggan",
+          "text": "Melaporkan pelanggan aktif, volume terjual, dan piutang per golongan.",
+          "doc": "Laporan pelanggan bulanan",
+          "data": "pelanggan, volume, piutang",
+          "ue": "ARPU = pendapatan ÷ pelanggan aktif",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E7",
+      "name": "Pemeliharaan jaringan, pengakuan pendapatan, dan aset",
+      "varian": "utilitas gas, utilitas air, keduanya",
+      "tujuan": "Memelihara jaringan, mengakui pendapatan termasuk yang belum ditagih, dan menyusutkan aset jaringan",
+      "pemicu": "Jadwal pemeliharaan; penutupan bulanan",
+      "frek": "Bulanan",
+      "ue_ringkas": "Pemeliharaan menekan kehilangan; pendapatan belum ditagih menyesuaikan periode; penyusutan jaringan adalah biaya tetap per unit.",
+      "start": "Penutupan bulanan",
+      "end": "Pendapatan dan aset disajikan",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer pemeliharaan",
+          "text": "Menyusun rencana pemeliharaan jaringan (penggantian pipa, perbaikan kebocoran, kalibrasi meter) per zona.",
+          "doc": "Rencana pemeliharaan",
+          "data": "panjang pipa (km), anggaran",
+          "ue": "biaya pemeliharaan per km jaringan",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Teknisi",
+          "text": "Mencatat perintah kerja, material, dan jam kerja; penggantian pipa yang menambah umur dikapitalisasi.",
+          "doc": "Perintah kerja, bon material",
+          "data": "material (Rp), jam kerja",
+          "ue": "biaya perbaikan per kejadian",
+          "sistem": "Sistem pemeliharaan",
+          "fsli": "Beban pokok – pemeliharaan jaringan; Persediaan material berkurang",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menghitung pendapatan masih harus ditagih untuk volume yang sudah terpakai namun belum dibaca atau ditagih akhir bulan.",
+          "doc": "Perhitungan pendapatan belum ditagih",
+          "data": "volume belum ditagih, tarif",
+          "ue": "unbilled = volume belum ditagih × tarif",
+          "sistem": "ERP pendapatan",
+          "fsli": "Pendapatan masih harus ditagih",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Estimasi biaya pembongkaran atau umur manfaat jaringan berubah?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset",
+          "text": "Menyesuaikan penyusutan prospektif dan provisi pembongkaran; perubahan estimasi ditambahkan ke atau dikurangkan dari nilai tercatat aset jaringan terkait.",
+          "doc": "Memo perubahan estimasi",
+          "data": "estimasi baru",
+          "ue": "dampak penyusutan per unit",
+          "nxt": 6,
+          "_t": "S",
+          "fsli": "Aset jaringan dan instalasi (penyesuaian provisi pembongkaran)"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan aset",
+          "text": "Menghitung penyusutan garis lurus jaringan dan instalasi dan menyajikan retribusi atau pungutan pengambilan air atau gas.",
+          "doc": "Lembar penyusutan",
+          "data": "aset (Rp), umur",
+          "ue": "penyusutan per unit = beban ÷ volume",
+          "sistem": "ERP aset",
+          "fsli": "Beban pokok – penyusutan jaringan dan instalasi; Beban retribusi dan pungutan sumber daya; Provisi pembongkaran",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "OP-E8",
+      "name": "Transmisi gas dan terminal tangki",
+      "varian": "transmisi gas, terminal tangki",
+      "tujuan": "Mengangkut gas melalui pipa transmisi menurut perjanjian kirim-atau-bayar dan menyewakan kapasitas tangki serta layanan lewat (throughput) di terminal",
+      "pemicu": "Perjanjian pengangkutan atau sewa kapasitas efektif; nominasi bulanan pengguna",
+      "frek": "Harian (volume dan okupansi); bulanan (tagihan)",
+      "ue_ringkas": "Kapasitas yang dipesan × tarif adalah pendapatan tetap terlepas dari pemakaian; biaya lewat mengikuti volume; fuel gas dan susut pipa dibebankan menurut perjanjian.",
+      "start": "Perjanjian pengangkutan atau sewa tangki ditandatangani",
+      "end": "Pendapatan transmisi dan terminal diakui",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer komersial",
+          "text": "Menandatangani perjanjian pengangkutan gas (kapasitas dipesan, tarif kapasitas dan tarif angkut per MMBtu, kirim-atau-bayar, titik terima dan serah) dan sewa kapasitas tangki (volume sewa, tarif per m³ per bulan, biaya lewat).",
+          "doc": "Perjanjian pengangkutan, perjanjian sewa tangki",
+          "data": "kapasitas dipesan (MMscfd), tarif kapasitas, tarif angkut, volume sewa tangki (m³)",
+          "ue": "pendapatan transmisi = kapasitas dipesan × tarif kapasitas + volume angkut × tarif angkut",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Operator pipa dan terminal",
+          "text": "Mencatat volume terima dan serah di meter, fuel gas kompresor, dan okupansi tangki harian dari pengukuran tinggi dan suhu.",
+          "doc": "Berita acara meter, tabel ukur tangki",
+          "data": "volume terima dan serah (MMBtu), fuel gas, okupansi tangki (m³)",
+          "ue": "utilisasi kapasitas = volume angkut ÷ kapasitas dipesan",
+          "sistem": "SCADA, meter fiskal",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Volume angkut pengguna di bawah kapasitas dipesan (kirim-atau-bayar)?",
+          "yes": 4,
+          "no": 5,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menagih kapasitas dipesan yang tidak dipakai menurut kirim-atau-bayar; pendapatan kapasitas tetap diakui sepanjang periode kapasitas tersedia, dan bagian yang masih dapat dipakai pengguna sebagai hak angkut susulan ditahan sebagai liabilitas kontrak.",
+          "doc": "Tagihan kirim-atau-bayar",
+          "data": "kapasitas tidak terpakai (MMBtu), hak angkut susulan",
+          "ue": "porsi kapasitas tidak terpakai [%]",
+          "sistem": "ERP pendapatan",
+          "fsli": "Pendapatan usaha – transmisi gas",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Mengakui pendapatan terminal: sewa kapasitas tangki sepanjang periode sewa (pendapatan sewa) ditambah biaya lewat per volume; angkut gas untuk unit ritel sendiri dicatat sebagai porsi internal dan bukan pendapatan.",
+          "doc": "Invoice terminal, rekap volume lewat",
+          "data": "volume sewa (m³), volume lewat (m³), tarif",
+          "ue": "pendapatan terminal = volume sewa × tarif + volume lewat × biaya lewat",
+          "sistem": "ERP pendapatan",
+          "fsli": "Pendapatan usaha – sewa dan layanan terminal tangki; Piutang usaha – pelanggan",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan biaya",
+          "text": "Menghimpun biaya operasi transmisi dan terminal (kompresor, fuel gas, energi, tenaga kerja, pemeliharaan, penyusutan pipa dan tangki) per MMBtu angkut dan per m³ tersedia.",
+          "doc": "Laporan biaya transmisi dan terminal",
+          "data": "biaya operasi (Rp), volume angkut, kapasitas tangki",
+          "ue": "biaya operasi per MMBtu angkut = biaya ÷ volume",
+          "sistem": "ERP biaya",
+          "fsli": "Beban pokok – operasi transmisi dan terminal",
+          "_t": "S"
+        },
+        {
+          "n": 7,
+          "lane": "Pelaporan",
+          "actor": "Insinyur pipa",
+          "text": "Merekonsiliasi neraca massa pipa (terima, serah, line pack, fuel gas, susut) dan stok tangki dengan opname fisik; selisih di luar toleransi dibebankan menurut perjanjian kepada pengguna atau operator.",
+          "doc": "Laporan neraca massa pipa, berita acara opname tangki",
+          "data": "selisih neraca massa (MMBtu), selisih tangki (m³), toleransi (%)",
+          "ue": "susut transmisi = (terima − serah − fuel gas) ÷ terima [%]",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    }
+  ],
+  "ue_tree": {
+    "inti": "Laba kotor per unit = tarif rata-rata (tarif blok + abonemen, ditambah pendapatan transmisi dan terminal per unit) − biaya per unit dalam batas HPP (pasokan ÷ rendemen, olah, pemeliharaan, penyusutan, retribusi); kehilangan jaringan yang turun menaikkan volume terjual tanpa menambah biaya pasokan.",
+    "nodes": [
+      {
+        "id": "m",
+        "parent": null,
+        "label": "Laba kotor per unit terjual (m³ air atau MMBtu gas)",
+        "formula": "tarif rata-rata − biaya per unit dalam batas HPP",
+        "unit": "Rp/unit",
+        "lever": "hasil",
+        "steps": "OP-E6.2",
+        "fsli": "Laba kotor",
+        "_t": "N",
+        "i": "m"
+      },
+      {
+        "id": "tf",
+        "parent": "m",
+        "label": "Tarif rata-rata per unit",
+        "formula": "Σ tarif × proporsi volume + abonemen ÷ volume",
+        "unit": "Rp/unit",
+        "lever": "harga",
+        "steps": "OP-E1.2, OP-E6.2",
+        "fsli": "Pendapatan usaha",
+        "_t": "N",
+        "i": "tf"
+      },
+      {
+        "id": "bl",
+        "parent": "tf",
+        "label": "Struktur blok dan golongan",
+        "formula": "proporsi volume per golongan",
+        "unit": "%",
+        "lever": "harga",
+        "steps": "OP-E1.2",
+        "_t": "N",
+        "i": "bl"
+      },
+      {
+        "id": "ab",
+        "parent": "tf",
+        "label": "Abonemen per pelanggan",
+        "formula": "abonemen ÷ volume",
+        "unit": "Rp/unit",
+        "lever": "harga",
+        "steps": "OP-E6.2",
+        "_t": "N",
+        "i": "ab"
+      },
+      {
+        "id": "vol",
+        "parent": "m",
+        "label": "Volume terjual",
+        "formula": "volume masuk jaringan − kehilangan",
+        "unit": "unit",
+        "lever": "volume",
+        "steps": "OP-E4.2",
+        "_t": "N",
+        "i": "vol"
+      },
+      {
+        "id": "ys",
+        "parent": "vol",
+        "label": "Rendemen produksi",
+        "formula": "volume keluar ÷ volume masuk",
+        "unit": "%",
+        "lever": "volume",
+        "steps": "OP-E3.2",
+        "_t": "N",
+        "i": "ys"
+      },
+      {
+        "id": "ls",
+        "parent": "vol",
+        "label": "Kehilangan jaringan (memo: menaikkan biaya per unit, bukan beban tambahan)",
+        "formula": "(masuk − terjual) ÷ masuk",
+        "unit": "%",
+        "lever": "volume",
+        "steps": "OP-E4.3",
+        "_t": "N",
+        "i": "ls"
+      },
+      {
+        "id": "cu",
+        "parent": "vol",
+        "label": "Pelanggan aktif dan volume per pelanggan",
+        "formula": "volume ÷ pelanggan",
+        "unit": "unit",
+        "lever": "volume",
+        "steps": "OP-E5.3, OP-E6.1",
+        "_t": "N",
+        "i": "cu"
+      },
+      {
+        "id": "cap",
+        "parent": "vol",
+        "label": "Utilisasi kapasitas instalasi",
+        "formula": "volume ÷ kapasitas terpasang",
+        "unit": "%",
+        "lever": "kapasitas",
+        "steps": "OP-E3.1",
+        "_t": "N",
+        "i": "cap"
+      },
+      {
+        "id": "c",
+        "parent": "m",
+        "label": "Biaya per unit terjual (dalam batas HPP)",
+        "formula": "pasokan + olah + pemeliharaan + penyusutan + retribusi sumber daya",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E3.6",
+        "fsli": "Beban pokok pendapatan",
+        "_t": "N",
+        "i": "c"
+      },
+      {
+        "id": "sp",
+        "parent": "c",
+        "label": "Biaya pasokan per unit",
+        "formula": "harga gas atau air baku ÷ rendemen",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E2.2, OP-E2.6",
+        "_t": "N",
+        "i": "sp"
+      },
+      {
+        "id": "top",
+        "parent": "sp",
+        "label": "Kekurangan ambil-atau-bayar per unit",
+        "formula": "kekurangan × harga ÷ volume",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E2.3, OP-E2.5",
+        "_t": "N",
+        "i": "top"
+      },
+      {
+        "id": "op",
+        "parent": "c",
+        "label": "Biaya olah per unit",
+        "formula": "kimia + energi + tenaga kerja ÷ volume keluar",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E3.2, OP-E3.6",
+        "_t": "N",
+        "i": "op"
+      },
+      {
+        "id": "nm",
+        "parent": "c",
+        "label": "Biaya pemeliharaan jaringan per unit",
+        "formula": "pemeliharaan ÷ volume",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E7.2",
+        "_t": "N",
+        "i": "nm"
+      },
+      {
+        "id": "dp",
+        "parent": "c",
+        "label": "Penyusutan per unit",
+        "formula": "beban ÷ volume",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E7.6",
+        "fsli": "Beban pokok – penyusutan",
+        "_t": "N",
+        "i": "dp"
+      },
+      {
+        "id": "cn",
+        "parent": "dp",
+        "label": "Biaya sambung per pelanggan baru",
+        "formula": "biaya sambung ÷ pelanggan baru",
+        "unit": "Rp/pelanggan",
+        "lever": "biaya",
+        "steps": "OP-E5.2, OP-E5.6",
+        "_t": "N",
+        "i": "cn"
+      },
+      {
+        "id": "co",
+        "parent": "vol",
+        "label": "Tingkat penagihan",
+        "formula": "bayar ÷ tagihan",
+        "unit": "%",
+        "lever": "volume",
+        "steps": "OP-E6.3, OP-E6.5",
+        "_t": "N",
+        "i": "co"
+      },
+      {
+        "id": "rt",
+        "parent": "c",
+        "label": "Retribusi sumber daya per unit",
+        "formula": "volume diambil × tarif retribusi ÷ volume terjual",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E7.6",
+        "fsli": "Beban retribusi dan pungutan sumber daya",
+        "_t": "N",
+        "i": "rt"
+      },
+      {
+        "id": "tt",
+        "parent": "m",
+        "label": "Pendapatan transmisi dan terminal per unit angkut",
+        "formula": "(kapasitas × tarif + volume × tarif angkut + sewa tangki + biaya lewat) ÷ volume",
+        "unit": "Rp/unit",
+        "lever": "harga",
+        "steps": "OP-E8.4; OP-E8.5",
+        "fsli": "Pendapatan usaha – transmisi gas",
+        "_t": "N",
+        "i": "tt"
+      },
+      {
+        "id": "ut",
+        "parent": "tt",
+        "label": "Utilisasi kapasitas dipesan",
+        "formula": "volume angkut ÷ kapasitas dipesan",
+        "unit": "%",
+        "lever": "kapasitas",
+        "steps": "OP-E8.2",
+        "_t": "N",
+        "i": "ut"
+      },
+      {
+        "id": "tc",
+        "parent": "c",
+        "label": "Biaya operasi transmisi dan terminal per unit angkut",
+        "formula": "biaya operasi ÷ volume angkut",
+        "unit": "Rp/unit",
+        "lever": "biaya",
+        "steps": "OP-E8.6",
+        "fsli": "Beban pokok – operasi transmisi dan terminal",
+        "_t": "N",
+        "i": "tc"
+      }
+    ]
+  },
+  "fsli_map": {
+    "rows": [
+      {
+        "fsli": "Persediaan bahan kimia, meter, dan material pipa",
+        "lk": "BS",
+        "steps": "OP-E3.2, OP-E5.2, OP-E7.2",
+        "driver": "terima − pakai",
+        "var": "harga rata-rata"
+      },
+      {
+        "fsli": "Beban pokok – gas dan air baku",
+        "lk": "P&L",
+        "steps": "OP-E2.2",
+        "driver": "volume terima × harga",
+        "var": "harga per unit"
+      },
+      {
+        "fsli": "Aset hak ambil-atau-bayar dibayar di muka",
+        "lk": "BS",
+        "steps": "OP-E2.3",
+        "driver": "kekurangan volume × harga, dapat ditebus kemudian",
+        "var": "volume minimum"
+      },
+      {
+        "fsli": "Beban pokok – kekurangan ambil-atau-bayar",
+        "lk": "P&L",
+        "steps": "OP-E2.3, OP-E2.5",
+        "driver": "kekurangan yang tidak dapat ditebus × harga",
+        "var": "kekurangan ambil-atau-bayar"
+      },
+      {
+        "fsli": "Beban pokok – bahan kimia dan energi",
+        "lk": "P&L",
+        "steps": "OP-E3.2, OP-E3.6",
+        "driver": "bahan kimia × harga + kWh × tarif",
+        "var": "biaya olah per unit"
+      },
+      {
+        "fsli": "Pendapatan usaha – penjualan air",
+        "lk": "P&L",
+        "steps": "OP-E6.2",
+        "driver": "volume × tarif blok + abonemen",
+        "var": "tarif rata-rata"
+      },
+      {
+        "fsli": "Pendapatan usaha – penjualan gas",
+        "lk": "P&L",
+        "steps": "OP-E6.2",
+        "driver": "volume × tarif + abonemen",
+        "var": "tarif rata-rata"
+      },
+      {
+        "fsli": "Pendapatan masih harus ditagih",
+        "lk": "BS",
+        "steps": "OP-E7.3",
+        "driver": "volume belum ditagih × tarif",
+        "var": "unbilled"
+      },
+      {
+        "fsli": "Kas – penerimaan pelanggan",
+        "lk": "BS",
+        "steps": "OP-E6.3",
+        "driver": "pembayaran masuk",
+        "var": "tingkat penagihan"
+      },
+      {
+        "fsli": "Piutang usaha – pelanggan",
+        "lk": "BS",
+        "steps": "OP-E6.2",
+        "driver": "tagihan − pembayaran",
+        "var": "umur piutang"
+      },
+      {
+        "fsli": "Beban penurunan nilai piutang pelanggan",
+        "lk": "P&L",
+        "steps": "OP-E6.5",
+        "driver": "tunggakan × tingkat kerugian",
+        "var": "tunggakan"
+      },
+      {
+        "fsli": "Piutang kompensasi pemerintah",
+        "lk": "BS",
+        "steps": "OP-E1.4",
+        "driver": "selisih tarif × volume, hanya bila perjanjian memberi hak kontraktual",
+        "var": "tarif tertahan"
+      },
+      {
+        "fsli": "Aset jaringan dalam pengerjaan",
+        "lk": "BS",
+        "steps": "OP-E5.2",
+        "driver": "material + jam kerja sambungan",
+        "var": "biaya sambung per pelanggan"
+      },
+      {
+        "fsli": "Pendapatan diterima di muka – biaya sambung",
+        "lk": "BS",
+        "steps": "OP-E5.3",
+        "driver": "biaya sambung ÷ masa manfaat",
+        "var": "biaya sambung dibayar"
+      },
+      {
+        "fsli": "Pendapatan usaha – biaya sambung",
+        "lk": "P&L",
+        "steps": "OP-E5.6",
+        "driver": "amortisasi pendapatan sambung",
+        "var": "pendapatan sambung per tahun"
+      },
+      {
+        "fsli": "Beban pokok – sambung baru tidak tertagih",
+        "lk": "P&L",
+        "steps": "OP-E5.5",
+        "driver": "selisih biaya aktual terhadap tagihan",
+        "var": "selisih biaya"
+      },
+      {
+        "fsli": "Uang jaminan pelanggan",
+        "lk": "BS",
+        "steps": "OP-E5.3",
+        "driver": "jaminan per pelanggan",
+        "var": "—"
+      },
+      {
+        "fsli": "Aset jaringan dan instalasi",
+        "lk": "BS",
+        "steps": "OP-E5.6, OP-E7.5, OP-E7.6",
+        "driver": "biaya dikapitalisasi − penyusutan",
+        "var": "umur manfaat"
+      },
+      {
+        "fsli": "Beban pokok – pemeliharaan jaringan",
+        "lk": "P&L",
+        "steps": "OP-E7.2",
+        "driver": "perintah kerja × biaya",
+        "var": "biaya pemeliharaan per unit"
+      },
+      {
+        "fsli": "Beban pokok – penyusutan jaringan dan instalasi",
+        "lk": "P&L",
+        "steps": "OP-E7.6",
+        "driver": "nilai aset ÷ umur",
+        "var": "penyusutan per unit"
+      },
+      {
+        "fsli": "Beban retribusi dan pungutan sumber daya",
+        "lk": "P&L",
+        "steps": "OP-E7.6",
+        "driver": "volume diambil × tarif retribusi",
+        "var": "volume diambil"
+      },
+      {
+        "fsli": "Provisi pembongkaran",
+        "lk": "BS",
+        "steps": "OP-E7.6",
+        "driver": "estimasi biaya didiskontokan",
+        "var": "estimasi biaya"
+      },
+      {
+        "fsli": "Pendapatan usaha – transmisi gas",
+        "lk": "P&L",
+        "steps": "OP-E8.4",
+        "driver": "kapasitas dipesan × tarif kapasitas + volume angkut × tarif angkut",
+        "var": "utilisasi kapasitas dipesan"
+      },
+      {
+        "fsli": "Pendapatan usaha – sewa dan layanan terminal tangki",
+        "lk": "P&L",
+        "steps": "OP-E8.5",
+        "driver": "volume sewa × tarif + volume lewat × biaya lewat",
+        "var": "okupansi tangki"
+      },
+      {
+        "fsli": "Beban pokok – operasi transmisi dan terminal",
+        "lk": "P&L",
+        "steps": "OP-E8.6",
+        "driver": "biaya kompresor, energi, pemeliharaan, dan penyusutan pipa dan tangki",
+        "var": "biaya operasi per unit angkut"
+      }
+    ],
+    "tie": [
+      {
+        "cek": "Volume gas atau air baku di tagihan pemasok lawan meter intake sendiri",
+        "model": "Volume terima menurut meter intake dan SCADA sendiri (OP-E2.2)",
+        "lapor": "Volume pada tagihan dan berita acara meter pemasok",
+        "selisih": "Dijelaskan oleh toleransi meter dan cut-off akhir bulan",
+        "status": "Pembanding eksternal: tagihan pemasok"
+      },
+      {
+        "cek": "Pendapatan model lawan buku besar",
+        "model": "Pembacaan meter × tarif aktif + abonemen (OP-E6.1, OP-E6.2)",
+        "lapor": "Saldo pendapatan di buku besar dan rekap tagihan",
+        "selisih": "Dijelaskan oleh pendapatan masih harus ditagih",
+        "status": "Rekonsiliasi model lawan GL"
+      },
+      {
+        "cek": "Kewajiban ambil-atau-bayar lawan pernyataan pemasok",
+        "model": "Kekurangan minimum − aktual dari meter (OP-E2.3)",
+        "lapor": "Pernyataan kewajiban ambil-atau-bayar pemasok dan saldo aset muka di buku besar",
+        "selisih": "Dijelaskan oleh tebusan periode berikutnya",
+        "status": "Pembanding eksternal: pernyataan pemasok"
+      },
+      {
+        "cek": "Volume ritel terjual lawan meter pelanggan",
+        "model": "Rekap volume terjual per zona (OP-E4.2)",
+        "lapor": "Meter pelanggan sampel yang diuji dan laporan kehilangan zona",
+        "selisih": "Selisih dibahas sebagai kehilangan di OP-E4.3 dan tidak dibukukan sebagai beban baru",
+        "status": "Pembanding terukur: uji meter"
+      },
+      {
+        "cek": "Volume angkut transmisi lawan berita acara pengguna",
+        "model": "Volume terima dan serah model (OP-E8.2)",
+        "lapor": "Berita acara meter yang ditandatangani pengguna dan operator hulu",
+        "selisih": "Dijelaskan oleh fuel gas dan line pack",
+        "status": "Pembanding eksternal: berita acara pengguna"
+      },
+      {
+        "cek": "Stok tangki dan bahan kimia lawan opname fisik",
+        "model": "Kartu stok dan tabel ukur tangki (OP-E3.2, OP-E8.2)",
+        "lapor": "Opname fisik dan saldo persediaan di buku besar",
+        "selisih": "Dijelaskan oleh selisih opname yang dicatat",
+        "status": "Pembanding terukur: opname"
+      }
+    ],
+    "catatan": "Gas dan air memiliki biaya pasokan berbeda: gas berpola ambil-atau-bayar, air baku berpola retribusi dan izin pengambilan; baca perlakuan sesuai varian. Kehilangan jaringan, produk off-spec, dan biaya produksi total adalah memo yang menaikkan biaya per unit; biayanya sudah dibukukan lewat pasokan dan olah dan tidak dibukukan sekali lagi. Varian air curah BOT dan pengelolaan air limbah di luar paket."
+  }
+}

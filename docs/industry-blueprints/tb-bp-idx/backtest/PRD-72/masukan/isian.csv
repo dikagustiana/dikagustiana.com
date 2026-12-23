@@ -1,0 +1,474 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.12.HARI_AKRUAL,,*,6
+L1.9.UKUR_ULANG,,2027-03,5000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.12.TUJUAN_SEWA,l=kendaraan proyek sewa,*,PABRIK
+L1.12.MULAI_SEWA,l=kendaraan proyek sewa,*,2027-02
+L1.12.MASA_SEWA,l=kendaraan proyek sewa,*,24
+L1.12.DISKONTO,l=kendaraan proyek sewa,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.9.HC_DASAR,k=LANGSUNG,*,80
+L1.9.GAJI_POKOK,k=LANGSUNG,*,7500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1000000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,45
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,600000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,20
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,14000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,2500000
+L1.9.HC_DASAR,k=JUAL,*,30
+L1.9.GAJI_POKOK,k=JUAL,*,8000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.HC_DASAR,k=UMUM,*,35
+L1.9.GAJI_POKOK,k=UMUM,*,11000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.9.TARIF_JAM_HARIAN,,*,30000
+L1.9.IMBALAN_KERJA,,2027-01,30000000
+L1.9.IMBALAN_KERJA,,2027-02,30000000
+L1.9.IMBALAN_KERJA,,2027-03,30000000
+L1.9.BAYAR_PESANGON,,2027-02,20000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,40000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,150000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,15000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,60000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,15000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,20000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,30000000
+L1.18.BIAYA_BERSAMA,,2027-01,100000000
+L1.18.BIAYA_BERSAMA,,2027-02,100000000
+L1.18.BIAYA_BERSAMA,,2027-03,100000000
+L1.12.PROVISI_BEBAN,,2027-02,120000000
+L1.12.PROVISI_PAKAI,,2027-03,40000000
+L1.15.LAIN_LAIN,,2027-03,25000000
+L1.15.PDPT_BUNGA,,2027-01,30000000
+L1.15.PDPT_BUNGA,,2027-02,30000000
+L1.15.PDPT_BUNGA,,2027-03,30000000
+L1.8.KOMISI_PCT,c=sewa ritel,*,0.01
+L1.8.PROMOSI_DASAR,,*,300000000
+L1.8.LISTING,c=sewa ritel,2027-03,150000000
+L1.14.CKPN_PCT,c=penjualan rumah tapak,*,0.002
+L1.14.DSO,c=penjualan rumah tapak,*,30
+L1.13.PORSI_KENA_PPN,c=penjualan rumah tapak,*,0.6
+L1.14.CKPN_PCT,c=penjualan apartemen dan ruko,*,0.002
+L1.14.DSO,c=penjualan apartemen dan ruko,*,30
+L1.13.PORSI_KENA_PPN,c=penjualan apartemen dan ruko,*,1
+L1.14.CKPN_PCT,c=sewa ritel,*,0.01
+L1.14.DSO,c=sewa ritel,*,20
+L1.13.PORSI_KENA_PPN,c=sewa ritel,*,1
+L1.14.CKPN_PCT,c=sewa perkantoran,*,0.01
+L1.14.DSO,c=sewa perkantoran,*,25
+L1.13.PORSI_KENA_PPN,c=sewa perkantoran,*,1
+L1.13.PORSI_PPN_MASUKAN,,*,0.8
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.11.TUJUAN,a=kantor proyek dan galeri pemasaran,*,JUAL
+L1.11.UMUR,a=kantor proyek dan galeri pemasaran,*,120
+L1.11.TGL,a=kantor proyek dan galeri pemasaran,*,2021-01
+L1.11.HARGA_AWAL,a=kantor proyek dan galeri pemasaran,*,9000000000
+L1.11.AKUM_AWAL,a=kantor proyek dan galeri pemasaran,*,4500000000
+L1.11.TUJUAN,a=alat berat proyek,*,PABRIK
+L1.11.UMUR,a=alat berat proyek,*,96
+L1.11.NILAI_SISA,a=alat berat proyek,*,1500000000
+L1.11.TGL,a=alat berat proyek,*,2022-01
+L1.11.HARGA_AWAL,a=alat berat proyek,*,18000000000
+L1.11.AKUM_AWAL,a=alat berat proyek,*,10312500000
+L1.11.TUJUAN,a=alat berat baru,*,PABRIK
+L1.11.UMUR,a=alat berat baru,*,96
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,100000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,1200000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,550000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2024-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,900000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,562500000
+L1.11.CAPEX,a=alat berat baru,2027-01,2500000000
+L1.11.CAPEX,a=alat berat baru,2027-02,1500000000
+L1.11.BULAN_SIAP,a=alat berat baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,700000000
+L1.12.PREPAID_BAYAR,,2027-01,600000000
+L1.12.BAYAR_SEWA,l=kendaraan proyek sewa,2027-02,30000000
+L1.12.BAYAR_SEWA,l=kendaraan proyek sewa,2027-03,30000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.ANGSURAN,f=kredit investasi,2027-01,2000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,2000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,2000000000
+L1.12.PLAFON,f=rekening koran,*,20000000000
+L1.12.KAS_MIN,,*,10000000000
+L1.13.PPH25,,2027-01,150000000
+L1.13.KOREKSI,,2027-01,40000000
+L1.13.PPH25,,2027-02,150000000
+L1.13.KOREKSI,,2027-02,40000000
+L1.13.PPH25,,2027-03,150000000
+L1.13.KOREKSI,,2027-03,40000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,60000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,62000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,61000000
+L1.13.BAYAR_PPH29,,2027-03,250000000
+L2.E5.BASIS_UPAH,t=ruang sewa ritel,*,BULANAN
+L2.E5.BASIS_UPAH,t=ruang sewa perkantoran,*,BULANAN
+L2.E5.JAM_ORANG_UNIT,t=ruang sewa ritel,*,0.002
+L2.E5.JAM_ORANG_UNIT,t=ruang sewa perkantoran,*,0.0015
+L2.E5.JAM_ALAT_UNIT,t=ruang sewa ritel,*,0.01
+L2.E5.JAM_ALAT_UNIT,t=ruang sewa perkantoran,*,0.008
+L2.E5.JAM_ORANG_HARI,,*,8
+L2.E5.RESEP_UNIT,t=ruang sewa ritel|m=bahan pemeliharaan gedung,*,0.001
+L2.E5.RESEP_UNIT,t=ruang sewa perkantoran|m=bahan pemeliharaan gedung,*,0.0006
+L2.E5.HARGA_LOKAL,m=bahan pemeliharaan gedung,2027-01,250000
+L2.E5.HARGA_LOKAL,m=bahan pemeliharaan gedung,2027-02,250000
+L2.E5.HARGA_LOKAL,m=bahan pemeliharaan gedung,2027-03,260000
+L2.E5.DIO_BAHAN,m=bahan pemeliharaan gedung,*,20
+L2.E5.ENERGI_UNIT,t=ruang sewa ritel|j=listrik area bersama,*,0.5
+L2.E5.ENERGI_UNIT,t=ruang sewa perkantoran|j=listrik area bersama,*,0.35
+L2.E5.HARGA_ENERGI,j=listrik area bersama,*,1600
+L2.E5.HARI_BELUM_TAGIH,c=sewa ritel,*,3
+L2.E5.TARIF_SELISIH,t=ruang sewa perkantoran|c=sewa perkantoran,*,300
+L2.E5.INSENTIF_BAYAR,c=sewa ritel,2027-02,1200000000
+L2.E5.MASA_INSENTIF,c=sewa ritel,*,36
+L2.E5.BEBAN_JUAL_LAIN,c=sewa ritel,2027-01,40000000
+L2.E5.BEBAN_JUAL_LAIN,c=sewa ritel,2027-02,35000000
+L2.E5.BEBAN_JUAL_LAIN,c=sewa ritel,2027-03,60000000
+L2.E5.POOL_LISTRIK_TARIF,,*,20000
+L2.E5.POOL_AIR_TARIF,,*,50
+L2.E5.POOL_PEML_ALAT_TARIF,,*,5000
+L2.E5.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E5.POOL_VAR_PCT,g=listrik fasilitas,*,0.5
+L2.E5.POOL_VAR_PCT,g=air dan utilitas,*,0.4
+L2.E5.POOL_VAR_PCT,g=pemeliharaan peralatan,*,0.3
+L2.E5.POOL_VAR_PCT,g=kebersihan dan keamanan,*,0.1
+L2.E11.POOL_VAR_PCT,g=SDM langsung proyek,*,0.6
+L2.E11.POOL_VAR_PCT,g=keamanan dan kebersihan lokasi,*,0.2
+L2.E11.POOL_VAR_PCT,g=pemeliharaan lokasi dan fasilitas sementara,*,0.3
+L2.E11.POOL_VAR_PCT,g=perizinan dan legalitas,*,0.5
+L3.PRD72.PORSI_E11,,*,0.65
+L3.PRD72.KELAS_TIPE,y=rumah tapak subsidi,*,penjualan rumah tapak
+L3.PRD72.KELAS_TIPE,y=rumah tapak komersial,*,penjualan rumah tapak
+L3.PRD72.KELAS_TIPE,y=unit apartemen,*,penjualan apartemen dan ruko
+L3.PRD72.KELAS_TIPE,y=ruko,*,penjualan apartemen dan ruko
+L3.PRD72.LUAS_LAHAN_BELI,r=kluster rumah tapak tahap lanjutan,2027-02,20000
+L3.PRD72.HARGA_LAHAN_M2,r=kluster rumah tapak tahap lanjutan,*,900000
+L3.PRD72.BAYAR_UM_LAHAN_L3,r=kluster rumah tapak tahap lanjutan,2027-01,5000000000
+L3.PRD72.TARIF_BPHTB,,*,0.05
+L3.PRD72.BIAYA_IZIN,r=kluster rumah tapak tahap lanjutan,2027-02,500000000
+L3.PRD72.LAHAN_KE_KEMBANG,r=kluster rumah tapak tahap lanjutan,2027-01,8000
+L3.PRD72.LAHAN_KE_KEMBANG,r=kluster rumah tapak tahap lanjutan,2027-02,0
+L3.PRD72.LAHAN_KE_KEMBANG,r=kluster rumah tapak tahap lanjutan,2027-03,6000
+L3.PRD72.UNIT_PER_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,*,240
+L3.PRD72.UNIT_PER_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,*,160
+L3.PRD72.UNIT_PER_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,*,180
+L3.PRD72.UNIT_PER_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,*,200
+L3.PRD72.UNIT_PER_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,*,320
+L3.PRD72.UNIT_PER_TIPE,r=kawasan apartemen dan ruko|y=ruko,*,40
+L3.PRD72.LUAS_BANGUNAN_TIPE,y=rumah tapak subsidi,*,36
+L3.PRD72.LUAS_TANAH_TIPE,y=rumah tapak subsidi,*,72
+L3.PRD72.LUAS_BANGUNAN_TIPE,y=rumah tapak komersial,*,70
+L3.PRD72.LUAS_TANAH_TIPE,y=rumah tapak komersial,*,120
+L3.PRD72.LUAS_BANGUNAN_TIPE,y=unit apartemen,*,45
+L3.PRD72.LUAS_TANAH_TIPE,y=unit apartemen,*,10
+L3.PRD72.LUAS_BANGUNAN_TIPE,y=ruko,*,120
+L3.PRD72.LUAS_TANAH_TIPE,y=ruko,*,80
+L3.PRD72.HARGA_M2,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,*,4500000
+L3.PRD72.HARGA_M2,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,*,9500000
+L3.PRD72.HARGA_M2,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,*,4500000
+L3.PRD72.HARGA_M2,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,10200000
+L3.PRD72.HARGA_M2,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,10200000
+L3.PRD72.HARGA_M2,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,10500000
+L3.PRD72.HARGA_M2,r=kawasan apartemen dan ruko|y=unit apartemen,*,18000000
+L3.PRD72.HARGA_M2,r=kawasan apartemen dan ruko|y=ruko,*,15000000
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,8
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,6
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,10
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,6
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,4
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,7
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,10
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,7
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,12
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,12
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,8
+L3.PRD72.PESAN_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,15
+L3.PRD72.PESAN_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,6
+L3.PRD72.PESAN_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,4
+L3.PRD72.PESAN_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,8
+L3.PRD72.PESAN_TIPE,r=kawasan apartemen dan ruko|y=ruko,2027-01,1
+L3.PRD72.PESAN_TIPE,r=kawasan apartemen dan ruko|y=ruko,2027-02,1
+L3.PRD72.PESAN_TIPE,r=kawasan apartemen dan ruko|y=ruko,2027-03,2
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,10
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,8
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,12
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,6
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,5
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,8
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,6
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,5
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,8
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,8
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,6
+L3.PRD72.PPJB_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,10
+L3.PRD72.PPJB_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,5
+L3.PRD72.PPJB_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,4
+L3.PRD72.PPJB_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,7
+L3.PRD72.PPJB_TIPE,r=kawasan apartemen dan ruko|y=ruko,*,1
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,1
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,0
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,1
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,0
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,1
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,0
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,1
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0
+L3.PRD72.BATAL_TIPE,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,1
+L3.PRD72.BATAL_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,1
+L3.PRD72.BATAL_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,0
+L3.PRD72.BATAL_TIPE,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,0
+L3.PRD72.SERAH_JADWAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,14
+L3.PRD72.SERAH_JADWAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,10
+L3.PRD72.SERAH_JADWAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,16
+L3.PRD72.SERAH_JADWAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,8
+L3.PRD72.SERAH_JADWAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,6
+L3.PRD72.SERAH_JADWAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,9
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,6
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,0
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,4
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,4
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,0
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,4
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,20
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,20
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,15
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0
+L3.PRD72.MULAI_BANGUN,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,15
+L3.PRD72.SELESAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,10
+L3.PRD72.SELESAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,8
+L3.PRD72.SELESAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,12
+L3.PRD72.SELESAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,6
+L3.PRD72.SELESAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,5
+L3.PRD72.SELESAI_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,8
+L3.PRD72.TANDA_JADI_L3,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,*,1000000
+L3.PRD72.DP_PPJB,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,*,1620000
+L3.PRD72.TANDA_JADI_L3,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,*,5000000
+L3.PRD72.DP_PPJB,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,*,33250000
+L3.PRD72.CICILAN_DP,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,*,6000000
+L3.PRD72.TANDA_JADI_L3,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,*,1000000
+L3.PRD72.DP_PPJB,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,*,1620000
+L3.PRD72.TANDA_JADI_L3,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,*,5000000
+L3.PRD72.DP_PPJB,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,*,35700000
+L3.PRD72.CICILAN_DP,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,*,6000000
+L3.PRD72.TANDA_JADI_L3,r=kawasan apartemen dan ruko|y=unit apartemen,*,10000000
+L3.PRD72.DP_PPJB,r=kawasan apartemen dan ruko|y=unit apartemen,*,40000000
+L3.PRD72.CICILAN_DP,r=kawasan apartemen dan ruko|y=unit apartemen,*,8000000
+L3.PRD72.TANDA_JADI_L3,r=kawasan apartemen dan ruko|y=ruko,*,25000000
+L3.PRD72.DP_PPJB,r=kawasan apartemen dan ruko|y=ruko,*,90000000
+L3.PRD72.CICILAN_DP,r=kawasan apartemen dan ruko|y=ruko,*,25000000
+L3.PRD72.KPR_PORSI,y=rumah tapak subsidi,*,0.95
+L3.PRD72.TAHAN_BANK_PORSI,y=rumah tapak subsidi,*,0.05
+L3.PRD72.KOMISI_PCT_L3,y=rumah tapak subsidi,*,0.01
+L3.PRD72.PORSI_HANGUS,y=rumah tapak subsidi,*,0.1
+L3.PRD72.TARIF_FINAL_L3,y=rumah tapak subsidi,*,0.01
+L3.PRD72.GARANSI_PER_UNIT,y=rumah tapak subsidi,*,1500000
+L3.PRD72.NRV_PER_UNIT,y=rumah tapak subsidi,*,150000000
+L3.PRD72.IURAN_PER_UNIT,y=rumah tapak subsidi,*,100000
+L3.PRD72.KPR_PORSI,y=rumah tapak komersial,*,0.8
+L3.PRD72.TAHAN_BANK_PORSI,y=rumah tapak komersial,*,0.1
+L3.PRD72.KOMISI_PCT_L3,y=rumah tapak komersial,*,0.025
+L3.PRD72.PORSI_HANGUS,y=rumah tapak komersial,*,0.3
+L3.PRD72.TARIF_FINAL_L3,y=rumah tapak komersial,*,0.025
+L3.PRD72.GARANSI_PER_UNIT,y=rumah tapak komersial,*,4000000
+L3.PRD72.NRV_PER_UNIT,y=rumah tapak komersial,*,440000000
+L3.PRD72.IURAN_PER_UNIT,y=rumah tapak komersial,*,300000
+L3.PRD72.KPR_PORSI,y=unit apartemen,*,0.7
+L3.PRD72.TAHAN_BANK_PORSI,y=unit apartemen,*,0.1
+L3.PRD72.KOMISI_PCT_L3,y=unit apartemen,*,0.03
+L3.PRD72.PORSI_HANGUS,y=unit apartemen,*,0.3
+L3.PRD72.TARIF_FINAL_L3,y=unit apartemen,*,0.025
+L3.PRD72.GARANSI_PER_UNIT,y=unit apartemen,*,6000000
+L3.PRD72.NRV_PER_UNIT,y=unit apartemen,*,900000000
+L3.PRD72.KPR_PORSI,y=ruko,*,0.6
+L3.PRD72.TAHAN_BANK_PORSI,y=ruko,*,0.1
+L3.PRD72.KOMISI_PCT_L3,y=ruko,*,0.03
+L3.PRD72.PORSI_HANGUS,y=ruko,*,0.3
+L3.PRD72.TARIF_FINAL_L3,y=ruko,*,0.025
+L3.PRD72.GARANSI_PER_UNIT,y=ruko,*,10000000
+L3.PRD72.NRV_PER_UNIT,y=ruko,*,2000000000
+L3.PRD72.LEPAS_TAHAN_L3,,*,0.15
+L3.PRD72.BAYAR_REFUND_L3,,*,0.5
+L3.PRD72.PAKAI_GARANSI_L3,,*,0.05
+L3.PRD72.PORSI_INTERNAL_E11,c=penjualan apartemen dan ruko,*,0.05
+L3.PRD72.SEPANJANG_L3,r=kawasan apartemen dan ruko,*,1
+L3.PRD72.TARIF_DISKONTO_L3,,*,0.08
+L3.PRD72.PORSI_UM_JAUH,r=kluster rumah tapak tahap lanjutan,*,0.3
+L3.PRD72.PORSI_UM_JAUH,r=kawasan apartemen dan ruko,*,0.5
+L3.PRD72.NILAI_KONTRAK_BANGUN,r=kluster rumah tapak tahap awal,*,60000000000
+L3.PRD72.PROGRES_BANGUN,r=kluster rumah tapak tahap awal,2027-01,0.03
+L3.PRD72.PROGRES_BANGUN,r=kluster rumah tapak tahap awal,2027-02,0.02
+L3.PRD72.PROGRES_BANGUN,r=kluster rumah tapak tahap awal,2027-03,0.03
+L3.PRD72.NILAI_KONTRAK_INFRA,r=kluster rumah tapak tahap awal,*,25000000000
+L3.PRD72.PROGRES_INFRA,r=kluster rumah tapak tahap awal,*,0.01
+L3.PRD72.RETENSI_KONTRAKTOR,r=kluster rumah tapak tahap awal,*,0.05
+L3.PRD72.HARI_BAYAR_KONTRAKTOR,r=kluster rumah tapak tahap awal,*,30
+L3.PRD72.NILAI_KONTRAK_BANGUN,r=kluster rumah tapak tahap lanjutan,*,120000000000
+L3.PRD72.PROGRES_BANGUN,r=kluster rumah tapak tahap lanjutan,2027-01,0.02
+L3.PRD72.PROGRES_BANGUN,r=kluster rumah tapak tahap lanjutan,2027-02,0.01
+L3.PRD72.PROGRES_BANGUN,r=kluster rumah tapak tahap lanjutan,2027-03,0.03
+L3.PRD72.NILAI_KONTRAK_INFRA,r=kluster rumah tapak tahap lanjutan,*,30000000000
+L3.PRD72.PROGRES_INFRA,r=kluster rumah tapak tahap lanjutan,2027-01,0.04
+L3.PRD72.PROGRES_INFRA,r=kluster rumah tapak tahap lanjutan,2027-02,0.02
+L3.PRD72.PROGRES_INFRA,r=kluster rumah tapak tahap lanjutan,2027-03,0.05
+L3.PRD72.RETENSI_KONTRAKTOR,r=kluster rumah tapak tahap lanjutan,*,0.05
+L3.PRD72.HARI_BAYAR_KONTRAKTOR,r=kluster rumah tapak tahap lanjutan,*,30
+L3.PRD72.NILAI_KONTRAK_BANGUN,r=kawasan apartemen dan ruko,*,160000000000
+L3.PRD72.PROGRES_BANGUN,r=kawasan apartemen dan ruko,2027-01,0.035
+L3.PRD72.PROGRES_BANGUN,r=kawasan apartemen dan ruko,2027-02,0.03
+L3.PRD72.PROGRES_BANGUN,r=kawasan apartemen dan ruko,2027-03,0.04
+L3.PRD72.NILAI_KONTRAK_INFRA,r=kawasan apartemen dan ruko,*,20000000000
+L3.PRD72.PROGRES_INFRA,r=kawasan apartemen dan ruko,*,0
+L3.PRD72.RETENSI_KONTRAKTOR,r=kawasan apartemen dan ruko,*,0.05
+L3.PRD72.HARI_BAYAR_KONTRAKTOR,r=kawasan apartemen dan ruko,*,30
+L3.PRD72.UM_KONTRAKTOR_BAYAR,r=kluster rumah tapak tahap lanjutan,2027-01,3000000000
+L3.PRD72.POTONG_UM_KONTRAKTOR,r=kluster rumah tapak tahap lanjutan,*,0.1
+L3.PRD72.POTONG_UM_KONTRAKTOR,r=kawasan apartemen dan ruko,*,0.1
+L3.PRD72.LEPAS_RETENSI_L3,,*,0.05
+L3.PRD72.AKTIF_BANGUN,r=kluster rumah tapak tahap awal,*,1
+L3.PRD72.AKTIF_BANGUN,r=kluster rumah tapak tahap lanjutan,2027-01,1
+L3.PRD72.AKTIF_BANGUN,r=kluster rumah tapak tahap lanjutan,2027-02,0.5
+L3.PRD72.AKTIF_BANGUN,r=kluster rumah tapak tahap lanjutan,2027-03,1
+L3.PRD72.AKTIF_BANGUN,r=kawasan apartemen dan ruko,*,1
+L3.PRD72.BEBAN_KAWASAN_L3,r=kluster rumah tapak tahap awal,2027-01,180000000
+L3.PRD72.BEBAN_KAWASAN_L3,r=kluster rumah tapak tahap awal,2027-02,175000000
+L3.PRD72.BEBAN_KAWASAN_L3,r=kluster rumah tapak tahap awal,2027-03,185000000
+L3.PRD72.BEBAN_KAWASAN_L3,r=kluster rumah tapak tahap lanjutan,2027-01,60000000
+L3.PRD72.BEBAN_KAWASAN_L3,r=kluster rumah tapak tahap lanjutan,2027-02,60000000
+L3.PRD72.BEBAN_KAWASAN_L3,r=kluster rumah tapak tahap lanjutan,2027-03,65000000
+L3.PRD72.JAM_TIM_PROYEK,r=kluster rumah tapak tahap awal,2027-01,5200
+L3.PRD72.JAM_TIM_PROYEK,r=kluster rumah tapak tahap awal,2027-02,4800
+L3.PRD72.JAM_TIM_PROYEK,r=kluster rumah tapak tahap awal,2027-03,5000
+L3.PRD72.JAM_ALAT_PROYEK,r=kluster rumah tapak tahap awal,2027-01,300
+L3.PRD72.JAM_ALAT_PROYEK,r=kluster rumah tapak tahap awal,2027-02,250
+L3.PRD72.JAM_ALAT_PROYEK,r=kluster rumah tapak tahap awal,2027-03,280
+L3.PRD72.LUAS_LOKASI_AKTIF,r=kluster rumah tapak tahap awal,2027-01,40000
+L3.PRD72.LUAS_LOKASI_AKTIF,r=kluster rumah tapak tahap awal,2027-02,40000
+L3.PRD72.LUAS_LOKASI_AKTIF,r=kluster rumah tapak tahap awal,2027-03,38000
+L3.PRD72.JAM_TIM_PROYEK,r=kluster rumah tapak tahap lanjutan,2027-01,6000
+L3.PRD72.JAM_TIM_PROYEK,r=kluster rumah tapak tahap lanjutan,2027-02,3500
+L3.PRD72.JAM_TIM_PROYEK,r=kluster rumah tapak tahap lanjutan,2027-03,6500
+L3.PRD72.JAM_ALAT_PROYEK,r=kluster rumah tapak tahap lanjutan,2027-01,900
+L3.PRD72.JAM_ALAT_PROYEK,r=kluster rumah tapak tahap lanjutan,2027-02,400
+L3.PRD72.JAM_ALAT_PROYEK,r=kluster rumah tapak tahap lanjutan,2027-03,1000
+L3.PRD72.LUAS_LOKASI_AKTIF,r=kluster rumah tapak tahap lanjutan,2027-01,60000
+L3.PRD72.LUAS_LOKASI_AKTIF,r=kluster rumah tapak tahap lanjutan,2027-02,30000
+L3.PRD72.LUAS_LOKASI_AKTIF,r=kluster rumah tapak tahap lanjutan,2027-03,65000
+L3.PRD72.JAM_TIM_PROYEK,r=kawasan apartemen dan ruko,2027-01,7000
+L3.PRD72.JAM_TIM_PROYEK,r=kawasan apartemen dan ruko,2027-02,6800
+L3.PRD72.JAM_TIM_PROYEK,r=kawasan apartemen dan ruko,2027-03,7200
+L3.PRD72.JAM_ALAT_PROYEK,r=kawasan apartemen dan ruko,2027-01,600
+L3.PRD72.JAM_ALAT_PROYEK,r=kawasan apartemen dan ruko,2027-02,600
+L3.PRD72.JAM_ALAT_PROYEK,r=kawasan apartemen dan ruko,2027-03,650
+L3.PRD72.LUAS_LOKASI_AKTIF,r=kawasan apartemen dan ruko,*,15000
+L3.PRD72.LUAS_LOKASI_NORMAL,,*,110000
+L3.PRD72.BIAYA_PERIZINAN_DASAR,,*,150000000
+L3.PRD72.BIAYA_KEAMANAN_DASAR,,*,250000000
+L3.PRD72.BIAYA_ASURANSI_CAR_DASAR,,*,120000000
+L3.PRD72.BIAYA_PEML_LOKASI_DASAR,,*,100000000
+L3.PRD72.SISA_BIAYA_L3,r=kluster rumah tapak tahap awal,2027-01,6382000000
+L3.PRD72.SISA_BIAYA_L3,r=kluster rumah tapak tahap awal,2027-02,4862000000
+L3.PRD72.SISA_BIAYA_L3,r=kluster rumah tapak tahap awal,2027-03,2742000000
+L3.PRD72.SISA_BIAYA_L3,r=kluster rumah tapak tahap lanjutan,2027-01,80852000000
+L3.PRD72.SISA_BIAYA_L3,r=kluster rumah tapak tahap lanjutan,2027-02,78932000000
+L3.PRD72.SISA_BIAYA_L3,r=kluster rumah tapak tahap lanjutan,2027-03,68912000000
+L3.PRD72.SISA_BIAYA_L3,r=kawasan apartemen dan ruko,2027-01,66230000000
+L3.PRD72.SISA_BIAYA_L3,r=kawasan apartemen dan ruko,2027-02,60980000000
+L3.PRD72.SISA_BIAYA_L3,r=kawasan apartemen dan ruko,2027-03,54130000000
+L3.PRD72.LUAS_SEWA,t=ruang sewa ritel,*,14000
+L3.PRD72.LUAS_TUTUP_SEWA,t=ruang sewa ritel,2027-01,500
+L3.PRD72.LUAS_TUTUP_SEWA,t=ruang sewa ritel,2027-02,500
+L3.PRD72.LUAS_TUTUP_SEWA,t=ruang sewa ritel,2027-03,0
+L3.PRD72.LUAS_SEWA,t=ruang sewa perkantoran,*,18000
+L3.PRD72.LUAS_TUTUP_SEWA,t=ruang sewa perkantoran,*,1200
+L3.PRD72.LUAS_TERISI,t=ruang sewa ritel|c=sewa ritel,2027-01,11500
+L3.PRD72.LUAS_TERISI,t=ruang sewa ritel|c=sewa ritel,2027-02,11000
+L3.PRD72.LUAS_TERISI,t=ruang sewa ritel|c=sewa ritel,2027-03,12200
+L3.PRD72.LUAS_TERISI,t=ruang sewa perkantoran|c=sewa perkantoran,2027-01,12000
+L3.PRD72.LUAS_TERISI,t=ruang sewa perkantoran|c=sewa perkantoran,2027-02,11800
+L3.PRD72.LUAS_TERISI,t=ruang sewa perkantoran|c=sewa perkantoran,2027-03,12500
+L3.PRD72.TARIF_SEWA_M2,t=ruang sewa ritel|c=sewa ritel,*,260000
+L3.PRD72.TARIF_SEWA_M2,t=ruang sewa perkantoran|c=sewa perkantoran,*,165000
+L3.PRD72.DISKON_SEWA,t=ruang sewa ritel|c=sewa ritel,*,0.05
+L3.PRD72.DISKON_SEWA,t=ruang sewa perkantoran|c=sewa perkantoran,*,0.08
+L3.PRD72.INTENSITAS_SC,q=service charge area bersama|t=ruang sewa ritel,*,1
+L3.PRD72.INTENSITAS_SC,q=service charge area bersama|t=ruang sewa perkantoran,*,1
+L3.PRD72.INTENSITAS_SC,q=parkir|t=ruang sewa ritel,*,0.03
+L3.PRD72.INTENSITAS_SC,q=parkir|t=ruang sewa perkantoran,*,0.015
+L3.PRD72.TARIF_SC,q=service charge area bersama|c=sewa ritel,*,3000
+L3.PRD72.TARIF_SC,q=service charge area bersama|c=sewa perkantoran,*,2700
+L3.PRD72.TARIF_SC,q=parkir|c=sewa ritel,*,5000
+L3.PRD72.TARIF_SC,q=parkir|c=sewa perkantoran,*,5000
+L3.PRD72.SEWA_DITERIMA_MUKA,c=sewa ritel,2027-01,6000000000
+L3.PRD72.MASA_SEWA_MUKA,c=sewa ritel,*,6
+L3.PRD72.SEWA_DITERIMA_MUKA,c=sewa perkantoran,2027-03,3000000000
+L3.PRD72.MASA_SEWA_MUKA,c=sewa perkantoran,*,3
+L3.PRD72.DEPOSIT_SEWA_TERIMA,c=sewa ritel,2027-01,300000000
+L3.PRD72.DEPOSIT_SEWA_TERIMA,c=sewa ritel,2027-02,150000000
+L3.PRD72.DEPOSIT_SEWA_TERIMA,c=sewa ritel,2027-03,450000000
+L3.PRD72.DEPOSIT_SEWA_TERIMA,c=sewa perkantoran,2027-01,200000000
+L3.PRD72.DEPOSIT_SEWA_TERIMA,c=sewa perkantoran,2027-02,0
+L3.PRD72.DEPOSIT_SEWA_TERIMA,c=sewa perkantoran,2027-03,250000000
+L3.PRD72.DEPOSIT_SEWA_KEMBALI,c=sewa ritel,2027-01,100000000
+L3.PRD72.DEPOSIT_SEWA_KEMBALI,c=sewa ritel,2027-02,200000000
+L3.PRD72.DEPOSIT_SEWA_KEMBALI,c=sewa ritel,2027-03,0
+L3.PRD72.DEPOSIT_SEWA_KEMBALI,c=sewa perkantoran,2027-01,0
+L3.PRD72.DEPOSIT_SEWA_KEMBALI,c=sewa perkantoran,2027-02,150000000
+L3.PRD72.DEPOSIT_SEWA_KEMBALI,c=sewa perkantoran,2027-03,0
+L3.PRD72.DEPOSIT_SEWA_POTONG,c=sewa ritel,2027-02,40000000
+L3.PRD72.PEROLEHAN_PROPERTI_SEWA,,2027-01,800000000
+L3.PRD72.PEROLEHAN_PROPERTI_SEWA,,2027-02,600000000
+L3.PRD72.PEROLEHAN_PROPERTI_SEWA,,2027-03,900000000
+L3.PRD72.LISTRIK_SEWA_DASAR,,*,900000000
+L3.PRD72.AIR_SEWA_DASAR,,*,150000000
+L3.PRD72.PEML_ALAT_SEWA_DASAR,,*,250000000
+L3.PRD72.PEML_BANGUNAN_SEWA_DASAR,,*,200000000
+L3.PRD72.KEBERSIHAN_SEWA_DASAR,,*,450000000
+L3.PRD72.MUTU_SEWA_DASAR,,*,60000000
+L3.PRD72.ASURANSI_SEWA_DASAR,,*,120000000
+L3.PRD72.OKUPANSI_NORMAL_SEWA,,*,0.77
+L3.PRD72.HARI_TUTUP_SEWA,t=ruang sewa perkantoran,2027-03,1

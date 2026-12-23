@@ -1,0 +1,68 @@
+dimensi,lingkup,anggota,atribut
+c,L1,kilang dan pembeli domestik,
+c,L1,pembeli ekspor,
+c,L1,PKS sendiri,
+c,L1,pabrik kelapa sawit pihak ketiga,
+h,E4,blok tanaman belum menghasilkan,
+h,E4,blok tanaman menghasilkan muda,
+h,E4,blok tanaman menghasilkan prima,
+h,E4,blok tanaman menghasilkan tua,
+s,E4,hamparan tanaman belum menghasilkan,
+s,E4,hamparan tanaman menghasilkan,
+m,E4,pupuk,
+m,E4,herbisida dan pestisida,
+p,E4,TBS panen kebun,
+c,E4,PKS sendiri,
+c,E4,pabrik kelapa sawit pihak ketiga,
+g,E4,SDM tidak langsung,
+g,E4,staf kebun,
+g,E4,penyusutan kebun,
+g,E4,listrik dan air emplasemen,
+g,E4,pemeliharaan jalan dan jembatan,
+g,E4,pengendalian hama dan sanitasi,
+g,E4,rumah tangga dan keamanan kebun,
+g,E4,riset agronomi dan analisa daun,
+g,E4,asuransi tanaman,
+p,E3,CPO,
+c,E3,kilang dan pembeli domestik,
+c,E3,pembeli ekspor,
+s,E3,sterilisasi dan perontokan,L2.E3.BASIS_UPAH=BULANAN
+s,E3,pengepresan dan pemisahan inti,L2.E3.BASIS_UPAH=JAM
+s,E3,klarifikasi dan pemurnian minyak,L2.E3.BASIS_UPAH=BORONG
+m,E3,TBS kebun sendiri,
+m,E3,TBS plasma,
+m,E3,TBS pihak ketiga,
+m,E3,jasa angkut TBS,
+m,E3,bahan kimia dan penolong PKS,
+b,E3,tandan kosong,
+b,E3,inti sawit,
+b,E3,cangkang,
+j,E3,listrik jaringan,
+j,E3,solar,
+g,E3,SDM tidak langsung,
+g,E3,staf PKS,
+g,E3,penyusutan PKS,
+g,E3,listrik PKS,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga PKS,
+g,E3,mutu dan laboratorium,
+g,E3,asuransi PKS,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,mesin dan instalasi PKS,L1.11.TUJUAN=PABRIK
+a,L1,jalan jembatan dan bangunan kebun,L1.11.TUJUAN=PABRIK
+a,L1,boiler dan turbin baru,L1.11.TUJUAN=PABRIK
+a,L1,truk tangki CPO,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,tangki timbun sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

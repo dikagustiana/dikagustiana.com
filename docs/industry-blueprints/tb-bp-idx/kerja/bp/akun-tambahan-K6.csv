@@ -1,0 +1,27 @@
+kunci,nama,lapis,jenis
+ARM_PDPT_DASAR,Pendapatan jasa armada – tarif dasar,2,pendapatan
+ARM_PDPT_TAMBAHAN,Pendapatan jasa armada – tambahan dan penyesuaian BBM,2,pendapatan
+ARM_PDPT_LEWAT,Pendapatan jasa armada – waktu tunggu dan denda,2,pendapatan
+ARM_PDPT_KLAIM,Pendapatan lain – klaim asuransi dan penyewa,2,pendapatan
+ARM_PERS_OPS,"Persediaan BBM, ban, dan pelumas armada",2,aset
+ARM_UM_OPS,Uang muka operasional (kasbon sopir),2,aset
+ARM_PIUTANG_KLAIM,Piutang klaim asuransi,2,aset
+ARM_DOCKING,Aset tetap – biaya docking dan perawatan besar,2,aset
+ARM_BBM,Beban pokok – BBM armada,2,beban
+ARM_BAHAN_AWAT,Beban pokok – ban dan pelumas,2,beban
+ARM_SERVIS,Beban pokok – servis dan suku cadang armada,2,beban
+ARM_DARURAT,Beban pokok – perbaikan darurat dan kerusakan,2,beban
+ARM_UJ,Beban pokok – uang jalan dan tol,2,beban
+ARM_RUTE,Beban pokok – biaya rute pelabuhan dan agen,2,beban
+ARM_TANGANI,Beban pokok – penanganan muatan,2,beban
+ARM_SEWA_VENDOR,Beban pokok – sewa armada pihak ketiga,2,beban
+ARM_AMORT_DOCKING,Beban pokok – penyusutan docking dan perawatan besar,2,beban
+ARM_INPUT_LAIN,Beban pokok – input operasi armada lainnya,2,beban
+ARM_ASET_UNIT,"Aset tetap – unit armada baru (kelolaan engine), nilai buku",2,aset
+ARM_PENY_UNIT,Beban pokok – penyusutan unit armada baru,2,beban
+OVH_ARM_ASURANSI,Overhead armada – asuransi kendaraan dan kapal,2,beban
+OVH_ARM_IZIN,"Overhead armada – izin, uji berkala, dan pajak kendaraan",2,beban
+OVH_ARM_BENGKEL,Overhead armada – pemeliharaan pool dan bengkel,2,beban
+OVH_ARM_TELEMATIKA,Overhead armada – telematika,2,beban
+OVH_ARM_UTILITAS,Overhead armada – utilitas pool,2,beban
+OVH_ARM_RT,Overhead armada – rumah tangga pool,2,beban

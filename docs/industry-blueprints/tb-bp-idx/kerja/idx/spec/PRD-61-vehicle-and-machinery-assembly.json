@@ -1,0 +1,1021 @@
+{
+ "slug": "prd61",
+ "file_code": "PRD-61-vehicle-and-machinery-assembly",
+ "title": "Perakitan kendaraan dan mesin (Vehicle and machinery assembly)",
+ "summary": {
+  "ringkasan": "Pabrik perakitan kendaraan (mobil, motor), alat berat, mesin pertanian, dan mesin serta komponen perindustrian. Komponen dibeli lokal dan impor (termasuk kit terurai), diolah lewat press, las, cat, dan permesinan, lalu dirakit di lini bernomor rangka, diuji, disetujui tipe, dan dijual ke dealer atau pelanggan korporasi. Uang bergerak lewat BOM per unit, jam orang di lini, bea masuk dan kurs, insentif dealer, serta garansi dan perkakas khusus yang diamortisasi per unit.",
+  "batas": "Mulai dari rencana produksi dan pesanan; berhenti saat unit diserahkan ke dealer, pendapatan diakui, dan klaim garansi terkelola. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), penyusutan mesin dan bangunan pabrik (FA), pembiayaan konsumen (TRS), penagihan dan kas (R2C), pajak (TAX).",
+  "varian": "Mobil dan motor (lini bertakt, penjualan ke dealer, kit impor) · alat berat dan mesin pertanian (rakitan per unit atau batch kecil, proyek dan sewa) · mesin dan komponen industri (pesanan khusus atau serial, sebagian kontrak). Penjualan alat berat dengan sewa berjalan sebagai varian di luar paket ini (masuk keluarga sewa).",
+  "sumber": "Disusun dari pola proses perakitan kendaraan dan permesinan yang lazim dan standar akuntansi umum: PSAK 115 (pendapatan, insentif dealer), PSAK 202 (persediaan, penurunan nilai), PSAK 237 (provisi garansi dan recall), PSAK 216 dan PSAK 238 (perkakas), PSAK 236 (penurunan nilai aset). Tidak memakai data entitas nyata. Pembanding bentuk: PRD-22, PRD-23.",
+  "cara_baca": "Engine: E2 (konversi BOM) pemilik pendapatan dan menggerakkan biaya per unit lewat BOM per varian, bea impor dan kurs, jam orang lini, reject, dan perkakas yang diamortisasi per unit. E7 tidak dipakai; mesin berpesanan khusus dibaca sebagai varian E2 (pesanan dan serah per unit). Batas HPP (akar laba kotor): bahan dan komponen berlanding cost, konversi dan overhead lini, amortisasi perkakas, dan beban garansi serta recall (beban saat jual, bukan biaya persediaan) beserta beban pokok suku cadang; di luar HPP: pemasaran, distribusi, bunga, selisih kurs. Insentif dealer mengurangi pendapatan. Pajak penjualan barang mewah dipungut pabrikan saat penyerahan sebagai liabilitas pungutan, bukan pendapatan dan bukan biaya. Royalti dan bantuan teknis ke prinsipal belum dimodelkan di spec ini (usul varian). Lapis 1 yang mungkin perlu ditambah: liabilitas insentif dan diskon dealer, provisi garansi dan recall, pajak dibayar di muka atas impor, utang PPnBM dan pajak keluaran, dan perkakas khusus yang diamortisasi per unit. Kandidat lapis 2: keluarga perakitan (PABRIK) dengan akun perkakas, insentif dealer, dan garansi."
+ },
+ "connections": [
+  "P2P komponen lokal dan kit impor -> PR-E2",
+  "PAY jam orang lini dan shift -> PR-E3, PR-E4",
+  "FA penyusutan mesin press, lini, dan fasilitas uji -> UE (tarif jam mesin)",
+  "PR-E6 penyerahan ke dealer -> R2C; insentif dealer -> R2C (pengurang harga)",
+  "TAX bea masuk dan PPN impor -> PR-E2"
+ ],
+ "pages": [
+  {
+   "pid": "PR-E1",
+   "name": "Rencana model, pesanan, dan jadwal produksi",
+   "varian": "mobil · motor · alat berat · mesin pertanian · mesin industri",
+   "tujuan": "Menyusun rencana produksi per model dan varian dari pesanan dealer, pesanan pabrik, dan proyeksi penjualan",
+   "pemicu": "Siklus perencanaan bulanan atau pesanan khusus",
+   "frek": "Bulanan; direvisi mingguan",
+   "ue_ringkas": "Volume rencana dan bauran varian menentukan pemakaian lini dan komponen.",
+   "start": "Pesanan dealer dan proyeksi penjualan masuk",
+   "end": "Jadwal produksi per model dirilis",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf perencanaan penjualan",
+     "text": "Merangkum pesanan dealer dan proyeksi per model, varian, warna, dan tipe mesin.",
+     "doc": "Rekap pesanan dan proyeksi",
+     "data": "unit per varian",
+     "ue": "volume rencana = pesanan + stok target − stok awal",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Perencana produksi",
+     "text": "Menyeimbangkan rencana dengan kapasitas lini (unit per jam × jam kerja) dan ketersediaan komponen kritis.",
+     "doc": "Jadwal induk produksi",
+     "data": "kapasitas lini, jam kerja",
+     "ue": "utilisasi lini = unit rencana ÷ kapasitas",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Perencana produksi",
+     "text": "Meledakkan BOM per varian menjadi kebutuhan komponen dan mengirim jadwal ke pemasok.",
+     "doc": "Hasil MRP, jadwal kirim",
+     "data": "kebutuhan komponen per hari",
+     "ue": "kebutuhan = unit × qty BOM × (1 + susut standar)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf pengendali produksi",
+     "text": "Mencatat perubahan rencana (pesanan batal, model berhenti) dan mengidentifikasi stok komponen yang menjadi usang; cadangan penurunan nilainya dibukukan sebagai beban.",
+     "doc": "Catatan perubahan jadwal",
+     "data": "komponen berlebih",
+     "ue": "risiko usang = stok komponen model berhenti",
+     "_t": "S",
+     "fsli": "Beban penurunan nilai persediaan usang"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer produksi",
+     "text": "Merilis jadwal produksi per lini dan menetapkan anggaran biaya per unit.",
+     "doc": "Jadwal produksi, anggaran biaya standar",
+     "data": "biaya standar per unit",
+     "ue": "biaya standar = bahan + konversi + overhead",
+     "sistem": "ERP manufaktur",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E2",
+   "name": "Pengadaan komponen, kit impor, dan bea masuk",
+   "varian": "komponen lokal · kit terurai impor (CKD) · bagian impor utuh (CBU/komponen)",
+   "tujuan": "Memesan dan menerima komponen dan kit, menghitung bea masuk serta pajak, dan mengelola valuta asing",
+   "pemicu": "Jadwal kebutuhan komponen",
+   "frek": "Harian untuk komponen lokal; per kapal untuk impor",
+   "ue_ringkas": "Harga komponen, kurs, dan bea masuk menentukan sebagian besar biaya bahan per unit.",
+   "start": "Jadwal kebutuhan komponen dirilis",
+   "end": "Komponen diterima dan tercatat per lot",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pengadaan",
+     "text": "Menerbitkan pesanan komponen ke pemasok lokal dan induk prinsipal, dengan jadwal kirim sesuai kebutuhan lini.",
+     "doc": "Pesanan pembelian, jadwal kirim",
+     "data": "qty, harga, mata uang",
+     "ue": "komitmen = qty × harga × kurs",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf bea cukai internal",
+     "text": "Menghitung bea masuk dan PPN impor atas kit impor serta mengurus fasilitas kepabeanan; bea masuk ikut harga pokok persediaan, PPN impor menjadi pajak dibayar di muka.",
+     "doc": "Pemberitahuan impor, dokumen fasilitas",
+     "data": "nilai pabean, tarif bea, pajak dimuka",
+     "ue": "bea masuk = nilai pabean × tarif; ikut harga pokok persediaan",
+     "fsli": "Pajak dibayar di muka (PPN, PPh impor)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Menerima komponen, mencocokkan dengan pesanan dan surat jalan, memeriksa mutu sampling, dan mengarantina yang cacat.",
+     "doc": "Laporan penerimaan barang",
+     "data": "qty diterima, ditolak",
+     "ue": "harga pokok = harga beli + bea + ongkos angkut",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat persediaan komponen per lot dengan biaya pendaratan (landed cost).",
+     "data": "nilai persediaan",
+     "ue": "nilai = qty × biaya pendaratan",
+     "sistem": "ERP / gudang",
+     "fsli": "Persediaan komponen dan bahan baku",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Staf perbendaharaan",
+     "text": "Melindungi nilai sebagian kewajiban valuta asing dan mencatat selisih kurs saat pembayaran.",
+     "doc": "Dokumen lindung nilai",
+     "data": "nominal valuta",
+     "ue": "selisih kurs = (kurs bayar − kurs catat) × nominal",
+     "fsli": "Beban (pendapatan) selisih kurs",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E3",
+   "name": "Fabrikasi: press, las, cat, mesin, dan sub-rakitan",
+   "varian": "bodi dan rangka (press, las, cat) · mesin dan transmisi · hidrolik dan gandar",
+   "tujuan": "Membuat bodi, rangka, dan sub-rakitan utama dari komponen dan bahan, dengan jam mesin dan jam orang tercatat",
+   "pemicu": "Perintah produksi dirilis",
+   "frek": "Harian, per shift",
+   "ue_ringkas": "Jam mesin, ongkos cat, dan reject menentukan biaya konversi per unit.",
+   "start": "Komponen dikeluarkan",
+   "end": "Sub-rakitan siap ke lini akhir",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana produksi",
+     "text": "Menugaskan perintah kerja ke pusat kerja (press, las, cat, mesin) per shift.",
+     "doc": "Perintah kerja",
+     "data": "jam mesin rencana",
+     "ue": "utilisasi = jam jalan ÷ jam tersedia",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator",
+     "text": "Mencatat output, jam mesin, jam orang, dan jumlah reject per pusat kerja.",
+     "doc": "Lembar produksi",
+     "data": "unit jadi, reject, jam",
+     "ue": "reject % = unit reject ÷ unit dikerjakan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf mutu",
+     "text": "Memeriksa dimensi dan ketebalan cat; menetapkan perbaikan (rework) atau buang.",
+     "doc": "Laporan inspeksi dalam proses",
+     "data": "jumlah lolos, rework, buang",
+     "ue": "biaya mutu = rework + buang per unit",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Menghitung biaya konversi per pusat kerja: upah, energi, bahan habis, dan penyusutan mesin.",
+     "doc": "Kertas kerja biaya konversi",
+     "data": "biaya per pusat kerja",
+     "ue": "tarif per jam mesin = biaya pusat ÷ jam produktif",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan biaya ke barang dalam proses dan sub-rakitan.",
+     "data": "biaya tahap",
+     "ue": "BDP += bahan + upah + overhead",
+     "sistem": "ERP produksi",
+     "fsli": "Persediaan barang dalam proses",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Mengalokasikan kerugian reject di atas normal sebagai beban periode, bukan biaya persediaan.",
+     "doc": "Memo kerugian abnormal",
+     "data": "reject di atas normal",
+     "ue": "kerugian abnormal = (reject aktual − normal) × biaya unit",
+     "fsli": "Beban kerugian produksi abnormal",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E4",
+   "name": "Perakitan akhir di lini",
+   "varian": "lini mobil atau motor (takt time) · lini alat berat (stasiun) · lini mesin industri",
+   "tujuan": "Merakit unit dari sub-rakitan, mesin, dan komponen pada lini bertakt dengan nomor rangka dan nomor mesin",
+   "pemicu": "Sub-rakitan tersedia di lini",
+   "frek": "Per unit; per shift",
+   "ue_ringkas": "Jam orang per unit, takt time, dan downtime lini menentukan output dan biaya konversi.",
+   "start": "Sub-rakitan tersedia",
+   "end": "Unit selesai rakit memiliki nomor rangka",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Supervisor lini",
+     "text": "Menetapkan urutan unit di lini dan jumlah operator sesuai takt time.",
+     "doc": "Urutan produksi",
+     "data": "takt time, jumlah operator",
+     "ue": "jam orang per unit = Σ operator × jam ÷ unit",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator lini",
+     "text": "Merakit tiap stasiun dan memindai nomor rangka, nomor mesin, dan komponen kritis untuk mampu telusur.",
+     "doc": "Catatan rakit unit (VIN)",
+     "data": "nomor rangka, nomor mesin",
+     "ue": "mampu telusur komponen ke unit",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf mutu",
+     "text": "Memeriksa tiap stasiun (torsi, kebocoran, kelistrikan) dan menahan unit yang cacat.",
+     "doc": "Lembar periksa stasiun",
+     "data": "jumlah cacat per stasiun",
+     "ue": "first pass yield = unit lolos pertama ÷ unit",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Supervisor lini",
+     "text": "Mencatat downtime lini beserta sebabnya: kurang komponen, mesin rusak, ganti model.",
+     "doc": "Log downtime",
+     "data": "menit downtime",
+     "ue": "OEE = ketersediaan × kinerja × mutu",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menyelesaikan biaya unit (bahan, konversi, overhead, amortisasi perkakas; tanpa garansi) dan memindahkan dari barang dalam proses ke unit selesai menunggu uji.",
+     "data": "biaya unit",
+     "ue": "biaya unit = bahan + konversi + overhead",
+     "sistem": "ERP produksi / MES",
+     "fsli": "Persediaan barang dalam proses",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E5",
+   "name": "Inspeksi akhir, uji, dan persetujuan tipe",
+   "varian": "uji jalan kendaraan · uji beban alat berat · uji emisi dan keselamatan",
+   "tujuan": "Menguji unit selesai, memastikan sesuai persetujuan tipe dan standar emisi dan keselamatan, dan merilis unit",
+   "pemicu": "Unit selesai rakit",
+   "frek": "Per unit; per batch untuk sampling",
+   "ue_ringkas": "Biaya perbaikan akhir dan penahanan unit mengikat modal dan menunda pendapatan.",
+   "start": "Unit selesai rakit",
+   "end": "Unit dirilis ke barang jadi",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf mutu",
+     "text": "Menetapkan rencana uji per unit atau per sampel sesuai tipe, termasuk uji emisi, rem, dan keselamatan.",
+     "doc": "Rencana uji",
+     "data": "jumlah uji",
+     "ue": "biaya uji = jam uji × tarif + bahan bakar",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Teknisi uji",
+     "text": "Menjalankan uji (jalan, beban, hidrolik) dan mencatat hasil serta cacat.",
+     "doc": "Laporan uji akhir",
+     "data": "hasil uji, cacat",
+     "ue": "tingkat rework akhir = unit rework ÷ unit uji",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Staf regulatori",
+     "text": "Memastikan setiap model memiliki persetujuan tipe dan sertifikat uji tipe yang berlaku sebelum dijual.",
+     "doc": "Sertifikat uji tipe",
+     "data": "nomor persetujuan, masa berlaku",
+     "ue": "unit tanpa persetujuan tipe tidak boleh dirilis",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Teknisi perbaikan",
+     "text": "Memperbaiki cacat dan menguji ulang; biaya perbaikan dicatat per unit.",
+     "doc": "Kartu perbaikan",
+     "data": "jam, suku cadang terpakai",
+     "ue": "biaya perbaikan masuk biaya unit",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem merilis unit ke persediaan barang jadi dengan biaya akhir.",
+     "data": "biaya unit akhir",
+     "ue": "barang jadi = biaya unit × unit rilis",
+     "sistem": "ERP",
+     "fsli": "Persediaan unit jadi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E6",
+   "name": "Distribusi ke dealer, insentif, dan pengakuan pendapatan",
+   "varian": "penjualan ke dealer (wholesale) · penjualan langsung ke pelanggan korporasi atau proyek · ekspor",
+   "tujuan": "Menyerahkan unit ke dealer atau pelanggan, mengelola insentif dan diskon volume, dan mengakui pendapatan",
+   "pemicu": "Pesanan dealer atau pesanan pelanggan",
+   "frek": "Harian; insentif bulanan atau triwulanan",
+   "ue_ringkas": "Harga neto = harga daftar − diskon − insentif; bauran model dan saluran menggerakkan margin.",
+   "start": "Unit siap kirim",
+   "end": "Unit diserahkan dan pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf penjualan",
+     "text": "Mengalokasikan unit ke dealer sesuai pesanan dan kuota, serta menetapkan harga daftar dan diskon.",
+     "doc": "Alokasi dan faktur proforma",
+     "data": "unit per dealer, harga daftar",
+     "ue": "harga neto = harga daftar − diskon",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf logistik",
+     "text": "Mengirim unit dengan surat jalan dan berita acara serah; titik pengalihan risiko dicatat.",
+     "doc": "Surat jalan, berita acara serah",
+     "data": "unit terkirim, tanggal",
+     "ue": "pendapatan diakui saat kendali beralih",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan penjualan",
+     "text": "Menghitung diskon volume, insentif dealer, dan promosi yang mengurangi harga transaksi.",
+     "doc": "Kertas kerja insentif",
+     "data": "nilai insentif",
+     "ue": "pendapatan neto = faktur − diskon − insentif terutang",
+     "fsli": "Liabilitas insentif dan diskon dealer",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mengakui pendapatan penjualan unit sebesar harga neto setelah diskon dan insentif dealer.",
+     "data": "pendapatan, biaya unit",
+     "ue": "pendapatan = unit × harga neto",
+     "sistem": "ERP penjualan",
+     "fsli": "Pendapatan penjualan unit",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem memindahkan biaya unit yang diserahkan ke beban pokok penjualan.",
+     "data": "biaya unit terjual",
+     "ue": "beban pokok = unit × biaya unit",
+     "sistem": "ERP",
+     "fsli": "Beban pokok penjualan unit",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Staf piutang",
+     "text": "Mencatat piutang dealer dan memantau umur serta jaminan atau fasilitas pembiayaan dealer.",
+     "doc": "Daftar piutang dealer",
+     "data": "piutang per dealer",
+     "ue": "umur piutang = tanggal bayar − tanggal faktur",
+     "fsli": "Piutang usaha – dealer",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pencatatan",
+     "actor": "Akuntan pajak",
+     "text": "Menghitung PPnBM atas unit yang terkena tarif pada saat penyerahan, dipungut pabrikan dari pembeli dan disetor; PPnBM adalah pungutan, bukan pendapatan dan bukan biaya.",
+     "doc": "Faktur pajak dan SPT masa",
+     "data": "DPP, tarif PPnBM",
+     "ue": "PPnBM = tarif × DPP unit kena",
+     "fsli": "Utang PPnBM dan pajak keluaran",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E7",
+   "name": "Garansi, recall, dan suku cadang",
+   "varian": "garansi pabrik · kampanye recall · penjualan suku cadang",
+   "tujuan": "Menanggung garansi dan recall, serta menjual suku cadang dan servis",
+   "pemicu": "Klaim garansi atau temuan cacat",
+   "frek": "Per klaim; estimasi bulanan",
+   "ue_ringkas": "Biaya garansi per unit dan margin suku cadang menopang laba sepanjang masa pakai.",
+   "start": "Klaim garansi diterima",
+   "end": "Klaim diselesaikan dan provisi diperbarui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf layanan purna jual",
+     "text": "Menerima klaim garansi dari dealer dan memeriksa kelayakan berdasarkan masa dan jarak tempuh atau jam pakai.",
+     "doc": "Formulir klaim garansi",
+     "data": "jumlah klaim, jenis cacat",
+     "ue": "tingkat klaim = klaim ÷ unit beredar",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf mutu",
+     "text": "Menganalisis pola cacat dan memutuskan kampanye recall bila menyangkut keselamatan.",
+     "doc": "Laporan analisis cacat",
+     "data": "jumlah unit terdampak",
+     "ue": "biaya recall = unit × biaya perbaikan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Mengestimasi provisi garansi dan recall dari riwayat klaim dan unit beredar; beban garansi diakui saat unit terjual dan menjadi beban pokok, bukan biaya persediaan.",
+     "doc": "Memo provisi",
+     "data": "estimasi biaya per unit",
+     "ue": "beban garansi = unit terjual × biaya garansi per unit",
+     "fsli": "Provisi garansi dan recall",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang suku cadang",
+     "text": "Mencatat persediaan suku cadang dan menilai yang lambat bergerak atau usang karena model berhenti; selisih ke nilai bersih terealisasi dibebankan.",
+     "doc": "Kartu stok suku cadang",
+     "data": "qty per item, umur stok",
+     "ue": "cadangan usang = nilai buku − nilai bersih terealisasi",
+     "fsli": "Persediaan suku cadang",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mengakui pendapatan suku cadang dan servis serta menutup klaim garansi terhadap provisi.",
+     "data": "pendapatan suku cadang, klaim",
+     "ue": "pendapatan = qty × harga",
+     "sistem": "ERP layanan",
+     "fsli": "Pendapatan suku cadang dan servis",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pemrosesan",
+     "actor": "",
+     "text": "Sistem memindahkan biaya suku cadang yang terjual ke beban pokok suku cadang.",
+     "data": "",
+     "ue": "beban pokok suku cadang = qty × biaya per unit",
+     "sistem": "ERP",
+     "fsli": "Beban pokok suku cadang",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E8",
+   "name": "Perkakas khusus, cetakan, dan model baru",
+   "varian": "cetakan press dan jig · perkakas khusus model · pengembangan model baru",
+   "tujuan": "Mengembangkan model baru, membuat perkakas khusus, dan menentukan perlakuan biaya (kapitalisasi dan amortisasi per unit)",
+   "pemicu": "Keputusan model baru atau perubahan besar",
+   "frek": "Per proyek model",
+   "ue_ringkas": "Biaya perkakas dan pengembangan dibagi volume umur model menjadi biaya per unit.",
+   "start": "Persetujuan proyek model baru",
+   "end": "Perkakas siap pakai dan biaya dialokasikan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer program model",
+     "text": "Menyusun anggaran proyek: rekayasa, prototipe, cetakan, jig, dan uji.",
+     "doc": "Anggaran proyek model",
+     "data": "anggaran per elemen",
+     "ue": "biaya per unit = biaya perkakas ÷ volume umur model",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf proyek",
+     "text": "Mencatat biaya perkakas dan pengembangan per proyek serta membedakan yang dapat dikapitalisasi.",
+     "doc": "Daftar biaya proyek",
+     "data": "biaya per kategori",
+     "ue": "kapitalisasi bila ada manfaat ekonomi masa depan",
+     "fsli": "Perkakas dan cetakan dalam pengerjaan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menentukan umur manfaat perkakas dan metode amortisasi berdasarkan volume produksi.",
+     "doc": "Memo amortisasi",
+     "data": "umur manfaat, volume",
+     "ue": "amortisasi per unit = biaya ÷ volume umur",
+     "fsli": "Perkakas dan cetakan (neto)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem membebankan amortisasi perkakas ke biaya unit setiap unit diproduksi.",
+     "data": "amortisasi periode",
+     "ue": "beban = unit × amortisasi per unit",
+     "sistem": "ERP / aset",
+     "fsli": "Beban amortisasi perkakas dalam beban pokok",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menguji penurunan nilai perkakas bila model dihentikan lebih awal atau volume jauh di bawah rencana.",
+     "doc": "Memo penurunan nilai",
+     "data": "nilai buku, nilai terpulihkan",
+     "ue": "rugi = nilai buku − nilai terpulihkan",
+     "_t": "S",
+     "fsli": "Beban penurunan nilai perkakas"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan neto (unit dan suku cadang) − beban pokok (bahan, konversi, overhead, amortisasi perkakas, beban garansi dan recall, beban pokok suku cadang). Di luar HPP: PPnBM (pungutan), pemasaran, distribusi, bunga, selisih kurs, modal kerja.",
+  "nodes": [
+   {
+    "id": "gm",
+    "label": "Laba kotor",
+    "formula": "pendapatan unit + pendapatan suku cadang − beban pokok unit − beban garansi − beban pokok suku cadang",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E6.4; PR-E6.5",
+    "fsli": "Laba kotor",
+    "_t": "N",
+    "i": "gm"
+   },
+   {
+    "id": "asp",
+    "parent": "gm",
+    "label": "Harga neto per unit",
+    "formula": "harga daftar − diskon − insentif",
+    "unit": "Rp/unit",
+    "lever": "harga",
+    "steps": "PR-E6.1; PR-E6.3",
+    "_t": "N",
+    "i": "asp"
+   },
+   {
+    "id": "mix",
+    "parent": "asp",
+    "label": "Bauran model dan varian",
+    "formula": "porsi unit per varian",
+    "unit": "%",
+    "lever": "harga",
+    "steps": "PR-E1.1",
+    "_t": "N",
+    "i": "mix"
+   },
+   {
+    "id": "inc",
+    "parent": "asp",
+    "label": "Insentif dan diskon dealer",
+    "formula": "insentif per unit × unit",
+    "unit": "Rp/unit",
+    "lever": "harga",
+    "steps": "PR-E6.3",
+    "fsli": "Liabilitas insentif dan diskon dealer",
+    "_t": "N",
+    "i": "inc"
+   },
+   {
+    "id": "cu",
+    "parent": "gm",
+    "label": "Biaya unit persediaan",
+    "formula": "bahan + konversi + overhead + perkakas (tanpa garansi)",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E5.5; PR-E6.5",
+    "fsli": "Beban pokok penjualan unit",
+    "_t": "N",
+    "i": "cu"
+   },
+   {
+    "id": "mat",
+    "parent": "cu",
+    "label": "Bahan dan komponen per unit",
+    "formula": "Σ qty BOM × biaya pendaratan",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E1.3; PR-E2.3",
+    "_t": "N",
+    "i": "mat"
+   },
+   {
+    "id": "duty",
+    "parent": "mat",
+    "label": "Bea dan pajak impor per unit",
+    "formula": "nilai pabean × tarif ÷ unit",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E2.2",
+    "fsli": "Pajak dibayar di muka (PPN, PPh impor)",
+    "_t": "N",
+    "i": "duty"
+   },
+   {
+    "id": "fx",
+    "parent": "gm",
+    "label": "Memo: efek kurs (di luar HPP)",
+    "formula": "(kurs bayar − kurs catat) × nominal",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E2.5",
+    "fsli": "Beban (pendapatan) selisih kurs",
+    "_t": "N",
+    "i": "fx"
+   },
+   {
+    "id": "hrs",
+    "parent": "cu",
+    "label": "Jam orang per unit",
+    "formula": "Σ operator × jam ÷ unit",
+    "unit": "jam/unit",
+    "lever": "kapasitas",
+    "steps": "PR-E4.1; PR-E4.5",
+    "_t": "N",
+    "i": "hrs"
+   },
+   {
+    "id": "util",
+    "parent": "hrs",
+    "label": "Utilisasi lini",
+    "formula": "unit rencana ÷ kapasitas",
+    "unit": "%",
+    "lever": "kapasitas",
+    "steps": "PR-E1.2; PR-E4.4",
+    "_t": "N",
+    "i": "util"
+   },
+   {
+    "id": "rej",
+    "parent": "cu",
+    "label": "Reject dan rework",
+    "formula": "(reject + rework) ÷ unit",
+    "unit": "%",
+    "lever": "biaya",
+    "steps": "PR-E3.3; PR-E5.4",
+    "fsli": "Beban kerugian produksi abnormal",
+    "_t": "N",
+    "i": "rej"
+   },
+   {
+    "id": "tool",
+    "parent": "cu",
+    "label": "Amortisasi perkakas per unit",
+    "formula": "biaya perkakas ÷ volume umur model",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E8.3; PR-E8.4",
+    "fsli": "Perkakas dan cetakan (neto)",
+    "_t": "N",
+    "i": "tool"
+   },
+   {
+    "id": "war",
+    "parent": "gm",
+    "label": "Beban garansi dan recall per unit (beban saat jual)",
+    "formula": "provisi ÷ unit terjual",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E7.3",
+    "fsli": "Beban garansi dan recall",
+    "_t": "N",
+    "i": "war"
+   },
+   {
+    "id": "wc",
+    "parent": "gm",
+    "label": "Memo: modal kerja",
+    "formula": "hari komponen + hari BDP + hari unit jadi + hari piutang dealer",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "PR-E2.4; PR-E5.5; PR-E6.6",
+    "fsli": "Persediaan unit jadi",
+    "_t": "N",
+    "i": "wc"
+   },
+   {
+    "id": "sp",
+    "parent": "gm",
+    "label": "Margin suku cadang dan servis",
+    "formula": "pendapatan − biaya",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E7.4; PR-E7.5",
+    "fsli": "Pendapatan suku cadang dan servis",
+    "_t": "N",
+    "i": "sp"
+   },
+   {
+    "id": "sc",
+    "parent": "sp",
+    "label": "Beban pokok suku cadang",
+    "formula": "qty × biaya per unit",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E7.6",
+    "fsli": "Beban pokok suku cadang",
+    "_t": "N",
+    "i": "sc"
+   },
+   {
+    "id": "ppnbm",
+    "parent": "gm",
+    "label": "Memo: PPnBM dipungut (liabilitas, di luar pendapatan dan HPP)",
+    "formula": "tarif × DPP unit kena",
+    "unit": "Rp/unit",
+    "lever": "harga",
+    "steps": "PR-E6.7",
+    "fsli": "Utang PPnBM dan pajak keluaran",
+    "_t": "N",
+    "i": "ppnbm"
+   },
+   {
+    "id": "obs",
+    "parent": "cu",
+    "label": "Usang dan penurunan nilai persediaan",
+    "formula": "nilai buku − nilai bersih terealisasi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E1.4; PR-E7.4",
+    "fsli": "Beban penurunan nilai persediaan usang",
+    "_t": "N",
+    "i": "obs"
+   }
+  ],
+  "catatan": "Dengan komponen impor besar, kurs dan bea mengubah margin lebih cepat daripada efisiensi lini; insentif dealer menggerakkan harga neto tanpa mengubah harga daftar."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan penjualan unit",
+    "lk": "P&L",
+    "steps": "PR-E6.4",
+    "driver": "unit × harga neto",
+    "var": "volume, harga neto",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan suku cadang dan servis",
+    "lk": "P&L",
+    "steps": "PR-E7.5",
+    "driver": "qty × harga",
+    "var": "pendapatan suku cadang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok penjualan unit",
+    "lk": "P&L",
+    "steps": "PR-E6.5",
+    "driver": "unit × biaya unit",
+    "var": "biaya per unit",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan komponen dan bahan baku",
+    "lk": "BS",
+    "steps": "PR-E2.4",
+    "driver": "qty × biaya pendaratan",
+    "var": "hari persediaan komponen",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang dalam proses",
+    "lk": "BS",
+    "steps": "PR-E3.5; PR-E4.5",
+    "driver": "bahan + upah + overhead",
+    "var": "unit dalam proses",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan unit jadi",
+    "lk": "BS",
+    "steps": "PR-E5.5",
+    "driver": "biaya unit × unit rilis",
+    "var": "hari persediaan unit jadi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan suku cadang",
+    "lk": "BS",
+    "steps": "PR-E7.4",
+    "driver": "qty × biaya",
+    "var": "hari persediaan suku cadang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pajak dibayar di muka (PPN, PPh impor)",
+    "lk": "BS",
+    "steps": "PR-E2.2",
+    "driver": "nilai pabean × tarif",
+    "var": "pajak impor",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha – dealer",
+    "lk": "BS",
+    "steps": "PR-E6.6",
+    "driver": "faktur − pembayaran",
+    "var": "umur piutang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas insentif dan diskon dealer",
+    "lk": "BS",
+    "steps": "PR-E6.3",
+    "driver": "unit × insentif per unit",
+    "var": "insentif per unit",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi garansi dan recall",
+    "lk": "BS",
+    "steps": "PR-E7.3",
+    "driver": "unit terjual × biaya garansi per unit",
+    "var": "tingkat klaim",
+    "_t": "R"
+   },
+   {
+    "fsli": "Perkakas dan cetakan dalam pengerjaan",
+    "lk": "BS",
+    "steps": "PR-E8.2",
+    "driver": "biaya proyek kumulatif",
+    "var": "biaya proyek",
+    "_t": "R"
+   },
+   {
+    "fsli": "Perkakas dan cetakan (neto)",
+    "lk": "BS",
+    "steps": "PR-E8.3",
+    "driver": "biaya − amortisasi",
+    "var": "umur manfaat",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban amortisasi perkakas dalam beban pokok",
+    "lk": "P&L",
+    "steps": "PR-E8.4",
+    "driver": "unit × amortisasi per unit",
+    "var": "amortisasi per unit",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban kerugian produksi abnormal",
+    "lk": "P&L",
+    "steps": "PR-E3.6",
+    "driver": "(reject aktual − normal) × biaya unit",
+    "var": "reject %",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban (pendapatan) selisih kurs",
+    "lk": "P&L",
+    "steps": "PR-E2.5",
+    "driver": "(kurs bayar − kurs catat) × nominal",
+    "var": "kurs",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban garansi dan recall",
+    "lk": "P&L",
+    "steps": "PR-E7.3",
+    "driver": "unit terjual × biaya garansi per unit",
+    "var": "tingkat klaim",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok suku cadang",
+    "lk": "P&L",
+    "steps": "PR-E7.6",
+    "driver": "qty terjual × biaya per unit",
+    "var": "margin suku cadang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penurunan nilai persediaan usang",
+    "lk": "P&L",
+    "steps": "PR-E1.4; PR-E7.4",
+    "driver": "nilai buku − nilai bersih terealisasi",
+    "var": "model berhenti",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban penurunan nilai perkakas",
+    "lk": "P&L",
+    "steps": "PR-E8.5",
+    "driver": "nilai buku − nilai terpulihkan",
+    "var": "volume umur model",
+    "_t": "R"
+   },
+   {
+    "fsli": "Utang PPnBM dan pajak keluaran",
+    "lk": "BS",
+    "steps": "PR-E6.7",
+    "driver": "tarif × DPP unit kena (dipungut dan disetor)",
+    "var": "tarif, bauran model",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Unit rilis = unit di persediaan jadi ditambah unit terkirim",
+    "model": "Unit lolos uji akhir (PR-E5.5)",
+    "lapor": "Mutasi persediaan unit jadi dan surat jalan keluar (PR-E6.2)",
+    "selisih": "Selisih = unit hilang, belum dicatat, atau dibuat tanpa nomor rangka",
+    "status": "usulan"
+   },
+   {
+    "cek": "Pendapatan model = pendapatan di buku besar",
+    "model": "Σ unit terkirim × harga neto − insentif (PR-E6)",
+    "lapor": "Akun pendapatan penjualan di buku besar",
+    "selisih": "Selisih = faktur tidak berpasangan dengan pengiriman",
+    "status": "usulan"
+   },
+   {
+    "cek": "Persediaan komponen = hasil hitung fisik",
+    "model": "Kartu stok komponen (PR-E2.4) dikurangi pemakaian BOM",
+    "lapor": "Berita acara opname fisik gudang",
+    "selisih": "Selisih = pemakaian di luar BOM atau scrap tak tercatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Provisi garansi = riwayat klaim terukur",
+    "model": "Tingkat klaim × unit beredar × biaya per klaim (PR-E7.3)",
+    "lapor": "Realisasi biaya klaim garansi di buku besar dan nota klaim dealer",
+    "selisih": "Selisih = estimasi provisi terlalu tinggi atau rendah",
+    "status": "usulan"
+   },
+   {
+    "cek": "Bea masuk dan PPN impor model = dokumen pabean",
+    "model": "Nilai pabean × tarif (PR-E2.2)",
+    "lapor": "Dokumen pemberitahuan impor dan bukti bayar",
+    "selisih": "Selisih = nilai pabean atau tarif salah",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Belum ada angka klien. Perkakas khusus model dikapitalisasi dan diamortisasi per unit, bukan dibebankan sekaligus."
+ }
+}

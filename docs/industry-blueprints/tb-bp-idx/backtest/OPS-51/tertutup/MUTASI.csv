@@ -1,0 +1,26 @@
+nama,id,lama,baru
+rombel tambahan tidak masuk kursi terpasang,L3.OPS51.KURSI_FISIK,(L3.OPS51.ROMBEL_AKTIF + L3.OPS51.ROMBEL_TAMBAHAN),L3.OPS51.ROMBEL_AKTIF
+siswa lanjut lupa porsi mutasi keluar,L3.OPS51.SISWA_LANJUT, * (L1.0.SATU - L3.OPS51.KELUAR_PCT[c]),
+siswa baru lupa porsi pendaftar layak,L3.OPS51.SISWA_BARU, * L3.OPS51.PORSI_LAYAK[c],
+terjual tidak dibatasi kapasitas,L2.E5.TERJUAL," * MIN(L1.0.SATU, JIKA(JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L2.E5.KAP_BULAN[t] / JUMLAH_c(L2.E5.PERMINTAAN_BP[t,c]), L1.0.NOL))",
+tarif kursi tanpa uang pangkal per bulan,L3.OPS51.TARIF_EFEKTIF, + L3.OPS51.UP_BULAN[c],
+uang pangkal diterima dikurangi potongan,L3.OPS51.UANG_PANGKAL_TERIMA,L3.OPS51.SISWA_BARU[c],L3.OPS51.SISWA_BARU[c] * (L1.0.SATU - L3.OPS51.POTONGAN_PCT[c])
+masa uang pangkal dalam tahun bukan bulan,L3.OPS51.MASA_PANGKAL, * L1.0.BULAN_PER_TAHUN,
+dasar tagihan tidak dikurangi pembayaran di muka yang diperhitungkan,L2.E5.IF_DASAR_PIUTANG, - L2.E5.DIAKUI_MUKA[c],
+volume kegiatan dari permintaan bukan siswa terisi,L2.E5.VOL_LAYANAN,"L2.E5.TERJUAL[t,c]","L2.E5.PERMINTAAN_BP[t,c]"
+target stok bahan memakai bulan berjalan,L2.E5.STOK_TARGET,BERIKUT(L2.E5.PAKAI_M[m]),L2.E5.PAKAI_M[m]
+biaya bahan kegiatan dinilai harga beli bukan harga rata-rata,L2.E5.BIAYA_BAHAN_Q,L2.E5.HARGA_RATA[m],L2.E5.HARGA_BAHAN[m]
+energi langsung kegiatan tanpa indeks inflasi,L2.E5.ENERGI_Q, * L1.1.IDX_INFL,
+honor jam lebih lupa dibagi kursi per rombel,L3.OPS51.HONOR_PER_KURSI,L3.OPS51.JAM_LEBIH * L3.OPS51.HONOR_JAM / L3.OPS51.KURSI_PER_ROMBEL,L3.OPS51.JAM_LEBIH * L3.OPS51.HONOR_JAM
+honor borongan tanpa indeks upah,L2.E5.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+honor pelatih terlupa,L2.E5.UPAH_VARIABEL, + JUMLAH_q(L2.E5.VOL_LAYANAN_Q[q] * L2.E5.TARIF_BORONG_Q[q]),
+upah langsung dibagi menurut jam alat,L2.E5.UPAH_T,L2.E5.JAM_ORANG_T[t] / JUMLAH_t(L2.E5.JAM_ORANG_T[t]),L2.E5.JAM_MESIN_T[t] / JUMLAH_t(L2.E5.JAM_MESIN_T[t])
+tarif air memakai jam alat bukan unit terjual,L2.E5.POOL_AIR_GERAK,L2.E5.VOL_OUTPUT_T[t],L2.E5.JAM_MESIN_T[t]
+tarif listrik tanpa indeks inflasi,L2.E5.POOL_LISTRIK_GERAK, * L1.1.IDX_INFL,
+bagian mengikuti kegiatan listrik ikut nilai pool,L2.E5.POOL_NILAI,L2.E5.POOL_LISTRIK_POKOK,L2.E5.POOL_LISTRIK
+bagian listrik mengikuti kegiatan dibagi menurut unit terjual,L2.E5.OVH_GERAK,L2.E5.POOL_LISTRIK_GERAK * L2.E5.JAM_MESIN_T[t] / JUMLAH_t(L2.E5.JAM_MESIN_T[t]),L2.E5.POOL_LISTRIK_GERAK * L2.E5.VOL_OUTPUT_T[t] / JUMLAH_t(L2.E5.VOL_OUTPUT_T[t])
+bagian mengikuti kegiatan tidak masuk overhead per tipe,L2.E5.OVH_T, + L2.E5.OVH_GERAK[t],
+faktor serap tanpa okupansi normal,L2.E5.FAKTOR_SERAP,L2.E5.OKUPANSI_TOTAL / L2.E5.OKUPANSI_NORMAL,L2.E5.OKUPANSI_TOTAL
+beban kapasitas menganggur tidak masuk beban pokok,L2.E5.IF_HPP, + L2.E5.IDLE,
+honor jam lebih dijumlah lagi di memo beban guru,L3.OPS51.F_GURU,L2.E5.UPAH_T[t=kursi kelas],"L2.E5.UPAH_T[t=kursi kelas] + JUMLAH_c(L2.E5.TERJUAL[t=kursi kelas,c]) * L3.OPS51.HONOR_PER_KURSI"
+beban bahan kegiatan tidak diakui,L2.E5.BIAYA_BAHAN_Q,"L2.E5.PAKAI_LAYANAN[q,m]",L1.0.NOL

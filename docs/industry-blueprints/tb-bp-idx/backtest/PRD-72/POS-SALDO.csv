@@ -1,0 +1,92 @@
+id,dimensi,satuan,arus_saldo,label_id,akun_penampung,dipakai_di_contoh_PRD-03
+L1.1.KURS,-,Rp/USD,TARIF,Kurs Rp per USD,,
+L1.9.UTANG_GAJI,k,Rp,SALDO,Utang gaji dan upah,TB:Utang gaji dan upah,ya
+L1.9.UTANG_BPJS,k,Rp,SALDO,Utang iuran BPJS bagian perusahaan,TB:Utang iuran BPJS,ya
+L1.9.UTANG_THR,k,Rp,SALDO,Utang THR,TB:Utang THR,ya
+L1.9.UTANG_BONUS,k,Rp,SALDO,Utang bonus,TB:Utang bonus,ya
+L1.9.LIAB_IMBALAN,-,Rp,SALDO,Liabilitas imbalan kerja,TB:Liabilitas imbalan kerja,ya
+L1.11.HARGA_AWAL,a,Rp,SALDO,Harga perolehan saldo awal,TB:Aset tetap – harga perolehan per kelas,
+L1.11.AKUM_AWAL,a,Rp,SALDO,Akumulasi penyusutan saldo awal,TB:Akumulasi penyusutan per kelas,
+L1.11.ADP,a,Rp,SALDO,Aset dalam penyelesaian,TB:Aset dalam penyelesaian,ya
+L1.11.HARGA,a,Rp,SALDO,Harga perolehan,TB:Aset tetap – harga perolehan per kelas,ya
+L1.11.AKUM,a,Rp,SALDO,Akumulasi penyusutan,TB:Akumulasi penyusutan per kelas,ya
+L1.12.ROU,l,Rp,SALDO,Aset hak guna,TB:Aset hak guna,ya
+L1.12.LIAB_SEWA,l,Rp,SALDO,Liabilitas sewa,TB:Liabilitas sewa,ya
+L1.12.PINJAMAN,f,Rp,SALDO,Saldo pinjaman,TB:Utang bank,ya
+L1.12.DERIVATIF_NW,-,Rp,SALDO,Nilai wajar derivatif neto,TB:Aset (liabilitas) derivatif neto,
+L1.12.KAS_DIBATASI_LAIN,-,Rp,SALDO,Kas dibatasi lain,TB:Kas dibatasi lain,
+L1.12.PREPAID_AMORT_AWAL,-,Rp,MEMO,Amortisasi saldo pembuka biaya dibayar di muka,,
+L1.12.PREPAID_SISA_AWAL,-,Rp,MEMO,Sisa saldo pembuka belum diamortisasi,,
+L1.12.PREPAID_SALDO,-,Rp,SALDO,Biaya dibayar di muka,TB:Biaya dibayar di muka,ya
+L1.12.AKRUAL,-,Rp,SALDO,Beban akrual,TB:Beban akrual,ya
+L1.12.PROVISI,-,Rp,SALDO,Provisi,TB:Provisi,ya
+L1.13.PAJAK_TANGGUHAN_SALDO,-,Rp,SALDO,Aset (liabilitas) pajak tangguhan neto,TB:Aset (liabilitas) pajak tangguhan neto,ya
+L1.13.UTANG_PPH,-,Rp,SALDO,Utang (lebih bayar) PPh badan,TB:Utang PPh badan,ya
+L1.13.SALDO_PPH_FINAL,-,Rp,SALDO,Utang (dibayar di muka) PPh final,TB:Utang (dibayar di muka) PPh final,
+L1.13.SALDO_PPN,-,Rp,SALDO,Saldo PPN kurang (lebih) bayar,TB:Utang PPN (PPN keluaran),ya
+L1.13.AKUM_OCI,-,Rp,SALDO,Akumulasi penghasilan komprehensif lain,TB:Penghasilan komprehensif lain – akumulasi,ya
+L1.13.MODAL,-,Rp,SALDO,Modal disetor,TB:Modal disetor,ya
+L1.13.SALDO_LABA,-,Rp,SALDO,Saldo laba,TB:Saldo laba,ya
+L1.14.PIUTANG,c,Rp,SALDO,Piutang usaha termasuk PPN,TB:Piutang usaha,ya
+L1.14.CKPN_SALDO,c,Rp,SALDO,Cadangan kerugian piutang,TB:Cadangan kerugian piutang,ya
+L1.14.PIUTANG_TALANGAN,-,Rp,SALDO,Piutang dana talangan,TB:Piutang dana talangan pelanggan,
+L1.14.UTANG_BAHAN,-,Rp,SALDO,Utang usaha bahan termasuk PPN,TB:Utang usaha,ya
+L1.14.UTANG_LAIN,-,Rp,SALDO,Utang opex termasuk PPN,TB:Utang lain-lain dan utang capex,ya
+L1.14.UM_PELANGGAN,c,Rp,SALDO,Uang muka pelanggan,TB:Uang muka pelanggan,
+L1.14.UM_PEMASOK,-,Rp,SALDO,Uang muka pemasok,TB:Uang muka pembelian,
+L1.15.KAS,-,Rp,SALDO,Kas dan setara kas,TB:Kas dan bank,ya
+L1.15.MK_ASET,-,Rp,SUBTOTAL,Aset modal kerja,,
+L1.15.MK_LIAB,-,Rp,SUBTOTAL,Liabilitas modal kerja,,
+L1.16.AKTUAL_GL,n,Rp,SALDO,Saldo atau mutasi GL,TB:Akun menurut pemetaan GL,
+L2.E5.SALDO_MUKA,c,Rp,SALDO,Pendapatan diterima di muka,TB:Uang muka pelanggan,
+L2.E5.SALDO_DEPOSIT,c,Rp,SALDO,Saldo uang jaminan pelanggan,TB:Uang jaminan pelanggan,
+L2.E5.SALDO_PUNGUT,c,Rp,SALDO,Utang pungutan,TB:Utang pungutan atas nama pihak ketiga,
+L2.E5.ASET_KONTRAK,c,Rp,SALDO,Pendapatan masih harus ditagih,TB:Aset kontrak – pendapatan belum ditagih,
+L2.E5.SALDO_SEWA_GL,c,Rp,SALDO,Aset sewa garis lurus,TB:Aset sewa garis lurus – pendapatan diakui di atas tagihan,
+L2.E5.SALDO_INSENTIF,c,Rp,SALDO,Saldo insentif ditangguhkan,TB:Insentif kontrak ditangguhkan,
+L2.E5.SALDO_PROPERTI,-,Rp,SALDO,Saldo properti investasi pada harga perolehan,TB:Properti investasi – harga perolehan,
+L2.E5.STOK_UNIT,m,satuan,KUANTITAS,Stok bahan akhir,,ya
+L2.E5.SALDO_BAHAN,m,Rp,SALDO,Saldo persediaan bahan,TB:Persediaan bahan baku dan kemasan,ya
+L2.E5.UTANG_KONTRAKTOR,o,Rp,SALDO,Utang kontraktor termasuk PPN,TB:Utang kontraktor pembangunan konsesi,
+L2.E5.SALDO_HAK,o,Rp,SALDO,Saldo hak konsesi,TB:Hak pengusahaan konsesi,
+L2.E5.SALDO_PIUT_KONS,o,Rp,SALDO,Saldo piutang konsesi,TB:Aset keuangan konsesi,
+L2.E5.SALDO_UTANG_BAGI,o,Rp,SALDO,Utang bagi hasil kepada pemberi konsesi,TB:Utang bagi hasil kepada pemberi konsesi,
+L2.E5.SALDO_LIAB_KONS,o,Rp,SALDO,Saldo liabilitas konsesi,TB:Liabilitas konsesi kepada pemberi konsesi,
+L2.E5.SALDO_PROVISI,o,Rp,SALDO,Saldo provisi pemeliharaan besar,TB:Provisi pemeliharaan besar konsesi,
+L2.E5.SALDO_PIUT_KOMP,o,Rp,SALDO,Piutang kompensasi pemberi konsesi,TB:Piutang kompensasi pemberi konsesi,
+L2.E5.SALDO_KONTEN,w,Rp,SALDO,Saldo pustaka konten,TB:Aset konten dan pustaka tayang,
+L2.E11.STOK_TERJUAL,"r,y",unit,KUANTITAS,Unit terjual belum serah akhir bulan,,
+L2.E11.STOK_PPJB,"r,y",unit,KUANTITAS,Unit PPJB belum serah akhir bulan,,
+L2.E11.STOK_BANGUN,"r,y",unit,KUANTITAS,Unit dalam pembangunan akhir bulan,,
+L2.E11.STOK_SELESAI,"r,y",unit,KUANTITAS,Unit selesai belum serah akhir bulan,,
+L2.E11.KUM_JUAL,"r,y",unit,KUANTITAS,Unit terjual kumulatif neto pembatalan,,
+L2.E11.KUM_SERAH,"r,y",unit,KUANTITAS,Unit diserahterimakan kumulatif,,
+L2.E11.UM_KUM,"r,y",Rp,MEMO,Uang muka pembeli terkumpul belum diakui,,
+L2.E11.AKRESI_KUM,"r,y",Rp,MEMO,Akresi terkumpul pada liabilitas kontrak,,
+L2.E11.KUM_TAGIH_K,r,Rp,MEMO,Tagihan kontraktor kumulatif tanpa tanah dan bunga,,
+L2.E11.KUM_PDPT_WAKTU,"r,y",Rp,MEMO,Pendapatan sepanjang waktu kumulatif,,
+L2.E11.KPR_TAHAN_SALDO,"r,y",Rp,SALDO,Dana KPR ditahan bank penyalur,TB:Dana KPR ditahan bank penyalur,
+L2.E11.TAGIHAN_SISA,"r,y",Rp,MEMO,Sisa tagihan ke pembeli saat serah belum dilunasi,,
+L2.E11.NETO_KONTRAK,"r,y",Rp,MEMO,"Posisi kontrak neto (aset positif, liabilitas negatif)",,
+L2.E11.ASET_KONTRAK,"r,y",Rp,SALDO,Aset kontrak penjualan unit,TB:Aset kontrak penjualan unit,
+L2.E11.LIAB_KONTRAK,"r,y",Rp,SALDO,Liabilitas kontrak penjualan unit,TB:Liabilitas kontrak penjualan unit,
+L2.E11.UTANG_REFUND,"r,y",Rp,SALDO,Utang pengembalian uang pembeli,TB:Utang pengembalian uang pembeli,
+L2.E11.UM_LAHAN,r,Rp,SALDO,Uang muka pembelian tanah,TB:Uang muka pembelian tanah,
+L2.E11.BANK_M2,r,m²,KUANTITAS,Tanah cadangan (bank tanah) dalam luas,,
+L2.E11.BANK_RP,r,Rp,SALDO,Persediaan tanah cadangan,TB:Persediaan tanah cadangan (bank tanah),
+L2.E11.KEMBANG_M2,r,m²,KUANTITAS,Tanah dalam pengembangan dalam luas,,
+L2.E11.KEMBANG_RP,r,Rp,SALDO,Persediaan tanah dalam pengembangan,TB:Persediaan tanah dalam pengembangan,
+L2.E11.RE_M2,r,m²,KUANTITAS,Tanah pada real estat belum serah dalam luas,,
+L2.E11.RE_NETO,r,Rp,MEMO,Posisi neto persediaan real estat (negatif berarti biaya belum terjadi),,
+L2.E11.RE_RP,r,Rp,SALDO,Persediaan real estat dalam pembangunan dan siap jual,TB:Persediaan real estat dalam pembangunan dan siap jual,
+L2.E11.TAKSIRAN_BIAYA,r,Rp,SALDO,Taksiran biaya penyelesaian unit yang sudah diserahterimakan,TB:Taksiran biaya penyelesaian unit yang sudah diserahterimakan,
+L2.E11.UTANG_RETENSI,r,Rp,SALDO,Utang retensi kontraktor,TB:Utang retensi kontraktor,
+L2.E11.UM_KONTR,r,Rp,SALDO,Uang muka kepada kontraktor,TB:Uang muka kepada kontraktor,
+L2.E11.UTANG_KONTRAKTOR,r,Rp,SALDO,Utang kontraktor termasuk PPN setelah retensi dan uang muka,TB:Utang kontraktor (termasuk PPN),
+L2.E11.KUM_BIAYA,r,Rp,MEMO,Biaya proyek terkumpul,,
+L2.E11.KUM_HPP_WAKTU,"r,y",Rp,MEMO,Beban pokok sepanjang waktu kumulatif,,
+L2.E11.ASET_KOMISI,"r,y",Rp,SALDO,Aset biaya memperoleh kontrak (komisi),TB:Aset biaya memperoleh kontrak penjualan,
+L2.E11.PROVISI_GARANSI,r,Rp,SALDO,Provisi garansi bangunan,TB:Provisi garansi bangunan,
+L2.E11.CAD_NRV,"r,y",Rp,SALDO,Cadangan penurunan nilai persediaan real estat,TB:Cadangan penurunan nilai persediaan real estat,
+L3.PRD72.LIAB_KONTRAK_GL,-,Rp,SALDO,Saldo liabilitas kontrak menurut buku besar,TB:Liabilitas kontrak penjualan unit,
+L3.PRD72.PERSEDIAAN_GL,r,Rp,SALDO,Persediaan real estat per proyek menurut buku besar,TB:Persediaan real estat dalam pembangunan dan siap jual,

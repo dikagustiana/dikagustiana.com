@@ -1,0 +1,95 @@
+id,indeks,nilai
+L1.15.KAS,,1100000000
+L1.14.PIUTANG,c=ritel modern,2900000000
+L1.14.CKPN_SALDO,c=ritel modern,29000000
+L1.14.PIUTANG,c=distributor dan pasar tradisional,1700000000
+L1.14.CKPN_SALDO,c=distributor dan pasar tradisional,34000000
+L1.14.PIUTANG,c=horeka dan institusi,950000000
+L1.14.CKPN_SALDO,c=horeka dan institusi,14250000
+L1.14.PIUTANG,c=daring,60000000
+L1.14.CKPN_SALDO,c=daring,300000
+L2.E3.STOK_UNIT,m=susu segar,16000
+L2.E3.SALDO_BAHAN,m=susu segar,113600000
+L2.E3.STOK_UNIT,m=kultur dan bahan penstabil,800
+L2.E3.SALDO_BAHAN,m=kultur dan bahan penstabil,68000000
+L2.E3.STOK_UNIT,m=gula dan perisa susu,2500
+L2.E3.SALDO_BAHAN,m=gula dan perisa susu,40000000
+L2.E3.STOK_UNIT,m=kemasan primer susu,230000
+L2.E3.SALDO_BAHAN,m=kemasan primer susu,126500000
+L2.E3.STOK_UNIT,m=karton dan palet susu,1500
+L2.E3.SALDO_BAHAN,m=karton dan palet susu,6300000
+L2.E3.SALDO_WIP,p=susu pasteurisasi dan yoghurt,9000000
+L2.E3.STOK_JADI_UNIT,p=susu pasteurisasi dan yoghurt,4500
+L2.E3.SALDO_JADI,p=susu pasteurisasi dan yoghurt,60750000
+L2.E3.SALDO_WIP,p=susu UHT dan kental,16000000
+L2.E3.STOK_JADI_UNIT,p=susu UHT dan kental,17000
+L2.E3.SALDO_JADI,p=susu UHT dan kental,178500000
+L2.E2.STOK_UNIT,m=gula dan pemanis,14000
+L2.E2.SALDO_BAHAN,m=gula dan pemanis,190400000
+L2.E2.STOK_UNIT,m=konsentrat dan perisa,900
+L2.E2.SALDO_BAHAN,m=konsentrat dan perisa,86400000
+L2.E2.STOK_UNIT,m=air proses dan bahan curah,12000
+L2.E2.SALDO_BAHAN,m=air proses dan bahan curah,420000
+L2.E2.STOK_UNIT,m=kemasan primer minuman,380000
+L2.E2.SALDO_BAHAN,m=kemasan primer minuman,228000000
+L2.E2.STOK_UNIT,m=karton minuman,5500
+L2.E2.SALDO_BAHAN,m=karton minuman,21450000
+L2.E2.SALDO_WIP,p=teh dan minuman siap minum,6000000
+L2.E2.STOK_JADI_UNIT,p=teh dan minuman siap minum,40000
+L2.E2.SALDO_JADI,p=teh dan minuman siap minum,176000000
+L2.E2.SALDO_WIP,p=sari buah,5000000
+L2.E2.STOK_JADI_UNIT,p=sari buah,15000
+L2.E2.SALDO_JADI,p=sari buah,123000000
+L2.E2.SALDO_WIP,p=air minum dalam kemasan,2000000
+L2.E2.STOK_JADI_UNIT,p=air minum dalam kemasan,45000
+L2.E2.SALDO_JADI,p=air minum dalam kemasan,67500000
+L2.E3.STOK_IKUTAN_UNIT,b=krim terpisah,800
+L2.E3.SALDO_IKUTAN,b=krim terpisah,18800000
+L1.11.HARGA,a=lini proses dan pengisian,4200000000
+L1.11.AKUM,a=lini proses dan pengisian,1500000000
+L1.11.ADP,a=lini proses dan pengisian,0
+L1.11.HARGA,a=mesin pengisi aseptik baru,0
+L1.11.AKUM,a=mesin pengisi aseptik baru,0
+L1.11.ADP,a=mesin pengisi aseptik baru,0
+L1.11.HARGA,a=kendaraan berpendingin,600000000
+L1.11.AKUM,a=kendaraan berpendingin,240000000
+L1.11.ADP,a=kendaraan berpendingin,0
+L1.11.HARGA,a=peralatan kantor,70000000
+L1.11.AKUM,a=peralatan kantor,35000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,2000000000
+L1.12.PINJAMAN,f=rekening koran,300000000
+L1.12.ROU,l=gudang dingin sewaan,0
+L1.12.LIAB_SEWA,l=gudang dingin sewaan,0
+L1.12.PREPAID_SALDO,,15000000
+L1.12.AKRUAL,,45000000
+L1.12.PROVISI,,0
+L1.14.UTANG_BAHAN,,1300000000
+L1.14.UTANG_LAIN,,220000000
+L1.9.UTANG_GAJI,k=LANGSUNG,48000000
+L1.9.UTANG_BPJS,k=LANGSUNG,4200000
+L1.9.UTANG_THR,k=LANGSUNG,98000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,7000000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,1500000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,27000000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,8500000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,1700000
+L1.9.UTANG_THR,k=STAF_PABRIK,40000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,8800000
+L1.9.UTANG_BPJS,k=JUAL,2000000
+L1.9.UTANG_THR,k=JUAL,40000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,11000000
+L1.9.UTANG_BPJS,k=UMUM,2300000
+L1.9.UTANG_THR,k=UMUM,52000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,340000000
+L1.13.SALDO_PPN,,70000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,0
+L1.13.MODAL,,2500000000
+L1.13.SALDO_LABA,,4159070000
+L1.13.AKUM_OCI,,0

@@ -1,0 +1,625 @@
+id,indeks,periode,nilai
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=pencampuran,2027-01,85255.615685
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=pencampuran,2027-02,102334.571906
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=pencampuran,2027-03,114533.140805
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=molding,2027-01,85255.615685
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=molding,2027-02,102334.571906
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=molding,2027-03,114533.140805
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=ekstrusi film,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=ekstrusi film,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=ekstrusi film,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=cetak dan laminasi,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=cetak dan laminasi,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=cetak dan laminasi,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=potong dan kantong,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=potong dan kantong,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=potong dan kantong,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=uji dan kemas,2027-01,82697.947214
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=uji dan kemas,2027-02,99264.534748
+L2.E2.INPUT_STASIUN,p=ember dan tutup|s=uji dan kemas,2027-03,111097.146581
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=pencampuran,2027-01,202902.682741
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=pencampuran,2027-02,215116.797778
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=pencampuran,2027-03,253955.647101
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=molding,2027-01,202902.682741
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=molding,2027-02,215116.797778
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=molding,2027-03,253955.647101
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=ekstrusi film,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=ekstrusi film,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=ekstrusi film,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=cetak dan laminasi,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=cetak dan laminasi,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=cetak dan laminasi,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=potong dan kantong,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=potong dan kantong,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=potong dan kantong,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=uji dan kemas,2027-01,194786.575432
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=uji dan kemas,2027-02,206512.125867
+L2.E2.INPUT_STASIUN,p=botol dan jeriken|s=uji dan kemas,2027-03,243797.421217
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=pencampuran,2027-01,1282774.039812
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=pencampuran,2027-02,1308437.765982
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=pencampuran,2027-03,1393468.184015
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=molding,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=molding,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=molding,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=ekstrusi film,2027-01,1282774.039812
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=ekstrusi film,2027-02,1308437.765982
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=ekstrusi film,2027-03,1393468.184015
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=cetak dan laminasi,2027-01,1244290.818617
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=cetak dan laminasi,2027-02,1269184.633002
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=cetak dan laminasi,2027-03,1351664.138495
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=potong dan kantong,2027-01,1194519.185873
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=potong dan kantong,2027-02,1218417.247682
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=potong dan kantong,2027-03,1297597.572955
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=uji dan kemas,2027-01,1158683.610297
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=uji dan kemas,2027-02,1181864.730252
+L2.E2.INPUT_STASIUN,p=kantong film cetak|s=uji dan kemas,2027-03,1258669.645766
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=pencampuran,2027-01,85255.615685
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=pencampuran,2027-02,102334.571906
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=pencampuran,2027-03,114533.140805
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=molding,2027-01,82697.947214
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=molding,2027-02,99264.534748
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=molding,2027-03,111097.146581
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=ekstrusi film,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=ekstrusi film,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=ekstrusi film,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=cetak dan laminasi,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=cetak dan laminasi,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=cetak dan laminasi,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=potong dan kantong,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=potong dan kantong,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=potong dan kantong,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=uji dan kemas,2027-01,81870.967742
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=uji dan kemas,2027-02,98271.889401
+L2.E2.OUTPUT_STASIUN,p=ember dan tutup|s=uji dan kemas,2027-03,109986.175115
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=pencampuran,2027-01,202902.682741
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=pencampuran,2027-02,215116.797778
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=pencampuran,2027-03,253955.647101
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=molding,2027-01,194786.575432
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=molding,2027-02,206512.125867
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=molding,2027-03,243797.421217
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=ekstrusi film,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=ekstrusi film,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=ekstrusi film,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=cetak dan laminasi,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=cetak dan laminasi,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=cetak dan laminasi,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=potong dan kantong,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=potong dan kantong,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=potong dan kantong,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=uji dan kemas,2027-01,192838.709677
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=uji dan kemas,2027-02,204447.004608
+L2.E2.OUTPUT_STASIUN,p=botol dan jeriken|s=uji dan kemas,2027-03,241359.447005
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=pencampuran,2027-01,1282774.039812
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=pencampuran,2027-02,1308437.765982
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=pencampuran,2027-03,1393468.184015
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=molding,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=molding,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=molding,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=ekstrusi film,2027-01,1244290.818617
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=ekstrusi film,2027-02,1269184.633002
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=ekstrusi film,2027-03,1351664.138495
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=cetak dan laminasi,2027-01,1194519.185873
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=cetak dan laminasi,2027-02,1218417.247682
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=cetak dan laminasi,2027-03,1297597.572955
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=potong dan kantong,2027-01,1158683.610297
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=potong dan kantong,2027-02,1181864.730252
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=potong dan kantong,2027-03,1258669.645766
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=uji dan kemas,2027-01,1147096.774194
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=uji dan kemas,2027-02,1170046.082949
+L2.E2.OUTPUT_STASIUN,p=kantong film cetak|s=uji dan kemas,2027-03,1246082.949309
+L2.E2.INPUT_UNIT,p=ember dan tutup,2027-01,85255.615685
+L2.E2.INPUT_UNIT,p=ember dan tutup,2027-02,102334.571906
+L2.E2.INPUT_UNIT,p=ember dan tutup,2027-03,114533.140805
+L2.E2.INPUT_UNIT,p=botol dan jeriken,2027-01,202902.682741
+L2.E2.INPUT_UNIT,p=botol dan jeriken,2027-02,215116.797778
+L2.E2.INPUT_UNIT,p=botol dan jeriken,2027-03,253955.647101
+L2.E2.INPUT_UNIT,p=kantong film cetak,2027-01,1282774.039812
+L2.E2.INPUT_UNIT,p=kantong film cetak,2027-02,1308437.765982
+L2.E2.INPUT_UNIT,p=kantong film cetak,2027-03,1393468.184015
+L2.E2.VOL_PROD,p=ember dan tutup,2027-01,81870.967742
+L2.E2.VOL_PROD,p=ember dan tutup,2027-02,98271.889401
+L2.E2.VOL_PROD,p=ember dan tutup,2027-03,109986.175115
+L2.E2.VOL_PROD,p=botol dan jeriken,2027-01,192838.709677
+L2.E2.VOL_PROD,p=botol dan jeriken,2027-02,204447.004608
+L2.E2.VOL_PROD,p=botol dan jeriken,2027-03,241359.447005
+L2.E2.VOL_PROD,p=kantong film cetak,2027-01,1147096.774194
+L2.E2.VOL_PROD,p=kantong film cetak,2027-02,1170046.082949
+L2.E2.VOL_PROD,p=kantong film cetak,2027-03,1246082.949309
+L2.E2.STOK_JADI_UNIT,p=ember dan tutup,2027-01,33870.967742
+L2.E2.STOK_JADI_UNIT,p=ember dan tutup,2027-02,62142.857143
+L2.E2.STOK_JADI_UNIT,p=ember dan tutup,2027-03,56129.032258
+L2.E2.STOK_JADI_UNIT,p=botol dan jeriken,2027-01,54838.709677
+L2.E2.STOK_JADI_UNIT,p=botol dan jeriken,2027-02,89285.714286
+L2.E2.STOK_JADI_UNIT,p=botol dan jeriken,2027-03,80645.161290
+L2.E2.STOK_JADI_UNIT,p=kantong film cetak,2027-01,387096.774194
+L2.E2.STOK_JADI_UNIT,p=kantong film cetak,2027-02,557142.857143
+L2.E2.STOK_JADI_UNIT,p=kantong film cetak,2027-03,503225.806452
+L3.PRD17.HENTI_TOTAL,s=pencampuran,2027-01,0.050000
+L3.PRD17.HENTI_TOTAL,s=pencampuran,2027-02,0.050000
+L3.PRD17.HENTI_TOTAL,s=pencampuran,2027-03,0.050000
+L3.PRD17.HENTI_TOTAL,s=molding,2027-01,0.113333
+L3.PRD17.HENTI_TOTAL,s=molding,2027-02,0.117971
+L3.PRD17.HENTI_TOTAL,s=molding,2027-03,0.111282
+L3.PRD17.HENTI_TOTAL,s=ekstrusi film,2027-01,0.082000
+L3.PRD17.HENTI_TOTAL,s=ekstrusi film,2027-02,0.084783
+L3.PRD17.HENTI_TOTAL,s=ekstrusi film,2027-03,0.080769
+L3.PRD17.HENTI_TOTAL,s=cetak dan laminasi,2027-01,0.188000
+L3.PRD17.HENTI_TOTAL,s=cetak dan laminasi,2027-02,0.199130
+L3.PRD17.HENTI_TOTAL,s=cetak dan laminasi,2027-03,0.183077
+L3.PRD17.HENTI_TOTAL,s=potong dan kantong,2027-01,0.060667
+L3.PRD17.HENTI_TOTAL,s=potong dan kantong,2027-02,0.061594
+L3.PRD17.HENTI_TOTAL,s=potong dan kantong,2027-03,0.060256
+L3.PRD17.HENTI_TOTAL,s=uji dan kemas,2027-01,0.040000
+L3.PRD17.HENTI_TOTAL,s=uji dan kemas,2027-02,0.040000
+L3.PRD17.HENTI_TOTAL,s=uji dan kemas,2027-03,0.040000
+L2.E2.JAM_TERSEDIA,s=pencampuran,2027-01,356.250000
+L2.E2.JAM_TERSEDIA,s=pencampuran,2027-02,327.750000
+L2.E2.JAM_TERSEDIA,s=pencampuran,2027-03,370.500000
+L2.E2.JAM_TERSEDIA,s=molding,2027-01,997.500000
+L2.E2.JAM_TERSEDIA,s=molding,2027-02,912.900000
+L2.E2.JAM_TERSEDIA,s=molding,2027-03,1039.800000
+L2.E2.JAM_TERSEDIA,s=ekstrusi film,2027-01,344.250000
+L2.E2.JAM_TERSEDIA,s=ekstrusi film,2027-02,315.750000
+L2.E2.JAM_TERSEDIA,s=ekstrusi film,2027-03,358.500000
+L2.E2.JAM_TERSEDIA,s=cetak dan laminasi,2027-01,304.500000
+L2.E2.JAM_TERSEDIA,s=cetak dan laminasi,2027-02,276.300000
+L2.E2.JAM_TERSEDIA,s=cetak dan laminasi,2027-03,318.600000
+L2.E2.JAM_TERSEDIA,s=potong dan kantong,2027-01,704.500000
+L2.E2.JAM_TERSEDIA,s=potong dan kantong,2027-02,647.500000
+L2.E2.JAM_TERSEDIA,s=potong dan kantong,2027-03,733.000000
+L2.E2.JAM_TERSEDIA,s=uji dan kemas,2027-01,360.000000
+L2.E2.JAM_TERSEDIA,s=uji dan kemas,2027-02,331.200000
+L2.E2.JAM_TERSEDIA,s=uji dan kemas,2027-03,374.400000
+L2.E2.JAM_MESIN,s=pencampuran,2027-01,40.979982
+L2.E2.JAM_MESIN,s=pencampuran,2027-02,45.526885
+L2.E2.JAM_MESIN,s=pencampuran,2027-03,51.583889
+L2.E2.JAM_MESIN,s=molding,2027-01,811.838787
+L2.E2.JAM_MESIN,s=molding,2027-02,935.376671
+L2.E2.JAM_MESIN,s=molding,2027-03,1065.021145
+L2.E2.JAM_MESIN,s=ekstrusi film,2027-01,102.621923
+L2.E2.JAM_MESIN,s=ekstrusi film,2027-02,104.675021
+L2.E2.JAM_MESIN,s=ekstrusi film,2027-03,111.477455
+L2.E2.JAM_MESIN,s=cetak dan laminasi,2027-01,111.986174
+L2.E2.JAM_MESIN,s=cetak dan laminasi,2027-02,114.226617
+L2.E2.JAM_MESIN,s=cetak dan laminasi,2027-03,121.649772
+L2.E2.JAM_MESIN,s=potong dan kantong,2027-01,131.397110
+L2.E2.JAM_MESIN,s=potong dan kantong,2027-02,134.025897
+L2.E2.JAM_MESIN,s=potong dan kantong,2027-03,142.735733
+L2.E2.JAM_MESIN,s=uji dan kemas,2027-01,8.344086
+L2.E2.JAM_MESIN,s=uji dan kemas,2027-02,8.752595
+L2.E2.JAM_MESIN,s=uji dan kemas,2027-03,9.576893
+L2.E2.JAM_MESIN_P,p=ember dan tutup,2027-01,550.891097
+L2.E2.JAM_MESIN_P,p=ember dan tutup,2027-02,661.249163
+L2.E2.JAM_MESIN_P,p=ember dan tutup,2027-03,740.071924
+L2.E2.JAM_MESIN_P,p=botol dan jeriken,2027-01,296.781696
+L2.E2.JAM_MESIN_P,p=botol dan jeriken,2027-02,314.647038
+L2.E2.JAM_MESIN_P,p=botol dan jeriken,2027-03,371.455846
+L2.E2.JAM_MESIN_P,p=kantong film cetak,2027-01,359.495270
+L2.E2.JAM_MESIN_P,p=kantong film cetak,2027-02,366.687486
+L2.E2.JAM_MESIN_P,p=kantong film cetak,2027-03,390.517118
+L2.E2.JAM_ORANG_P,p=ember dan tutup,2027-01,827.832028
+L2.E2.JAM_ORANG_P,p=ember dan tutup,2027-02,993.668693
+L2.E2.JAM_ORANG_P,p=ember dan tutup,2027-03,1112.116797
+L2.E2.JAM_ORANG_P,p=botol dan jeriken,2027-01,961.758716
+L2.E2.JAM_ORANG_P,p=botol dan jeriken,2027-02,1019.653621
+L2.E2.JAM_ORANG_P,p=botol dan jeriken,2027-03,1203.749767
+L2.E2.JAM_ORANG_P,p=kantong film cetak,2027-01,2802.910536
+L2.E2.JAM_ORANG_P,p=kantong film cetak,2027-02,2858.986763
+L2.E2.JAM_ORANG_P,p=kantong film cetak,2027-03,3044.781491
+L2.E2.UTIL_PENENTU,,2027-01,0.813873
+L2.E2.UTIL_PENENTU,,2027-02,1.024621
+L2.E2.UTIL_PENENTU,,2027-03,1.024256
+L2.E2.FAKTOR_SERAP,,2027-01,0.957498
+L2.E2.FAKTOR_SERAP,,2027-02,1.000000
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=pencampuran,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=pencampuran,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=pencampuran,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=molding,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=molding,2027-02,1.000000
+L2.E2.SHIFT_AKTIF,s=molding,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=ekstrusi film,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=ekstrusi film,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=ekstrusi film,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=cetak dan laminasi,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=cetak dan laminasi,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=cetak dan laminasi,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=potong dan kantong,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=potong dan kantong,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=potong dan kantong,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan kemas,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan kemas,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan kemas,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=pencampuran,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=pencampuran,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=pencampuran,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=molding,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=molding,2027-02,44520000.000000
+L2.E2.BIAYA_SHIFT,s=molding,2027-03,44520000.000000
+L2.E2.BIAYA_SHIFT,s=ekstrusi film,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=ekstrusi film,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=ekstrusi film,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=cetak dan laminasi,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=cetak dan laminasi,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=cetak dan laminasi,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=potong dan kantong,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=potong dan kantong,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=potong dan kantong,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan kemas,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan kemas,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan kemas,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=ember dan tutup,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=ember dan tutup,2027-02,30441848.193077
+L2.E2.SHIFT_PRODUK,p=ember dan tutup,2027-03,29923205.360533
+L2.E2.SHIFT_PRODUK,p=botol dan jeriken,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=botol dan jeriken,2027-02,14078151.806923
+L2.E2.SHIFT_PRODUK,p=botol dan jeriken,2027-03,14596794.639467
+L2.E2.SHIFT_PRODUK,p=kantong film cetak,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=kantong film cetak,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=kantong film cetak,2027-03,0.000000
+L3.PRD17.HARGA_JUAL_RESIN,p=ember dan tutup,2027-01,11753.281093
+L3.PRD17.HARGA_JUAL_RESIN,p=ember dan tutup,2027-02,12024.336259
+L3.PRD17.HARGA_JUAL_RESIN,p=ember dan tutup,2027-03,11922.690572
+L3.PRD17.HARGA_JUAL_RESIN,p=botol dan jeriken,2027-01,4060.579338
+L3.PRD17.HARGA_JUAL_RESIN,p=botol dan jeriken,2027-02,4135.692357
+L3.PRD17.HARGA_JUAL_RESIN,p=botol dan jeriken,2027-03,4107.524975
+L3.PRD17.HARGA_JUAL_RESIN,p=kantong film cetak,2027-01,813.054802
+L3.PRD17.HARGA_JUAL_RESIN,p=kantong film cetak,2027-02,822.144531
+L3.PRD17.HARGA_JUAL_RESIN,p=kantong film cetak,2027-03,818.735883
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=distributor dan grosir,2027-01,517144368.104313
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=distributor dan grosir,2027-02,420851769.057172
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=distributor dan grosir,2027-03,691516053.159478
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=pabrik pengguna kemasan,2027-01,206857747.241725
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=pabrik pengguna kemasan,2027-02,168340707.622869
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=pabrik pengguna kemasan,2027-03,276606421.263791
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=ritel modern,2027-01,310286620.862588
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=ritel modern,2027-02,252511061.434303
+L2.E2.PDPT_KOTOR,p=ember dan tutup|c=ritel modern,2027-03,414909631.895687
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=distributor dan grosir,2027-01,243634760.280843
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=distributor dan grosir,2027-02,210920310.210632
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=distributor dan grosir,2027-03,308064373.119358
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-01,487269520.561685
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-02,421840620.421264
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-03,616128746.238716
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=ritel modern,2027-01,81211586.760281
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=ritel modern,2027-02,70306770.070211
+L2.E2.PDPT_KOTOR,p=botol dan jeriken|c=ritel modern,2027-03,102688124.373119
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=distributor dan grosir,2027-01,292699728.686058
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=distributor dan grosir,2027-02,246643359.327984
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=distributor dan grosir,2027-03,319306994.232698
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=pabrik pengguna kemasan,2027-01,487832881.143430
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=pabrik pengguna kemasan,2027-02,411072265.546640
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=pabrik pengguna kemasan,2027-03,532178323.721163
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=ritel modern,2027-01,195133152.457372
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=ritel modern,2027-02,164428906.218656
+L2.E2.PDPT_KOTOR,p=kantong film cetak|c=ritel modern,2027-03,212871329.488465
+L2.E2.PDPT_NETO,p=ember dan tutup|c=distributor dan grosir,2027-01,481254548.957874
+L2.E2.PDPT_NETO,p=ember dan tutup|c=distributor dan grosir,2027-02,391644656.284604
+L2.E2.PDPT_NETO,p=ember dan tutup|c=distributor dan grosir,2027-03,643524839.070211
+L2.E2.PDPT_NETO,p=ember dan tutup|c=pabrik pengguna kemasan,2027-01,201706989.335406
+L2.E2.PDPT_NETO,p=ember dan tutup|c=pabrik pengguna kemasan,2027-02,164149024.003059
+L2.E2.PDPT_NETO,p=ember dan tutup|c=pabrik pengguna kemasan,2027-03,269718921.374323
+L2.E2.PDPT_NETO,p=ember dan tutup|c=ritel modern,2027-01,273672799.600802
+L2.E2.PDPT_NETO,p=ember dan tutup|c=ritel modern,2027-02,222714756.185055
+L2.E2.PDPT_NETO,p=ember dan tutup|c=ritel modern,2027-03,365950295.331996
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=distributor dan grosir,2027-01,226726507.917352
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=distributor dan grosir,2027-02,196282440.682014
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=distributor dan grosir,2027-03,286684705.624875
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-01,472700161.896891
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-02,409227585.870668
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-03,597706496.726179
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=ritel modern,2027-01,71628619.522568
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=ritel modern,2027-02,62010571.201926
+L2.E2.PDPT_NETO,p=botol dan jeriken|c=ritel modern,2027-03,90570925.697091
+L2.E2.PDPT_NETO,p=kantong film cetak|c=distributor dan grosir,2027-01,272386367.515246
+L2.E2.PDPT_NETO,p=kantong film cetak|c=distributor dan grosir,2027-02,229526310.190622
+L2.E2.PDPT_NETO,p=kantong film cetak|c=distributor dan grosir,2027-03,297147088.832949
+L2.E2.PDPT_NETO,p=kantong film cetak|c=pabrik pengguna kemasan,2027-01,473246677.997242
+L2.E2.PDPT_NETO,p=kantong film cetak|c=pabrik pengguna kemasan,2027-02,398781204.806795
+L2.E2.PDPT_NETO,p=kantong film cetak|c=pabrik pengguna kemasan,2027-03,516266191.841901
+L2.E2.PDPT_NETO,p=kantong film cetak|c=ritel modern,2027-01,172107440.467402
+L2.E2.PDPT_NETO,p=kantong film cetak|c=ritel modern,2027-02,145026295.284855
+L2.E2.PDPT_NETO,p=kantong film cetak|c=ritel modern,2027-03,187752512.608826
+L2.E2.PDPT_GRADE2,p=ember dan tutup,2027-01,2436946.518729
+L2.E2.PDPT_GRADE2,p=ember dan tutup,2027-02,2925131.403349
+L2.E2.PDPT_GRADE2,p=ember dan tutup,2027-03,3273815.296775
+L2.E2.PDPT_GRADE2,p=botol dan jeriken,2027-01,1811515.151515
+L2.E2.PDPT_GRADE2,p=botol dan jeriken,2027-02,1920562.770563
+L2.E2.PDPT_GRADE2,p=botol dan jeriken,2027-03,2267316.017316
+L2.E2.PDPT_GRADE2,p=kantong film cetak,2027-01,4070317.968546
+L2.E2.PDPT_GRADE2,p=kantong film cetak,2027-02,4151750.490976
+L2.E2.PDPT_GRADE2,p=kantong film cetak,2027-03,4421557.041197
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=resin,2027-01,0.339500
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=resin,2027-02,0.339500
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=resin,2027-03,0.339500
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=masterbatch,2027-01,0.010500
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=masterbatch,2027-02,0.010500
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=masterbatch,2027-03,0.010500
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=tinta cetak,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=tinta cetak,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=tinta cetak,2027-03,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=film laminasi,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=film laminasi,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=film laminasi,2027-03,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=perekat,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=perekat,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=ember dan tutup|m=perekat,2027-03,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=resin,2027-01,0.117600
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=resin,2027-02,0.117600
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=resin,2027-03,0.117600
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=masterbatch,2027-01,0.002400
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=masterbatch,2027-02,0.002400
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=masterbatch,2027-03,0.002400
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=tinta cetak,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=tinta cetak,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=tinta cetak,2027-03,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=film laminasi,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=film laminasi,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=film laminasi,2027-03,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=perekat,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=perekat,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=botol dan jeriken|m=perekat,2027-03,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=resin,2027-01,0.011385
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=resin,2027-02,0.011385
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=resin,2027-03,0.011385
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=masterbatch,2027-01,0.000115
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=masterbatch,2027-02,0.000115
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=masterbatch,2027-03,0.000115
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=tinta cetak,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=tinta cetak,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=tinta cetak,2027-03,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=film laminasi,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=film laminasi,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=film laminasi,2027-03,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=perekat,2027-01,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=perekat,2027-02,0.000000
+L3.PRD17.RESEP_CAMPURAN,p=kantong film cetak|m=perekat,2027-03,0.000000
+L3.PRD17.HARGA_LANDED,m=resin,2027-01,18713.640923
+L3.PRD17.HARGA_LANDED,m=resin,2027-02,19512.036108
+L3.PRD17.HARGA_LANDED,m=resin,2027-03,19212.637914
+L3.PRD17.HARGA_LANDED,m=masterbatch,2027-01,44950.000000
+L3.PRD17.HARGA_LANDED,m=masterbatch,2027-02,44950.000000
+L3.PRD17.HARGA_LANDED,m=masterbatch,2027-03,44950.000000
+L3.PRD17.HARGA_LANDED,m=tinta cetak,2027-01,86030.150754
+L3.PRD17.HARGA_LANDED,m=tinta cetak,2027-02,86030.150754
+L3.PRD17.HARGA_LANDED,m=tinta cetak,2027-03,86030.150754
+L3.PRD17.HARGA_LANDED,m=film laminasi,2027-01,919.387755
+L3.PRD17.HARGA_LANDED,m=film laminasi,2027-02,919.387755
+L3.PRD17.HARGA_LANDED,m=film laminasi,2027-03,919.387755
+L3.PRD17.HARGA_LANDED,m=perekat,2027-01,42713.567839
+L3.PRD17.HARGA_LANDED,m=perekat,2027-02,42713.567839
+L3.PRD17.HARGA_LANDED,m=perekat,2027-03,42713.567839
+L2.E2.PAKAI,p=ember dan tutup|m=resin,2027-01,26895.026393
+L2.E2.PAKAI,p=ember dan tutup|m=resin,2027-02,32282.811991
+L2.E2.PAKAI,p=ember dan tutup|m=resin,2027-03,36131.014011
+L2.E2.PAKAI,p=ember dan tutup|m=masterbatch,2027-01,840.040632
+L2.E2.PAKAI,p=ember dan tutup|m=masterbatch,2027-02,1008.323004
+L2.E2.PAKAI,p=ember dan tutup|m=masterbatch,2027-03,1128.517943
+L2.E2.PAKAI,p=ember dan tutup|m=tinta cetak,2027-01,0.000000
+L2.E2.PAKAI,p=ember dan tutup|m=tinta cetak,2027-02,0.000000
+L2.E2.PAKAI,p=ember dan tutup|m=tinta cetak,2027-03,0.000000
+L2.E2.PAKAI,p=ember dan tutup|m=film laminasi,2027-01,0.000000
+L2.E2.PAKAI,p=ember dan tutup|m=film laminasi,2027-02,0.000000
+L2.E2.PAKAI,p=ember dan tutup|m=film laminasi,2027-03,0.000000
+L2.E2.PAKAI,p=ember dan tutup|m=perekat,2027-01,0.000000
+L2.E2.PAKAI,p=ember dan tutup|m=perekat,2027-02,0.000000
+L2.E2.PAKAI,p=ember dan tutup|m=perekat,2027-03,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=resin,2027-01,22894.970593
+L2.E2.PAKAI,p=botol dan jeriken|m=resin,2027-02,24273.177134
+L2.E2.PAKAI,p=botol dan jeriken|m=resin,2027-03,28655.644143
+L2.E2.PAKAI,p=botol dan jeriken|m=masterbatch,2027-01,471.870479
+L2.E2.PAKAI,p=botol dan jeriken|m=masterbatch,2027-02,500.275625
+L2.E2.PAKAI,p=botol dan jeriken|m=masterbatch,2027-03,590.599253
+L2.E2.PAKAI,p=botol dan jeriken|m=tinta cetak,2027-01,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=tinta cetak,2027-02,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=tinta cetak,2027-03,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=film laminasi,2027-01,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=film laminasi,2027-02,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=film laminasi,2027-03,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=perekat,2027-01,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=perekat,2027-02,0.000000
+L2.E2.PAKAI,p=botol dan jeriken|m=perekat,2027-03,0.000000
+L2.E2.PAKAI,p=kantong film cetak|m=resin,2027-01,14307.913480
+L2.E2.PAKAI,p=kantong film cetak|m=resin,2027-02,14594.163717
+L2.E2.PAKAI,p=kantong film cetak|m=resin,2027-03,15542.583179
+L2.E2.PAKAI,p=kantong film cetak|m=masterbatch,2027-01,145.955313
+L2.E2.PAKAI,p=kantong film cetak|m=masterbatch,2027-02,148.875357
+L2.E2.PAKAI,p=kantong film cetak|m=masterbatch,2027-03,158.550203
+L2.E2.PAKAI,p=kantong film cetak|m=tinta cetak,2027-01,492.141905
+L2.E2.PAKAI,p=kantong film cetak|m=tinta cetak,2027-02,501.987906
+L2.E2.PAKAI,p=kantong film cetak|m=tinta cetak,2027-03,534.610200
+L2.E2.PAKAI,p=kantong film cetak|m=film laminasi,2027-01,146209.148351
+L2.E2.PAKAI,p=kantong film cetak|m=film laminasi,2027-02,149134.271116
+L2.E2.PAKAI,p=kantong film cetak|m=film laminasi,2027-03,158825.942930
+L2.E2.PAKAI,p=kantong film cetak|m=perekat,2027-01,184.553214
+L2.E2.PAKAI,p=kantong film cetak|m=perekat,2027-02,188.245465
+L2.E2.PAKAI,p=kantong film cetak|m=perekat,2027-03,200.478825
+L2.E2.PAKAI_M,m=resin,2027-01,64097.910466
+L2.E2.PAKAI_M,m=resin,2027-02,71150.152842
+L2.E2.PAKAI_M,m=resin,2027-03,80329.241333
+L2.E2.PAKAI_M,m=masterbatch,2027-01,1457.866424
+L2.E2.PAKAI_M,m=masterbatch,2027-02,1657.473986
+L2.E2.PAKAI_M,m=masterbatch,2027-03,1877.667399
+L2.E2.PAKAI_M,m=tinta cetak,2027-01,492.141905
+L2.E2.PAKAI_M,m=tinta cetak,2027-02,501.987906
+L2.E2.PAKAI_M,m=tinta cetak,2027-03,534.610200
+L2.E2.PAKAI_M,m=film laminasi,2027-01,146209.148351
+L2.E2.PAKAI_M,m=film laminasi,2027-02,149134.271116
+L2.E2.PAKAI_M,m=film laminasi,2027-03,158825.942930
+L2.E2.PAKAI_M,m=perekat,2027-01,184.553214
+L2.E2.PAKAI_M,m=perekat,2027-02,188.245465
+L2.E2.PAKAI_M,m=perekat,2027-03,200.478825
+L2.E2.BELI_RP,m=resin,2027-01,1170077954.823556
+L2.E2.BELI_RP,m=resin,2027-02,1556205496.689667
+L2.E2.BELI_RP,m=resin,2027-03,1463324936.093545
+L2.E2.BELI_RP,m=masterbatch,2027-01,92681214.182444
+L2.E2.BELI_RP,m=masterbatch,2027-02,92833140.422556
+L2.E2.BELI_RP,m=masterbatch,2027-03,75649878.327789
+L2.E2.BELI_RP,m=tinta cetak,2027-01,41033875.082795
+L2.E2.BELI_RP,m=tinta cetak,2027-02,49423417.028770
+L2.E2.BELI_RP,m=tinta cetak,2027-03,42018581.465001
+L2.E2.BELI_RP,m=film laminasi,2027-01,124607046.440442
+L2.E2.BELI_RP,m=film laminasi,2027-02,160875789.700469
+L2.E2.BELI_RP,m=film laminasi,2027-03,130882032.144004
+L2.E2.BELI_RP,m=perekat,2027-01,8616447.635246
+L2.E2.BELI_RP,m=perekat,2027-02,9434195.935958
+L2.E2.BELI_RP,m=perekat,2027-03,7675280.028411
+L2.E2.HARGA_RATA,m=resin,2027-01,18708.656693
+L2.E2.HARGA_RATA,m=resin,2027-02,19269.809368
+L2.E2.HARGA_RATA,m=resin,2027-03,19233.278229
+L2.E2.HARGA_RATA,m=masterbatch,2027-01,45096.968841
+L2.E2.HARGA_RATA,m=masterbatch,2027-02,45014.247023
+L2.E2.HARGA_RATA,m=masterbatch,2027-03,44984.982278
+L2.E2.HARGA_RATA,m=tinta cetak,2027-01,85781.911568
+L2.E2.HARGA_RATA,m=tinta cetak,2027-02,85927.534070
+L2.E2.HARGA_RATA,m=tinta cetak,2027-03,85979.431411
+L2.E2.HARGA_RATA,m=film laminasi,2027-01,922.381904
+L2.E2.HARGA_RATA,m=film laminasi,2027-02,920.741088
+L2.E2.HARGA_RATA,m=film laminasi,2027-03,920.124640
+L2.E2.HARGA_RATA,m=perekat,2027-01,42707.463303
+L2.E2.HARGA_RATA,m=perekat,2027-02,42710.808634
+L2.E2.HARGA_RATA,m=perekat,2027-03,42712.065462
+L2.E2.SALDO_BAHAN,m=resin,2027-01,644092153.163082
+L2.E2.SALDO_BAHAN,m=resin,2027-02,829247768.106077
+L2.E2.SALDO_BAHAN,m=resin,2027-03,747578055.717268
+L2.E2.SALDO_BAHAN,m=masterbatch,2027-01,72335857.464100
+L2.E2.SALDO_BAHAN,m=masterbatch,2027-02,90559054.435313
+L2.E2.SALDO_BAHAN,m=masterbatch,2027-03,81742098.080214
+L2.E2.SALDO_BAHAN,m=tinta cetak,2027-01,34727001.745450
+L2.E2.SALDO_BAHAN,m=tinta cetak,2027-02,41015835.874724
+L2.E2.SALDO_BAHAN,m=tinta cetak,2027-03,37068936.312377
+L2.E2.SALDO_BAHAN,m=film laminasi,2027-01,133121373.809592
+L2.E2.SALDO_BAHAN,m=film laminasi,2027-02,156683112.395449
+L2.E2.SALDO_BAHAN,m=film laminasi,2027-03,141425480.921043
+L2.E2.SALDO_BAHAN,m=perekat,2027-01,7780148.011524
+L2.E2.SALDO_BAHAN,m=perekat,2027-02,9174227.925655
+L2.E2.SALDO_BAHAN,m=perekat,2027-03,8286643.256098
+L2.E2.UPAH_VARIABEL,,2027-01,45663700.280222
+L2.E2.UPAH_VARIABEL,,2027-02,46911364.539403
+L2.E2.UPAH_VARIABEL,,2027-03,50389636.490248
+L2.E2.UPAH_VAR_PRODUK,p=ember dan tutup,2027-01,1214965.161290
+L2.E2.UPAH_VAR_PRODUK,p=ember dan tutup,2027-02,1458354.838710
+L2.E2.UPAH_VAR_PRODUK,p=ember dan tutup,2027-03,1632194.838710
+L2.E2.UPAH_VAR_PRODUK,p=botol dan jeriken,2027-01,2861726.451613
+L2.E2.UPAH_VAR_PRODUK,p=botol dan jeriken,2027-02,3033993.548387
+L2.E2.UPAH_VAR_PRODUK,p=botol dan jeriken,2027-03,3581774.193548
+L2.E2.UPAH_VAR_PRODUK,p=kantong film cetak,2027-01,41587008.667318
+L2.E2.UPAH_VAR_PRODUK,p=kantong film cetak,2027-02,42419016.152306
+L2.E2.UPAH_VAR_PRODUK,p=kantong film cetak,2027-03,45175667.457990
+L2.E2.UPAH_PRODUK,p=ember dan tutup,2027-01,38099347.352224
+L2.E2.UPAH_PRODUK,p=ember dan tutup,2027-02,73630968.530862
+L2.E2.UPAH_PRODUK,p=ember dan tutup,2027-03,74005887.455886
+L2.E2.UPAH_PRODUK,p=botol dan jeriken,2027-01,45713264.989592
+L2.E2.UPAH_PRODUK,p=botol dan jeriken,2027-02,59934191.031928
+L2.E2.UPAH_PRODUK,p=botol dan jeriken,2027-03,64126768.053621
+L2.E2.UPAH_PRODUK,p=kantong film cetak,2027-01,166471791.938405
+L2.E2.UPAH_PRODUK,p=kantong film cetak,2027-02,162486908.976614
+L2.E2.UPAH_PRODUK,p=kantong film cetak,2027-03,161397684.980742
+L2.E2.ENERGI,p=ember dan tutup,2027-01,43854987.316480
+L2.E2.ENERGI,p=ember dan tutup,2027-02,52850863.162334
+L2.E2.ENERGI,p=ember dan tutup,2027-03,59387438.091433
+L2.E2.ENERGI,p=botol dan jeriken,2027-01,35771447.670859
+L2.E2.ENERGI,p=botol dan jeriken,2027-02,38076477.489398
+L2.E2.ENERGI,p=botol dan jeriken,2027-03,45130903.427054
+L2.E2.ENERGI,p=kantong film cetak,2027-01,37645148.618280
+L2.E2.ENERGI,p=kantong film cetak,2027-02,38551886.739185
+L2.E2.ENERGI,p=kantong film cetak,2027-03,41221456.852984
+L2.E2.POOL_LISTRIK_GERAK,,2027-01,30299918.359246
+L2.E2.POOL_LISTRIK_GERAK,,2027-02,33833645.938893
+L2.E2.POOL_LISTRIK_GERAK,,2027-03,38003540.508293
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-01,60123058.666667
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-02,60123058.666667
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-03,60123058.666667
+L2.E2.POOL_NILAI,g=staf pabrik,2027-01,68605744.000000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-02,68605744.000000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-03,68605744.000000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-01,35000000.000000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-02,54243221.539711
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-03,54243221.539711
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-01,35140000.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-02,35280560.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-03,35421682.240000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-01,12048000.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-02,12096192.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-03,12144576.768000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-01,30120000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-02,30240480.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-03,30361441.920000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-01,8032000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-02,8064128.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-03,8096384.512000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-01,6024000.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-02,6048096.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-03,6072288.384000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-01,10040000.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-02,10080160.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-03,10120480.640000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-01,5020000.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-02,5040080.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-03,5060240.320000
+L2.E2.IDLE,,2027-01,10146352.689768
+L2.E2.IDLE,,2027-02,0.000000
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.OVH_GERAK,p=ember dan tutup,2027-01,23783070.419494
+L2.E2.OVH_GERAK,p=ember dan tutup,2027-02,28661638.669509
+L2.E2.OVH_GERAK,p=ember dan tutup,2027-03,32206499.387839
+L2.E2.OVH_GERAK,p=botol dan jeriken,2027-01,12812659.379374
+L2.E2.OVH_GERAK,p=botol dan jeriken,2027-02,13638277.682441
+L2.E2.OVH_GERAK,p=botol dan jeriken,2027-03,16165040.297358
+L2.E2.OVH_GERAK,p=kantong film cetak,2027-01,15520129.779035
+L2.E2.OVH_GERAK,p=kantong film cetak,2027-02,15893954.662947
+L2.E2.OVH_GERAK,p=kantong film cetak,2027-03,16994549.989067
+L2.E2.OVH_PRODUK,p=ember dan tutup,2027-01,102547164.000341
+L2.E2.OVH_PRODUK,p=ember dan tutup,2027-02,127472811.649457
+L2.E2.OVH_PRODUK,p=ember dan tutup,2027-03,131722731.591064
+L2.E2.OVH_PRODUK,p=botol dan jeriken,2027-01,71007042.415378
+L2.E2.OVH_PRODUK,p=botol dan jeriken,2027-02,77343009.031532
+L2.E2.OVH_PRODUK,p=botol dan jeriken,2027-03,83925538.320492
+L2.E2.OVH_PRODUK,p=kantong film cetak,2027-01,138568103.139084
+L2.E2.OVH_PRODUK,p=kantong film cetak,2027-02,143199770.540285
+L2.E2.OVH_PRODUK,p=kantong film cetak,2027-03,139966938.753086
+L2.E2.BIAYA_PROD,p=ember dan tutup,2027-01,725554600.439724
+L2.E2.BIAYA_PROD,p=ember dan tutup,2027-02,921427177.032901
+L2.E2.BIAYA_PROD,p=ember dan tutup,2027-03,1010800261.974619
+L2.E2.BIAYA_PROD,p=botol dan jeriken,2027-01,602105828.191840
+L2.E2.BIAYA_PROD,p=botol dan jeriken,2027-02,665612704.234844
+L2.E2.BIAYA_PROD,p=botol dan jeriken,2027-03,770893283.360357
+L2.E2.BIAYA_PROD,p=kantong film cetak,2027-01,801908372.779813
+L2.E2.BIAYA_PROD,p=kantong film cetak,2027-02,820655581.117797
+L2.E2.BIAYA_PROD,p=kantong film cetak,2027-03,849321294.700353
+L2.E2.SALDO_WIP,p=ember dan tutup,2027-01,23404987.110959
+L2.E2.SALDO_WIP,p=ember dan tutup,2027-02,32908113.465461
+L2.E2.SALDO_WIP,p=ember dan tutup,2027-03,32606460.063697
+L2.E2.SALDO_WIP,p=botol dan jeriken,2027-01,19422768.651350
+L2.E2.SALDO_WIP,p=botol dan jeriken,2027-02,23771882.294102
+L2.E2.SALDO_WIP,p=botol dan jeriken,2027-03,24867525.269689
+L2.E2.SALDO_WIP,p=kantong film cetak,2027-01,51736024.050311
+L2.E2.SALDO_WIP,p=kantong film cetak,2027-02,58618255.794128
+L2.E2.SALDO_WIP,p=kantong film cetak,2027-03,54794922.238732
+L2.E2.HPP_UNIT,p=ember dan tutup,2027-01,8928.702492
+L2.E2.HPP_UNIT,p=ember dan tutup,2027-02,9189.659366
+L2.E2.HPP_UNIT,p=ember dan tutup,2027-03,9191.788182
+L2.E2.HPP_UNIT,p=botol dan jeriken,2027-01,3127.401879
+L2.E2.HPP_UNIT,p=botol dan jeriken,2027-02,3211.770755
+L2.E2.HPP_UNIT,p=botol dan jeriken,2027-03,3195.458486
+L2.E2.HPP_UNIT,p=kantong film cetak,2027-01,685.889082
+L2.E2.HPP_UNIT,p=kantong film cetak,2027-02,693.114826
+L2.E2.HPP_UNIT,p=kantong film cetak,2027-03,687.273107
+L2.E2.HPP,p=ember dan tutup,2027-01,785725819.259098
+L2.E2.HPP,p=ember dan tutup,2027-02,643276155.596273
+L2.E2.HPP,p=ember dan tutup,2027-03,1066247429.138554
+L2.E2.HPP,p=botol dan jeriken,2027-01,625480375.841904
+L2.E2.HPP,p=botol dan jeriken,2027-02,546001028.322814
+L2.E2.HPP,p=botol dan jeriken,2027-03,798864621.388577
+L2.E2.HPP,p=kantong film cetak,2027-01,823066897.819868
+L2.E2.HPP,p=kantong film cetak,2027-02,693114825.870211
+L2.E2.HPP,p=kantong film cetak,2027-03,893455039.133575
+L2.E2.SALDO_JADI,p=ember dan tutup,2027-01,302423794.069667
+L2.E2.SALDO_JADI,p=ember dan tutup,2027-02,571071689.151794
+L2.E2.SALDO_JADI,p=ember dan tutup,2027-03,515926175.389623
+L2.E2.SALDO_JADI,p=botol dan jeriken,2027-01,171502683.698587
+L2.E2.SALDO_JADI,p=botol dan jeriken,2027-02,286765245.967864
+L2.E2.SALDO_JADI,p=botol dan jeriken,2027-03,257698264.964057
+L2.E2.SALDO_JADI,p=kantong film cetak,2027-01,265505450.909635
+L2.E2.SALDO_JADI,p=kantong film cetak,2027-02,386163974.413403
+L2.E2.SALDO_JADI,p=kantong film cetak,2027-03,345853563.535577

@@ -1,0 +1,60 @@
+dimensi,lingkup,anggota,atribut
+c,L1,penumpang berjadwal,
+c,L1,barang kendaraan dan pos,
+c,L1,layanan publik bersubsidi,
+t,E5,kapasitas penumpang,L2.E5.BASIS_UPAH=BULANAN
+t,E5,kapasitas barang dan kendaraan,L2.E5.BASIS_UPAH=BULANAN
+c,E5,penumpang berjadwal,
+c,E5,barang kendaraan dan pos,
+c,E5,layanan publik bersubsidi,
+q,E5,pendapatan tambahan penumpang,
+q,E5,biaya administrasi dan penalti refund,
+q,E5,tiket kedaluwarsa tidak terpakai,
+m,E5,makanan dan minuman penumpang,
+j,E5,listrik terminal dan dermaga,
+o,E5,kompensasi layanan publik,
+o,E5,kondisi pengembalian armada,
+o,E5,kompensasi penumpang,
+g,E5,SDM tidak langsung,
+g,E5,staf operasi,
+g,E5,penyusutan aset operasi,
+g,E5,listrik terminal,
+g,E5,air dan utilitas,
+g,E5,pemeliharaan peralatan,
+g,E5,pemeliharaan terminal,
+g,E5,kebersihan dan keamanan,
+g,E5,keselamatan dan mutu,
+g,E5,asuransi operasi,
+v,E6,armada penumpang,
+v,E6,armada barang dan kendaraan,
+c,E6,penumpang berjadwal,
+c,E6,barang kendaraan dan pos,
+c,E6,layanan publik bersubsidi,
+m,E6,bahan bakar,
+m,E6,komponen perawatan,
+g,E6,sdm tidak langsung,
+g,E6,staf armada,
+g,E6,penyusutan armada,
+g,E6,asuransi armada,
+g,E6,izin dan kelaikan,
+g,E6,hangar galangan dan bengkel,
+g,E6,sistem operasi,
+g,E6,utilitas pool,
+g,E6,rumah tangga pool,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+l,L1,kapal roro sewa,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER
+a,L1,dermaga dan terminal,L1.11.TUJUAN=PABRIK
+a,L1,peralatan terminal dan tiket,L1.11.TUJUAN=PABRIK
+a,L1,gangway dan peralatan sandar baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan operasional,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM

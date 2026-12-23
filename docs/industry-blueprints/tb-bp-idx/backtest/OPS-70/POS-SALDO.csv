@@ -1,0 +1,68 @@
+id,dimensi,satuan,arus_saldo,label_id,akun_penampung,dipakai_di_contoh_PRD-03
+L1.1.KURS,-,Rp/USD,TARIF,Kurs Rp per USD,,
+L1.9.UTANG_GAJI,k,Rp,SALDO,Utang gaji dan upah,TB:Utang gaji dan upah,ya
+L1.9.UTANG_BPJS,k,Rp,SALDO,Utang iuran BPJS bagian perusahaan,TB:Utang iuran BPJS,ya
+L1.9.UTANG_THR,k,Rp,SALDO,Utang THR,TB:Utang THR,ya
+L1.9.UTANG_BONUS,k,Rp,SALDO,Utang bonus,TB:Utang bonus,ya
+L1.9.LIAB_IMBALAN,-,Rp,SALDO,Liabilitas imbalan kerja,TB:Liabilitas imbalan kerja,ya
+L1.11.HARGA_AWAL,a,Rp,SALDO,Harga perolehan saldo awal,TB:Aset tetap – harga perolehan per kelas,
+L1.11.AKUM_AWAL,a,Rp,SALDO,Akumulasi penyusutan saldo awal,TB:Akumulasi penyusutan per kelas,
+L1.11.ADP,a,Rp,SALDO,Aset dalam penyelesaian,TB:Aset dalam penyelesaian,ya
+L1.11.HARGA,a,Rp,SALDO,Harga perolehan,TB:Aset tetap – harga perolehan per kelas,ya
+L1.11.AKUM,a,Rp,SALDO,Akumulasi penyusutan,TB:Akumulasi penyusutan per kelas,ya
+L1.12.ROU,l,Rp,SALDO,Aset hak guna,TB:Aset hak guna,ya
+L1.12.LIAB_SEWA,l,Rp,SALDO,Liabilitas sewa,TB:Liabilitas sewa,ya
+L1.12.PINJAMAN,f,Rp,SALDO,Saldo pinjaman,TB:Utang bank,ya
+L1.12.DERIVATIF_NW,-,Rp,SALDO,Nilai wajar derivatif neto,TB:Aset (liabilitas) derivatif neto,
+L1.12.KAS_DIBATASI_LAIN,-,Rp,SALDO,Kas dibatasi lain,TB:Kas dibatasi lain,
+L1.12.PREPAID_AMORT_AWAL,-,Rp,MEMO,Amortisasi saldo pembuka biaya dibayar di muka,,
+L1.12.PREPAID_SISA_AWAL,-,Rp,MEMO,Sisa saldo pembuka belum diamortisasi,,
+L1.12.PREPAID_SALDO,-,Rp,SALDO,Biaya dibayar di muka,TB:Biaya dibayar di muka,ya
+L1.12.AKRUAL,-,Rp,SALDO,Beban akrual,TB:Beban akrual,ya
+L1.12.PROVISI,-,Rp,SALDO,Provisi,TB:Provisi,ya
+L1.13.PAJAK_TANGGUHAN_SALDO,-,Rp,SALDO,Aset (liabilitas) pajak tangguhan neto,TB:Aset (liabilitas) pajak tangguhan neto,ya
+L1.13.UTANG_PPH,-,Rp,SALDO,Utang (lebih bayar) PPh badan,TB:Utang PPh badan,ya
+L1.13.SALDO_PPH_FINAL,-,Rp,SALDO,Utang (dibayar di muka) PPh final,TB:Utang (dibayar di muka) PPh final,
+L1.13.SALDO_PPN,-,Rp,SALDO,Saldo PPN kurang (lebih) bayar,TB:Utang PPN (PPN keluaran),ya
+L1.13.AKUM_OCI,-,Rp,SALDO,Akumulasi penghasilan komprehensif lain,TB:Penghasilan komprehensif lain – akumulasi,ya
+L1.13.MODAL,-,Rp,SALDO,Modal disetor,TB:Modal disetor,ya
+L1.13.SALDO_LABA,-,Rp,SALDO,Saldo laba,TB:Saldo laba,ya
+L1.14.PIUTANG,c,Rp,SALDO,Piutang usaha termasuk PPN,TB:Piutang usaha,ya
+L1.14.CKPN_SALDO,c,Rp,SALDO,Cadangan kerugian piutang,TB:Cadangan kerugian piutang,ya
+L1.14.PIUTANG_TALANGAN,-,Rp,SALDO,Piutang dana talangan,TB:Piutang dana talangan pelanggan,
+L1.14.UTANG_BAHAN,-,Rp,SALDO,Utang usaha bahan termasuk PPN,TB:Utang usaha,ya
+L1.14.UTANG_LAIN,-,Rp,SALDO,Utang opex termasuk PPN,TB:Utang lain-lain dan utang capex,ya
+L1.14.UM_PELANGGAN,c,Rp,SALDO,Uang muka pelanggan,TB:Uang muka pelanggan,
+L1.14.UM_PEMASOK,-,Rp,SALDO,Uang muka pemasok,TB:Uang muka pembelian,
+L1.15.KAS,-,Rp,SALDO,Kas dan setara kas,TB:Kas dan bank,ya
+L1.15.MK_ASET,-,Rp,SUBTOTAL,Aset modal kerja,,
+L1.15.MK_LIAB,-,Rp,SUBTOTAL,Liabilitas modal kerja,,
+L1.16.AKTUAL_GL,n,Rp,SALDO,Saldo atau mutasi GL,TB:Akun menurut pemetaan GL,
+L2.E1.PIUTANG_PRINSIPAL,r,Rp,SALDO,Piutang klaim dan rabat prinsipal,TB:Piutang lain-lain – klaim dan rabat prinsipal,
+L2.E1.UM_PRINSIPAL,r,Rp,SALDO,Uang muka kepada prinsipal atau penangkar,TB:Uang muka kepada prinsipal dan penangkar,
+L2.E1.STOK_UNIT,p,unit,KUANTITAS,Stok akhir dalam unit,,ya
+L2.E1.SALDO_DAGANG,p,Rp,SALDO,Saldo persediaan barang dagang,TB:Persediaan barang dagang,
+L2.E1.PENYISIHAN_SALDO,p,Rp,SALDO,Penyisihan penurunan nilai persediaan,TB:Penyisihan penurunan nilai persediaan,
+L2.E1.STOK_AKTUAL_GL,p,Rp,SALDO,Saldo persediaan menurut GL,TB:Persediaan barang dagang,
+L2.E1.SALDO_PEMBIAYAAN,-,Rp,SALDO,Saldo pembiayaan persediaan,TB:Utang pembiayaan persediaan,
+L2.E12.LIAB_POIN,c,Rp,SALDO,Liabilitas poin loyalitas,TB:Liabilitas poin loyalitas,
+L2.E12.LIAB_DOMPET,c,Rp,SALDO,Saldo dompet pelanggan,TB:Saldo dompet pelanggan,
+L2.E12.UTANG_PUNGUTAN,c,Rp,SALDO,Utang pungutan dan pajak tiket,TB:Utang pungutan dan pajak tiket,
+L2.E12.UM_PELANGGAN,c,Rp,SALDO,Uang muka pelanggan atas keberangkatan berikutnya,TB:Uang muka pelanggan – paket dan perjalanan,
+L2.E12.DANA_JAMAAH,c,Rp,SALDO,Dana jamaah ibadah (titipan jangka panjang),TB:Dana jamaah ibadah – titipan jangka panjang,
+L2.E12.PIUT_REFUND,c,Rp,SALDO,Piutang refund dari pemasok,TB:Piutang refund dari pemasok,
+L2.E12.DANA_TITIPAN,c,Rp,SALDO,Dana titipan pelanggan,TB:Dana titipan pelanggan,
+L2.E12.UTANG_PEMASOK,c,Rp,SALDO,Utang pemasok dan merchant,TB:Utang pemasok dan merchant,
+L2.E12.KAS_DIBATASI_E,c,Rp,SALDO,Kas dibatasi di rekening penampung,TB:Kas dibatasi – rekening penampung dana titipan,
+L2.E12.STOK_UNIT,c,unit,KUANTITAS,Stok blok akhir,,ya
+L2.E12.SALDO_BLOK,c,Rp,SALDO,Saldo persediaan blok,"TB:Persediaan blok kuota (kursi, kamar, paket)",
+L2.E12.DEPOSIT,c,Rp,SALDO,Uang muka dan deposit ke pemasok,TB:Uang muka dan deposit ke pemasok,
+L2.E12.UM_PEMANDU,c,Rp,SALDO,Uang muka operasional pemandu,TB:Uang muka operasional – pemandu,
+L2.E12.UTANG_BIAYA,c,Rp,SALDO,Utang pemasok blok dan biaya langsung (termasuk PPN),TB:Utang pemasok biaya langsung dan blok (termasuk PPN),
+L2.E12.SALDO_PENAMPUNG_AKTUAL,-,Rp,SALDO,Saldo rekening penampung menurut rekening koran,TB:Kas dibatasi – rekening penampung dana titipan,
+L2.E12.KONFIRMASI_PEMASOK_AKTUAL,c,Rp,SALDO,Saldo menurut konfirmasi pemasok,TB:Utang pemasok dan merchant,
+L2.E12.UM_GL_AKTUAL,c,Rp,SALDO,Uang muka pelanggan menurut buku besar,TB:Uang muka pelanggan – paket dan perjalanan,
+L2.E12.PIUT_REFUND_GL_AKTUAL,c,Rp,SALDO,Piutang refund menurut buku besar,TB:Piutang refund dari pemasok,
+L2.E12.STOK_BLOK_GL_AKTUAL,c,Rp,SALDO,Persediaan blok menurut opname dan buku besar,"TB:Persediaan blok kuota (kursi, kamar, paket)",
+L2.E12.DEPOSIT_KONFIRMASI_AKTUAL,c,Rp,SALDO,Deposit menurut konfirmasi pemasok,TB:Uang muka dan deposit ke pemasok,
+L3.OPS70.PIUTANG_MITRA_LAPORAN,-,Rp,SALDO,Piutang menurut laporan penyelesaian mitra pembayaran,TB:Piutang usaha,

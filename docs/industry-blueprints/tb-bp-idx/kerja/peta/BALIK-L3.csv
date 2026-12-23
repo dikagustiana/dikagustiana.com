@@ -1,0 +1,53 @@
+baris_bp,label,tipe,langkah,ue_node,fsli_ref,masuk_ke
+L3.PRD03.PRODUK,Anggota produk,DIMENSI,PR-E1.2,,,L2.E2.PRODUK
+L3.PRD03.STASIUN,Anggota stasiun,DIMENSI,PR-E2.1; PR-E3.1; PR-E4.1; PR-E5.1,,,L2.E2.STASIUN
+L3.PRD03.BAHAN,Anggota bahan,DIMENSI,PR-E1.1,,,L2.E2.BAHAN
+L3.PRD03.KANAL,Anggota kanal,DIMENSI,PR-E7.2,,,L2.E2.KANAL
+L3.PRD03.JENIS_ENERGI,Anggota energi,DIMENSI,PR-E4.1,,,L2.E2.JENIS_ENERGI
+L3.PRD03.BERAT_PAK,Berat standar per pak,ASUMSI,PR-E1.1,,,
+L3.PRD03.OVERWEIGHT,Kelebihan berat,ASUMSI,PR-E3.1,rm,,
+L3.PRD03.SUSUT_MASAK,Susut pemanggangan atau penggorengan,ASUMSI,PR-E4.3,,,
+L3.PRD03.BERAT_ADONAN_BATCH,Berat adonan per batch,ASUMSI,PR-E2.5,,,
+L3.PRD03.TAKARAN_BATCH,Takaran bahan adonan per batch,ASUMSI,PR-E1.1,,,
+L3.PRD03.PAK_PER_BATCH,Pak per batch sebelum reject,RUMUS,PR-E3.4,rm,,
+L3.PRD03.KELOMPOK_BAHAN,Kelompok bahan,ASUMSI,PR-E1.1,,,
+L3.PRD03.RESEP_ADONAN,Resep adonan per pak,RUMUS,PR-E1.1; PR-E2.6,rm,,"L2.E2.RESEP[p,m: L3.PRD03.KELOMPOK_BAHAN=ADONAN]"
+L3.PRD03.OIL_UPTAKE,Minyak per kg hasil termasuk minyak buang,ASUMSI,PR-E4.2,en,,
+L3.PRD03.MINYAK_PAK,Minyak per pak,RUMUS,PR-E4.2,en,,"L2.E2.RESEP[p,m=minyak goreng]"
+L3.PRD03.KEMASAN_PAK,Kemasan per pak termasuk rusak,ASUMSI,PR-E5.2,pk,,"L2.E2.RESEP[p,m=kemasan primer]"
+L3.PRD03.GAS_UNIT,Gas oven per kg hasil,ASUMSI,PR-E4.1,en,,
+L3.PRD03.GAS_PAK,Gas per pak,RUMUS,PR-E4.1,en,,"L2.E2.ENERGI_UNIT[p,s=oven,j=gas]"
+L3.PRD03.LISTRIK_UNIT,Listrik lini per kg hasil,ASUMSI,PR-E4.1,en,,
+L3.PRD03.LISTRIK_PAK,Listrik per pak,RUMUS,PR-E4.1,en,,"L2.E2.ENERGI_UNIT[p,s=oven,j=listrik]"
+L3.PRD03.REJECT_OVEN,Reject oven atau penggorengan,ASUMSI,PR-E4.3,rj,,"L2.E2.REJECT_PCT[p,s=oven]"
+L3.PRD03.REJECT_KEMAS,"Reject kemas (berat, seal)",ASUMSI,PR-E5.1,rj,,"L2.E2.REJECT_PCT[p,s=kemas]"
+L3.PRD03.TRIM_PCT,Trim adonan dipakai ulang,ASUMSI,PR-E3.3,rj,,
+L3.PRD03.REWORK_KEMAS,Rework dari kemas dipakai ulang,ASUMSI,PR-E2.5; PR-E5.4,rj,,
+L3.PRD03.REWORK,Porsi rework dipakai ulang,RUMUS,PR-E3.3; PR-E5.4,rj,,L2.E2.REWORK_PCT
+L3.PRD03.KEBUTUHAN_BAHAN,Kebutuhan bahan per bahan,RUMUS,PR-E1.3,,,
+L3.PRD03.TRADE_SPEND,Rasio program dagang,ASUMSI,PR-E7.2,p,,L2.E2.DISKON_PCT
+L3.PRD03.RETUR_PASAR,Retur pasar karena umur simpan,ASUMSI,PR-E7.2,p,,L2.E2.RETUR_PCT
+L3.PRD03.KEDALUWARSA,Barang jadi kedaluwarsa di gudang,ASUMSI,PR-E5.5; PR-E7.3,,F8,L2.E2.PENGHAPUSAN_PCT
+L3.PRD03.UMUR_SIMPAN,Umur simpan,ASUMSI,PR-E7.1,,,
+L3.PRD03.CEK_UMUR,Cek hari stok tidak melebihi umur simpan,CEK,,,,
+L3.PRD03.BIAYA_RETUR_PAK,Biaya tarik dan musnah per pak retur,ASUMSI,PR-E7.3,,,
+L3.PRD03.BIAYA_RETUR,Beban penanganan retur,RUMUS,PR-E7.3,,,L2.E2.BEBAN_JUAL_LAIN
+L3.PRD03.HARGA_NETO_PAK,Harga bersih per pak,RUMUS,PR-E7.2,p,F1,
+L3.PRD03.BIAYA_PAK,Biaya per pak,RUMUS,PR-E5.6,c,F4,
+L3.PRD03.BAHAN_PAK,Bahan per pak,RUMUS,PR-E2.6,rm,F2;F5,
+L3.PRD03.FAKTOR_REJECT,Faktor reject,RUMUS,PR-E5.1,rj,,
+L3.PRD03.ENERGI_PAK,Energi dan minyak per pak,RUMUS,PR-E4.4,en,F7,
+L3.PRD03.KEMAS_PAK_RP,Biaya kemasan per pak,RUMUS,PR-E5.2,pk,,
+L3.PRD03.UPAH_PAK,Upah per pak,RUMUS,PR-E6.2,lab,F6,
+L3.PRD03.OVH_PAK,Overhead per pak,RUMUS,PR-E6.3,oh,F7,
+L3.PRD03.WIP_PAK,Barang dalam proses per pak,RUMUS,PR-E5.6,,F3,
+L3.PRD03.OEE,Utilisasi oven (OEE sederhana),RUMUS,PR-E6.1,oee,,
+L3.PRD03.MARGIN_PAK,Margin kotor per pak,RUMUS,PR-E5.6,m,,
+L3.PRD03.TIMBANG_AKTUAL,Bahan ditimbang aktual,AKTUAL,PR-E2.2,,,
+L3.PRD03.CEK_RESEP,Cek pemakaian vs resep,CEK,PR-E2.6,,,
+L3.PRD03.POTONG_AKTUAL,Potong terbentuk aktual,AKTUAL,PR-E3.4,,,
+L3.PRD03.REJECT_AKTUAL,Reject oven dan kemas aktual,AKTUAL,PR-E4.3; PR-E5.1,,,
+L3.PRD03.PAK_BAGUS_AKTUAL,Pak bagus aktual,AKTUAL,PR-E5.1,,,
+L3.PRD03.CEK_POTONG,Cek keseimbangan potong,CEK,PR-E5.1,,,
+L3.PRD03.RETUR_R2C,Retur per kanal menurut laporan penjualan,AKTUAL,PR-E7.2,,,
+L3.PRD03.CEK_RETUR,Cek retur model vs laporan,CEK,PR-E7.2,,,

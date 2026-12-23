@@ -1,0 +1,619 @@
+id,indeks,periode,nilai
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=toko dan pengecer,2027-01,11642.400000
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=toko dan pengecer,2027-01,343450800.000000
+L2.E1.DISKON,p=barang cepat laku|c=toko dan pengecer,2027-01,6869016.000000
+L2.E1.RETUR,p=barang cepat laku|c=toko dan pengecer,2027-01,4998239.492400
+L2.E1.PDPT_NETO,p=barang cepat laku|c=toko dan pengecer,2027-01,328217726.667600
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=toko dan pengecer,2027-01,0.970200
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=toko dan pengecer,2027-01,0.015000
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=proyek dan kontraktor,2027-01,931.000000
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=proyek dan kontraktor,2027-01,26533500.000000
+L2.E1.DISKON,p=barang cepat laku|c=proyek dan kontraktor,2027-01,1326675.000000
+L2.E1.RETUR,p=barang cepat laku|c=proyek dan kontraktor,2027-01,252068.250000
+L2.E1.PDPT_NETO,p=barang cepat laku|c=proyek dan kontraktor,2027-01,24954756.750000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=proyek dan kontraktor,2027-01,0.931000
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=proyek dan kontraktor,2027-01,0.010000
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=grosir,2027-01,7683.200000
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=grosir,2027-01,211288000.000000
+L2.E1.DISKON,p=barang cepat laku|c=grosir,2027-01,14790160.000000
+L2.E1.RETUR,p=barang cepat laku|c=grosir,2027-01,4519450.320000
+L2.E1.PDPT_NETO,p=barang cepat laku|c=grosir,2027-01,191978389.680000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=grosir,2027-01,0.960400
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=grosir,2027-01,0.023000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=toko dan pengecer,2027-01,4752.000000
+L2.E1.PDPT_KOTOR,p=barang menengah|c=toko dan pengecer,2027-01,323136000.000000
+L2.E1.DISKON,p=barang menengah|c=toko dan pengecer,2027-01,6462720.000000
+L2.E1.RETUR,p=barang menengah|c=toko dan pengecer,2027-01,4116752.640000
+L2.E1.PDPT_NETO,p=barang menengah|c=toko dan pengecer,2027-01,312556527.360000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=toko dan pengecer,2027-01,0.950400
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=toko dan pengecer,2027-01,0.013000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=proyek dan kontraktor,2027-01,1368.000000
+L2.E1.PDPT_KOTOR,p=barang menengah|c=proyek dan kontraktor,2027-01,90288000.000000
+L2.E1.DISKON,p=barang menengah|c=proyek dan kontraktor,2027-01,4514400.000000
+L2.E1.RETUR,p=barang menengah|c=proyek dan kontraktor,2027-01,686188.800000
+L2.E1.PDPT_NETO,p=barang menengah|c=proyek dan kontraktor,2027-01,85087411.200000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=proyek dan kontraktor,2027-01,0.912000
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=proyek dan kontraktor,2027-01,0.008000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=grosir,2027-01,2822.400000
+L2.E1.PDPT_KOTOR,p=barang menengah|c=grosir,2027-01,180633600.000000
+L2.E1.DISKON,p=barang menengah|c=grosir,2027-01,12644352.000000
+L2.E1.RETUR,p=barang menengah|c=grosir,2027-01,3143918.776320
+L2.E1.PDPT_NETO,p=barang menengah|c=grosir,2027-01,162325490.503680
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=grosir,2027-01,0.940800
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=grosir,2027-01,0.019000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=toko dan pengecer,2027-01,1092.960000
+L2.E1.PDPT_KOTOR,p=barang lambat|c=toko dan pengecer,2027-01,150828480.000000
+L2.E1.DISKON,p=barang lambat|c=toko dan pengecer,2027-01,3016569.600000
+L2.E1.RETUR,p=barang lambat|c=toko dan pengecer,2027-01,1625931.014400
+L2.E1.PDPT_NETO,p=barang lambat|c=toko dan pengecer,2027-01,146185979.385600
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=toko dan pengecer,2027-01,0.910800
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=toko dan pengecer,2027-01,0.011000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=proyek dan kontraktor,2027-01,262.200000
+L2.E1.PDPT_KOTOR,p=barang lambat|c=proyek dan kontraktor,2027-01,34610400.000000
+L2.E1.DISKON,p=barang lambat|c=proyek dan kontraktor,2027-01,1730520.000000
+L2.E1.RETUR,p=barang lambat|c=proyek dan kontraktor,2027-01,197279.280000
+L2.E1.PDPT_NETO,p=barang lambat|c=proyek dan kontraktor,2027-01,32682600.720000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=proyek dan kontraktor,2027-01,0.874000
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=proyek dan kontraktor,2027-01,0.006000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=grosir,2027-01,540.960000
+L2.E1.PDPT_KOTOR,p=barang lambat|c=grosir,2027-01,69242880.000000
+L2.E1.DISKON,p=barang lambat|c=grosir,2027-01,4847001.600000
+L2.E1.RETUR,p=barang lambat|c=grosir,2027-01,1545501.081600
+L2.E1.PDPT_NETO,p=barang lambat|c=grosir,2027-01,62850377.318400
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=grosir,2027-01,0.901600
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=grosir,2027-01,0.024000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=toko dan pengecer,2027-01,188.100000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=toko dan pengecer,2027-01,42886800.000000
+L2.E1.DISKON,p=barang proyek|c=toko dan pengecer,2027-01,857736.000000
+L2.E1.RETUR,p=barang proyek|c=toko dan pengecer,2027-01,714494.088000
+L2.E1.PDPT_NETO,p=barang proyek|c=toko dan pengecer,2027-01,41314569.912000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=toko dan pengecer,2027-01,0.940500
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=toko dan pengecer,2027-01,0.017000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=proyek dan kontraktor,2027-01,2256.250000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=proyek dan kontraktor,2027-01,491862500.000000
+L2.E1.DISKON,p=barang proyek|c=proyek dan kontraktor,2027-01,24593125.000000
+L2.E1.RETUR,p=barang proyek|c=proyek dan kontraktor,2027-01,5607232.500000
+L2.E1.PDPT_NETO,p=barang proyek|c=proyek dan kontraktor,2027-01,461662142.500000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=proyek dan kontraktor,2027-01,0.902500
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=proyek dan kontraktor,2027-01,0.012000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=grosir,2027-01,279.300000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=grosir,2027-01,59211600.000000
+L2.E1.DISKON,p=barang proyek|c=grosir,2027-01,4144812.000000
+L2.E1.RETUR,p=barang proyek|c=grosir,2027-01,826001.820000
+L2.E1.PDPT_NETO,p=barang proyek|c=grosir,2027-01,54240786.180000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=grosir,2027-01,0.931000
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=grosir,2027-01,0.015000
+L2.E1.BIAYA_SALURAN,c=toko dan pengecer,2027-01,0.000000
+L2.E1.TRIP,c=toko dan pengecer,2027-01,150.000000
+L2.E1.BIAYA_KIRIM,c=toko dan pengecer,2027-01,21668400.000000
+L3.OPS27.UNIT_PER_PESANAN,c=toko dan pengecer,2027-01,5.891820
+L3.OPS27.BERAT_RATA,c=toko dan pengecer,2027-01,7.335051
+L3.OPS27.MUAT_UNIT,c=toko dan pengecer,2027-01,272.663409
+L2.E1.BIAYA_SALURAN,c=proyek dan kontraktor,2027-01,0.000000
+L2.E1.TRIP,c=proyek dan kontraktor,2027-01,30.000000
+L2.E1.BIAYA_KIRIM,c=proyek dan kontraktor,2027-01,19533840.000000
+L3.OPS27.UNIT_PER_PESANAN,c=proyek dan kontraktor,2027-01,32.116333
+L3.OPS27.BERAT_RATA,c=proyek dan kontraktor,2027-01,23.356340
+L3.OPS27.MUAT_UNIT,c=proyek dan kontraktor,2027-01,171.259710
+L2.E1.BIAYA_SALURAN,c=grosir,2027-01,4713950.436821
+L2.E1.TRIP,c=grosir,2027-01,33.333333
+L2.E1.BIAYA_KIRIM,c=grosir,2027-01,21223120.000000
+L3.OPS27.UNIT_PER_PESANAN,c=grosir,2027-01,28.314650
+L3.OPS27.BERAT_RATA,c=grosir,2027-01,7.586744
+L3.OPS27.MUAT_UNIT,c=grosir,2027-01,527.235401
+L3.OPS27.JAM_AWAK_UNIT,,2027-01,0.050816
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=terima,2027-01,18976.519143
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=simpan,2027-01,19156.848943
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=ambil dan kemas,2027-01,20256.600000
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=muat dan kirim,2027-01,18230.940000
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=retur,2027-01,360.659600
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=terima,2027-01,8509.462317
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=simpan,2027-01,8572.635117
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=ambil dan kemas,2027-01,8942.400000
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=muat dan kirim,2027-01,8048.160000
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=retur,2027-01,126.345600
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=terima,2027-01,1453.549967
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=simpan,2027-01,1466.839367
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=ambil dan kemas,2027-01,1896.120000
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=muat dan kirim,2027-01,1706.508000
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=retur,2027-01,26.578800
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=terima,2027-01,2621.818664
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=simpan,2027-01,2639.049764
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=ambil dan kemas,2027-01,2723.650000
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=muat dan kirim,2027-01,2451.285000
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=retur,2027-01,34.462200
+L2.E1.JAM_ORANG,s=terima,2027-01,463.085724
+L2.E1.UTILISASI,s=terima,2027-01,0.665514
+L2.E1.JAM_ORANG,s=simpan,2027-01,190.623368
+L2.E1.UTILISASI,s=simpan,2027-01,0.612219
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-01,1169.426400
+L2.E1.UTILISASI,s=ambil dan kemas,2027-01,0.802915
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-01,1546.666667
+L2.E1.UTILISASI,s=muat dan kirim,2027-01,0.929487
+L2.E1.JAM_ORANG,s=retur,2027-01,96.351420
+L2.E1.UTILISASI,s=retur,2027-01,0.463228
+L2.E1.UTIL_RUANG,,2027-01,0.663399
+L2.E1.STOK_TARGET,p=barang cepat laku,2027-01,11794.568710
+L2.E1.BELI_UNIT,p=barang cepat laku,2027-01,18976.519143
+L2.E1.STOK_UNIT,p=barang cepat laku,2027-01,11794.568710
+L2.E1.BELI_RP,p=barang cepat laku,2027-01,356758559.885016
+L2.E1.RABAT_BELI_RP,p=barang cepat laku,2027-01,7491929.757585
+L2.E1.KLAIM_TERIMA_RP,p=barang cepat laku,2027-01,2854068.479080
+L2.E1.PP_RP,p=barang cepat laku,2027-01,0.000000
+L2.E1.HPP_UNIT,p=barang cepat laku,2027-01,18523.738862
+L2.E1.HPP_BARANG,p=barang cepat laku,2027-01,368547204.390955
+L2.E1.SALDO_DAGANG,p=barang cepat laku,2027-01,218479510.772391
+L2.E1.PENYISIHAN_SALDO,p=barang cepat laku,2027-01,1310877.064634
+L2.E1.INSENTIF_RP,p=barang cepat laku,2027-01,4051320.000000
+L2.E1.KLAIM_BARANG,p=barang cepat laku,2027-01,1002114.637291
+L2.E1.STOK_TARGET,p=barang menengah,2027-01,6078.812903
+L2.E1.BELI_UNIT,p=barang menengah,2027-01,8509.462317
+L2.E1.STOK_UNIT,p=barang menengah,2027-01,6078.812903
+L2.E1.BELI_RP,p=barang menengah,2027-01,383776750.502499
+L2.E1.RABAT_BELI_RP,p=barang menengah,2027-01,7195814.071922
+L2.E1.KLAIM_TERIMA_RP,p=barang menengah,2027-01,2302660.503015
+L2.E1.PP_RP,p=barang menengah,2027-01,0.000000
+L2.E1.HPP_UNIT,p=barang menengah,2027-01,44618.945114
+L2.E1.HPP_BARANG,p=barang menengah,2027-01,393363047.396473
+L2.E1.SALDO_DAGANG,p=barang menengah,2027-01,271230219.287883
+L2.E1.PENYISIHAN_SALDO,p=barang menengah,2027-01,4068453.289318
+L2.E1.INSENTIF_RP,p=barang menengah,2027-01,4471200.000000
+L2.E1.KLAIM_BARANG,p=barang menengah,2027-01,1127481.478361
+L2.E1.STOK_TARGET,p=barang lambat,2027-01,2039.090968
+L2.E1.BELI_UNIT,p=barang lambat,2027-01,1453.549967
+L2.E1.STOK_UNIT,p=barang lambat,2027-01,2039.090968
+L2.E1.BELI_RP,p=barang lambat,2027-01,120644647.300989
+L2.E1.RABAT_BELI_RP,p=barang lambat,2027-01,1628702.738563
+L2.E1.KLAIM_TERIMA_RP,p=barang lambat,2027-01,965157.178408
+L2.E1.PP_RP,p=barang lambat,2027-01,0.000000
+L2.E1.HPP_UNIT,p=barang lambat,2027-01,82586.825179
+L2.E1.HPP_BARANG,p=barang lambat,2027-01,154399472.249141
+L2.E1.SALDO_DAGANG,p=barang lambat,2027-01,168402049.276766
+L2.E1.PENYISIHAN_SALDO,p=barang lambat,2027-01,13472163.942141
+L2.E1.INSENTIF_RP,p=barang lambat,2027-01,0.000000
+L2.E1.KLAIM_BARANG,p=barang lambat,2027-01,329258.806360
+L2.E1.STOK_TARGET,p=barang proyek,2027-01,3704.558710
+L2.E1.BELI_UNIT,p=barang proyek,2027-01,2621.818664
+L2.E1.STOK_UNIT,p=barang proyek,2027-01,3704.558710
+L2.E1.BELI_RP,p=barang proyek,2027-01,385407343.657209
+L2.E1.RABAT_BELI_RP,p=barang proyek,2027-01,6648276.678087
+L2.E1.KLAIM_TERIMA_RP,p=barang proyek,2027-01,1541629.374629
+L2.E1.PP_RP,p=barang proyek,2027-01,0.000000
+L2.E1.HPP_UNIT,p=barang proyek,2027-01,145963.042733
+L2.E1.HPP_BARANG,p=barang proyek,2027-01,392522033.767449
+L2.E1.SALDO_DAGANG,p=barang proyek,2027-01,540728661.246157
+L2.E1.PENYISIHAN_SALDO,p=barang proyek,2027-01,16221859.837385
+L2.E1.INSENTIF_RP,p=barang proyek,2027-01,0.000000
+L2.E1.KLAIM_BARANG,p=barang proyek,2027-01,804833.211402
+L2.E1.KLAIM_TERHITUNG,r=prinsipal utama,2027-01,31791898.894723
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal utama,2027-01,43842054.120948
+L2.E1.KLAIM_TERHITUNG,r=prinsipal pendukung,2027-01,10622548.019980
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal pendukung,2027-01,9251896.662564
+L2.E1.SALDO_PEMBIAYAAN,,2027-01,320884945.406108
+L2.E1.UPAH_VARIABEL,,2027-01,61440055.197088
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L2.E1.OVH_GERAK,p=barang cepat laku,2027-01,7872170.962937
+L2.E1.OVH_PRODUK,p=barang cepat laku,2027-01,60265526.385781
+L2.E1.UPAH_PRODUK,p=barang cepat laku,2027-01,62428973.650490
+L2.E1.OVH_GERAK,p=barang menengah,2027-01,4237118.696563
+L2.E1.OVH_PRODUK,p=barang menengah,2027-01,32104309.641835
+L2.E1.UPAH_PRODUK,p=barang menengah,2027-01,30249346.080703
+L2.E1.OVH_GERAK,p=barang lambat,2027-01,1012154.478862
+L2.E1.OVH_PRODUK,p=barang lambat,2027-01,9152418.551487
+L2.E1.UPAH_PRODUK,p=barang lambat,2027-01,7167764.601103
+L2.E1.OVH_GERAK,p=barang proyek,2027-01,2470364.083238
+L2.E1.OVH_PRODUK,p=barang proyek,2027-01,20061963.642497
+L2.E1.UPAH_PRODUK,p=barang proyek,2027-01,13344690.864792
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=toko dan pengecer,2027-02,11060.280000
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=toko dan pengecer,2027-02,326278260.000000
+L2.E1.DISKON,p=barang cepat laku|c=toko dan pengecer,2027-02,6525565.200000
+L2.E1.RETUR,p=barang cepat laku|c=toko dan pengecer,2027-02,4748327.517780
+L2.E1.PDPT_NETO,p=barang cepat laku|c=toko dan pengecer,2027-02,311806840.334220
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=toko dan pengecer,2027-02,0.970200
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=toko dan pengecer,2027-02,0.015000
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=proyek dan kontraktor,2027-02,884.450000
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=proyek dan kontraktor,2027-02,25206825.000000
+L2.E1.DISKON,p=barang cepat laku|c=proyek dan kontraktor,2027-02,1260341.250000
+L2.E1.RETUR,p=barang cepat laku|c=proyek dan kontraktor,2027-02,239464.837500
+L2.E1.PDPT_NETO,p=barang cepat laku|c=proyek dan kontraktor,2027-02,23707018.912500
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=proyek dan kontraktor,2027-02,0.931000
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=proyek dan kontraktor,2027-02,0.010000
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=grosir,2027-02,7299.040000
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=grosir,2027-02,200723600.000000
+L2.E1.DISKON,p=barang cepat laku|c=grosir,2027-02,14050652.000000
+L2.E1.RETUR,p=barang cepat laku|c=grosir,2027-02,4293477.804000
+L2.E1.PDPT_NETO,p=barang cepat laku|c=grosir,2027-02,182379470.196000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=grosir,2027-02,0.960400
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=grosir,2027-02,0.023000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=toko dan pengecer,2027-02,4561.920000
+L2.E1.PDPT_KOTOR,p=barang menengah|c=toko dan pengecer,2027-02,310210560.000000
+L2.E1.DISKON,p=barang menengah|c=toko dan pengecer,2027-02,6204211.200000
+L2.E1.RETUR,p=barang menengah|c=toko dan pengecer,2027-02,3952082.534400
+L2.E1.PDPT_NETO,p=barang menengah|c=toko dan pengecer,2027-02,300054266.265600
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=toko dan pengecer,2027-02,0.950400
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=toko dan pengecer,2027-02,0.013000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=proyek dan kontraktor,2027-02,1322.400000
+L2.E1.PDPT_KOTOR,p=barang menengah|c=proyek dan kontraktor,2027-02,87278400.000000
+L2.E1.DISKON,p=barang menengah|c=proyek dan kontraktor,2027-02,4363920.000000
+L2.E1.RETUR,p=barang menengah|c=proyek dan kontraktor,2027-02,663315.840000
+L2.E1.PDPT_NETO,p=barang menengah|c=proyek dan kontraktor,2027-02,82251164.160000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=proyek dan kontraktor,2027-02,0.912000
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=proyek dan kontraktor,2027-02,0.008000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=grosir,2027-02,2681.280000
+L2.E1.PDPT_KOTOR,p=barang menengah|c=grosir,2027-02,171601920.000000
+L2.E1.DISKON,p=barang menengah|c=grosir,2027-02,12012134.400000
+L2.E1.RETUR,p=barang menengah|c=grosir,2027-02,2986722.837504
+L2.E1.PDPT_NETO,p=barang menengah|c=grosir,2027-02,154209215.978496
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=grosir,2027-02,0.940800
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=grosir,2027-02,0.019000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=toko dan pengecer,2027-02,1047.420000
+L2.E1.PDPT_KOTOR,p=barang lambat|c=toko dan pengecer,2027-02,144543960.000000
+L2.E1.DISKON,p=barang lambat|c=toko dan pengecer,2027-02,2890879.200000
+L2.E1.RETUR,p=barang lambat|c=toko dan pengecer,2027-02,1558183.888800
+L2.E1.PDPT_NETO,p=barang lambat|c=toko dan pengecer,2027-02,140094896.911200
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=toko dan pengecer,2027-02,0.910800
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=toko dan pengecer,2027-02,0.011000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=proyek dan kontraktor,2027-02,244.720000
+L2.E1.PDPT_KOTOR,p=barang lambat|c=proyek dan kontraktor,2027-02,32303040.000000
+L2.E1.DISKON,p=barang lambat|c=proyek dan kontraktor,2027-02,1615152.000000
+L2.E1.RETUR,p=barang lambat|c=proyek dan kontraktor,2027-02,184127.328000
+L2.E1.PDPT_NETO,p=barang lambat|c=proyek dan kontraktor,2027-02,30503760.672000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=proyek dan kontraktor,2027-02,0.874000
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=proyek dan kontraktor,2027-02,0.006000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=grosir,2027-02,513.912000
+L2.E1.PDPT_KOTOR,p=barang lambat|c=grosir,2027-02,65780736.000000
+L2.E1.DISKON,p=barang lambat|c=grosir,2027-02,4604651.520000
+L2.E1.RETUR,p=barang lambat|c=grosir,2027-02,1468226.027520
+L2.E1.PDPT_NETO,p=barang lambat|c=grosir,2027-02,59707858.452480
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=grosir,2027-02,0.901600
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=grosir,2027-02,0.024000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=toko dan pengecer,2027-02,178.695000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=toko dan pengecer,2027-02,40742460.000000
+L2.E1.DISKON,p=barang proyek|c=toko dan pengecer,2027-02,814849.200000
+L2.E1.RETUR,p=barang proyek|c=toko dan pengecer,2027-02,678769.383600
+L2.E1.PDPT_NETO,p=barang proyek|c=toko dan pengecer,2027-02,39248841.416400
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=toko dan pengecer,2027-02,0.940500
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=toko dan pengecer,2027-02,0.017000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=proyek dan kontraktor,2027-02,2166.000000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=proyek dan kontraktor,2027-02,472188000.000000
+L2.E1.DISKON,p=barang proyek|c=proyek dan kontraktor,2027-02,23609400.000000
+L2.E1.RETUR,p=barang proyek|c=proyek dan kontraktor,2027-02,5382943.200000
+L2.E1.PDPT_NETO,p=barang proyek|c=proyek dan kontraktor,2027-02,443195656.800000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=proyek dan kontraktor,2027-02,0.902500
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=proyek dan kontraktor,2027-02,0.012000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=grosir,2027-02,265.335000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=grosir,2027-02,56251020.000000
+L2.E1.DISKON,p=barang proyek|c=grosir,2027-02,3937571.400000
+L2.E1.RETUR,p=barang proyek|c=grosir,2027-02,784701.729000
+L2.E1.PDPT_NETO,p=barang proyek|c=grosir,2027-02,51528746.871000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=grosir,2027-02,0.931000
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=grosir,2027-02,0.015000
+L2.E1.BIAYA_SALURAN,c=toko dan pengecer,2027-02,0.000000
+L2.E1.TRIP,c=toko dan pengecer,2027-02,142.500000
+L2.E1.BIAYA_KIRIM,c=toko dan pengecer,2027-02,20682839.880000
+L3.OPS27.UNIT_PER_PESANAN,c=toko dan pengecer,2027-02,5.911689
+L3.OPS27.BERAT_RATA,c=toko dan pengecer,2027-02,7.346711
+L3.OPS27.MUAT_UNIT,c=toko dan pengecer,2027-02,272.230665
+L2.E1.BIAYA_SALURAN,c=proyek dan kontraktor,2027-02,0.000000
+L2.E1.TRIP,c=proyek dan kontraktor,2027-02,29.000000
+L2.E1.BIAYA_KIRIM,c=proyek dan kontraktor,2027-02,18865051.920000
+L3.OPS27.UNIT_PER_PESANAN,c=proyek dan kontraktor,2027-02,31.845310
+L3.OPS27.BERAT_RATA,c=proyek dan kontraktor,2027-02,23.379624
+L3.OPS27.MUAT_UNIT,c=proyek dan kontraktor,2027-02,171.089151
+L2.E1.BIAYA_SALURAN,c=grosir,2027-02,4478252.914980
+L2.E1.TRIP,c=grosir,2027-02,31.666667
+L2.E1.BIAYA_KIRIM,c=grosir,2027-02,20189624.200000
+L3.OPS27.UNIT_PER_PESANAN,c=grosir,2027-02,28.314650
+L3.OPS27.BERAT_RATA,c=grosir,2027-02,7.586744
+L3.OPS27.MUAT_UNIT,c=grosir,2027-02,527.235401
+L3.OPS27.JAM_AWAK_UNIT,,2027-02,0.050765
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=terima,2027-02,21424.586889
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=simpan,2027-02,21595.900199
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=ambil dan kemas,2027-02,19243.770000
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=muat dan kirim,2027-02,17319.393000
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=retur,2027-02,342.626620
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=terima,2027-02,8238.584283
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=simpan,2027-02,8298.998523
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=ambil dan kemas,2027-02,8565.600000
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=muat dan kirim,2027-02,7709.040000
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=retur,2027-02,120.828480
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=terima,2027-02,1758.621317
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=simpan,2027-02,1771.283231
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=ambil dan kemas,2027-02,1806.052000
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=muat dan kirim,2027-02,1625.446800
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=retur,2027-02,25.323828
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=terima,2027-02,2363.326680
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=simpan,2027-02,2379.831600
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=ambil dan kemas,2027-02,2610.030000
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=muat dan kirim,2027-02,2349.027000
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=retur,2027-02,33.009840
+L2.E1.JAM_ORANG,s=terima,2027-02,486.746034
+L2.E1.UTILISASI,s=terima,2027-02,0.771773
+L2.E1.JAM_ORANG,s=simpan,2027-02,200.501737
+L2.E1.UTILISASI,s=simpan,2027-02,0.709292
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-02,1114.983240
+L2.E1.UTILISASI,s=ambil dan kemas,2027-02,0.828844
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-02,1472.333333
+L2.E1.UTILISASI,s=muat dan kirim,2027-02,0.958550
+L2.E1.JAM_ORANG,s=retur,2027-02,91.793598
+L2.E1.UTILISASI,s=retur,2027-02,0.478092
+L2.E1.UTIL_RUANG,,2027-02,0.657594
+L2.E1.STOK_TARGET,p=barang cepat laku,2027-02,14020.238400
+L2.E1.BELI_UNIT,p=barang cepat laku,2027-02,21424.586889
+L2.E1.STOK_UNIT,p=barang cepat laku,2027-02,14020.238400
+L2.E1.BELI_RP,p=barang cepat laku,2027-02,402782233.510432
+L2.E1.RABAT_BELI_RP,p=barang cepat laku,2027-02,8458426.903719
+L2.E1.KLAIM_TERIMA_RP,p=barang cepat laku,2027-02,3222257.868083
+L2.E1.PP_RP,p=barang cepat laku,2027-02,0.000000
+L2.E1.HPP_UNIT,p=barang cepat laku,2027-02,18445.458323
+L2.E1.HPP_BARANG,p=barang cepat laku,2027-02,348640252.466801
+L2.E1.SALDO_DAGANG,p=barang cepat laku,2027-02,258609723.081247
+L2.E1.PENYISIHAN_SALDO,p=barang cepat laku,2027-02,1551658.338487
+L2.E1.INSENTIF_RP,p=barang cepat laku,2027-02,3848754.000000
+L2.E1.KLAIM_BARANG,p=barang cepat laku,2027-02,947985.755918
+L2.E1.STOK_TARGET,p=barang menengah,2027-02,5762.705143
+L2.E1.BELI_UNIT,p=barang menengah,2027-02,8238.584283
+L2.E1.STOK_UNIT,p=barang menengah,2027-02,5762.705143
+L2.E1.BELI_RP,p=barang menengah,2027-02,371560151.169461
+L2.E1.RABAT_BELI_RP,p=barang menengah,2027-02,6966752.834427
+L2.E1.KLAIM_TERIMA_RP,p=barang menengah,2027-02,2229360.907017
+L2.E1.PP_RP,p=barang menengah,2027-02,6078812.903226
+L2.E1.HPP_UNIT,p=barang menengah,2027-02,43980.722820
+L2.E1.HPP_BARANG,p=barang menengah,2027-02,371407155.502982
+L2.E1.SALDO_DAGANG,p=barang menengah,2027-02,253447937.583867
+L2.E1.PENYISIHAN_SALDO,p=barang menengah,2027-02,3801719.063758
+L2.E1.INSENTIF_RP,p=barang menengah,2027-02,4282800.000000
+L2.E1.KLAIM_BARANG,p=barang menengah,2027-02,1062824.777539
+L2.E1.STOK_TARGET,p=barang lambat,2027-02,1973.940500
+L2.E1.BELI_UNIT,p=barang lambat,2027-02,1758.621317
+L2.E1.STOK_UNIT,p=barang lambat,2027-02,1973.940500
+L2.E1.BELI_RP,p=barang lambat,2027-02,145965569.272177
+L2.E1.RABAT_BELI_RP,p=barang lambat,2027-02,1970535.185174
+L2.E1.KLAIM_TERIMA_RP,p=barang lambat,2027-02,1167724.554177
+L2.E1.PP_RP,p=barang lambat,2027-02,0.000000
+L2.E1.HPP_UNIT,p=barang lambat,2027-02,82256.527110
+L2.E1.HPP_BARANG,p=barang lambat,2027-02,146476515.154815
+L2.E1.SALDO_DAGANG,p=barang lambat,2027-02,162369490.250842
+L2.E1.PENYISIHAN_SALDO,p=barang lambat,2027-02,12989559.220067
+L2.E1.INSENTIF_RP,p=barang lambat,2027-02,0.000000
+L2.E1.KLAIM_BARANG,p=barang lambat,2027-02,312457.521660
+L2.E1.STOK_TARGET,p=barang proyek,2027-02,3464.503429
+L2.E1.BELI_UNIT,p=barang proyek,2027-02,2363.326680
+L2.E1.STOK_UNIT,p=barang proyek,2027-02,3464.503429
+L2.E1.BELI_RP,p=barang proyek,2027-02,352135675.368423
+L2.E1.RABAT_BELI_RP,p=barang proyek,2027-02,6074340.400105
+L2.E1.KLAIM_TERIMA_RP,p=barang proyek,2027-02,1408542.701474
+L2.E1.PP_RP,p=barang proyek,2027-02,0.000000
+L2.E1.HPP_UNIT,p=barang proyek,2027-02,146140.361292
+L2.E1.HPP_BARANG,p=barang proyek,2027-02,376606657.238851
+L2.E1.SALDO_DAGANG,p=barang proyek,2027-02,506303782.748376
+L2.E1.PENYISIHAN_SALDO,p=barang proyek,2027-02,15189113.482451
+L2.E1.INSENTIF_RP,p=barang proyek,2027-02,0.000000
+L2.E1.KLAIM_BARANG,p=barang proyek,2027-02,771851.191006
+L2.E1.KLAIM_TERHITUNG,r=prinsipal utama,2027-02,36284639.298966
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal utama,2027-02,55398868.929672
+L2.E1.KLAIM_TERHITUNG,r=prinsipal pendukung,2027-02,12518788.204559
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal pendukung,2027-02,12071688.625825
+L2.E1.SALDO_PEMBIAYAAN,,2027-02,301862738.449440
+L2.E1.UPAH_VARIABEL,,2027-02,59503776.020022
+L2.E1.FAKTOR_SERAP,,2027-02,1.000000
+L2.E1.IDLE,,2027-02,0.000000
+L2.E1.OVH_GERAK,p=barang cepat laku,2027-02,8020920.693299
+L2.E1.OVH_PRODUK,p=barang cepat laku,2027-02,70823012.112291
+L2.E1.UPAH_PRODUK,p=barang cepat laku,2027-02,61900663.860306
+L2.E1.OVH_GERAK,p=barang menengah,2027-02,4098337.025210
+L2.E1.OVH_PRODUK,p=barang menengah,2027-02,36589934.778713
+L2.E1.UPAH_PRODUK,p=barang menengah,2027-02,29370049.234356
+L2.E1.OVH_GERAK,p=barang lambat,2027-02,1046567.622410
+L2.E1.OVH_PRODUK,p=barang lambat,2027-02,10657623.258774
+L2.E1.UPAH_PRODUK,p=barang lambat,2027-02,7252976.874503
+L2.E1.OVH_GERAK,p=barang proyek,2027-02,2337834.894337
+L2.E1.OVH_PRODUK,p=barang proyek,2027-02,22400645.625188
+L2.E1.UPAH_PRODUK,p=barang proyek,2027-02,12730806.050857
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=toko dan pengecer,2027-03,9255.708000
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=toko dan pengecer,2027-03,282299094.000000
+L2.E1.DISKON,p=barang cepat laku|c=toko dan pengecer,2027-03,5645981.880000
+L2.E1.RETUR,p=barang cepat laku|c=toko dan pengecer,2027-03,4108298.714982
+L2.E1.PDPT_NETO,p=barang cepat laku|c=toko dan pengecer,2027-03,269778282.283818
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=toko dan pengecer,2027-03,0.970200
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=toko dan pengecer,2027-03,0.015000
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=proyek dan kontraktor,2027-03,789.488000
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=proyek dan kontraktor,2027-03,22500408.000000
+L2.E1.DISKON,p=barang cepat laku|c=proyek dan kontraktor,2027-03,1125020.400000
+L2.E1.RETUR,p=barang cepat laku|c=proyek dan kontraktor,2027-03,213753.876000
+L2.E1.PDPT_NETO,p=barang cepat laku|c=proyek dan kontraktor,2027-03,21161633.724000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=proyek dan kontraktor,2027-03,0.931000
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=proyek dan kontraktor,2027-03,0.010000
+L2.E1.VOL_JUAL_BP,p=barang cepat laku|c=grosir,2027-03,6311.748800
+L2.E1.PDPT_KOTOR,p=barang cepat laku|c=grosir,2027-03,173573092.000000
+L2.E1.DISKON,p=barang cepat laku|c=grosir,2027-03,12150116.440000
+L2.E1.RETUR,p=barang cepat laku|c=grosir,2027-03,3712728.437880
+L2.E1.PDPT_NETO,p=barang cepat laku|c=grosir,2027-03,157710247.122120
+L3.OPS27.PEMENUHAN_GABUNG,p=barang cepat laku|c=grosir,2027-03,0.960400
+L3.OPS27.RETUR_TOTAL,p=barang cepat laku|c=grosir,2027-03,0.023000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=toko dan pengecer,2027-03,3928.953600
+L2.E1.PDPT_KOTOR,p=barang menengah|c=toko dan pengecer,2027-03,267168844.800000
+L2.E1.DISKON,p=barang menengah|c=toko dan pengecer,2027-03,5343376.896000
+L2.E1.RETUR,p=barang menengah|c=toko dan pengecer,2027-03,3403731.082752
+L2.E1.PDPT_NETO,p=barang menengah|c=toko dan pengecer,2027-03,258421736.821248
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=toko dan pengecer,2027-03,0.950400
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=toko dan pengecer,2027-03,0.013000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=proyek dan kontraktor,2027-03,1111.728000
+L2.E1.PDPT_KOTOR,p=barang menengah|c=proyek dan kontraktor,2027-03,73374048.000000
+L2.E1.DISKON,p=barang menengah|c=proyek dan kontraktor,2027-03,3668702.400000
+L2.E1.RETUR,p=barang menengah|c=proyek dan kontraktor,2027-03,557642.764800
+L2.E1.PDPT_NETO,p=barang menengah|c=proyek dan kontraktor,2027-03,69147702.835200
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=proyek dan kontraktor,2027-03,0.912000
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=proyek dan kontraktor,2027-03,0.008000
+L2.E1.VOL_JUAL_BP,p=barang menengah|c=grosir,2027-03,2293.670400
+L2.E1.PDPT_KOTOR,p=barang menengah|c=grosir,2027-03,146794905.600000
+L2.E1.DISKON,p=barang menengah|c=grosir,2027-03,10275643.392000
+L2.E1.RETUR,p=barang menengah|c=grosir,2027-03,2554957.992223
+L2.E1.PDPT_NETO,p=barang menengah|c=grosir,2027-03,131916515.282657
+L3.OPS27.PEMENUHAN_GABUNG,p=barang menengah|c=grosir,2027-03,0.940800
+L3.OPS27.RETUR_TOTAL,p=barang menengah|c=grosir,2027-03,0.019000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=toko dan pengecer,2027-03,917.175600
+L2.E1.PDPT_KOTOR,p=barang lambat|c=toko dan pengecer,2027-03,126570232.800000
+L2.E1.DISKON,p=barang lambat|c=toko dan pengecer,2027-03,2531404.656000
+L2.E1.RETUR,p=barang lambat|c=toko dan pengecer,2027-03,1364427.109584
+L2.E1.PDPT_NETO,p=barang lambat|c=toko dan pengecer,2027-03,122674401.034416
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=toko dan pengecer,2027-03,0.910800
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=toko dan pengecer,2027-03,0.011000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=proyek dan kontraktor,2027-03,221.996000
+L2.E1.PDPT_KOTOR,p=barang lambat|c=proyek dan kontraktor,2027-03,29303472.000000
+L2.E1.DISKON,p=barang lambat|c=proyek dan kontraktor,2027-03,1465173.600000
+L2.E1.RETUR,p=barang lambat|c=proyek dan kontraktor,2027-03,167029.790400
+L2.E1.PDPT_NETO,p=barang lambat|c=proyek dan kontraktor,2027-03,27671268.609600
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=proyek dan kontraktor,2027-03,0.874000
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=proyek dan kontraktor,2027-03,0.006000
+L2.E1.VOL_JUAL_BP,p=barang lambat|c=grosir,2027-03,439.980800
+L2.E1.PDPT_KOTOR,p=barang lambat|c=grosir,2027-03,56317542.400000
+L2.E1.DISKON,p=barang lambat|c=grosir,2027-03,3942227.968000
+L2.E1.RETUR,p=barang lambat|c=grosir,2027-03,1257007.546368
+L2.E1.PDPT_NETO,p=barang lambat|c=grosir,2027-03,51118306.885632
+L3.OPS27.PEMENUHAN_GABUNG,p=barang lambat|c=grosir,2027-03,0.901600
+L3.OPS27.RETUR_TOTAL,p=barang lambat|c=grosir,2027-03,0.024000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=toko dan pengecer,2027-03,159.885000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=toko dan pengecer,2027-03,36453780.000000
+L2.E1.DISKON,p=barang proyek|c=toko dan pengecer,2027-03,729075.600000
+L2.E1.RETUR,p=barang proyek|c=toko dan pengecer,2027-03,607319.974800
+L2.E1.PDPT_NETO,p=barang proyek|c=toko dan pengecer,2027-03,35117384.425200
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=toko dan pengecer,2027-03,0.940500
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=toko dan pengecer,2027-03,0.017000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=proyek dan kontraktor,2027-03,1817.635000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=proyek dan kontraktor,2027-03,396244430.000000
+L2.E1.DISKON,p=barang proyek|c=proyek dan kontraktor,2027-03,19812221.500000
+L2.E1.RETUR,p=barang proyek|c=proyek dan kontraktor,2027-03,4517186.502000
+L2.E1.PDPT_NETO,p=barang proyek|c=proyek dan kontraktor,2027-03,371915021.998000
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=proyek dan kontraktor,2027-03,0.902500
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=proyek dan kontraktor,2027-03,0.012000
+L2.E1.VOL_JUAL_BP,p=barang proyek|c=grosir,2027-03,227.164000
+L2.E1.PDPT_KOTOR,p=barang proyek|c=grosir,2027-03,48158768.000000
+L2.E1.DISKON,p=barang proyek|c=grosir,2027-03,3371113.760000
+L2.E1.RETUR,p=barang proyek|c=grosir,2027-03,671814.813600
+L2.E1.PDPT_NETO,p=barang proyek|c=grosir,2027-03,44115839.426400
+L3.OPS27.PEMENUHAN_GABUNG,p=barang proyek|c=grosir,2027-03,0.931000
+L3.OPS27.RETUR_TOTAL,p=barang proyek|c=grosir,2027-03,0.015000
+L2.E1.BIAYA_SALURAN,c=toko dan pengecer,2027-03,0.000000
+L2.E1.TRIP,c=toko dan pengecer,2027-03,122.000000
+L2.E1.BIAYA_KIRIM,c=toko dan pengecer,2027-03,17777650.860960
+L3.OPS27.UNIT_PER_PESANAN,c=toko dan pengecer,2027-03,5.844968
+L3.OPS27.BERAT_RATA,c=toko dan pengecer,2027-03,7.412927
+L3.OPS27.MUAT_UNIT,c=toko dan pengecer,2027-03,269.798949
+L2.E1.BIAYA_SALURAN,c=proyek dan kontraktor,2027-03,0.000000
+L2.E1.TRIP,c=proyek dan kontraktor,2027-03,25.400000
+L2.E1.BIAYA_KIRIM,c=proyek dan kontraktor,2027-03,16281383.114960
+L3.OPS27.UNIT_PER_PESANAN,c=proyek dan kontraktor,2027-03,31.030291
+L3.OPS27.BERAT_RATA,c=proyek dan kontraktor,2027-03,23.116873
+L3.OPS27.MUAT_UNIT,c=proyek dan kontraktor,2027-03,173.033783
+L2.E1.BIAYA_SALURAN,c=grosir,2027-03,3848609.087168
+L2.E1.TRIP,c=grosir,2027-03,27.500000
+L2.E1.BIAYA_KIRIM,c=grosir,2027-03,17429409.053500
+L3.OPS27.UNIT_PER_PESANAN,c=grosir,2027-03,28.098679
+L3.OPS27.BERAT_RATA,c=grosir,2027-03,7.568750
+L3.OPS27.MUAT_UNIT,c=grosir,2027-03,528.488843
+L3.OPS27.JAM_AWAK_UNIT,,2027-03,0.051194
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=terima,2027-03,12283.911899
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=simpan,2027-03,12429.862260
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=ambil dan kemas,2027-03,16356.944800
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=muat dan kirim,2027-03,14721.250320
+L2.E1.UNIT_AKTIVITAS,p=barang cepat laku|s=retur,2027-03,291.900722
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=terima,2027-03,6766.666290
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=simpan,2027-03,6818.441269
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=ambil dan kemas,2027-03,7334.352000
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=muat dan kirim,2027-03,6600.916800
+L2.E1.UNIT_AKTIVITAS,p=barang menengah|s=retur,2027-03,103.549958
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=terima,2027-03,1404.160484
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=simpan,2027-03,1415.150708
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=ambil dan kemas,2027-03,1579.152400
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=muat dan kirim,2027-03,1421.237160
+L2.E1.UNIT_AKTIVITAS,p=barang lambat|s=retur,2027-03,21.980447
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=terima,2027-03,1863.565967
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=simpan,2027-03,1877.534529
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=ambil dan kemas,2027-03,2204.684000
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=muat dan kirim,2027-03,1984.215600
+L2.E1.UNIT_AKTIVITAS,p=barang proyek|s=retur,2027-03,27.937125
+L2.E1.JAM_ORANG,s=terima,2027-03,332.897126
+L2.E1.UTILISASI,s=terima,2027-03,0.470612
+L2.E1.JAM_ORANG,s=simpan,2027-03,136.911579
+L2.E1.UTILISASI,s=simpan,2027-03,0.433481
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-03,950.753562
+L2.E1.UTILISASI,s=ambil dan kemas,2027-03,0.652306
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-03,1265.900000
+L2.E1.UTILISASI,s=muat dan kirim,2027-03,0.760757
+L2.E1.JAM_ORANG,s=retur,2027-03,78.371349
+L2.E1.UTILISASI,s=retur,2027-03,0.376785
+L2.E1.UTIL_RUANG,,2027-03,0.564643
+L2.E1.STOK_TARGET,p=barang cepat laku,2027-03,10025.224232
+L2.E1.BELI_UNIT,p=barang cepat laku,2027-03,12283.911899
+L2.E1.STOK_UNIT,p=barang cepat laku,2027-03,10025.224232
+L2.E1.BELI_RP,p=barang cepat laku,2027-03,235851108.452479
+L2.E1.RABAT_BELI_RP,p=barang cepat laku,2027-03,4952873.277502
+L2.E1.KLAIM_TERIMA_RP,p=barang cepat laku,2027-03,1886808.867620
+L2.E1.PP_RP,p=barang cepat laku,2027-03,0.000000
+L2.E1.HPP_UNIT,p=barang cepat laku,2027-03,18607.318966
+L2.E1.HPP_BARANG,p=barang cepat laku,2027-03,298927399.347608
+L2.E1.SALDO_DAGANG,p=barang cepat laku,2027-03,186542544.990840
+L2.E1.PENYISIHAN_SALDO,p=barang cepat laku,2027-03,1119255.269945
+L2.E1.INSENTIF_RP,p=barang cepat laku,2027-03,3271388.960000
+L2.E1.KLAIM_BARANG,p=barang cepat laku,2027-03,814723.477196
+L2.E1.STOK_TARGET,p=barang menengah,2027-03,5205.024000
+L2.E1.BELI_UNIT,p=barang menengah,2027-03,6766.666290
+L2.E1.STOK_UNIT,p=barang menengah,2027-03,5205.024000
+L2.E1.BELI_RP,p=barang menengah,2027-03,305176649.684834
+L2.E1.RABAT_BELI_RP,p=barang menengah,2027-03,5722062.181591
+L2.E1.KLAIM_TERIMA_RP,p=barang menengah,2027-03,1831059.898109
+L2.E1.PP_RP,p=barang menengah,2027-03,0.000000
+L2.E1.HPP_UNIT,p=barang menengah,2027-03,44125.354367
+L2.E1.HPP_BARANG,p=barang menengah,2027-03,319061702.443410
+L2.E1.SALDO_DAGANG,p=barang menengah,2027-03,229673528.488872
+L2.E1.PENYISIHAN_SALDO,p=barang menengah,2027-03,3445102.927333
+L2.E1.INSENTIF_RP,p=barang menengah,2027-03,3667176.000000
+L2.E1.KLAIM_BARANG,p=barang menengah,2027-03,913835.721818
+L2.E1.STOK_TARGET,p=barang lambat,2027-03,1782.914000
+L2.E1.BELI_UNIT,p=barang lambat,2027-03,1404.160484
+L2.E1.STOK_UNIT,p=barang lambat,2027-03,1782.914000
+L2.E1.BELI_RP,p=barang lambat,2027-03,116545320.211492
+L2.E1.RABAT_BELI_RP,p=barang lambat,2027-03,1573361.822855
+L2.E1.KLAIM_TERIMA_RP,p=barang lambat,2027-03,932362.561692
+L2.E1.PP_RP,p=barang lambat,2027-03,0.000000
+L2.E1.HPP_UNIT,p=barang lambat,2027-03,82096.806485
+L2.E1.HPP_BARANG,p=barang lambat,2027-03,127838844.506207
+L2.E1.SALDO_DAGANG,p=barang lambat,2027-03,146371545.637944
+L2.E1.PENYISIHAN_SALDO,p=barang lambat,2027-03,11709723.651035
+L2.E1.INSENTIF_RP,p=barang lambat,2027-03,0.000000
+L2.E1.KLAIM_BARANG,p=barang lambat,2027-03,270678.673110
+L2.E1.STOK_TARGET,p=barang proyek,2027-03,3129.228903
+L2.E1.BELI_UNIT,p=barang proyek,2027-03,1863.565967
+L2.E1.STOK_UNIT,p=barang proyek,2027-03,3129.228903
+L2.E1.BELI_RP,p=barang proyek,2027-03,277671329.075662
+L2.E1.RABAT_BELI_RP,p=barang proyek,2027-03,4789830.426555
+L2.E1.KLAIM_TERIMA_RP,p=barang proyek,2027-03,1110685.316303
+L2.E1.PP_RP,p=barang proyek,2027-03,0.000000
+L2.E1.HPP_UNIT,p=barang proyek,2027-03,146237.714405
+L2.E1.HPP_BARANG,p=barang proyek,2027-03,318322487.837975
+L2.E1.SALDO_DAGANG,p=barang proyek,2027-03,457611282.657445
+L2.E1.PENYISIHAN_SALDO,p=barang proyek,2027-03,13728338.479723
+L2.E1.INSENTIF_RP,p=barang proyek,2027-03,0.000000
+L2.E1.KLAIM_BARANG,p=barang proyek,2027-03,653673.809127
+L2.E1.KLAIM_TERHITUNG,r=prinsipal utama,2027-03,23698069.984643
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal utama,2027-03,32680402.962693
+L2.E1.KLAIM_TERHITUNG,r=prinsipal pendukung,2027-03,8692451.008834
+L2.E1.PIUTANG_PRINSIPAL,r=prinsipal pendukung,2027-03,7570844.427049
+L2.E1.SALDO_PEMBIAYAAN,,2027-03,272717105.020106
+L2.E1.UPAH_VARIABEL,,2027-03,49234525.790468
+L2.E1.FAKTOR_SERAP,,2027-03,0.895008
+L2.E1.IDLE,,2027-03,11607981.479244
+L2.E1.OVH_GERAK,p=barang cepat laku,2027-03,5979452.119519
+L2.E1.OVH_PRODUK,p=barang cepat laku,2027-03,60966656.055065
+L2.E1.UPAH_PRODUK,p=barang cepat laku,2027-03,54702816.041859
+L2.E1.OVH_GERAK,p=barang menengah,2027-03,3475966.908506
+L2.E1.OVH_PRODUK,p=barang menengah,2027-03,34328482.684822
+L2.E1.UPAH_PRODUK,p=barang menengah,2027-03,27676690.223631
+L2.E1.OVH_GERAK,p=barang lambat,2027-03,892140.577645
+L2.E1.OVH_PRODUK,p=barang lambat,2027-03,9997763.427117
+L2.E1.UPAH_PRODUK,p=barang lambat,2027-03,6892972.579639
+L2.E1.OVH_GERAK,p=barang proyek,2027-03,1945567.145979
+L2.E1.OVH_PRODUK,p=barang proyek,2027-03,20554228.265111
+L2.E1.UPAH_PRODUK,p=barang proyek,2027-03,11712766.945338

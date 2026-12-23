@@ -1,0 +1,40 @@
+id,dimensi,satuan,label_id
+L2.E11.SERAH_UNIT,"r,y",unit,Unit diserahterimakan dalam bulan
+L2.E11.STOK_TERJUAL,"r,y",unit,Unit terjual belum serah akhir bulan
+L2.E11.KUM_JUAL,"r,y",unit,Unit terjual kumulatif neto pembatalan
+L2.E11.PEN_UM,"r,y",Rp,Uang muka dan angsuran diterima dari pembeli
+L2.E11.UM_KUM,"r,y",Rp,Uang muka pembeli terkumpul belum diakui
+L2.E11.AKRESI,"r,y",Rp,Beban pendanaan atas uang muka lebih dari setahun
+L2.E11.PCT_SELESAI,r,%,Persentase penyelesaian menurut tagihan kontraktor terhadap nilai kontrak
+L2.E11.PDPT_PROPERTI,"r,y",Rp,Pendapatan penjualan properti
+L2.E11.KPR_TAHAN_SALDO,"r,y",Rp,Dana KPR ditahan bank penyalur
+L2.E11.TAGIHAN_SISA,"r,y",Rp,Sisa tagihan ke pembeli saat serah belum dilunasi
+L2.E11.KAS_DITERIMA,"r,y",Rp,Kas diterima dari pembeli dan bank penyalur
+L2.E11.ASET_KONTRAK,"r,y",Rp,Aset kontrak penjualan unit
+L2.E11.LIAB_KONTRAK,"r,y",Rp,Liabilitas kontrak penjualan unit
+L2.E11.UTANG_REFUND,"r,y",Rp,Utang pengembalian uang pembeli
+L2.E11.PDPT_HANGUS,"r,y",Rp,Pendapatan uang hangus dan akresi atas pembatalan
+L2.E11.BANK_RP,r,Rp,Persediaan tanah cadangan
+L2.E11.KEMBANG_RP,r,Rp,Persediaan tanah dalam pengembangan
+L2.E11.RE_RP,r,Rp,Persediaan real estat dalam pembangunan dan siap jual
+L2.E11.UTANG_KONTRAKTOR,r,Rp,Utang kontraktor termasuk PPN setelah retensi dan uang muka
+L2.E11.UTANG_RETENSI,r,Rp,Utang retensi kontraktor
+L2.E11.EST_BIAYA,r,Rp,Estimasi total biaya proyek
+L2.E11.BIAYA_UNIT,"r,y",Rp/unit,Biaya per unit menurut nilai jual relatif
+L2.E11.HPP_PROPERTI,"r,y",Rp,Beban pokok penjualan properti
+L2.E11.BUNGA_KAP_TOTAL,-,Rp,Bunga dikapitalisasi total
+L2.E11.ASET_KOMISI,"r,y",Rp,Aset biaya memperoleh kontrak (komisi)
+L2.E11.CAD_NRV,"r,y",Rp,Cadangan penurunan nilai persediaan real estat
+L2.E11.PROVISI_GARANSI,r,Rp,Provisi garansi bangunan
+L2.E11.FAKTOR_SERAP,-,x,Faktor serap biaya tetap menurut luas lokasi aktif
+L2.E11.IDLE,-,Rp,Overhead proyek tidak terserap
+L2.E11.OVH_KAPITAL,r,Rp,Overhead proyek dikapitalisasi ke real estat
+L2.E11.IF_KOREKSI_FISKAL,-,Rp,Ekspor: koreksi fiskal pendapatan final
+L2.E5.OKUPANSI_TOTAL,-,%,Okupansi seluruh tipe
+L2.E5.PDPT_NETO_KANAL,c,Rp,Pendapatan bersih per kanal
+L2.E5.SELISIH_SEWA,c,Rp,Selisih sewa garis lurus
+L2.E5.SALDO_INSENTIF,c,Rp,Saldo insentif ditangguhkan
+L2.E5.SALDO_MUKA,c,Rp,Pendapatan diterima di muka
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe
+L2.IF.PDPT_INTERNAL,-,Rp,Antarmuka: pendapatan internal grup

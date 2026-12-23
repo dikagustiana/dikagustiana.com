@@ -1,0 +1,308 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.06
+L2.E8.PORSI_PERAN,r=inspektur lapangan,*,0.6
+L2.E8.PORSI_PERAN,r=penyusun laporan dan reviewer,*,0.4
+L2.E8.HC_HARIAN_R,r=inspektur lapangan,*,2
+L2.E8.JAM_SHIFT,r=inspektur lapangan,*,8
+L2.E8.JAM_SHIFT,r=penyusun laporan dan reviewer,*,8
+L2.E8.HARI_ABSEN,r=inspektur lapangan,*,2
+L2.E8.HARI_ABSEN,r=penyusun laporan dan reviewer,*,1
+L2.E8.JAM_LEMBUR,r=inspektur lapangan,*,120
+L2.E8.JAM_LEMBUR,r=penyusun laporan dan reviewer,*,40
+L2.E8.UNIT_ALAT,s=alat ultrasonik,*,5
+L2.E8.UNIT_ALAT,s=kalibrator,*,2
+L2.E8.UNIT_ALAT,s=alat ukur lapangan,*,10
+L2.E8.JAM_OPERASI_ALAT,s=alat ultrasonik,*,8
+L2.E8.JAM_OPERASI_ALAT,s=kalibrator,*,6
+L2.E8.JAM_OPERASI_ALAT,s=alat ukur lapangan,*,8
+L2.E8.HENTI_ALAT_PCT,s=alat ultrasonik,*,0.1
+L2.E8.HENTI_ALAT_PCT,s=kalibrator,*,0.05
+L2.E8.HENTI_ALAT_PCT,s=alat ukur lapangan,*,0.15
+L3.OPS54.PENUGASAN,p=survei kargo|c=kontrak kerangka,2027-01,70
+L3.OPS54.PENUGASAN,p=survei kargo|c=kontrak kerangka,2027-02,60
+L3.OPS54.PENUGASAN,p=survei kargo|c=kontrak kerangka,2027-03,72
+L3.OPS54.PENUGASAN,p=survei kargo|c=penugasan sekali jalan,2027-01,45
+L3.OPS54.PENUGASAN,p=survei kargo|c=penugasan sekali jalan,2027-02,38
+L3.OPS54.PENUGASAN,p=survei kargo|c=penugasan sekali jalan,2027-03,48
+L3.OPS54.PENUGASAN,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-01,110
+L3.OPS54.PENUGASAN,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-02,95
+L3.OPS54.PENUGASAN,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,2027-03,115
+L3.OPS54.PENUGASAN,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-01,60
+L3.OPS54.PENUGASAN,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-02,50
+L3.OPS54.PENUGASAN,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,2027-03,62
+L3.OPS54.PENUGASAN,p=pengujian tanpa rusak|c=kontrak kerangka,2027-01,30
+L3.OPS54.PENUGASAN,p=pengujian tanpa rusak|c=kontrak kerangka,2027-02,26
+L3.OPS54.PENUGASAN,p=pengujian tanpa rusak|c=kontrak kerangka,2027-03,32
+L3.OPS54.PENUGASAN,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-01,15
+L3.OPS54.PENUGASAN,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-02,12
+L3.OPS54.PENUGASAN,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-03,16
+L3.OPS54.PENUGASAN,p=sertifikasi sistem|c=kontrak kerangka,2027-01,8
+L3.OPS54.PENUGASAN,p=sertifikasi sistem|c=kontrak kerangka,2027-02,7
+L3.OPS54.PENUGASAN,p=sertifikasi sistem|c=kontrak kerangka,2027-03,9
+L3.OPS54.PENUGASAN,p=sertifikasi sistem|c=penugasan sekali jalan,2027-01,5
+L3.OPS54.PENUGASAN,p=sertifikasi sistem|c=penugasan sekali jalan,2027-02,4
+L3.OPS54.PENUGASAN,p=sertifikasi sistem|c=penugasan sekali jalan,2027-03,5
+L3.OPS54.HARI_PER_PENUGASAN,p=survei kargo,*,2
+L3.OPS54.HARI_PER_PENUGASAN,p=inspeksi teknis dan riksa uji keselamatan kerja,*,1
+L3.OPS54.HARI_PER_PENUGASAN,p=pengujian tanpa rusak,*,3
+L3.OPS54.HARI_PER_PENUGASAN,p=sertifikasi sistem,*,4
+L3.OPS54.PENUGASAN_TOLAK,p=survei kargo|c=penugasan sekali jalan,2027-01,5
+L3.OPS54.PENUGASAN_TOLAK,p=survei kargo|c=penugasan sekali jalan,2027-02,3
+L3.OPS54.PENUGASAN_TOLAK,p=survei kargo|c=penugasan sekali jalan,2027-03,4
+L3.OPS54.PENUGASAN_TOLAK,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-01,1
+L3.OPS54.PENUGASAN_TOLAK,p=pengujian tanpa rusak|c=penugasan sekali jalan,2027-03,2
+L2.E8.VOL_TAK_TAGIH,p=pengujian tanpa rusak|c=kontrak kerangka,2027-01,6
+L2.E8.VOL_TAK_TAGIH,p=pengujian tanpa rusak|c=kontrak kerangka,2027-02,4
+L2.E8.VOL_TAK_TAGIH,p=pengujian tanpa rusak|c=kontrak kerangka,2027-03,6
+L3.OPS54.TARIF_HARI,p=survei kargo|c=kontrak kerangka,*,3500000
+L3.OPS54.TARIF_HARI,p=survei kargo|c=penugasan sekali jalan,*,4000000
+L3.OPS54.TARIF_HARI,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,*,3000000
+L3.OPS54.TARIF_HARI,p=inspeksi teknis dan riksa uji keselamatan kerja|c=penugasan sekali jalan,*,3500000
+L3.OPS54.TARIF_HARI,p=pengujian tanpa rusak|c=kontrak kerangka,*,4500000
+L3.OPS54.TARIF_HARI,p=pengujian tanpa rusak|c=penugasan sekali jalan,*,5000000
+L3.OPS54.TARIF_HARI,p=sertifikasi sistem|c=kontrak kerangka,*,6000000
+L3.OPS54.TARIF_HARI,p=sertifikasi sistem|c=penugasan sekali jalan,*,7000000
+L3.OPS54.JAM_TUNGGU_TAGIH,p=survei kargo,*,1.5
+L3.OPS54.TARIF_TUNGGU_JAM,p=survei kargo|c=kontrak kerangka,*,150000
+L3.OPS54.TARIF_TUNGGU_JAM,p=survei kargo|c=penugasan sekali jalan,*,200000
+L2.E8.DISKON_PCT,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,*,0.05
+L2.E8.DISKON_PCT,p=sertifikasi sistem|c=kontrak kerangka,*,0.03
+L3.OPS54.POTONGAN_SLA_L3,p=inspeksi teknis dan riksa uji keselamatan kerja|c=kontrak kerangka,*,0.02
+L3.OPS54.POTONGAN_SLA_L3,p=pengujian tanpa rusak|c=penugasan sekali jalan,*,0.015
+L3.OPS54.DINAS_TAGIH_PCT,p=survei kargo,*,0.6
+L3.OPS54.DINAS_TAGIH_PCT,p=pengujian tanpa rusak,*,0.5
+L2.E8.BEBAN_JUAL_LAIN,c=penugasan sekali jalan,2027-01,8000000
+L2.E8.BEBAN_JUAL_LAIN,c=penugasan sekali jalan,2027-02,6000000
+L2.E8.BEBAN_JUAL_LAIN,c=penugasan sekali jalan,2027-03,9000000
+L2.E8.HARI_BELUM_TAGIH,c=kontrak kerangka,*,10
+L2.E8.HARI_BELUM_TAGIH,c=penugasan sekali jalan,*,5
+L2.E8.UM_KONTRAK_TERIMA,c=kontrak kerangka,2027-01,1200000000
+L2.E8.UM_KONTRAK_TERIMA,c=kontrak kerangka,2027-03,300000000
+L3.OPS54.JAM_LAPANGAN_HARI,p=survei kargo|r=inspektur lapangan,*,8
+L3.OPS54.JAM_LAPANGAN_HARI,p=inspeksi teknis dan riksa uji keselamatan kerja|r=inspektur lapangan,*,8
+L3.OPS54.JAM_LAPANGAN_HARI,p=pengujian tanpa rusak|r=inspektur lapangan,*,8
+L3.OPS54.JAM_LAPANGAN_HARI,p=sertifikasi sistem|r=inspektur lapangan,*,7
+L3.OPS54.JAM_PENYUSUNAN,p=survei kargo|r=inspektur lapangan,*,2
+L3.OPS54.JAM_PENYUSUNAN,p=survei kargo|r=penyusun laporan dan reviewer,*,4
+L3.OPS54.JAM_PENYUSUNAN,p=inspeksi teknis dan riksa uji keselamatan kerja|r=inspektur lapangan,*,3
+L3.OPS54.JAM_PENYUSUNAN,p=inspeksi teknis dan riksa uji keselamatan kerja|r=penyusun laporan dan reviewer,*,6
+L3.OPS54.JAM_PENYUSUNAN,p=pengujian tanpa rusak|r=inspektur lapangan,*,4
+L3.OPS54.JAM_PENYUSUNAN,p=pengujian tanpa rusak|r=penyusun laporan dan reviewer,*,8
+L3.OPS54.JAM_PENYUSUNAN,p=sertifikasi sistem|r=inspektur lapangan,*,4
+L3.OPS54.JAM_PENYUSUNAN,p=sertifikasi sistem|r=penyusun laporan dan reviewer,*,12
+L3.OPS54.JAM_REVIEW,p=survei kargo|r=penyusun laporan dan reviewer,*,1
+L3.OPS54.JAM_REVIEW,p=inspeksi teknis dan riksa uji keselamatan kerja|r=penyusun laporan dan reviewer,*,2
+L3.OPS54.JAM_REVIEW,p=pengujian tanpa rusak|r=inspektur lapangan,*,1
+L3.OPS54.JAM_REVIEW,p=pengujian tanpa rusak|r=penyusun laporan dan reviewer,*,3
+L3.OPS54.JAM_REVIEW,p=sertifikasi sistem|r=penyusun laporan dan reviewer,*,4
+L3.OPS54.JAM_REVISI,p=inspeksi teknis dan riksa uji keselamatan kerja,*,1
+L3.OPS54.JAM_REVISI,p=pengujian tanpa rusak,*,2
+L3.OPS54.JAM_REVISI,p=sertifikasi sistem,*,2
+L3.OPS54.PORSI_PERJALANAN,p=survei kargo,*,0.05
+L3.OPS54.PORSI_PERJALANAN,p=inspeksi teknis dan riksa uji keselamatan kerja,*,0.08
+L3.OPS54.PORSI_PERJALANAN,p=pengujian tanpa rusak,*,0.05
+L3.OPS54.PORSI_PERJALANAN,p=sertifikasi sistem,*,0.02
+L3.OPS54.TUNGGU_TAK_TAGIH_PCT,p=survei kargo,*,0.03
+L2.E8.QC_PCT,p=inspeksi teknis dan riksa uji keselamatan kerja,*,0.02
+L2.E8.QC_PCT,p=pengujian tanpa rusak,*,0.03
+L2.E8.QC_PCT,p=sertifikasi sistem,*,0.05
+L3.OPS54.HARI_ALAT,p=survei kargo|s=alat ukur lapangan,*,2
+L3.OPS54.HARI_ALAT,p=inspeksi teknis dan riksa uji keselamatan kerja|s=kalibrator,*,1
+L3.OPS54.HARI_ALAT,p=inspeksi teknis dan riksa uji keselamatan kerja|s=alat ukur lapangan,*,4
+L3.OPS54.HARI_ALAT,p=pengujian tanpa rusak|s=alat ultrasonik,*,5
+L3.OPS54.HARI_ALAT,p=pengujian tanpa rusak|s=kalibrator,*,0.5
+L3.OPS54.BAHAN_HARI,p=inspeksi teknis dan riksa uji keselamatan kerja|m=bahan habis pakai pengujian,*,0.5
+L3.OPS54.BAHAN_HARI,p=pengujian tanpa rusak|m=bahan habis pakai pengujian,*,2
+L2.E8.SELISIH_PAKAI,m=bahan habis pakai pengujian,*,0.05
+L2.E8.HARGA_LOKAL,m=bahan habis pakai pengujian,2027-01,150000
+L2.E8.HARGA_LOKAL,m=bahan habis pakai pengujian,2027-02,150000
+L2.E8.HARGA_LOKAL,m=bahan habis pakai pengujian,2027-03,155000
+L2.E8.DIO_BAHAN,m=bahan habis pakai pengujian,*,15
+L3.OPS54.DINAS_PER_HARI,p=survei kargo,*,1
+L3.OPS54.DINAS_PER_HARI,p=inspeksi teknis dan riksa uji keselamatan kerja,*,0.5
+L3.OPS54.DINAS_PER_HARI,p=pengujian tanpa rusak,*,1
+L3.OPS54.DINAS_PER_HARI,p=sertifikasi sistem,*,0.5
+L3.OPS54.BIAYA_DINAS_HARI,p=survei kargo,*,350000
+L3.OPS54.BIAYA_DINAS_HARI,p=inspeksi teknis dan riksa uji keselamatan kerja,*,300000
+L3.OPS54.BIAYA_DINAS_HARI,p=pengujian tanpa rusak,*,400000
+L3.OPS54.BIAYA_DINAS_HARI,p=sertifikasi sistem,*,500000
+L2.E8.HARI_UM_DINAS,,*,7
+L2.E8.SUBKON_UNIT,p=pengujian tanpa rusak,*,250000
+L2.E8.BIAYA_LAIN,p=sertifikasi sistem,2027-02,15000000
+L2.E8.PORSI_KAPITAL,,2027-01,0.2
+L2.E8.PORSI_KAPITAL,,2027-02,0.25
+L2.E8.PORSI_KAPITAL,,2027-03,0.2
+L2.E8.MASA_AMORT_PENGEMBANGAN,,*,36
+L1.9.TARIF_JAM_HARIAN,,*,45000
+L2.E8.PORSI_BERSAMA,,*,1
+L2.E8.POOL_PEML_ALAT_DASAR,,*,30000000
+L2.E8.POOL_KENDARAAN_DASAR,,*,45000000
+L2.E8.POOL_LISENSI_DASAR,,*,25000000
+L2.E8.POOL_UTIL_OPS_DASAR,,*,18000000
+L2.E8.POOL_ASURANSI_OPS_DASAR,,*,20000000
+L2.E8.POOL_PELATIHAN_DASAR,,*,15000000
+L2.E8.POOL_PEML_FASILITAS_DASAR,,*,12000000
+L2.E8.POOL_PEML_ALAT_TARIF,,*,8000
+L2.E8.POOL_KENDARAAN_TARIF,,*,5000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-01,3000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-02,3000
+L2.E8.POOL_VAR_PCT,g=upah tidak langsung,*,0.3
+L2.E8.POOL_VAR_PCT,g=pemeliharaan dan kalibrasi peralatan,*,0.4
+L2.E8.POOL_VAR_PCT,g=kendaraan operasional,*,0.5
+L2.E8.POOL_VAR_PCT,g=utilitas operasi,*,0.6
+L2.E8.KAP_NORMAL,,*,0.85
+L2.E8.LUAS_JASA,p=survei kargo,*,50
+L2.E8.LUAS_JASA,p=inspeksi teknis dan riksa uji keselamatan kerja,*,150
+L2.E8.LUAS_JASA,p=pengujian tanpa rusak,*,400
+L2.E8.LUAS_JASA,p=sertifikasi sistem,*,100
+L1.9.HC_DASAR,k=LANGSUNG,*,60
+L1.9.GAJI_POKOK,k=LANGSUNG,*,7000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1000000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,8
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,6
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,9000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,6000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,10
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,9000000
+L1.9.IMBALAN_KERJA,,2027-02,9000000
+L1.9.IMBALAN_KERJA,,2027-03,9000000
+L1.9.BAYAR_PESANGON,,2027-02,25000000
+L1.9.UKUR_ULANG,,2027-03,12000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,18000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,5000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,6000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,3000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,12000000
+L1.10.TI_DASAR,d=keuangan,*,8000000
+L1.10.TI_DASAR,d=SDM dan umum,*,4000000
+L1.10.BANK_DASAR,d=keuangan,*,1500000
+L1.18.BIAYA_BERSAMA,,2027-01,20000000
+L1.18.BIAYA_BERSAMA,,2027-02,20000000
+L1.18.BIAYA_BERSAMA,,2027-03,20000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.PROMOSI_DASAR,,*,20000000
+L1.8.LISTING,c=penugasan sekali jalan,2027-01,3000000
+L1.8.LISTING,c=penugasan sekali jalan,2027-02,3000000
+L1.8.LISTING,c=penugasan sekali jalan,2027-03,3000000
+L1.8.KIRIM_UNIT,c=penugasan sekali jalan,*,25000
+L1.8.KOMISI_PCT,c=penugasan sekali jalan,*,0.025
+L1.14.CKPN_PCT,c=kontrak kerangka,*,0.01
+L1.14.DSO,c=kontrak kerangka,*,45
+L1.14.CKPN_PCT,c=penugasan sekali jalan,*,0.02
+L1.14.DSO,c=penugasan sekali jalan,*,30
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.14.UM_PEMASOK,,2027-01,15000000
+L1.14.UM_PEMASOK,,2027-02,15000000
+L1.14.UM_PEMASOK,,2027-03,10000000
+L1.11.TUJUAN,a=peralatan uji lama,*,PABRIK
+L1.11.UMUR,a=peralatan uji lama,*,96
+L1.11.TGL,a=peralatan uji lama,*,2023-01
+L1.11.HARGA_AWAL,a=peralatan uji lama,*,4800000000
+L1.11.AKUM_AWAL,a=peralatan uji lama,*,2400000000
+L1.11.TUJUAN,a=kendaraan operasi,*,PABRIK
+L1.11.UMUR,a=kendaraan operasi,*,60
+L1.11.NILAI_SISA,a=kendaraan operasi,*,60000000
+L1.11.TGL,a=kendaraan operasi,*,2025-01
+L1.11.HARGA_AWAL,a=kendaraan operasi,*,660000000
+L1.11.AKUM_AWAL,a=kendaraan operasi,*,240000000
+L1.11.TUJUAN,a=peralatan laboratorium baru,*,PABRIK
+L1.11.UMUR,a=peralatan laboratorium baru,*,60
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.CAPEX,a=peralatan laboratorium baru,2027-01,300000000
+L1.11.CAPEX,a=peralatan laboratorium baru,2027-02,150000000
+L1.11.BULAN_SIAP,a=peralatan laboratorium baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=gedung laboratorium,*,PABRIK
+L1.12.MULAI_SEWA,l=gedung laboratorium,*,2027-02
+L1.12.MASA_SEWA,l=gedung laboratorium,*,36
+L1.12.DISKONTO,l=gedung laboratorium,*,0.12
+L1.12.BAYAR_SEWA,l=gedung laboratorium,2027-02,30000000
+L1.12.BAYAR_SEWA,l=gedung laboratorium,2027-03,30000000
+L1.12.PREPAID_BAYAR,,2027-01,36000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,3
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,10000000
+L1.12.PROVISI_PAKAI,,2027-02,4000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.ANGSURAN,f=kredit investasi,2027-01,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,50000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,50000000
+L1.12.PLAFON,f=rekening koran,*,1000000000
+L1.12.KAS_MIN,,*,1000000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_KENA_PPN,c=kontrak kerangka,*,1
+L1.13.PORSI_KENA_PPN,c=penugasan sekali jalan,*,0.9
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.RUGI_FISKAL_AWAL,,*,50000000
+L1.13.KOREKSI,,2027-01,4000000
+L1.13.PPH25,,2027-01,40000000
+L1.15.PDPT_BUNGA,,2027-01,1000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,8000000
+L1.13.KOREKSI,,2027-02,4000000
+L1.13.PPH25,,2027-02,40000000
+L1.15.PDPT_BUNGA,,2027-02,1000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,5000000
+L1.13.KOREKSI,,2027-03,4000000
+L1.13.PPH25,,2027-03,40000000
+L1.15.PDPT_BUNGA,,2027-03,1000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,-2000000
+L1.13.BAYAR_PPH29,,2027-03,20000000
+L1.15.LAIN_LAIN,,2027-02,3000000
+L1.13.DIVIDEN,,2027-03,400000000
+L1.13.SETOR_MODAL,,2027-02,300000000

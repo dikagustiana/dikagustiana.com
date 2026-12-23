@@ -1,0 +1,502 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.9.HC_DASAR,k=LANGSUNG,*,70
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4800000
+L1.9.TUNJANGAN,k=LANGSUNG,*,600000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,12
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,5500000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,700000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,18
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,8500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1500000
+L1.9.HC_DASAR,k=JUAL,*,22
+L1.9.GAJI_POKOK,k=JUAL,*,9000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.HC_DASAR,k=UMUM,*,28
+L1.9.GAJI_POKOK,k=UMUM,*,11000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L1.9.IMBALAN_KERJA,,*,25000000
+L1.9.BAYAR_PESANGON,,2027-02,30000000
+L1.9.UKUR_ULANG,,2027-03,20000000
+L1.1.KURS,,2027-01,15900
+L1.1.KURS,,2027-02,16000
+L1.1.KURS,,2027-03,16200
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,90000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,15000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,12000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,4000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,18000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,60000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,85000000
+L1.10.ASURANSI_DASAR,d=keuangan dan umum,*,8000000
+L1.10.BANK_DASAR,d=keuangan dan umum,*,6000000
+L1.8.PROMOSI_DASAR,,*,300000000
+L1.8.KOMISI_PCT,c=penjualan langsung siaran langsung dan homeshop,*,0.02
+L1.8.KOMISI_PCT,c=iklan penjual,*,0.03
+L1.8.LISTING,c=penjualan langsung siaran langsung dan homeshop,2027-01,60000000
+L1.8.LISTING,c=penjualan langsung siaran langsung dan homeshop,2027-02,60000000
+L1.8.LISTING,c=penjualan langsung siaran langsung dan homeshop,2027-03,90000000
+L1.14.DSO,c=penjualan langsung situs dan aplikasi,*,2
+L1.14.CKPN_PCT,c=penjualan langsung situs dan aplikasi,*,0.002
+L1.13.PORSI_KENA_PPN,c=penjualan langsung situs dan aplikasi,*,1
+L1.14.DSO,c=penjualan langsung siaran langsung dan homeshop,*,3
+L1.14.CKPN_PCT,c=penjualan langsung siaran langsung dan homeshop,*,0.003
+L1.13.PORSI_KENA_PPN,c=penjualan langsung siaran langsung dan homeshop,*,1
+L1.14.DSO,c=marketplace barang konsumen,*,3
+L1.14.CKPN_PCT,c=marketplace barang konsumen,*,0.001
+L1.13.PORSI_KENA_PPN,c=marketplace barang konsumen,*,1
+L1.14.DSO,c=marketplace elektronik dan rumah tangga,*,5
+L1.14.CKPN_PCT,c=marketplace elektronik dan rumah tangga,*,0.002
+L1.13.PORSI_KENA_PPN,c=marketplace elektronik dan rumah tangga,*,1
+L1.14.DSO,c=iklan penjual,*,30
+L1.14.CKPN_PCT,c=iklan penjual,*,0.01
+L1.13.PORSI_KENA_PPN,c=iklan penjual,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,30
+L1.14.UM_PEMASOK,,2027-01,150000000
+L1.14.UM_PEMASOK,,2027-02,120000000
+L1.14.UM_PEMASOK,,2027-03,180000000
+L1.11.TUJUAN,a=rak dan konveyor gudang pemenuhan,*,PABRIK
+L1.11.UMUR,a=rak dan konveyor gudang pemenuhan,*,120
+L1.11.NILAI_SISA,a=rak dan konveyor gudang pemenuhan,*,300000000
+L1.11.TGL,a=rak dan konveyor gudang pemenuhan,*,2022-01
+L1.11.HARGA_AWAL,a=rak dan konveyor gudang pemenuhan,*,4800000000
+L1.11.AKUM_AWAL,a=rak dan konveyor gudang pemenuhan,*,2250000000
+L1.11.TUJUAN,a=server dan perangkat platform,*,PABRIK
+L1.11.UMUR,a=server dan perangkat platform,*,48
+L1.11.TGL,a=server dan perangkat platform,*,2025-01
+L1.11.HARGA_AWAL,a=server dan perangkat platform,*,3600000000
+L1.11.AKUM_AWAL,a=server dan perangkat platform,*,1800000000
+L1.11.TUJUAN,a=van pengiriman,*,PABRIK
+L1.11.UMUR,a=van pengiriman,*,96
+L1.11.NILAI_SISA,a=van pengiriman,*,120000000
+L1.11.TGL,a=van pengiriman,*,2024-07
+L1.11.HARGA_AWAL,a=van pengiriman,*,1200000000
+L1.11.AKUM_AWAL,a=van pengiriman,*,337500000
+L1.11.TUJUAN,a=sistem sortir otomatis,*,PABRIK
+L1.11.UMUR,a=sistem sortir otomatis,*,96
+L1.11.NILAI_SISA,a=sistem sortir otomatis,*,100000000
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,600000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,225000000
+L1.11.CAPEX,a=sistem sortir otomatis,2027-01,600000000
+L1.11.CAPEX,a=sistem sortir otomatis,2027-02,900000000
+L1.11.BULAN_SIAP,a=sistem sortir otomatis,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan pemasaran,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan pemasaran,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=gudang pemenuhan tambahan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang pemenuhan tambahan,*,2027-02
+L1.12.MASA_SEWA,l=gudang pemenuhan tambahan,*,36
+L1.12.DISKONTO,l=gudang pemenuhan tambahan,*,0.11
+L1.12.BAYAR_SEWA,l=gudang pemenuhan tambahan,2027-02,85000000
+L1.12.BAYAR_SEWA,l=gudang pemenuhan tambahan,2027-03,85000000
+L1.12.PREPAID_BAYAR,,2027-01,240000000
+L1.12.CAIR,f=kredit investasi,2027-02,1200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,125000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,125000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,150000000
+L1.12.PLAFON,f=rekening koran,*,5000000000
+L1.12.KAS_MIN,,*,3000000000
+L1.12.PROVISI_BEBAN,,2027-01,30000000
+L1.12.PROVISI_BEBAN,,2027-02,25000000
+L1.12.PROVISI_BEBAN,,2027-03,35000000
+L1.12.PROVISI_PAKAI,,2027-03,40000000
+L1.13.PPH25,,2027-01,90000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,40000000
+L1.13.KOREKSI,,2027-01,15000000
+L1.13.PPH25,,2027-02,90000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,42000000
+L1.13.KOREKSI,,2027-02,12000000
+L1.13.PPH25,,2027-03,90000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,45000000
+L1.13.KOREKSI,,2027-03,18000000
+L1.13.DIVIDEN,,2027-03,1000000000
+L1.15.PDPT_BUNGA,,2027-01,9000000
+L1.15.PDPT_BUNGA,,2027-02,8000000
+L1.15.PDPT_BUNGA,,2027-03,9000000
+L1.15.LAIN_LAIN,,2027-02,5000000
+L3.OPS70.VOL_PESAN_E1,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-01,30000
+L3.OPS70.VOL_PESAN_E1,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-02,24000
+L3.OPS70.VOL_PESAN_E1,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-03,36000
+L3.OPS70.PEMENUHAN_E1,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,*,0.97
+L3.OPS70.HARGA_E1,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,*,45000
+L3.OPS70.DISKON_PCT_E1,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,*,0.03
+L3.OPS70.PROMO_PCT_E1,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,*,0.02
+L3.OPS70.RETUR_PCT_E1,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,*,0.01
+L3.OPS70.VOL_PESAN_E1,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-01,8000
+L3.OPS70.VOL_PESAN_E1,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-02,6500
+L3.OPS70.VOL_PESAN_E1,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-03,10000
+L3.OPS70.PEMENUHAN_E1,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,*,0.95
+L3.OPS70.HARGA_E1,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,*,44000
+L3.OPS70.DISKON_PCT_E1,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,*,0.05
+L3.OPS70.PROMO_PCT_E1,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,*,0.03
+L3.OPS70.RETUR_PCT_E1,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,*,0.015
+L3.OPS70.VOL_PESAN_E1,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-01,2500
+L3.OPS70.VOL_PESAN_E1,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-02,1900
+L3.OPS70.VOL_PESAN_E1,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-03,2800
+L3.OPS70.PEMENUHAN_E1,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,*,0.98
+L3.OPS70.HARGA_E1,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,*,850000
+L3.OPS70.DISKON_PCT_E1,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,*,0.02
+L3.OPS70.PROMO_PCT_E1,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,*,0.01
+L3.OPS70.RETUR_PCT_E1,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,*,0.03
+L3.OPS70.VOL_PESAN_E1,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-01,900
+L3.OPS70.VOL_PESAN_E1,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-02,700
+L3.OPS70.VOL_PESAN_E1,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-03,1100
+L3.OPS70.PEMENUHAN_E1,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,*,0.96
+L3.OPS70.HARGA_E1,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,*,830000
+L3.OPS70.DISKON_PCT_E1,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,*,0.04
+L3.OPS70.PROMO_PCT_E1,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,*,0.02
+L3.OPS70.RETUR_PCT_E1,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,*,0.04
+L3.OPS70.VOL_PESAN_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-01,6000
+L3.OPS70.VOL_PESAN_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-02,4800
+L3.OPS70.VOL_PESAN_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-03,7500
+L3.OPS70.PEMENUHAN_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,*,0.96
+L3.OPS70.HARGA_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-01,180000
+L3.OPS70.HARGA_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-02,180000
+L3.OPS70.HARGA_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-03,185000
+L3.OPS70.DISKON_PCT_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,*,0.08
+L3.OPS70.PROMO_PCT_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,*,0.03
+L3.OPS70.RETUR_PCT_E1,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,*,0.08
+L3.OPS70.VOL_PESAN_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-01,3000
+L3.OPS70.VOL_PESAN_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-02,2400
+L3.OPS70.VOL_PESAN_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-03,3800
+L3.OPS70.PEMENUHAN_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,*,0.94
+L3.OPS70.HARGA_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-01,175000
+L3.OPS70.HARGA_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-02,175000
+L3.OPS70.HARGA_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-03,180000
+L3.OPS70.DISKON_PCT_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,*,0.12
+L3.OPS70.PROMO_PCT_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,*,0.04
+L3.OPS70.RETUR_PCT_E1,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,*,0.1
+L3.OPS70.LAYAK_PCT_E1,p=barang konsumen cepat laku,*,0.5
+L3.OPS70.LAYAK_PCT_E1,p=elektronik dan rumah tangga,*,0.7
+L3.OPS70.LAYAK_PCT_E1,p=fashion dan perlengkapan,*,0.85
+L3.OPS70.KOMISI_SALURAN_PCT_E1,c=penjualan langsung situs dan aplikasi,*,0.015
+L3.OPS70.KOMISI_SALURAN_PCT_E1,c=penjualan langsung siaran langsung dan homeshop,*,0.02
+L3.OPS70.UKURAN_DROP_E1,c=penjualan langsung situs dan aplikasi,*,1.6
+L3.OPS70.UKURAN_DROP_E1,c=penjualan langsung siaran langsung dan homeshop,*,1.3
+L3.OPS70.DROP_TRIP_E1,c=penjualan langsung situs dan aplikasi,*,250
+L3.OPS70.DROP_TRIP_E1,c=penjualan langsung siaran langsung dan homeshop,*,40
+L3.OPS70.KAP_MUAT_E1,c=penjualan langsung situs dan aplikasi,*,500
+L3.OPS70.KAP_MUAT_E1,c=penjualan langsung siaran langsung dan homeshop,*,80
+L3.OPS70.PORSI_SENDIRI_E1,c=penjualan langsung siaran langsung dan homeshop,*,0.3
+L3.OPS70.KM_TRIP_E1,c=penjualan langsung siaran langsung dan homeshop,*,70
+L3.OPS70.LITER_KM_E1,c=penjualan langsung siaran langsung dan homeshop,*,0.12
+L3.OPS70.PERAWATAN_KM_E1,c=penjualan langsung siaran langsung dan homeshop,*,600
+L3.OPS70.TOL_TRIP_E1,c=penjualan langsung siaran langsung dan homeshop,*,40000
+L3.OPS70.HARGA_BBM_E1,,*,12500
+L3.OPS70.TARIF_ANGKUT_E1,c=penjualan langsung situs dan aplikasi,*,9000
+L3.OPS70.TARIF_ANGKUT_E1,c=penjualan langsung siaran langsung dan homeshop,*,11000
+L2.E1.BEBAN_JUAL_LAIN,c=penjualan langsung siaran langsung dan homeshop,*,45000000
+L2.E1.GARANSI_PCT,p=elektronik dan rumah tangga,*,0.005
+L3.OPS70.LINI_E1,s=terima,*,2
+L3.OPS70.KAP_JAM_E1,s=terima,*,200
+L3.OPS70.JAM_SHIFT_E1,s=terima,*,8
+L3.OPS70.SHIFT_E1,s=terima,*,1
+L3.OPS70.HENTI_PCT_E1,s=terima,*,0.05
+L3.OPS70.ORANG_PER_LINI_E1,s=terima,*,3
+L3.OPS70.BOBOT_MASUK_E1,s=terima,*,1
+L3.OPS70.BASIS_UPAH_E1,s=terima,*,BORONG
+L3.OPS70.LINI_E1,s=simpan,*,1
+L3.OPS70.KAP_JAM_E1,s=simpan,*,400
+L3.OPS70.JAM_SHIFT_E1,s=simpan,*,8
+L3.OPS70.SHIFT_E1,s=simpan,*,1
+L3.OPS70.ORANG_PER_LINI_E1,s=simpan,*,4
+L3.OPS70.BOBOT_MASUK_E1,s=simpan,*,0.5
+L3.OPS70.BOBOT_KELUAR_E1,s=simpan,*,0.5
+L3.OPS70.BOBOT_RETUR_E1,s=simpan,*,0.5
+L3.OPS70.BASIS_UPAH_E1,s=simpan,*,BULANAN
+L3.OPS70.LINI_E1,s=ambil dan kemas,*,4
+L3.OPS70.KAP_JAM_E1,s=ambil dan kemas,*,40
+L3.OPS70.JAM_SHIFT_E1,s=ambil dan kemas,*,8
+L3.OPS70.SHIFT_E1,s=ambil dan kemas,*,2
+L3.OPS70.HENTI_PCT_E1,s=ambil dan kemas,*,0.1
+L3.OPS70.ORANG_PER_LINI_E1,s=ambil dan kemas,*,4
+L3.OPS70.BOBOT_KELUAR_E1,s=ambil dan kemas,*,1
+L3.OPS70.BASIS_UPAH_E1,s=ambil dan kemas,*,JAM
+L3.OPS70.LINI_E1,s=muat dan kirim,*,3
+L3.OPS70.KAP_JAM_E1,s=muat dan kirim,*,110
+L3.OPS70.JAM_SHIFT_E1,s=muat dan kirim,*,8
+L3.OPS70.SHIFT_E1,s=muat dan kirim,*,1
+L3.OPS70.HENTI_PCT_E1,s=muat dan kirim,*,0.05
+L3.OPS70.ORANG_PER_LINI_E1,s=muat dan kirim,*,3
+L3.OPS70.BOBOT_KELUAR_E1,s=muat dan kirim,*,1
+L3.OPS70.BASIS_UPAH_E1,s=muat dan kirim,*,BULANAN
+L3.OPS70.LINI_E1,s=retur,*,1
+L3.OPS70.KAP_JAM_E1,s=retur,*,15
+L3.OPS70.JAM_SHIFT_E1,s=retur,*,8
+L3.OPS70.SHIFT_E1,s=retur,*,1
+L3.OPS70.ORANG_PER_LINI_E1,s=retur,*,3
+L3.OPS70.BOBOT_RETUR_E1,s=retur,*,1
+L3.OPS70.BASIS_UPAH_E1,s=retur,*,JAM
+L3.OPS70.TARIF_BORONG_E1,s=terima,*,250
+L3.OPS70.JAM_MESIN_UNIT_E1,p=barang konsumen cepat laku|s=terima,*,0.004
+L3.OPS70.JAM_ORANG_UNIT_E1,p=barang konsumen cepat laku|s=terima,*,0.01
+L3.OPS70.JAM_MESIN_UNIT_E1,p=barang konsumen cepat laku|s=simpan,*,0.001
+L3.OPS70.JAM_ORANG_UNIT_E1,p=barang konsumen cepat laku|s=simpan,*,0.003
+L3.OPS70.JAM_MESIN_UNIT_E1,p=barang konsumen cepat laku|s=ambil dan kemas,*,0.012
+L3.OPS70.JAM_ORANG_UNIT_E1,p=barang konsumen cepat laku|s=ambil dan kemas,*,0.06
+L3.OPS70.JAM_MESIN_UNIT_E1,p=barang konsumen cepat laku|s=muat dan kirim,*,0.004
+L3.OPS70.JAM_ORANG_UNIT_E1,p=barang konsumen cepat laku|s=muat dan kirim,*,0.01
+L3.OPS70.JAM_ORANG_UNIT_E1,p=barang konsumen cepat laku|s=retur,*,0.15
+L3.OPS70.JAM_MESIN_UNIT_E1,p=elektronik dan rumah tangga|s=terima,*,0.01
+L3.OPS70.JAM_ORANG_UNIT_E1,p=elektronik dan rumah tangga|s=terima,*,0.03
+L3.OPS70.JAM_MESIN_UNIT_E1,p=elektronik dan rumah tangga|s=simpan,*,0.002
+L3.OPS70.JAM_ORANG_UNIT_E1,p=elektronik dan rumah tangga|s=simpan,*,0.006
+L3.OPS70.JAM_MESIN_UNIT_E1,p=elektronik dan rumah tangga|s=ambil dan kemas,*,0.02
+L3.OPS70.JAM_ORANG_UNIT_E1,p=elektronik dan rumah tangga|s=ambil dan kemas,*,0.12
+L3.OPS70.JAM_MESIN_UNIT_E1,p=elektronik dan rumah tangga|s=muat dan kirim,*,0.008
+L3.OPS70.JAM_ORANG_UNIT_E1,p=elektronik dan rumah tangga|s=muat dan kirim,*,0.02
+L3.OPS70.JAM_ORANG_UNIT_E1,p=elektronik dan rumah tangga|s=retur,*,0.4
+L3.OPS70.JAM_MESIN_UNIT_E1,p=fashion dan perlengkapan|s=terima,*,0.003
+L3.OPS70.JAM_ORANG_UNIT_E1,p=fashion dan perlengkapan|s=terima,*,0.008
+L3.OPS70.JAM_MESIN_UNIT_E1,p=fashion dan perlengkapan|s=simpan,*,0.001
+L3.OPS70.JAM_ORANG_UNIT_E1,p=fashion dan perlengkapan|s=simpan,*,0.003
+L3.OPS70.JAM_MESIN_UNIT_E1,p=fashion dan perlengkapan|s=ambil dan kemas,*,0.015
+L3.OPS70.JAM_ORANG_UNIT_E1,p=fashion dan perlengkapan|s=ambil dan kemas,*,0.08
+L3.OPS70.JAM_MESIN_UNIT_E1,p=fashion dan perlengkapan|s=muat dan kirim,*,0.004
+L3.OPS70.JAM_ORANG_UNIT_E1,p=fashion dan perlengkapan|s=muat dan kirim,*,0.01
+L3.OPS70.JAM_ORANG_UNIT_E1,p=fashion dan perlengkapan|s=retur,*,0.2
+L3.OPS70.RUANG_UNIT_E1,p=barang konsumen cepat laku,*,0.01
+L3.OPS70.RUANG_UNIT_E1,p=elektronik dan rumah tangga,*,0.08
+L3.OPS70.RUANG_UNIT_E1,p=fashion dan perlengkapan,*,0.006
+L3.OPS70.KAP_RUANG_E1,,*,1000
+L2.E1.HC_HARIAN,,*,12
+L2.E1.LUAS_PRODUK,p=barang konsumen cepat laku,*,1200
+L2.E1.LUAS_PRODUK,p=elektronik dan rumah tangga,*,1500
+L2.E1.LUAS_PRODUK,p=fashion dan perlengkapan,*,700
+L3.OPS70.POOL_LISTRIK_DASAR_E1,,*,60000000
+L3.OPS70.POOL_AIR_DASAR_E1,,*,8000000
+L3.OPS70.POOL_PEML_ALAT_DASAR_E1,,*,15000000
+L3.OPS70.POOL_PEML_BANG_DASAR_E1,,*,12000000
+L3.OPS70.POOL_KEAMANAN_DASAR_E1,,*,35000000
+L3.OPS70.POOL_MUTU_DASAR_E1,,*,10000000
+L3.OPS70.POOL_ASURANSI_STOK_DASAR_E1,,*,9000000
+L2.E1.POOL_LISTRIK_TARIF,,*,20000
+L2.E1.POOL_AIR_TARIF,,*,2000
+L2.E1.POOL_PEML_ALAT_TARIF,,2027-01,8000
+L2.E1.POOL_PEML_ALAT_TARIF,,2027-02,8000
+L2.E1.POOL_PEML_ALAT_TARIF,,2027-03,9000
+L3.OPS70.POOL_VAR_PCT_E1,g=upah tidak langsung,*,0.2
+L3.OPS70.POOL_VAR_PCT_E1,g=listrik gudang dan toko,*,0.5
+L3.OPS70.POOL_VAR_PCT_E1,g=air dan utilitas gudang,*,0.5
+L3.OPS70.POOL_VAR_PCT_E1,g=pemeliharaan alat angkut dan rak,*,0.4
+L3.OPS70.KAP_NORMAL_E1,,*,0.8
+L3.OPS70.PORSI_PRINSIPAL_E1,p=barang konsumen cepat laku|r=pemasok utama,*,0.7
+L3.OPS70.PORSI_PRINSIPAL_E1,p=barang konsumen cepat laku|r=pemasok lokal,*,0.3
+L3.OPS70.PORSI_PRINSIPAL_E1,p=elektronik dan rumah tangga|r=pemasok utama,*,1
+L3.OPS70.PORSI_PRINSIPAL_E1,p=fashion dan perlengkapan|r=pemasok utama,*,0.2
+L3.OPS70.PORSI_PRINSIPAL_E1,p=fashion dan perlengkapan|r=pemasok lokal,*,0.8
+L3.OPS70.LEAD_TIME_E1,p=barang konsumen cepat laku,*,5
+L3.OPS70.SIKLUS_PESAN_E1,p=barang konsumen cepat laku,*,7
+L3.OPS70.PENGAMAN_E1,p=barang konsumen cepat laku,*,3
+L3.OPS70.LEAD_TIME_E1,p=elektronik dan rumah tangga,*,14
+L3.OPS70.SIKLUS_PESAN_E1,p=elektronik dan rumah tangga,*,14
+L3.OPS70.PENGAMAN_E1,p=elektronik dan rumah tangga,*,7
+L3.OPS70.LEAD_TIME_E1,p=fashion dan perlengkapan,*,10
+L3.OPS70.SIKLUS_PESAN_E1,p=fashion dan perlengkapan,*,14
+L3.OPS70.PENGAMAN_E1,p=fashion dan perlengkapan,*,5
+L3.OPS70.SUSUT_PCT_E1,p=barang konsumen cepat laku,*,0.002
+L3.OPS70.HAPUS_PCT_E1,p=barang konsumen cepat laku,*,0.005
+L3.OPS70.SELISIH_TERIMA_PCT_E1,p=barang konsumen cepat laku,*,0.005
+L3.OPS70.SUSUT_PCT_E1,p=elektronik dan rumah tangga,*,0.001
+L3.OPS70.HAPUS_PCT_E1,p=elektronik dan rumah tangga,*,0.001
+L3.OPS70.SELISIH_TERIMA_PCT_E1,p=elektronik dan rumah tangga,*,0.003
+L3.OPS70.SUSUT_PCT_E1,p=fashion dan perlengkapan,*,0.003
+L3.OPS70.HAPUS_PCT_E1,p=fashion dan perlengkapan,*,0.002
+L3.OPS70.SELISIH_TERIMA_PCT_E1,p=fashion dan perlengkapan,*,0.005
+L3.OPS70.HARGA_LOKAL_E1,p=barang konsumen cepat laku,2027-01,35000
+L3.OPS70.HARGA_LOKAL_E1,p=barang konsumen cepat laku,2027-02,35000
+L3.OPS70.HARGA_LOKAL_E1,p=barang konsumen cepat laku,2027-03,35500
+L3.OPS70.HARGA_LOKAL_E1,p=fashion dan perlengkapan,*,98000
+L3.OPS70.HARGA_USD_E1,p=elektronik dan rumah tangga,*,40
+L3.OPS70.BEA_PCT_E1,p=elektronik dan rumah tangga,*,0.075
+L3.OPS70.ONGKOS_MASUK_E1,p=barang konsumen cepat laku,*,600
+L3.OPS70.BIAYA_MASUK_UNIT_E1,p=barang konsumen cepat laku,*,300
+L3.OPS70.ONGKOS_MASUK_E1,p=elektronik dan rumah tangga,*,6000
+L3.OPS70.BIAYA_MASUK_UNIT_E1,p=elektronik dan rumah tangga,*,2000
+L3.OPS70.ONGKOS_MASUK_E1,p=fashion dan perlengkapan,*,1500
+L3.OPS70.BIAYA_MASUK_UNIT_E1,p=fashion dan perlengkapan,*,500
+L3.OPS70.RABAT_BELI_PCT_E1,r=pemasok utama,*,0.02
+L3.OPS70.RABAT_BELI_PCT_E1,r=pemasok lokal,*,0.01
+L3.OPS70.KLAIM_RUSAK_PCT_E1,p=barang konsumen cepat laku,*,0.6
+L3.OPS70.KLAIM_RUSAK_PCT_E1,p=elektronik dan rumah tangga,*,0.8
+L3.OPS70.KLAIM_RUSAK_PCT_E1,p=fashion dan perlengkapan,*,0.5
+L3.OPS70.TOLAK_PCT_E1,r=pemasok utama,*,0.05
+L3.OPS70.TOLAK_PCT_E1,r=pemasok lokal,*,0.1
+L3.OPS70.HARI_TAGIH_KLAIM_E1,r=pemasok utama,*,30
+L3.OPS70.HARI_TAGIH_KLAIM_E1,r=pemasok lokal,*,20
+L3.OPS70.UM_PRINSIPAL_E1,r=pemasok utama,2027-01,300000000
+L3.OPS70.UM_PRINSIPAL_E1,r=pemasok utama,2027-02,250000000
+L3.OPS70.UM_PRINSIPAL_E1,r=pemasok utama,2027-03,350000000
+L3.OPS70.UM_PRINSIPAL_E1,r=pemasok lokal,*,50000000
+L3.OPS70.USANG_PCT_E1,p=barang konsumen cepat laku,*,0.05
+L3.OPS70.NRV_POTONG_PCT_E1,p=barang konsumen cepat laku,*,0.3
+L3.OPS70.USANG_PCT_E1,p=elektronik dan rumah tangga,*,0.08
+L3.OPS70.NRV_POTONG_PCT_E1,p=elektronik dan rumah tangga,*,0.25
+L3.OPS70.USANG_PCT_E1,p=fashion dan perlengkapan,*,0.12
+L3.OPS70.NRV_POTONG_PCT_E1,p=fashion dan perlengkapan,*,0.4
+L2.E1.PP_UNIT,p=elektronik dan rumah tangga,2027-03,8000
+L2.E1.INSENTIF_UNIT,p=barang konsumen cepat laku,*,300
+L2.E1.PORSI_DIBIAYAI,p=elektronik dan rumah tangga,*,0.4
+L2.E1.BUNGA_STOK_PCT,,*,0.1
+L2.E1.VOL_JASA,v=jasa pemenuhan untuk penjual,2027-01,6000
+L2.E1.VOL_JASA,v=jasa pemenuhan untuk penjual,2027-02,5000
+L2.E1.VOL_JASA,v=jasa pemenuhan untuk penjual,2027-03,7000
+L2.E1.TARIF_JASA,v=jasa pemenuhan untuk penjual,*,12000
+L2.E1.BIAYA_JASA_UNIT,v=jasa pemenuhan untuk penjual,*,7000
+L3.OPS70.PORSI_BERSAMA_E1,,*,0.6
+L3.OPS70.PERAN_E12,c=marketplace barang konsumen,*,AGEN
+L3.OPS70.PERAN_E12,c=marketplace elektronik dan rumah tangga,*,AGEN
+L3.OPS70.PERAN_E12,c=iklan penjual,*,PRINSIPAL
+L3.OPS70.PELANGGAN_KONTRAK_E12,c=marketplace barang konsumen,*,MERCHANT
+L3.OPS70.PELANGGAN_KONTRAK_E12,c=marketplace elektronik dan rumah tangga,*,MERCHANT
+L3.OPS70.PELANGGAN_KONTRAK_E12,c=iklan penjual,*,MERCHANT
+L3.OPS70.VOL_JUAL_E12,c=marketplace barang konsumen,2027-01,220000
+L3.OPS70.VOL_JUAL_E12,c=marketplace barang konsumen,2027-02,175000
+L3.OPS70.VOL_JUAL_E12,c=marketplace barang konsumen,2027-03,255000
+L3.OPS70.VOL_JUAL_E12,c=marketplace elektronik dan rumah tangga,2027-01,45000
+L3.OPS70.VOL_JUAL_E12,c=marketplace elektronik dan rumah tangga,2027-02,36000
+L3.OPS70.VOL_JUAL_E12,c=marketplace elektronik dan rumah tangga,2027-03,52000
+L3.OPS70.VOL_JUAL_E12,c=iklan penjual,2027-01,40000
+L3.OPS70.VOL_JUAL_E12,c=iklan penjual,2027-02,34000
+L3.OPS70.VOL_JUAL_E12,c=iklan penjual,2027-03,48000
+L3.OPS70.HARGA_E12,c=marketplace barang konsumen,2027-01,120000
+L3.OPS70.HARGA_E12,c=marketplace barang konsumen,2027-02,118000
+L3.OPS70.HARGA_E12,c=marketplace barang konsumen,2027-03,125000
+L3.OPS70.HARGA_E12,c=marketplace elektronik dan rumah tangga,*,1400000
+L3.OPS70.HARGA_E12,c=iklan penjual,2027-01,25000
+L3.OPS70.HARGA_E12,c=iklan penjual,2027-02,25000
+L3.OPS70.HARGA_E12,c=iklan penjual,2027-03,27000
+L3.OPS70.TAKE_RATE_E12,c=marketplace barang konsumen,*,0.08
+L3.OPS70.TAKE_RATE_E12,c=marketplace elektronik dan rumah tangga,*,0.04
+L3.OPS70.LAYANAN_UNIT_E12,c=marketplace barang konsumen,*,2000
+L3.OPS70.LAYANAN_UNIT_E12,c=marketplace elektronik dan rumah tangga,*,2500
+L3.OPS70.REFUND_PCT_E12,c=marketplace barang konsumen,*,0.02
+L3.OPS70.REFUND_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.03
+L3.OPS70.REFUND_PCT_E12,c=iklan penjual,*,0.01
+L3.OPS70.PORSI_KOMISI_BALIK_E12,c=marketplace barang konsumen,*,1
+L3.OPS70.PORSI_KOMISI_BALIK_E12,c=marketplace elektronik dan rumah tangga,*,1
+L3.OPS70.HARI_REFUND_E12,c=marketplace barang konsumen,*,7
+L3.OPS70.HARI_REFUND_E12,c=marketplace elektronik dan rumah tangga,*,10
+L3.OPS70.PROMO_PCT_E12,c=marketplace barang konsumen,2027-01,0.01
+L3.OPS70.PROMO_PCT_E12,c=marketplace barang konsumen,2027-02,0.01
+L3.OPS70.PROMO_PCT_E12,c=marketplace barang konsumen,2027-03,0.02
+L3.OPS70.PROMO_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.005
+L3.OPS70.INSENTIF_MITRA_PCT_E12,c=marketplace barang konsumen,*,0.005
+L3.OPS70.INSENTIF_MITRA_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.002
+L3.OPS70.INSENTIF_MITRA_PCT_E12,c=iklan penjual,*,0.03
+L3.OPS70.POIN_PCT_E12,c=marketplace barang konsumen,*,0.003
+L3.OPS70.POIN_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.002
+L3.OPS70.TEBUS_POIN_PCT_E12,c=marketplace barang konsumen,*,0.25
+L3.OPS70.HANGUS_POIN_PCT_E12,c=marketplace barang konsumen,*,0.03
+L3.OPS70.TEBUS_POIN_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.25
+L3.OPS70.HANGUS_POIN_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.03
+L3.OPS70.DOMPET_PCT_E12,c=marketplace barang konsumen,*,0.08
+L3.OPS70.DOMPET_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.05
+L3.OPS70.HARI_DOMPET_E12,c=marketplace barang konsumen,*,12
+L3.OPS70.HARI_DOMPET_E12,c=marketplace elektronik dan rumah tangga,*,10
+L3.OPS70.KARTU_PCT_E12,c=marketplace barang konsumen,*,0.007
+L3.OPS70.KARTU_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.005
+L3.OPS70.KARTU_PCT_E12,c=iklan penjual,*,0.005
+L3.OPS70.PORSI_KREDIT_E12,c=marketplace barang konsumen,*,0.3
+L3.OPS70.PORSI_KREDIT_E12,c=marketplace elektronik dan rumah tangga,*,0.45
+L3.OPS70.PORSI_KREDIT_E12,c=iklan penjual,*,0.3
+L3.OPS70.PORSI_PENAMPUNG_E12,c=marketplace barang konsumen,*,1
+L3.OPS70.PORSI_PENAMPUNG_E12,c=marketplace elektronik dan rumah tangga,*,1
+L3.OPS70.FRAUD_PCT_E12,c=marketplace barang konsumen,*,0.0005
+L3.OPS70.FRAUD_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.0008
+L3.OPS70.PUNGUTAN_PCT_E12,c=marketplace barang konsumen,*,0.005
+L3.OPS70.PUNGUTAN_PCT_E12,c=marketplace elektronik dan rumah tangga,*,0.005
+L3.OPS70.HARI_SETOR_PUNGUTAN_E12,c=marketplace barang konsumen,*,15
+L3.OPS70.HARI_SETOR_PUNGUTAN_E12,c=marketplace elektronik dan rumah tangga,*,15
+L3.OPS70.HARI_TITIP_E12,c=marketplace barang konsumen,*,7
+L3.OPS70.HARI_TITIP_E12,c=marketplace elektronik dan rumah tangga,*,9
+L3.OPS70.HARI_UTANG_PEMASOK_E12,c=marketplace barang konsumen,*,5
+L3.OPS70.HARI_UTANG_PEMASOK_E12,c=marketplace elektronik dan rumah tangga,*,7
+L3.OPS70.HARI_MUKA_E12,c=iklan penjual,*,15
+L3.OPS70.JAM_LAYANAN_UNIT_E12,c=marketplace barang konsumen,*,0.017
+L3.OPS70.JAM_LAYANAN_UNIT_E12,c=marketplace elektronik dan rumah tangga,*,0.04
+L3.OPS70.JAM_LAYANAN_UNIT_E12,c=iklan penjual,*,0.01
+L3.OPS70.PORSI_BERSAMA_E12,,*,0.4
+L2.E12.PORSI_INTERNAL,c=iklan penjual,*,0.12
+L2.E12.KUOTA_MAKS,c=iklan penjual,*,60000
+L2.E12.BIAYA_UNIT,c=iklan penjual|m=server dan penayangan iklan,*,4000
+L2.E12.BIAYA_UNIT,c=iklan penjual|m=data dan pengukuran iklan,*,1500
+L2.E12.PIHAK3_UNIT,c=marketplace elektronik dan rumah tangga,*,1500
+L2.E12.KOMP_PCT,c=marketplace barang konsumen,*,0.0003
+L2.E12.KOMP_PCT,c=marketplace elektronik dan rumah tangga,*,0.0005
+L2.E12.HARI_UTANG_BIAYA,c=iklan penjual,*,20
+L2.E12.HARI_UTANG_BIAYA,c=marketplace elektronik dan rumah tangga,*,20
+L2.E12.BEBAN_JUAL_LAIN,c=marketplace barang konsumen,2027-01,80000000
+L2.E12.BEBAN_JUAL_LAIN,c=marketplace barang konsumen,2027-02,60000000
+L2.E12.BEBAN_JUAL_LAIN,c=marketplace barang konsumen,2027-03,150000000
+L2.E12.JAM_KERJA_ORANG,,*,8
+L2.E12.HC_HARIAN,,*,6
+L2.E12.POOL_SISTEM_DASAR,,*,350000000
+L2.E12.POOL_PUSAT_LAYANAN_DASAR,,*,250000000
+L2.E12.POOL_GATEWAY_DASAR,,*,120000000
+L2.E12.POOL_PLATFORM_DASAR,,*,400000000
+L2.E12.POOL_JAMINAN_DASAR,,*,40000000
+L2.E12.POOL_RUANG_DASAR,,*,80000000
+L2.E12.POOL_SISTEM_TARIF,,*,600
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,,2027-01,25000
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,,2027-02,25000
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,,2027-03,27000
+L2.E12.POOL_VAR_PCT,g=upah tidak langsung,*,0.3
+L2.E12.POOL_VAR_PCT,g=sistem reservasi dan distribusi,*,0.4
+L2.E12.POOL_VAR_PCT,g=pusat layanan pelanggan,*,0.4
+L2.E12.KAP_NORMAL,,*,0.8
+L2.E12.JAM_SISTEM_UNIT,c=marketplace barang konsumen,*,0.002
+L2.E12.LUAS_KANAL,c=marketplace barang konsumen,*,300
+L2.E12.JAM_SISTEM_UNIT,c=marketplace elektronik dan rumah tangga,*,0.004
+L2.E12.LUAS_KANAL,c=marketplace elektronik dan rumah tangga,*,200
+L2.E12.JAM_SISTEM_UNIT,c=iklan penjual,*,0.001
+L2.E12.LUAS_KANAL,c=iklan penjual,*,120

@@ -1,0 +1,280 @@
+{
+ "dasar": {
+  "pdpt": 7360285257.326248,
+  "ebitda": 1311279045.9474182,
+  "laba": 810631186.9520066,
+  "kas": 940273752.4670281,
+  "kasmin": 150000000.0,
+  "util": 0.9346501203749313,
+  "bulan_shift": 0,
+  "shift": 0.0,
+  "biaya_shift": 0.0,
+  "kurang": -0.0,
+  "rk": 39655445.59866922,
+  "hpp_pak": 6483.643326487467,
+  "vol": 664200.0
+ },
+ "driver": [
+  {
+   "kunci": "harga",
+   "nama": "Harga jual daftar",
+   "ubah": "+1%",
+   "d_ebitda": 72130441.36465168,
+   "d_laba": 56373381.253649,
+   "d_kas": 66247499.35254204,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "vol",
+   "nama": "Volume penjualan",
+   "ubah": "+1%",
+   "d_ebitda": 43461700.15133095,
+   "d_laba": 33954061.53071642,
+   "d_kas": 38454424.21568847,
+   "util": 0.9439966215786807,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "retur",
+   "nama": "Retur",
+   "ubah": "+1 poin",
+   "d_ebitda": -77674953.91935468,
+   "d_laba": -60707250.48733544,
+   "d_kas": -71394768.71709669,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "potongan",
+   "nama": "Potongan dagang",
+   "ubah": "+1 poin",
+   "d_ebitda": -78308685.4076128,
+   "d_laba": -61200840.84659994,
+   "d_kas": -71805550.15335476,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "upah",
+   "nama": "Upah dan gaji",
+   "ubah": "+1%",
+   "d_ebitda": -23766348.072261333,
+   "d_laba": -18589722.068026662,
+   "d_kas": -22717713.41360593,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "bahan",
+   "nama": "Harga bahan",
+   "ubah": "+1%",
+   "d_ebitda": -21234353.855341434,
+   "d_laba": -16598971.269479632,
+   "d_kas": -20583878.648706317,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "reject",
+   "nama": "Reject oven",
+   "ubah": "+1 poin",
+   "d_ebitda": -10574487.170418978,
+   "d_laba": -8262568.037639856,
+   "d_kas": -9764934.813135624,
+   "util": 0.9445404598250645,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "kedaluwarsa",
+   "nama": "Barang jadi kedaluwarsa",
+   "ubah": "+1 poin",
+   "d_ebitda": -4689842.613131285,
+   "d_laba": -3666917.7925311327,
+   "d_kas": -4427440.305902123,
+   "util": 0.936570402795524,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "overhead",
+   "nama": "Overhead pabrik tunai",
+   "ubah": "+1%",
+   "d_ebitda": -5315125.488218546,
+   "d_laba": -4155214.0877764225,
+   "d_kas": -5078028.794643402,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "energi",
+   "nama": "Harga energi",
+   "ubah": "+1%",
+   "d_ebitda": -3816410.400388241,
+   "d_laba": -2983445.6164808273,
+   "d_kas": -3639036.1882745028,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "jam_oven",
+   "nama": "Jam mesin oven per unit",
+   "ubah": "+1%",
+   "d_ebitda": -1767584.5683543682,
+   "d_laba": -1381785.256761074,
+   "d_kas": -1698834.7650898695,
+   "util": 0.9439966215786807,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "inflasi",
+   "nama": "Inflasi bulanan",
+   "ubah": "+0,1 poin",
+   "d_ebitda": -6946176.897434235,
+   "d_laba": -5421196.724551797,
+   "d_kas": -6278060.255967617,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "dso",
+   "nama": "Hari piutang",
+   "ubah": "+5 hari",
+   "d_ebitda": -2913786.011612892,
+   "d_laba": -3503598.2904886007,
+   "d_kas": -117324457.05559754,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "dpo",
+   "nama": "Hari utang bahan",
+   "ubah": "-5 hari",
+   "d_ebitda": 0.0,
+   "d_laba": -312584.93151295185,
+   "d_kas": -35139915.81486547,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0
+  },
+  {
+   "kunci": "dio",
+   "nama": "Hari stok barang jadi",
+   "ubah": "+1 hari",
+   "d_ebitda": -1262250.572350502,
+   "d_laba": -1067140.3914495707,
+   "d_kas": -13528045.401155114,
+   "util": 0.9394596376314232,
+   "bulan_shift": 0
+  }
+ ],
+ "tangga": [
+  {
+   "vol": 0,
+   "util": 0.9346501203749313,
+   "bulan_shift": 0,
+   "biaya_shift": 0.0,
+   "kurang": -0.0,
+   "ebitda": 1311279045.9474182,
+   "laba": 810631186.9520066,
+   "kas": 940273752.4670281,
+   "hpp_pak": 6483.643326487467,
+   "ebitda_tanpa": 1311279045.9474182,
+   "kurang_tanpa": -0.0
+  },
+  {
+   "vol": 0.05,
+   "util": 0.9813826263936779,
+   "bulan_shift": 0,
+   "biaya_shift": 0.0,
+   "kurang": -0.0,
+   "ebitda": 1528553028.7014565,
+   "laba": 980374570.5635477,
+   "kas": 1132545873.5454705,
+   "hpp_pak": 6391.1204513698285,
+   "ebitda_tanpa": 1528553028.7014565,
+   "kurang_tanpa": -0.0
+  },
+  {
+   "vol": 0.07,
+   "util": 1.0000756288011765,
+   "bulan_shift": 1,
+   "biaya_shift": 31500000.0,
+   "kurang": -0.0,
+   "ebitda": 1583954444.3098574,
+   "laba": 1023695545.5634569,
+   "kas": 1177954721.9768472,
+   "hpp_pak": 6392.405455942125,
+   "ebitda_tanpa": 1615453405.906289,
+   "kurang_tanpa": 0.02722636842355306
+  },
+  {
+   "vol": 0.08,
+   "util": 1.0094221300049258,
+   "bulan_shift": 3,
+   "biaya_shift": 94500000.0,
+   "kurang": -0.0,
+   "ebitda": 1570794606.3332486,
+   "laba": 1013177682.3543805,
+   "kas": 1158096041.353826,
+   "hpp_pak": 6449.5150584381445,
+   "ebitda_tanpa": 1658903594.5079303,
+   "kurang_tanpa": 5.321949405149939
+  },
+  {
+   "vol": 0.1,
+   "util": 1.0281151324124245,
+   "bulan_shift": 4,
+   "biaya_shift": 126000000.0,
+   "kurang": -0.0,
+   "ebitda": 1626195242.2361531,
+   "laba": 1056498049.1840025,
+   "kas": 1203504889.7852027,
+   "hpp_pak": 6449.695090604625,
+   "ebitda_tanpa": 1745803971.7097414,
+   "kurang_tanpa": 30.936960945916233
+  },
+  {
+   "vol": 0.15,
+   "util": 1.0748476384311711,
+   "bulan_shift": 11,
+   "biaya_shift": 346500000.0,
+   "kurang": -0.0,
+   "ebitda": 1624608533.5681775,
+   "laba": 1054965379.7766954,
+   "kas": 1174553018.9281611,
+   "hpp_pak": 6632.039674336391,
+   "ebitda_tanpa": 1963054914.706353,
+   "kurang_tanpa": 156.22362226018745
+  },
+  {
+   "vol": 0.2,
+   "util": 1.1215801444499176,
+   "bulan_shift": 12,
+   "biaya_shift": 378000000.0,
+   "kurang": -0.0,
+   "ebitda": 1810434191.434714,
+   "laba": 1200179069.9759853,
+   "kas": 1335325140.0066032,
+   "hpp_pak": 6565.970780232828,
+   "ebitda_tanpa": 2180305857.6929126,
+   "kurang_tanpa": 353.5091107890856
+  },
+  {
+   "vol": 0.3,
+   "util": 1.2150451564874107,
+   "bulan_shift": 12,
+   "biaya_shift": 378000000.0,
+   "kurang": -0.0,
+   "ebitda": 2244936077.390525,
+   "laba": 1539270312.072217,
+   "kas": 1719408378.2197907,
+   "hpp_pak": 6376.864069050745,
+   "ebitda_tanpa": 2614807743.640985,
+   "kurang_tanpa": 752.0179279747504
+  }
+ ],
+ "interaksi": {
+  "vol": 368053719.9175377,
+  "harga": -146096140.5,
+  "gabung": 214652772.39253807
+ }
+}

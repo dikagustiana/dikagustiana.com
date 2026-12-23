@@ -1,0 +1,1028 @@
+{
+ "slug": "prd60",
+ "file_code": "PRD-60-aerospace-and-defense",
+ "title": "Kedirgantaraan dan pertahanan (Aerospace and defense)",
+ "summary": {
+  "ringkasan": "Industri kedirgantaraan dan pertahanan yang membuat dan merakit pesawat, helikopter, kendaraan taktis, senjata, atau subsistem elektronik atas kontrak jangka panjang. Uang bergerak lewat kontrak: harga disepakati di muka, biaya terjadi bertahap lewat rekayasa, pengadaan long-lead, fabrikasi, rakit, uji, dan sertifikasi, lalu pendapatan diakui sepanjang waktu mengikuti kemajuan. Perawatan dan suku cadang menyambung laba setelah serah.",
+  "batas": "Mulai dari penawaran dan kontrak; berhenti saat unit diserahkan, pendapatan diakui, dan layanan purna jual ditagih. Bukan bagian: pembayaran pemasok (P2P), gaji (PAY), penyusutan mesin dan fasilitas uji (FA), penagihan dan kas (R2C), pajak (TAX).",
+  "varian": "Pesawat dan komponen struktur · sistem pertahanan (kendaraan, senjata, amunisi) · elektronik avionik dan komunikasi · perawatan dan overhaul (MRO). Harga tetap, biaya plus fee, atau per unit. Varian pada engine yang sama: produk serial (diakui saat serah, bukan sepanjang waktu) dan suku cadang (penjualan per unit).",
+  "sumber": "Disusun dari pola proses industri kedirgantaraan dan pertahanan yang lazim (kontrak jangka panjang, kelaikan, long-lead, MRO) dan standar akuntansi umum: PSAK 115 (kontrak dengan pelanggan, imbalan variabel), PSAK 202 (persediaan), PSAK 237 (provisi, kontrak merugi), PSAK 238 (biaya pengembangan). Tidak memakai data entitas nyata. Pembanding bentuk: PRD-22, PRD-23, OPS-46.",
+  "cara_baca": "Engine: E7 (proyek dan kontrak) pemilik pendapatan dan menggerakkan seluruh uang lewat % penyelesaian cost-to-cost, aset dan liabilitas kontrak, uang muka, dan retensi. Produk serial (diakui saat serah) dan suku cadang adalah varian di dalam E7, bukan engine terpisah; E2 dan E8 tidak dipakai. Aturan biaya: pada kontrak sepanjang waktu biaya langsung (bahan terpasang, upah, overhead, subkontrak, uji) langsung menjadi beban pokok kontrak dan tidak ditahan di barang dalam proses; BDP hanya untuk produk serial titik waktu, dan material belum terpasang tetap di persediaan serta dikeluarkan dari pengukuran % penyelesaian. Batas HPP (akar laba kotor): bahan terpasang, upah dan overhead langsung, rekayasa kontrak, subkontrak, uji, dan beban garansi; di luar HPP: amortisasi pengembangan sendiri, pemasaran, bunga, selisih kurs. Denda keterlambatan adalah pengurang pendapatan (imbalan variabel). Lapis 1 yang mungkin perlu ditambah: aset dan liabilitas kontrak, piutang retensi, provisi kontrak merugi, provisi garansi dan beban garansi, biaya pengembangan dikapitalisasi, liabilitas denda keterlambatan, dan selisih kurs (lindung nilai). Kandidat lapis 2: keluarga kontrak jangka panjang bersama OPS-46."
+ },
+ "connections": [
+  "P2P material long-lead dan komponen -> PR-E3",
+  "PAY jam orang rekayasa, rakit, dan uji -> PR-E2, PR-E4, PR-E5",
+  "FA penyusutan mesin, oven komposit, fasilitas uji -> UE (tarif jam terisi)",
+  "PR-E7 tagihan tonggak dan retensi -> R2C",
+  "TAX pajak atas penyerahan dan bea masuk komponen -> PR-E3"
+ ],
+ "pages": [
+  {
+   "pid": "PR-E1",
+   "name": "Kontrak program, izin, dan anggaran biaya",
+   "varian": "pesawat dan komponen · sistem pertahanan · perawatan (MRO)",
+   "tujuan": "Mengikat kontrak jangka panjang, memastikan izin industri pertahanan dan ekspor, serta menyusun anggaran biaya total kontrak",
+   "pemicu": "Tender, penunjukan, atau amandemen kontrak",
+   "frek": "Per kontrak; anggaran direvisi triwulanan",
+   "ue_ringkas": "Total biaya anggaran kontrak menjadi penyebut persentase penyelesaian; salah anggar berarti salah pendapatan.",
+   "start": "Permintaan atau tender diterima",
+   "end": "Kontrak berlaku dan anggaran biaya dikunci",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pemasaran program",
+     "text": "Menganalisis spesifikasi pelanggan dan menyusun penawaran: harga tetap, per unit, atau biaya plus fee.",
+     "doc": "Dokumen penawaran",
+     "data": "jumlah unit, jadwal serah, tipe harga",
+     "ue": "harga kontrak = Σ unit × harga + NRE",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf regulatori",
+     "text": "Memastikan izin industri, izin ekspor, persetujuan pengguna akhir, dan kewajiban imbal dagang (offset) sebelum kontrak ditandatangani.",
+     "doc": "Izin ekspor, sertifikat pengguna akhir",
+     "data": "jenis izin, masa berlaku",
+     "ue": "kontrak tanpa izin tidak boleh ditagih",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Kepala keuangan program",
+     "text": "Menyusun anggaran biaya total kontrak: bahan, jam orang, subkontrak, rekayasa, garansi, dan kontingensi.",
+     "doc": "Anggaran biaya kontrak",
+     "data": "biaya anggaran per elemen",
+     "ue": "laba kotor anggaran = harga − biaya anggaran",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Staf kontrak",
+     "text": "Memisahkan kewajiban pelaksanaan (unit, pengembangan, suku cadang, pelatihan) dan menetapkan harga jual berdiri sendiri masing-masing.",
+     "doc": "Matriks kewajiban pelaksanaan",
+     "data": "harga jual berdiri sendiri",
+     "ue": "alokasi harga kontrak per kewajiban",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf kontrak",
+     "text": "Mencatat uang muka, termin tagihan berbasis tonggak (milestone), dan persentase retensi sesuai kontrak.",
+     "doc": "Jadwal termin kontrak",
+     "data": "uang muka, termin, retensi",
+     "ue": "uang muka = % harga kontrak",
+     "fsli": "Liabilitas kontrak (uang muka pelanggan)",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat kontrak aktif beserta anggaran biayanya dan memantau kontrak yang diperkirakan merugi.",
+     "data": "biaya anggaran, harga kontrak",
+     "ue": "kontrak merugi bila biaya anggaran > harga kontrak",
+     "sistem": "ERP proyek",
+     "fsli": "Provisi kontrak merugi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E2",
+   "name": "Rekayasa, konfigurasi, dan biaya pengembangan",
+   "varian": "pengembangan baru · modifikasi · produksi berulang",
+   "tujuan": "Menyelesaikan desain, mengunci konfigurasi (BOM), dan membedakan biaya rekayasa yang dibebankan ke kontrak dengan yang dikapitalisasi",
+   "pemicu": "Kontrak berlaku",
+   "frek": "Per program; tonggak desain tiap tahap",
+   "ue_ringkas": "Jam rekayasa dan nilai biaya pengembangan menentukan apakah kontrak untung sebelum produksi berulang dimulai.",
+   "start": "Kontrak berlaku",
+   "end": "Konfigurasi dibekukan dan BOM dirilis",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Kepala rekayasa",
+     "text": "Menyusun rencana desain per tonggak: konsep, desain awal, desain kritis, pembekuan desain.",
+     "doc": "Rencana rekayasa",
+     "data": "jam rekayasa rencana per tonggak",
+     "ue": "jam rekayasa × tarif jam",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Insinyur",
+     "text": "Mencatat jam kerja rekayasa per kontrak atau per proyek internal.",
+     "doc": "Lembar jam rekayasa",
+     "data": "jam per proyek",
+     "ue": "biaya rekayasa kontrak = jam × tarif",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan biaya",
+     "text": "Memilah biaya rekayasa: untuk kontrak tertentu (biaya kontrak), proyek pengembangan sendiri (kriteria kapitalisasi), atau riset (beban).",
+     "doc": "Memo kapitalisasi",
+     "data": "biaya per kategori",
+     "ue": "biaya pengembangan dikapitalisasi hanya bila kriteria SAK terpenuhi",
+     "fsli": "Biaya pengembangan dikapitalisasi",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Insinyur konfigurasi",
+     "text": "Mengunci BOM bertingkat: komponen, sub-rakitan, kebutuhan sertifikat material per baris.",
+     "doc": "BOM terkonfigurasi",
+     "data": "qty per rakitan, sertifikat wajib",
+     "ue": "bahan per unit = Σ qty × harga komponen",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Insinyur biaya",
+     "text": "Menghitung biaya standar per unit dari BOM, jam rakit, dan faktor kurva belajar.",
+     "doc": "Kartu biaya standar",
+     "data": "biaya standar per unit",
+     "ue": "biaya unit ke-n = biaya unit pertama × n^b (kurva belajar)",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menerbitkan BOM versi baku dan menghitung ulang anggaran biaya kontrak.",
+     "data": "BOM, biaya standar",
+     "ue": "anggaran direvisi bila BOM berubah",
+     "sistem": "ERP proyek / PLM",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E3",
+   "name": "Pengadaan material dan komponen lead time panjang",
+   "varian": "material khusus (titanium, komposit, avionik) · komponen impor · subkontrak",
+   "tujuan": "Memesan material dan komponen yang waktu tunggunya panjang dengan sertifikat mampu telusur, serta mengelola valuta asing",
+   "pemicu": "BOM dirilis",
+   "frek": "Per pesanan; pemantauan mingguan",
+   "ue_ringkas": "Harga komponen, kurs, dan sisa material (buy-to-fly) menentukan biaya bahan per unit.",
+   "start": "BOM dirilis",
+   "end": "Material diterima, diperiksa, dan tercatat per kontrak; material terpasang menjadi beban pokok kontrak",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf pengadaan",
+     "text": "Menerbitkan pesanan pembelian bahan dan komponen long-lead sesuai jadwal kebutuhan program.",
+     "doc": "Pesanan pembelian",
+     "data": "qty, harga, mata uang, tanggal kirim",
+     "ue": "komitmen pembelian = qty × harga × kurs",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Staf pengadaan",
+     "text": "Menetapkan lindung nilai kurs untuk pembelian valuta asing dengan jadwal bayar panjang.",
+     "doc": "Dokumen lindung nilai",
+     "data": "nominal valuta, kurs kontrak",
+     "ue": "selisih kurs = (kurs bayar − kurs pencatatan) × nominal",
+     "fsli": "Beban (pendapatan) selisih kurs",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Menerima barang, mencocokkan sertifikat material dan nomor lot, lalu karantina bila dokumen tidak lengkap.",
+     "doc": "Laporan penerimaan, sertifikat lot",
+     "data": "qty diterima, nomor lot",
+     "ue": "material tanpa sertifikat tidak boleh dipakai",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mencatat persediaan bahan per kontrak dan per lot.",
+     "data": "nilai lot",
+     "ue": "nilai persediaan = qty × biaya lot",
+     "sistem": "ERP / gudang",
+     "fsli": "Persediaan bahan baku dan komponen",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Mengeluarkan material ke produksi per perintah kerja dan mencatat sisa potong (scrap) untuk dihitung rasio buy-to-fly.",
+     "doc": "Surat pengeluaran material, catatan scrap",
+     "data": "kg dikeluarkan, kg jadi, kg scrap",
+     "ue": "buy-to-fly = kg dibeli ÷ kg di produk jadi",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem membebankan material terpasang pada kontrak sepanjang waktu langsung ke beban pokok kontrak; material yang belum terpasang tetap di persediaan dan dikeluarkan dari pengukuran % penyelesaian. Hanya produk serial titik waktu yang masuk barang dalam proses.",
+     "data": "nilai keluar",
+     "ue": "beban pokok kontrak += material terpasang; persediaan = material belum terpasang",
+     "sistem": "ERP",
+     "fsli": "Beban pokok kontrak – bahan, upah, dan overhead",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E4",
+   "name": "Fabrikasi, permesinan, dan sub-rakitan",
+   "varian": "logam (permesinan) · komposit (laminasi, oven) · elektronika dan kabel",
+   "tujuan": "Membuat komponen dan sub-rakitan sesuai gambar dengan catatan mampu telusur tiap lot",
+   "pemicu": "Perintah kerja dirilis",
+   "frek": "Per perintah kerja",
+   "ue_ringkas": "Jam mesin, jam orang, dan tingkat cacat menentukan biaya konversi per komponen.",
+   "start": "Material dikeluarkan",
+   "end": "Sub-rakitan lolos inspeksi dan masuk antrean rakit",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Perencana produksi",
+     "text": "Menjadwalkan perintah kerja per pusat kerja berdasarkan kapasitas mesin dan tenaga ahli bersertifikat.",
+     "doc": "Jadwal produksi",
+     "data": "jam mesin rencana",
+     "ue": "utilisasi mesin = jam terpakai ÷ jam tersedia",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator",
+     "text": "Mencatat jam mesin dan jam orang pada tiap tahap beserta nomor lot dan nomor seri.",
+     "doc": "Kartu perjalanan (traveler)",
+     "data": "jam mesin, jam orang, nomor seri",
+     "ue": "biaya konversi = jam × tarif per pusat kerja",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Inspektur mutu",
+     "text": "Memeriksa dimensi dan material tiap komponen kritis (first article inspection) dan mencatat ketidaksesuaian.",
+     "doc": "Laporan inspeksi, laporan ketidaksesuaian",
+     "data": "jumlah lolos, ditolak",
+     "ue": "biaya mutu = rework + scrap per unit",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Insinyur material",
+     "text": "Memutuskan disposisi barang tidak sesuai: pakai apa adanya, perbaiki, atau buang.",
+     "doc": "Keputusan disposisi",
+     "data": "jumlah per disposisi",
+     "ue": "biaya buang di atas normal = kerugian abnormal",
+     "fsli": "Beban kerugian produksi abnormal",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pencatatan",
+     "actor": "Subkontraktor",
+     "text": "Mengerjakan proses khusus (perlakuan panas, pelapisan, uji tak merusak) di luar pabrik; barang kembali dengan sertifikat proses.",
+     "doc": "Surat jalan subkon, sertifikat proses",
+     "data": "jumlah kirim, kembali, biaya subkon",
+     "ue": "biaya subkon per unit = tagihan ÷ unit",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem membebankan jam, upah, overhead, dan subkon: pada kontrak sepanjang waktu langsung ke beban pokok kontrak (tidak ditahan di BDP); pada produk serial titik waktu ditahan di barang dalam proses sampai serah.",
+     "data": "biaya tahap",
+     "ue": "kontrak: beban pokok += bahan + upah + overhead + subkon; serial: BDP += nilai yang sama",
+     "sistem": "ERP produksi",
+     "fsli": "Persediaan barang dalam proses",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E5",
+   "name": "Perakitan akhir dan integrasi",
+   "varian": "pesawat atau helikopter · kendaraan dan senjata · subsistem elektronik",
+   "tujuan": "Merakit sub-rakitan menjadi unit utuh dan mengintegrasikan sistem",
+   "pemicu": "Sub-rakitan lengkap",
+   "frek": "Per unit; siklus panjang (bulan)",
+   "ue_ringkas": "Jam orang per unit dan penurunannya (learning curve) memisahkan kontrak untung dari rugi.",
+   "start": "Sub-rakitan lengkap",
+   "end": "Unit terintegrasi siap uji",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer perakitan",
+     "text": "Menugaskan unit ke jalur rakit dan menetapkan jam standar per tahap.",
+     "doc": "Jadwal rakit",
+     "data": "jam standar per unit",
+     "ue": "jam standar = jam unit pertama × n^b",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Teknisi rakit",
+     "text": "Mencatat jam aktual dan penggunaan material tambahan per tahap integrasi.",
+     "doc": "Lembar kerja rakit",
+     "data": "jam aktual, material tambahan",
+     "ue": "selisih efisiensi = jam aktual − jam standar",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Teknisi rakit",
+     "text": "Mengintegrasikan sistem utama (struktur, penggerak, avionik atau elektronik) dan mencatat nomor seri tiap bagian.",
+     "doc": "Catatan integrasi",
+     "data": "nomor seri terpasang",
+     "ue": "mampu telusur seri ke lot material",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Insinyur mutu",
+     "text": "Menahan unit bila ada ketidaksesuaian terbuka (open item) dan menghitung biaya penyelesaiannya.",
+     "doc": "Daftar open item",
+     "data": "jumlah open item, jam penyelesaian",
+     "ue": "biaya selesaikan open item = jam × tarif",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menghitung biaya yang sudah terjadi per kontrak (tanpa material belum terpasang) dan persentase penyelesaian (cost-to-cost); biaya langsung sudah menjadi beban pokok kontrak, selisih pendapatan dan tagihan menjadi aset kontrak.",
+     "data": "biaya terjadi, biaya total estimasi",
+     "ue": "% selesai = biaya terjadi ÷ estimasi biaya total",
+     "sistem": "ERP proyek",
+     "fsli": "Aset kontrak (tagihan belum ditagih)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E6",
+   "name": "Uji, sertifikasi, dan penerimaan pelanggan",
+   "varian": "uji darat dan uji terbang · uji lapangan · uji penerimaan di pabrik",
+   "tujuan": "Menguji unit sesuai prosedur dan memperoleh sertifikat kelaikan serta persetujuan penerimaan pelanggan",
+   "pemicu": "Unit terintegrasi",
+   "frek": "Per unit",
+   "ue_ringkas": "Biaya uji dan hari uji menentukan beban pokok serta kapan tonggak penerimaan tercapai.",
+   "start": "Unit siap uji",
+   "end": "Unit lulus uji dan disetujui pelanggan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Insinyur uji",
+     "text": "Menyusun prosedur uji penerimaan (acceptance test) sesuai spesifikasi kontrak dan standar kelaikan.",
+     "doc": "Prosedur uji",
+     "data": "jam uji rencana, bahan bakar atau amunisi uji",
+     "ue": "biaya uji = jam uji × tarif + bahan habis",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Tim uji",
+     "text": "Menjalankan uji dan mencatat hasil, anomali, dan jam uji aktual.",
+     "doc": "Laporan uji",
+     "data": "hasil uji, jam uji",
+     "ue": "jam uji aktual vs rencana",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Otoritas atau pelanggan",
+     "text": "Menyaksikan uji dan menerbitkan sertifikat kelaikan atau berita acara penerimaan.",
+     "doc": "Sertifikat kelaikan, berita acara",
+     "data": "status lulus",
+     "ue": "tonggak penerimaan memicu tagihan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Kepala mutu",
+     "text": "Bila gagal: menetapkan perbaikan dan uji ulang, dan mencatat dampak biaya serta jadwal terhadap denda keterlambatan; denda mengurangi harga transaksi (imbalan variabel), bukan provisi.",
+     "doc": "Laporan perbaikan",
+     "data": "jam perbaikan, hari terlambat",
+     "ue": "denda = hari terlambat × tarif denda kontrak",
+     "fsli": "Liabilitas denda keterlambatan (imbalan variabel)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem membebankan biaya uji ke kontrak dan menutup tonggak.",
+     "data": "biaya uji, status tonggak",
+     "ue": "biaya uji masuk biaya kontrak",
+     "sistem": "ERP proyek",
+     "fsli": "Beban pokok kontrak – subkontrak dan jasa uji",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E7",
+   "name": "Penyerahan, tagihan tonggak, dan pengakuan pendapatan",
+   "varian": "penyerahan unit · tagihan per tonggak · pengakuan sepanjang waktu",
+   "tujuan": "Menyerahkan unit, menerbitkan tagihan, mengakui pendapatan sepanjang waktu atau saat penyerahan, dan menutup uang muka",
+   "pemicu": "Berita acara penerimaan",
+   "frek": "Per tonggak; pengakuan bulanan",
+   "ue_ringkas": "Pendapatan = % penyelesaian × harga kontrak; selisih terhadap tagihan menjadi aset atau liabilitas kontrak.",
+   "start": "Unit disetujui pelanggan",
+   "end": "Tagihan terbit dan pendapatan diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf penagihan",
+     "text": "Menerbitkan tagihan sesuai tonggak kontrak dan memotong uang muka yang sudah diterima secara proporsional.",
+     "doc": "Faktur termin",
+     "data": "nilai tagihan, potongan uang muka",
+     "ue": "tagihan neto = termin − porsi uang muka",
+     "_t": "S",
+     "fsli": "Piutang usaha"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Menghitung pendapatan sepanjang waktu per kontrak: % penyelesaian × harga kontrak − pendapatan diakui sebelumnya.",
+     "doc": "Kertas kerja pengakuan pendapatan",
+     "data": "% selesai, harga kontrak",
+     "ue": "pendapatan periode = %selesai × harga − pendapatan lalu",
+     "fsli": "Pendapatan kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Membandingkan pendapatan kumulatif dengan tagihan kumulatif per kontrak untuk menentukan aset atau liabilitas kontrak.",
+     "doc": "Rekap posisi kontrak",
+     "data": "pendapatan kumulatif, tagihan kumulatif",
+     "ue": "aset kontrak = pendapatan − tagihan bila positif",
+     "fsli": "Aset kontrak (tagihan belum ditagih)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Staf penagihan",
+     "text": "Mencatat piutang dan menahan retensi sampai berakhirnya masa garansi atau penerimaan akhir.",
+     "doc": "Daftar piutang dan retensi",
+     "data": "piutang, retensi",
+     "ue": "retensi = % × tagihan",
+     "fsli": "Piutang retensi",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Mengestimasi garansi (diakui sebagai beban pokok saat pendapatan diakui) dan menilai ulang kontrak merugi tiap periode berdasarkan estimasi biaya total terbaru.",
+     "doc": "Memo estimasi",
+     "data": "estimasi biaya total, garansi",
+     "ue": "provisi garansi = % × pendapatan",
+     "fsli": "Provisi garansi",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem menutup uang muka yang sudah terpakai dan melaporkan posisi kontrak.",
+     "data": "sisa uang muka",
+     "ue": "sisa uang muka = diterima − dipotong",
+     "sistem": "ERP proyek / keuangan",
+     "fsli": "Liabilitas kontrak (uang muka pelanggan)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E8",
+   "name": "Suku cadang, perawatan (MRO), dan dukungan purna jual",
+   "varian": "suku cadang · perawatan dan overhaul · pelatihan",
+   "tujuan": "Menjual suku cadang dan jasa perawatan atas unit yang sudah beroperasi, dengan stok suku cadang bernilai tinggi",
+   "pemicu": "Permintaan pelanggan atau jadwal perawatan",
+   "frek": "Per pesanan; stok dinilai bulanan",
+   "ue_ringkas": "Margin suku cadang dan jam teknisi perawatan menopang laba sepanjang usia produk.",
+   "start": "Permintaan suku cadang atau perawatan",
+   "end": "Suku cadang atau jasa diserahkan dan ditagih",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf layanan pelanggan",
+     "text": "Menerima permintaan suku cadang atau jadwal overhaul dan menerbitkan penawaran.",
+     "doc": "Penawaran layanan",
+     "data": "qty, jam teknisi",
+     "ue": "harga = biaya + margin standar",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang suku cadang",
+     "text": "Menyimpan dan mencatat persediaan suku cadang bernilai tinggi per nomor seri dan masa pakai.",
+     "doc": "Kartu stok suku cadang",
+     "data": "qty, nomor seri",
+     "ue": "umur stok = rata-rata hari simpan",
+     "fsli": "Persediaan suku cadang",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Teknisi MRO",
+     "text": "Membongkar, memeriksa, mengganti, dan memasang kembali; mencatat jam dan suku cadang terpakai.",
+     "doc": "Kartu kerja MRO",
+     "data": "jam teknisi, suku cadang terpakai",
+     "ue": "biaya layanan = jam × tarif + suku cadang",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menilai penurunan nilai stok suku cadang yang usang karena produk induk dihentikan.",
+     "doc": "Memo penurunan nilai",
+     "data": "nilai usang",
+     "ue": "cadangan = nilai buku − nilai bersih terealisasi",
+     "fsli": "Cadangan penurunan nilai persediaan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "",
+     "text": "Sistem mengakui pendapatan suku cadang saat penyerahan dan jasa saat selesai.",
+     "data": "pendapatan per pesanan",
+     "ue": "pendapatan = qty × harga + jam × tarif",
+     "sistem": "ERP layanan",
+     "fsli": "Pendapatan suku cadang dan jasa perawatan",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = pendapatan kontrak sepanjang waktu (neto denda keterlambatan) + margin suku cadang − beban pokok kontrak. Batas HPP: bahan terpasang, upah dan overhead langsung, rekayasa kontrak, subkontrak, uji, garansi. Di luar HPP: amortisasi pengembangan sendiri, pemasaran, bunga, selisih kurs, modal kerja.",
+  "nodes": [
+   {
+    "id": "gm",
+    "parent": null,
+    "label": "Laba kotor",
+    "formula": "pendapatan kontrak neto denda + margin suku cadang − beban pokok kontrak",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E7.2; PR-E4.6",
+    "_t": "N",
+    "i": "gm",
+    "fsli": "Laba kotor"
+   },
+   {
+    "id": "rev",
+    "parent": "gm",
+    "label": "Pendapatan kontrak",
+    "formula": "% penyelesaian × harga kontrak",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "PR-E7.2",
+    "fsli": "Pendapatan kontrak",
+    "_t": "N",
+    "i": "rev"
+   },
+   {
+    "id": "price",
+    "parent": "rev",
+    "label": "Harga kontrak",
+    "formula": "Σ unit × harga + NRE",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "PR-E1.1",
+    "_t": "N",
+    "i": "price"
+   },
+   {
+    "id": "pct",
+    "parent": "rev",
+    "label": "Persentase penyelesaian",
+    "formula": "biaya terjadi ÷ estimasi biaya total",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "PR-E5.5",
+    "_t": "N",
+    "i": "pct"
+   },
+   {
+    "id": "eac",
+    "parent": "pct",
+    "label": "Estimasi biaya total (EAC)",
+    "formula": "biaya terjadi + sisa biaya",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E1.3; PR-E7.5",
+    "_t": "N",
+    "i": "eac"
+   },
+   {
+    "id": "cogs",
+    "parent": "gm",
+    "label": "Beban pokok kontrak",
+    "formula": "bahan terpasang + konversi + rekayasa kontrak + subkon + uji + garansi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E3.6; PR-E4.6",
+    "fsli": "Beban pokok kontrak – bahan, upah, dan overhead",
+    "_t": "N",
+    "i": "cogs"
+   },
+   {
+    "id": "mat",
+    "parent": "cogs",
+    "label": "Bahan per unit",
+    "formula": "Σ qty BOM × harga × kurs × buy-to-fly",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E2.4; PR-E3.5",
+    "_t": "N",
+    "i": "mat"
+   },
+   {
+    "id": "fx",
+    "parent": "gm",
+    "label": "Memo: efek kurs (di luar HPP)",
+    "formula": "(kurs bayar − kurs catat) × nominal",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E3.2",
+    "fsli": "Beban (pendapatan) selisih kurs",
+    "_t": "N",
+    "i": "fx"
+   },
+   {
+    "id": "hrs",
+    "parent": "cogs",
+    "label": "Jam orang per unit",
+    "formula": "jam unit pertama × n^b",
+    "unit": "jam",
+    "lever": "kapasitas",
+    "steps": "PR-E5.1; PR-E5.2",
+    "_t": "N",
+    "i": "hrs"
+   },
+   {
+    "id": "rate",
+    "parent": "cogs",
+    "label": "Tarif jam terisi",
+    "formula": "upah + overhead ÷ jam produktif",
+    "unit": "Rp/jam",
+    "lever": "biaya",
+    "steps": "PR-E4.2",
+    "_t": "N",
+    "i": "rate"
+   },
+   {
+    "id": "sub",
+    "parent": "cogs",
+    "label": "Subkontrak dan uji",
+    "formula": "tagihan subkon + biaya uji",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E4.5; PR-E6.1",
+    "_t": "N",
+    "i": "sub",
+    "fsli": "Beban pokok kontrak – subkontrak dan jasa uji"
+   },
+   {
+    "id": "q",
+    "parent": "cogs",
+    "label": "Biaya mutu dan rework",
+    "formula": "(scrap + rework + open item) ÷ unit",
+    "unit": "Rp/unit",
+    "lever": "biaya",
+    "steps": "PR-E4.4; PR-E5.4",
+    "fsli": "Beban kerugian produksi abnormal",
+    "_t": "N",
+    "i": "q"
+   },
+   {
+    "id": "nre",
+    "parent": "cogs",
+    "label": "Rekayasa kontrak",
+    "formula": "jam rekayasa kontrak × tarif",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E2.2",
+    "_t": "N",
+    "i": "nre"
+   },
+   {
+    "id": "wc",
+    "parent": "gm",
+    "label": "Memo: modal kerja kontrak",
+    "formula": "aset kontrak + persediaan − uang muka",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "PR-E1.5; PR-E7.3; PR-E7.6",
+    "fsli": "Aset kontrak (tagihan belum ditagih)",
+    "_t": "N",
+    "i": "wc"
+   },
+   {
+    "id": "spare",
+    "parent": "gm",
+    "label": "Margin suku cadang dan MRO (varian)",
+    "formula": "pendapatan layanan − biaya layanan",
+    "unit": "Rp",
+    "lever": "hasil",
+    "steps": "PR-E8.3; PR-E8.5",
+    "fsli": "Pendapatan suku cadang dan jasa perawatan",
+    "_t": "N",
+    "i": "spare"
+   },
+   {
+    "id": "war",
+    "parent": "cogs",
+    "label": "Beban garansi",
+    "formula": "% × pendapatan kontrak",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E7.5",
+    "fsli": "Beban garansi",
+    "_t": "N",
+    "i": "war"
+   },
+   {
+    "id": "ld",
+    "parent": "rev",
+    "label": "Denda keterlambatan (pengurang pendapatan)",
+    "formula": "hari terlambat × tarif denda",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E6.4",
+    "fsli": "Liabilitas denda keterlambatan (imbalan variabel)",
+    "_t": "N",
+    "i": "ld"
+   },
+   {
+    "id": "dev",
+    "parent": "gm",
+    "label": "Memo: pengembangan sendiri dikapitalisasi",
+    "formula": "jam rekayasa proyek internal × tarif lolos kriteria",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "PR-E2.3",
+    "fsli": "Biaya pengembangan dikapitalisasi",
+    "_t": "N",
+    "i": "dev"
+   }
+  ],
+  "catatan": "Pada kontrak jangka panjang, kesalahan estimasi biaya total (EAC) menggeser pendapatan seluruh periode; sinyal dini ada di jam per unit dan pergeseran jadwal tonggak."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan kontrak",
+    "lk": "P&L",
+    "steps": "PR-E7.2",
+    "driver": "% penyelesaian × harga kontrak − pendapatan lalu",
+    "var": "pendapatan kontrak",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pendapatan suku cadang dan jasa perawatan",
+    "lk": "P&L",
+    "steps": "PR-E8.5",
+    "driver": "qty × harga + jam × tarif",
+    "var": "pendapatan layanan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Aset kontrak (tagihan belum ditagih)",
+    "lk": "BS",
+    "steps": "PR-E5.5; PR-E7.3",
+    "driver": "pendapatan kumulatif − tagihan kumulatif",
+    "var": "aset kontrak",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas kontrak (uang muka pelanggan)",
+    "lk": "BS",
+    "steps": "PR-E1.5; PR-E7.6",
+    "driver": "uang muka diterima − dipotong",
+    "var": "liabilitas kontrak",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang retensi",
+    "lk": "BS",
+    "steps": "PR-E7.4",
+    "driver": "% retensi × tagihan",
+    "var": "retensi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan bahan baku dan komponen",
+    "lk": "BS",
+    "steps": "PR-E3.4",
+    "driver": "qty × biaya lot",
+    "var": "persediaan bahan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang dalam proses",
+    "lk": "BS",
+    "steps": "PR-E3.6; PR-E4.6",
+    "driver": "bahan + upah + overhead + subkon, hanya produk serial titik waktu dan material belum terpasang",
+    "var": "BDP serial",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan suku cadang",
+    "lk": "BS",
+    "steps": "PR-E8.2",
+    "driver": "qty × biaya per nomor seri",
+    "var": "stok suku cadang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Cadangan penurunan nilai persediaan",
+    "lk": "BS",
+    "steps": "PR-E8.4",
+    "driver": "nilai buku − nilai bersih terealisasi",
+    "var": "cadangan stok usang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Biaya pengembangan dikapitalisasi",
+    "lk": "BS",
+    "steps": "PR-E2.3",
+    "driver": "jam rekayasa × tarif lolos kriteria",
+    "var": "aset tak berwujud",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok kontrak – subkontrak dan jasa uji",
+    "lk": "P&L",
+    "steps": "PR-E4.5; PR-E6.5",
+    "driver": "tagihan subkon + biaya uji",
+    "var": "biaya subkon dan uji",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban kerugian produksi abnormal",
+    "lk": "P&L",
+    "steps": "PR-E4.4",
+    "driver": "scrap di atas normal",
+    "var": "kerugian abnormal",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi kontrak merugi",
+    "lk": "BS",
+    "steps": "PR-E1.6",
+    "driver": "biaya anggaran − harga kontrak bila positif",
+    "var": "kontrak merugi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Provisi garansi",
+    "lk": "BS",
+    "steps": "PR-E7.5",
+    "driver": "% × pendapatan",
+    "var": "garansi",
+    "_t": "R"
+   },
+   {
+    "fsli": "Liabilitas denda keterlambatan (imbalan variabel)",
+    "lk": "BS",
+    "steps": "PR-E6.4",
+    "driver": "hari terlambat × tarif denda",
+    "var": "denda",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban (pendapatan) selisih kurs",
+    "lk": "P&L",
+    "steps": "PR-E3.2",
+    "driver": "(kurs bayar − kurs catat) × nominal valuta",
+    "var": "selisih kurs",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok kontrak – bahan, upah, dan overhead",
+    "lk": "P&L",
+    "steps": "PR-E3.6; PR-E4.6; PR-E5.5",
+    "driver": "bahan terpasang + upah + overhead langsung kontrak sepanjang waktu",
+    "var": "biaya langsung kontrak",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban garansi",
+    "lk": "P&L",
+    "steps": "PR-E7.5",
+    "driver": "% × pendapatan kontrak",
+    "var": "tingkat klaim",
+    "_t": "R"
+   },
+   {
+    "fsli": "Pengurang pendapatan – denda keterlambatan",
+    "lk": "P&L",
+    "steps": "PR-E6.4",
+    "driver": "hari terlambat × tarif denda",
+    "var": "keterlambatan",
+    "_t": "R"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "PR-E7.1",
+    "driver": "tagihan neto − pembayaran",
+    "var": "umur piutang",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban amortisasi biaya pengembangan",
+    "lk": "P&L",
+    "steps": "PR-E2.3",
+    "driver": "biaya pengembangan ÷ umur manfaat",
+    "var": "umur manfaat",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Pendapatan kontrak model = pendapatan di buku besar",
+    "model": "Σ kontrak (% selesai × harga kontrak) dari kertas kerja PR-E7.2",
+    "lapor": "Akun pendapatan kontrak di buku besar",
+    "selisih": "Selisih = kontrak belum dimasukkan atau % selesai berbeda",
+    "status": "usulan"
+   },
+   {
+    "cek": "Posisi kontrak neto = tagihan dan uang muka terukur",
+    "model": "Aset kontrak − liabilitas kontrak (PR-E7.3 dan PR-E7.6)",
+    "lapor": "Saldo piutang usaha, retensi, dan uang muka di buku besar dan rekening koran",
+    "selisih": "Selisih = tagihan atau uang muka tidak tertaut ke kontrak",
+    "status": "usulan"
+   },
+   {
+    "cek": "Barang dalam proses dan material belum terpasang = hitung fisik",
+    "model": "Σ material belum terpasang + BDP produk serial (PR-E3.6, PR-E4.6)",
+    "lapor": "Berita acara opname fisik gudang dan lantai produksi",
+    "selisih": "Selisih = scrap tak tercatat atau jam salah bebankan",
+    "status": "usulan"
+   },
+   {
+    "cek": "Persediaan suku cadang = hitung fisik per nomor seri",
+    "model": "Kartu stok PR-E8.2",
+    "lapor": "Hasil opname fisik gudang suku cadang",
+    "selisih": "Selisih = penerimaan atau pengeluaran tak tercatat",
+    "status": "usulan"
+   },
+   {
+    "cek": "Biaya kontrak terjadi model = biaya di buku besar dan tagihan pemasok",
+    "model": "Σ biaya terjadi per kontrak dasar % penyelesaian (PR-E5.5)",
+    "lapor": "Akun beban pokok kontrak di buku besar dan tagihan pemasok serta kartu jam",
+    "selisih": "Selisih = biaya salah kontrak atau belum dicatat (mengubah % penyelesaian)",
+    "status": "usulan"
+   }
+  ],
+  "catatan": "Belum ada angka klien. Aset dan liabilitas kontrak disajikan neto per kontrak, tidak digabung antar kontrak. Kontrak sepanjang waktu tidak menahan biaya langsung di barang dalam proses."
+ }
+}

@@ -1,0 +1,80 @@
+id,indeks,nilai
+L1.15.KAS,,60000000000
+L1.14.PIUTANG,c=pembeli tunggal tenaga listrik,56000000000
+L1.14.CKPN_SALDO,c=pembeli tunggal tenaga listrik,112000000
+L2.E3.STOK_UNIT,m=bahan bakar utama,290000
+L2.E3.SALDO_BAHAN,m=bahan bakar utama,15790500000
+L2.E3.STOK_UNIT,m=bahan kimia dan penolong,24000
+L2.E3.SALDO_BAHAN,m=bahan kimia dan penolong,288000000
+L2.E3.STOK_IKUTAN_UNIT,b=abu sisa pembakaran,900
+L2.E3.SALDO_IKUTAN,b=abu sisa pembakaran,37800000
+L2.E3.SALDO_WIP,p=listrik neto terkirim,0
+L2.E3.STOK_JADI_UNIT,p=listrik neto terkirim,0
+L2.E3.SALDO_JADI,p=listrik neto terkirim,0
+L2.E3.SALDO_ASET_LAIN,,24000000000
+L2.E3.SALDO_PROVISI_LAIN,,30000000000
+L2.E3.SALDO_UTANG_ROYALTI,,0
+L2.E5.STOK_UNIT,m=perlengkapan baca meter dan dokumen tagihan,1100
+L2.E5.SALDO_BAHAN,m=perlengkapan baca meter dan dokumen tagihan,27500000
+L2.E5.ASET_KONTRAK,c=pembeli tunggal tenaga listrik,16800000000
+L2.E5.SALDO_MUKA,c=pembeli tunggal tenaga listrik,0
+L2.E5.SALDO_DEPOSIT,c=pembeli tunggal tenaga listrik,0
+L2.E5.SALDO_HAK,o=perjanjian jual beli tenaga listrik,950000000000
+L2.E5.SALDO_PIUT_KONS,o=perjanjian jual beli tenaga listrik,1650000000000
+L2.E5.UTANG_KONTRAKTOR,o=perjanjian jual beli tenaga listrik,14000000000
+L2.E5.SALDO_UTANG_BAGI,o=perjanjian jual beli tenaga listrik,0
+L2.E5.SALDO_LIAB_KONS,o=perjanjian jual beli tenaga listrik,0
+L2.E5.SALDO_PROVISI,o=perjanjian jual beli tenaga listrik,0
+L2.E5.SALDO_PIUT_KOMP,o=perjanjian jual beli tenaga listrik,0
+L1.11.HARGA,a=fasilitas pendukung dan jaringan interkoneksi,120000000000
+L1.11.AKUM,a=fasilitas pendukung dan jaringan interkoneksi,48000000000
+L1.11.ADP,a=fasilitas pendukung dan jaringan interkoneksi,0
+L1.11.HARGA,a=peralatan bengkel dan laboratorium,8000000000
+L1.11.AKUM,a=peralatan bengkel dan laboratorium,3900000000
+L1.11.ADP,a=peralatan bengkel dan laboratorium,0
+L1.11.HARGA,a=sistem pemantauan emisi baru,0
+L1.11.AKUM,a=sistem pemantauan emisi baru,0
+L1.11.ADP,a=sistem pemantauan emisi baru,0
+L1.11.HARGA,a=kendaraan operasional,1800000000
+L1.11.AKUM,a=kendaraan operasional,800000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,2400000000
+L1.11.AKUM,a=peralatan kantor,1200000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,1500000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=alat angkat sewa,0
+L1.12.LIAB_SEWA,l=alat angkat sewa,0
+L1.12.KAS_DIBATASI_LAIN,,45000000000
+L1.12.PREPAID_SALDO,,400000000
+L1.12.AKRUAL,,3000000000
+L1.12.PROVISI,,300000000
+L1.14.UTANG_BAHAN,,34000000000
+L1.14.UTANG_LAIN,,4500000000
+L1.9.UTANG_GAJI,k=LANGSUNG,48774194
+L1.9.UTANG_BPJS,k=LANGSUNG,16095484
+L1.9.UTANG_THR,k=LANGSUNG,283500000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,29032258
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,9580645
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,168750000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,35096774
+L1.9.UTANG_BPJS,k=STAF_PABRIK,11581935
+L1.9.UTANG_THR,k=STAF_PABRIK,204000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,6967742
+L1.9.UTANG_BPJS,k=JUAL,2299355
+L1.9.UTANG_THR,k=JUAL,40500000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,56774194
+L1.9.UTANG_BPJS,k=UMUM,18735484
+L1.9.UTANG_THR,k=UMUM,330000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,6000000000
+L1.13.SALDO_PPN,,2500000000
+L1.13.UTANG_PPH,,2500000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,-2350000000
+L1.13.MODAL,,700000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,596120111935

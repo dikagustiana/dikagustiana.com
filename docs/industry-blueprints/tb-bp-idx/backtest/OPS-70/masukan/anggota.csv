@@ -1,0 +1,63 @@
+dimensi,lingkup,anggota,atribut
+c,L1,penjualan langsung situs dan aplikasi,
+c,L1,penjualan langsung siaran langsung dan homeshop,
+c,L1,marketplace barang konsumen,
+c,L1,marketplace elektronik dan rumah tangga,
+c,L1,iklan penjual,
+p,E1,barang konsumen cepat laku,
+p,E1,elektronik dan rumah tangga,
+p,E1,fashion dan perlengkapan,
+c,E1,penjualan langsung situs dan aplikasi,
+c,E1,penjualan langsung siaran langsung dan homeshop,
+r,E1,pemasok utama,
+r,E1,pemasok lokal,
+s,E1,terima,L2.E1.BASIS_UPAH=BORONG
+s,E1,simpan,L2.E1.BASIS_UPAH=BULANAN
+s,E1,ambil dan kemas,L2.E1.BASIS_UPAH=JAM
+s,E1,muat dan kirim,L2.E1.BASIS_UPAH=BULANAN
+s,E1,retur,L2.E1.BASIS_UPAH=JAM
+v,E1,jasa pemenuhan untuk penjual,
+g,E1,upah tidak langsung,
+g,E1,gaji staf gudang dan toko,
+g,E1,penyusutan gudang toko dan armada,
+g,E1,listrik gudang dan toko,
+g,E1,air dan utilitas gudang,
+g,E1,pemeliharaan alat angkut dan rak,
+g,E1,pemeliharaan bangunan gudang dan toko,
+g,E1,keamanan dan kebersihan,
+g,E1,pengendalian mutu tanggal kedaluwarsa dan opname,
+g,E1,asuransi persediaan dan gudang,
+c,E12,marketplace barang konsumen,
+c,E12,marketplace elektronik dan rumah tangga,
+c,E12,iklan penjual,
+w,E12,AGEN,
+w,E12,PRINSIPAL,
+m,E12,server dan penayangan iklan,
+m,E12,data dan pengukuran iklan,
+g,E12,upah tidak langsung,
+g,E12,gaji staf layanan,
+g,E12,penyusutan ruang dan peralatan layanan,
+g,E12,sistem reservasi dan distribusi,
+g,E12,pusat layanan pelanggan,
+g,E12,biaya tetap gerbang pembayaran dan bank,
+g,E12,pemeliharaan platform dan konten,
+g,E12,asuransi dan jaminan usaha perjalanan,
+g,E12,utilitas dan perawatan ruang layanan,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER
+a,L1,rak dan konveyor gudang pemenuhan,L1.11.TUJUAN=PABRIK
+a,L1,server dan perangkat platform,L1.11.TUJUAN=PABRIK
+a,L1,van pengiriman,L1.11.TUJUAN=PABRIK
+a,L1,sistem sortir otomatis,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang pemenuhan tambahan,L1.12.TUJUAN_SEWA=PABRIK

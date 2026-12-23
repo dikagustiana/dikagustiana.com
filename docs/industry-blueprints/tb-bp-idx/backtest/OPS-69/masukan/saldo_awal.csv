@@ -1,0 +1,104 @@
+id,indeks,nilai
+L1.15.KAS,,9000000000
+L1.14.PIUTANG,c=agensi iklan dan sponsor,17000000000
+L1.14.CKPN_SALDO,c=agensi iklan dan sponsor,340000000
+L1.14.PIUTANG,c=mitra lisensi dan distributor hak,1600000000
+L1.14.CKPN_SALDO,c=mitra lisensi dan distributor hak,16000000
+L1.14.PIUTANG,c=langganan TV berbayar,4200000000
+L1.14.CKPN_SALDO,c=langganan TV berbayar,126000000
+L1.14.PIUTANG,c=langganan layanan streaming,350000000
+L1.14.CKPN_SALDO,c=langganan layanan streaming,1750000
+L2.E5.ASET_KONTRAK,c=agensi iklan dan sponsor,1600000000
+L2.E5.SALDO_MUKA,c=agensi iklan dan sponsor,900000000
+L2.E5.SALDO_DEPOSIT,c=agensi iklan dan sponsor,400000000
+L2.E5.SALDO_PUNGUT,c=agensi iklan dan sponsor,0
+L2.E5.ASET_KONTRAK,c=mitra lisensi dan distributor hak,0
+L2.E5.SALDO_MUKA,c=mitra lisensi dan distributor hak,0
+L2.E5.SALDO_DEPOSIT,c=mitra lisensi dan distributor hak,0
+L2.E5.SALDO_PUNGUT,c=mitra lisensi dan distributor hak,0
+L2.E5.ASET_KONTRAK,c=langganan TV berbayar,0
+L2.E5.SALDO_MUKA,c=langganan TV berbayar,0
+L2.E5.SALDO_DEPOSIT,c=langganan TV berbayar,0
+L2.E5.SALDO_PUNGUT,c=langganan TV berbayar,0
+L2.E5.ASET_KONTRAK,c=langganan layanan streaming,0
+L2.E5.SALDO_MUKA,c=langganan layanan streaming,0
+L2.E5.SALDO_DEPOSIT,c=langganan layanan streaming,0
+L2.E5.SALDO_PUNGUT,c=langganan layanan streaming,0
+L2.E5.STOK_UNIT,m=perlengkapan siaran tidak dipakai,0
+L2.E5.SALDO_BAHAN,m=perlengkapan siaran tidak dipakai,0
+L2.E5.SALDO_HAK,o=hak penggunaan frekuensi siaran,9600000000
+L2.E5.SALDO_UTANG_BAGI,o=royalti hak cipta musik,190000000
+L2.E5.SALDO_UTANG_BAGI,o=bagi hasil pemilik hak lisensi,215000000
+L2.E5.SALDO_LIAB_KONS,o=hak penggunaan frekuensi siaran,0
+L2.E5.SALDO_KONTEN,w=judul produksi sendiri,6000000000
+L2.E5.SALDO_KONTEN,w=judul lisensi pihak ketiga,18000000000
+L2.E10.PEL_AKHIR,o=paket TV berbayar|c=langganan TV berbayar,62000
+L2.E10.PEL_AKHIR,o=paket layanan streaming|c=langganan layanan streaming,118000
+L2.E10.ARPU_BP,o=paket TV berbayar|c=langganan TV berbayar,145000
+L2.E10.ARPU_BP,o=paket layanan streaming|c=langganan layanan streaming,49000
+L2.E10.ASET_BUNDEL,o=paket TV berbayar|c=langganan TV berbayar,2400000000
+L2.E10.SALDO_AKTIVASI,o=paket TV berbayar|c=langganan TV berbayar,260000000
+L2.E10.SALDO_MUKA,o=paket TV berbayar|c=langganan TV berbayar,1050000000
+L2.E10.SALDO_MUKA,o=paket layanan streaming|c=langganan layanan streaming,3150000000
+L2.E10.ASET_BELUM_TAGIH,o=paket TV berbayar|c=langganan TV berbayar,1900000000
+L2.E10.ASET_KOMISI,o=paket TV berbayar|c=langganan TV berbayar,4200000000
+L2.E10.ASET_KOMISI,o=paket layanan streaming|c=langganan layanan streaming,900000000
+L2.E10.SALDO_PUNGUTAN,,45000000
+L2.E10.STOK_UNIT,v=perangkat penerima dan dekoder,1600
+L2.E10.SALDO_PERANGKAT,v=perangkat penerima dan dekoder,992000000
+L2.E10.ASET_PERANGKAT,v=perangkat penerima dan dekoder,18000000000
+L2.E10.ASET_PL_SIAP,,3600000000
+L2.E10.ASET_PL_DEV,,0
+L2.E10.SALDO_GARANSI,,80000000
+L2.E10.PROVISI_RUGI,,0
+L1.11.HARGA,a=menara dan pemancar,36000000000
+L1.11.AKUM,a=menara dan pemancar,13000000000
+L1.11.ADP,a=menara dan pemancar,0
+L1.11.HARGA,a=peralatan studio dan master control,18000000000
+L1.11.AKUM,a=peralatan studio dan master control,7000000000
+L1.11.ADP,a=peralatan studio dan master control,0
+L1.11.HARGA,a=peralatan siaran baru,0
+L1.11.AKUM,a=peralatan siaran baru,0
+L1.11.ADP,a=peralatan siaran baru,0
+L1.11.HARGA,a=kendaraan operasional,1200000000
+L1.11.AKUM,a=kendaraan operasional,600000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,900000000
+L1.11.AKUM,a=peralatan kantor,450000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,30000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=gedung studio sewa,0
+L1.12.LIAB_SEWA,l=gedung studio sewa,0
+L1.12.PREPAID_SALDO,,150000000
+L1.12.AKRUAL,,1500000000
+L1.12.PROVISI,,200000000
+L1.14.UTANG_BAHAN,,2200000000
+L1.14.UTANG_LAIN,,1800000000
+L1.9.UTANG_GAJI,k=LANGSUNG,149032258
+L1.9.UTANG_BPJS,k=LANGSUNG,49180645
+L1.9.UTANG_THR,k=LANGSUNG,866250000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,38387097
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,12667742
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,223125000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,55741935
+L1.9.UTANG_BPJS,k=STAF_PABRIK,18394839
+L1.9.UTANG_THR,k=STAF_PABRIK,324000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,58064516
+L1.9.UTANG_BPJS,k=JUAL,19161290
+L1.9.UTANG_THR,k=JUAL,337500000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,98064516
+L1.9.UTANG_BPJS,k=UMUM,32361290
+L1.9.UTANG_THR,k=UMUM,570000000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,4000000000
+L1.13.SALDO_PPN,,1400000000
+L1.13.UTANG_PPH,,900000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,400000000
+L1.13.MODAL,,50000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,33316318872

@@ -1,0 +1,91 @@
+id,indeks,nilai
+L1.15.KAS,,42000000000
+L1.14.PIUTANG,c=komisi transaksi platform,7000000000
+L1.14.CKPN_SALDO,c=komisi transaksi platform,70000000
+L1.14.PIUTANG,c=langganan konsumen,0
+L1.14.CKPN_SALDO,c=langganan konsumen,0
+L1.14.PIUTANG,c=iklan tayang,5800000000
+L1.14.CKPN_SALDO,c=iklan tayang,116000000
+L2.E12.STOK_UNIT,c=komisi transaksi platform,0
+L2.E12.SALDO_BLOK,c=komisi transaksi platform,0
+L2.E12.DEPOSIT,c=komisi transaksi platform,0
+L2.E12.UM_PEMANDU,c=komisi transaksi platform,0
+L2.E12.PIUT_REFUND,c=komisi transaksi platform,800000000
+L2.E12.KAS_DIBATASI_E,c=komisi transaksi platform,20200000000
+L2.E12.DANA_TITIPAN,c=komisi transaksi platform,21000000000
+L2.E12.UTANG_PEMASOK,c=komisi transaksi platform,2000000000
+L2.E12.UTANG_BIAYA,c=komisi transaksi platform,0
+L2.E12.UM_PELANGGAN,c=komisi transaksi platform,0
+L2.E12.DANA_JAMAAH,c=komisi transaksi platform,0
+L2.E12.UTANG_PUNGUTAN,c=komisi transaksi platform,150000000
+L2.E12.LIAB_POIN,c=komisi transaksi platform,300000000
+L2.E12.LIAB_DOMPET,c=komisi transaksi platform,6500000000
+L2.E10.PEL_AKHIR,o=langganan konsumen bulanan|c=langganan konsumen,220000
+L2.E10.PEL_AKHIR,o=langganan konsumen tahunan prabayar|c=langganan konsumen,90000
+L2.E10.PEL_AKHIR,o=pengguna gratis dengan iklan|c=iklan tayang,2600000
+L2.E10.ARPU_BP,o=langganan konsumen bulanan|c=langganan konsumen,39000
+L2.E10.ARPU_BP,o=langganan konsumen tahunan prabayar|c=langganan konsumen,37500
+L2.E10.SALDO_MUKA,o=langganan konsumen bulanan|c=langganan konsumen,3200000000
+L2.E10.SALDO_MUKA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,17500000000
+L2.E10.ASET_BELUM_TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,1400000000
+L2.E10.ASET_KOMISI,o=langganan konsumen bulanan|c=langganan konsumen,300000000
+L2.E10.ASET_KOMISI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,1500000000
+L2.E10.STOK_UNIT,v=perangkat pelanggan tidak dipakai,0
+L2.E10.SALDO_PERANGKAT,v=perangkat pelanggan tidak dipakai,0
+L2.E10.ASET_PERANGKAT,v=perangkat pelanggan tidak dipakai,0
+L2.E10.ASET_PL_SIAP,,6000000000
+L2.E10.ASET_PL_DEV,,2500000000
+L2.E10.SALDO_PUNGUTAN,,0
+L2.E10.SALDO_GARANSI,,0
+L2.E10.PROVISI_RUGI,,0
+L1.11.HARGA,a=server dan perangkat jaringan,14000000000
+L1.11.AKUM,a=server dan perangkat jaringan,7000000000
+L1.11.ADP,a=server dan perangkat jaringan,0
+L1.11.HARGA,a=perangkat keamanan dan penyimpanan data,6000000000
+L1.11.AKUM,a=perangkat keamanan dan penyimpanan data,2400000000
+L1.11.ADP,a=perangkat keamanan dan penyimpanan data,0
+L1.11.HARGA,a=klaster server baru,0
+L1.11.AKUM,a=klaster server baru,0
+L1.11.ADP,a=klaster server baru,0
+L1.11.HARGA,a=kendaraan operasional,900000000
+L1.11.AKUM,a=kendaraan operasional,450000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,1200000000
+L1.11.AKUM,a=peralatan kantor,600000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,12000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=ruang pusat data sewa,0
+L1.12.LIAB_SEWA,l=ruang pusat data sewa,0
+L1.12.PREPAID_SALDO,,200000000
+L1.12.AKRUAL,,1800000000
+L1.12.PROVISI,,150000000
+L1.14.UTANG_BAHAN,,0
+L1.14.UTANG_LAIN,,2600000000
+L1.9.UTANG_GAJI,k=LANGSUNG,387096774
+L1.9.UTANG_BPJS,k=LANGSUNG,127741935
+L1.9.UTANG_THR,k=LANGSUNG,2250000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,34838710
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,11496774
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,202500000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,61290323
+L1.9.UTANG_BPJS,k=STAF_PABRIK,20225806
+L1.9.UTANG_THR,k=STAF_PABRIK,356250000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,84193548
+L1.9.UTANG_BPJS,k=JUAL,27783871
+L1.9.UTANG_THR,k=JUAL,489375000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,119354839
+L1.9.UTANG_BPJS,k=UMUM,39387097
+L1.9.UTANG_THR,k=UMUM,693750000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,3000000000
+L1.13.SALDO_PPN,,1600000000
+L1.13.UTANG_PPH,,800000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,340000000
+L1.13.MODAL,,15000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,6998715323

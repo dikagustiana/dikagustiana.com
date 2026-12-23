@@ -1,0 +1,778 @@
+id,indeks,periode,nilai
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=compounding,2027-01,66893.062030
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=compounding,2027-02,89810.407528
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=compounding,2027-03,82814.692557
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=lini celup,2027-01,66558.596720
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=lini celup,2027-02,89361.355490
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=lini celup,2027-03,82400.619094
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=perakitan masker,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=perakitan masker,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=perakitan masker,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=potong dan lipat kasa,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=potong dan lipat kasa,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=potong dan lipat kasa,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=sterilisasi,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=sterilisasi,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=sterilisasi,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=inspeksi dan kemas,2027-01,63896.252851
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=inspeksi dan kemas,2027-02,85786.901271
+L2.E2.INPUT_STASIUN,p=sarung tangan|s=inspeksi dan kemas,2027-03,79104.594330
+L2.E2.INPUT_STASIUN,p=masker medis|s=compounding,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=compounding,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=compounding,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=lini celup,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=lini celup,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=lini celup,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=perakitan masker,2027-01,75951.846130
+L2.E2.INPUT_STASIUN,p=masker medis|s=perakitan masker,2027-02,96883.495820
+L2.E2.INPUT_STASIUN,p=masker medis|s=perakitan masker,2027-03,89082.161962
+L2.E2.INPUT_STASIUN,p=masker medis|s=potong dan lipat kasa,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=potong dan lipat kasa,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=potong dan lipat kasa,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=sterilisasi,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=sterilisasi,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=sterilisasi,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=masker medis|s=inspeksi dan kemas,2027-01,74432.809207
+L2.E2.INPUT_STASIUN,p=masker medis|s=inspeksi dan kemas,2027-02,94945.825904
+L2.E2.INPUT_STASIUN,p=masker medis|s=inspeksi dan kemas,2027-03,87300.518723
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=compounding,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=compounding,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=compounding,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=lini celup,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=lini celup,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=lini celup,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=perakitan masker,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=perakitan masker,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=perakitan masker,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=potong dan lipat kasa,2027-01,30025.264806
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=potong dan lipat kasa,2027-02,32645.328771
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=potong dan lipat kasa,2027-03,31799.936703
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=sterilisasi,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=sterilisasi,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=sterilisasi,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=inspeksi dan kemas,2027-01,29725.012158
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=inspeksi dan kemas,2027-02,32318.875483
+L2.E2.INPUT_STASIUN,p=kasa dan perban|s=inspeksi dan kemas,2027-03,31481.937336
+L2.E2.INPUT_STASIUN,p=produk steril|s=compounding,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=compounding,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=compounding,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=lini celup,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=lini celup,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=lini celup,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=perakitan masker,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=perakitan masker,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=perakitan masker,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=produk steril|s=potong dan lipat kasa,2027-01,6767.184395
+L2.E2.INPUT_STASIUN,p=produk steril|s=potong dan lipat kasa,2027-02,10705.566773
+L2.E2.INPUT_STASIUN,p=produk steril|s=potong dan lipat kasa,2027-03,9414.060977
+L2.E2.INPUT_STASIUN,p=produk steril|s=sterilisasi,2027-01,6699.512551
+L2.E2.INPUT_STASIUN,p=produk steril|s=sterilisasi,2027-02,10598.511105
+L2.E2.INPUT_STASIUN,p=produk steril|s=sterilisasi,2027-03,9319.920367
+L2.E2.INPUT_STASIUN,p=produk steril|s=inspeksi dan kemas,2027-01,6666.014989
+L2.E2.INPUT_STASIUN,p=produk steril|s=inspeksi dan kemas,2027-02,10545.518550
+L2.E2.INPUT_STASIUN,p=produk steril|s=inspeksi dan kemas,2027-03,9273.320765
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=compounding,2027-01,66558.596720
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=compounding,2027-02,89361.355490
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=compounding,2027-03,82400.619094
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=lini celup,2027-01,63896.252851
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=lini celup,2027-02,85786.901271
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=lini celup,2027-03,79104.594330
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=perakitan masker,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=perakitan masker,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=perakitan masker,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=potong dan lipat kasa,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=potong dan lipat kasa,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=potong dan lipat kasa,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=sterilisasi,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=sterilisasi,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=sterilisasi,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=inspeksi dan kemas,2027-01,63257.290323
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=inspeksi dan kemas,2027-02,84929.032258
+L2.E2.OUTPUT_STASIUN,p=sarung tangan|s=inspeksi dan kemas,2027-03,78313.548387
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=compounding,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=compounding,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=compounding,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=lini celup,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=lini celup,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=lini celup,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=perakitan masker,2027-01,74432.809207
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=perakitan masker,2027-02,94945.825904
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=perakitan masker,2027-03,87300.518723
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=potong dan lipat kasa,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=potong dan lipat kasa,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=potong dan lipat kasa,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=sterilisasi,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=sterilisasi,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=sterilisasi,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=inspeksi dan kemas,2027-01,74060.645161
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=inspeksi dan kemas,2027-02,94471.096774
+L2.E2.OUTPUT_STASIUN,p=masker medis|s=inspeksi dan kemas,2027-03,86864.016129
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=compounding,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=compounding,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=compounding,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=lini celup,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=lini celup,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=lini celup,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=perakitan masker,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=perakitan masker,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=perakitan masker,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=potong dan lipat kasa,2027-01,29725.012158
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=potong dan lipat kasa,2027-02,32318.875483
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=potong dan lipat kasa,2027-03,31481.937336
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=sterilisasi,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=sterilisasi,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=sterilisasi,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=inspeksi dan kemas,2027-01,29576.387097
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=inspeksi dan kemas,2027-02,32157.281106
+L2.E2.OUTPUT_STASIUN,p=kasa dan perban|s=inspeksi dan kemas,2027-03,31324.527650
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=compounding,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=compounding,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=compounding,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=lini celup,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=lini celup,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=lini celup,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=perakitan masker,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=perakitan masker,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=perakitan masker,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=potong dan lipat kasa,2027-01,6699.512551
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=potong dan lipat kasa,2027-02,10598.511105
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=potong dan lipat kasa,2027-03,9319.920367
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=sterilisasi,2027-01,6666.014989
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=sterilisasi,2027-02,10545.518550
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=sterilisasi,2027-03,9273.320765
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=inspeksi dan kemas,2027-01,6599.354839
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=inspeksi dan kemas,2027-02,10440.063364
+L2.E2.OUTPUT_STASIUN,p=produk steril|s=inspeksi dan kemas,2027-03,9180.587558
+L2.E2.INPUT_UNIT,p=sarung tangan,2027-01,66893.062030
+L2.E2.INPUT_UNIT,p=sarung tangan,2027-02,89810.407528
+L2.E2.INPUT_UNIT,p=sarung tangan,2027-03,82814.692557
+L2.E2.INPUT_UNIT,p=masker medis,2027-01,75951.846130
+L2.E2.INPUT_UNIT,p=masker medis,2027-02,96883.495820
+L2.E2.INPUT_UNIT,p=masker medis,2027-03,89082.161962
+L2.E2.INPUT_UNIT,p=kasa dan perban,2027-01,30025.264806
+L2.E2.INPUT_UNIT,p=kasa dan perban,2027-02,32645.328771
+L2.E2.INPUT_UNIT,p=kasa dan perban,2027-03,31799.936703
+L2.E2.INPUT_UNIT,p=produk steril,2027-01,6767.184395
+L2.E2.INPUT_UNIT,p=produk steril,2027-02,10705.566773
+L2.E2.INPUT_UNIT,p=produk steril,2027-03,9414.060977
+L2.E2.VOL_PROD,p=sarung tangan,2027-01,63257.290323
+L2.E2.VOL_PROD,p=sarung tangan,2027-02,84929.032258
+L2.E2.VOL_PROD,p=sarung tangan,2027-03,78313.548387
+L2.E2.VOL_PROD,p=masker medis,2027-01,74060.645161
+L2.E2.VOL_PROD,p=masker medis,2027-02,94471.096774
+L2.E2.VOL_PROD,p=masker medis,2027-03,86864.016129
+L2.E2.VOL_PROD,p=kasa dan perban,2027-01,29576.387097
+L2.E2.VOL_PROD,p=kasa dan perban,2027-02,32157.281106
+L2.E2.VOL_PROD,p=kasa dan perban,2027-03,31324.527650
+L2.E2.VOL_PROD,p=produk steril,2027-01,6599.354839
+L2.E2.VOL_PROD,p=produk steril,2027-02,10440.063364
+L2.E2.VOL_PROD,p=produk steril,2027-03,9180.587558
+L2.E2.UNIT_HAPUS,p=sarung tangan,2027-01,96.000000
+L2.E2.UNIT_HAPUS,p=sarung tangan,2027-02,90.322581
+L2.E2.UNIT_HAPUS,p=sarung tangan,2027-03,120.000000
+L2.E2.UNIT_HAPUS,p=masker medis,2027-01,180.000000
+L2.E2.UNIT_HAPUS,p=masker medis,2027-02,151.741935
+L2.E2.UNIT_HAPUS,p=masker medis,2027-03,199.500000
+L2.E2.UNIT_HAPUS,p=kasa dan perban,2027-01,28.000000
+L2.E2.UNIT_HAPUS,p=kasa dan perban,2027-02,27.096774
+L2.E2.UNIT_HAPUS,p=kasa dan perban,2027-03,35.357143
+L2.E2.UNIT_HAPUS,p=produk steril,2027-01,30.000000
+L2.E2.UNIT_HAPUS,p=produk steril,2027-02,30.846774
+L2.E2.UNIT_HAPUS,p=produk steril,2027-03,44.642857
+L2.E2.STOK_JADI_UNIT,p=sarung tangan,2027-01,45161.290323
+L2.E2.STOK_JADI_UNIT,p=sarung tangan,2027-02,60000.000000
+L2.E2.STOK_JADI_UNIT,p=sarung tangan,2027-03,54193.548387
+L2.E2.STOK_JADI_UNIT,p=masker medis,2027-01,50580.645161
+L2.E2.STOK_JADI_UNIT,p=masker medis,2027-02,66500.000000
+L2.E2.STOK_JADI_UNIT,p=masker medis,2027-03,60064.516129
+L2.E2.STOK_JADI_UNIT,p=kasa dan perban,2027-01,13548.387097
+L2.E2.STOK_JADI_UNIT,p=kasa dan perban,2027-02,17678.571429
+L2.E2.STOK_JADI_UNIT,p=kasa dan perban,2027-03,15967.741935
+L2.E2.STOK_JADI_UNIT,p=produk steril,2027-01,6169.354839
+L2.E2.STOK_JADI_UNIT,p=produk steril,2027-02,8928.571429
+L2.E2.STOK_JADI_UNIT,p=produk steril,2027-03,8064.516129
+L2.E2.JAM_TERSEDIA,s=compounding,2027-01,584.040000
+L2.E2.JAM_TERSEDIA,s=compounding,2027-02,537.960000
+L2.E2.JAM_TERSEDIA,s=compounding,2027-03,537.960000
+L2.E2.JAM_TERSEDIA,s=lini celup,2027-01,766.080000
+L2.E2.JAM_TERSEDIA,s=lini celup,2027-02,705.920000
+L2.E2.JAM_TERSEDIA,s=lini celup,2027-03,705.920000
+L2.E2.JAM_TERSEDIA,s=perakitan masker,2027-01,1175.600000
+L2.E2.JAM_TERSEDIA,s=perakitan masker,2027-02,1084.400000
+L2.E2.JAM_TERSEDIA,s=perakitan masker,2027-03,1084.400000
+L2.E2.JAM_TERSEDIA,s=potong dan lipat kasa,2027-01,385.200000
+L2.E2.JAM_TERSEDIA,s=potong dan lipat kasa,2027-02,354.800000
+L2.E2.JAM_TERSEDIA,s=potong dan lipat kasa,2027-03,354.800000
+L2.E2.JAM_TERSEDIA,s=sterilisasi,2027-01,187.600000
+L2.E2.JAM_TERSEDIA,s=sterilisasi,2027-02,172.400000
+L2.E2.JAM_TERSEDIA,s=sterilisasi,2027-03,172.400000
+L2.E2.JAM_TERSEDIA,s=inspeksi dan kemas,2027-01,807.040000
+L2.E2.JAM_TERSEDIA,s=inspeksi dan kemas,2027-02,744.960000
+L2.E2.JAM_TERSEDIA,s=inspeksi dan kemas,2027-03,744.960000
+L2.E2.JAM_MESIN,s=compounding,2027-01,167.232655
+L2.E2.JAM_MESIN,s=compounding,2027-02,224.526019
+L2.E2.JAM_MESIN,s=compounding,2027-03,207.036731
+L2.E2.JAM_MESIN,s=lini celup,2027-01,554.654973
+L2.E2.JAM_MESIN,s=lini celup,2027-02,744.677962
+L2.E2.JAM_MESIN,s=lini celup,2027-03,686.671826
+L2.E2.JAM_MESIN,s=perakitan masker,2027-01,690.471328
+L2.E2.JAM_MESIN,s=perakitan masker,2027-02,880.759053
+L2.E2.JAM_MESIN,s=perakitan masker,2027-03,809.837836
+L2.E2.JAM_MESIN,s=potong dan lipat kasa,2027-01,247.823433
+L2.E2.JAM_MESIN,s=potong dan lipat kasa,2027-02,302.927640
+L2.E2.JAM_MESIN,s=potong dan lipat kasa,2027-03,284.940230
+L2.E2.JAM_MESIN,s=sterilisasi,2027-01,33.497563
+L2.E2.JAM_MESIN,s=sterilisasi,2027-02,52.992556
+L2.E2.JAM_MESIN,s=sterilisasi,2027-03,46.599602
+L2.E2.JAM_MESIN,s=inspeksi dan kemas,2027-01,234.862752
+L2.E2.JAM_MESIN,s=inspeksi dan kemas,2027-02,303.741047
+L2.E2.JAM_MESIN,s=inspeksi dan kemas,2027-03,281.000279
+L2.E2.JAM_MESIN_P,p=sarung tangan,2027-01,817.732007
+L2.E2.JAM_MESIN_P,p=sarung tangan,2027-02,1097.884333
+L2.E2.JAM_MESIN_P,p=sarung tangan,2027-03,1012.365449
+L2.E2.JAM_MESIN_P,p=masker medis,2027-01,764.904138
+L2.E2.JAM_MESIN_P,p=masker medis,2027-02,975.704879
+L2.E2.JAM_MESIN_P,p=masker medis,2027-03,897.138355
+L2.E2.JAM_MESIN_P,p=kasa dan perban,2027-01,224.739107
+L2.E2.JAM_MESIN_P,p=kasa dan perban,2027-02,244.350286
+L2.E2.JAM_MESIN_P,p=kasa dan perban,2027-03,238.022526
+L2.E2.JAM_MESIN_P,p=produk steril,2027-01,121.167452
+L2.E2.JAM_MESIN_P,p=produk steril,2027-02,191.684779
+L2.E2.JAM_MESIN_P,p=produk steril,2027-03,168.560174
+L2.E2.JAM_ORANG_P,p=sarung tangan,2027-01,3609.148269
+L2.E2.JAM_ORANG_P,p=sarung tangan,2027-02,4845.630728
+L2.E2.JAM_ORANG_P,p=sarung tangan,2027-03,4468.183922
+L2.E2.JAM_ORANG_P,p=masker medis,2027-01,2263.365015
+L2.E2.JAM_ORANG_P,p=masker medis,2027-02,2887.128175
+L2.E2.JAM_ORANG_P,p=masker medis,2027-03,2654.648426
+L2.E2.JAM_ORANG_P,p=kasa dan perban,2027-01,2095.763483
+L2.E2.JAM_ORANG_P,p=kasa dan perban,2027-02,2278.643948
+L2.E2.JAM_ORANG_P,p=kasa dan perban,2027-03,2219.635582
+L2.E2.JAM_ORANG_P,p=produk steril,2027-01,942.005602
+L2.E2.JAM_ORANG_P,p=produk steril,2027-02,1490.236306
+L2.E2.JAM_ORANG_P,p=produk steril,2027-03,1310.456116
+L2.E2.UTIL_PENENTU,,2027-01,0.724017
+L2.E2.UTIL_PENENTU,,2027-02,1.054904
+L2.E2.UTIL_PENENTU,,2027-03,0.972733
+L2.E2.FAKTOR_SERAP,,2027-01,0.851785
+L2.E2.FAKTOR_SERAP,,2027-02,1.000000
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=compounding,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=compounding,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=compounding,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=lini celup,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=lini celup,2027-02,1.000000
+L2.E2.SHIFT_AKTIF,s=lini celup,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan masker,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan masker,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=perakitan masker,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=potong dan lipat kasa,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=potong dan lipat kasa,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=potong dan lipat kasa,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=sterilisasi,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=sterilisasi,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=sterilisasi,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=inspeksi dan kemas,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=inspeksi dan kemas,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=inspeksi dan kemas,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=compounding,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=compounding,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=compounding,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=lini celup,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=lini celup,2027-02,79875000.000000
+L2.E2.BIAYA_SHIFT,s=lini celup,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan masker,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan masker,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=perakitan masker,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=potong dan lipat kasa,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=potong dan lipat kasa,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=potong dan lipat kasa,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=sterilisasi,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=sterilisasi,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=sterilisasi,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=inspeksi dan kemas,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=inspeksi dan kemas,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=inspeksi dan kemas,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=sarung tangan,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=sarung tangan,2027-02,79875000.000000
+L2.E2.SHIFT_PRODUK,p=sarung tangan,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=masker medis,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=masker medis,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=masker medis,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=kasa dan perban,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=kasa dan perban,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=kasa dan perban,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=produk steril,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=produk steril,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=produk steril,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=distributor alat kesehatan,2027-01,1452000000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=distributor alat kesehatan,2027-02,1540000000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=distributor alat kesehatan,2027-03,1848000000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=rumah sakit dan klinik,2027-01,775500000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=rumah sakit dan klinik,2027-02,822500000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=rumah sakit dan klinik,2027-03,987000000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=ritel dan apotek,2027-01,349800000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=ritel dan apotek,2027-02,371000000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=ritel dan apotek,2027-03,445200000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=ekspor,2027-01,415800000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=ekspor,2027-02,441000000.000000
+L2.E2.PDPT_KOTOR,p=sarung tangan|c=ekspor,2027-03,548100000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=distributor alat kesehatan,2027-01,562275000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=distributor alat kesehatan,2027-02,529200000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=distributor alat kesehatan,2027-03,628425000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=rumah sakit dan klinik,2027-01,412335000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=rumah sakit dan klinik,2027-02,388080000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=rumah sakit dan klinik,2027-03,460845000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=ritel dan apotek,2027-01,324870000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=ritel dan apotek,2027-02,305760000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=ritel dan apotek,2027-03,363090000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=ekspor,2027-01,58310000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=ekspor,2027-02,54880000.000000
+L2.E2.PDPT_KOTOR,p=masker medis|c=ekspor,2027-03,65170000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=distributor alat kesehatan,2027-01,412500000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=distributor alat kesehatan,2027-02,385000000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=distributor alat kesehatan,2027-03,453750000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=rumah sakit dan klinik,2027-01,309750000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=rumah sakit dan klinik,2027-02,289100000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=rumah sakit dan klinik,2027-03,340725000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=ritel dan apotek,2027-01,150750000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=ritel dan apotek,2027-02,140700000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=ritel dan apotek,2027-03,165825000.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=ekspor,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=ekspor,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=kasa dan perban|c=ekspor,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=distributor alat kesehatan,2027-01,92160000.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=distributor alat kesehatan,2027-02,110160000.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=distributor alat kesehatan,2027-03,144000000.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=rumah sakit dan klinik,2027-01,232960000.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=rumah sakit dan klinik,2027-02,278460000.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=rumah sakit dan klinik,2027-03,364000000.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=ritel dan apotek,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=ritel dan apotek,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=ritel dan apotek,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=ekspor,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=ekspor,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=produk steril|c=ekspor,2027-03,0.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=distributor alat kesehatan,2027-01,1372503000.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=distributor alat kesehatan,2027-02,1455685000.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=distributor alat kesehatan,2027-03,1746822000.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=rumah sakit dan klinik,2027-01,754608030.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=rumah sakit dan klinik,2027-02,800341850.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=rumah sakit dan klinik,2027-03,960410220.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=ritel dan apotek,2027-01,318597840.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=ritel dan apotek,2027-02,337906800.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=ritel dan apotek,2027-03,405488160.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=ekspor,2027-01,414968400.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=ekspor,2027-02,440118000.000000
+L2.E2.PDPT_NETO,p=sarung tangan|c=ekspor,2027-03,547003800.000000
+L2.E2.PDPT_NETO,p=masker medis|c=distributor alat kesehatan,2027-01,531490443.750000
+L2.E2.PDPT_NETO,p=masker medis|c=distributor alat kesehatan,2027-02,500226300.000000
+L2.E2.PDPT_NETO,p=masker medis|c=distributor alat kesehatan,2027-03,594018731.250000
+L2.E2.PDPT_NETO,p=masker medis|c=rumah sakit dan klinik,2027-01,404088300.000000
+L2.E2.PDPT_NETO,p=masker medis|c=rumah sakit dan klinik,2027-02,380318400.000000
+L2.E2.PDPT_NETO,p=masker medis|c=rumah sakit dan klinik,2027-03,451628100.000000
+L2.E2.PDPT_NETO,p=masker medis|c=ritel dan apotek,2027-01,294397194.000000
+L2.E2.PDPT_NETO,p=masker medis|c=ritel dan apotek,2027-02,277079712.000000
+L2.E2.PDPT_NETO,p=masker medis|c=ritel dan apotek,2027-03,329032158.000000
+L2.E2.PDPT_NETO,p=masker medis|c=ekspor,2027-01,58310000.000000
+L2.E2.PDPT_NETO,p=masker medis|c=ekspor,2027-02,54880000.000000
+L2.E2.PDPT_NETO,p=masker medis|c=ekspor,2027-03,65170000.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=distributor alat kesehatan,2027-01,390307500.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=distributor alat kesehatan,2027-02,364287000.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=distributor alat kesehatan,2027-03,429338250.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=rumah sakit dan klinik,2027-01,303555000.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=rumah sakit dan klinik,2027-02,283318000.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=rumah sakit dan klinik,2027-03,333910500.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=ritel dan apotek,2027-01,137303100.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=ritel dan apotek,2027-02,128149560.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=ritel dan apotek,2027-03,151033410.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=ekspor,2027-01,0.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=ekspor,2027-02,0.000000
+L2.E2.PDPT_NETO,p=kasa dan perban|c=ekspor,2027-03,0.000000
+L2.E2.PDPT_NETO,p=produk steril|c=distributor alat kesehatan,2027-01,87289344.000000
+L2.E2.PDPT_NETO,p=produk steril|c=distributor alat kesehatan,2027-02,104338044.000000
+L2.E2.PDPT_NETO,p=produk steril|c=distributor alat kesehatan,2027-03,136389600.000000
+L2.E2.PDPT_NETO,p=produk steril|c=rumah sakit dan klinik,2027-01,227844198.400000
+L2.E2.PDPT_NETO,p=produk steril|c=rumah sakit dan klinik,2027-02,272345018.400000
+L2.E2.PDPT_NETO,p=produk steril|c=rumah sakit dan klinik,2027-03,356006560.000000
+L2.E2.PDPT_NETO,p=produk steril|c=ritel dan apotek,2027-01,0.000000
+L2.E2.PDPT_NETO,p=produk steril|c=ritel dan apotek,2027-02,0.000000
+L2.E2.PDPT_NETO,p=produk steril|c=ritel dan apotek,2027-03,0.000000
+L2.E2.PDPT_NETO,p=produk steril|c=ekspor,2027-01,0.000000
+L2.E2.PDPT_NETO,p=produk steril|c=ekspor,2027-02,0.000000
+L2.E2.PDPT_NETO,p=produk steril|c=ekspor,2027-03,0.000000
+L2.E2.PDPT_GRADE2,p=sarung tangan,2027-01,32721945.367109
+L2.E2.PDPT_GRADE2,p=sarung tangan,2027-02,43932377.429670
+L2.E2.PDPT_GRADE2,p=sarung tangan,2027-03,40510297.528699
+L2.E2.PDPT_GRADE2,p=masker medis,2027-01,2269441.162362
+L2.E2.PDPT_GRADE2,p=masker medis,2027-02,2894878.855105
+L2.E2.PDPT_GRADE2,p=masker medis,2027-03,2661774.999421
+L2.E2.PDPT_GRADE2,p=kasa dan perban,2027-01,1077306.501226
+L2.E2.PDPT_GRADE2,p=kasa dan perban,2027-02,1171314.396308
+L2.E2.PDPT_GRADE2,p=kasa dan perban,2027-03,1140981.728921
+L2.E2.PDPT_GRADE2,p=produk steril,2027-01,0.000000
+L2.E2.PDPT_GRADE2,p=produk steril,2027-02,0.000000
+L2.E2.PDPT_GRADE2,p=produk steril,2027-03,0.000000
+L2.E2.HARGA_BAHAN,m=lateks atau nitril,2027-01,34162.487462
+L2.E2.HARGA_BAHAN,m=lateks atau nitril,2027-02,35155.466399
+L2.E2.HARGA_BAHAN,m=lateks atau nitril,2027-03,35651.955868
+L2.E2.HARGA_BAHAN,m=bahan kimia compound,2027-01,48743.718593
+L2.E2.HARGA_BAHAN,m=bahan kimia compound,2027-02,48743.718593
+L2.E2.HARGA_BAHAN,m=bahan kimia compound,2027-03,48743.718593
+L2.E2.HARGA_BAHAN,m=non-woven dan komponen masker,2027-01,41177.354709
+L2.E2.HARGA_BAHAN,m=non-woven dan komponen masker,2027-02,41177.354709
+L2.E2.HARGA_BAHAN,m=non-woven dan komponen masker,2027-03,41177.354709
+L2.E2.HARGA_BAHAN,m=kain kasa dan kapas,2027-01,60040.160643
+L2.E2.HARGA_BAHAN,m=kain kasa dan kapas,2027-02,60040.160643
+L2.E2.HARGA_BAHAN,m=kain kasa dan kapas,2027-03,61034.136546
+L2.E2.HARGA_BAHAN,m=jasa sterilisasi EO,2027-01,15500000.000000
+L2.E2.HARGA_BAHAN,m=jasa sterilisasi EO,2027-02,15500000.000000
+L2.E2.HARGA_BAHAN,m=jasa sterilisasi EO,2027-03,15500000.000000
+L2.E2.HARGA_BAHAN,m=kemasan primer,2027-01,299.000000
+L2.E2.HARGA_BAHAN,m=kemasan primer,2027-02,299.000000
+L2.E2.HARGA_BAHAN,m=kemasan primer,2027-03,299.000000
+L2.E2.HARGA_BAHAN,m=box dan karton,2027-01,1527.638191
+L2.E2.HARGA_BAHAN,m=box dan karton,2027-02,1527.638191
+L2.E2.HARGA_BAHAN,m=box dan karton,2027-03,1527.638191
+L2.E2.PAKAI,p=sarung tangan|m=lateks atau nitril,2027-01,27158.583184
+L2.E2.PAKAI,p=sarung tangan|m=lateks atau nitril,2027-02,36463.025456
+L2.E2.PAKAI,p=sarung tangan|m=lateks atau nitril,2027-03,33622.765178
+L2.E2.PAKAI,p=sarung tangan|m=bahan kimia compound,2027-01,2729.236931
+L2.E2.PAKAI,p=sarung tangan|m=bahan kimia compound,2027-02,3664.264627
+L2.E2.PAKAI,p=sarung tangan|m=bahan kimia compound,2027-03,3378.839456
+L2.E2.PAKAI,p=sarung tangan|m=non-woven dan komponen masker,2027-01,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=non-woven dan komponen masker,2027-02,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=non-woven dan komponen masker,2027-03,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=kain kasa dan kapas,2027-01,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=kain kasa dan kapas,2027-02,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=kain kasa dan kapas,2027-03,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=jasa sterilisasi EO,2027-01,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=jasa sterilisasi EO,2027-02,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=jasa sterilisasi EO,2027-03,0.000000
+L2.E2.PAKAI,p=sarung tangan|m=kemasan primer,2027-01,63889.863226
+L2.E2.PAKAI,p=sarung tangan|m=kemasan primer,2027-02,85778.322581
+L2.E2.PAKAI,p=sarung tangan|m=kemasan primer,2027-03,79096.683871
+L2.E2.PAKAI,p=sarung tangan|m=box dan karton,2027-01,70278.849548
+L2.E2.PAKAI,p=sarung tangan|m=box dan karton,2027-02,94356.154839
+L2.E2.PAKAI,p=sarung tangan|m=box dan karton,2027-03,87006.352258
+L2.E2.PAKAI,p=masker medis|m=lateks atau nitril,2027-01,0.000000
+L2.E2.PAKAI,p=masker medis|m=lateks atau nitril,2027-02,0.000000
+L2.E2.PAKAI,p=masker medis|m=lateks atau nitril,2027-03,0.000000
+L2.E2.PAKAI,p=masker medis|m=bahan kimia compound,2027-01,0.000000
+L2.E2.PAKAI,p=masker medis|m=bahan kimia compound,2027-02,0.000000
+L2.E2.PAKAI,p=masker medis|m=bahan kimia compound,2027-03,0.000000
+L2.E2.PAKAI,p=masker medis|m=non-woven dan komponen masker,2027-01,12273.818335
+L2.E2.PAKAI,p=masker medis|m=non-woven dan komponen masker,2027-02,15656.372925
+L2.E2.PAKAI,p=masker medis|m=non-woven dan komponen masker,2027-03,14395.677373
+L2.E2.PAKAI,p=masker medis|m=kain kasa dan kapas,2027-01,0.000000
+L2.E2.PAKAI,p=masker medis|m=kain kasa dan kapas,2027-02,0.000000
+L2.E2.PAKAI,p=masker medis|m=kain kasa dan kapas,2027-03,0.000000
+L2.E2.PAKAI,p=masker medis|m=jasa sterilisasi EO,2027-01,0.000000
+L2.E2.PAKAI,p=masker medis|m=jasa sterilisasi EO,2027-02,0.000000
+L2.E2.PAKAI,p=masker medis|m=jasa sterilisasi EO,2027-03,0.000000
+L2.E2.PAKAI,p=masker medis|m=kemasan primer,2027-01,374006.258065
+L2.E2.PAKAI,p=masker medis|m=kemasan primer,2027-02,477079.038710
+L2.E2.PAKAI,p=masker medis|m=kemasan primer,2027-03,438663.281452
+L2.E2.PAKAI,p=masker medis|m=box dan karton,2027-01,78541.314194
+L2.E2.PAKAI,p=masker medis|m=box dan karton,2027-02,100186.598129
+L2.E2.PAKAI,p=masker medis|m=box dan karton,2027-03,92119.289105
+L2.E2.PAKAI,p=kasa dan perban|m=lateks atau nitril,2027-01,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=lateks atau nitril,2027-02,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=lateks atau nitril,2027-03,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=bahan kimia compound,2027-01,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=bahan kimia compound,2027-02,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=bahan kimia compound,2027-03,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=non-woven dan komponen masker,2027-01,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=non-woven dan komponen masker,2027-02,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=non-woven dan komponen masker,2027-03,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=kain kasa dan kapas,2027-01,6704.641631
+L2.E2.PAKAI,p=kasa dan perban|m=kain kasa dan kapas,2027-02,7289.701915
+L2.E2.PAKAI,p=kasa dan perban|m=kain kasa dan kapas,2027-03,7100.925866
+L2.E2.PAKAI,p=kasa dan perban|m=jasa sterilisasi EO,2027-01,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=jasa sterilisasi EO,2027-02,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=jasa sterilisasi EO,2027-03,0.000000
+L2.E2.PAKAI,p=kasa dan perban|m=kemasan primer,2027-01,298721.509677
+L2.E2.PAKAI,p=kasa dan perban|m=kemasan primer,2027-02,324788.539171
+L2.E2.PAKAI,p=kasa dan perban|m=kemasan primer,2027-03,316377.729263
+L2.E2.PAKAI,p=kasa dan perban|m=box dan karton,2027-01,32859.366065
+L2.E2.PAKAI,p=kasa dan perban|m=box dan karton,2027-02,35726.739309
+L2.E2.PAKAI,p=kasa dan perban|m=box dan karton,2027-03,34801.550219
+L2.E2.PAKAI,p=produk steril|m=lateks atau nitril,2027-01,0.000000
+L2.E2.PAKAI,p=produk steril|m=lateks atau nitril,2027-02,0.000000
+L2.E2.PAKAI,p=produk steril|m=lateks atau nitril,2027-03,0.000000
+L2.E2.PAKAI,p=produk steril|m=bahan kimia compound,2027-01,0.000000
+L2.E2.PAKAI,p=produk steril|m=bahan kimia compound,2027-02,0.000000
+L2.E2.PAKAI,p=produk steril|m=bahan kimia compound,2027-03,0.000000
+L2.E2.PAKAI,p=produk steril|m=non-woven dan komponen masker,2027-01,205.045687
+L2.E2.PAKAI,p=produk steril|m=non-woven dan komponen masker,2027-02,324.378673
+L2.E2.PAKAI,p=produk steril|m=non-woven dan komponen masker,2027-03,285.246048
+L2.E2.PAKAI,p=produk steril|m=kain kasa dan kapas,2027-01,1030.303824
+L2.E2.PAKAI,p=produk steril|m=kain kasa dan kapas,2027-02,1629.922541
+L2.E2.PAKAI,p=produk steril|m=kain kasa dan kapas,2027-03,1433.290784
+L2.E2.PAKAI,p=produk steril|m=jasa sterilisasi EO,2027-01,5.499462
+L2.E2.PAKAI,p=produk steril|m=jasa sterilisasi EO,2027-02,8.700053
+L2.E2.PAKAI,p=produk steril|m=jasa sterilisasi EO,2027-03,7.650490
+L2.E2.PAKAI,p=produk steril|m=kemasan primer,2027-01,66653.483871
+L2.E2.PAKAI,p=produk steril|m=kemasan primer,2027-02,105444.639977
+L2.E2.PAKAI,p=produk steril|m=kemasan primer,2027-03,92723.934332
+L2.E2.PAKAI,p=produk steril|m=box dan karton,2027-01,7998.418065
+L2.E2.PAKAI,p=produk steril|m=box dan karton,2027-02,12653.356797
+L2.E2.PAKAI,p=produk steril|m=box dan karton,2027-03,11126.872120
+L2.E2.PAKAI_M,m=lateks atau nitril,2027-01,27158.583184
+L2.E2.PAKAI_M,m=lateks atau nitril,2027-02,36463.025456
+L2.E2.PAKAI_M,m=lateks atau nitril,2027-03,33622.765178
+L2.E2.PAKAI_M,m=bahan kimia compound,2027-01,2729.236931
+L2.E2.PAKAI_M,m=bahan kimia compound,2027-02,3664.264627
+L2.E2.PAKAI_M,m=bahan kimia compound,2027-03,3378.839456
+L2.E2.PAKAI_M,m=non-woven dan komponen masker,2027-01,12478.864022
+L2.E2.PAKAI_M,m=non-woven dan komponen masker,2027-02,15980.751598
+L2.E2.PAKAI_M,m=non-woven dan komponen masker,2027-03,14680.923421
+L2.E2.PAKAI_M,m=kain kasa dan kapas,2027-01,7734.945455
+L2.E2.PAKAI_M,m=kain kasa dan kapas,2027-02,8919.624456
+L2.E2.PAKAI_M,m=kain kasa dan kapas,2027-03,8534.216650
+L2.E2.PAKAI_M,m=jasa sterilisasi EO,2027-01,5.499462
+L2.E2.PAKAI_M,m=jasa sterilisasi EO,2027-02,8.700053
+L2.E2.PAKAI_M,m=jasa sterilisasi EO,2027-03,7.650490
+L2.E2.PAKAI_M,m=kemasan primer,2027-01,803271.114839
+L2.E2.PAKAI_M,m=kemasan primer,2027-02,993090.540438
+L2.E2.PAKAI_M,m=kemasan primer,2027-03,926861.628917
+L2.E2.PAKAI_M,m=box dan karton,2027-01,189677.947871
+L2.E2.PAKAI_M,m=box dan karton,2027-02,242922.849074
+L2.E2.PAKAI_M,m=box dan karton,2027-03,225054.063702
+L2.E2.BELI_RP,m=lateks atau nitril,2027-01,907500819.133894
+L2.E2.BELI_RP,m=lateks atau nitril,2027-02,1303483337.922260
+L2.E2.BELI_RP,m=lateks atau nitril,2027-03,1095141533.225598
+L2.E2.BELI_RP,m=bahan kimia compound,2027-01,159650275.830443
+L2.E2.BELI_RP,m=bahan kimia compound,2027-02,182222894.473681
+L2.E2.BELI_RP,m=bahan kimia compound,2027-03,147620301.050715
+L2.E2.BELI_RP,m=non-woven dan komponen masker,2027-01,555442422.406307
+L2.E2.BELI_RP,m=non-woven dan komponen masker,2027-02,665301002.592992
+L2.E2.BELI_RP,m=non-woven dan komponen masker,2027-03,562734384.391713
+L2.E2.BELI_RP,m=kain kasa dan kapas,2027-01,506029940.612269
+L2.E2.BELI_RP,m=kain kasa dan kapas,2027-02,561148263.282026
+L2.E2.BELI_RP,m=kain kasa dan kapas,2027-03,475871757.644857
+L2.E2.BELI_RP,m=jasa sterilisasi EO,2027-01,85241666.666667
+L2.E2.BELI_RP,m=jasa sterilisasi EO,2027-02,134850818.452381
+L2.E2.BELI_RP,m=jasa sterilisasi EO,2027-03,118582589.285714
+L2.E2.BELI_RP,m=kemasan primer,2027-01,265908616.489257
+L2.E2.BELI_RP,m=kemasan primer,2027-02,306505261.702200
+L2.E2.BELI_RP,m=kemasan primer,2027-03,248396780.923897
+L2.E2.BELI_RP,m=box dan karton,2027-01,315308137.964710
+L2.E2.BELI_RP,m=box dan karton,2027-02,377252287.537641
+L2.E2.BELI_RP,m=box dan karton,2027-03,320036124.025395
+L2.E2.HARGA_RATA,m=lateks atau nitril,2027-01,34500.605205
+L2.E2.HARGA_RATA,m=lateks atau nitril,2027-02,34865.820512
+L2.E2.HARGA_RATA,m=lateks atau nitril,2027-03,35263.400446
+L2.E2.HARGA_RATA,m=bahan kimia compound,2027-01,48627.205304
+L2.E2.HARGA_RATA,m=bahan kimia compound,2027-02,48687.000046
+L2.E2.HARGA_RATA,m=bahan kimia compound,2027-03,48712.835543
+L2.E2.HARGA_RATA,m=non-woven dan komponen masker,2027-01,41309.023398
+L2.E2.HARGA_RATA,m=non-woven dan komponen masker,2027-02,41228.645718
+L2.E2.HARGA_RATA,m=non-woven dan komponen masker,2027-03,41199.623915
+L2.E2.HARGA_RATA,m=kain kasa dan kapas,2027-01,60240.382882
+L2.E2.HARGA_RATA,m=kain kasa dan kapas,2027-02,60127.240128
+L2.E2.HARGA_RATA,m=kain kasa dan kapas,2027-03,60585.893737
+L2.E2.HARGA_RATA,m=jasa sterilisasi EO,2027-01,15500000.000000
+L2.E2.HARGA_RATA,m=jasa sterilisasi EO,2027-02,15500000.000000
+L2.E2.HARGA_RATA,m=jasa sterilisasi EO,2027-03,15500000.000000
+L2.E2.HARGA_RATA,m=kemasan primer,2027-01,299.495940
+L2.E2.HARGA_RATA,m=kemasan primer,2027-02,299.239974
+L2.E2.HARGA_RATA,m=kemasan primer,2027-03,299.130665
+L2.E2.HARGA_RATA,m=box dan karton,2027-01,1524.551183
+L2.E2.HARGA_RATA,m=box dan karton,2027-02,1526.439681
+L2.E2.HARGA_RATA,m=box dan karton,2027-03,1527.117829
+L2.E2.SALDO_BAHAN,m=lateks atau nitril,2027-01,1014513262.775433
+L2.E2.SALDO_BAHAN,m=lateks atau nitril,2027-02,1046683299.825350
+L2.E2.SALDO_BAHAN,m=lateks atau nitril,2027-03,956171800.469174
+L2.E2.SALDO_BAHAN,m=bahan kimia compound,2027-01,172435111.271075
+L2.E2.SALDO_BAHAN,m=bahan kimia compound,2027-02,176255953.675877
+L2.E2.SALDO_BAHAN,m=bahan kimia compound,2027-03,159283403.963898
+L2.E2.SALDO_BAHAN,m=non-woven dan komponen masker,2027-01,425902736.555985
+L2.E2.SALDO_BAHAN,m=non-woven dan komponen masker,2027-02,432338993.225564
+L2.E2.SALDO_BAHAN,m=non-woven dan komponen masker,2027-03,390224853.967560
+L2.E2.SALDO_BAHAN,m=kain kasa dan kapas,2027-01,433323864.818030
+L2.E2.SALDO_BAHAN,m=kain kasa dan kapas,2027-02,458159726.600718
+L2.E2.SALDO_BAHAN,m=kain kasa dan kapas,2027-03,416978341.181060
+L2.E2.SALDO_BAHAN,m=jasa sterilisasi EO,2027-01,0.000000
+L2.E2.SALDO_BAHAN,m=jasa sterilisasi EO,2027-02,0.000000
+L2.E2.SALDO_BAHAN,m=jasa sterilisasi EO,2027-03,0.000000
+L2.E2.SALDO_BAHAN,m=kemasan primer,2027-01,287832178.908926
+L2.E2.SALDO_BAHAN,m=kemasan primer,2027-02,297165053.201190
+L2.E2.SALDO_BAHAN,m=kemasan primer,2027-03,268309098.750043
+L2.E2.SALDO_BAHAN,m=box dan karton,2027-01,238934398.079108
+L2.E2.SALDO_BAHAN,m=box dan karton,2027-02,245379609.406770
+L2.E2.SALDO_BAHAN,m=box dan karton,2027-03,221731660.169477
+L2.E2.UPAH_VARIABEL,,2027-01,155706179.072783
+L2.E2.UPAH_VARIABEL,,2027-02,195887874.417747
+L2.E2.UPAH_VARIABEL,,2027-03,182097211.054390
+L2.E2.UPAH_VAR_PRODUK,p=sarung tangan,2027-01,23579154.967742
+L2.E2.UPAH_VAR_PRODUK,p=sarung tangan,2027-02,31657296.774194
+L2.E2.UPAH_VAR_PRODUK,p=sarung tangan,2027-03,29191375.161290
+L2.E2.UPAH_VAR_PRODUK,p=masker medis,2027-01,66432689.225489
+L2.E2.UPAH_VAR_PRODUK,p=masker medis,2027-02,84740944.385823
+L2.E2.UPAH_VAR_PRODUK,p=masker medis,2027-03,77917363.207011
+L2.E2.UPAH_VAR_PRODUK,p=kasa dan perban,2027-01,49396886.711903
+L2.E2.UPAH_VAR_PRODUK,p=kasa dan perban,2027-02,53707356.701748
+L2.E2.UPAH_VAR_PRODUK,p=kasa dan perban,2027-03,52316536.788508
+L2.E2.UPAH_VAR_PRODUK,p=produk steril,2027-01,16297448.167650
+L2.E2.UPAH_VAR_PRODUK,p=produk steril,2027-02,25782276.555982
+L2.E2.UPAH_VAR_PRODUK,p=produk steril,2027-03,22671935.897581
+L2.E2.UPAH_PRODUK,p=sarung tangan,2027-01,220953783.119838
+L2.E2.UPAH_PRODUK,p=sarung tangan,2027-02,316822698.473244
+L2.E2.UPAH_PRODUK,p=sarung tangan,2027-03,233572261.890676
+L2.E2.UPAH_PRODUK,p=masker medis,2027-01,190210044.677755
+L2.E2.UPAH_PRODUK,p=masker medis,2027-02,207057261.123750
+L2.E2.UPAH_PRODUK,p=masker medis,2027-03,199344638.538642
+L2.E2.UPAH_PRODUK,p=kasa dan perban,2027-01,164008564.435603
+L2.E2.UPAH_PRODUK,p=kasa dan perban,2027-02,150244579.148244
+L2.E2.UPAH_PRODUK,p=kasa dan perban,2027-03,153845725.457253
+L2.E2.UPAH_PRODUK,p=produk steril,2027-01,67813205.239588
+L2.E2.UPAH_PRODUK,p=produk steril,2027-02,88917754.072509
+L2.E2.UPAH_PRODUK,p=produk steril,2027-03,82614003.567819
+L2.E2.ENERGI,p=sarung tangan,2027-01,374908049.622261
+L2.E2.ENERGI,p=sarung tangan,2027-02,504860379.109498
+L2.E2.ENERGI,p=sarung tangan,2027-03,466931258.922221
+L2.E2.ENERGI,p=masker medis,2027-01,41119277.603446
+L2.E2.ENERGI,p=masker medis,2027-02,52608737.002440
+L2.E2.ENERGI,p=masker medis,2027-03,48517649.890338
+L2.E2.ENERGI,p=kasa dan perban,2027-01,10796835.214980
+L2.E2.ENERGI,p=kasa dan perban,2027-02,11774205.365886
+L2.E2.ENERGI,p=kasa dan perban,2027-03,11503705.322072
+L2.E2.ENERGI,p=produk steril,2027-01,8250278.858534
+L2.E2.ENERGI,p=produk steril,2027-02,13090951.535086
+L2.E2.ENERGI,p=produk steril,2027-03,11546211.019711
+L2.E2.POOL_LISTRIK_GERAK,,2027-01,29014924.972789
+L2.E2.POOL_LISTRIK_GERAK,,2027-02,37870569.134573
+L2.E2.POOL_LISTRIK_GERAK,,2027-03,35054908.183802
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-01,15474626.652154
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-02,20197636.871772
+L2.E2.POOL_PEML_MESIN_GERAK,,2027-03,18695951.031361
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-01,123904088.000000
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-02,123904088.000000
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-03,123904088.000000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-01,131344747.000000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-02,131344747.000000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-03,131344747.000000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-01,71666666.666667
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-02,90701554.873044
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-03,90701554.873044
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-01,50150000.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-02,50300450.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-03,50451351.350000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-01,15045000.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-02,15090135.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-03,15135405.405000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-01,35105000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-02,35210315.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-03,35315945.945000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-01,10030000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-02,10060090.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-03,10090270.270000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-01,10030000.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-02,10060090.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-03,10090270.270000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-01,30090000.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-02,30180270.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-03,30270810.810000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-01,8024000.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-02,8048072.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-03,8072216.216000
+L2.E2.IDLE,,2027-01,65772740.284681
+L2.E2.IDLE,,2027-02,0.000000
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.OVH_GERAK,p=sarung tangan,2027-01,21324815.278423
+L2.E2.OVH_GERAK,p=sarung tangan,2027-02,28716519.521925
+L2.E2.OVH_GERAK,p=sarung tangan,2027-03,26559106.570985
+L2.E2.OVH_GERAK,p=masker medis,2027-01,19947170.102109
+L2.E2.OVH_GERAK,p=masker medis,2027-02,25520765.125427
+L2.E2.OVH_GERAK,p=masker medis,2027-03,23536158.019372
+L2.E2.OVH_GERAK,p=kasa dan perban,2027-01,5860746.434173
+L2.E2.OVH_GERAK,p=kasa dan perban,2027-02,6391283.254707
+L2.E2.OVH_GERAK,p=kasa dan perban,2027-03,6244450.211908
+L2.E2.OVH_GERAK,p=produk steril,2027-01,3159804.804796
+L2.E2.OVH_GERAK,p=produk steril,2027-02,5013751.931201
+L2.E2.OVH_GERAK,p=produk steril,2027-03,4422126.049659
+L2.E2.OVH_PRODUK,p=sarung tangan,2027-01,193022977.837464
+L2.E2.OVH_PRODUK,p=sarung tangan,2027-02,243019264.122780
+L2.E2.OVH_PRODUK,p=sarung tangan,2027-03,240439362.611571
+L2.E2.OVH_PRODUK,p=masker medis,2027-01,154210282.518373
+L2.E2.OVH_PRODUK,p=masker medis,2027-02,185609849.416672
+L2.E2.OVH_PRODUK,p=masker medis,2027-03,182939232.366157
+L2.E2.OVH_PRODUK,p=kasa dan perban,2027-01,83564518.873820
+L2.E2.OVH_PRODUK,p=kasa dan perban,2027-02,84620713.793588
+L2.E2.OVH_PRODUK,p=kasa dan perban,2027-03,88552952.295977
+L2.E2.OVH_PRODUK,p=produk steril,2027-01,39111518.771830
+L2.E2.OVH_PRODUK,p=produk steril,2027-02,57292304.373264
+L2.E2.OVH_PRODUK,p=produk steril,2027-03,54206953.717262
+L2.E2.BIAYA_PROD,p=sarung tangan,2027-01,1984865989.382814
+L2.E2.BIAYA_PROD,p=sarung tangan,2027-02,2684114976.535465
+L2.E2.BIAYA_PROD,p=sarung tangan,2027-03,2447717962.216932
+L2.E2.BIAYA_PROD,p=masker medis,2027-01,1124312662.867284
+L2.E2.BIAYA_PROD,p=masker medis,2027-02,1386456818.038963
+L2.E2.BIAYA_PROD,p=masker medis,2027-03,1295792662.456341
+L2.E2.BIAYA_PROD,p=kasa dan perban,2027-01,801821762.210492
+L2.E2.BIAYA_PROD,p=kasa dan perban,2027-02,836673582.320716
+L2.E2.BIAYA_PROD,p=kasa dan perban,2027-03,831902671.382993
+L2.E2.BIAYA_PROD,p=produk steril,2027-01,303109249.007888
+L2.E2.BIAYA_PROD,p=produk steril,2027-02,456396103.078084
+L2.E2.BIAYA_PROD,p=produk steril,2027-03,410267607.525584
+L2.E2.SALDO_WIP,p=sarung tangan,2027-01,192083805.424143
+L2.E2.SALDO_WIP,p=sarung tangan,2027-02,287583747.485943
+L2.E2.SALDO_WIP,p=sarung tangan,2027-03,236875931.827445
+L2.E2.SALDO_WIP,p=masker medis,2027-01,36268150.415074
+L2.E2.SALDO_WIP,p=masker medis,2027-02,49516314.929963
+L2.E2.SALDO_WIP,p=masker medis,2027-03,41799763.305043
+L2.E2.SALDO_WIP,p=kasa dan perban,2027-01,25865218.135822
+L2.E2.SALDO_WIP,p=kasa dan perban,2027-02,29881199.368597
+L2.E2.SALDO_WIP,p=kasa dan perban,2027-03,26835570.044613
+L2.E2.SALDO_WIP,p=produk steril,2027-01,87999459.389387
+L2.E2.SALDO_WIP,p=produk steril,2027-02,146698747.417956
+L2.E2.SALDO_WIP,p=produk steril,2027-03,119109950.571944
+L2.E2.HPP_UNIT,p=sarung tangan,2027-01,30387.062045
+L2.E2.HPP_UNIT,p=sarung tangan,2027-02,30447.568174
+L2.E2.HPP_UNIT,p=sarung tangan,2027-03,31271.555959
+L2.E2.HPP_UNIT,p=masker medis,2027-01,13934.324352
+L2.E2.HPP_UNIT,p=masker medis,2027-02,14326.031121
+L2.E2.HPP_UNIT,p=masker medis,2027-03,14711.340643
+L2.E2.HPP_UNIT,p=kasa dan perban,2027-01,25976.374351
+L2.E2.HPP_UNIT,p=kasa dan perban,2027-02,25917.913964
+L2.E2.HPP_UNIT,p=kasa dan perban,2027-03,26388.943114
+L2.E2.HPP_UNIT,p=produk steril,2027-01,38978.963281
+L2.E2.HPP_UNIT,p=produk steril,2027-02,38422.289269
+L2.E2.HPP_UNIT,p=produk steril,2027-03,43122.519337
+L2.E2.HPP,p=sarung tangan,2027-01,2005546094.950919
+L2.E2.HPP,p=sarung tangan,2027-02,2131329772.165623
+L2.E2.HPP,p=sarung tangan,2027-03,2626810700.573099
+L2.E2.HPP,p=masker medis,2027-01,1160729218.482089
+L2.E2.HPP,p=masker medis,2027-02,1123160839.879870
+L2.E2.HPP,p=masker medis,2027-03,1369625813.844774
+L2.E2.HPP,p=kasa dan perban,2027-01,779291230.519520
+L2.E2.HPP,p=kasa dan perban,2027-02,725701591.001116
+L2.E2.HPP,p=kasa dan perban,2027-03,870835122.773333
+L2.E2.HPP,p=produk steril,2027-01,249465364.996443
+L2.E2.HPP,p=produk steril,2027-02,293930512.906341
+L2.E2.HPP,p=produk steril,2027-03,431225193.369553
+L2.E2.AFKIR,p=sarung tangan,2027-01,2917157.956292
+L2.E2.AFKIR,p=sarung tangan,2027-02,2750102.931827
+L2.E2.AFKIR,p=sarung tangan,2027-03,3752586.715104
+L2.E2.AFKIR,p=masker medis,2027-01,2508178.383275
+L2.E2.AFKIR,p=masker medis,2027-02,2173859.690090
+L2.E2.AFKIR,p=masker medis,2027-03,2934912.458239
+L2.E2.AFKIR,p=kasa dan perban,2027-01,727338.481818
+L2.E2.AFKIR,p=kasa dan perban,2027-02,702291.862259
+L2.E2.AFKIR,p=kasa dan perban,2027-03,933037.631543
+L2.E2.AFKIR,p=produk steril,2027-01,1169368.898421
+L2.E2.AFKIR,p=produk steril,2027-02,1185203.681074
+L2.E2.AFKIR,p=produk steril,2027-03,1925112.470400
+L2.E2.SALDO_JADI,p=sarung tangan,2027-01,1372318931.051460
+L2.E2.SALDO_JADI,p=sarung tangan,2027-02,1826854090.427677
+L2.E2.SALDO_JADI,p=sarung tangan,2027-03,1694716581.014903
+L2.E2.SALDO_JADI,p=masker medis,2027-01,704807115.586847
+L2.E2.SALDO_JADI,p=masker medis,2027-02,952681069.540961
+L2.E2.SALDO_JADI,p=masker medis,2027-03,883629557.319209
+L2.E2.SALDO_JADI,p=kasa dan perban,2027-01,351937975.073332
+L2.E2.SALDO_JADI,p=kasa dan perban,2027-02,458191693.297898
+L2.E2.SALDO_JADI,p=kasa dan perban,2027-03,421371833.600000
+L2.E2.SALDO_JADI,p=produk steril,2027-01,240475055.723637
+L2.E2.SALDO_JADI,p=produk steril,2027-02,343056154.185738
+L2.E2.SALDO_JADI,p=produk steril,2027-03,347762252.717381

@@ -1,0 +1,393 @@
+id,lapis,bagian,label_id,satuan,tipe,arus_saldo,dimensi,sifat,basis,masuk_ke,langkah,fsli,akun_penampung,catatan
+L1.0.NOL,1,0,Konstanta nol,-,KONSTANTA,MEMO,-,,,,,,,"Konstanta konversi, bukan asumsi bisnis"
+L1.0.SATU,1,0,Konstanta satu,-,KONSTANTA,MEMO,-,,,,,,,Persen disimpan sebagai pecahan
+L1.0.BULAN_PER_TAHUN,1,0,Bulan per tahun,-,KONSTANTA,MEMO,-,,,,,,,
+L1.0.GRAM_PER_KG,1,0,Gram per kilogram,-,KONSTANTA,MEMO,-,,,,,,,
+L1.1.PERIODE,1,1,Periode (bulan),bulan,DIMENSI,TEKS,-,,,,,,,Kolom waktu; tiap bulan bertanda AKTUAL atau BP
+L1.1.STATUS,1,1,Status periode,teks,ASUMSI,TEKS,-,,,,FSCP FS-K,,,"AKTUAL sampai bulan tutup buku terakhir, BP sesudahnya; penjaga baris aktual, dibaca engine"
+L1.1.HARI_LIBUR,1,1,Hari libur dan hari tidak bekerja,hari,ASUMSI,KUANTITAS,-,,,,PAY P-B,,,Kalender libur nasional dan kebijakan hari kerja; dibaca engine
+L1.1.INFLASI,1,1,Inflasi bulanan,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Proyeksi resmi atau konsensus
+L1.1.NAIK_UPAH,1,1,Kenaikan upah minimum,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Diisi pada bulan berlakunya upah minimum
+L1.1.KURS,1,1,Kurs Rp per USD,Rp/USD,ASUMSI,TARIF,-,,,,FSCP FS-E,,,
+L1.8.KIRIM_UNIT,1,8,Biaya kirim per unit terjual,Rp/unit,ASUMSI,TARIF,c,VAR,,,R2C R-E,,,
+L1.8.KOMISI_PCT,1,8,Komisi penjualan,%,ASUMSI,TARIF,c,VAR,,,PAY P-D,,,
+L1.8.PROMOSI_DASAR,1,8,"Promosi dan iklan, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,,,EXP E-A,,,
+L1.8.LISTING,1,8,Biaya pajang dan listing,Rp,ASUMSI,ARUS,c,SEMI,,,R2C R-B,Beban penjualan – program dagang,TB:Beban penjualan – program dagang,Hanya bila tidak dipotong dari pendapatan
+L1.9.KELOMPOK,1,9,Kelompok SDM,daftar,DIMENSI,TEKS,k,,,,,,,"LANGSUNG, TIDAK_LANGSUNG, STAF_PABRIK, JUAL, UMUM"
+L1.9.HC_DASAR,1,9,Karyawan bulanan yang diisi langsung,orang,ASUMSI,KUANTITAS,k,,,,PAY P-A,,,Pekerja harian dan borongan dihitung di blok engine
+L1.9.HC_KHUSUS,1,9,Karyawan bulanan yang dihitung lapis khusus,orang,ASUMSI,KUANTITAS,k,,,,PAY P-A,,,"diisi lapis khusus bila ada, mis. tenaga penjualan per rute atau teknisi per bengkel; kosong bila tidak ada"
+L1.9.GAJI_POKOK,1,9,Gaji pokok per orang,Rp/orang,ASUMSI,TARIF,k,TETAP,,,PAY P-D,,,
+L1.9.TUNJANGAN,1,9,Tunjangan tetap per orang,Rp/orang,ASUMSI,TARIF,k,TETAP,,,PAY P-D,,,
+L1.9.LEMBUR_PCT,1,9,Lembur terhadap gaji,%,ASUMSI,TARIF,k,SEMI,,,PAY P-B,,,
+L1.9.TARIF_JAM_HARIAN,1,9,Tarif upah harian per jam,Rp/jam,ASUMSI,TARIF,-,VAR,,,PAY P-C,,,Hanya dibaca engine yang memakai pekerja harian
+L1.9.FAKTOR_THR,1,9,THR dalam kelipatan gaji,x,ASUMSI,TARIF,k,,,,PAY P-D,,,
+L1.9.BULAN_THR,1,9,Bulan pembayaran THR,bulan,ASUMSI,TEKS,-,,,,PAY P-D,,,
+L1.9.HARI_BAYAR_GAJI,1,9,Hari gaji dan upah belum dibayar pada akhir bulan,hari,ASUMSI,KUANTITAS,-,,,,PAY P-E,,,
+L1.9.HARI_BAYAR_BPJS,1,9,Hari iuran BPJS belum disetor pada akhir bulan,hari,ASUMSI,KUANTITAS,-,,,,PAY P-E,,,
+L1.9.FAKTOR_BONUS,1,9,Bonus dalam kelipatan gaji,x,ASUMSI,TARIF,k,,,,ACR E,,,
+L1.9.BULAN_BONUS,1,9,Bulan pembayaran bonus,bulan,ASUMSI,TEKS,-,,,,ACR E,,,
+L1.9.TARIF_KES,1,9,Tarif BPJS Kesehatan porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_KES,1,9,Batas atas dasar iuran BPJS Kesehatan,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.TARIF_JHT,1,9,Tarif BPJS TK JHT porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_JHT,1,9,Batas atas dasar iuran BPJS TK JHT,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.TARIF_JKK,1,9,Tarif BPJS TK JKK porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_JKK,1,9,Batas atas dasar iuran BPJS TK JKK,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.TARIF_JKM,1,9,Tarif BPJS TK JKM porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_JKM,1,9,Batas atas dasar iuran BPJS TK JKM,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.TARIF_JP,1,9,Tarif BPJS TK JP porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_JP,1,9,Batas atas dasar iuran BPJS TK JP,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.IMBALAN_KERJA,1,9,Beban imbalan pascakerja,Rp,ASUMSI,ARUS,-,TETAP,,,PAY P-H,Beban umum – imbalan kerja,TB:Beban imbalan kerja,"Dari laporan aktuaria, dibagi per bulan"
+L1.9.BAYAR_PESANGON,1,9,Pembayaran pesangon,Rp,ASUMSI,ARUS,-,,,,PAY P-H,Liabilitas imbalan kerja,TB:Liabilitas imbalan kerja,
+L1.9.UKUR_ULANG,1,9,Kerugian (keuntungan) pengukuran kembali imbalan kerja,Rp,ASUMSI,ARUS,-,,,,PAY P-H,Penghasilan komprehensif lain,TB:Liabilitas imbalan kerja,Diisi pada bulan laporan aktuaria; positif menambah liabilitas dan mengurangi OCI
+L1.10.DEPT,1,10,Departemen,daftar,DIMENSI,TEKS,d,,,,,,,Direksi; keuangan; SDM dan umum; TI; pengadaan
+L1.10.TUJUAN,1,10,Tujuan beban,daftar,DIMENSI,TEKS,u,,,,,,,PABRIK; JUAL; UMUM
+L1.10.SEWA_KANTOR_DASAR,1,10,"Sewa kantor jangka pendek, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,LSE A,,,Rata-rata aktual bulanan
+L1.10.UTIL_KANTOR_DASAR,1,10,"Listrik dan air kantor, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-B,,,Rata-rata aktual bulanan
+L1.10.KOMUNIKASI_DASAR,1,10,"Telepon dan internet, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-B,,,Rata-rata aktual bulanan
+L1.10.ATK_DASAR,1,10,"Alat tulis dan cetakan, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.PERJALANAN_DASAR,1,10,"Perjalanan dinas, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-C,,,Rata-rata aktual bulanan
+L1.10.PROFESIONAL_DASAR,1,10,"Jasa profesional, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,P2P F,,,Rata-rata aktual bulanan
+L1.10.IZIN_DASAR,1,10,"Perizinan dan retribusi, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.ASURANSI_DASAR,1,10,"Asuransi non-pabrik, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,ACR A,,,Rata-rata aktual bulanan
+L1.10.TI_DASAR,1,10,"Langganan perangkat lunak dan TI, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,ITGC G-E,,,Rata-rata aktual bulanan
+L1.10.PEML_KANTOR_DASAR,1,10,"Pemeliharaan kantor dan kendaraan, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.REPRESENTASI_DASAR,1,10,"Jamuan dan representasi, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.SUMBANGAN_DASAR,1,10,"Sumbangan dan CSR, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.BANK_DASAR,1,10,"Biaya administrasi bank, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,TRS T-B,,,Rata-rata aktual bulanan
+L1.10.LAIN_UMUM_DASAR,1,10,"Beban umum lainnya, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.11.ASET,1,11,Daftar aset,daftar,DIMENSI,TEKS,a,,,,FA FA-B,,,"Tiap aset berlabel kelas (tanah, bangunan, mesin, peralatan, kendaraan, inventaris kantor) yang menentukan akun per kelas"
+L1.11.TUJUAN,1,11,Tujuan beban penyusutan,teks,ASUMSI,TEKS,a,,,,FA FA-D,,,"PABRIK, JUAL, UMUM"
+L1.11.TGL,1,11,Tanggal perolehan aset lama,tanggal,AKTUAL,TEKS,a,,,,,,,
+L1.11.HARGA_AWAL,1,11,Harga perolehan saldo awal,Rp,AKTUAL,SALDO,a,,,,,Aset tetap,TB:Aset tetap – harga perolehan per kelas,
+L1.11.AKUM_AWAL,1,11,Akumulasi penyusutan saldo awal,Rp,AKTUAL,SALDO,a,,,,,Aset tetap,TB:Akumulasi penyusutan per kelas,
+L1.11.UMUR,1,11,Umur manfaat,bulan,ASUMSI,KUANTITAS,a,,,,FA FA-B,,,
+L1.11.NILAI_SISA,1,11,Nilai sisa,Rp,ASUMSI,MEMO,a,,,,FA FA-B,,,
+L1.11.CAPEX,1,11,Pembayaran capex,Rp,ASUMSI,ARUS,a,,,,FA FA-A,Aset dalam penyelesaian,TB:Aset dalam penyelesaian,
+L1.11.BULAN_SIAP,1,11,Bulan siap pakai,bulan,ASUMSI,TEKS,a,,,,FA FA-C,,,
+L1.11.BULAN_LEPAS,1,11,Bulan pelepasan,bulan,ASUMSI,TEKS,a,,,,FA FA-F,,,
+L1.11.HASIL_JUAL,1,11,Hasil pelepasan,Rp,ASUMSI,ARUS,a,,,,FA FA-F,Arus kas investasi,TB:Kas dan bank,
+L1.11.PENY_GL,1,11,Penyusutan menurut GL,Rp,AKTUAL,ARUS,-,,,,,Beban penyusutan,TB:Beban penyusutan,
+L1.12.SEWA,1,12,Kontrak sewa,daftar,DIMENSI,TEKS,l,,,,LSE A,,,
+L1.12.TUJUAN_SEWA,1,12,Tujuan beban sewa,teks,ASUMSI,TEKS,l,,,,LSE A,,,"PABRIK, JUAL, UMUM"
+L1.12.MULAI_SEWA,1,12,Bulan mulai sewa,bulan,ASUMSI,TEKS,l,,,,LSE B,,,
+L1.12.MASA_SEWA,1,12,Masa sewa,bulan,ASUMSI,KUANTITAS,l,,,,LSE B,,,
+L1.12.BAYAR_SEWA,1,12,Pembayaran sewa,Rp,ASUMSI,ARUS,l,,,,LSE C,Liabilitas sewa,TB:Liabilitas sewa,
+L1.12.DISKONTO,1,12,Suku bunga inkremental tahunan,%,ASUMSI,TARIF,l,,,,LSE B,,,
+L1.12.FASILITAS,1,12,Fasilitas pinjaman,daftar,DIMENSI,TEKS,f,,,,TRS T-E,,,
+L1.12.JENIS,1,12,Jenis fasilitas,teks,ASUMSI,TEKS,f,,,,TRS T-E,,,BERJANGKA atau REVOLVER
+L1.12.PLAFON,1,12,Plafon fasilitas,Rp,ASUMSI,MEMO,f,,,,TRS T-E,,,
+L1.12.CAIR,1,12,Pencairan pinjaman berjangka,Rp,ASUMSI,ARUS,f,,,,TRS T-E,Pinjaman bank,TB:Utang bank,
+L1.12.ANGSURAN,1,12,Angsuran pokok,Rp,ASUMSI,ARUS,f,,,,TRS T-E,Pinjaman bank,TB:Utang bank,Dari jadwal angsuran perjanjian
+L1.12.BUNGA_PCT,1,12,Suku bunga tahunan,%,ASUMSI,TARIF,f,,,,TRS T-E,,,
+L1.12.KAS_MIN,1,12,Saldo kas minimum,Rp,ASUMSI,MEMO,-,,,,TRS T-D,,,
+L1.12.PORSI_VALAS,1,12,Porsi saldo pinjaman dalam valas,%,ASUMSI,TARIF,f,,,,TRS T-I,,,Kosong untuk pinjaman Rupiah
+L1.12.PORSI_VALAS_SEWA,1,12,Porsi liabilitas sewa dalam valas,%,ASUMSI,TARIF,l,,,,LSE B,,,Kosong untuk sewa Rupiah
+L1.12.PORSI_KAS_VALAS,1,12,Porsi kas dalam valas,%,ASUMSI,TARIF,-,,,,TRS T-I,,,
+L1.12.DERIVATIF_NW,1,12,Nilai wajar derivatif neto,Rp,ASUMSI,SALDO,-,,,,TRS T-I,Aset (liabilitas) derivatif,TB:Aset (liabilitas) derivatif neto,Negatif berarti liabilitas; di luar modal kerja
+L1.12.DERIVATIF_KAS,1,12,Kas penyelesaian derivatif diterima (dibayar),Rp,ASUMSI,ARUS,-,,,,TRS T-I,Aset (liabilitas) derivatif,TB:Aset (liabilitas) derivatif neto,Klasifikasi arus kas operasi
+L1.12.PORSI_LINDUNG,1,12,Porsi efektif lindung nilai arus kas,%,ASUMSI,TARIF,-,,,,TRS T-I,,,Kosong bila derivatif bukan lindung nilai; reklasifikasi saat item dilindungi memengaruhi laba rugi belum dimodelkan
+L1.12.KAS_DIBATASI_LAIN,1,12,Kas dibatasi lain,Rp,ASUMSI,SALDO,-,,,,TRS T-A,Kas dibatasi,TB:Kas dibatasi lain,"Cadangan pembayaran utang, jaminan reklamasi, dana pemulihan, dana ditahan bank; mutasinya arus kas investasi"
+L1.12.PREPAID_BAYAR,1,12,Pembayaran di muka,Rp,ASUMSI,ARUS,-,,,,ACR A,Biaya dibayar di muka,TB:Biaya dibayar di muka,
+L1.12.MASA_MANFAAT,1,12,Masa manfaat pembayaran di muka,bulan,ASUMSI,KUANTITAS,-,,,,ACR B,,,
+L1.12.SISA_MASA_AWAL,1,12,Sisa masa saldo pembuka biaya dibayar di muka,bulan,ASUMSI,KUANTITAS,-,,,,ACR B,,,Kosong berarti sama dengan masa manfaat pembayaran di muka
+L1.12.HARI_AKRUAL,1,12,Hari beban belum ditagih,hari,ASUMSI,KUANTITAS,-,,,,ACR C,,,
+L1.12.PROVISI_BEBAN,1,12,Pembentukan provisi,Rp,ASUMSI,ARUS,-,,,,ACR F,Beban lain-lain – provisi,TB:Beban provisi,
+L1.12.PROVISI_PAKAI,1,12,Pemakaian provisi,Rp,ASUMSI,ARUS,-,,,,ACR F,Provisi,TB:Provisi,
+L1.13.TARIF_PPH,1,13,Tarif PPh badan,%,ASUMSI,TARIF,-,,,,TAX T-H,,,Termasuk fasilitas tarif bila memenuhi syarat
+L1.13.KOREKSI,1,13,Koreksi fiskal,Rp,ASUMSI,MEMO,-,,,,TAX T-H,,,"Beban tidak dapat dikurangkan, penghasilan final"
+L1.13.RUGI_FISKAL_AWAL,1,13,Rugi fiskal dapat dikompensasi,Rp,ASUMSI,MEMO,-,,,,TAX T-H,,,
+L1.13.PPH25,1,13,Angsuran PPh 25,Rp,ASUMSI,ARUS,-,,,,TAX T-G,Pajak dibayar di muka,TB:Pajak dibayar di muka – PPh 25,
+L1.13.BAYAR_PPH29,1,13,Pelunasan PPh 29,Rp,ASUMSI,ARUS,-,,,,TAX T-H,Utang pajak,TB:Utang PPh badan,
+L1.13.PAJAK_TANGGUHAN_SALDO,1,13,Aset (liabilitas) pajak tangguhan neto,Rp,ASUMSI,SALDO,-,,,,TAX T-D,Aset pajak tangguhan,TB:Aset (liabilitas) pajak tangguhan neto,Negatif berarti liabilitas; diisi dari rekonsiliasi beda temporer
+L1.13.TARIF_PPN,1,13,Tarif PPN,%,ASUMSI,TARIF,-,,,,TAX T-B,,,
+L1.13.PORSI_KENA_PPN,1,13,Porsi penjualan kena PPN,%,ASUMSI,TARIF,c,,,,TAX T-B,,,
+L1.13.PORSI_PPN_MASUKAN,1,13,Porsi pembelian dengan PPN dapat dikreditkan,%,ASUMSI,TARIF,-,,,,TAX T-C,,,
+L1.13.SETOR_MODAL,1,13,Setoran modal,Rp,ASUMSI,ARUS,-,,,,EQ A,Modal disetor,TB:Modal disetor,
+L1.13.DIVIDEN,1,13,Dividen dibayar,Rp,ASUMSI,ARUS,-,,,,EQ C,Saldo laba,TB:Saldo laba,
+L1.14.DSO,1,14,Hari piutang,hari,ASUMSI,KUANTITAS,c,,,,R2C R-J,,,
+L1.14.CKPN_PCT,1,14,Tingkat kerugian kredit,%,ASUMSI,TARIF,c,,,,R2C R-K,,,
+L1.14.TALANGAN,1,14,Dana talangan atas nama pelanggan per bulan,Rp,ASUMSI,MEMO,-,,,,R2C R-J,,,Bukan pendapatan dan bukan beban; diisi lapis khusus lewat masuk_ke
+L1.14.HARI_TAGIH_TALANGAN,1,14,Hari tagih dana talangan,hari,ASUMSI,KUANTITAS,-,,,,R2C R-J,,,diisi lapis khusus bila ada lewat masuk_ke
+L1.14.DPO_BAHAN,1,14,Hari utang pemasok bahan,hari,ASUMSI,KUANTITAS,-,,,,P2P K,,,
+L1.14.DPO_LAIN,1,14,Hari utang opex,hari,ASUMSI,KUANTITAS,-,,,,P2P K,,,
+L1.14.UM_PELANGGAN,1,14,Uang muka pelanggan,Rp,ASUMSI,SALDO,c,,,,R2C R-D,Uang muka pelanggan,TB:Uang muka pelanggan,
+L1.14.UM_PEMASOK,1,14,Uang muka pemasok,Rp,ASUMSI,SALDO,-,,,,P2P J,Uang muka pembelian,TB:Uang muka pembelian,
+L1.15.LAIN_LAIN,1,15,Pendapatan (beban) lain-lain lainnya,Rp,ASUMSI,ARUS,-,,,,FSCP FS-B,Lain-lain,TB:Pendapatan (beban) lain-lain,
+L1.15.PDPT_BUNGA,1,15,Pendapatan bunga,Rp,ASUMSI,ARUS,-,,,,TRS T-B,Pendapatan keuangan,TB:Pendapatan bunga,
+L1.16.MAP_GL,1,16,Pemetaan akun GL ke baris BP,daftar,DIMENSI,TEKS,n,,,,FSCP FS-A,,,Kunci: akun templat TB berlapis
+L1.16.POSISI,1,16,Posisi normal akun,teks,AKTUAL,TEKS,n,,,,,,,DEBIT atau KREDIT
+L1.16.AKTUAL_GL,1,16,Saldo atau mutasi GL,Rp,AKTUAL,SALDO,n,,,,,Semua pos menurut pemetaan,TB:Akun menurut pemetaan GL,Akun penampung mengikuti L1.16.MAP_GL
+L1.17.SKEN_VOL,1,17,Perubahan volume,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.17.SKEN_HARGA,1,17,Perubahan harga jual,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.17.SKEN_BAHAN,1,17,Perubahan harga bahan,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.17.SKEN_ENERGI,1,17,Perubahan harga energi,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.17.SKEN_UPAH,1,17,Perubahan upah,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.18.ENTITAS,1,18,Entitas,daftar,DIMENSI,TEKS,e,,,,IC IC-A,,,Opsional; model terpisah per entitas
+L1.18.BIAYA_BERSAMA,1,18,Biaya bersama grup,Rp,ASUMSI,MEMO,-,,,,IC IC-E,,,
+L1.18.PORSI_ENTITAS,1,18,Porsi entitas ini,%,ASUMSI,TARIF,-,,,,IC IC-E,,,
+L2.E1.AKTIVITAS,2,2,Aktivitas gudang dan toko,daftar,DIMENSI,TEKS,s,,,,INV I-C,,,terima; simpan; ambil dan kemas; muat dan kirim; retur. Urutan anggota = urutan arus barang
+L2.E1.PRODUK,2,3,"Produk, SKU, atau kategori barang dagang",daftar,DIMENSI,TEKS,p,,,,INV I-B,,,
+L2.E1.KANAL,2,3,Kanal atau pelanggan,daftar,DIMENSI,TEKS,c,,,,R2C R-A,,,
+L2.E1.PRINSIPAL,2,5,Prinsipal atau pemasok,daftar,DIMENSI,TEKS,r,,,,P2P B,,,
+L2.E1.LAYANAN,2,3,Lini jasa pendukung,daftar,DIMENSI,TEKS,v,,,,R2C R-B,,,
+L2.E1.POOL,2,4,Pool biaya gudang dan layan,daftar,DIMENSI,TEKS,g,,,,FA FA-D,,,
+L2.E1.LINI,2,2,Jumlah lini atau titik kerja per aktivitas,lini,ASUMSI,KUANTITAS,s,,,,INV I-C,,,
+L2.E1.KAP_JAM,2,2,Kapasitas per jam per lini,unit/jam,ASUMSI,TARIF,s,,,,INV I-C,,,
+L2.E1.JAM_SHIFT,2,2,Jam efektif per shift,jam,ASUMSI,KUANTITAS,s,,,,PAY P-B,,,
+L2.E1.SHIFT,2,2,Shift per hari,shift,ASUMSI,KUANTITAS,s,,,,PAY P-B,,,
+L2.E1.HENTI_PCT,2,2,Waktu henti dan antrean,%,ASUMSI,TARIF,s,,,,INV I-C,,,
+L2.E1.BOBOT_MASUK,2,2,Porsi arus masuk yang melewati aktivitas,%,ASUMSI,TARIF,s,,,,INV I-A,,,Diisi pada aktivitas yang menangani barang masuk
+L2.E1.BOBOT_KELUAR,2,2,Porsi arus keluar yang melewati aktivitas,%,ASUMSI,TARIF,s,,,,INV I-D,,,Diisi pada aktivitas yang menangani barang keluar
+L2.E1.BOBOT_RETUR,2,2,Porsi arus retur yang melewati aktivitas,%,ASUMSI,TARIF,s,,,,INV I-E,,,Diisi pada aktivitas yang menangani retur
+L2.E1.JAM_MESIN_UNIT,2,2,Jam alat angkut dan peralatan per unit,jam/unit,ASUMSI,TARIF,"p,s",,,,INV I-C,,,
+L2.E1.ORANG_PER_LINI,2,2,Operator per lini per shift,orang,ASUMSI,KUANTITAS,s,,,,INV I-C; PAY P-A,,,
+L2.E1.HC_HARIAN,2,2,Pekerja harian dan borongan,orang,ASUMSI,KUANTITAS,-,,,,PAY P-C,,,
+L2.E1.JAM_ORANG_UNIT,2,2,Jam orang per unit ditangani,jam/unit,ASUMSI,TARIF,"p,s",,,,INV I-C; PAY P-B,,,
+L2.E1.RUANG_UNIT,2,2,Ruang simpan per unit,ruang/unit,ASUMSI,TARIF,p,,,,INV I-C,,,
+L2.E1.KAP_RUANG,2,2,Kapasitas ruang simpan,ruang,ASUMSI,KUANTITAS,-,,,,INV I-C,,,"Luas atau volume rak terpasang, dalam satuan yang sama dengan ruang per unit"
+L2.E1.VOL_PESAN,2,3,Permintaan atau pesanan pelanggan,unit,ASUMSI,KUANTITAS,"p,c",,,,R2C R-C,,,Rata-rata aktual dikali pola musiman; target pelanggan bila ada kontrak
+L2.E1.PEMENUHAN,2,3,Tingkat pemenuhan pesanan,%,ASUMSI,TARIF,"p,c",,,,INV I-D,,,
+L2.E1.HARGA,2,3,Harga jual daftar,Rp/unit,ASUMSI,TARIF,"p,c",,,,R2C R-B,,,
+L2.E1.DISKON_PCT,2,3,Diskon pelanggan dan markdown,%,ASUMSI,TARIF,"p,c",,,,R2C R-B,,,
+L2.E1.PROMO_PCT,2,3,Promo dan rafaksi ditanggung peritel,%,ASUMSI,TARIF,"p,c",,,,R2C R-B,,,
+L2.E1.RETUR_PCT,2,3,Retur penjualan,%,ASUMSI,TARIF,"p,c",,,,R2C R-H,,,
+L2.E1.LAYAK_PCT,2,3,Porsi retur layak jual kembali,%,ASUMSI,TARIF,p,,,,INV I-E,,,
+L2.E1.VOL_JASA,2,3,Volume jasa pendukung,unit jasa,ASUMSI,KUANTITAS,v,,,,R2C R-C,,,"Jam servis, tiket, atau pemasangan; kosong bila tidak ada jasa"
+L2.E1.TARIF_JASA,2,3,Tarif jasa per unit jasa,Rp/unit jasa,ASUMSI,TARIF,v,,,,R2C R-B,,,
+L2.E1.BIAYA_JASA_UNIT,2,3,Biaya langsung per unit jasa,Rp/unit jasa,ASUMSI,TARIF,v,VAR,,,PAY P-D,,,Upah teknisi dan bahan non-stok
+L2.E1.KOMISI_SALURAN_PCT,2,3,Biaya saluran dan metode bayar,%,ASUMSI,TARIF,c,VAR,,,R2C R-F,,,"Jalur tunggal: komisi marketplace, biaya kartu, dan komisi tenaga jual dihitung di engine ini; L1.8.KOMISI_PCT harus kosong agar tidak ganda. Biaya ini masuk analisis biaya variabel lewat IF_HPP_VAR"
+L2.E1.BEBAN_JUAL_LAIN,2,3,Beban penjualan khusus,Rp,ASUMSI,ARUS,c,,,,R2C R-E,Beban penjualan,TB:Beban penjualan khusus engine,"Diisi lapis khusus bila ada; hanya sejenis uang per paket (bukan gaji, bukan listrik). Gaji orang lewat L1.9, listrik lewat pool gudang"
+L2.E1.GARANSI_PCT,2,3,Beban garansi dan servis terhadap pendapatan,%,ASUMSI,TARIF,p,VAR,,,ACR F,,,
+L2.E1.UKURAN_DROP,2,3,Unit per titik antar,unit/drop,ASUMSI,TARIF,c,,,,R2C R-E,,,
+L2.E1.PORSI_SENDIRI,2,3,Porsi pengiriman dengan armada sendiri,%,ASUMSI,TARIF,c,,,,R2C R-E,,,
+L2.E1.DROP_TRIP,2,3,Titik antar per trip,drop/trip,ASUMSI,TARIF,c,,,,R2C R-E,,,
+L2.E1.KM_TRIP,2,3,Jarak per trip,km/trip,ASUMSI,TARIF,c,,,,R2C R-E,,,
+L2.E1.LITER_KM,2,3,BBM per km,liter/km,ASUMSI,TARIF,c,,,,R2C R-E,,,
+L2.E1.HARGA_BBM,2,3,Harga BBM,Rp/liter,ASUMSI,TARIF,-,,,,P2P C,,,
+L2.E1.PERAWATAN_KM,2,3,Perawatan dan ban per km,Rp/km,ASUMSI,TARIF,c,VAR,,,FA FA-E,,,
+L2.E1.TOL_TRIP,2,3,"Biaya trip lain per trip (tol, parkir, retribusi)",Rp/trip,ASUMSI,TARIF,c,VAR,,,EXP E-B,,,
+L2.E1.TARIF_ANGKUT,2,3,Tarif jasa angkut per unit,Rp/unit,ASUMSI,TARIF,c,VAR,,,P2P C,,,
+L2.E1.KAP_MUAT,2,3,Kapasitas muatan per trip,unit/trip,ASUMSI,TARIF,c,,,,R2C R-E,,,
+L2.E1.POOL_LISTRIK_DASAR,2,4,"Listrik gudang dan toko, dasar harga awal",Rp,ASUMSI,MEMO,-,SEMI,JAM_MESIN,,EXP E-B,,,Rata-rata aktual bulanan
+L2.E1.POOL_LISTRIK_TARIF,2,4,"Listrik gudang dan toko, tarif per satuan basis",Rp/jam,ASUMSI,TARIF,-,VAR,JAM_MESIN,,EXP E-B,,,Kosong berarti pool ini tidak mengikuti kegiatan dan blok ini netral; diisi pada harga awal per satuan basis alokasinya
+L2.E1.POOL_AIR_DASAR,2,4,"Air dan utilitas gudang, dasar harga awal",Rp,ASUMSI,MEMO,-,SEMI,JAM_MESIN,,EXP E-B,,,Rata-rata aktual bulanan
+L2.E1.POOL_AIR_TARIF,2,4,"Air dan utilitas gudang, tarif per satuan basis",Rp/jam,ASUMSI,TARIF,-,VAR,JAM_MESIN,,EXP E-B,,,Kosong berarti pool ini tidak mengikuti kegiatan dan blok ini netral; diisi pada harga awal per satuan basis alokasinya
+L2.E1.POOL_PEML_ALAT_DASAR,2,4,"Pemeliharaan alat angkut dan rak, dasar harga awal",Rp,ASUMSI,MEMO,-,SEMI,JAM_MESIN,,FA FA-E,,,Rata-rata aktual bulanan
+L2.E1.POOL_PEML_ALAT_TARIF,2,4,"Pemeliharaan alat angkut dan rak, tarif per satuan basis",Rp/jam,ASUMSI,TARIF,-,VAR,JAM_MESIN,,FA FA-E,,,Kosong berarti pool ini tidak mengikuti kegiatan dan blok ini netral; diisi pada harga awal per satuan basis alokasinya
+L2.E1.POOL_PEML_BANG_DASAR,2,4,"Pemeliharaan bangunan gudang dan toko, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,LUAS,,FA FA-E,,,Rata-rata aktual bulanan
+L2.E1.POOL_KEAMANAN_DASAR,2,4,"Keamanan dan kebersihan, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,LUAS,,EXP E-E,,,Rata-rata aktual bulanan
+L2.E1.POOL_MUTU_DASAR,2,4,"Pengendalian mutu, tanggal kedaluwarsa, dan opname, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,VOL_OUTPUT,,INV I-F,,,Rata-rata aktual bulanan
+L2.E1.POOL_ASURANSI_STOK_DASAR,2,4,"Asuransi persediaan dan gudang, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,LUAS,,ACR A,,,Rata-rata aktual bulanan
+L2.E1.POOL_VAR_PCT,2,4,Porsi variabel pool,%,ASUMSI,TARIF,g,,,,FA FA-D,,,Kosong untuk pool TETAP; dari regresi biaya aktual terhadap jam alat untuk SEMI
+L2.E1.KAP_NORMAL,2,4,Utilisasi kapasitas normal,%,ASUMSI,TARIF,-,,,,INV I-C,,,Dasar pembebanan biaya tetap gudang ke produk
+L2.E1.LUAS_PRODUK,2,4,Luas area per produk,m²,ASUMSI,KUANTITAS,p,,,,INV I-C,,,
+L2.E1.GL_LISTRIK,2,4,Listrik gudang dan toko menurut GL,Rp,AKTUAL,ARUS,-,,,,,Biaya gudang dan layan,TB:Biaya gudang dan toko – listrik,Pembanding aktual akun GDG_LISTRIK; hanya bulan AKTUAL
+L2.E1.GL_AIR,2,4,Air dan utilitas gudang menurut GL,Rp,AKTUAL,ARUS,-,,,,,Biaya gudang dan layan,TB:Biaya gudang dan toko – air dan utilitas,Pembanding aktual akun GDG_AIR; hanya bulan AKTUAL
+L2.E1.GL_PEML_ALAT,2,4,Pemeliharaan alat angkut dan rak menurut GL,Rp,AKTUAL,ARUS,-,,,,,Biaya gudang dan layan,TB:Biaya gudang dan toko – pemeliharaan alat angkut dan rak,Pembanding aktual akun GDG_PEML_ALAT; hanya bulan AKTUAL
+L2.E1.GL_PEML_BANG,2,4,Pemeliharaan bangunan gudang dan toko menurut GL,Rp,AKTUAL,ARUS,-,,,,,Biaya gudang dan layan,TB:Biaya gudang dan toko – pemeliharaan bangunan,Pembanding aktual akun GDG_PEML_BANG; hanya bulan AKTUAL
+L2.E1.GL_KEAMANAN,2,4,Keamanan dan kebersihan menurut GL,Rp,AKTUAL,ARUS,-,,,,,Biaya gudang dan layan,TB:Biaya gudang dan toko – keamanan dan kebersihan,Pembanding aktual akun GDG_KEAMANAN; hanya bulan AKTUAL
+L2.E1.GL_MUTU,2,4,"Pengendalian mutu, tanggal kedaluwarsa, dan opname menurut GL",Rp,AKTUAL,ARUS,-,,,,,Biaya gudang dan layan,"TB:Biaya gudang dan toko – pengendalian mutu, tanggal kedaluwarsa, dan opname",Pembanding aktual akun GDG_MUTU; hanya bulan AKTUAL
+L2.E1.GL_ASURANSI_STOK,2,4,Asuransi persediaan dan gudang menurut GL,Rp,AKTUAL,ARUS,-,,,,,Biaya gudang dan layan,TB:Biaya gudang dan toko – asuransi persediaan,Pembanding aktual akun GDG_ASURANSI; hanya bulan AKTUAL
+L2.E1.BASIS_UPAH,2,4,Basis upah aktivitas,teks,ASUMSI,TEKS,s,,,,PAY P-C,,,"JAM, BORONG, atau BULANAN"
+L2.E1.TARIF_BORONG,2,4,Tarif borongan per unit ditangani,Rp/unit,ASUMSI,TARIF,s,,,,PAY P-C,,,
+L2.E1.PORSI_PRINSIPAL,2,5,Porsi pembelian produk dari prinsipal,%,ASUMSI,TARIF,"p,r",,,,P2P C,,,
+L2.E1.LEAD_TIME,2,5,Waktu tunggu pesanan,hari,ASUMSI,KUANTITAS,p,,,,P2P D,,,
+L2.E1.SIKLUS_PESAN,2,5,Siklus pemesanan,hari,ASUMSI,KUANTITAS,p,,,,P2P A,,,
+L2.E1.PENGAMAN,2,5,Hari stok pengaman,hari,ASUMSI,KUANTITAS,p,,,,P2P A,,,
+L2.E1.SUSUT_PCT,2,6,Susut dan selisih opname,%,ASUMSI,TARIF,p,,,,INV I-F,,,
+L2.E1.HAPUS_PCT,2,6,Persediaan dihapus karena rusak atau kedaluwarsa,%,ASUMSI,TARIF,p,,,,INV I-H,,,
+L2.E1.SELISIH_TERIMA_PCT,2,5,Barang kurang atau rusak saat terima,%,ASUMSI,TARIF,p,,,,P2P E,,,
+L2.E1.SUSUT_PROSES_PCT,2,5,Susut penanganan sebelum masuk stok,%,ASUMSI,TARIF,p,,,,INV I-A,,,"Susut pengeringan, sortasi, atau pemotongan; nilainya tetap di biaya persediaan"
+L2.E1.HARGA_LOKAL,2,5,Harga beli rupiah,Rp/unit,ASUMSI,TARIF,p,,,,P2P C,,,"Isi harga rupiah atau harga USD, bukan keduanya"
+L2.E1.HARGA_USD,2,5,Harga beli USD,USD/unit,ASUMSI,TARIF,p,,,,P2P G,,,
+L2.E1.BEA_PCT,2,5,Bea masuk dan pungutan impor,%,ASUMSI,TARIF,p,,,,P2P G,,,
+L2.E1.ONGKOS_MASUK,2,5,Ongkos angkut masuk per unit,Rp/unit,ASUMSI,TARIF,p,,,,P2P E,,,
+L2.E1.BIAYA_MASUK_UNIT,2,5,Biaya penanganan masuk per unit,Rp/unit,ASUMSI,TARIF,p,,,,INV I-A,,,"Pengeringan, perlakuan, atau penanganan yang dikapitalisasi ke harga perolehan"
+L2.E1.BIAYA_PROSES_UNIT,2,5,"Biaya proses per unit dibeli (energi, perlakuan) yang dikapitalisasi",Rp/unit,ASUMSI,TARIF,p,,,,INV I-A,,,"Biaya proses tunai sebelum masuk stok; dibukukan ke persediaan barang dagang lewat PROSES_KAP, lalu ke beban pokok saat terjual"
+L2.E1.RABAT_BELI_PCT,2,5,Rabat atas pembelian,%,ASUMSI,TARIF,r,,,,P2P C,,,
+L2.E1.PP_UNIT,2,5,Kompensasi penurunan harga per unit stok,Rp/unit,ASUMSI,TARIF,p,,,,P2P I,,,
+L2.E1.INSENTIF_UNIT,2,5,Insentif prinsipal per unit terjual,Rp/unit,ASUMSI,TARIF,p,,,,P2P I,,,
+L2.E1.KLAIM_RUSAK_PCT,2,5,Porsi barang rusak dari retur yang dapat diklaim,%,ASUMSI,TARIF,p,,,,P2P I,,,
+L2.E1.TOLAK_PCT,2,5,Porsi klaim ditolak prinsipal,%,ASUMSI,TARIF,r,,,,P2P I,,,
+L2.E1.HARI_TAGIH_KLAIM,2,5,Hari tagih klaim prinsipal,hari,ASUMSI,KUANTITAS,r,,,,P2P I,,,
+L2.E1.UM_PRINSIPAL,2,5,Uang muka kepada prinsipal atau penangkar,Rp,ASUMSI,SALDO,r,,,,P2P J,Uang muka pembelian,TB:Uang muka kepada prinsipal dan penangkar,
+L2.E1.USANG_PCT,2,6,Porsi nilai stok usang,%,ASUMSI,TARIF,p,,,,INV I-G,,,Dari laporan umur stok
+L2.E1.NRV_POTONG_PCT,2,6,Selisih biaya terhadap nilai realisasi bersih,%,ASUMSI,TARIF,p,,,,INV I-G,,,
+L2.E1.STOK_AKTUAL_GL,2,6,Saldo persediaan menurut GL,Rp,AKTUAL,SALDO,p,,,,,Persediaan barang dagang,TB:Persediaan barang dagang,
+L2.E1.PORSI_DIBIAYAI,2,6,Porsi persediaan dibiayai pemberi pinjaman,%,ASUMSI,TARIF,p,,,,TRS T-E,,,
+L2.E1.BUNGA_STOK_PCT,2,6,Suku bunga tahunan pembiayaan persediaan,%,ASUMSI,TARIF,-,,,,TRS T-F,,,
+L2.E1.PORSI_BERSAMA,2,4,Porsi biaya bersama yang dipikul engine ini,%,ASUMSI,TARIF,-,,,,PRD PR-H,,,"SDM langsung, SDM pabrik, dan penyusutan pabrik di lapis umum; isi penuh bila paket hanya berisi engine ini; jumlah antar-engine diperiksa L1.9.CEK_SDM_BERSAMA"
+L2.E1.PORSI_INTERNAL,2,3,Porsi penjualan ke engine lain dalam paket,%,ASUMSI,TARIF,c,,,,IC IC-C,,,"Isi hanya untuk kanal transfer internal; dieliminasi dari pendapatan, beban pokok, piutang, dan PPN di lapis umum"
+L2.E12.KANAL,2,3,Kanal atau pemasok (lini jual),daftar,DIMENSI,TEKS,c,,,,R2C R-A,,,"Anggota diisi lapis khusus; tiap anggota punya peran, pelanggan menurut kontrak, dan pemasoknya sendiri"
+L2.E12.JENIS_PERAN,2,3,Peran pengakuan pendapatan,daftar,DIMENSI,TEKS,w,,,,R2C R-B,,,AGEN; PRINSIPAL
+L2.E12.KOMPONEN,2,6,Komponen biaya langsung per unit,daftar,DIMENSI,TEKS,m,,,,P2P F,,,Anggota diisi lapis khusus; komponen biaya tur yang dibayar ke pihak ketiga per unit terjual
+L2.E12.POOL,2,4,Pool biaya layanan agen,daftar,DIMENSI,TEKS,g,,,,EXP E-A,,,upah tidak langsung; gaji staf layanan; penyusutan ruang dan peralatan layanan; sistem reservasi dan distribusi; pusat layanan pelanggan; biaya tetap gerbang pembayaran dan bank; pemeliharaan platform dan konten; asuransi dan jaminan usaha perjalanan; utilitas dan perawatan ruang layanan
+L2.E12.PERAN,2,3,Peran per kanal atau pemasok,teks,ASUMSI,TEKS,c,,,,R2C R-B,,,AGEN: pendapatan neto sebesar komisi atau take rate; PRINSIPAL: pendapatan bruto dengan beban pokok. Ditetapkan per kontrak menurut PSAK 115; selektor peran membuat baris hanya terisi di kanal berperan itu
+L2.E12.PELANGGAN_KONTRAK,2,3,Pelanggan menurut kontrak,teks,ASUMSI,TEKS,c,,,,R2C R-B,,,"PENGGUNA: pengguna akhir adalah pelanggan, sehingga promo kepadanya mengurangi pendapatan; MERCHANT: pelanggan adalah merchant atau pemasok, sehingga hanya insentif kepada merchant mengurangi pendapatan dan promo ke pengguna menjadi beban pemasaran"
+L2.E12.KUOTA_MAKS,2,2,Kuota blok maksimum menurut kontrak per bulan,unit,ASUMSI,KUANTITAS,c,,,,P2P A,,,Batas pembelian blok; hanya kanal berperan PRINSIPAL
+L2.E12.JAM_LAYANAN_UNIT,2,2,Jam layanan per unit terjual,jam/unit,ASUMSI,TARIF,c,,,,PAY P-B,,,
+L2.E12.JAM_KERJA_ORANG,2,2,Jam kerja per orang per hari,jam/hari,ASUMSI,TARIF,-,,,,PAY P-B,,,
+L2.E12.HC_HARIAN,2,2,Pemandu dan tenaga lepas harian,orang,ASUMSI,KUANTITAS,-,,,,PAY P-C,,,
+L2.E12.PORSI_BERSAMA,2,4,Porsi biaya bersama yang dipikul engine ini,%,ASUMSI,TARIF,-,,,,PRD PR-H,,,"SDM langsung, SDM pabrik, dan penyusutan pabrik di lapis umum; isi penuh bila paket hanya berisi engine ini; jumlah antar-engine diperiksa L1.9.CEK_SDM_BERSAMA"
+L2.E12.PORSI_INTERNAL,2,3,Porsi penjualan ke engine lain dalam paket,%,ASUMSI,TARIF,c,,,,IC IC-C,,,"Isi hanya untuk kanal transfer internal; dieliminasi dari pendapatan, beban pokok, piutang, dan PPN di lapis umum"
+L2.E12.VOL_JUAL,2,3,"Unit terjual (tiket, kamar-malam, peserta, dokumen)",unit,ASUMSI,KUANTITAS,c,,,,R2C R-C,,,Dihitung pada saat terbit atau berangkat; sama untuk peran agen dan prinsipal
+L2.E12.HARGA,2,3,Nilai transaksi per unit,Rp/unit,ASUMSI,TARIF,c,,,,R2C R-B,,,"Harga yang dibayar pelanggan sebelum promo, tanpa pungutan pihak ketiga dan tanpa biaya layanan"
+L2.E12.TAKE_RATE,2,3,Tingkat komisi atau take rate,%,ASUMSI,TARIF,c,,,,R2C R-B,,,
+L2.E12.INSENTIF_PCT,2,3,Insentif volume dari pemasok,%,ASUMSI,TARIF,c,,,,R2C R-B,,,
+L2.E12.LAYANAN_UNIT,2,3,Biaya layanan dan perubahan per unit,Rp/unit,ASUMSI,TARIF,c,,,,R2C R-B,,,
+L2.E12.REFUND_PCT,2,3,Tingkat pembatalan dan refund terhadap nilai transaksi,%,ASUMSI,TARIF,c,,,,R2C R-H,,,
+L2.E12.PORSI_KOMISI_BALIK,2,3,Porsi komisi yang dibalik pemasok atas pembatalan,%,ASUMSI,TARIF,c,,,,R2C R-H,,,
+L2.E12.PROMO_PCT,2,3,Promo kepada pengguna akhir,%,ASUMSI,TARIF,c,,,,R2C R-B,,,
+L2.E12.POIN_PCT,2,3,Poin loyalitas diterbitkan terhadap nilai transaksi,%,ASUMSI,TARIF,c,,,,R2C R-B,,,
+L2.E12.INSENTIF_MITRA_PCT,2,3,Insentif dibayar kepada merchant atau mitra,%,ASUMSI,TARIF,c,,,,R2C R-B,,,
+L2.E12.TEBUS_POIN_PCT,2,3,Poin ditebus per bulan terhadap saldo awal,%,ASUMSI,TARIF,c,,,,R2C R-H,,,
+L2.E12.HANGUS_POIN_PCT,2,3,Poin kedaluwarsa per bulan terhadap saldo awal,%,ASUMSI,TARIF,c,,,,R2C R-H,,,
+L2.E12.BEBAN_JUAL_LAIN,2,3,Beban penjualan khusus,Rp,ASUMSI,ARUS,c,,,,R2C R-E,Beban penjualan,TB:Beban penjualan khusus engine,Diisi lapis khusus bila ada; selain itu kosong
+L2.E12.DOMPET_PCT,2,14,Porsi transaksi dibayar lewat dompet,%,ASUMSI,TARIF,c,,,,R2C R-D,,,
+L2.E12.HARI_DOMPET,2,14,Hari rata-rata saldo dompet mengendap,hari,ASUMSI,KUANTITAS,c,,,,R2C R-D,,,
+L2.E12.PUNGUTAN_PCT,2,14,Pungutan pihak ketiga dan pajak tiket terhadap nilai transaksi,%,ASUMSI,TARIF,c,,,,TAX T-B,,,Dipungut dari pelanggan atau merchant atas nama pihak lain; bukan pendapatan
+L2.E12.HARI_SETOR_PUNGUTAN,2,14,Hari pungutan ditahan sebelum disetor,hari,ASUMSI,KUANTITAS,c,,,,TAX T-B,,,
+L2.E12.HARI_MUKA,2,14,Hari pelanggan membayar sebelum keberangkatan,hari,ASUMSI,KUANTITAS,c,,,,R2C R-D,,,
+L2.E12.SETORAN_JAMAAH,2,14,Setoran tabungan jamaah ibadah,Rp,ASUMSI,ARUS,c,,,,R2C R-D,Dana jamaah ibadah,TB:Dana jamaah ibadah – titipan jangka panjang,
+L2.E12.PORSI_JAMAAH,2,14,Porsi harga paket dibayar dari dana jamaah,%,ASUMSI,TARIF,c,,,,R2C R-D,,,
+L2.E12.PORSI_KREDIT,2,14,Porsi nilai tagihan kepada pelanggan korporat berkredit,%,ASUMSI,TARIF,c,,,,R2C R-F,,,
+L2.E12.HARI_REFUND,2,14,Hari menunggu kredit refund dari pemasok,hari,ASUMSI,KUANTITAS,c,,,,P2P I,,,
+L2.E12.HARI_TITIP,2,14,Hari dana titipan tertahan sebelum disetor ke pemasok,hari,ASUMSI,KUANTITAS,c,,,,P2P I,,,
+L2.E12.HARI_UTANG_PEMASOK,2,14,Hari utang pemasok atas penjualan kredit,hari,ASUMSI,KUANTITAS,c,,,,P2P K,,,
+L2.E12.PORSI_PENAMPUNG,2,14,Porsi arus dana titipan lewat rekening penampung,%,ASUMSI,TARIF,c,,,,TRS T-A,,,"Penuh bila mode rekening penampung; kosong bila mode tanpa penampung, dan dana mengambang tetap kas biasa"
+L2.E12.HANGUS_PCT,2,5,Porsi stok blok awal yang hangus tidak terjual,%,ASUMSI,TARIF,c,,,,INV I-H,,,
+L2.E12.HARI_STOK_BLOK,2,5,Hari stok blok target akhir bulan,hari,ASUMSI,KUANTITAS,c,,,,INV I-C,,,
+L2.E12.HARGA_BELI,2,5,Harga beli blok per unit (tarif net),Rp/unit,ASUMSI,TARIF,c,VAR,,,P2P C,,,
+L2.E12.PORSI_DEPOSIT,2,5,Porsi pembelian blok dilunasi dari deposit,%,ASUMSI,TARIF,c,,,,P2P J,,,
+L2.E12.DEPOSIT_BAYAR,2,5,Deposit dibayar ke pemasok,Rp,ASUMSI,ARUS,c,,,,P2P J,Uang muka dan deposit ke pemasok,TB:Uang muka dan deposit ke pemasok,
+L2.E12.BIAYA_UNIT,2,6,Biaya tur per unit menurut komponen,Rp/unit,ASUMSI,TARIF,"c,m",VAR,,,P2P F,,,
+L2.E12.PIHAK3_UNIT,2,6,"Biaya pihak ketiga per unit (visa, asuransi, dokumen)",Rp/unit,ASUMSI,TARIF,c,VAR,,,P2P F,,,
+L2.E12.KARTU_PCT,2,6,Biaya kartu dan gerbang pembayaran terhadap penerimaan,%,ASUMSI,TARIF,c,VAR,,,TRS T-B,,,
+L2.E12.KOMP_PCT,2,6,Kompensasi keluhan terhadap nilai transaksi,%,ASUMSI,TARIF,c,VAR,,,R2C R-H,,,
+L2.E12.SELISIH_PCT,2,6,Selisih tarif pemasok terhadap nilai transaksi agen,%,ASUMSI,TARIF,c,VAR,,,P2P J,,,
+L2.E12.FRAUD_PCT,2,6,Kerugian penipuan dan chargeback terhadap nilai transaksi,%,ASUMSI,TARIF,c,VAR,,,R2C R-H,,,
+L2.E12.HARI_KASBON,2,6,Hari kasbon pemandu belum dipertanggungjawabkan,hari,ASUMSI,KUANTITAS,c,,,,EXP E-D,,,
+L2.E12.HARI_UTANG_BIAYA,2,14,Hari utang kepada pemasok blok dan biaya langsung,hari,ASUMSI,KUANTITAS,c,,,,P2P K,,,
+L2.E12.POOL_SISTEM_DASAR,2,4,"Sistem reservasi dan distribusi, dasar harga awal",Rp,ASUMSI,MEMO,-,SEMI,VOL_OUTPUT,,ITGC G-E,,,Rata-rata aktual bulanan
+L2.E12.POOL_SISTEM_TARIF,2,4,"Sistem reservasi dan distribusi, tarif per satuan basis",Rp/unit,ASUMSI,TARIF,-,VAR,VOL_OUTPUT,,ITGC G-E,,,Kosong berarti pool ini tidak mengikuti kegiatan dan blok ini netral; diisi pada harga awal per satuan basis alokasinya
+L2.E12.POOL_PUSAT_LAYANAN_DASAR,2,4,"Pusat layanan pelanggan, dasar harga awal",Rp,ASUMSI,MEMO,-,SEMI,JAM_ORANG,,EXP E-E,,,Rata-rata aktual bulanan
+L2.E12.POOL_PUSAT_LAYANAN_TARIF,2,4,"Pusat layanan pelanggan, tarif per satuan basis",Rp/jam,ASUMSI,TARIF,-,VAR,JAM_ORANG,,EXP E-E,,,Kosong berarti pool ini tidak mengikuti kegiatan dan blok ini netral; diisi pada harga awal per satuan basis alokasinya
+L2.E12.POOL_GATEWAY_DASAR,2,4,"Biaya tetap gerbang pembayaran dan bank, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,VOL_OUTPUT,,TRS T-B,,,Rata-rata aktual bulanan
+L2.E12.POOL_PLATFORM_DASAR,2,4,"Pemeliharaan platform dan konten, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,JAM_MESIN,,ITGC G-E,,,Rata-rata aktual bulanan
+L2.E12.POOL_JAMINAN_DASAR,2,4,"Asuransi dan jaminan usaha perjalanan, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,VOL_OUTPUT,,ACR A,,,Rata-rata aktual bulanan
+L2.E12.POOL_RUANG_DASAR,2,4,"Utilitas dan perawatan ruang layanan, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,LUAS,,EXP E-B,,,Rata-rata aktual bulanan
+L2.E12.POOL_VAR_PCT,2,4,Porsi variabel pool,%,ASUMSI,TARIF,g,,,,EXP E-A,,,Kosong untuk pool TETAP; dari regresi biaya aktual terhadap volume untuk SEMI
+L2.E12.KAP_NORMAL,2,4,Utilisasi kapasitas layanan normal,%,ASUMSI,TARIF,-,,,,PAY P-G,,,Dasar pembebanan overhead tetap ke kanal
+L2.E12.JAM_SISTEM_UNIT,2,4,Jam pemrosesan sistem per unit terjual,jam/unit,ASUMSI,TARIF,c,,,,ITGC G-E,,,
+L2.E12.LUAS_KANAL,2,4,Luas ruang layanan per kanal,m²,ASUMSI,KUANTITAS,c,,,,FA FA-B,,,
+L2.E12.GTV_SISTEM_AKTUAL,2,16,Nilai terbitan bruto menurut laporan sistem reservasi,Rp,AKTUAL,ARUS,c,,,,,Utang pemasok dan merchant,TB:Utang pemasok dan merchant,Nilai bruto sebelum komisi dipotong; dicermin ke akun yang menampung kewajiban atas terbitan
+L2.E12.SETOR_BANK_TITIPAN_AKTUAL,2,16,Penyelesaian ke pemasok menurut rekening koran penampung,Rp,AKTUAL,ARUS,c,,,,,Dana titipan pelanggan,TB:Dana titipan pelanggan,
+L2.E12.SETOR_BANK_OPERASI_AKTUAL,2,16,Penyelesaian ke pemasok menurut rekening koran operasional,Rp,AKTUAL,ARUS,c,,,,,Utang pemasok dan merchant,TB:Utang pemasok dan merchant,
+L2.E12.SALDO_PENAMPUNG_AKTUAL,2,16,Saldo rekening penampung menurut rekening koran,Rp,AKTUAL,SALDO,-,,,,,Kas dibatasi,TB:Kas dibatasi – rekening penampung dana titipan,
+L2.E12.KONFIRMASI_PEMASOK_AKTUAL,2,16,Saldo menurut konfirmasi pemasok,Rp,AKTUAL,SALDO,c,,,,,Utang pemasok dan merchant,TB:Utang pemasok dan merchant,
+L2.E12.KOMISI_NOTA_AKTUAL,2,16,Komisi dan insentif menurut nota pemasok dan buku besar,Rp,AKTUAL,ARUS,c,,,,,Pendapatan – komisi dan take rate,TB:Pendapatan komisi dan take rate – peran agen,
+L2.E12.UM_GL_AKTUAL,2,16,Uang muka pelanggan menurut buku besar,Rp,AKTUAL,SALDO,c,,,,,Uang muka pelanggan,TB:Uang muka pelanggan – paket dan perjalanan,
+L2.E12.PIUT_REFUND_GL_AKTUAL,2,16,Piutang refund menurut buku besar,Rp,AKTUAL,SALDO,c,,,,,Piutang refund dari pemasok,TB:Piutang refund dari pemasok,
+L2.E12.STOK_BLOK_GL_AKTUAL,2,16,Persediaan blok menurut opname dan buku besar,Rp,AKTUAL,SALDO,c,,,,,Persediaan blok kuota,"TB:Persediaan blok kuota (kursi, kamar, paket)",
+L2.E12.DEPOSIT_KONFIRMASI_AKTUAL,2,16,Deposit menurut konfirmasi pemasok,Rp,AKTUAL,SALDO,c,,,,,Uang muka dan deposit ke pemasok,TB:Uang muka dan deposit ke pemasok,
+L2.E12.TIKET_TERBIT_AKTUAL,2,16,Unit terbit menurut sistem reservasi,unit,AKTUAL,KUANTITAS,c,,,,,,,
+L2.E12.TIKET_SETEL_AKTUAL,2,16,Unit menurut faktur settlement pemasok,unit,AKTUAL,KUANTITAS,c,,,,,,,
+L3.OPS70.KANAL_E1,3,3,Kanal penjualan langsung dan marketplace – mesin dagang,daftar,DIMENSI,TEKS,c,,,L2.E1.KANAL,OP-E3.1,,,penjualan langsung situs dan aplikasi; penjualan langsung siaran langsung dan homeshop; marketplace barang konsumen; marketplace elektronik dan rumah tangga; iklan penjual; Milik engine dagang: kanal penjualan langsung; kanal marketplace dan iklan penjual dimiliki engine perantara dan dikosongkan di sini
+L3.OPS70.KANAL_E12,3,3,Kanal penjualan langsung dan marketplace – mesin perantara,daftar,DIMENSI,TEKS,c,,,L2.E12.KANAL,OP-E1.5,,,penjualan langsung situs dan aplikasi; penjualan langsung siaran langsung dan homeshop; marketplace barang konsumen; marketplace elektronik dan rumah tangga; iklan penjual; Milik engine perantara: kanal marketplace dan iklan penjual; kanal penjualan langsung dimiliki engine dagang dan dikosongkan di sini
+L3.OPS70.PERAN_PENDAPATAN,3,3,Peran pengakuan pendapatan – agen atau prinsipal,daftar,DIMENSI,TEKS,w,,,L2.E12.JENIS_PERAN,OP-E7.5,,,AGEN; PRINSIPAL
+L3.OPS70.POOL_E12,3,3,Pool overhead marketplace – mesin perantara,daftar,DIMENSI,TEKS,g,,,L2.E12.POOL,OP-E7.5,,,upah tidak langsung; gaji staf layanan; penyusutan ruang dan peralatan layanan; sistem reservasi dan distribusi; pusat layanan pelanggan; biaya tetap gerbang pembayaran dan bank; pemeliharaan platform dan konten; asuransi dan jaminan usaha perjalanan; utilitas dan perawatan ruang layanan
+L3.OPS70.AKTIVITAS_E1,3,3,Aktivitas gudang dan pemenuhan pesanan,daftar,DIMENSI,TEKS,s,,,L2.E1.AKTIVITAS,OP-E4.1,,,terima; simpan; ambil dan kemas; muat dan kirim; retur
+L3.OPS70.PRODUK_E1,3,3,Kategori barang dagang langsung,daftar,DIMENSI,TEKS,p,,,L2.E1.PRODUK,OP-E2.1,,,barang konsumen cepat laku; elektronik dan rumah tangga; fashion dan perlengkapan
+L3.OPS70.PRINSIPAL_E1,3,3,Pemasok barang dagang,daftar,DIMENSI,TEKS,r,,,L2.E1.PRINSIPAL,OP-E2.2,,,pemasok utama; pemasok lokal
+L3.OPS70.POOL_E1,3,3,Pool biaya gudang dan pemenuhan pesanan,daftar,DIMENSI,TEKS,g,,,L2.E1.POOL,OP-E4.1,,,upah tidak langsung; gaji staf gudang dan toko; penyusutan gudang toko dan armada; listrik gudang dan toko; air dan utilitas gudang; pemeliharaan alat angkut dan rak; pemeliharaan bangunan gudang dan toko; keamanan dan kebersihan; pengendalian mutu tanggal kedaluwarsa dan opname; asuransi persediaan dan gudang
+L3.OPS70.LINI_E1,3,3,Jumlah lini atau titik kerja per aktivitas – penjualan langsung,lini,ASUMSI,KUANTITAS,s,,,L2.E1.LINI[s],OP-E4.1,,,
+L3.OPS70.KAP_JAM_E1,3,3,Kapasitas per jam per lini – penjualan langsung,unit/jam,ASUMSI,TARIF,s,,,L2.E1.KAP_JAM[s],OP-E4.1,,,
+L3.OPS70.JAM_SHIFT_E1,3,3,Jam efektif per shift – penjualan langsung,jam,ASUMSI,KUANTITAS,s,,,L2.E1.JAM_SHIFT[s],OP-E4.1,,,
+L3.OPS70.SHIFT_E1,3,3,Shift per hari – penjualan langsung,shift,ASUMSI,KUANTITAS,s,,,L2.E1.SHIFT[s],OP-E4.1,,,
+L3.OPS70.HENTI_PCT_E1,3,3,Waktu henti dan antrean – penjualan langsung,%,ASUMSI,TARIF,s,,,L2.E1.HENTI_PCT[s],OP-E4.1,,,
+L3.OPS70.BOBOT_MASUK_E1,3,3,Porsi arus masuk yang melewati aktivitas – penjualan langsung,%,ASUMSI,TARIF,s,,,L2.E1.BOBOT_MASUK[s],OP-E2.3,,,
+L3.OPS70.BOBOT_KELUAR_E1,3,3,Porsi arus keluar yang melewati aktivitas – penjualan langsung,%,ASUMSI,TARIF,s,,,L2.E1.BOBOT_KELUAR[s],OP-E4.2,,,
+L3.OPS70.BOBOT_RETUR_E1,3,3,Porsi arus retur yang melewati aktivitas – penjualan langsung,%,ASUMSI,TARIF,s,,,L2.E1.BOBOT_RETUR[s],OP-E5.3,,,
+L3.OPS70.ORANG_PER_LINI_E1,3,3,Operator per lini per shift – penjualan langsung,orang,ASUMSI,KUANTITAS,s,,,L2.E1.ORANG_PER_LINI[s],OP-E4.1,,,
+L3.OPS70.JAM_MESIN_UNIT_E1,3,3,Jam alat angkut dan peralatan per unit – penjualan langsung,jam/unit,ASUMSI,TARIF,"p,s",,,"L2.E1.JAM_MESIN_UNIT[p,s]",OP-E4.1,,,
+L3.OPS70.JAM_ORANG_UNIT_E1,3,3,Jam orang per unit ditangani – penjualan langsung,jam/unit,ASUMSI,TARIF,"p,s",,,"L2.E1.JAM_ORANG_UNIT[p,s]",OP-E4.1,,,
+L3.OPS70.RUANG_UNIT_E1,3,3,Ruang simpan per unit – penjualan langsung,ruang/unit,ASUMSI,TARIF,p,,,L2.E1.RUANG_UNIT[p],OP-E2.1,,,
+L3.OPS70.KAP_RUANG_E1,3,3,Kapasitas ruang simpan – penjualan langsung,ruang,ASUMSI,KUANTITAS,-,,,L2.E1.KAP_RUANG,OP-E2.1,,,
+L3.OPS70.VOL_PESAN_E1,3,3,Permintaan atau pesanan pelanggan – penjualan langsung,unit,ASUMSI,KUANTITAS,"p,c",,,"L2.E1.VOL_PESAN[p,c]",OP-E3.1,,,Pesanan penjualan langsung menurut rata-rata aktual dan pola musiman
+L3.OPS70.PEMENUHAN_E1,3,3,Tingkat pemenuhan pesanan – penjualan langsung,%,ASUMSI,TARIF,"p,c",,,"L2.E1.PEMENUHAN[p,c]",OP-E3.1,,,
+L3.OPS70.HARGA_E1,3,3,Harga jual daftar – penjualan langsung,Rp/unit,ASUMSI,TARIF,"p,c",,,"L2.E1.HARGA[p,c]",OP-E4.5,,,Harga jual daftar per unit terkirim
+L3.OPS70.DISKON_PCT_E1,3,3,Diskon pelanggan dan markdown – penjualan langsung,%,ASUMSI,TARIF,"p,c",,,"L2.E1.DISKON_PCT[p,c]",OP-E3.1,,,
+L3.OPS70.PROMO_PCT_E1,3,3,Promo dan rafaksi ditanggung peritel – penjualan langsung,%,ASUMSI,TARIF,"p,c",,,"L2.E1.PROMO_PCT[p,c]",OP-E6.4,,,Voucher dan subsidi ongkir ditanggung platform pada penjualan langsung
+L3.OPS70.RETUR_PCT_E1,3,3,Retur penjualan – penjualan langsung,%,ASUMSI,TARIF,"p,c",,,"L2.E1.RETUR_PCT[p,c]",OP-E5.1,,,
+L3.OPS70.LAYAK_PCT_E1,3,3,Porsi retur layak jual kembali – penjualan langsung,%,ASUMSI,TARIF,p,,,L2.E1.LAYAK_PCT[p],OP-E5.3,,,
+L3.OPS70.KOMISI_SALURAN_PCT_E1,3,3,Biaya saluran dan metode bayar – penjualan langsung,%,ASUMSI,TARIF,c,,,L2.E1.KOMISI_SALURAN_PCT[c],OP-E3.3,,,Biaya gerbang pembayaran penjualan langsung; komisi marketplace tidak dihitung di sini
+L3.OPS70.UKURAN_DROP_E1,3,3,Unit per titik antar – penjualan langsung,unit/drop,ASUMSI,TARIF,c,,,L2.E1.UKURAN_DROP[c],OP-E4.2,,,
+L3.OPS70.PORSI_SENDIRI_E1,3,3,Porsi pengiriman dengan armada sendiri – penjualan langsung,%,ASUMSI,TARIF,c,,,L2.E1.PORSI_SENDIRI[c],OP-E4.2,,,
+L3.OPS70.DROP_TRIP_E1,3,3,Titik antar per trip – penjualan langsung,drop/trip,ASUMSI,TARIF,c,,,L2.E1.DROP_TRIP[c],OP-E4.2,,,
+L3.OPS70.KM_TRIP_E1,3,3,Jarak per trip – penjualan langsung,km/trip,ASUMSI,TARIF,c,,,L2.E1.KM_TRIP[c],OP-E4.2,,,
+L3.OPS70.LITER_KM_E1,3,3,BBM per km – penjualan langsung,liter/km,ASUMSI,TARIF,c,,,L2.E1.LITER_KM[c],OP-E4.2,,,
+L3.OPS70.PERAWATAN_KM_E1,3,3,Perawatan dan ban per km – penjualan langsung,Rp/km,ASUMSI,TARIF,c,,,L2.E1.PERAWATAN_KM[c],OP-E4.2,,,
+L3.OPS70.TOL_TRIP_E1,3,3,"Biaya trip lain per trip (tol, parkir, retribusi) – penjualan langsung",Rp/trip,ASUMSI,TARIF,c,,,L2.E1.TOL_TRIP[c],OP-E4.3,,,
+L3.OPS70.KAP_MUAT_E1,3,3,Kapasitas muatan per trip – penjualan langsung,unit/trip,ASUMSI,TARIF,c,,,L2.E1.KAP_MUAT[c],OP-E4.2,,,
+L3.OPS70.HARGA_BBM_E1,3,3,Harga BBM – penjualan langsung,Rp/liter,ASUMSI,TARIF,-,,,L2.E1.HARGA_BBM,OP-E4.3,,,
+L3.OPS70.TARIF_ANGKUT_E1,3,3,Tarif jasa angkut per unit – penjualan langsung,Rp/unit,ASUMSI,TARIF,c,,,L2.E1.TARIF_ANGKUT[c],OP-E4.3,,,Tarif kurir pihak ketiga per paket menurut zona dan berat
+L3.OPS70.POOL_LISTRIK_DASAR_E1,3,3,"Listrik gudang dan toko, dasar harga awal – penjualan langsung",Rp,ASUMSI,MEMO,-,,,L2.E1.POOL_LISTRIK_DASAR,OP-E4.1,,,
+L3.OPS70.POOL_AIR_DASAR_E1,3,3,"Air dan utilitas gudang, dasar harga awal – penjualan langsung",Rp,ASUMSI,MEMO,-,,,L2.E1.POOL_AIR_DASAR,OP-E4.1,,,
+L3.OPS70.POOL_PEML_ALAT_DASAR_E1,3,3,"Pemeliharaan alat angkut dan rak, dasar harga awal – penjualan langsung",Rp,ASUMSI,MEMO,-,,,L2.E1.POOL_PEML_ALAT_DASAR,OP-E4.1,,,
+L3.OPS70.POOL_PEML_BANG_DASAR_E1,3,3,"Pemeliharaan bangunan gudang dan toko, dasar harga awal – penjualan langsung",Rp,ASUMSI,MEMO,-,,,L2.E1.POOL_PEML_BANG_DASAR,OP-E4.1,,,
+L3.OPS70.POOL_KEAMANAN_DASAR_E1,3,3,"Keamanan dan kebersihan, dasar harga awal – penjualan langsung",Rp,ASUMSI,MEMO,-,,,L2.E1.POOL_KEAMANAN_DASAR,OP-E4.1,,,
+L3.OPS70.POOL_MUTU_DASAR_E1,3,3,"Pengendalian mutu, tanggal kedaluwarsa, dan opname, dasar harga awal – penjualan langsung",Rp,ASUMSI,MEMO,-,,,L2.E1.POOL_MUTU_DASAR,OP-E4.1,,,
+L3.OPS70.POOL_ASURANSI_STOK_DASAR_E1,3,3,"Asuransi persediaan dan gudang, dasar harga awal – penjualan langsung",Rp,ASUMSI,MEMO,-,,,L2.E1.POOL_ASURANSI_STOK_DASAR,OP-E4.1,,,
+L3.OPS70.POOL_VAR_PCT_E1,3,3,Porsi variabel pool – penjualan langsung,%,ASUMSI,TARIF,g,,,L2.E1.POOL_VAR_PCT[g],OP-E4.1,,,
+L3.OPS70.KAP_NORMAL_E1,3,3,Utilisasi kapasitas normal – penjualan langsung,%,ASUMSI,TARIF,-,,,L2.E1.KAP_NORMAL,OP-E4.1,,,
+L3.OPS70.BASIS_UPAH_E1,3,3,Basis upah aktivitas – penjualan langsung,teks,ASUMSI,TEKS,s,,,L2.E1.BASIS_UPAH[s],OP-E4.1,,,
+L3.OPS70.TARIF_BORONG_E1,3,3,Tarif borongan per unit ditangani – penjualan langsung,Rp/unit,ASUMSI,TARIF,s,,,L2.E1.TARIF_BORONG[s],OP-E4.1,,,
+L3.OPS70.PORSI_PRINSIPAL_E1,3,3,Porsi pembelian produk dari prinsipal – penjualan langsung,%,ASUMSI,TARIF,"p,r",,,"L2.E1.PORSI_PRINSIPAL[p,r]",OP-E2.2,,,
+L3.OPS70.LEAD_TIME_E1,3,3,Waktu tunggu pesanan – penjualan langsung,hari,ASUMSI,KUANTITAS,p,,,L2.E1.LEAD_TIME[p],OP-E2.1,,,
+L3.OPS70.SIKLUS_PESAN_E1,3,3,Siklus pemesanan – penjualan langsung,hari,ASUMSI,KUANTITAS,p,,,L2.E1.SIKLUS_PESAN[p],OP-E2.2,,,
+L3.OPS70.PENGAMAN_E1,3,3,Hari stok pengaman – penjualan langsung,hari,ASUMSI,KUANTITAS,p,,,L2.E1.PENGAMAN[p],OP-E2.1,,,
+L3.OPS70.SUSUT_PCT_E1,3,3,Susut dan selisih opname – penjualan langsung,%,ASUMSI,TARIF,p,,,L2.E1.SUSUT_PCT[p],OP-E2.5,,,
+L3.OPS70.HAPUS_PCT_E1,3,3,Persediaan dihapus karena rusak atau kedaluwarsa – penjualan langsung,%,ASUMSI,TARIF,p,,,L2.E1.HAPUS_PCT[p],OP-E2.5,,,
+L3.OPS70.SELISIH_TERIMA_PCT_E1,3,3,Barang kurang atau rusak saat terima – penjualan langsung,%,ASUMSI,TARIF,p,,,L2.E1.SELISIH_TERIMA_PCT[p],OP-E2.3,,,
+L3.OPS70.HARGA_LOKAL_E1,3,3,Harga beli rupiah – penjualan langsung,Rp/unit,ASUMSI,TARIF,p,,,L2.E1.HARGA_LOKAL[p],OP-E2.4,,,"Landed cost per unit: harga beli rupiah, bea, ongkos masuk, dan penanganan masuk"
+L3.OPS70.HARGA_USD_E1,3,3,Harga beli USD – penjualan langsung,USD/unit,ASUMSI,TARIF,p,,,L2.E1.HARGA_USD[p],OP-E2.4,,,
+L3.OPS70.BEA_PCT_E1,3,3,Bea masuk dan pungutan impor – penjualan langsung,%,ASUMSI,TARIF,p,,,L2.E1.BEA_PCT[p],OP-E2.4,,,
+L3.OPS70.ONGKOS_MASUK_E1,3,3,Ongkos angkut masuk per unit – penjualan langsung,Rp/unit,ASUMSI,TARIF,p,,,L2.E1.ONGKOS_MASUK[p],OP-E2.4,,,
+L3.OPS70.BIAYA_MASUK_UNIT_E1,3,3,Biaya penanganan masuk per unit – penjualan langsung,Rp/unit,ASUMSI,TARIF,p,,,L2.E1.BIAYA_MASUK_UNIT[p],OP-E2.4,,,
+L3.OPS70.RABAT_BELI_PCT_E1,3,3,Rabat atas pembelian – penjualan langsung,%,ASUMSI,TARIF,r,,,L2.E1.RABAT_BELI_PCT[r],OP-E2.2,,,
+L3.OPS70.KLAIM_RUSAK_PCT_E1,3,3,Porsi barang rusak dari retur yang dapat diklaim – penjualan langsung,%,ASUMSI,TARIF,p,,,L2.E1.KLAIM_RUSAK_PCT[p],OP-E5.3,,,
+L3.OPS70.TOLAK_PCT_E1,3,3,Porsi klaim ditolak prinsipal – penjualan langsung,%,ASUMSI,TARIF,r,,,L2.E1.TOLAK_PCT[r],OP-E5.3,,,
+L3.OPS70.HARI_TAGIH_KLAIM_E1,3,3,Hari tagih klaim prinsipal – penjualan langsung,hari,ASUMSI,KUANTITAS,r,,,L2.E1.HARI_TAGIH_KLAIM[r],OP-E5.3,,,
+L3.OPS70.UM_PRINSIPAL_E1,3,3,Uang muka kepada prinsipal atau penangkar – penjualan langsung,Rp,ASUMSI,MEMO,r,,,L2.E1.UM_PRINSIPAL[r],OP-E2.2,,,
+L3.OPS70.USANG_PCT_E1,3,3,Porsi nilai stok usang – penjualan langsung,%,ASUMSI,TARIF,p,,,L2.E1.USANG_PCT[p],OP-E2.5,,,
+L3.OPS70.NRV_POTONG_PCT_E1,3,3,Selisih biaya terhadap nilai realisasi bersih – penjualan langsung,%,ASUMSI,TARIF,p,,,L2.E1.NRV_POTONG_PCT[p],OP-E2.5,,,
+L3.OPS70.PORSI_BERSAMA_E1,3,3,Porsi biaya bersama yang dipikul engine ini – penjualan langsung,%,ASUMSI,TARIF,-,,,L2.E1.PORSI_BERSAMA,OP-E4.1,,,
+L3.OPS70.PERAN_E12,3,3,Peran per kanal atau pemasok – marketplace,teks,ASUMSI,TEKS,c,,,L2.E12.PERAN[c],OP-E7.5,,,Nilai AGEN untuk marketplace dan PRINSIPAL untuk jasa iklan penjual; penilaian per kategori menentukan bruto atau neto
+L3.OPS70.PELANGGAN_KONTRAK_E12,3,3,Pelanggan menurut kontrak – marketplace,teks,ASUMSI,TEKS,c,,,L2.E12.PELANGGAN_KONTRAK[c],OP-E6.4,,,Nilai PENGGUNA atau MERCHANT; menentukan apakah voucher dan insentif mengurangi pendapatan atau menjadi beban pemasaran
+L3.OPS70.HARGA_E12,3,3,Nilai transaksi per unit – marketplace,Rp/unit,ASUMSI,TARIF,c,,,L2.E12.HARGA[c],OP-E3.1; OP-E1.3,,,Nilai pesanan rata-rata per pesanan marketplace; per satuan tayang pada kanal iklan penjual
+L3.OPS70.VOL_JUAL_E12,3,3,"Unit terjual (tiket, kamar-malam, peserta, dokumen) – marketplace",unit,ASUMSI,KUANTITAS,c,,,L2.E12.VOL_JUAL[c],OP-E3.1,,,Pesanan selesai marketplace; satuan tayang pada kanal iklan penjual
+L3.OPS70.TAKE_RATE_E12,3,3,Tingkat komisi atau take rate – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.TAKE_RATE[c],OP-E1.5,,,Tarif komisi per kategori
+L3.OPS70.LAYANAN_UNIT_E12,3,3,Biaya layanan dan perubahan per unit – marketplace,Rp/unit,ASUMSI,TARIF,c,,,L2.E12.LAYANAN_UNIT[c],OP-E7.5,,,Biaya layanan per pesanan yang ditagihkan kepada penjual
+L3.OPS70.REFUND_PCT_E12,3,3,Tingkat pembatalan dan refund terhadap nilai transaksi – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.REFUND_PCT[c],OP-E5.4,,,
+L3.OPS70.PORSI_KOMISI_BALIK_E12,3,3,Porsi komisi yang dibalik pemasok atas pembatalan – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.PORSI_KOMISI_BALIK[c],OP-E5.4,,,
+L3.OPS70.HARI_REFUND_E12,3,3,Hari menunggu kredit refund dari pemasok – marketplace,hari,ASUMSI,KUANTITAS,c,,,L2.E12.HARI_REFUND[c],OP-E5.4,,,
+L3.OPS70.PROMO_PCT_E12,3,3,Promo kepada pengguna akhir – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.PROMO_PCT[c],OP-E6.4,,,Voucher kepada pembeli yang dibiayai platform
+L3.OPS70.INSENTIF_MITRA_PCT_E12,3,3,Insentif dibayar kepada merchant atau mitra – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.INSENTIF_MITRA_PCT[c],OP-E6.1,,,Subsidi dan insentif kepada penjual menurut anggaran
+L3.OPS70.POIN_PCT_E12,3,3,Poin loyalitas diterbitkan terhadap nilai transaksi – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.POIN_PCT[c],OP-E8.1,,,
+L3.OPS70.TEBUS_POIN_PCT_E12,3,3,Poin ditebus per bulan terhadap saldo awal – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.TEBUS_POIN_PCT[c],OP-E8.3,,,
+L3.OPS70.HANGUS_POIN_PCT_E12,3,3,Poin kedaluwarsa per bulan terhadap saldo awal – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.HANGUS_POIN_PCT[c],OP-E8.4,,,
+L3.OPS70.DOMPET_PCT_E12,3,3,Porsi transaksi dibayar lewat dompet – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.DOMPET_PCT[c],OP-E8.3,,,
+L3.OPS70.HARI_DOMPET_E12,3,3,Hari rata-rata saldo dompet mengendap – marketplace,hari,ASUMSI,KUANTITAS,c,,,L2.E12.HARI_DOMPET[c],OP-E8.5,,,
+L3.OPS70.KARTU_PCT_E12,3,3,Biaya kartu dan gerbang pembayaran terhadap penerimaan – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.KARTU_PCT[c],OP-E3.3,,,
+L3.OPS70.PORSI_KREDIT_E12,3,3,Porsi nilai tagihan kepada pelanggan korporat berkredit – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.PORSI_KREDIT[c],OP-E3.4,,,Porsi pembayaran lunas yang masih dalam penyelesaian mitra pembayaran; hanya nilai ditagihkan yang menjadi dasar piutang
+L3.OPS70.PORSI_PENAMPUNG_E12,3,3,Porsi arus dana titipan lewat rekening penampung – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.PORSI_PENAMPUNG[c],OP-E3.5,,,Penuh bila dana penjual lewat rekening penampung
+L3.OPS70.FRAUD_PCT_E12,3,3,Kerugian penipuan dan chargeback terhadap nilai transaksi – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.FRAUD_PCT[c],OP-E5.2,,,Sengketa dan chargeback terhadap nilai transaksi
+L3.OPS70.PUNGUTAN_PCT_E12,3,3,Pungutan pihak ketiga dan pajak tiket terhadap nilai transaksi – marketplace,%,ASUMSI,TARIF,c,,,L2.E12.PUNGUTAN_PCT[c],OP-E7.4,,,Pajak dipungut dari penjual atas nama pihak lain; bukan pendapatan
+L3.OPS70.HARI_SETOR_PUNGUTAN_E12,3,3,Hari pungutan ditahan sebelum disetor – marketplace,hari,ASUMSI,KUANTITAS,c,,,L2.E12.HARI_SETOR_PUNGUTAN[c],OP-E7.4,,,
+L3.OPS70.HARI_TITIP_E12,3,3,Hari dana titipan tertahan sebelum disetor ke pemasok – marketplace,hari,ASUMSI,KUANTITAS,c,,,L2.E12.HARI_TITIP[c],OP-E7.1,,,Hari dana penjual tertahan sebelum dicairkan
+L3.OPS70.HARI_UTANG_PEMASOK_E12,3,3,Hari utang pemasok atas penjualan kredit – marketplace,hari,ASUMSI,KUANTITAS,c,,,L2.E12.HARI_UTANG_PEMASOK[c],OP-E7.3,,,
+L3.OPS70.HARI_MUKA_E12,3,3,Hari pelanggan membayar sebelum keberangkatan – marketplace,hari,ASUMSI,KUANTITAS,c,,,L2.E12.HARI_MUKA[c],OP-E6.2,,,Hari cakupan saldo iklan penjual yang belum terpakai
+L3.OPS70.JAM_LAYANAN_UNIT_E12,3,3,Jam layanan per unit terjual – marketplace,jam/unit,ASUMSI,TARIF,c,,,L2.E12.JAM_LAYANAN_UNIT[c],OP-E7.2,,,
+L3.OPS70.PORSI_BERSAMA_E12,3,3,Porsi biaya bersama yang dipikul engine ini – marketplace,%,ASUMSI,TARIF,-,,,L2.E12.PORSI_BERSAMA,OP-E7.5,,,
+L3.OPS70.PIUTANG_MITRA_LAPORAN,3,16,Piutang menurut laporan penyelesaian mitra pembayaran,Rp,AKTUAL,SALDO,-,,,,OP-E3.4,Piutang usaha,TB:Piutang usaha,
+L3.OPS70.TAGIHAN_KURIR,3,16,Jasa angkut kurir menurut tagihan dan rekonsiliasi kurir,Rp,AKTUAL,ARUS,-,,,,OP-E4.3,Beban penjualan – jasa angkut pihak ketiga,TB:Beban penjualan – jasa angkut pihak ketiga,

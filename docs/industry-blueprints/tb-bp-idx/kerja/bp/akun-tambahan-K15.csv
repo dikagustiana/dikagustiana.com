@@ -1,0 +1,29 @@
+kunci,nama,lapis,jenis
+K15_PERS_BANK_TANAH,Persediaan tanah cadangan (bank tanah),2,aset
+K15_PERS_TANAH_KEMBANG,Persediaan tanah dalam pengembangan,2,aset
+K15_PERS_REAL_ESTAT,Persediaan real estat dalam pembangunan dan siap jual,2,aset
+K15_CAD_NRV,Cadangan penurunan nilai persediaan real estat,2,aset
+K15_UM_LAHAN,Uang muka pembelian tanah,2,aset
+K15_UM_KONTRAKTOR,Uang muka kepada kontraktor,2,aset
+K15_ASET_KONTRAK,Aset kontrak penjualan unit,2,aset
+K15_ASET_KOMISI,Aset biaya memperoleh kontrak penjualan,2,aset
+K15_ASET_KPR_TAHAN,Dana KPR ditahan bank penyalur,2,aset
+K15_LIAB_KONTRAK,Liabilitas kontrak penjualan unit,2,liabilitas
+K15_UTANG_KONTRAKTOR,Utang kontraktor (termasuk PPN),2,liabilitas
+K15_UTANG_RETENSI,Utang retensi kontraktor,2,liabilitas
+K15_UTANG_REFUND,Utang pengembalian uang pembeli,2,liabilitas
+K15_PROVISI_GARANSI,Provisi garansi bangunan,2,liabilitas
+K15_TAKSIRAN_BIAYA,Taksiran biaya penyelesaian unit yang sudah diserahterimakan,2,liabilitas
+K15_PDPT_PROPERTI,Pendapatan penjualan properti,2,pendapatan
+K15_PDPT_HANGUS,Pendapatan uang hangus pembatalan pembeli,2,pendapatan
+K15_PDPT_IURAN,Pendapatan iuran pengelolaan lingkungan,2,pendapatan
+K15_HPP_PROPERTI,Beban pokok penjualan properti,2,beban
+K15_HPP_GARANSI,Beban pokok penjualan – garansi bangunan,2,beban
+K15_HPP_OVH_IDLE,Beban pokok penjualan – overhead proyek tidak terserap,2,beban
+K15_BEBAN_KAWASAN,Beban pokok penjualan – pengelolaan kawasan belum serah,2,beban
+K15_AMORT_KOMISI,Beban penjualan – amortisasi komisi pemasaran,2,beban
+K15_BEBAN_PENDANAAN,Beban keuangan – komponen pendanaan atas uang muka pembeli,2,beban
+K15_OVH_PERIZINAN,Overhead proyek – perizinan dan legalitas,2,beban
+K15_OVH_KEAMANAN,Overhead proyek – keamanan dan kebersihan lokasi,2,beban
+K15_OVH_ASURANSI,Overhead proyek – asuransi pekerjaan konstruksi,2,beban
+K15_OVH_PEML_LOKASI,Overhead proyek – pemeliharaan lokasi dan fasilitas sementara,2,beban

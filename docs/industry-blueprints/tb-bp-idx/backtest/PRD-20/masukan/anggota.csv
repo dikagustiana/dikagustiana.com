@@ -1,0 +1,70 @@
+dimensi,lingkup,anggota,atribut
+c,L1,penjualan kayu olahan ke pihak luar,
+c,L1,transfer ke produksi mebel,
+c,L1,ekspor per kontainer,
+c,L1,pembeli lokal dan toko mebel,
+c,L1,proyek dan institusi,
+p,E3,papan kayu kering,
+c,E3,penjualan kayu olahan ke pihak luar,
+c,E3,transfer ke produksi mebel,
+s,E3,penggergajian,L2.E3.BASIS_UPAH=BORONG
+s,E3,pengeringan kiln,L2.E3.BASIS_UPAH=BULANAN
+m,E3,kayu bulat,
+m,E3,bahan penolong penggergajian,
+j,E3,listrik,
+j,E3,panas boiler,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan laboratorium,
+g,E3,asuransi pabrik,
+b,E3,sebetan dan serbuk,
+p,E2,mebel ruang makan,
+p,E2,mebel ruang tidur,
+p,E2,lemari dan rak,
+c,E2,ekspor per kontainer,
+c,E2,pembeli lokal dan toko mebel,
+c,E2,proyek dan institusi,
+s,E2,komponen,L2.E2.BASIS_UPAH=JAM
+s,E2,perakitan,L2.E2.BASIS_UPAH=BORONG
+s,E2,ampelas dan finishing,L2.E2.BASIS_UPAH=JAM
+s,E2,kemas,L2.E2.BASIS_UPAH=BULANAN
+m,E2,papan kayu kering,L3.PRD20.KELOMPOK_BAHAN_E2=INTERNAL
+m,E2,hardware dan fitting,L3.PRD20.KELOMPOK_BAHAN_E2=BELI
+m,E2,lem,L3.PRD20.KELOMPOK_BAHAN_E2=BELI
+m,E2,cat dan bahan finishing,L3.PRD20.KELOMPOK_BAHAN_E2=BELI
+m,E2,amplas dan thinner,L3.PRD20.KELOMPOK_BAHAN_E2=BELI
+m,E2,kemasan dan karton mebel,L3.PRD20.KELOMPOK_BAHAN_E2=BELI
+j,E2,listrik,
+j,E2,udara tekan,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan laboratorium,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,lini gergaji dan kiln,L1.11.TUJUAN=PABRIK
+a,L1,mesin komponen CNC baru,L1.11.TUJUAN=PABRIK
+a,L1,truk angkut,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang kontainer sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

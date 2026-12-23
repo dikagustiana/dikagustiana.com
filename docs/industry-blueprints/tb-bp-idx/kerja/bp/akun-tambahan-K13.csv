@@ -1,0 +1,17 @@
+kunci,nama,lapis,jenis
+K13_PDPT_DIVIDEN,Pendapatan dividen,2,pendapatan
+K13_PDPT_BUNGA_ANAK,Pendapatan bunga – pinjaman kepada entitas anak,2,pendapatan
+K13_PDPT_BUNGA_SURAT,Pendapatan bunga – obligasi dan deposito,2,pendapatan
+K13_PDPT_JASA,Pendapatan usaha – jasa manajemen ke entitas anak,2,pendapatan
+K13_BAGIAN_LABA,Bagian laba (rugi) asosiasi dan ventura bersama,2,pendapatan
+K13_NW_LR,Keuntungan (kerugian) nilai wajar investasi,2,pendapatan
+K13_LABA_LEPAS,Keuntungan (kerugian) pelepasan investasi,2,pendapatan
+K13_BEBAN_TRANS,Beban pokok – biaya transaksi investasi,2,beban
+K13_BEBAN_PENURUNAN,Beban penurunan nilai investasi,2,beban
+K13_BEBAN_PENDUKUNG,Beban pokok – jasa pendukung investasi,2,beban
+K13_PENYERTAAN,"Investasi pada entitas anak, asosiasi, dan ventura bersama",2,aset
+K13_INV_NW,Investasi nilai wajar (NW-LR dan NW-OCI),2,aset
+K13_PINJ_ANAK,Pinjaman kepada entitas anak,2,aset
+K13_CKPN_PINJ,Cadangan kerugian kredit pinjaman kepada entitas anak,2,aset
+K13_PIUT_DIV,Piutang dividen,2,aset
+K13_UTANG_BERELASI,Utang pihak berelasi – titipan kas entitas anak,2,liabilitas

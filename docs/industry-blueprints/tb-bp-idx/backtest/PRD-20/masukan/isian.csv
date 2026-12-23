@@ -1,0 +1,418 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,23000
+L1.9.HC_DASAR,k=LANGSUNG,*,135
+L1.9.GAJI_POKOK,k=LANGSUNG,*,3900000
+L1.9.TUNJANGAN,k=LANGSUNG,*,350000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,20
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,12
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,14
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,14
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,14000000
+L1.9.IMBALAN_KERJA,,2027-02,14000000
+L1.9.IMBALAN_KERJA,,2027-03,14000000
+L1.9.BAYAR_PESANGON,,2027-02,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,40000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,4000000
+L1.8.PROMOSI_DASAR,,*,120000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini gergaji dan kiln,*,PABRIK
+L1.11.UMUR,a=lini gergaji dan kiln,*,180
+L1.11.TGL,a=lini gergaji dan kiln,*,2021-01
+L1.11.HARGA_AWAL,a=lini gergaji dan kiln,*,14000000000
+L1.11.AKUM_AWAL,a=lini gergaji dan kiln,*,4600000000
+L1.11.TUJUAN,a=mesin komponen CNC baru,*,PABRIK
+L1.11.UMUR,a=mesin komponen CNC baru,*,120
+L1.11.NILAI_SISA,a=mesin komponen CNC baru,*,100000000
+L1.11.TUJUAN,a=truk angkut,*,JUAL
+L1.11.UMUR,a=truk angkut,*,96
+L1.11.NILAI_SISA,a=truk angkut,*,150000000
+L1.11.TGL,a=truk angkut,*,2023-01
+L1.11.HARGA_AWAL,a=truk angkut,*,900000000
+L1.11.AKUM_AWAL,a=truk angkut,*,360000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,90000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,45000000
+L1.11.BULAN_SIAP,a=mesin komponen CNC baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk angkut,*,2027-03
+L1.11.HASIL_JUAL,a=truk angkut,2027-03,520000000
+L1.12.TUJUAN_SEWA,l=gudang kontainer sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang kontainer sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang kontainer sewaan,*,24
+L1.12.DISKONTO,l=gudang kontainer sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang kontainer sewaan,2027-02,40000000
+L1.12.BAYAR_SEWA,l=gudang kontainer sewaan,2027-03,40000000
+L1.12.PREPAID_BAYAR,,2027-01,48000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,110000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,110000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,110000000
+L1.12.PLAFON,f=rekening koran,*,3000000000
+L1.12.KAS_MIN,,*,1200000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,8000000
+L1.13.PPH25,,2027-01,110000000
+L1.15.PDPT_BUNGA,,2027-01,1500000
+L1.13.KOREKSI,,2027-02,8000000
+L1.13.PPH25,,2027-02,110000000
+L1.15.PDPT_BUNGA,,2027-02,1500000
+L1.13.KOREKSI,,2027-03,8000000
+L1.13.PPH25,,2027-03,110000000
+L1.15.PDPT_BUNGA,,2027-03,1500000
+L1.15.LAIN_LAIN,,2027-02,4000000
+L1.13.DIVIDEN,,2027-03,600000000
+L1.11.CAPEX,a=mesin komponen CNC baru,2027-01,650000000
+L1.11.CAPEX,a=mesin komponen CNC baru,2027-02,400000000
+L1.1.KURS,,2027-01,16200
+L1.1.KURS,,2027-02,16250
+L1.1.KURS,,2027-03,16300
+L1.8.KIRIM_UNIT,c=penjualan kayu olahan ke pihak luar,*,60000
+L1.14.CKPN_PCT,c=penjualan kayu olahan ke pihak luar,*,0.01
+L1.14.DSO,c=penjualan kayu olahan ke pihak luar,*,30
+L1.13.PORSI_KENA_PPN,c=penjualan kayu olahan ke pihak luar,*,1
+L1.8.KIRIM_UNIT,c=ekspor per kontainer,*,55000
+L1.8.KOMISI_PCT,c=ekspor per kontainer,*,0.02
+L1.14.CKPN_PCT,c=ekspor per kontainer,*,0.005
+L1.14.DSO,c=ekspor per kontainer,*,45
+L1.8.KIRIM_UNIT,c=pembeli lokal dan toko mebel,*,40000
+L1.8.KOMISI_PCT,c=pembeli lokal dan toko mebel,*,0.015
+L1.8.LISTING,c=pembeli lokal dan toko mebel,2027-01,15000000
+L1.8.LISTING,c=pembeli lokal dan toko mebel,2027-02,15000000
+L1.8.LISTING,c=pembeli lokal dan toko mebel,2027-03,15000000
+L1.14.CKPN_PCT,c=pembeli lokal dan toko mebel,*,0.015
+L1.14.DSO,c=pembeli lokal dan toko mebel,*,40
+L1.13.PORSI_KENA_PPN,c=pembeli lokal dan toko mebel,*,1
+L1.8.KIRIM_UNIT,c=proyek dan institusi,*,45000
+L1.14.CKPN_PCT,c=proyek dan institusi,*,0.02
+L1.14.DSO,c=proyek dan institusi,*,50
+L1.13.PORSI_KENA_PPN,c=proyek dan institusi,*,1
+L2.E3.VOL_JUAL,p=papan kayu kering|c=penjualan kayu olahan ke pihak luar,2027-01,240
+L2.E3.VOL_JUAL,p=papan kayu kering|c=penjualan kayu olahan ke pihak luar,2027-02,150
+L2.E3.VOL_JUAL,p=papan kayu kering|c=penjualan kayu olahan ke pihak luar,2027-03,300
+L2.E3.HARGA,p=papan kayu kering|c=penjualan kayu olahan ke pihak luar,*,7800000
+L2.E3.KLAIM_PCT,p=papan kayu kering|c=penjualan kayu olahan ke pihak luar,*,0.004
+L3.PRD20.TRADE_E3,c=penjualan kayu olahan ke pihak luar,*,0.03
+L3.PRD20.RETUR_E3,p=papan kayu kering|c=penjualan kayu olahan ke pihak luar,*,0.005
+L3.PRD20.PORSI_INTERNAL_E3,,*,1
+L3.PRD20.HARGA_PO_E3,m=kayu bulat,2027-01,2300000
+L3.PRD20.HARGA_PO_E3,m=kayu bulat,2027-02,2300000
+L3.PRD20.HARGA_PO_E3,m=kayu bulat,2027-03,2380000
+L3.PRD20.ONGKOS_E3,m=kayu bulat,*,170000
+L3.PRD20.POTONGAN_E3,m=kayu bulat,*,90000
+L3.PRD20.PORSI_POTONG_E3,m=kayu bulat,*,0.4
+L3.PRD20.SUSUT_TERIMA_E3,m=kayu bulat,*,0.02
+L3.PRD20.HARI_STOK_E3,m=kayu bulat,*,20
+L2.E3.SELISIH_PAKAI,m=kayu bulat,*,0.01
+L2.E3.RESEP_MASUK,p=papan kayu kering|m=kayu bulat,*,1
+L3.PRD20.HARGA_PO_E3,m=bahan penolong penggergajian,*,42000
+L3.PRD20.ONGKOS_E3,m=bahan penolong penggergajian,*,0
+L3.PRD20.HARI_STOK_E3,m=bahan penolong penggergajian,*,30
+L2.E3.RESEP_MASUK,p=papan kayu kering|m=bahan penolong penggergajian,*,1
+L3.PRD20.REND_GERGAJI,p=papan kayu kering,*,0.5
+L3.PRD20.SEBETAN_PCT,p=papan kayu kering,*,0.44
+L3.PRD20.SUSUT_KILN,p=papan kayu kering,*,0.04
+L3.PRD20.JAM_GERGAJI,p=papan kayu kering,*,0.25
+L3.PRD20.JAM_KILN_M3,p=papan kayu kering,*,2.5
+L3.PRD20.BAKAR_BOILER,p=papan kayu kering,*,1.2
+L3.PRD20.JAM_ORANG_E3,p=papan kayu kering|s=penggergajian,*,1.2
+L2.E3.ENERGI_UNIT,p=papan kayu kering|s=penggergajian|j=listrik,*,18
+L3.PRD20.JAM_ORANG_E3,p=papan kayu kering|s=pengeringan kiln,*,0.4
+L2.E3.ENERGI_UNIT,p=papan kayu kering|s=pengeringan kiln|j=listrik,*,30
+L2.E3.DIO_JADI,p=papan kayu kering,*,8
+L2.E3.HARI_WIP,p=papan kayu kering,*,6
+L2.E3.LUAS_PRODUK,p=papan kayu kering,*,6000
+L3.PRD20.HARGA_SEBETAN,,*,160000
+L3.PRD20.BIAYA_SEBETAN,,*,0.15
+L2.E3.DIO_IKUTAN,b=sebetan dan serbuk,*,7
+L3.PRD20.HARGA_ENERGI_E3,j=listrik,*,1450
+L3.PRD20.HARGA_ENERGI_E3,j=panas boiler,*,210000
+L3.PRD20.KAP_NORMAL_E3,,*,0.85
+L2.E3.LINI,s=penggergajian,*,2
+L2.E3.SHIFT,s=penggergajian,*,1
+L2.E3.JAM_SHIFT,s=penggergajian,*,8
+L2.E3.BASIS_UPAH,s=penggergajian,*,BORONG
+L2.E3.ORANG_PER_LINI,s=penggergajian,*,10
+L2.E3.HENTI_PCT,s=penggergajian,*,0.1
+L2.E3.KAP_JAM,s=penggergajian,*,4
+L2.E3.LINI,s=pengeringan kiln,*,3
+L2.E3.SHIFT,s=pengeringan kiln,*,3
+L2.E3.JAM_SHIFT,s=pengeringan kiln,*,8
+L2.E3.BASIS_UPAH,s=pengeringan kiln,*,BULANAN
+L2.E3.ORANG_PER_LINI,s=pengeringan kiln,*,1
+L2.E3.HENTI_PCT,s=pengeringan kiln,*,0.05
+L2.E3.KAP_JAM,s=pengeringan kiln,*,0.4
+L2.E3.SHIFT_CADANGAN,s=penggergajian,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=penggergajian,*,30000000
+L2.E3.HC_HARIAN,,*,4
+L2.E3.TARIF_BORONG,s=penggergajian,*,35000
+L3.PRD20.PORSI_BERSAMA_E3,,*,0.35
+L2.E3.POOL_LISTRIK_DASAR,,*,30000000
+L2.E3.POOL_AIR_DASAR,,*,6000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,28000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,6000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,5000000
+L2.E3.POOL_MUTU_DASAR,,*,6000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,7000000
+L2.E3.POOL_LISTRIK_TARIF,,*,12000
+L2.E3.POOL_AIR_TARIF,,*,2000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,15000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.5
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan laboratorium,*,0.2
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=ekspor per kontainer,2027-01,400
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=ekspor per kontainer,2027-02,360
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=ekspor per kontainer,2027-03,440
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=ekspor per kontainer,2027-01,240
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=ekspor per kontainer,2027-02,220
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=ekspor per kontainer,2027-03,260
+L2.E2.VOL_JUAL,p=lemari dan rak|c=ekspor per kontainer,2027-01,160
+L2.E2.VOL_JUAL,p=lemari dan rak|c=ekspor per kontainer,2027-02,140
+L2.E2.VOL_JUAL,p=lemari dan rak|c=ekspor per kontainer,2027-03,180
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=pembeli lokal dan toko mebel,2027-01,200
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=pembeli lokal dan toko mebel,2027-02,160
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=pembeli lokal dan toko mebel,2027-03,230
+L2.E2.HARGA,p=mebel ruang makan|c=pembeli lokal dan toko mebel,*,3400000
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=pembeli lokal dan toko mebel,2027-01,140
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=pembeli lokal dan toko mebel,2027-02,110
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=pembeli lokal dan toko mebel,2027-03,160
+L2.E2.HARGA,p=mebel ruang tidur|c=pembeli lokal dan toko mebel,*,4300000
+L2.E2.VOL_JUAL,p=lemari dan rak|c=pembeli lokal dan toko mebel,2027-01,240
+L2.E2.VOL_JUAL,p=lemari dan rak|c=pembeli lokal dan toko mebel,2027-02,190
+L2.E2.VOL_JUAL,p=lemari dan rak|c=pembeli lokal dan toko mebel,2027-03,280
+L2.E2.HARGA,p=lemari dan rak|c=pembeli lokal dan toko mebel,*,2700000
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=proyek dan institusi,2027-01,60
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=proyek dan institusi,2027-02,50
+L2.E2.VOL_JUAL,p=mebel ruang makan|c=proyek dan institusi,2027-03,70
+L2.E2.HARGA,p=mebel ruang makan|c=proyek dan institusi,*,3100000
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=proyek dan institusi,2027-01,120
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=proyek dan institusi,2027-02,100
+L2.E2.VOL_JUAL,p=mebel ruang tidur|c=proyek dan institusi,2027-03,140
+L2.E2.HARGA,p=mebel ruang tidur|c=proyek dan institusi,*,3950000
+L2.E2.VOL_JUAL,p=lemari dan rak|c=proyek dan institusi,2027-01,140
+L2.E2.VOL_JUAL,p=lemari dan rak|c=proyek dan institusi,2027-02,110
+L2.E2.VOL_JUAL,p=lemari dan rak|c=proyek dan institusi,2027-03,170
+L2.E2.HARGA,p=lemari dan rak|c=proyek dan institusi,*,2450000
+L2.E2.KLAIM_PCT,p=mebel ruang makan|c=ekspor per kontainer,*,0.006
+L2.E2.KLAIM_PCT,p=mebel ruang tidur|c=ekspor per kontainer,*,0.006
+L2.E2.KLAIM_PCT,p=lemari dan rak|c=ekspor per kontainer,*,0.006
+L3.PRD20.TRADE_E2,c=ekspor per kontainer,*,0.01
+L3.PRD20.TRADE_E2,c=pembeli lokal dan toko mebel,*,0.12
+L3.PRD20.TRADE_E2,c=proyek dan institusi,*,0.05
+L3.PRD20.RETUR_E2,p=mebel ruang makan|c=pembeli lokal dan toko mebel,*,0.01
+L3.PRD20.RETUR_E2,p=mebel ruang tidur|c=pembeli lokal dan toko mebel,*,0.008
+L3.PRD20.RETUR_E2,p=lemari dan rak|c=pembeli lokal dan toko mebel,*,0.012
+L3.PRD20.KELOMPOK_BAHAN_E2,m=papan kayu kering,*,INTERNAL
+L3.PRD20.HARI_STOK_E2,m=papan kayu kering,*,12
+L3.PRD20.KELOMPOK_BAHAN_E2,m=hardware dan fitting,*,BELI
+L3.PRD20.HARI_STOK_E2,m=hardware dan fitting,*,30
+L3.PRD20.HARGA_PO_E2,m=hardware dan fitting,*,6500
+L3.PRD20.ONGKOS_E2,m=hardware dan fitting,*,0
+L3.PRD20.KELOMPOK_BAHAN_E2,m=lem,*,BELI
+L3.PRD20.HARI_STOK_E2,m=lem,*,20
+L3.PRD20.HARGA_PO_E2,m=lem,*,38000
+L3.PRD20.ONGKOS_E2,m=lem,*,1000
+L3.PRD20.SUSUT_TERIMA_E2,m=lem,*,0.01
+L3.PRD20.KELOMPOK_BAHAN_E2,m=cat dan bahan finishing,*,BELI
+L3.PRD20.HARI_STOK_E2,m=cat dan bahan finishing,*,25
+L3.PRD20.HARGA_PO_E2,m=cat dan bahan finishing,2027-01,85000
+L3.PRD20.HARGA_PO_E2,m=cat dan bahan finishing,2027-02,85000
+L3.PRD20.HARGA_PO_E2,m=cat dan bahan finishing,2027-03,88000
+L3.PRD20.ONGKOS_E2,m=cat dan bahan finishing,*,1500
+L3.PRD20.POTONGAN_E2,m=cat dan bahan finishing,*,3000
+L3.PRD20.PORSI_POTONG_E2,m=cat dan bahan finishing,*,0.5
+L3.PRD20.SUSUT_TERIMA_E2,m=cat dan bahan finishing,*,0.02
+L3.PRD20.KELOMPOK_BAHAN_E2,m=amplas dan thinner,*,BELI
+L3.PRD20.HARI_STOK_E2,m=amplas dan thinner,*,20
+L3.PRD20.HARGA_PO_E2,m=amplas dan thinner,*,12000
+L3.PRD20.ONGKOS_E2,m=amplas dan thinner,*,0
+L3.PRD20.KELOMPOK_BAHAN_E2,m=kemasan dan karton mebel,*,BELI
+L3.PRD20.HARI_STOK_E2,m=kemasan dan karton mebel,*,15
+L3.PRD20.HARGA_PO_E2,m=kemasan dan karton mebel,*,65000
+L3.PRD20.ONGKOS_E2,m=kemasan dan karton mebel,*,2500
+L3.PRD20.SELISIH_KAYU,,*,0.02
+L3.PRD20.M3_BERSIH,p=mebel ruang makan,*,0.11
+L3.PRD20.FAKTOR_SISA,p=mebel ruang makan,*,1.55
+L3.PRD20.HARDWARE_UNIT,p=mebel ruang makan,*,12
+L3.PRD20.LEM_UNIT,p=mebel ruang makan,*,0.3
+L3.PRD20.CAT_UNIT,p=mebel ruang makan,*,1.1
+L3.PRD20.FINISH_ULANG,p=mebel ruang makan,*,0.08
+L3.PRD20.AMPLAS_UNIT,p=mebel ruang makan,*,2.5
+L3.PRD20.KEMASAN_MEBEL,p=mebel ruang makan,*,1
+L3.PRD20.DAUR_REJECT_E2,p=mebel ruang makan,*,0.03
+L3.PRD20.REJECT_KOMPONEN,p=mebel ruang makan,*,0.03
+L3.PRD20.REJECT_RAKIT,p=mebel ruang makan,*,0.015
+L3.PRD20.REJECT_FINISH,p=mebel ruang makan,*,0.02
+L3.PRD20.GRADE_KW_E2,p=mebel ruang makan,*,0.5
+L3.PRD20.NRV_KW_E2,p=mebel ruang makan,*,1200000
+L3.PRD20.JAM_KOMPONEN,p=mebel ruang makan,*,2.2
+L3.PRD20.JAM_RAKIT,p=mebel ruang makan,*,1.5
+L3.PRD20.JAM_FINISH_DASAR,p=mebel ruang makan,*,1.8
+L3.PRD20.JAM_KEMAS_E2,p=mebel ruang makan,*,0.4
+L3.PRD20.JAM_MESIN_KOMP,p=mebel ruang makan,*,0.8
+L3.PRD20.LISTRIK_E2,p=mebel ruang makan,*,9
+L3.PRD20.HARGA_KONTRAK_USD,p=mebel ruang makan,*,190
+L2.E2.JAM_MESIN_UNIT,p=mebel ruang makan|s=perakitan,*,0.3
+L2.E2.JAM_MESIN_UNIT,p=mebel ruang makan|s=ampelas dan finishing,*,0.25
+L2.E2.JAM_MESIN_UNIT,p=mebel ruang makan|s=kemas,*,0.1
+L2.E2.ENERGI_UNIT,p=mebel ruang makan|s=ampelas dan finishing|j=udara tekan,*,4
+L2.E2.DIO_JADI,p=mebel ruang makan,*,15
+L2.E2.HARI_WIP,p=mebel ruang makan,*,6
+L2.E2.LUAS_PRODUK,p=mebel ruang makan,*,1800
+L3.PRD20.M3_BERSIH,p=mebel ruang tidur,*,0.14
+L3.PRD20.FAKTOR_SISA,p=mebel ruang tidur,*,1.5
+L3.PRD20.HARDWARE_UNIT,p=mebel ruang tidur,*,18
+L3.PRD20.LEM_UNIT,p=mebel ruang tidur,*,0.4
+L3.PRD20.CAT_UNIT,p=mebel ruang tidur,*,1.4
+L3.PRD20.FINISH_ULANG,p=mebel ruang tidur,*,0.06
+L3.PRD20.AMPLAS_UNIT,p=mebel ruang tidur,*,3
+L3.PRD20.KEMASAN_MEBEL,p=mebel ruang tidur,*,1.2
+L3.PRD20.DAUR_REJECT_E2,p=mebel ruang tidur,*,0.03
+L3.PRD20.REJECT_KOMPONEN,p=mebel ruang tidur,*,0.03
+L3.PRD20.REJECT_RAKIT,p=mebel ruang tidur,*,0.02
+L3.PRD20.REJECT_FINISH,p=mebel ruang tidur,*,0.025
+L3.PRD20.GRADE_KW_E2,p=mebel ruang tidur,*,0.5
+L3.PRD20.NRV_KW_E2,p=mebel ruang tidur,*,1500000
+L3.PRD20.JAM_KOMPONEN,p=mebel ruang tidur,*,2.8
+L3.PRD20.JAM_RAKIT,p=mebel ruang tidur,*,2
+L3.PRD20.JAM_FINISH_DASAR,p=mebel ruang tidur,*,2.2
+L3.PRD20.JAM_KEMAS_E2,p=mebel ruang tidur,*,0.5
+L3.PRD20.JAM_MESIN_KOMP,p=mebel ruang tidur,*,1
+L3.PRD20.LISTRIK_E2,p=mebel ruang tidur,*,11
+L3.PRD20.HARGA_KONTRAK_USD,p=mebel ruang tidur,*,245
+L2.E2.JAM_MESIN_UNIT,p=mebel ruang tidur|s=perakitan,*,0.4
+L2.E2.JAM_MESIN_UNIT,p=mebel ruang tidur|s=ampelas dan finishing,*,0.3
+L2.E2.JAM_MESIN_UNIT,p=mebel ruang tidur|s=kemas,*,0.1
+L2.E2.ENERGI_UNIT,p=mebel ruang tidur|s=ampelas dan finishing|j=udara tekan,*,5
+L2.E2.DIO_JADI,p=mebel ruang tidur,*,15
+L2.E2.HARI_WIP,p=mebel ruang tidur,*,6
+L2.E2.LUAS_PRODUK,p=mebel ruang tidur,*,2000
+L3.PRD20.M3_BERSIH,p=lemari dan rak,*,0.09
+L3.PRD20.FAKTOR_SISA,p=lemari dan rak,*,1.6
+L3.PRD20.HARDWARE_UNIT,p=lemari dan rak,*,24
+L3.PRD20.LEM_UNIT,p=lemari dan rak,*,0.35
+L3.PRD20.CAT_UNIT,p=lemari dan rak,*,1.2
+L3.PRD20.FINISH_ULANG,p=lemari dan rak,*,0.05
+L3.PRD20.AMPLAS_UNIT,p=lemari dan rak,*,2.5
+L3.PRD20.KEMASAN_MEBEL,p=lemari dan rak,*,1
+L3.PRD20.DAUR_REJECT_E2,p=lemari dan rak,*,0.02
+L3.PRD20.REJECT_KOMPONEN,p=lemari dan rak,*,0.025
+L3.PRD20.REJECT_RAKIT,p=lemari dan rak,*,0.01
+L3.PRD20.REJECT_FINISH,p=lemari dan rak,*,0.015
+L3.PRD20.GRADE_KW_E2,p=lemari dan rak,*,0.4
+L3.PRD20.NRV_KW_E2,p=lemari dan rak,*,900000
+L3.PRD20.JAM_KOMPONEN,p=lemari dan rak,*,2
+L3.PRD20.JAM_RAKIT,p=lemari dan rak,*,1.6
+L3.PRD20.JAM_FINISH_DASAR,p=lemari dan rak,*,1.6
+L3.PRD20.JAM_KEMAS_E2,p=lemari dan rak,*,0.4
+L3.PRD20.JAM_MESIN_KOMP,p=lemari dan rak,*,0.7
+L3.PRD20.LISTRIK_E2,p=lemari dan rak,*,8
+L3.PRD20.HARGA_KONTRAK_USD,p=lemari dan rak,*,155
+L2.E2.JAM_MESIN_UNIT,p=lemari dan rak|s=perakitan,*,0.3
+L2.E2.JAM_MESIN_UNIT,p=lemari dan rak|s=ampelas dan finishing,*,0.25
+L2.E2.JAM_MESIN_UNIT,p=lemari dan rak|s=kemas,*,0.1
+L2.E2.ENERGI_UNIT,p=lemari dan rak|s=ampelas dan finishing|j=udara tekan,*,4
+L2.E2.DIO_JADI,p=lemari dan rak,*,12
+L2.E2.HARI_WIP,p=lemari dan rak,*,5
+L2.E2.LUAS_PRODUK,p=lemari dan rak,*,1600
+L3.PRD20.BASIS_UPAH_RAKIT,,*,BORONG
+L3.PRD20.TARIF_BORONG_RAKIT,,*,45000
+L3.PRD20.HARGA_ENERGI_E2,j=listrik,*,1450
+L3.PRD20.HARGA_ENERGI_E2,j=udara tekan,*,600
+L3.PRD20.KAP_NORMAL_E2,,*,0.8
+L2.E2.LINI,s=komponen,*,4
+L2.E2.SHIFT,s=komponen,*,2
+L2.E2.JAM_SHIFT,s=komponen,*,8
+L2.E2.BASIS_UPAH,s=komponen,*,JAM
+L2.E2.ORANG_PER_LINI,s=komponen,*,6
+L2.E2.HENTI_PCT,s=komponen,*,0.08
+L2.E2.KAP_JAM,s=komponen,*,1.2
+L2.E2.LINI,s=perakitan,*,2
+L2.E2.SHIFT,s=perakitan,*,2
+L2.E2.JAM_SHIFT,s=perakitan,*,8
+L2.E2.ORANG_PER_LINI,s=perakitan,*,8
+L2.E2.HENTI_PCT,s=perakitan,*,0.05
+L2.E2.KAP_JAM,s=perakitan,*,3
+L2.E2.LINI,s=ampelas dan finishing,*,2
+L2.E2.SHIFT,s=ampelas dan finishing,*,2
+L2.E2.JAM_SHIFT,s=ampelas dan finishing,*,8
+L2.E2.BASIS_UPAH,s=ampelas dan finishing,*,JAM
+L2.E2.ORANG_PER_LINI,s=ampelas dan finishing,*,6
+L2.E2.HENTI_PCT,s=ampelas dan finishing,*,0.06
+L2.E2.KAP_JAM,s=ampelas dan finishing,*,4
+L2.E2.LINI,s=kemas,*,1
+L2.E2.SHIFT,s=kemas,*,2
+L2.E2.JAM_SHIFT,s=kemas,*,8
+L2.E2.BASIS_UPAH,s=kemas,*,BULANAN
+L2.E2.ORANG_PER_LINI,s=kemas,*,3
+L2.E2.HENTI_PCT,s=kemas,*,0.05
+L2.E2.KAP_JAM,s=kemas,*,10
+L2.E2.SHIFT_CADANGAN,s=komponen,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=komponen,*,40000000
+L2.E2.HC_HARIAN,,*,15
+L3.PRD20.PORSI_BERSAMA_E2,,*,0.65
+L2.E2.POOL_LISTRIK_DASAR,,*,25000000
+L2.E2.POOL_AIR_DASAR,,*,8000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,20000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,7000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,6000000
+L2.E2.POOL_MUTU_DASAR,,*,9000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,6000000
+L2.E2.POOL_LISTRIK_TARIF,,*,4000
+L2.E2.POOL_AIR_TARIF,,*,1000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,3500
+L2.E2.POOL_VAR_PCT,g=SDM tidak langsung,*,0.15
+L2.E2.POOL_VAR_PCT,g=listrik pabrik,*,0.5
+L2.E2.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E2.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.35
+L2.E2.POOL_VAR_PCT,g=mutu dan laboratorium,*,0.2

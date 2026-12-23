@@ -1,0 +1,799 @@
+id,indeks,periode,kunci,model,selisih,status
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi gedung perkantoran,2027-01,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi pabrik,2027-01,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi kawasan komersial,2027-01,30000.000000,30000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi gedung perkantoran,2027-01,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi pabrik,2027-01,60000.000000,60000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi kawasan komersial,2027-01,50000.000000,50000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-01,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi pabrik,2027-01,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-01,30000.000000,30000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi gedung perkantoran,2027-01,5000.000000,5000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi pabrik,2027-01,8000.000000,8000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi kawasan komersial,2027-01,12000.000000,12000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi gedung perkantoran,2027-01,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi pabrik,2027-01,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi kawasan komersial,2027-01,30000.000000,30000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-01,25.000000,25,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi pabrik,2027-01,30.000000,30,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-01,20.000000,20,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi gedung perkantoran,2027-02,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi pabrik,2027-02,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi kawasan komersial,2027-02,15000.000000,15000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi gedung perkantoran,2027-02,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi pabrik,2027-02,60000.000000,60000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi kawasan komersial,2027-02,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-02,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi pabrik,2027-02,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-02,15000.000000,15000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi gedung perkantoran,2027-02,5000.000000,5000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi pabrik,2027-02,8000.000000,8000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi kawasan komersial,2027-02,6000.000000,6000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi gedung perkantoran,2027-02,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi pabrik,2027-02,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi kawasan komersial,2027-02,15000.000000,15000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-02,18.000000,18,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi pabrik,2027-02,22.000000,22,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-02,8.000000,8,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi gedung perkantoran,2027-03,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi pabrik,2027-03,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=kebersihan|c=lokasi kawasan komersial,2027-03,30000.000000,30000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi gedung perkantoran,2027-03,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi pabrik,2027-03,60000.000000,60000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=keamanan|c=lokasi kawasan komersial,2027-03,50000.000000,50000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-03,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi pabrik,2027-03,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-03,30000.000000,30000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi gedung perkantoran,2027-03,5000.000000,5000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi pabrik,2027-03,8000.000000,8000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=taman|c=lokasi kawasan komersial,2027-03,12000.000000,12000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi gedung perkantoran,2027-03,40000.000000,40000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi pabrik,2027-03,25000.000000,25000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pest control|c=lokasi kawasan komersial,2027-03,30000.000000,30000,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-03,32.000000,32,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi pabrik,2027-03,36.000000,36,0.0,OK
+L3.OPS53.VOL_LAYANAN,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-03,34.000000,34,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi gedung perkantoran,2027-01,11180.000000,11180,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi pabrik,2027-01,10836.000000,10836,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi kawasan komersial,2027-01,11919.600000,11919.6,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi gedung perkantoran,2027-01,3328.000000,3328,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi pabrik,2027-01,3250.000000,3250,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi kawasan komersial,2027-01,3549.000000,3549,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-01,3564.000000,3564,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi pabrik,2027-01,3456.000000,3456,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-01,3742.200000,3742.2,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi gedung perkantoran,2027-01,7020.000000,7020,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi pabrik,2027-01,6750.000000,6750,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi kawasan komersial,2027-01,7371.000000,7371,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi gedung perkantoran,2027-01,1215.000000,1215,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi pabrik,2027-01,1170.000000,1170,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi kawasan komersial,2027-01,1275.750000,1275.75,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-01,1820000.000000,1820000,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi pabrik,2027-01,1755000.000000,1755000,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-01,1911000.000000,1911000,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi gedung perkantoran,2027-02,11180.000000,11180,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi pabrik,2027-02,10836.000000,10836,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi kawasan komersial,2027-02,11919.600000,11919.6,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi gedung perkantoran,2027-02,3328.000000,3328,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi pabrik,2027-02,3250.000000,3250,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi kawasan komersial,2027-02,3549.000000,3549,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-02,3564.000000,3564,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi pabrik,2027-02,3456.000000,3456,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-02,3742.200000,3742.2,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi gedung perkantoran,2027-02,7020.000000,7020,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi pabrik,2027-02,6750.000000,6750,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi kawasan komersial,2027-02,7371.000000,7371,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi gedung perkantoran,2027-02,1215.000000,1215,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi pabrik,2027-02,1170.000000,1170,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi kawasan komersial,2027-02,1275.750000,1275.75,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-02,1820000.000000,1820000,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi pabrik,2027-02,1755000.000000,1755000,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-02,1911000.000000,1911000,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi gedung perkantoran,2027-03,11180.000000,11180,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi pabrik,2027-03,10836.000000,10836,0.0,OK
+L3.OPS53.HARGA_UNIT,p=kebersihan|c=lokasi kawasan komersial,2027-03,11919.600000,11919.6,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi gedung perkantoran,2027-03,3328.000000,3328,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi pabrik,2027-03,3250.000000,3250,0.0,OK
+L3.OPS53.HARGA_UNIT,p=keamanan|c=lokasi kawasan komersial,2027-03,3549.000000,3549,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-03,3564.000000,3564,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi pabrik,2027-03,3456.000000,3456,0.0,OK
+L3.OPS53.HARGA_UNIT,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-03,3742.200000,3742.2,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi gedung perkantoran,2027-03,7020.000000,7020,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi pabrik,2027-03,6750.000000,6750,0.0,OK
+L3.OPS53.HARGA_UNIT,p=taman|c=lokasi kawasan komersial,2027-03,7371.000000,7371,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi gedung perkantoran,2027-03,1215.000000,1215,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi pabrik,2027-03,1170.000000,1170,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pest control|c=lokasi kawasan komersial,2027-03,1275.750000,1275.75,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-03,1820000.000000,1820000,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi pabrik,2027-03,1755000.000000,1755000,0.0,OK
+L3.OPS53.HARGA_UNIT,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-03,1911000.000000,1911000,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas kebersihan,2027-01,0.166400,0.1664,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas keamanan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=teknisi mekanikal elektrikal,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas taman dan pest control,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas kebersihan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas keamanan,2027-01,0.052000,0.052,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=teknisi mekanikal elektrikal,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas taman dan pest control,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas kebersihan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas keamanan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=teknisi mekanikal elektrikal,2027-01,0.034667,0.03466666666666666666666666667,-3.333333333382926e-07,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas taman dan pest control,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas kebersihan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas keamanan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=teknisi mekanikal elektrikal,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas taman dan pest control,2027-01,0.104000,0.104,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas kebersihan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas keamanan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=teknisi mekanikal elektrikal,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas taman dan pest control,2027-01,0.005200,0.0052,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas kebersihan,2027-01,4.000000,4,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas keamanan,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=teknisi mekanikal elektrikal,2027-01,6.000000,6,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas taman dan pest control,2027-01,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas kebersihan,2027-02,0.153600,0.1536,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas keamanan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=teknisi mekanikal elektrikal,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas taman dan pest control,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas kebersihan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas keamanan,2027-02,0.048000,0.048,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=teknisi mekanikal elektrikal,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas taman dan pest control,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas kebersihan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas keamanan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=teknisi mekanikal elektrikal,2027-02,0.032000,0.032,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas taman dan pest control,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas kebersihan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas keamanan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=teknisi mekanikal elektrikal,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas taman dan pest control,2027-02,0.096000,0.096,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas kebersihan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas keamanan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=teknisi mekanikal elektrikal,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas taman dan pest control,2027-02,0.004800,0.0048,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas kebersihan,2027-02,4.000000,4,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas keamanan,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=teknisi mekanikal elektrikal,2027-02,6.000000,6,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas taman dan pest control,2027-02,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas kebersihan,2027-03,0.166400,0.1664,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas keamanan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=teknisi mekanikal elektrikal,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=kebersihan|r=petugas taman dan pest control,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas kebersihan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas keamanan,2027-03,0.052000,0.052,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=teknisi mekanikal elektrikal,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=keamanan|r=petugas taman dan pest control,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas kebersihan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas keamanan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=teknisi mekanikal elektrikal,2027-03,0.034667,0.03466666666666666666666666667,-3.333333333382926e-07,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=mekanikal elektrikal|r=petugas taman dan pest control,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas kebersihan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas keamanan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=teknisi mekanikal elektrikal,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=taman|r=petugas taman dan pest control,2027-03,0.104000,0.104,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas kebersihan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas keamanan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=teknisi mekanikal elektrikal,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pest control|r=petugas taman dan pest control,2027-03,0.005200,0.0052,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas kebersihan,2027-03,4.000000,4,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas keamanan,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=teknisi mekanikal elektrikal,2027-03,6.000000,6,0.0,OK
+L3.OPS53.JAM_UNIT_LOKASI,p=pekerjaan tambahan|r=petugas taman dan pest control,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi kawasan komersial,2027-01,0.004474,0.004474423079074241864939539358,4.230790742422094e-07,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi pabrik,2027-01,0.018462,0.01846153846153846153846153846,-4.6153846153598743e-07,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi pabrik,2027-02,0.027692,0.02769230769230769230769230769,3.0769230769181477e-07,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=kebersihan|c=lokasi kawasan komersial,2027-03,0.005593,0.005593028848842802331174424198,2.884884280247857e-08,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi gedung perkantoran,2027-03,0.015775,0.01577524038461538461538461538,2.403846153832545e-07,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi pabrik,2027-03,0.009231,0.009230769230769230769230769231,-2.3076923076799372e-07,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=keamanan|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=taman|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pest control|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L3.OPS53.POTONGAN_KPI_PCT,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi gedung perkantoran,2027-01,40.000000,40,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi pabrik,2027-01,60.000000,60,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi kawasan komersial,2027-01,70.000000,70,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-01,180.000000,180,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi pabrik,2027-01,300.000000,300,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-01,225.000000,225,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi gedung perkantoran,2027-01,160.000000,160,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi pabrik,2027-01,300.000000,300,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi kawasan komersial,2027-01,200.000000,200,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi gedung perkantoran,2027-02,40.000000,40,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi pabrik,2027-02,60.000000,60,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi kawasan komersial,2027-02,70.000000,70,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-02,180.000000,180,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi pabrik,2027-02,300.000000,300,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-02,225.000000,225,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi gedung perkantoran,2027-02,160.000000,160,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi pabrik,2027-02,300.000000,300,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi kawasan komersial,2027-02,200.000000,200,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=kebersihan|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi gedung perkantoran,2027-03,40.000000,40,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi pabrik,2027-03,60.000000,60,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=keamanan|c=lokasi kawasan komersial,2027-03,70.000000,70,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-03,180.000000,180,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi pabrik,2027-03,300.000000,300,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-03,225.000000,225,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=taman|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi gedung perkantoran,2027-03,160.000000,160,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi pabrik,2027-03,300.000000,300,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pest control|c=lokasi kawasan komersial,2027-03,200.000000,200,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L3.OPS53.TUGAS_TERJADWAL,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi gedung perkantoran,2027-01,11580.226667,11580.22666666666666666666667,-3.333334461785853e-07,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi pabrik,2027-01,9785.186667,9785.186666666666666666666667,-3.333334461785853e-07,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi kawasan komersial,2027-01,10644.400000,10644.4,0.0,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi gedung perkantoran,2027-02,10625.877500,10625.8775,0.0,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi pabrik,2027-02,8960.819167,8960.819166666666666666666667,-3.333334461785853e-07,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi kawasan komersial,2027-02,4896.603333,4896.603333333333333333333333,3.333334461785853e-07,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi gedung perkantoran,2027-03,11620.022319,11620.02231884057971014492754,-1.5941986930556595e-07,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi pabrik,2027-03,9861.535362,9861.535362318840579710144928,3.188397386111319e-07,OK
+L3.OPS53.JAM_RENCANA_LOKASI,c=lokasi kawasan komersial,2027-03,10742.955652,10742.95565217391304347826087,1.739117578836158e-07,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi gedung perkantoran,2027-01,603408807.359377,603408807.3593766184479567378,-3.5762786865234375e-07,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi pabrik,2027-01,504427702.892852,504427702.8928521298269529404,1.1920928955078125e-07,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi kawasan komersial,2027-01,544405743.245667,544405743.2456670317291712903,0.0,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi gedung perkantoran,2027-02,636277136.437594,636277136.4375941766546344329,1.1920928955078125e-07,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi pabrik,2027-02,528305898.395930,528305898.3959304680362870831,4.76837158203125e-07,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi kawasan komersial,2027-02,288134632.348894,288134632.348893809041758198,-1.7881393432617188e-07,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi gedung perkantoran,2027-03,614525301.071510,614525301.0715103438225754948,3.5762786865234375e-07,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi pabrik,2027-03,521336090.762118,521336090.7621175978168793633,-3.5762786865234375e-07,OK
+L3.OPS53.BIAYA_LOKASI,c=lokasi kawasan komersial,2027-03,562818483.053601,562818483.0536006245327086593,-3.5762786865234375e-07,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi gedung perkantoran,2027-01,248671192.640623,248671192.6406233815520432622,3.8743019104003906e-07,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi pabrik,2027-01,180172297.107148,180172297.1071478701730470596,-1.1920928955078125e-07,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi kawasan komersial,2027-01,266242756.754333,266242756.7543329682708287097,-2.9802322387695312e-08,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi gedung perkantoran,2027-02,203062863.562406,203062863.5624058233453655671,-1.7881393432617188e-07,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi pabrik,2027-02,140454101.604070,140454101.6040695319637129169,-4.76837158203125e-07,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi kawasan komersial,2027-02,114167617.651106,114167617.651106190958241802,1.9371509552001953e-07,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi gedung perkantoran,2027-03,240914698.928490,240914698.9284896561774245052,-3.5762786865234375e-07,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi pabrik,2027-03,175593909.237882,175593909.2378824021831206367,4.172325134277344e-07,OK
+L3.OPS53.MARGIN_LOKASI,c=lokasi kawasan komersial,2027-03,262718016.946399,262718016.9463993754672913407,3.5762786865234375e-07,OK
+L2.E8.VOL_KERJA_P,p=kebersihan,2027-01,95000.000000,95000,0.0,OK
+L2.E8.VOL_KERJA_P,p=keamanan,2027-01,150000.000000,150000,0.0,OK
+L2.E8.VOL_KERJA_P,p=mekanikal elektrikal,2027-01,95000.000000,95000,0.0,OK
+L2.E8.VOL_KERJA_P,p=taman,2027-01,25000.000000,25000,0.0,OK
+L2.E8.VOL_KERJA_P,p=pest control,2027-01,95000.000000,95000,0.0,OK
+L2.E8.VOL_KERJA_P,p=pekerjaan tambahan,2027-01,78.000000,78,0.0,OK
+L2.E8.VOL_KERJA_P,p=kebersihan,2027-02,80000.000000,80000,0.0,OK
+L2.E8.VOL_KERJA_P,p=keamanan,2027-02,125000.000000,125000,0.0,OK
+L2.E8.VOL_KERJA_P,p=mekanikal elektrikal,2027-02,80000.000000,80000,0.0,OK
+L2.E8.VOL_KERJA_P,p=taman,2027-02,19000.000000,19000,0.0,OK
+L2.E8.VOL_KERJA_P,p=pest control,2027-02,80000.000000,80000,0.0,OK
+L2.E8.VOL_KERJA_P,p=pekerjaan tambahan,2027-02,49.000000,49,0.0,OK
+L2.E8.VOL_KERJA_P,p=kebersihan,2027-03,95000.000000,95000,0.0,OK
+L2.E8.VOL_KERJA_P,p=keamanan,2027-03,150000.000000,150000,0.0,OK
+L2.E8.VOL_KERJA_P,p=mekanikal elektrikal,2027-03,95000.000000,95000,0.0,OK
+L2.E8.VOL_KERJA_P,p=taman,2027-03,25000.000000,25000,0.0,OK
+L2.E8.VOL_KERJA_P,p=pest control,2027-03,95000.000000,95000,0.0,OK
+L2.E8.VOL_KERJA_P,p=pekerjaan tambahan,2027-03,97.000000,97,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi gedung perkantoran,2027-01,447200000.000000,447200000,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi pabrik,2027-01,270900000.000000,270900000,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi kawasan komersial,2027-01,357588000.000000,357588000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi gedung perkantoran,2027-01,133120000.000000,133120000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi pabrik,2027-01,195000000.000000,195000000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi kawasan komersial,2027-01,177450000.000000,177450000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-01,142560000.000000,142560000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi pabrik,2027-01,86400000.000000,86400000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-01,112266000.000000,112266000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi gedung perkantoran,2027-01,35100000.000000,35100000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi pabrik,2027-01,54000000.000000,54000000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi kawasan komersial,2027-01,88452000.000000,88452000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi gedung perkantoran,2027-01,48600000.000000,48600000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi pabrik,2027-01,29250000.000000,29250000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi kawasan komersial,2027-01,38272500.000000,38272500,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-01,45500000.000000,45500000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi pabrik,2027-01,52650000.000000,52650000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-01,38220000.000000,38220000,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi gedung perkantoran,2027-02,447200000.000000,447200000,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi pabrik,2027-02,270900000.000000,270900000,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi kawasan komersial,2027-02,178794000.000000,178794000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi gedung perkantoran,2027-02,133120000.000000,133120000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi pabrik,2027-02,195000000.000000,195000000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi kawasan komersial,2027-02,88725000.000000,88725000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-02,142560000.000000,142560000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi pabrik,2027-02,86400000.000000,86400000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-02,56133000.000000,56133000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi gedung perkantoran,2027-02,35100000.000000,35100000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi pabrik,2027-02,54000000.000000,54000000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi kawasan komersial,2027-02,44226000.000000,44226000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi gedung perkantoran,2027-02,48600000.000000,48600000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi pabrik,2027-02,29250000.000000,29250000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi kawasan komersial,2027-02,19136250.000000,19136250,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-02,32760000.000000,32760000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi pabrik,2027-02,38610000.000000,38610000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-02,15288000.000000,15288000,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi gedung perkantoran,2027-03,447200000.000000,447200000,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi pabrik,2027-03,270900000.000000,270900000,0.0,OK
+L2.E8.PDPT_KOTOR,p=kebersihan|c=lokasi kawasan komersial,2027-03,357588000.000000,357588000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi gedung perkantoran,2027-03,133120000.000000,133120000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi pabrik,2027-03,195000000.000000,195000000,0.0,OK
+L2.E8.PDPT_KOTOR,p=keamanan|c=lokasi kawasan komersial,2027-03,177450000.000000,177450000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-03,142560000.000000,142560000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi pabrik,2027-03,86400000.000000,86400000,0.0,OK
+L2.E8.PDPT_KOTOR,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-03,112266000.000000,112266000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi gedung perkantoran,2027-03,35100000.000000,35100000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi pabrik,2027-03,54000000.000000,54000000,0.0,OK
+L2.E8.PDPT_KOTOR,p=taman|c=lokasi kawasan komersial,2027-03,88452000.000000,88452000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi gedung perkantoran,2027-03,48600000.000000,48600000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi pabrik,2027-03,29250000.000000,29250000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pest control|c=lokasi kawasan komersial,2027-03,38272500.000000,38272500,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-03,50960000.000000,50960000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi pabrik,2027-03,63180000.000000,63180000,0.0,OK
+L2.E8.PDPT_KOTOR,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-03,53508000.000000,53508000,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi kawasan komersial,2027-01,1600000.000000,1600000,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi pabrik,2027-01,3600000.000000,3600000,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi pabrik,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-01,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi pabrik,2027-02,5400000.000000,5400000,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=kebersihan|c=lokasi kawasan komersial,2027-03,2000000.000000,2000000,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi gedung perkantoran,2027-03,2100000.000000,2099999.999999999999999999999,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi pabrik,2027-03,1800000.000000,1800000,0.0,OK
+L2.E8.POTONGAN_SLA,p=keamanan|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=taman|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pest control|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi pabrik,2027-03,0.000000,0,0.0,OK
+L2.E8.POTONGAN_SLA,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi gedung perkantoran,2027-01,447200000.000000,447200000,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi pabrik,2027-01,270900000.000000,270900000,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi kawasan komersial,2027-01,355988000.000000,355988000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi gedung perkantoran,2027-01,133120000.000000,133120000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi pabrik,2027-01,191400000.000000,191400000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi kawasan komersial,2027-01,177450000.000000,177450000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-01,142560000.000000,142560000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi pabrik,2027-01,86400000.000000,86400000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-01,112266000.000000,112266000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi gedung perkantoran,2027-01,35100000.000000,35100000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi pabrik,2027-01,54000000.000000,54000000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi kawasan komersial,2027-01,88452000.000000,88452000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi gedung perkantoran,2027-01,48600000.000000,48600000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi pabrik,2027-01,29250000.000000,29250000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi kawasan komersial,2027-01,38272500.000000,38272500,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-01,45500000.000000,45500000,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi pabrik,2027-01,52650000.000000,52650000,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-01,38220000.000000,38220000,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi gedung perkantoran,2027-02,447200000.000000,447200000,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi pabrik,2027-02,270900000.000000,270900000,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi kawasan komersial,2027-02,178794000.000000,178794000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi gedung perkantoran,2027-02,133120000.000000,133120000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi pabrik,2027-02,189600000.000000,189600000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi kawasan komersial,2027-02,88725000.000000,88725000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-02,142560000.000000,142560000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi pabrik,2027-02,86400000.000000,86400000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-02,56133000.000000,56133000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi gedung perkantoran,2027-02,35100000.000000,35100000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi pabrik,2027-02,54000000.000000,54000000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi kawasan komersial,2027-02,44226000.000000,44226000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi gedung perkantoran,2027-02,48600000.000000,48600000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi pabrik,2027-02,29250000.000000,29250000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi kawasan komersial,2027-02,19136250.000000,19136250,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-02,32760000.000000,32760000,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi pabrik,2027-02,38610000.000000,38610000,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-02,15288000.000000,15288000,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi gedung perkantoran,2027-03,447200000.000000,447200000,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi pabrik,2027-03,270900000.000000,270900000,0.0,OK
+L2.E8.PDPT_NETO,p=kebersihan|c=lokasi kawasan komersial,2027-03,355588000.000000,355588000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi gedung perkantoran,2027-03,131020000.000000,131020000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi pabrik,2027-03,193200000.000000,193200000,0.0,OK
+L2.E8.PDPT_NETO,p=keamanan|c=lokasi kawasan komersial,2027-03,177450000.000000,177450000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi gedung perkantoran,2027-03,142560000.000000,142560000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi pabrik,2027-03,86400000.000000,86400000,0.0,OK
+L2.E8.PDPT_NETO,p=mekanikal elektrikal|c=lokasi kawasan komersial,2027-03,112266000.000000,112266000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi gedung perkantoran,2027-03,35100000.000000,35100000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi pabrik,2027-03,54000000.000000,54000000,0.0,OK
+L2.E8.PDPT_NETO,p=taman|c=lokasi kawasan komersial,2027-03,88452000.000000,88452000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi gedung perkantoran,2027-03,48600000.000000,48600000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi pabrik,2027-03,29250000.000000,29250000,0.0,OK
+L2.E8.PDPT_NETO,p=pest control|c=lokasi kawasan komersial,2027-03,38272500.000000,38272500,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi gedung perkantoran,2027-03,50960000.000000,50960000,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi pabrik,2027-03,63180000.000000,63180000,0.0,OK
+L2.E8.PDPT_NETO,p=pekerjaan tambahan|c=lokasi kawasan komersial,2027-03,53508000.000000,53508000,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=kebersihan,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=keamanan,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=mekanikal elektrikal,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=taman,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=pest control,2027-01,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=pekerjaan tambahan,2027-01,2259000.000000,2259000,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=kebersihan,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=keamanan,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=mekanikal elektrikal,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=taman,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=pest control,2027-02,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=pekerjaan tambahan,2027-02,1454434.560000,1454434.56,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=kebersihan,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=keamanan,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=mekanikal elektrikal,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=taman,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=pest control,2027-03,0.000000,0,0.0,OK
+L2.E8.PDPT_TAGIH_DINAS,p=pekerjaan tambahan,2027-03,2801604.571200,2801604.5712,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi gedung perkantoran,2027-01,274864516.129032,274864516.129032258064516129,2.384185791015625e-07,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi pabrik,2027-01,265006451.612903,265006451.6129032258064516129,2.384185791015625e-07,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi kawasan komersial,2027-01,209199612.903226,209199612.9032258064516129032,-1.7881393432617188e-07,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi gedung perkantoran,2027-02,299764285.714286,299764285.7142857142857142857,-2.980232238769531e-07,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi pabrik,2027-02,286611428.571429,286611428.5714285714285714286,-4.172325134277344e-07,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi kawasan komersial,2027-02,114943500.000000,114943500,0.0,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi gedung perkantoran,2027-03,275948387.096774,275948387.0967741935483870968,2.384185791015625e-07,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi pabrik,2027-03,269779354.838710,269779354.8387096774193548387,-3.5762786865234375e-07,OK
+L2.E8.ASET_BELUM_TAGIH,c=lokasi kawasan komersial,2027-03,213041677.419355,213041677.4193548387096774194,-1.7881393432617188e-07,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi gedung perkantoran,2027-01,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi pabrik,2027-01,100000000.000000,100000000,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi kawasan komersial,2027-01,350000000.000000,350000000,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi gedung perkantoran,2027-02,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi pabrik,2027-02,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi kawasan komersial,2027-02,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi gedung perkantoran,2027-03,0.000000,0,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi pabrik,2027-03,150000000.000000,150000000,0.0,OK
+L2.E8.DIAKUI_DARI_MUKA,c=lokasi kawasan komersial,2027-03,0.000000,0,0.0,OK
+L2.E8.TAGIHAN,c=lokasi gedung perkantoran,2027-01,797215483.870968,797215483.870967741935483871,-2.384185791015625e-07,OK
+L2.E8.TAGIHAN,c=lokasi pabrik,2027-01,619593548.387097,619593548.3870967741935483871,-2.384185791015625e-07,OK
+L2.E8.TAGIHAN,c=lokasi kawasan komersial,2027-01,431448887.096774,431448887.0967741935483870968,2.384185791015625e-07,OK
+L2.E8.TAGIHAN,c=lokasi gedung perkantoran,2027-02,814440230.414747,814440230.4147465437788018433,-4.76837158203125e-07,OK
+L2.E8.TAGIHAN,c=lokasi pabrik,2027-02,647155023.041475,647155023.0414746543778801843,-3.5762786865234375e-07,OK
+L2.E8.TAGIHAN,c=lokasi kawasan komersial,2027-02,496558362.903226,496558362.9032258064516129032,-2.384185791015625e-07,OK
+L2.E8.TAGIHAN,c=lokasi gedung perkantoran,2027-03,879255898.617512,879255898.6175115207373271889,-4.76837158203125e-07,OK
+L2.E8.TAGIHAN,c=lokasi pabrik,2027-03,563762073.732719,563762073.7327188940092165899,0.0,OK
+L2.E8.TAGIHAN,c=lokasi kawasan komersial,2027-03,727438322.580645,727438322.5806451612903225806,2.384185791015625e-07,OK
+L2.E8.IF_DASAR_PPN,c=lokasi gedung perkantoran,2027-01,797215483.870968,797215483.870967741935483871,-2.384185791015625e-07,OK
+L2.E8.IF_DASAR_PPN,c=lokasi pabrik,2027-01,619593548.387097,619593548.3870967741935483871,-2.384185791015625e-07,OK
+L2.E8.IF_DASAR_PPN,c=lokasi kawasan komersial,2027-01,731448887.096774,731448887.0967741935483870968,2.384185791015625e-07,OK
+L2.E8.IF_DASAR_PPN,c=lokasi gedung perkantoran,2027-02,814440230.414747,814440230.4147465437788018433,-4.76837158203125e-07,OK
+L2.E8.IF_DASAR_PPN,c=lokasi pabrik,2027-02,647155023.041475,647155023.0414746543778801843,-3.5762786865234375e-07,OK
+L2.E8.IF_DASAR_PPN,c=lokasi kawasan komersial,2027-02,496558362.903226,496558362.9032258064516129032,-2.384185791015625e-07,OK
+L2.E8.IF_DASAR_PPN,c=lokasi gedung perkantoran,2027-03,879255898.617512,879255898.6175115207373271889,-4.76837158203125e-07,OK
+L2.E8.IF_DASAR_PPN,c=lokasi pabrik,2027-03,713762073.732719,713762073.7327188940092165899,0.0,OK
+L2.E8.IF_DASAR_PPN,c=lokasi kawasan komersial,2027-03,727438322.580645,727438322.5806451612903225806,2.384185791015625e-07,OK
+L2.E8.JAM_TERSEDIA,r=petugas kebersihan,2027-01,17444.000000,17444,0.0,OK
+L2.E8.JAM_TERSEDIA,r=petugas keamanan,2027-01,8967.000000,8967,0.0,OK
+L2.E8.JAM_TERSEDIA,r=teknisi mekanikal elektrikal,2027-01,4200.000000,4200,0.0,OK
+L2.E8.JAM_TERSEDIA,r=petugas taman dan pest control,2027-01,3234.000000,3234,0.0,OK
+L2.E8.JAM_TERSEDIA,r=petugas kebersihan,2027-02,16020.000000,16020,0.0,OK
+L2.E8.JAM_TERSEDIA,r=petugas keamanan,2027-02,8235.000000,8235,0.0,OK
+L2.E8.JAM_TERSEDIA,r=teknisi mekanikal elektrikal,2027-02,3864.000000,3864,0.0,OK
+L2.E8.JAM_TERSEDIA,r=petugas taman dan pest control,2027-02,2970.000000,2970,0.0,OK
+L2.E8.JAM_TERSEDIA,r=petugas kebersihan,2027-03,17444.000000,17444,0.0,OK
+L2.E8.JAM_TERSEDIA,r=petugas keamanan,2027-03,8967.000000,8967,0.0,OK
+L2.E8.JAM_TERSEDIA,r=teknisi mekanikal elektrikal,2027-03,4200.000000,4200,0.0,OK
+L2.E8.JAM_TERSEDIA,r=petugas taman dan pest control,2027-03,3234.000000,3234,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas kebersihan,2027-01,16950.960000,16950.96,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas keamanan,2027-01,7956.000000,7956,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=teknisi mekanikal elektrikal,2027-01,3920.973333,3920.973333333333333333333334,3.333334461785853e-07,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas taman dan pest control,2027-01,3181.880000,3181.88,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas kebersihan,2027-02,13123.880000,13123.88,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas keamanan,2027-02,6120.000000,6120,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=teknisi mekanikal elektrikal,2027-02,2969.020000,2969.02,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas taman dan pest control,2027-02,2270.400000,2270.4,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas kebersihan,2027-03,17036.840000,17036.84,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas keamanan,2027-03,7956.000000,7956,0.0,OK
+L2.E8.JAM_DIBUTUHKAN,r=teknisi mekanikal elektrikal,2027-03,4049.793333,4049.793333333333333333333334,3.333334461785853e-07,OK
+L2.E8.JAM_DIBUTUHKAN,r=petugas taman dan pest control,2027-03,3181.880000,3181.88,0.0,OK
+L2.E8.UTIL_PENENTU,,2027-01,0.983884,0.9838837353123067408781694496,-2.6468769320775465e-07,OK
+L2.E8.UTIL_PENENTU,,2027-02,0.819218,0.8192184769038701622971285893,4.769038701724071e-07,OK
+L2.E8.UTIL_PENENTU,,2027-03,0.983884,0.9838837353123067408781694496,-2.6468769320775465e-07,OK
+L2.E8.TERSERAP_PCT,,2027-01,0.921809,0.9218088792896568274538036956,-1.2071034316551987e-07,OK
+L2.E8.TERSERAP_PCT,,2027-02,0.782489,0.7824890536610310332704784429,5.366103106307918e-08,OK
+L2.E8.TERSERAP_PCT,,2027-03,0.917163,0.9171627531900763720886105971,-2.468099236097032e-07,OK
+L2.E8.JAM_ORANG_P,p=kebersihan,2027-01,16598.400000,16598.4,0.0,OK
+L2.E8.JAM_ORANG_P,p=keamanan,2027-01,7956.000000,7956,0.0,OK
+L2.E8.JAM_ORANG_P,p=mekanikal elektrikal,2027-01,3392.133333,3392.133333333333333333333334,3.333329914312344e-07,OK
+L2.E8.JAM_ORANG_P,p=taman,2027-01,2678.000000,2678,0.0,OK
+L2.E8.JAM_ORANG_P,p=pest control,2027-01,503.880000,503.88,0.0,OK
+L2.E8.JAM_ORANG_P,p=pekerjaan tambahan,2027-01,881.400000,881.4,0.0,OK
+L2.E8.JAM_ORANG_P,p=kebersihan,2027-02,12902.400000,12902.4,0.0,OK
+L2.E8.JAM_ORANG_P,p=keamanan,2027-02,6120.000000,6120,0.0,OK
+L2.E8.JAM_ORANG_P,p=mekanikal elektrikal,2027-02,2636.800000,2636.8,0.0,OK
+L2.E8.JAM_ORANG_P,p=taman,2027-02,1878.720000,1878.72,0.0,OK
+L2.E8.JAM_ORANG_P,p=pest control,2027-02,391.680000,391.68,0.0,OK
+L2.E8.JAM_ORANG_P,p=pekerjaan tambahan,2027-02,553.700000,553.7,0.0,OK
+L2.E8.JAM_ORANG_P,p=kebersihan,2027-03,16598.400000,16598.4,0.0,OK
+L2.E8.JAM_ORANG_P,p=keamanan,2027-03,7956.000000,7956,0.0,OK
+L2.E8.JAM_ORANG_P,p=mekanikal elektrikal,2027-03,3392.133333,3392.133333333333333333333334,3.333329914312344e-07,OK
+L2.E8.JAM_ORANG_P,p=taman,2027-03,2678.000000,2678,0.0,OK
+L2.E8.JAM_ORANG_P,p=pest control,2027-03,503.880000,503.88,0.0,OK
+L2.E8.JAM_ORANG_P,p=pekerjaan tambahan,2027-03,1096.100000,1096.1,0.0,OK
+L2.E8.JAM_ALAT_P,p=kebersihan,2027-01,387.600000,387.6,0.0,OK
+L2.E8.JAM_ALAT_P,p=keamanan,2027-01,150.000000,150,0.0,OK
+L2.E8.JAM_ALAT_P,p=mekanikal elektrikal,2027-01,190.000000,190,0.0,OK
+L2.E8.JAM_ALAT_P,p=taman,2027-01,101.000000,101,0.0,OK
+L2.E8.JAM_ALAT_P,p=pest control,2027-01,190.000000,190,0.0,OK
+L2.E8.JAM_ALAT_P,p=pekerjaan tambahan,2027-01,532.350000,532.35,0.0,OK
+L2.E8.JAM_ALAT_P,p=kebersihan,2027-02,326.400000,326.4,0.0,OK
+L2.E8.JAM_ALAT_P,p=keamanan,2027-02,125.000000,125,0.0,OK
+L2.E8.JAM_ALAT_P,p=mekanikal elektrikal,2027-02,160.000000,160,0.0,OK
+L2.E8.JAM_ALAT_P,p=taman,2027-02,76.760000,76.76,0.0,OK
+L2.E8.JAM_ALAT_P,p=pest control,2027-02,160.000000,160,0.0,OK
+L2.E8.JAM_ALAT_P,p=pekerjaan tambahan,2027-02,334.425000,334.425,0.0,OK
+L2.E8.JAM_ALAT_P,p=kebersihan,2027-03,387.600000,387.6,0.0,OK
+L2.E8.JAM_ALAT_P,p=keamanan,2027-03,150.000000,150,0.0,OK
+L2.E8.JAM_ALAT_P,p=mekanikal elektrikal,2027-03,190.000000,190,0.0,OK
+L2.E8.JAM_ALAT_P,p=taman,2027-03,101.000000,101,0.0,OK
+L2.E8.JAM_ALAT_P,p=pest control,2027-03,190.000000,190,0.0,OK
+L2.E8.JAM_ALAT_P,p=pekerjaan tambahan,2027-03,662.025000,662.025,0.0,OK
+L2.E8.PAKAI,p=kebersihan|m=bahan kimia kebersihan,2027-01,1197.684000,1197.684,0.0,OK
+L2.E8.PAKAI,p=kebersihan|m=material dan suku cadang,2027-01,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=keamanan|m=bahan kimia kebersihan,2027-01,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=keamanan|m=material dan suku cadang,2027-01,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=mekanikal elektrikal|m=bahan kimia kebersihan,2027-01,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=mekanikal elektrikal|m=material dan suku cadang,2027-01,242.250000,242.25,0.0,OK
+L2.E8.PAKAI,p=taman|m=bahan kimia kebersihan,2027-01,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=taman|m=material dan suku cadang,2027-01,77.265000,77.265,0.0,OK
+L2.E8.PAKAI,p=pest control|m=bahan kimia kebersihan,2027-01,293.550000,293.55,0.0,OK
+L2.E8.PAKAI,p=pest control|m=material dan suku cadang,2027-01,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=pekerjaan tambahan|m=bahan kimia kebersihan,2027-01,168.714000,168.714,0.0,OK
+L2.E8.PAKAI,p=pekerjaan tambahan|m=material dan suku cadang,2027-01,125.307000,125.307,0.0,OK
+L2.E8.PAKAI,p=kebersihan|m=bahan kimia kebersihan,2027-02,1008.576000,1008.576,0.0,OK
+L2.E8.PAKAI,p=kebersihan|m=material dan suku cadang,2027-02,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=keamanan|m=bahan kimia kebersihan,2027-02,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=keamanan|m=material dan suku cadang,2027-02,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=mekanikal elektrikal|m=bahan kimia kebersihan,2027-02,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=mekanikal elektrikal|m=material dan suku cadang,2027-02,204.000000,204,0.0,OK
+L2.E8.PAKAI,p=taman|m=bahan kimia kebersihan,2027-02,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=taman|m=material dan suku cadang,2027-02,58.721400,58.7214,0.0,OK
+L2.E8.PAKAI,p=pest control|m=bahan kimia kebersihan,2027-02,247.200000,247.2,0.0,OK
+L2.E8.PAKAI,p=pest control|m=material dan suku cadang,2027-02,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=pekerjaan tambahan|m=bahan kimia kebersihan,2027-02,105.987000,105.987,0.0,OK
+L2.E8.PAKAI,p=pekerjaan tambahan|m=material dan suku cadang,2027-02,78.718500,78.7185,0.0,OK
+L2.E8.PAKAI,p=kebersihan|m=bahan kimia kebersihan,2027-03,1197.684000,1197.684,0.0,OK
+L2.E8.PAKAI,p=kebersihan|m=material dan suku cadang,2027-03,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=keamanan|m=bahan kimia kebersihan,2027-03,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=keamanan|m=material dan suku cadang,2027-03,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=mekanikal elektrikal|m=bahan kimia kebersihan,2027-03,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=mekanikal elektrikal|m=material dan suku cadang,2027-03,242.250000,242.25,0.0,OK
+L2.E8.PAKAI,p=taman|m=bahan kimia kebersihan,2027-03,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=taman|m=material dan suku cadang,2027-03,77.265000,77.265,0.0,OK
+L2.E8.PAKAI,p=pest control|m=bahan kimia kebersihan,2027-03,293.550000,293.55,0.0,OK
+L2.E8.PAKAI,p=pest control|m=material dan suku cadang,2027-03,0.000000,0,0.0,OK
+L2.E8.PAKAI,p=pekerjaan tambahan|m=bahan kimia kebersihan,2027-03,209.811000,209.811,0.0,OK
+L2.E8.PAKAI,p=pekerjaan tambahan|m=material dan suku cadang,2027-03,155.830500,155.8305,0.0,OK
+L2.E8.BELI_RP,m=bahan kimia kebersihan,2027-01,42601124.129032,42601124.12903225806451612904,2.60770320892334e-07,OK
+L2.E8.BELI_RP,m=material dan suku cadang,2027-01,88569084.677419,88569084.67741935483870967742,3.427267074584961e-07,OK
+L2.E8.BELI_RP,m=bahan kimia kebersihan,2027-02,44154197.585253,44154197.58525345622119815667,4.544854164123535e-07,OK
+L2.E8.BELI_RP,m=material dan suku cadang,2027-02,91462419.072581,91462419.07258064516129032258,-3.427267074584961e-07,OK
+L2.E8.BELI_RP,m=bahan kimia kebersihan,2027-03,42753453.594470,42753453.59447004608294930876,4.470348358154297e-08,OK
+L2.E8.BELI_RP,m=material dan suku cadang,2027-03,60212255.443548,60212255.4435483870967741935,3.8743019104003906e-07,OK
+L2.E8.HARGA_RATA,m=bahan kimia kebersihan,2027-01,25822.730292,25822.73029203068588204222023,3.06863512378186e-08,OK
+L2.E8.HARGA_RATA,m=material dan suku cadang,2027-01,149255.683836,149255.6838357596068021236335,-2.403976395726204e-07,OK
+L2.E8.HARGA_RATA,m=bahan kimia kebersihan,2027-02,25939.559998,25939.55999830740628864950317,3.0740557122044265e-07,OK
+L2.E8.HARGA_RATA,m=material dan suku cadang,2027-02,149666.260366,149666.2603657297085184777184,-2.702872734516859e-07,OK
+L2.E8.HARGA_RATA,m=bahan kimia kebersihan,2027-03,26539.584873,26539.58487321470020935762742,2.1469895727932453e-07,OK
+L2.E8.HARGA_RATA,m=material dan suku cadang,2027-03,149781.218614,149781.2186138124733943968126,-1.8754508346319199e-07,OK
+L2.E8.SALDO_BAHAN,m=bahan kimia kebersihan,2027-01,22686734.626237,22686734.62623650509599190965,-4.954636096954346e-07,OK
+L2.E8.SALDO_BAHAN,m=material dan suku cadang,2027-01,73976872.882229,73976872.8822290950217754385,8.940696716308594e-08,OK
+L2.E8.SALDO_BAHAN,m=bahan kimia kebersihan,2027-02,31517399.169515,31517399.16951487280733985293,-1.2665987014770508e-07,OK
+L2.E8.SALDO_BAHAN,m=material dan suku cadang,2027-02,114337258.982161,114337258.9821610250794875808,2.9802322387695312e-08,OK
+L2.E8.SALDO_BAHAN,m=bahan kimia kebersihan,2027-03,29125824.613327,29125824.61332741917266241636,4.172325134277344e-07,OK
+L2.E8.SALDO_BAHAN,m=material dan suku cadang,2027-03,103351686.173117,103351686.1731174151043655242,4.172325134277344e-07,OK
+L2.E8.BIAYA_DINAS,p=kebersihan,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=keamanan,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=mekanikal elektrikal,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=taman,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=pest control,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=pekerjaan tambahan,2027-01,4698720.000000,4698720,0.0,OK
+L2.E8.BIAYA_DINAS,p=kebersihan,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=keamanan,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=mekanikal elektrikal,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=taman,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=pest control,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=pekerjaan tambahan,2027-02,2969470.560000,2969470.56,0.0,OK
+L2.E8.BIAYA_DINAS,p=kebersihan,2027-03,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=keamanan,2027-03,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=mekanikal elektrikal,2027-03,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=taman,2027-03,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=pest control,2027-03,0.000000,0,0.0,OK
+L2.E8.BIAYA_DINAS,p=pekerjaan tambahan,2027-03,5907731.378400,5907731.3784,0.0,OK
+L2.E8.BIAYA_SUBKON,p=kebersihan,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=keamanan,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=mekanikal elektrikal,2027-01,28614000.000000,28614000,0.0,OK
+L2.E8.BIAYA_SUBKON,p=taman,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=pest control,2027-01,38152000.000000,38152000,0.0,OK
+L2.E8.BIAYA_SUBKON,p=pekerjaan tambahan,2027-01,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=kebersihan,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=keamanan,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=mekanikal elektrikal,2027-02,24240576.000000,24240576,0.0,OK
+L2.E8.BIAYA_SUBKON,p=taman,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=pest control,2027-02,32320768.000000,32320768,0.0,OK
+L2.E8.BIAYA_SUBKON,p=pekerjaan tambahan,2027-02,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=kebersihan,2027-03,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=keamanan,2027-03,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=mekanikal elektrikal,2027-03,28929612.420000,28929612.42,0.0,OK
+L2.E8.BIAYA_SUBKON,p=taman,2027-03,0.000000,0,0.0,OK
+L2.E8.BIAYA_SUBKON,p=pest control,2027-03,38572816.560000,38572816.56,0.0,OK
+L2.E8.BIAYA_SUBKON,p=pekerjaan tambahan,2027-03,0.000000,0,0.0,OK
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-01,7298909.600000,7298909.6,0.0,OK
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-02,7298909.600000,7298909.6,0.0,OK
+L2.E8.KAPITAL_PENGEMBANGAN,,2027-03,11678255.360000,11678255.36,0.0,OK
+L2.E8.AMORT_PENGEMBANGAN,,2027-01,202747.488889,202747.4888888888888888888889,-1.1111842468380928e-07,OK
+L2.E8.AMORT_PENGEMBANGAN,,2027-02,405494.977778,405494.9777777777777777777778,-2.2223684936761856e-07,OK
+L2.E8.AMORT_PENGEMBANGAN,,2027-03,729890.960000,729890.96,0.0,OK
+L2.E8.SALDO_PENGEMBANGAN,,2027-01,67096162.111111,67096162.11111111111111111111,1.1175870895385742e-07,OK
+L2.E8.SALDO_PENGEMBANGAN,,2027-02,73989576.733333,73989576.73333333333333333333,3.2782554626464844e-07,OK
+L2.E8.SALDO_PENGEMBANGAN,,2027-03,84937941.133333,84937941.13333333333333333333,3.427267074584961e-07,OK
+L2.E8.UPAH_VARIABEL,,2027-01,46538240.000000,46538240,0.0,OK
+L2.E8.UPAH_VARIABEL,,2027-02,42739200.000000,42739200,0.0,OK
+L2.E8.UPAH_VARIABEL,,2027-03,46538240.000000,46538240,0.0,OK
+L2.E8.OVH_GERAK,p=kebersihan,2027-01,19338485.760000,19338485.76,0.0,OK
+L2.E8.OVH_GERAK,p=keamanan,2027-01,8407094.400000,8407094.4,0.0,OK
+L2.E8.OVH_GERAK,p=mekanikal elektrikal,2027-01,6621661.120000,6621661.120000000000000000001,0.0,OK
+L2.E8.OVH_GERAK,p=taman,2027-01,4046923.200000,4046923.2,0.0,OK
+L2.E8.OVH_GERAK,p=pest control,2027-01,4881777.312000,4881777.312,0.0,OK
+L2.E8.OVH_GERAK,p=pekerjaan tambahan,2027-01,13358460.960000,13358460.96,0.0,OK
+L2.E8.OVH_GERAK,p=kebersihan,2027-02,15731164.200960,15731164.20096,0.0,OK
+L2.E8.OVH_GERAK,p=keamanan,2027-02,6738880.128000,6738880.128,0.0,OK
+L2.E8.OVH_GERAK,p=mekanikal elektrikal,2027-02,5476430.929920,5476430.92992,0.0,OK
+L2.E8.OVH_GERAK,p=taman,2027-02,2999237.987328,2999237.987328,0.0,OK
+L2.E8.OVH_GERAK,p=pest control,2027-02,4115855.880192,4115855.880192,0.0,OK
+L2.E8.OVH_GERAK,p=pekerjaan tambahan,2027-02,8442204.802080,8442204.80208,0.0,OK
+L2.E8.OVH_GERAK,p=kebersihan,2027-03,19748510.622389,19748510.6223888,-2.0116567611694336e-07,OK
+L2.E8.OVH_GERAK,p=keamanan,2027-03,8575955.210232,8575955.210232000000000000001,0.0,OK
+L2.E8.OVH_GERAK,p=mekanikal elektrikal,2027-03,6791130.083554,6791130.083553600000000000001,-3.995373845100403e-07,OK
+L2.E8.OVH_GERAK,p=taman,2027-03,4142822.005956,4142822.005956,0.0,OK
+L2.E8.OVH_GERAK,p=pest control,2027-03,5032055.357151,5032055.35715136,3.604218363761902e-07,OK
+L2.E8.OVH_GERAK,p=pekerjaan tambahan,2027-03,17131682.530938,17131682.5309377,-2.980232238769531e-07,OK
+L2.E8.FAKTOR_SERAP,,2027-01,1.000000,1,0.0,OK
+L2.E8.FAKTOR_SERAP,,2027-02,0.910243,0.9102427521154112914412539881,-2.478845887443626e-07,OK
+L2.E8.FAKTOR_SERAP,,2027-03,1.000000,1,0.0,OK
+L2.E8.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E8.IDLE,,2027-02,25444421.585749,25444421.5857492725108060302,2.7194619178771973e-07,OK
+L2.E8.IDLE,,2027-03,0.000000,0,0.0,OK
+L2.E8.OVH_PRODUK,p=kebersihan,2027-01,138703820.685124,138703820.6851240718542352587,5.960464477539063e-08,OK
+L2.E8.OVH_PRODUK,p=keamanan,2027-01,65280761.062970,65280761.06296987336374830177,-1.2665987014770508e-07,OK
+L2.E8.OVH_PRODUK,p=mekanikal elektrikal,2027-01,39210427.810667,39210427.81066690760689830496,-8.940696716308594e-08,OK
+L2.E8.OVH_PRODUK,p=taman,2027-01,26137830.323990,26137830.32398979689333376457,-2.0116567611694336e-07,OK
+L2.E8.OVH_PRODUK,p=pest control,2027-01,19954106.480921,19954106.48092124294406157489,2.421438694000244e-07,OK
+L2.E8.OVH_PRODUK,p=pekerjaan tambahan,2027-01,47370738.788328,47370738.78832810733772279513,1.043081283569336e-07,OK
+L2.E8.OVH_PRODUK,p=kebersihan,2027-02,137381471.339417,137381471.3394170981217349396,8.940696716308594e-08,OK
+L2.E8.OVH_PRODUK,p=keamanan,2027-02,63205683.065625,63205683.06562545893585284563,4.6193599700927734e-07,OK
+L2.E8.OVH_PRODUK,p=mekanikal elektrikal,2027-02,40815196.370850,40815196.37085040481331346791,4.0978193283081055e-07,OK
+L2.E8.OVH_PRODUK,p=taman,2027-02,24065955.656654,24065955.65665376571618415084,-2.3469328880310059e-07,OK
+L2.E8.OVH_PRODUK,p=pest control,2027-02,23072511.592586,23072511.59258577035158603528,-2.3096799850463867e-07,OK
+L2.E8.OVH_PRODUK,p=pekerjaan tambahan,2027-02,42850244.123971,42850244.12397059923865140777,-4.023313522338867e-07,OK
+L2.E8.OVH_PRODUK,p=kebersihan,2027-03,142565501.753436,142565501.7534364774752532542,4.76837158203125e-07,OK
+L2.E8.OVH_PRODUK,p=keamanan,2027-03,66562815.373552,66562815.37355172213119163772,-2.8312206268310547e-07,OK
+L2.E8.OVH_PRODUK,p=mekanikal elektrikal,2027-03,41839440.592531,41839440.59253116747568617204,1.6391277313232422e-07,OK
+L2.E8.OVH_PRODUK,p=taman,2027-03,27399512.647139,27399512.64713886520017230658,-1.3783574104309082e-07,OK
+L2.E8.OVH_PRODUK,p=pest control,2027-03,23012088.266591,23012088.26659098947559606706,-1.1175870895385742e-08,OK
+L2.E8.OVH_PRODUK,p=pekerjaan tambahan,2027-03,69404220.943343,69404220.94334260793022943954,-3.8743019104003906e-07,OK
+L2.E8.UPAH_PRODUK,p=kebersihan,2027-01,588473101.159395,588473101.1593952483801295896,2.384185791015625e-07,OK
+L2.E8.UPAH_PRODUK,p=keamanan,2027-01,282068873.676026,282068873.6760259179265658747,-5.960464477539063e-08,OK
+L2.E8.UPAH_PRODUK,p=mekanikal elektrikal,2027-01,120263352.022654,120263352.0226541876649868011,1.9371509552001953e-07,OK
+L2.E8.UPAH_PRODUK,p=taman,2027-01,94944751.596832,94944751.59683225341972642189,2.5331974029541016e-07,OK
+L2.E8.UPAH_PRODUK,p=pest control,2027-01,17864361.999482,17864361.9994816414686825054,-3.5762786865234375e-07,OK
+L2.E8.UPAH_PRODUK,p=pekerjaan tambahan,2027-01,31248806.593521,31248806.59352051835853131748,-4.805624485015869e-07,OK
+L2.E8.UPAH_PRODUK,p=kebersihan,2027-02,506103375.936080,506103375.9360797724439899005,-1.7881393432617188e-07,OK
+L2.E8.UPAH_PRODUK,p=keamanan,2027-02,240060195.058966,240060195.0589664099204193167,3.8743019104003906e-07,OK
+L2.E8.UPAH_PRODUK,p=mekanikal elektrikal,2027-02,103429856.590112,103429856.5901115407970852376,-4.6193599700927734e-07,OK
+L2.E8.UPAH_PRODUK,p=taman,2027-02,73693772.820454,73693772.82045447281792323179,4.76837158203125e-07,OK
+L2.E8.UPAH_PRODUK,p=pest control,2027-02,15363852.483774,15363852.48377385023490683627,-1.5087425708770752e-07,OK
+L2.E8.UPAH_PRODUK,p=pekerjaan tambahan,2027-02,21719171.569306,21719171.56930550672760395027,-4.954636096954346e-07,OK
+L2.E8.UPAH_PRODUK,p=kebersihan,2027-03,581606046.328732,581606046.3287320335847445565,0.0,OK
+L2.E8.UPAH_PRODUK,p=keamanan,2027-03,278777334.236516,278777334.2365162942934395901,2.980232238769531e-07,OK
+L2.E8.UPAH_PRODUK,p=mekanikal elektrikal,2027-03,118859965.817181,118859965.8171813481333902566,3.427267074584961e-07,OK
+L2.E8.UPAH_PRODUK,p=taman,2027-03,93836815.118827,93836815.11882738010530809729,3.725290298461914e-07,OK
+L2.E8.UPAH_PRODUK,p=pest control,2027-03,17655897.834979,17655897.83497936530525117404,3.650784492492676e-07,OK
+L2.E8.UPAH_PRODUK,p=pekerjaan tambahan,2027-03,38407219.212751,38407219.21275081827237797067,-1.862645149230957e-07,OK
+L2.E8.BENCH,,2027-01,96263152.952090,96263152.95209023278137748993,2.384185791015625e-07,OK
+L2.E8.BENCH,,2027-02,266957135.541308,266957135.5413084470580715267,4.470348358154297e-07,OK
+L2.E8.BENCH,,2027-03,101983121.451013,101983121.4510127603054883546,-2.384185791015625e-07,OK
+L2.E8.HPP,p=kebersihan,2027-01,758104392.751600,758104392.7515998002243127028,-2.384185791015625e-07,OK
+L2.E8.HPP,p=keamanan,2027-01,347349634.738996,347349634.7389957912903141765,-2.384185791015625e-07,OK
+L2.E8.HPP,p=mekanikal elektrikal,2027-01,224244969.242534,224244969.2425338600196995563,-1.4901161193847656e-07,OK
+L2.E8.HPP,p=taman,2027-01,132614822.332392,132614822.332392016332626269,1.4901161193847656e-08,OK
+L2.E8.HPP,p=pest control,2027-01,83550730.957628,83550730.95762849225341757404,4.917383193969727e-07,OK
+L2.E8.HPP,p=pekerjaan tambahan,2027-01,106377703.474746,106377703.4747458198837106899,-1.7881393432617188e-07,OK
+L2.E8.HPP,p=kebersihan,2027-02,669646864.940350,669646864.9403497611707058014,-2.384185791015625e-07,OK
+L2.E8.HPP,p=keamanan,2027-02,303265878.124592,303265878.1245918688562721623,-1.1920928955078125e-07,OK
+L2.E8.HPP,p=mekanikal elektrikal,2027-02,214017546.075571,214017546.0755708061481681601,-2.086162567138672e-07,OK
+L2.E8.HPP,p=taman,2027-02,106548340.818548,106548340.8185483990399043201,4.023313522338867e-07,OK
+L2.E8.HPP,p=pest control,2027-02,77169391.307941,77169391.30794121142104702873,2.086162567138672e-07,OK
+L2.E8.HPP,p=pekerjaan tambahan,2027-02,82069645.915416,82069645.91541640709658224121,4.023313522338867e-07,OK
+L2.E8.HPP,p=kebersihan,2027-03,755957584.251460,755957584.2514597860655420913,-1.1920928955078125e-07,OK
+L2.E8.HPP,p=keamanan,2027-03,354340149.610068,354340149.6100680164246312278,0.0,OK
+L2.E8.HPP,p=mekanikal elektrikal,2027-03,225913519.038909,225913519.0389085872888690564,-3.8743019104003906e-07,OK
+L2.E8.HPP,p=taman,2027-03,132809173.622162,132809173.6221624660622984736,4.6193599700927734e-07,OK
+L2.E8.HPP,p=pest control,2027-03,87031497.801103,87031497.80110253002730417263,-4.6193599700927734e-07,OK
+L2.E8.HPP,p=pekerjaan tambahan,2027-03,142627950.563527,142627950.5635271803035184959,1.7881393432617188e-07,OK

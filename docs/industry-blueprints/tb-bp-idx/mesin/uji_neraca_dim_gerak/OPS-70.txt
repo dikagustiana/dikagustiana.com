@@ -1,0 +1,12 @@
+# OPS-70 benih 1
+ASUMSI saldo pembuka (dikosongkan di fase A): 0: 
+Isian pembuka (ASUMSI/AKTUAL register cabang BULAN_PERTAMA) diisi dari akhir fase A di fase B: L1.11.AKUM_AWAL, L1.11.HARGA_AWAL
+FASE A (saldo awal nol, 2027-01..2027-06) CEK_NERACA: 2027-01=0 ; 2027-02=0.0000000000000001 ; 2027-03=0.0000000000000001 ; 2027-04=0 ; 2027-05=0.0000000000000001 ; 2027-06=0.0000000000000001
+galat mode ketat (bagi nol = galat) di jalur CEK_NERACA: 1
+  galat | L2.E12.HARGA_RATA | penjualan langsung siaran langsung dan homeshop | 2027-01 | pembagian dengan nol
+peringatan: 3
+  L2.E1.STOK_TARGET: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+  L2.E12.STOK_TARGET: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+  L2.E12.UM_PELANGGAN: BERIKUT di bulan terakhir horizon memakai nilai bulan itu sendiri
+FASE B (saldo awal = akhir fase A: 125 sel saldo, 4 sel ASUMSI pembuka; 2028-01..2028-06) CEK_NERACA: 2028-01=0 ; 2028-02=-0.0000000000000001 ; 2028-03=0.000000000000001 ; 2028-04=0.000000000000002 ; 2028-05=0.000000000000002 ; 2028-06=0.000000000000002
+waktu 2.9 dtk

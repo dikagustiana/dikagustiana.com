@@ -1,0 +1,307 @@
+id,indeks,periode,nilai
+L3.PRD60.DENDA_ESTIMASI,r=kontrak produksi serial,2027-01,0.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak produksi serial,2027-01,52000000000.000000
+L2.E7.RAP_TOTAL,r=kontrak produksi serial,2027-01,37089000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=rekayasa kontrak,2027-01,4.500000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=produksi dan integrasi,2027-01,2.880000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=uji penerimaan,2027-01,1.920000
+L2.E7.EV_BULAN,r=kontrak produksi serial,2027-01,1811070000.000000
+L2.E7.PROGRES_KUM,r=kontrak produksi serial,2027-01,0.430246
+L2.E7.BIAYA_KUM,r=kontrak produksi serial,2027-01,16129016215.447535
+L2.E7.EAC,r=kontrak produksi serial,2027-01,37614881409.001526
+L2.E7.POC_KUM,r=kontrak produksi serial,2027-01,0.428793
+L2.E7.PDPT_POC,r=kontrak produksi serial,2027-01,2953692933.255461
+L2.E7.TERMIN_BRUTO,r=kontrak produksi serial,2027-01,3640000000.000000
+L2.E7.UM_DITERIMA,r=kontrak produksi serial,2027-01,0.000000
+L2.E7.POTONG_UM,r=kontrak produksi serial,2027-01,364000000.000000
+L2.E7.RETENSI_CAIR,r=kontrak produksi serial,2027-01,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak produksi serial,2027-01,3276000000.000000
+L2.E7.ASET_KONTRAK,r=kontrak produksi serial,2027-01,0.000000
+L2.E7.LIAB_KONTRAK,r=kontrak produksi serial,2027-01,62738602.744539
+L2.E7.PROVISI_PEML,r=kontrak produksi serial,2027-01,344305393.998832
+L2.E7.BIAYA_BAHAN_R,r=kontrak produksi serial,2027-01,1618780266.980364
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak produksi serial,2027-01,42363000.000000
+L2.E7.UPAH_PROYEK,r=kontrak produksi serial,2027-01,184622191.775324
+L2.E7.OVH_PROYEK,r=kontrak produksi serial,2027-01,255153549.691847
+L2.E7.BIAYA_KONTRAK,r=kontrak produksi serial,2027-01,2100919008.447535
+L3.PRD60.DENDA_ESTIMASI,r=kontrak sistem pertahanan,2027-01,900000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak sistem pertahanan,2027-01,29100000000.000000
+L2.E7.RAP_TOTAL,r=kontrak sistem pertahanan,2027-01,20728000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=rekayasa kontrak,2027-01,20.000000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=produksi dan integrasi,2027-01,1.000000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=uji penerimaan,2027-01,1.200000
+L2.E7.EV_BULAN,r=kontrak sistem pertahanan,2027-01,825840000.000000
+L2.E7.PROGRES_KUM,r=kontrak sistem pertahanan,2027-01,0.552836
+L2.E7.BIAYA_KUM,r=kontrak sistem pertahanan,2027-01,11992546380.018267
+L2.E7.EAC,r=kontrak sistem pertahanan,2027-01,21710172125.403248
+L2.E7.POC_KUM,r=kontrak sistem pertahanan,2027-01,0.552393
+L2.E7.PDPT_POC,r=kontrak sistem pertahanan,2027-01,1479953228.379776
+L2.E7.TERMIN_BRUTO,r=kontrak sistem pertahanan,2027-01,1164000000.000000
+L2.E7.UM_DITERIMA,r=kontrak sistem pertahanan,2027-01,0.000000
+L2.E7.POTONG_UM,r=kontrak sistem pertahanan,2027-01,174600000.000000
+L2.E7.RETENSI_CAIR,r=kontrak sistem pertahanan,2027-01,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak sistem pertahanan,2027-01,931200000.000000
+L2.E7.ASET_KONTRAK,r=kontrak sistem pertahanan,2027-01,360635320.379776
+L2.E7.LIAB_KONTRAK,r=kontrak sistem pertahanan,2027-01,0.000000
+L2.E7.PROVISI_PEML,r=kontrak sistem pertahanan,2027-01,279599064.567596
+L2.E7.BIAYA_BAHAN_R,r=kontrak sistem pertahanan,2027-01,562076481.590404
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak sistem pertahanan,2027-01,14000000.000000
+L2.E7.UPAH_PROYEK,r=kontrak sistem pertahanan,2027-01,316635544.191351
+L2.E7.OVH_PROYEK,r=kontrak sistem pertahanan,2027-01,242865392.236510
+L2.E7.BIAYA_KONTRAK,r=kontrak sistem pertahanan,2027-01,1135577418.018266
+L3.PRD60.DENDA_ESTIMASI,r=kontrak purna jual dan perawatan,2027-01,0.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak purna jual dan perawatan,2027-01,11000000000.000000
+L2.E7.RAP_TOTAL,r=kontrak purna jual dan perawatan,2027-01,8027000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=rekayasa kontrak,2027-01,5.000000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,2027-01,2.400000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=uji penerimaan,2027-01,0.000000
+L2.E7.EV_BULAN,r=kontrak purna jual dan perawatan,2027-01,1485100000.000000
+L2.E7.PROGRES_KUM,r=kontrak purna jual dan perawatan,2027-01,0.199960
+L2.E7.BIAYA_KUM,r=kontrak purna jual dan perawatan,2027-01,1819393290.145320
+L2.E7.EAC,r=kontrak purna jual dan perawatan,2027-01,8241317526.041375
+L2.E7.POC_KUM,r=kontrak purna jual dan perawatan,2027-01,0.220765
+L2.E7.PDPT_POC,r=kontrak purna jual dan perawatan,2027-01,2428413433.696651
+L2.E7.TERMIN_BRUTO,r=kontrak purna jual dan perawatan,2027-01,1650000000.000000
+L2.E7.UM_DITERIMA,r=kontrak purna jual dan perawatan,2027-01,2200000000.000000
+L2.E7.POTONG_UM,r=kontrak purna jual dan perawatan,2027-01,330000000.000000
+L2.E7.RETENSI_CAIR,r=kontrak purna jual dan perawatan,2027-01,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak purna jual dan perawatan,2027-01,1237500000.000000
+L2.E7.ASET_KONTRAK,r=kontrak purna jual dan perawatan,2027-01,778413433.696651
+L2.E7.LIAB_KONTRAK,r=kontrak purna jual dan perawatan,2027-01,0.000000
+L2.E7.PROVISI_PEML,r=kontrak purna jual dan perawatan,2027-01,24284134.336967
+L2.E7.BIAYA_BAHAN_R,r=kontrak purna jual dan perawatan,2027-01,1348983555.816970
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak purna jual dan perawatan,2027-01,20510000.000000
+L2.E7.UPAH_PROYEK,r=kontrak purna jual dan perawatan,2027-01,174171879.033325
+L2.E7.OVH_PROYEK,r=kontrak purna jual dan perawatan,2027-01,195727855.295026
+L2.E7.BIAYA_KONTRAK,r=kontrak purna jual dan perawatan,2027-01,1819393290.145320
+L2.E7.HARGA_BAHAN,m=bahan baku dan komponen long-lead,2027-01,325000000.000000
+L2.E7.BELI_UNIT,m=bahan baku dan komponen long-lead,2027-01,9.074077
+L2.E7.HARGA_RATA,m=bahan baku dan komponen long-lead,2027-01,321720174.178400
+L2.E7.SALDO_MATERIAL,m=bahan baku dan komponen long-lead,2027-01,3412060386.634761
+L2.E7.HARGA_BAHAN,m=elektronik dan avionik,2027-01,194400000.000000
+L2.E7.BELI_UNIT,m=elektronik dan avionik,2027-01,9.942413
+L2.E7.HARGA_RATA,m=elektronik dan avionik,2027-01,190899929.140030
+L2.E7.SALDO_MATERIAL,m=elektronik dan avionik,2027-01,2977964997.837711
+L2.E7.HARGA_BAHAN,m=suku cadang dan komponen purna jual,2027-01,9200000.000000
+L2.E7.BELI_UNIT,m=suku cadang dan komponen purna jual,2027-01,12.868903
+L2.E7.HARGA_RATA,m=suku cadang dan komponen purna jual,2027-01,9022803.275053
+L2.E7.SALDO_MATERIAL,m=suku cadang dan komponen purna jual,2027-01,780408450.494628
+L2.E7.BEBAN_USANG,,2027-01,-3587746.485161
+L2.E7.UTILISASI,s=mesin perkakas dan oven komposit,2027-01,0.497206
+L2.E7.UTILISASI,s=fasilitas uji,2027-01,0.283077
+L2.E7.FAKTOR_SERAP,,2027-01,0.584949
+L2.E7.IDLE,,2027-01,339516788.909951
+L2.E7.UPAH_VARIABEL,,2027-01,114327360.000000
+L2.E7.POOL_UTIL_LAP_GERAK,,2027-01,56595480.000000
+L2.E7.POOL_UJI_MUTU_GERAK,,2027-01,8276996.080000
+L2.E7.KAPITAL_PENGEMBANGAN,,2027-01,91551116.480000
+L2.E7.AMORT_PENGEMBANGAN,,2027-01,1525851.941333
+L2.E7.BEBAN_JUAL_LAIN,c=pelanggan pemerintah,2027-01,0.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pelanggan komersial dan ekspor,2027-01,0.000000
+L3.PRD60.KURS_BEDA_MEMO,,2027-01,23861790.967742
+L3.PRD60.FSLI_19,,2027-01,45771749.331333
+L3.PRD60.TARIF_JAM_MEMO,,2027-01,226325.114425
+L3.PRD60.DENDA_ESTIMASI,r=kontrak produksi serial,2027-02,0.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak produksi serial,2027-02,52000000000.000000
+L2.E7.RAP_TOTAL,r=kontrak produksi serial,2027-02,37089000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=rekayasa kontrak,2027-02,4.500000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=produksi dan integrasi,2027-02,3.840000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=uji penerimaan,2027-02,3.360000
+L2.E7.EV_BULAN,r=kontrak produksi serial,2027-02,2410110000.000000
+L2.E7.PROGRES_KUM,r=kontrak produksi serial,2027-02,0.507769
+L2.E7.BIAYA_KUM,r=kontrak produksi serial,2027-02,18927545962.801598
+L2.E7.EAC,r=kontrak produksi serial,2027-02,37489961447.912086
+L2.E7.POC_KUM,r=kontrak produksi serial,2027-02,0.504870
+L2.E7.PDPT_POC,r=kontrak produksi serial,2027-02,3955963520.917868
+L2.E7.TERMIN_BRUTO,r=kontrak produksi serial,2027-02,3640000000.000000
+L2.E7.UM_DITERIMA,r=kontrak produksi serial,2027-02,0.000000
+L2.E7.POTONG_UM,r=kontrak produksi serial,2027-02,364000000.000000
+L2.E7.RETENSI_CAIR,r=kontrak produksi serial,2027-02,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak produksi serial,2027-02,3276000000.000000
+L2.E7.ASET_KONTRAK,r=kontrak produksi serial,2027-02,253224918.173329
+L2.E7.LIAB_KONTRAK,r=kontrak produksi serial,2027-02,0.000000
+L2.E7.PROVISI_PEML,r=kontrak produksi serial,2027-02,363644846.812600
+L2.E7.BIAYA_BAHAN_R,r=kontrak produksi serial,2027-02,2180095646.038741
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak produksi serial,2027-02,56379000.000000
+L2.E7.UPAH_PROYEK,r=kontrak produksi serial,2027-02,193582598.317083
+L2.E7.OVH_PROYEK,r=kontrak produksi serial,2027-02,368472502.998238
+L2.E7.BIAYA_KONTRAK,r=kontrak produksi serial,2027-02,2798529747.354062
+L3.PRD60.DENDA_ESTIMASI,r=kontrak sistem pertahanan,2027-02,1200000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak sistem pertahanan,2027-02,28800000000.000000
+L2.E7.RAP_TOTAL,r=kontrak sistem pertahanan,2027-02,20728000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=rekayasa kontrak,2027-02,20.000000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=produksi dan integrasi,2027-02,1.400000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=uji penerimaan,2027-02,2.400000
+L2.E7.EV_BULAN,r=kontrak sistem pertahanan,2027-02,1085680000.000000
+L2.E7.PROGRES_KUM,r=kontrak sistem pertahanan,2027-02,0.617738
+L2.E7.BIAYA_KUM,r=kontrak sistem pertahanan,2027-02,13539289551.331480
+L2.E7.EAC,r=kontrak sistem pertahanan,2027-02,21846486653.579208
+L2.E7.POC_KUM,r=kontrak sistem pertahanan,2027-02,0.619747
+L2.E7.PDPT_POC,r=kontrak sistem pertahanan,2027-02,1774071671.344332
+L2.E7.TERMIN_BRUTO,r=kontrak sistem pertahanan,2027-02,1440000000.000000
+L2.E7.UM_DITERIMA,r=kontrak sistem pertahanan,2027-02,0.000000
+L2.E7.POTONG_UM,r=kontrak sistem pertahanan,2027-02,216000000.000000
+L2.E7.RETENSI_CAIR,r=kontrak sistem pertahanan,2027-02,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak sistem pertahanan,2027-02,1152000000.000000
+L2.E7.ASET_KONTRAK,r=kontrak sistem pertahanan,2027-02,694706991.724108
+L2.E7.LIAB_KONTRAK,r=kontrak sistem pertahanan,2027-02,0.000000
+L2.E7.PROVISI_PEML,r=kontrak sistem pertahanan,2027-02,315080497.994482
+L2.E7.BIAYA_BAHAN_R,r=kontrak sistem pertahanan,2027-02,794826537.618291
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak sistem pertahanan,2027-02,21560000.000000
+L2.E7.UPAH_PROYEK,r=kontrak sistem pertahanan,2027-02,285366801.875435
+L2.E7.OVH_PROYEK,r=kontrak sistem pertahanan,2027-02,324989831.819488
+L2.E7.BIAYA_KONTRAK,r=kontrak sistem pertahanan,2027-02,1546743171.313215
+L3.PRD60.DENDA_ESTIMASI,r=kontrak purna jual dan perawatan,2027-02,0.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak purna jual dan perawatan,2027-02,11000000000.000000
+L2.E7.RAP_TOTAL,r=kontrak purna jual dan perawatan,2027-02,8027000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=rekayasa kontrak,2027-02,5.000000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,2027-02,5.400000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=uji penerimaan,2027-02,4.800000
+L2.E7.EV_BULAN,r=kontrak purna jual dan perawatan,2027-02,3339700000.000000
+L2.E7.PROGRES_KUM,r=kontrak purna jual dan perawatan,2027-02,0.649630
+L2.E7.BIAYA_KUM,r=kontrak purna jual dan perawatan,2027-02,5678651756.193871
+L2.E7.EAC,r=kontrak purna jual dan perawatan,2027-02,8491073918.574375
+L2.E7.POC_KUM,r=kontrak purna jual dan perawatan,2027-02,0.668779
+L2.E7.PDPT_POC,r=kontrak purna jual dan perawatan,2027-02,4928155348.667723
+L2.E7.TERMIN_BRUTO,r=kontrak purna jual dan perawatan,2027-02,3850000000.000000
+L2.E7.UM_DITERIMA,r=kontrak purna jual dan perawatan,2027-02,0.000000
+L2.E7.POTONG_UM,r=kontrak purna jual dan perawatan,2027-02,770000000.000000
+L2.E7.RETENSI_CAIR,r=kontrak purna jual dan perawatan,2027-02,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak purna jual dan perawatan,2027-02,2887500000.000000
+L2.E7.ASET_KONTRAK,r=kontrak purna jual dan perawatan,2027-02,1856568782.364374
+L2.E7.LIAB_KONTRAK,r=kontrak purna jual dan perawatan,2027-02,0.000000
+L2.E7.PROVISI_PEML,r=kontrak purna jual dan perawatan,2027-02,73565687.823644
+L2.E7.BIAYA_BAHAN_R,r=kontrak purna jual dan perawatan,2027-02,3065759502.241979
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak purna jual dan perawatan,2027-02,45710000.000000
+L2.E7.UPAH_PROYEK,r=kontrak purna jual dan perawatan,2027-02,277837334.807482
+L2.E7.OVH_PROYEK,r=kontrak purna jual dan perawatan,2027-02,469951628.999089
+L2.E7.BIAYA_KONTRAK,r=kontrak purna jual dan perawatan,2027-02,3859258466.048551
+L2.E7.HARGA_BAHAN,m=bahan baku dan komponen long-lead,2027-02,328000000.000000
+L2.E7.BELI_UNIT,m=bahan baku dan komponen long-lead,2027-02,10.771237
+L2.E7.HARGA_RATA,m=bahan baku dan komponen long-lead,2027-02,324884405.016390
+L2.E7.SALDO_MATERIAL,m=bahan baku dan komponen long-lead,2027-02,3384552907.345035
+L2.E7.HARGA_BAHAN,m=elektronik dan avionik,2027-02,196200000.000000
+L2.E7.BELI_UNIT,m=elektronik dan avionik,2027-02,10.469930
+L2.E7.HARGA_RATA,m=elektronik dan avionik,2027-02,193028519.233028
+L2.E7.SALDO_MATERIAL,m=elektronik dan avionik,2027-02,2957803575.710429
+L2.E7.HARGA_BAHAN,m=suku cadang dan komponen purna jual,2027-02,9200000.000000
+L2.E7.BELI_UNIT,m=suku cadang dan komponen purna jual,2027-02,43.155097
+L2.E7.HARGA_RATA,m=suku cadang dan komponen purna jual,2027-02,9081785.610401
+L2.E7.SALDO_MATERIAL,m=suku cadang dan komponen purna jual,2027-02,771588505.459629
+L2.E7.BEBAN_USANG,,2027-02,-264598.351050
+L2.E7.UTILISASI,s=mesin perkakas dan oven komposit,2027-02,0.901518
+L2.E7.UTILISASI,s=fasilitas uji,2027-02,0.832579
+L2.E7.FAKTOR_SERAP,,2027-02,1.000000
+L2.E7.IDLE,,2027-02,0.000000
+L2.E7.UPAH_VARIABEL,,2027-02,195684480.000000
+L2.E7.POOL_UTIL_LAP_GERAK,,2027-02,104497635.240000
+L2.E7.POOL_UJI_MUTU_GERAK,,2027-02,13766840.911760
+L2.E7.KAPITAL_PENGEMBANGAN,,2027-02,91551116.480000
+L2.E7.AMORT_PENGEMBANGAN,,2027-02,3051703.882667
+L2.E7.BEBAN_JUAL_LAIN,c=pelanggan pemerintah,2027-02,60000000.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pelanggan komersial dan ekspor,2027-02,0.000000
+L3.PRD60.KURS_BEDA_MEMO,,2027-02,43973705.806452
+L3.PRD60.FSLI_19,,2027-02,73919652.972681
+L3.PRD60.TARIF_JAM_MEMO,,2027-02,238807.170781
+L3.PRD60.DENDA_ESTIMASI,r=kontrak produksi serial,2027-03,0.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak produksi serial,2027-03,52000000000.000000
+L2.E7.RAP_TOTAL,r=kontrak produksi serial,2027-03,37089000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=rekayasa kontrak,2027-03,3.000000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=produksi dan integrasi,2027-03,3.840000
+L2.E7.VOL_TERPASANG,r=kontrak produksi serial|i=uji penerimaan,2027-03,3.840000
+L2.E7.EV_BULAN,r=kontrak produksi serial,2027-03,2401620000.000000
+L2.E7.PROGRES_KUM,r=kontrak produksi serial,2027-03,0.585019
+L2.E7.BIAYA_KUM,r=kontrak produksi serial,2027-03,21799672661.917011
+L2.E7.EAC,r=kontrak produksi serial,2027-03,37448936760.247612
+L2.E7.POC_KUM,r=kontrak produksi serial,2027-03,0.582117
+L2.E7.PDPT_POC,r=kontrak produksi serial,2027-03,4016872886.659231
+L2.E7.TERMIN_BRUTO,r=kontrak produksi serial,2027-03,4160000000.000000
+L2.E7.UM_DITERIMA,r=kontrak produksi serial,2027-03,0.000000
+L2.E7.POTONG_UM,r=kontrak produksi serial,2027-03,416000000.000000
+L2.E7.RETENSI_CAIR,r=kontrak produksi serial,2027-03,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak produksi serial,2027-03,3744000000.000000
+L2.E7.ASET_KONTRAK,r=kontrak produksi serial,2027-03,110097804.832560
+L2.E7.LIAB_KONTRAK,r=kontrak produksi serial,2027-03,0.000000
+L2.E7.PROVISI_PEML,r=kontrak produksi serial,2027-03,393897940.112488
+L2.E7.BIAYA_BAHAN_R,r=kontrak produksi serial,2027-03,2194449480.673652
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak produksi serial,2027-03,56274000.000000
+L2.E7.UPAH_PROYEK,r=kontrak produksi serial,2027-03,216872947.874065
+L2.E7.OVH_PROYEK,r=kontrak produksi serial,2027-03,404530270.567696
+L2.E7.BIAYA_KONTRAK,r=kontrak produksi serial,2027-03,2872126699.115413
+L3.PRD60.DENDA_ESTIMASI,r=kontrak sistem pertahanan,2027-03,1200000000.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak sistem pertahanan,2027-03,28800000000.000000
+L2.E7.RAP_TOTAL,r=kontrak sistem pertahanan,2027-03,20728000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=rekayasa kontrak,2027-03,16.000000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=produksi dan integrasi,2027-03,1.400000
+L2.E7.VOL_TERPASANG,r=kontrak sistem pertahanan|i=uji penerimaan,2027-03,2.400000
+L2.E7.EV_BULAN,r=kontrak sistem pertahanan,2027-03,1045680000.000000
+L2.E7.PROGRES_KUM,r=kontrak sistem pertahanan,2027-03,0.680249
+L2.E7.BIAYA_KUM,r=kontrak sistem pertahanan,2027-03,15142262083.650736
+L2.E7.EAC,r=kontrak sistem pertahanan,2027-03,22090995344.291576
+L2.E7.POC_KUM,r=kontrak sistem pertahanan,2027-03,0.685450
+L2.E7.PDPT_POC,r=kontrak sistem pertahanan,2027-03,1892239091.170742
+L2.E7.TERMIN_BRUTO,r=kontrak sistem pertahanan,2027-03,1440000000.000000
+L2.E7.UM_DITERIMA,r=kontrak sistem pertahanan,2027-03,0.000000
+L2.E7.POTONG_UM,r=kontrak sistem pertahanan,2027-03,216000000.000000
+L2.E7.RETENSI_CAIR,r=kontrak sistem pertahanan,2027-03,0.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak sistem pertahanan,2027-03,1152000000.000000
+L2.E7.ASET_KONTRAK,r=kontrak sistem pertahanan,2027-03,1146946082.894850
+L2.E7.LIAB_KONTRAK,r=kontrak sistem pertahanan,2027-03,0.000000
+L2.E7.PROVISI_PEML,r=kontrak sistem pertahanan,2027-03,327925279.817897
+L2.E7.BIAYA_BAHAN_R,r=kontrak sistem pertahanan,2027-03,800059706.495602
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak sistem pertahanan,2027-03,21280000.000000
+L2.E7.UPAH_PROYEK,r=kontrak sistem pertahanan,2027-03,291909157.687032
+L2.E7.OVH_PROYEK,r=kontrak sistem pertahanan,2027-03,339723668.136620
+L2.E7.BIAYA_KONTRAK,r=kontrak sistem pertahanan,2027-03,1602972532.319255
+L3.PRD60.DENDA_ESTIMASI,r=kontrak purna jual dan perawatan,2027-03,0.000000
+L2.E7.NILAI_KONTRAK_AWAL,r=kontrak purna jual dan perawatan,2027-03,11000000000.000000
+L2.E7.RAP_TOTAL,r=kontrak purna jual dan perawatan,2027-03,8027000000.000000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=rekayasa kontrak,2027-03,0.000000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,2027-03,4.200000
+L2.E7.VOL_TERPASANG,r=kontrak purna jual dan perawatan|i=uji penerimaan,2027-03,7.200000
+L2.E7.EV_BULAN,r=kontrak purna jual dan perawatan,2027-03,2602200000.000000
+L2.E7.PROGRES_KUM,r=kontrak purna jual dan perawatan,2027-03,1.000000
+L2.E7.BIAYA_KUM,r=kontrak purna jual dan perawatan,2027-03,8758390786.360462
+L2.E7.EAC,r=kontrak purna jual dan perawatan,2027-03,8758390786.360462
+L2.E7.POC_KUM,r=kontrak purna jual dan perawatan,2027-03,1.000000
+L2.E7.PDPT_POC,r=kontrak purna jual dan perawatan,2027-03,3643431217.635626
+L2.E7.TERMIN_BRUTO,r=kontrak purna jual dan perawatan,2027-03,5500000000.000000
+L2.E7.UM_DITERIMA,r=kontrak purna jual dan perawatan,2027-03,0.000000
+L2.E7.POTONG_UM,r=kontrak purna jual dan perawatan,2027-03,1100000000.000000
+L2.E7.RETENSI_CAIR,r=kontrak purna jual dan perawatan,2027-03,550000000.000000
+L2.E7.TAGIH_PIUTANG,r=kontrak purna jual dan perawatan,2027-03,4675000000.000000
+L2.E7.ASET_KONTRAK,r=kontrak purna jual dan perawatan,2027-03,0.000000
+L2.E7.LIAB_KONTRAK,r=kontrak purna jual dan perawatan,2027-03,0.000000
+L2.E7.PROVISI_PEML,r=kontrak purna jual dan perawatan,2027-03,110000000.000000
+L2.E7.BIAYA_BAHAN_R,r=kontrak purna jual dan perawatan,2027-03,2400179119.486807
+L2.E7.BIAYA_SUBKON_SEWA,r=kontrak purna jual dan perawatan,2027-03,35280000.000000
+L2.E7.UPAH_PROYEK,r=kontrak purna jual dan perawatan,2027-03,225108629.438903
+L2.E7.OVH_PROYEK,r=kontrak purna jual dan perawatan,2027-03,419171281.240882
+L2.E7.BIAYA_KONTRAK,r=kontrak purna jual dan perawatan,2027-03,3079739030.166592
+L2.E7.HARGA_BAHAN,m=bahan baku dan komponen long-lead,2027-03,328000000.000000
+L2.E7.BELI_UNIT,m=bahan baku dan komponen long-lead,2027-03,8.715034
+L2.E7.HARGA_RATA,m=bahan baku dan komponen long-lead,2027-03,326303569.476138
+L2.E7.SALDO_MATERIAL,m=bahan baku dan komponen long-lead,2027-03,3070369225.868111
+L2.E7.HARGA_BAHAN,m=elektronik dan avionik,2027-03,198860000.000000
+L2.E7.BELI_UNIT,m=elektronik dan avionik,2027-03,8.051515
+L2.E7.HARGA_RATA,m=elektronik dan avionik,2027-03,195037201.282929
+L2.E7.SALDO_MATERIAL,m=elektronik dan avionik,2027-03,2699365197.936718
+L2.E7.HARGA_BAHAN,m=suku cadang dan komponen purna jual,2027-03,9300000.000000
+L2.E7.BELI_UNIT,m=suku cadang dan komponen purna jual,2027-03,31.426065
+L2.E7.HARGA_RATA,m=suku cadang dan komponen purna jual,2027-03,9140706.921250
+L2.E7.SALDO_MATERIAL,m=suku cadang dan komponen purna jual,2027-03,701440157.445910
+L2.E7.BEBAN_USANG,,2027-03,-2104450.440412
+L2.E7.UTILISASI,s=mesin perkakas dan oven komposit,2027-03,0.731302
+L2.E7.UTILISASI,s=fasilitas uji,2027-03,0.900633
+L2.E7.FAKTOR_SERAP,,2027-03,1.000000
+L2.E7.IDLE,,2027-03,0.000000
+L2.E7.UPAH_VARIABEL,,2027-03,172788480.000000
+L2.E7.POOL_UTIL_LAP_GERAK,,2027-03,103494766.087368
+L2.E7.POOL_UJI_MUTU_GERAK,,2027-03,15305946.723675
+L2.E7.KAPITAL_PENGEMBANGAN,,2027-03,91551116.480000
+L2.E7.AMORT_PENGEMBANGAN,,2027-03,4577555.824000
+L2.E7.BEBAN_JUAL_LAIN,c=pelanggan pemerintah,2027-03,7500000.000000
+L2.E7.BEBAN_JUAL_LAIN,c=pelanggan komersial dan ekspor,2027-03,32000000.000000
+L3.PRD60.KURS_BEDA_MEMO,,2027-03,29468545.658986
+L3.PRD60.FSLI_19,,2027-03,78843295.465448
+L3.PRD60.TARIF_JAM_MEMO,,2027-03,295716.327142

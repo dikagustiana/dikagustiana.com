@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E4.POP,h,ekor,Populasi hidup akhir bulan
+L2.E4.PANEN,h,ekor,Ekor dipanen atau diafkir
+L2.E4.EKOR_HARI,h,ekor-hari,Ekor-hari terisi
+L2.E4.UMUR,h,hari,Umur kelompok akhir bulan
+L2.E4.BOBOT,h,kg/ekor,Bobot rata-rata per ekor akhir bulan
+L2.E4.PANEN_KG,h,kg,Bobot hidup dipanen atau diafkir
+L2.E4.HASIL_KG,h,kg,Hasil berulang dalam kg
+L2.E4.UTIL_RATA,-,%,Utilisasi pen rata-rata
+L2.E4.JAM_KURANG,s,jam,Jam orang kurang dibayar harian
+L2.E4.PAKAI,"h,m",satuan,Pemakaian bahan rencana per kelompok
+L2.E4.STOK_TARGET,m,satuan,Stok bahan target akhir bulan
+L2.E4.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E4.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang bahan
+L2.E4.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E4.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L2.E4.POOL_LISTRIK_GERAK,-,Rp,"Listrik dan air kandang, bagian mengikuti kegiatan"
+L2.E4.POOL_SANITASI_GERAK,-,Rp,"Sanitasi, biosekuriti, dan limbah, bagian mengikuti kegiatan"
+L2.E4.OVH_GERAK,h,Rp,Overhead mengikuti kegiatan per kelompok
+L2.E4.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E4.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E4.OVH_H,h,Rp,Overhead per kelompok
+L2.E4.UPAH_H,h,Rp,Upah langsung per kelompok
+L2.E4.BELI_MASUK,h,Rp,Pembelian ternak masuk
+L2.E4.KAPITAL,h,Rp,Biaya dikapitalisasi ke aset biologis
+L2.E4.BIAYA_EKOR,h,Rp/ekor,Biaya akumulasi per ekor
+L2.E4.KEMATIAN_RP,h,Rp,Beban kematian dan culling
+L2.E4.PANEN_RP,h,Rp,Biaya akumulasi ternak dipanen
+L2.E4.AMORT,h,Rp,Amortisasi aset biologis ke biaya hasil
+L2.E4.BIO_BIAYA,h,Rp,Aset biologis menurut biaya akumulasi
+L2.E4.ADJ_NW,h,Rp,Saldo penyesuaian nilai wajar aset biologis
+L2.E4.UBAH_NW,h,Rp,Keuntungan (kerugian) nilai wajar bulan ini
+L2.E4.BIAYA_PLASMA,h,Rp,Biaya kemitraan plasma
+L2.E4.PROD_KG_P,p,kg,Produk jadi per produk
+L2.E4.BIAYA_MASUK_P,p,Rp,Biaya masuk persediaan hasil per produk
+L2.E4.JUAL_P,p,kg,Volume penjualan per produk
+L2.E4.HPP_KG,p,Rp/kg,Biaya rata-rata per kg produk
+L2.E4.HPP,p,Rp,Beban pokok produk terjual
+L2.E4.SALDO_HASIL,p,Rp,Saldo persediaan hasil per produk
+L2.E4.PDPT_NETO,"p,c",Rp,Pendapatan bersih
+L2.E4.PDPT_AFKIR,h,Rp,Hasil penjualan ekor culling

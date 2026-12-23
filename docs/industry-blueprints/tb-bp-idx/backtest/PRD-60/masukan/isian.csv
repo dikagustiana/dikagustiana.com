@@ -1,0 +1,339 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,6
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.06
+L1.1.KURS,,2027-01,16200
+L1.1.KURS,,2027-02,16350
+L1.1.KURS,,2027-03,16300
+L1.9.HC_DASAR,k=LANGSUNG,*,45
+L1.9.GAJI_POKOK,k=LANGSUNG,*,7500000
+L1.9.TUNJANGAN,k=LANGSUNG,*,1000000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.15
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,24
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,8000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,1200000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,0.5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,14
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,14000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,2000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,12000000
+L1.9.TUNJANGAN,k=JUAL,*,2000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,12
+L1.9.GAJI_POKOK,k=UMUM,*,14000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.TARIF_JAM_HARIAN,,*,45000
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,2
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0089
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,6
+L1.9.IMBALAN_KERJA,,*,20000000
+L1.9.BAYAR_PESANGON,,2027-02,35000000
+L1.9.UKUR_ULANG,,2027-03,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan,*,30000000
+L1.10.UTIL_KANTOR_DASAR,d=SDM dan umum,*,8000000
+L1.10.KOMUNIKASI_DASAR,d=SDM dan umum,*,6000000
+L1.10.ATK_DASAR,d=SDM dan umum,*,3000000
+L1.10.PERJALANAN_DASAR,d=keuangan,*,15000000
+L1.10.PROFESIONAL_DASAR,d=keuangan,*,35000000
+L1.10.IZIN_DASAR,d=SDM dan umum,*,6000000
+L1.10.TI_DASAR,d=keuangan,*,18000000
+L1.10.TI_DASAR,d=SDM dan umum,*,4000000
+L1.10.BANK_DASAR,d=keuangan,*,3000000
+L1.18.BIAYA_BERSAMA,,*,60000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.8.PROMOSI_DASAR,,*,25000000
+L1.8.LISTING,c=pelanggan komersial dan ekspor,2027-01,6000000
+L1.8.LISTING,c=pelanggan komersial dan ekspor,2027-02,6000000
+L1.8.LISTING,c=pelanggan komersial dan ekspor,2027-03,6000000
+L1.8.KOMISI_PCT,c=pelanggan komersial dan ekspor,*,0.01
+L1.14.DSO,c=pelanggan pemerintah,*,45
+L1.14.CKPN_PCT,c=pelanggan pemerintah,*,0.005
+L1.13.PORSI_KENA_PPN,c=pelanggan pemerintah,*,1
+L1.14.DSO,c=pelanggan komersial dan ekspor,*,40
+L1.14.CKPN_PCT,c=pelanggan komersial dan ekspor,*,0.01
+L1.13.PORSI_KENA_PPN,c=pelanggan komersial dan ekspor,*,0.4
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,25
+L1.14.UM_PEMASOK,,2027-01,150000000
+L1.14.UM_PEMASOK,,2027-02,120000000
+L1.14.UM_PEMASOK,,2027-03,180000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.85
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,12000000
+L1.13.PPH25,,2027-01,60000000
+L1.15.PDPT_BUNGA,,2027-01,3000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,20000000
+L1.13.KOREKSI,,2027-02,12000000
+L1.13.PPH25,,2027-02,60000000
+L1.15.PDPT_BUNGA,,2027-02,3000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,18000000
+L1.13.KOREKSI,,2027-03,12000000
+L1.13.PPH25,,2027-03,60000000
+L1.15.PDPT_BUNGA,,2027-03,3000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,10000000
+L1.13.BAYAR_PPH29,,2027-03,40000000
+L1.15.LAIN_LAIN,,2027-02,5000000
+L1.12.PROVISI_BEBAN,,2027-01,8000000
+L1.12.PROVISI_PAKAI,,2027-03,5000000
+L1.13.DIVIDEN,,2027-03,600000000
+L1.11.TUJUAN,a=mesin perkakas lima sumbu,*,PABRIK
+L1.11.UMUR,a=mesin perkakas lima sumbu,*,120
+L1.11.TGL,a=mesin perkakas lima sumbu,*,2021-01
+L1.11.HARGA_AWAL,a=mesin perkakas lima sumbu,*,14400000000
+L1.11.AKUM_AWAL,a=mesin perkakas lima sumbu,*,8640000000
+L1.11.TUJUAN,a=oven komposit,*,PABRIK
+L1.11.UMUR,a=oven komposit,*,120
+L1.11.TGL,a=oven komposit,*,2023-01
+L1.11.HARGA_AWAL,a=oven komposit,*,6000000000
+L1.11.AKUM_AWAL,a=oven komposit,*,2400000000
+L1.11.TUJUAN,a=sel uji getaran baru,*,PABRIK
+L1.11.UMUR,a=sel uji getaran baru,*,96
+L1.11.NILAI_SISA,a=sel uji getaran baru,*,120000000
+L1.11.TUJUAN,a=kendaraan operasional pabrik,*,PABRIK
+L1.11.UMUR,a=kendaraan operasional pabrik,*,60
+L1.11.NILAI_SISA,a=kendaraan operasional pabrik,*,30000000
+L1.11.TGL,a=kendaraan operasional pabrik,*,2022-01
+L1.11.HARGA_AWAL,a=kendaraan operasional pabrik,*,330000000
+L1.11.AKUM_AWAL,a=kendaraan operasional pabrik,*,300000000
+L1.11.TUJUAN,a=kendaraan pemasaran,*,JUAL
+L1.11.UMUR,a=kendaraan pemasaran,*,96
+L1.11.NILAI_SISA,a=kendaraan pemasaran,*,48000000
+L1.11.TGL,a=kendaraan pemasaran,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan pemasaran,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan pemasaran,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,60000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,30000000
+L1.11.CAPEX,a=sel uji getaran baru,2027-01,1200000000
+L1.11.CAPEX,a=sel uji getaran baru,2027-02,600000000
+L1.11.BULAN_SIAP,a=sel uji getaran baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional pabrik,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional pabrik,2027-03,45000000
+L1.12.TUJUAN_SEWA,l=hanggar dan gudang komponen,*,PABRIK
+L1.12.MULAI_SEWA,l=hanggar dan gudang komponen,*,2027-02
+L1.12.MASA_SEWA,l=hanggar dan gudang komponen,*,36
+L1.12.DISKONTO,l=hanggar dan gudang komponen,*,0.11
+L1.12.BAYAR_SEWA,l=hanggar dan gudang komponen,2027-02,45000000
+L1.12.BAYAR_SEWA,l=hanggar dan gudang komponen,2027-03,45000000
+L1.12.PREPAID_BAYAR,,2027-01,60000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.SISA_MASA_AWAL,,*,3
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.CAIR,f=kredit investasi,2027-01,1000000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,200000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,200000000
+L1.12.PLAFON,f=rekening koran,*,12000000000
+L1.12.KAS_MIN,,*,1500000000
+L3.PRD60.PEMILIK_R1,,*,pelanggan komersial dan ekspor
+L3.PRD60.PEMILIK_R2,,*,pelanggan pemerintah
+L3.PRD60.PEMILIK_R3,,*,pelanggan pemerintah
+L3.PRD60.BULAN_TTD,r=kontrak produksi serial,*,2025-10
+L3.PRD60.BULAN_SERAH,r=kontrak produksi serial,*,2027-12
+L3.PRD60.HARGA_NOMINAL,r=kontrak produksi serial,*,52000000000
+L3.PRD60.TARIF_DENDA_HARI,r=kontrak produksi serial,*,0.0005
+L3.PRD60.BATAS_DENDA,r=kontrak produksi serial,*,0.05
+L3.PRD60.HARI_TERLAMBAT,r=kontrak produksi serial,*,0
+L3.PRD60.BULAN_TTD,r=kontrak sistem pertahanan,*,2025-04
+L3.PRD60.BULAN_SERAH,r=kontrak sistem pertahanan,*,2028-06
+L3.PRD60.HARGA_NOMINAL,r=kontrak sistem pertahanan,*,30000000000
+L3.PRD60.TARIF_DENDA_HARI,r=kontrak sistem pertahanan,*,0.001
+L3.PRD60.BATAS_DENDA,r=kontrak sistem pertahanan,*,0.05
+L3.PRD60.HARI_TERLAMBAT,r=kontrak sistem pertahanan,2027-01,30
+L3.PRD60.HARI_TERLAMBAT,r=kontrak sistem pertahanan,2027-02,40
+L3.PRD60.HARI_TERLAMBAT,r=kontrak sistem pertahanan,2027-03,40
+L3.PRD60.BULAN_TTD,r=kontrak purna jual dan perawatan,*,2027-01
+L3.PRD60.BULAN_SERAH,r=kontrak purna jual dan perawatan,*,2027-03
+L3.PRD60.HARGA_NOMINAL,r=kontrak purna jual dan perawatan,*,11000000000
+L3.PRD60.TARIF_DENDA_HARI,r=kontrak purna jual dan perawatan,*,0.001
+L3.PRD60.BATAS_DENDA,r=kontrak purna jual dan perawatan,*,0.05
+L3.PRD60.HARI_TERLAMBAT,r=kontrak purna jual dan perawatan,*,0
+L3.PRD60.TERMIN_KONTRAK,r=kontrak produksi serial,2027-01,0.07
+L3.PRD60.TERMIN_KONTRAK,r=kontrak produksi serial,2027-02,0.07
+L3.PRD60.TERMIN_KONTRAK,r=kontrak produksi serial,2027-03,0.08
+L3.PRD60.UM_KONTRAK,r=kontrak produksi serial,*,0.1
+L3.PRD60.GARANSI_KONTRAK,r=kontrak produksi serial,*,0.015
+L3.PRD60.OVERRUN_KONTRAK,r=kontrak produksi serial,*,0.02
+L3.PRD60.TERMIN_KONTRAK,r=kontrak sistem pertahanan,2027-01,0.04
+L3.PRD60.TERMIN_KONTRAK,r=kontrak sistem pertahanan,2027-02,0.05
+L3.PRD60.TERMIN_KONTRAK,r=kontrak sistem pertahanan,2027-03,0.05
+L3.PRD60.UM_KONTRAK,r=kontrak sistem pertahanan,*,0.15
+L3.PRD60.RETENSI_KONTRAK,r=kontrak sistem pertahanan,*,0.05
+L3.PRD60.GARANSI_KONTRAK,r=kontrak sistem pertahanan,*,0.02
+L3.PRD60.OVERRUN_KONTRAK,r=kontrak sistem pertahanan,*,0.06
+L3.PRD60.TERMIN_KONTRAK,r=kontrak purna jual dan perawatan,2027-01,0.15
+L3.PRD60.TERMIN_KONTRAK,r=kontrak purna jual dan perawatan,2027-02,0.35
+L3.PRD60.TERMIN_KONTRAK,r=kontrak purna jual dan perawatan,2027-03,0.5
+L3.PRD60.UM_KONTRAK,r=kontrak purna jual dan perawatan,*,0.2
+L3.PRD60.RETENSI_KONTRAK,r=kontrak purna jual dan perawatan,*,0.05
+L3.PRD60.GARANSI_KONTRAK,r=kontrak purna jual dan perawatan,*,0.01
+L3.PRD60.BIAYA_PERBAIKAN_GARANSI,r=kontrak produksi serial,2027-02,40000000
+L3.PRD60.BIAYA_PERBAIKAN_GARANSI,r=kontrak produksi serial,2027-03,30000000
+L3.PRD60.BIAYA_PERBAIKAN_GARANSI,r=kontrak sistem pertahanan,2027-03,25000000
+L3.PRD60.VOL_ITEM,r=kontrak produksi serial|i=rekayasa kontrak,*,150
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak produksi serial|i=rekayasa kontrak,*,9000000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak produksi serial|i=rekayasa kontrak,*,500000
+L3.PRD60.VOL_ITEM,r=kontrak produksi serial|i=produksi dan integrasi,*,48
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak produksi serial|i=produksi dan integrasi,*,30000000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak produksi serial|i=produksi dan integrasi,*,30000000
+L3.PRD60.VOL_ITEM,r=kontrak produksi serial|i=uji penerimaan,*,48
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak produksi serial|i=uji penerimaan,*,3000000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak produksi serial|i=uji penerimaan,*,9000000
+L3.PRD60.OVERHEAD_ANGGARAN,r=kontrak produksi serial,*,6000000000
+L3.PRD60.VOL_ITEM,r=kontrak sistem pertahanan|i=rekayasa kontrak,*,400
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak sistem pertahanan|i=rekayasa kontrak,*,9500000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak sistem pertahanan|i=rekayasa kontrak,*,500000
+L3.PRD60.VOL_ITEM,r=kontrak sistem pertahanan|i=produksi dan integrasi,*,20
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak sistem pertahanan|i=produksi dan integrasi,*,32000000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak sistem pertahanan|i=produksi dan integrasi,*,32000000
+L3.PRD60.VOL_ITEM,r=kontrak sistem pertahanan|i=uji penerimaan,*,40
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak sistem pertahanan|i=uji penerimaan,*,3200000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak sistem pertahanan|i=uji penerimaan,*,10000000
+L3.PRD60.OVERHEAD_ANGGARAN,r=kontrak sistem pertahanan,*,4000000000
+L3.PRD60.VOL_ITEM,r=kontrak purna jual dan perawatan|i=rekayasa kontrak,*,10
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak purna jual dan perawatan|i=rekayasa kontrak,*,9000000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak purna jual dan perawatan|i=rekayasa kontrak,*,500000
+L3.PRD60.VOL_ITEM,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,*,12
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,*,28000000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,*,25000000
+L3.PRD60.VOL_ITEM,r=kontrak purna jual dan perawatan|i=uji penerimaan,*,12
+L3.PRD60.JAM_ANGGARAN_UNIT,r=kontrak purna jual dan perawatan|i=uji penerimaan,*,3000000
+L3.PRD60.ALAT_ANGGARAN_UNIT,r=kontrak purna jual dan perawatan|i=uji penerimaan,*,9000000
+L3.PRD60.OVERHEAD_ANGGARAN,r=kontrak purna jual dan perawatan,*,600000000
+L3.PRD60.KOEF_BAHAN,i=produksi dan integrasi|m=bahan baku dan komponen long-lead,*,1
+L3.PRD60.KOEF_BAHAN,i=produksi dan integrasi|m=elektronik dan avionik,*,1
+L3.PRD60.KOEF_BAHAN,i=produksi dan integrasi|m=suku cadang dan komponen purna jual,*,4
+L3.PRD60.HARGA_ANGGARAN_BAHAN,m=bahan baku dan komponen long-lead,*,320000000
+L3.PRD60.HARGA_ANGGARAN_BAHAN,m=elektronik dan avionik,*,190000000
+L3.PRD60.HARGA_ANGGARAN_BAHAN,m=suku cadang dan komponen purna jual,*,9000000
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=rekayasa kontrak,2027-01,0.03
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=rekayasa kontrak,2027-02,0.03
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=rekayasa kontrak,2027-03,0.02
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=produksi dan integrasi,2027-01,0.06
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=produksi dan integrasi,2027-02,0.08
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=produksi dan integrasi,2027-03,0.08
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=uji penerimaan,2027-01,0.04
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=uji penerimaan,2027-02,0.07
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak produksi serial|i=uji penerimaan,2027-03,0.08
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=rekayasa kontrak,2027-01,0.05
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=rekayasa kontrak,2027-02,0.05
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=rekayasa kontrak,2027-03,0.04
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=produksi dan integrasi,2027-01,0.05
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=produksi dan integrasi,2027-02,0.07
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=produksi dan integrasi,2027-03,0.07
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=uji penerimaan,2027-01,0.03
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=uji penerimaan,2027-02,0.06
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak sistem pertahanan|i=uji penerimaan,2027-03,0.06
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak purna jual dan perawatan|i=rekayasa kontrak,2027-01,0.5
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak purna jual dan perawatan|i=rekayasa kontrak,2027-02,0.5
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,2027-01,0.2
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,2027-02,0.45
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak purna jual dan perawatan|i=produksi dan integrasi,2027-03,0.35
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak purna jual dan perawatan|i=uji penerimaan,2027-02,0.4
+L3.PRD60.KURVA_PENYELESAIAN,r=kontrak purna jual dan perawatan|i=uji penerimaan,2027-03,0.6
+L3.PRD60.HARGA_LOKAL_M,m=bahan baku dan komponen long-lead,2027-01,325000000
+L3.PRD60.HARGA_LOKAL_M,m=bahan baku dan komponen long-lead,2027-02,328000000
+L3.PRD60.HARGA_LOKAL_M,m=bahan baku dan komponen long-lead,2027-03,328000000
+L3.PRD60.HARGA_USD_M,m=elektronik dan avionik,2027-01,12000
+L3.PRD60.HARGA_USD_M,m=elektronik dan avionik,2027-02,12000
+L3.PRD60.HARGA_USD_M,m=elektronik dan avionik,2027-03,12200
+L3.PRD60.HARGA_LOKAL_M,m=suku cadang dan komponen purna jual,2027-01,9200000
+L3.PRD60.HARGA_LOKAL_M,m=suku cadang dan komponen purna jual,2027-02,9200000
+L3.PRD60.HARGA_LOKAL_M,m=suku cadang dan komponen purna jual,2027-03,9300000
+L3.PRD60.KURS_CATAT,,*,16000
+L3.PRD60.SELISIH_PAKAI_M,m=bahan baku dan komponen long-lead,*,0.03
+L3.PRD60.DIO_BAHAN_M,m=bahan baku dan komponen long-lead,*,30
+L3.PRD60.SELISIH_PAKAI_M,m=elektronik dan avionik,*,0.01
+L3.PRD60.DIO_BAHAN_M,m=elektronik dan avionik,*,45
+L3.PRD60.SELISIH_PAKAI_M,m=suku cadang dan komponen purna jual,*,0.05
+L3.PRD60.DIO_BAHAN_M,m=suku cadang dan komponen purna jual,*,60
+L3.PRD60.USANG_BAHAN_M,m=suku cadang dan komponen purna jual,*,0.03
+L3.PRD60.PORSI_SUBKON_RI,r=kontrak sistem pertahanan|i=uji penerimaan,*,0.25
+L3.PRD60.HARGA_SUBKON_RI,r=kontrak sistem pertahanan|i=uji penerimaan,*,14000000
+L3.PRD60.PORSI_SUBKON_RI,r=kontrak produksi serial|i=produksi dan integrasi,*,0.1
+L3.PRD60.HARGA_SUBKON_RI,r=kontrak produksi serial|i=produksi dan integrasi,*,62000000
+L3.PRD60.UNIT_ALAT,s=mesin perkakas dan oven komposit,*,4
+L3.PRD60.SHIFT_ALAT,s=mesin perkakas dan oven komposit,*,2
+L3.PRD60.JAM_SHIFT_ALAT,s=mesin perkakas dan oven komposit,*,7
+L3.PRD60.HENTI_ALAT,s=mesin perkakas dan oven komposit,*,0.1
+L3.PRD60.UNIT_ALAT,s=fasilitas uji,*,2
+L3.PRD60.SHIFT_ALAT,s=fasilitas uji,*,2
+L3.PRD60.JAM_SHIFT_ALAT,s=fasilitas uji,*,6.5
+L3.PRD60.HENTI_ALAT,s=fasilitas uji,*,0.15
+L3.PRD60.JAM_ALAT_ITEM,i=produksi dan integrasi|s=mesin perkakas dan oven komposit,*,120
+L3.PRD60.JAM_ALAT_ITEM,i=produksi dan integrasi|s=fasilitas uji,*,10
+L3.PRD60.JAM_ALAT_ITEM,i=uji penerimaan|s=fasilitas uji,*,30
+L3.PRD60.JAM_ALAT_ITEM,i=rekayasa kontrak|s=mesin perkakas dan oven komposit,*,1
+L3.PRD60.PORSI_SEWA_ALAT,s=mesin perkakas dan oven komposit,*,0.2
+L3.PRD60.TARIF_SEWA_ALAT,s=mesin perkakas dan oven komposit,*,350000
+L3.PRD60.JAM_ORANG_HARI,,*,8
+L3.PRD60.JAM_ORANG_ITEM,i=rekayasa kontrak,*,120
+L3.PRD60.JAM_ORANG_ITEM,i=produksi dan integrasi,*,400
+L3.PRD60.JAM_ORANG_ITEM,i=uji penerimaan,*,40
+L3.PRD60.KANTOR_LAP,,*,60000000
+L3.PRD60.UTIL_LAP,,*,50000000
+L3.PRD60.PEML_ALAT,,*,30000000
+L3.PRD60.KESELAMATAN,,*,20000000
+L3.PRD60.ASURANSI_PROGRAM,,*,40000000
+L3.PRD60.PENGAMANAN,,*,35000000
+L3.PRD60.UJI_MUTU,,*,20000000
+L3.PRD60.KAP_NORMAL_PABRIK,,*,0.85
+L3.PRD60.PORSI_BERSAMA_E7,,*,1
+L3.PRD60.PORSI_KAPITAL_PENG,,*,0.15
+L3.PRD60.MASA_AMORT_PENG,,*,60
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-01,60000
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-02,60000
+L2.E7.POOL_UTIL_LAP_TARIF,,2027-03,62000
+L2.E7.POOL_PEML_ALAT_TARIF,,*,25000
+L2.E7.POOL_UJI_MUTU_TARIF,,2027-01,0.002
+L2.E7.POOL_UJI_MUTU_TARIF,,2027-02,0.002
+L2.E7.POOL_UJI_MUTU_TARIF,,2027-03,0.0025
+L2.E7.POOL_VAR_PCT,g=sdm tidak langsung,*,0.3
+L2.E7.POOL_VAR_PCT,g=utilitas lini rakit,*,0.5
+L2.E7.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E7.POOL_VAR_PCT,g=inspeksi mutu,*,0.5
+L2.E7.LUAS_LOKASI,r=kontrak produksi serial,*,3000
+L2.E7.LUAS_LOKASI,r=kontrak sistem pertahanan,*,2500
+L2.E7.LUAS_LOKASI,r=kontrak purna jual dan perawatan,*,800
+L2.E7.OVH_TUNDA,r=kontrak sistem pertahanan,2027-02,120000000
+L2.E7.OVH_TUNDA,r=kontrak sistem pertahanan,2027-03,150000000
+L2.E7.MOBIL_DEMOB,r=kontrak purna jual dan perawatan,2027-01,80000000
+L2.E7.NILAI_DITAWAR,c=pelanggan pemerintah,2027-02,40000000000
+L2.E7.NILAI_DILEWATI,c=pelanggan pemerintah,2027-03,15000000000
+L2.E7.NILAI_DITAWAR,c=pelanggan komersial dan ekspor,2027-03,20000000000
+L2.E7.WIN_RATE,c=pelanggan pemerintah,*,0.25
+L2.E7.TARIF_TELAAH,c=pelanggan pemerintah,*,0.0005
+L2.E7.TARIF_AWAL,c=pelanggan pemerintah,*,0.004
+L2.E7.WIN_RATE,c=pelanggan komersial dan ekspor,*,0.4
+L2.E7.TARIF_TELAAH,c=pelanggan komersial dan ekspor,*,0.0004
+L2.E7.TARIF_AWAL,c=pelanggan komersial dan ekspor,*,0.003

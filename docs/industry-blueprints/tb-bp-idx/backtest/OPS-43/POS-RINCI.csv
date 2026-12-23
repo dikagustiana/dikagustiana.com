@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.OPS43.KAPASITAS_TUTUP,t,"meter, unit alat, atau m²",Kapasitas tidak siap
+L2.E5.KAP_BULAN,t,unit-waktu,Kapasitas per bulan dalam unit-waktu
+L2.E5.TERJUAL,"t,c",unit-waktu,Unit-waktu terjual
+L2.E5.DITOLAK,"t,c",unit-waktu,Permintaan ditolak karena penuh
+L2.E5.OKUPANSI_TOTAL,-,%,Okupansi seluruh tipe
+L3.OPS43.TARIF_EFEKTIF,"t,c",Rp/satuan waktu,Tarif efektif per satuan waktu
+L2.E5.PDPT_KOTOR,"t,c",Rp,Pendapatan kotor kapasitas
+L2.E5.DISKON,"t,c",Rp,Potongan penjualan
+L2.E5.KLAIM,"t,c",Rp,Klaim pelanggan
+L2.E5.PDPT_NETO,"t,c",Rp,Pendapatan bersih kapasitas
+L2.E5.VOL_LAYANAN,"q,c",satuan layanan,Volume layanan per kanal
+L2.E5.PDPT_LAYANAN,"q,c",Rp,Pendapatan layanan tambahan
+L2.E5.PDPT_NETO_KANAL,c,Rp,Pendapatan bersih per kanal
+L2.E5.DIAKUI_MUKA,c,Rp,Pembayaran di muka diakui sebagai pendapatan
+L2.E5.SALDO_MUKA,c,Rp,Pendapatan diterima di muka
+L2.E5.SALDO_DEPOSIT,c,Rp,Saldo uang jaminan pelanggan
+L2.E5.ASET_KONTRAK,c,Rp,Pendapatan masih harus ditagih
+L3.OPS43.TON_MASUK_LAPANGAN,c,ton,Ton masuk lapangan
+L2.E5.JAM_ORANG_T,t,jam,Jam orang dibutuhkan per tipe
+L2.E5.JAM_MESIN_T,t,jam,Jam alat menurut tipe
+L2.E5.UPAH_VARIABEL,-,Rp,Upah harian dan borongan
+L3.OPS43.F_TKBM,-,Rp,Beban pokok upah TKBM dan sewa alat
+L2.E5.UPAH_T,t,Rp,Upah langsung per tipe
+L2.E5.PAKAI_M,m,satuan,Pemakaian per bahan
+L2.E5.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E5.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E5.SALDO_BAHAN,m,Rp,Saldo persediaan bahan
+L2.E5.ENERGI_T,t,Rp,Biaya energi langsung menurut tipe
+L2.E5.POOL_LISTRIK_GERAK,-,Rp,"Listrik dan energi fasilitas, bagian mengikuti kegiatan"
+L2.E5.POOL_AIR_GERAK,-,Rp,"Air dan utilitas fasilitas, bagian mengikuti kegiatan"
+L2.E5.POOL_PEML_ALAT_GERAK,-,Rp,"Pemeliharaan peralatan, bagian mengikuti kegiatan"
+L2.E5.OVH_GERAK,t,Rp,Overhead mengikuti kegiatan per objek biaya
+L2.E5.FAKTOR_SERAP,-,x,Faktor serap biaya tetap
+L2.E5.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E5.OVH_T,t,Rp,Overhead menurut tipe
+L2.E5.HPP_T,t,Rp,Beban pokok menurut tipe
+L2.E5.HPP_Q,q,Rp,Beban pokok menurut layanan
+L3.OPS43.F_PERAWATAN,-,Rp,Beban pokok perawatan dan suku cadang
+L3.OPS43.YIELD_PER_TON,-,Rp/ton,Yield per ton
+L3.OPS43.BIAYA_PER_TON,-,Rp/ton,Biaya per ton

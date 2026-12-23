@@ -1,0 +1,511 @@
+id,indeks,periode,nilai
+L3.OPS39.CW_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-01,18000.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-01,36000000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-01,30960000.000000
+L2.E6.VOL_SENDIRI,v=laut FCL|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=laut FCL|c=pelanggan kontrak,2027-01,2160000000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut FCL|c=pelanggan kontrak,2027-01,27000000.000000
+L2.E6.DISKON,v=laut FCL|c=pelanggan kontrak,2027-01,43200000.000000
+L2.E6.PDPT_NETO,v=laut FCL|c=pelanggan kontrak,2027-01,2143800000.000000
+L3.OPS39.CW_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-01,16500.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-01,37950000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-01,29700000.000000
+L2.E6.VOL_SENDIRI,v=laut FCL|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=laut FCL|c=pelanggan spot,2027-01,910800000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut FCL|c=pelanggan spot,2027-01,15600000.000000
+L2.E6.DISKON,v=laut FCL|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_NETO,v=laut FCL|c=pelanggan spot,2027-01,948000000.000000
+L2.E6.SEWA_VENDOR,v=laut FCL,2027-01,2570400000.000000
+L2.E6.UNIT_HARI_SIAP,v=laut FCL,2027-01,0.000000
+L2.E6.JARAK_TOTAL,v=laut FCL,2027-01,0.000000
+L2.E6.BEBAN_SERVIS,v=laut FCL,2027-01,0.000000
+L2.E6.BEBAN_UJ,v=laut FCL,2027-01,0.000000
+L2.E6.UPAH_ARMADA,v=laut FCL,2027-01,0.000000
+L2.E6.OVH_ARMADA,v=laut FCL,2027-01,0.000000
+L2.E6.HPP,v=laut FCL,2027-01,2570400000.000000
+L2.E6.PAKAI,v=laut FCL|m=solar,2027-01,0.000000
+L2.E6.PAKAI,v=laut FCL|m=pelumas dan ban,2027-01,0.000000
+L3.OPS39.GP_PER_KG,v=laut FCL,2027-01,179.917184
+L3.OPS39.CW_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,4000.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,2080000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,1520000.000000
+L2.E6.VOL_SENDIRI,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,291200000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,21000000.000000
+L2.E6.DISKON,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.PDPT_NETO,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-01,312200000.000000
+L3.OPS39.CW_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,3200.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,1920000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,1216000.000000
+L2.E6.VOL_SENDIRI,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,172800000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,18000000.000000
+L2.E6.DISKON,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_NETO,v=laut LCL konsolidasi|c=pelanggan spot,2027-01,190800000.000000
+L2.E6.SEWA_VENDOR,v=laut LCL konsolidasi,2027-01,322240000.000000
+L2.E6.UNIT_HARI_SIAP,v=laut LCL konsolidasi,2027-01,0.000000
+L2.E6.JARAK_TOTAL,v=laut LCL konsolidasi,2027-01,0.000000
+L2.E6.BEBAN_SERVIS,v=laut LCL konsolidasi,2027-01,0.000000
+L2.E6.BEBAN_UJ,v=laut LCL konsolidasi,2027-01,0.000000
+L2.E6.UPAH_ARMADA,v=laut LCL konsolidasi,2027-01,0.000000
+L2.E6.OVH_ARMADA,v=laut LCL konsolidasi,2027-01,0.000000
+L2.E6.HPP,v=laut LCL konsolidasi,2027-01,322240000.000000
+L2.E6.PAKAI,v=laut LCL konsolidasi|m=solar,2027-01,0.000000
+L2.E6.PAKAI,v=laut LCL konsolidasi|m=pelumas dan ban,2027-01,0.000000
+L3.OPS39.GP_PER_KG,v=laut LCL konsolidasi,2027-01,109.154589
+L3.OPS39.CW_SHIPMENT,v=udara|c=pelanggan kontrak,2027-01,260.000000
+L3.OPS39.HARGA_SHIPMENT,v=udara|c=pelanggan kontrak,2027-01,11960000.000000
+L3.OPS39.BUY_SHIPMENT,v=udara|c=pelanggan kontrak,2027-01,10270000.000000
+L2.E6.VOL_SENDIRI,v=udara|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=udara|c=pelanggan kontrak,2027-01,837200000.000000
+L2.E6.PDPT_TAMBAHAN,v=udara|c=pelanggan kontrak,2027-01,17500000.000000
+L2.E6.DISKON,v=udara|c=pelanggan kontrak,2027-01,8372000.000000
+L2.E6.PDPT_NETO,v=udara|c=pelanggan kontrak,2027-01,846328000.000000
+L3.OPS39.CW_SHIPMENT,v=udara|c=pelanggan spot,2027-01,267.200000
+L3.OPS39.HARGA_SHIPMENT,v=udara|c=pelanggan spot,2027-01,13894400.000000
+L3.OPS39.BUY_SHIPMENT,v=udara|c=pelanggan spot,2027-01,10955200.000000
+L2.E6.VOL_SENDIRI,v=udara|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=udara|c=pelanggan spot,2027-01,555776000.000000
+L2.E6.PDPT_TAMBAHAN,v=udara|c=pelanggan spot,2027-01,12000000.000000
+L2.E6.DISKON,v=udara|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_NETO,v=udara|c=pelanggan spot,2027-01,566108672.000000
+L2.E6.SEWA_VENDOR,v=udara,2027-01,1157108000.000000
+L2.E6.UNIT_HARI_SIAP,v=udara,2027-01,0.000000
+L2.E6.JARAK_TOTAL,v=udara,2027-01,0.000000
+L2.E6.BEBAN_SERVIS,v=udara,2027-01,0.000000
+L2.E6.BEBAN_UJ,v=udara,2027-01,0.000000
+L2.E6.UPAH_ARMADA,v=udara,2027-01,0.000000
+L2.E6.OVH_ARMADA,v=udara,2027-01,0.000000
+L2.E6.HPP,v=udara,2027-01,1157108000.000000
+L2.E6.PAKAI,v=udara|m=solar,2027-01,0.000000
+L2.E6.PAKAI,v=udara|m=pelumas dan ban,2027-01,0.000000
+L3.OPS39.GP_PER_KG,v=udara,2027-01,4402.825769
+L3.OPS39.CW_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-01,3200.000000
+L3.OPS39.HARGA_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-01,4000000.000000
+L3.OPS39.BUY_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-01,3264000.000000
+L2.E6.VOL_SENDIRI,v=darat dan domestik|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=darat dan domestik|c=pelanggan kontrak,2027-01,440000000.000000
+L2.E6.PDPT_TAMBAHAN,v=darat dan domestik|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.DISKON,v=darat dan domestik|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.PDPT_NETO,v=darat dan domestik|c=pelanggan kontrak,2027-01,440000000.000000
+L3.OPS39.CW_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-01,3500.000000
+L3.OPS39.HARGA_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-01,4900000.000000
+L3.OPS39.BUY_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-01,3710000.000000
+L2.E6.VOL_SENDIRI,v=darat dan domestik|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_KOTOR,v=darat dan domestik|c=pelanggan spot,2027-01,245000000.000000
+L2.E6.PDPT_TAMBAHAN,v=darat dan domestik|c=pelanggan spot,2027-01,5000000.000000
+L2.E6.DISKON,v=darat dan domestik|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_NETO,v=darat dan domestik|c=pelanggan spot,2027-01,250000000.000000
+L2.E6.SEWA_VENDOR,v=darat dan domestik,2027-01,544540000.000000
+L2.E6.UNIT_HARI_SIAP,v=darat dan domestik,2027-01,0.000000
+L2.E6.JARAK_TOTAL,v=darat dan domestik,2027-01,0.000000
+L2.E6.BEBAN_SERVIS,v=darat dan domestik,2027-01,0.000000
+L2.E6.BEBAN_UJ,v=darat dan domestik,2027-01,0.000000
+L2.E6.UPAH_ARMADA,v=darat dan domestik,2027-01,0.000000
+L2.E6.OVH_ARMADA,v=darat dan domestik,2027-01,0.000000
+L2.E6.HPP,v=darat dan domestik,2027-01,544540000.000000
+L2.E6.PAKAI,v=darat dan domestik|m=solar,2027-01,0.000000
+L2.E6.PAKAI,v=darat dan domestik|m=pelumas dan ban,2027-01,0.000000
+L3.OPS39.GP_PER_KG,v=darat dan domestik,2027-01,135.690299
+L3.OPS39.CW_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,2000.000000
+L3.OPS39.HARGA_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,1300000.000000
+L3.OPS39.BUY_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,1120000.000000
+L2.E6.VOL_SENDIRI,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,169.000000
+L2.E6.PDPT_KOTOR,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,338000000.000000
+L2.E6.PDPT_TAMBAHAN,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.DISKON,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,0.000000
+L2.E6.PDPT_NETO,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-01,338000000.000000
+L3.OPS39.CW_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,1800.000000
+L3.OPS39.HARGA_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,1350000.000000
+L3.OPS39.BUY_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,1044000.000000
+L2.E6.VOL_SENDIRI,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,60.000000
+L2.E6.PDPT_KOTOR,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,162000000.000000
+L2.E6.PDPT_TAMBAHAN,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,0.000000
+L2.E6.DISKON,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,0.000000
+L2.E6.PDPT_NETO,v=pickup dan trucking lokal|c=pelanggan spot,2027-01,162000000.000000
+L2.E6.SEWA_VENDOR,v=pickup dan trucking lokal,2027-01,164560000.000000
+L2.E6.UNIT_HARI_SIAP,v=pickup dan trucking lokal,2027-01,216.000000
+L2.E6.JARAK_TOTAL,v=pickup dan trucking lokal,2027-01,18175.000000
+L2.E6.BEBAN_SERVIS,v=pickup dan trucking lokal,2027-01,7774725.000000
+L2.E6.BEBAN_UJ,v=pickup dan trucking lokal,2027-01,14698560.000000
+L2.E6.UPAH_ARMADA,v=pickup dan trucking lokal,2027-01,105787741.500000
+L2.E6.OVH_ARMADA,v=pickup dan trucking lokal,2027-01,222328710.800000
+L2.E6.HPP,v=pickup dan trucking lokal,2027-01,549165863.949183
+L2.E6.PAKAI,v=pickup dan trucking lokal|m=solar,2027-01,2224.620000
+L2.E6.PAKAI,v=pickup dan trucking lokal|m=pelumas dan ban,2027-01,72.700000
+L3.OPS39.GP_PER_KG,v=pickup dan trucking lokal,2027-01,-34.048382
+L2.E6.BELI_UNIT,m=solar,2027-01,1249.052903
+L2.E6.HARGA_RATA,m=solar,2027-01,12653.004400
+L2.E6.SALDO_BAHAN,m=solar,2027-01,2839750.512107
+L2.E6.BELI_UNIT,m=pelumas dan ban,2027-01,38.540054
+L2.E6.HARGA_RATA,m=pelumas dan ban,2027-01,60000.000000
+L2.E6.SALDO_BAHAN,m=pelumas dan ban,2027-01,2750403.225806
+L2.E6.UPAH_VARIABEL,,2027-01,5496750.000000
+L2.E6.UTIL_ARMADA,,2027-01,0.815527
+L2.E6.FAKTOR_SERAP,,2027-01,1.000000
+L2.E6.IDLE,,2027-01,0.000000
+L3.OPS39.M3_KONSOL,c=pelanggan kontrak,2027-01,560.000000
+L2.E1.VOL_JUAL_BP,p=kargo konsolidasi|c=pelanggan kontrak,2027-01,532.000000
+L3.OPS39.M3_KONSOL,c=pelanggan spot,2027-01,288.000000
+L2.E1.VOL_JUAL_BP,p=kargo konsolidasi|c=pelanggan spot,2027-01,259.200000
+L2.E1.BELI_UNIT,p=kargo konsolidasi,2027-01,769.811882
+L2.E1.STOK_UNIT,p=kargo konsolidasi,2027-01,72.072258
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=terima dan cek,2027-01,769.811882
+L2.E1.UTILISASI,s=terima dan cek,2027-01,0.856222
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=simpan dan konsolidasi,2027-01,780.505941
+L2.E1.UTILISASI,s=simpan dan konsolidasi,2027-01,0.536062
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=stuffing dan muat,2027-01,791.200000
+L2.E1.UTILISASI,s=stuffing dan muat,2027-01,0.814703
+L2.E1.UPAH_VARIABEL,,2027-01,7476840.000000
+L2.E1.OVH_GERAK,p=kargo konsolidasi,2027-01,7946312.082100
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L2.E1.BIAYA_LAYAN,p=kargo konsolidasi,2027-01,354656223.115433
+L3.OPS39.VOL_KEPABEANAN,,2027-01,233.200000
+L3.OPS39.VOL_AGEN,,2027-01,175.200000
+L2.E1.PDPT_JASA,v=jasa kepabeanan dan dokumen,2027-01,349800000.000000
+L2.E1.HPP_JASA,v=jasa kepabeanan dan dokumen,2027-01,152186320.000000
+L2.E1.PDPT_JASA,v=jasa agen tujuan,2027-01,192720000.000000
+L2.E1.HPP_JASA,v=jasa agen tujuan,2027-01,123130560.000000
+L2.E1.PDPT_JASA,v=jasa handling konsolidasi,2027-01,126592000.000000
+L2.E1.HPP_JASA,v=jasa handling konsolidasi,2027-01,27802768.000000
+L3.OPS39.CW_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-02,18000.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-02,36000000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-02,30960000.000000
+L2.E6.VOL_SENDIRI,v=laut FCL|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=laut FCL|c=pelanggan kontrak,2027-02,1656000000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut FCL|c=pelanggan kontrak,2027-02,20700000.000000
+L2.E6.DISKON,v=laut FCL|c=pelanggan kontrak,2027-02,33120000.000000
+L2.E6.PDPT_NETO,v=laut FCL|c=pelanggan kontrak,2027-02,1643580000.000000
+L3.OPS39.CW_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-02,16500.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-02,37950000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-02,29700000.000000
+L2.E6.VOL_SENDIRI,v=laut FCL|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=laut FCL|c=pelanggan spot,2027-02,645150000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut FCL|c=pelanggan spot,2027-02,11050000.000000
+L2.E6.DISKON,v=laut FCL|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_NETO,v=laut FCL|c=pelanggan spot,2027-02,671500000.000000
+L2.E6.SEWA_VENDOR,v=laut FCL,2027-02,1929060000.000000
+L2.E6.UNIT_HARI_SIAP,v=laut FCL,2027-02,0.000000
+L2.E6.JARAK_TOTAL,v=laut FCL,2027-02,0.000000
+L2.E6.BEBAN_SERVIS,v=laut FCL,2027-02,0.000000
+L2.E6.BEBAN_UJ,v=laut FCL,2027-02,0.000000
+L2.E6.UPAH_ARMADA,v=laut FCL,2027-02,0.000000
+L2.E6.OVH_ARMADA,v=laut FCL,2027-02,0.000000
+L2.E6.HPP,v=laut FCL,2027-02,1929060000.000000
+L2.E6.PAKAI,v=laut FCL|m=solar,2027-02,0.000000
+L2.E6.PAKAI,v=laut FCL|m=pelumas dan ban,2027-02,0.000000
+L3.OPS39.GP_PER_KG,v=laut FCL,2027-02,177.602945
+L3.OPS39.CW_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,4000.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,2080000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,1520000.000000
+L2.E6.VOL_SENDIRI,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,208000000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,15000000.000000
+L2.E6.DISKON,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.PDPT_NETO,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-02,223000000.000000
+L3.OPS39.CW_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,3200.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,1920000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,1216000.000000
+L2.E6.VOL_SENDIRI,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,119040000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,12400000.000000
+L2.E6.DISKON,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_NETO,v=laut LCL konsolidasi|c=pelanggan spot,2027-02,131440000.000000
+L2.E6.SEWA_VENDOR,v=laut LCL konsolidasi,2027-02,227392000.000000
+L2.E6.UNIT_HARI_SIAP,v=laut LCL konsolidasi,2027-02,0.000000
+L2.E6.JARAK_TOTAL,v=laut LCL konsolidasi,2027-02,0.000000
+L2.E6.BEBAN_SERVIS,v=laut LCL konsolidasi,2027-02,0.000000
+L2.E6.BEBAN_UJ,v=laut LCL konsolidasi,2027-02,0.000000
+L2.E6.UPAH_ARMADA,v=laut LCL konsolidasi,2027-02,0.000000
+L2.E6.OVH_ARMADA,v=laut LCL konsolidasi,2027-02,0.000000
+L2.E6.HPP,v=laut LCL konsolidasi,2027-02,227392000.000000
+L2.E6.PAKAI,v=laut LCL konsolidasi|m=solar,2027-02,0.000000
+L2.E6.PAKAI,v=laut LCL konsolidasi|m=pelumas dan ban,2027-02,0.000000
+L3.OPS39.GP_PER_KG,v=laut LCL konsolidasi,2027-02,108.923182
+L3.OPS39.CW_SHIPMENT,v=udara|c=pelanggan kontrak,2027-02,260.000000
+L3.OPS39.HARGA_SHIPMENT,v=udara|c=pelanggan kontrak,2027-02,11960000.000000
+L3.OPS39.BUY_SHIPMENT,v=udara|c=pelanggan kontrak,2027-02,10270000.000000
+L2.E6.VOL_SENDIRI,v=udara|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=udara|c=pelanggan kontrak,2027-02,693680000.000000
+L2.E6.PDPT_TAMBAHAN,v=udara|c=pelanggan kontrak,2027-02,14500000.000000
+L2.E6.DISKON,v=udara|c=pelanggan kontrak,2027-02,6936800.000000
+L2.E6.PDPT_NETO,v=udara|c=pelanggan kontrak,2027-02,701243200.000000
+L3.OPS39.CW_SHIPMENT,v=udara|c=pelanggan spot,2027-02,267.200000
+L3.OPS39.HARGA_SHIPMENT,v=udara|c=pelanggan spot,2027-02,13894400.000000
+L3.OPS39.BUY_SHIPMENT,v=udara|c=pelanggan spot,2027-02,10955200.000000
+L2.E6.VOL_SENDIRI,v=udara|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=udara|c=pelanggan spot,2027-02,416832000.000000
+L2.E6.PDPT_TAMBAHAN,v=udara|c=pelanggan spot,2027-02,9000000.000000
+L2.E6.DISKON,v=udara|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_NETO,v=udara|c=pelanggan spot,2027-02,424581504.000000
+L2.E6.SEWA_VENDOR,v=udara,2027-02,924316000.000000
+L2.E6.UNIT_HARI_SIAP,v=udara,2027-02,0.000000
+L2.E6.JARAK_TOTAL,v=udara,2027-02,0.000000
+L2.E6.BEBAN_SERVIS,v=udara,2027-02,0.000000
+L2.E6.BEBAN_UJ,v=udara,2027-02,0.000000
+L2.E6.UPAH_ARMADA,v=udara,2027-02,0.000000
+L2.E6.OVH_ARMADA,v=udara,2027-02,0.000000
+L2.E6.HPP,v=udara,2027-02,924316000.000000
+L2.E6.PAKAI,v=udara|m=solar,2027-02,0.000000
+L2.E6.PAKAI,v=udara|m=pelumas dan ban,2027-02,0.000000
+L3.OPS39.GP_PER_KG,v=udara,2027-02,4343.459098
+L3.OPS39.CW_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-02,3200.000000
+L3.OPS39.HARGA_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-02,4000000.000000
+L3.OPS39.BUY_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-02,3264000.000000
+L2.E6.VOL_SENDIRI,v=darat dan domestik|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=darat dan domestik|c=pelanggan kontrak,2027-02,352000000.000000
+L2.E6.PDPT_TAMBAHAN,v=darat dan domestik|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.DISKON,v=darat dan domestik|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.PDPT_NETO,v=darat dan domestik|c=pelanggan kontrak,2027-02,352000000.000000
+L3.OPS39.CW_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-02,3500.000000
+L3.OPS39.HARGA_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-02,4900000.000000
+L3.OPS39.BUY_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-02,3710000.000000
+L2.E6.VOL_SENDIRI,v=darat dan domestik|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_KOTOR,v=darat dan domestik|c=pelanggan spot,2027-02,186200000.000000
+L2.E6.PDPT_TAMBAHAN,v=darat dan domestik|c=pelanggan spot,2027-02,3800000.000000
+L2.E6.DISKON,v=darat dan domestik|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_NETO,v=darat dan domestik|c=pelanggan spot,2027-02,190000000.000000
+L2.E6.SEWA_VENDOR,v=darat dan domestik,2027-02,428212000.000000
+L2.E6.UNIT_HARI_SIAP,v=darat dan domestik,2027-02,0.000000
+L2.E6.JARAK_TOTAL,v=darat dan domestik,2027-02,0.000000
+L2.E6.BEBAN_SERVIS,v=darat dan domestik,2027-02,0.000000
+L2.E6.BEBAN_UJ,v=darat dan domestik,2027-02,0.000000
+L2.E6.UPAH_ARMADA,v=darat dan domestik,2027-02,0.000000
+L2.E6.OVH_ARMADA,v=darat dan domestik,2027-02,0.000000
+L2.E6.HPP,v=darat dan domestik,2027-02,428212000.000000
+L2.E6.PAKAI,v=darat dan domestik|m=solar,2027-02,0.000000
+L2.E6.PAKAI,v=darat dan domestik|m=pelumas dan ban,2027-02,0.000000
+L3.OPS39.GP_PER_KG,v=darat dan domestik,2027-02,134.787965
+L3.OPS39.CW_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,2000.000000
+L3.OPS39.HARGA_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,1300000.000000
+L3.OPS39.BUY_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,1120000.000000
+L2.E6.VOL_SENDIRI,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,133.250000
+L2.E6.PDPT_KOTOR,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,266500000.000000
+L2.E6.PDPT_TAMBAHAN,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.DISKON,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,0.000000
+L2.E6.PDPT_NETO,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-02,266500000.000000
+L3.OPS39.CW_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,1800.000000
+L3.OPS39.HARGA_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,1350000.000000
+L3.OPS39.BUY_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,1044000.000000
+L2.E6.VOL_SENDIRI,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,46.000000
+L2.E6.PDPT_KOTOR,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,124200000.000000
+L2.E6.PDPT_TAMBAHAN,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,0.000000
+L2.E6.DISKON,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,0.000000
+L2.E6.PDPT_NETO,v=pickup dan trucking lokal|c=pelanggan spot,2027-02,124200000.000000
+L2.E6.SEWA_VENDOR,v=pickup dan trucking lokal,2027-02,128384000.000000
+L2.E6.UNIT_HARI_SIAP,v=pickup dan trucking lokal,2027-02,200.000000
+L2.E6.JARAK_TOTAL,v=pickup dan trucking lokal,2027-02,14210.416667
+L2.E6.BEBAN_SERVIS,v=pickup dan trucking lokal,2027-02,6820292.270833
+L2.E6.BEBAN_UJ,v=pickup dan trucking lokal,2027-02,11559724.680000
+L2.E6.UPAH_ARMADA,v=pickup dan trucking lokal,2027-02,104247386.775000
+L2.E6.OVH_ARMADA,v=pickup dan trucking lokal,2027-02,209356117.279041
+L2.E6.HPP,v=pickup dan trucking lokal,2027-02,493175787.243744
+L2.E6.PAKAI,v=pickup dan trucking lokal|m=solar,2027-02,1739.355000
+L2.E6.PAKAI,v=pickup dan trucking lokal|m=pelumas dan ban,2027-02,56.841667
+L3.OPS39.GP_PER_KG,v=pickup dan trucking lokal,2027-02,-90.799032
+L2.E6.BELI_UNIT,m=solar,2027-02,1861.794954
+L2.E6.HARGA_RATA,m=solar,2027-02,12784.186459
+L2.E6.SALDO_BAHAN,m=solar,2027-02,4434487.283375
+L2.E6.BELI_UNIT,m=pelumas dan ban,2027-02,81.849827
+L2.E6.HARGA_RATA,m=pelumas dan ban,2027-02,60000.000000
+L2.E6.SALDO_BAHAN,m=pelumas dan ban,2027-02,4250892.857143
+L2.E6.UPAH_VARIABEL,,2027-02,4272187.500000
+L2.E6.UTIL_ARMADA,,2027-02,0.689423
+L2.E6.FAKTOR_SERAP,,2027-02,0.861779
+L2.E6.IDLE,,2027-02,30524023.925648
+L3.OPS39.M3_KONSOL,c=pelanggan kontrak,2027-02,400.000000
+L2.E1.VOL_JUAL_BP,p=kargo konsolidasi|c=pelanggan kontrak,2027-02,380.000000
+L3.OPS39.M3_KONSOL,c=pelanggan spot,2027-02,198.400000
+L2.E1.VOL_JUAL_BP,p=kargo konsolidasi|c=pelanggan spot,2027-02,178.560000
+L2.E1.BELI_UNIT,p=kargo konsolidasi,2027-02,612.999455
+L2.E1.STOK_UNIT,p=kargo konsolidasi,2027-02,125.285714
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=terima dan cek,2027-02,612.999455
+L2.E1.UTILISASI,s=terima dan cek,2027-02,0.738625
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=simpan dan konsolidasi,2027-02,585.779728
+L2.E1.UTILISASI,s=simpan dan konsolidasi,2027-02,0.435848
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=stuffing dan muat,2027-02,558.560000
+L2.E1.UTILISASI,s=stuffing dan muat,2027-02,0.623081
+L2.E1.UPAH_VARIABEL,,2027-02,5278392.000000
+L2.E1.OVH_GERAK,p=kargo konsolidasi,2027-02,5959543.133114
+L2.E1.FAKTOR_SERAP,,2027-02,0.923281
+L2.E1.IDLE,,2027-02,16985156.954740
+L2.E1.BIAYA_LAYAN,p=kargo konsolidasi,2027-02,355302741.886882
+L3.OPS39.VOL_KEPABEANAN,,2027-02,172.150000
+L3.OPS39.VOL_AGEN,,2027-02,131.700000
+L2.E1.PDPT_JASA,v=jasa kepabeanan dan dokumen,2027-02,258225000.000000
+L2.E1.HPP_JASA,v=jasa kepabeanan dan dokumen,2027-02,113019160.540000
+L2.E1.PDPT_JASA,v=jasa agen tujuan,2027-02,144870000.000000
+L2.E1.HPP_JASA,v=jasa agen tujuan,2027-02,93114112.560000
+L2.E1.PDPT_JASA,v=jasa handling konsolidasi,2027-02,89369600.000000
+L2.E1.HPP_JASA,v=jasa handling konsolidasi,2027-02,19745565.190400
+L3.OPS39.CW_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-03,18000.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-03,36000000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut FCL|c=pelanggan kontrak,2027-03,32400000.000000
+L2.E6.VOL_SENDIRI,v=laut FCL|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=laut FCL|c=pelanggan kontrak,2027-03,2376000000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut FCL|c=pelanggan kontrak,2027-03,29700000.000000
+L2.E6.DISKON,v=laut FCL|c=pelanggan kontrak,2027-03,47520000.000000
+L2.E6.PDPT_NETO,v=laut FCL|c=pelanggan kontrak,2027-03,2358180000.000000
+L3.OPS39.CW_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-03,16500.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-03,37950000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut FCL|c=pelanggan spot,2027-03,31350000.000000
+L2.E6.VOL_SENDIRI,v=laut FCL|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=laut FCL|c=pelanggan spot,2027-03,1062600000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut FCL|c=pelanggan spot,2027-03,18200000.000000
+L2.E6.DISKON,v=laut FCL|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_NETO,v=laut FCL|c=pelanggan spot,2027-03,1106000000.000000
+L2.E6.SEWA_VENDOR,v=laut FCL,2027-03,3016200000.000000
+L2.E6.UNIT_HARI_SIAP,v=laut FCL,2027-03,0.000000
+L2.E6.JARAK_TOTAL,v=laut FCL,2027-03,0.000000
+L2.E6.BEBAN_SERVIS,v=laut FCL,2027-03,0.000000
+L2.E6.BEBAN_UJ,v=laut FCL,2027-03,0.000000
+L2.E6.UPAH_ARMADA,v=laut FCL,2027-03,0.000000
+L2.E6.OVH_ARMADA,v=laut FCL,2027-03,0.000000
+L2.E6.HPP,v=laut FCL,2027-03,3016200000.000000
+L2.E6.PAKAI,v=laut FCL|m=solar,2027-03,0.000000
+L2.E6.PAKAI,v=laut FCL|m=pelumas dan ban,2027-03,0.000000
+L3.OPS39.GP_PER_KG,v=laut FCL,2027-03,138.137527
+L3.OPS39.CW_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,4000.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,2080000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,1520000.000000
+L2.E6.VOL_SENDIRI,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,322400000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,23250000.000000
+L2.E6.DISKON,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.PDPT_NETO,v=laut LCL konsolidasi|c=pelanggan kontrak,2027-03,345650000.000000
+L3.OPS39.CW_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,3200.000000
+L3.OPS39.HARGA_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,1920000.000000
+L3.OPS39.BUY_SHIPMENT,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,1216000.000000
+L2.E6.VOL_SENDIRI,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,192000000.000000
+L2.E6.PDPT_TAMBAHAN,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,20000000.000000
+L2.E6.DISKON,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_NETO,v=laut LCL konsolidasi|c=pelanggan spot,2027-03,212000000.000000
+L2.E6.SEWA_VENDOR,v=laut LCL konsolidasi,2027-03,357200000.000000
+L2.E6.UNIT_HARI_SIAP,v=laut LCL konsolidasi,2027-03,0.000000
+L2.E6.JARAK_TOTAL,v=laut LCL konsolidasi,2027-03,0.000000
+L2.E6.BEBAN_SERVIS,v=laut LCL konsolidasi,2027-03,0.000000
+L2.E6.BEBAN_UJ,v=laut LCL konsolidasi,2027-03,0.000000
+L2.E6.UPAH_ARMADA,v=laut LCL konsolidasi,2027-03,0.000000
+L2.E6.OVH_ARMADA,v=laut LCL konsolidasi,2027-03,0.000000
+L2.E6.HPP,v=laut LCL konsolidasi,2027-03,357200000.000000
+L2.E6.PAKAI,v=laut LCL konsolidasi|m=solar,2027-03,0.000000
+L2.E6.PAKAI,v=laut LCL konsolidasi|m=pelumas dan ban,2027-03,0.000000
+L3.OPS39.GP_PER_KG,v=laut LCL konsolidasi,2027-03,109.177560
+L3.OPS39.CW_SHIPMENT,v=udara|c=pelanggan kontrak,2027-03,260.000000
+L3.OPS39.HARGA_SHIPMENT,v=udara|c=pelanggan kontrak,2027-03,11960000.000000
+L3.OPS39.BUY_SHIPMENT,v=udara|c=pelanggan kontrak,2027-03,10270000.000000
+L2.E6.VOL_SENDIRI,v=udara|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=udara|c=pelanggan kontrak,2027-03,908960000.000000
+L2.E6.PDPT_TAMBAHAN,v=udara|c=pelanggan kontrak,2027-03,19000000.000000
+L2.E6.DISKON,v=udara|c=pelanggan kontrak,2027-03,9089600.000000
+L2.E6.PDPT_NETO,v=udara|c=pelanggan kontrak,2027-03,918870400.000000
+L3.OPS39.CW_SHIPMENT,v=udara|c=pelanggan spot,2027-03,267.200000
+L3.OPS39.HARGA_SHIPMENT,v=udara|c=pelanggan spot,2027-03,13894400.000000
+L3.OPS39.BUY_SHIPMENT,v=udara|c=pelanggan spot,2027-03,10955200.000000
+L2.E6.VOL_SENDIRI,v=udara|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=udara|c=pelanggan spot,2027-03,625248000.000000
+L2.E6.PDPT_TAMBAHAN,v=udara|c=pelanggan spot,2027-03,13500000.000000
+L2.E6.DISKON,v=udara|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_NETO,v=udara|c=pelanggan spot,2027-03,636872256.000000
+L2.E6.SEWA_VENDOR,v=udara,2027-03,1273504000.000000
+L2.E6.UNIT_HARI_SIAP,v=udara,2027-03,0.000000
+L2.E6.JARAK_TOTAL,v=udara,2027-03,0.000000
+L2.E6.BEBAN_SERVIS,v=udara,2027-03,0.000000
+L2.E6.BEBAN_UJ,v=udara,2027-03,0.000000
+L2.E6.UPAH_ARMADA,v=udara,2027-03,0.000000
+L2.E6.OVH_ARMADA,v=udara,2027-03,0.000000
+L2.E6.HPP,v=udara,2027-03,1273504000.000000
+L2.E6.PAKAI,v=udara|m=solar,2027-03,0.000000
+L2.E6.PAKAI,v=udara|m=pelumas dan ban,2027-03,0.000000
+L3.OPS39.GP_PER_KG,v=udara,2027-03,4424.413650
+L3.OPS39.CW_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-03,3200.000000
+L3.OPS39.HARGA_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-03,4000000.000000
+L3.OPS39.BUY_SHIPMENT,v=darat dan domestik|c=pelanggan kontrak,2027-03,3264000.000000
+L2.E6.VOL_SENDIRI,v=darat dan domestik|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=darat dan domestik|c=pelanggan kontrak,2027-03,472000000.000000
+L2.E6.PDPT_TAMBAHAN,v=darat dan domestik|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.DISKON,v=darat dan domestik|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.PDPT_NETO,v=darat dan domestik|c=pelanggan kontrak,2027-03,472000000.000000
+L3.OPS39.CW_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-03,3500.000000
+L3.OPS39.HARGA_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-03,4900000.000000
+L3.OPS39.BUY_SHIPMENT,v=darat dan domestik|c=pelanggan spot,2027-03,3710000.000000
+L2.E6.VOL_SENDIRI,v=darat dan domestik|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_KOTOR,v=darat dan domestik|c=pelanggan spot,2027-03,274400000.000000
+L2.E6.PDPT_TAMBAHAN,v=darat dan domestik|c=pelanggan spot,2027-03,5600000.000000
+L2.E6.DISKON,v=darat dan domestik|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_NETO,v=darat dan domestik|c=pelanggan spot,2027-03,280000000.000000
+L2.E6.SEWA_VENDOR,v=darat dan domestik,2027-03,592912000.000000
+L2.E6.UNIT_HARI_SIAP,v=darat dan domestik,2027-03,0.000000
+L2.E6.JARAK_TOTAL,v=darat dan domestik,2027-03,0.000000
+L2.E6.BEBAN_SERVIS,v=darat dan domestik,2027-03,0.000000
+L2.E6.BEBAN_UJ,v=darat dan domestik,2027-03,0.000000
+L2.E6.UPAH_ARMADA,v=darat dan domestik,2027-03,0.000000
+L2.E6.OVH_ARMADA,v=darat dan domestik,2027-03,0.000000
+L2.E6.HPP,v=darat dan domestik,2027-03,592912000.000000
+L2.E6.PAKAI,v=darat dan domestik|m=solar,2027-03,0.000000
+L2.E6.PAKAI,v=darat dan domestik|m=pelumas dan ban,2027-03,0.000000
+L3.OPS39.GP_PER_KG,v=darat dan domestik,2027-03,136.462515
+L3.OPS39.CW_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,2000.000000
+L3.OPS39.HARGA_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,1300000.000000
+L3.OPS39.BUY_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,1120000.000000
+L2.E6.VOL_SENDIRI,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,182.000000
+L2.E6.PDPT_KOTOR,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,364000000.000000
+L2.E6.PDPT_TAMBAHAN,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.DISKON,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,0.000000
+L2.E6.PDPT_NETO,v=pickup dan trucking lokal|c=pelanggan kontrak,2027-03,364000000.000000
+L3.OPS39.CW_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,1800.000000
+L3.OPS39.HARGA_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,1350000.000000
+L3.OPS39.BUY_SHIPMENT,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,1044000.000000
+L2.E6.VOL_SENDIRI,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,67.500000
+L2.E6.PDPT_KOTOR,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,182250000.000000
+L2.E6.PDPT_TAMBAHAN,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,0.000000
+L2.E6.DISKON,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,0.000000
+L2.E6.PDPT_NETO,v=pickup dan trucking lokal|c=pelanggan spot,2027-03,182250000.000000
+L2.E6.SEWA_VENDOR,v=pickup dan trucking lokal,2027-03,180230000.000000
+L2.E6.UNIT_HARI_SIAP,v=pickup dan trucking lokal,2027-03,212.000000
+L2.E6.JARAK_TOTAL,v=pickup dan trucking lokal,2027-03,19837.500000
+L2.E6.BEBAN_SERVIS,v=pickup dan trucking lokal,2027-03,8282370.397875
+L2.E6.BEBAN_UJ,v=pickup dan trucking lokal,2027-03,16223422.122900
+L2.E6.UPAH_ARMADA,v=pickup dan trucking lokal,2027-03,106404212.250000
+L2.E6.OVH_ARMADA,v=pickup dan trucking lokal,2027-03,240676716.832769
+L2.E6.HPP,v=pickup dan trucking lokal,2027-03,590213960.685095
+L2.E6.PAKAI,v=pickup dan trucking lokal|m=solar,2027-03,2428.110000
+L2.E6.PAKAI,v=pickup dan trucking lokal|m=pelumas dan ban,2027-03,79.350000
+L3.OPS39.GP_PER_KG,v=pickup dan trucking lokal,2027-03,-27.878225
+L2.E6.BELI_UNIT,m=solar,2027-03,2394.541659
+L2.E6.HARGA_RATA,m=solar,2027-03,13147.386858
+L2.E6.SALDO_BAHAN,m=solar,2027-03,4119135.677942
+L2.E6.BELI_UNIT,m=pelumas dan ban,2027-03,72.493721
+L2.E6.HARGA_RATA,m=pelumas dan ban,2027-03,60000.000000
+L2.E6.SALDO_BAHAN,m=pelumas dan ban,2027-03,3839516.129032
+L2.E6.UPAH_VARIABEL,,2027-03,6055875.000000
+L2.E6.UTIL_ARMADA,,2027-03,0.905298
+L2.E6.FAKTOR_SERAP,,2027-03,1.000000
+L2.E6.IDLE,,2027-03,0.000000
+L3.OPS39.M3_KONSOL,c=pelanggan kontrak,2027-03,620.000000
+L2.E1.VOL_JUAL_BP,p=kargo konsolidasi|c=pelanggan kontrak,2027-03,589.000000
+L3.OPS39.M3_KONSOL,c=pelanggan spot,2027-03,320.000000
+L2.E1.VOL_JUAL_BP,p=kargo konsolidasi|c=pelanggan spot,2027-03,288.000000
+L2.E1.BELI_UNIT,p=kargo konsolidasi,2027-03,866.608794
+L2.E1.STOK_UNIT,p=kargo konsolidasi,2027-03,113.161290
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=terima dan cek,2027-03,866.608794
+L2.E1.UTILISASI,s=terima dan cek,2027-03,0.963884
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=simpan dan konsolidasi,2027-03,871.804397
+L2.E1.UTILISASI,s=simpan dan konsolidasi,2027-03,0.598767
+L2.E1.UNIT_AKTIVITAS,p=kargo konsolidasi|s=stuffing dan muat,2027-03,877.000000
+L2.E1.UTILISASI,s=stuffing dan muat,2027-03,0.903051
+L2.E1.UPAH_VARIABEL,,2027-03,8287650.000000
+L2.E1.OVH_GERAK,p=kargo konsolidasi,2027-03,8966012.231800
+L2.E1.FAKTOR_SERAP,,2027-03,1.000000
+L2.E1.IDLE,,2027-03,0.000000
+L2.E1.BIAYA_LAYAN,p=kargo konsolidasi,2027-03,378218344.805309
+L3.OPS39.VOL_KEPABEANAN,,2027-03,258.500000
+L3.OPS39.VOL_AGEN,,2027-03,193.200000
+L2.E1.PDPT_JASA,v=jasa kepabeanan dan dokumen,2027-03,387750000.000000
+L2.E1.HPP_JASA,v=jasa kepabeanan dan dokumen,2027-03,170557829.013000
+L2.E1.PDPT_JASA,v=jasa agen tujuan,2027-03,212520000.000000
+L2.E1.HPP_JASA,v=jasa agen tujuan,2027-03,137278623.988800
+L2.E1.PDPT_JASA,v=jasa handling konsolidasi,2027-03,140320000.000000
+L2.E1.HPP_JASA,v=jasa handling konsolidasi,2027-03,31157700.113400

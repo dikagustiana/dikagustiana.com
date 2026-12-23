@@ -1,0 +1,527 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.003
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-02,0.04
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,2
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0054
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,4
+L1.9.HARI_BAYAR_BPJS,,*,12
+L1.12.HARI_AKRUAL,,*,6
+L1.9.UKUR_ULANG,,2027-03,5000000
+L1.18.PORSI_ENTITAS,,*,0.25
+L1.12.TUJUAN_SEWA,l=genset sewa,*,PABRIK
+L1.12.MULAI_SEWA,l=genset sewa,*,2027-02
+L1.12.MASA_SEWA,l=genset sewa,*,24
+L1.12.DISKONTO,l=genset sewa,*,0.12
+L1.12.MASA_MANFAAT,,*,12
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.9.HC_DASAR,k=LANGSUNG,*,150
+L1.9.GAJI_POKOK,k=LANGSUNG,*,6200000
+L1.9.TUNJANGAN,k=LANGSUNG,*,900000
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,70
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4400000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,500000
+L1.9.HC_DASAR,k=STAF_PABRIK,*,16
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,12000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,2000000
+L1.9.HC_DASAR,k=JUAL,*,6
+L1.9.GAJI_POKOK,k=JUAL,*,7500000
+L1.9.TUNJANGAN,k=JUAL,*,1500000
+L1.9.HC_DASAR,k=UMUM,*,24
+L1.9.GAJI_POKOK,k=UMUM,*,10000000
+L1.9.TUNJANGAN,k=UMUM,*,2500000
+L1.9.TARIF_JAM_HARIAN,,*,32000
+L1.9.IMBALAN_KERJA,,2027-01,20000000
+L1.9.IMBALAN_KERJA,,2027-02,20000000
+L1.9.IMBALAN_KERJA,,2027-03,20000000
+L1.9.BAYAR_PESANGON,,2027-02,15000000
+L1.10.UTIL_KANTOR_DASAR,d=keuangan dan umum,*,8000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,35000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,6000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,25000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,6000000
+L1.10.PERJALANAN_DASAR,d=keuangan dan umum,*,4000000
+L1.10.IZIN_DASAR,d=keuangan dan umum,*,8000000
+L1.18.BIAYA_BERSAMA,,2027-01,60000000
+L1.18.BIAYA_BERSAMA,,2027-02,60000000
+L1.18.BIAYA_BERSAMA,,2027-03,60000000
+L1.12.PROVISI_BEBAN,,2027-01,25000000
+L1.12.PROVISI_PAKAI,,2027-03,10000000
+L1.15.LAIN_LAIN,,2027-02,4000000
+L1.15.PDPT_BUNGA,,2027-01,2500000
+L1.15.PDPT_BUNGA,,2027-02,2500000
+L1.15.PDPT_BUNGA,,2027-03,2500000
+L1.8.KOMISI_PCT,c=asuransi swasta,*,0.02
+L1.8.PROMOSI_DASAR,,*,45000000
+L1.8.LISTING,c=pasien umum,2027-03,12000000
+L1.14.CKPN_PCT,c=pasien BPJS,*,0.01
+L1.14.DSO,c=pasien BPJS,*,35
+L1.13.PORSI_KENA_PPN,c=pasien BPJS,*,0
+L1.14.CKPN_PCT,c=asuransi swasta,*,0.01
+L1.14.DSO,c=asuransi swasta,*,40
+L1.13.PORSI_KENA_PPN,c=asuransi swasta,*,0
+L1.14.CKPN_PCT,c=perusahaan,*,0.02
+L1.14.DSO,c=perusahaan,*,45
+L1.13.PORSI_KENA_PPN,c=perusahaan,*,0
+L1.14.CKPN_PCT,c=pasien umum,*,0.005
+L1.14.DSO,c=pasien umum,*,2
+L1.13.PORSI_KENA_PPN,c=pasien umum,*,0
+L1.13.PORSI_PPN_MASUKAN,,*,0
+L1.14.DPO_BAHAN,,*,35
+L1.14.DPO_LAIN,,*,25
+L1.11.TUJUAN,a=gedung rumah sakit,*,PABRIK
+L1.11.UMUR,a=gedung rumah sakit,*,360
+L1.11.TGL,a=gedung rumah sakit,*,2016-01
+L1.11.HARGA_AWAL,a=gedung rumah sakit,*,110000000000
+L1.11.AKUM_AWAL,a=gedung rumah sakit,*,40333333333
+L1.11.TUJUAN,a=alat medis dan instalasi gedung,*,PABRIK
+L1.11.UMUR,a=alat medis dan instalasi gedung,*,96
+L1.11.NILAI_SISA,a=alat medis dan instalasi gedung,*,2000000000
+L1.11.TGL,a=alat medis dan instalasi gedung,*,2022-01
+L1.11.HARGA_AWAL,a=alat medis dan instalasi gedung,*,36000000000
+L1.11.AKUM_AWAL,a=alat medis dan instalasi gedung,*,21000000000
+L1.11.TUJUAN,a=CT scan baru,*,PABRIK
+L1.11.UMUR,a=CT scan baru,*,96
+L1.11.TUJUAN,a=kendaraan operasional,*,JUAL
+L1.11.UMUR,a=kendaraan operasional,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional,*,60000000
+L1.11.TGL,a=kendaraan operasional,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional,*,480000000
+L1.11.AKUM_AWAL,a=kendaraan operasional,*,210000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,48
+L1.11.TGL,a=peralatan kantor,*,2024-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,600000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,375000000
+L1.11.CAPEX,a=CT scan baru,2027-01,3000000000
+L1.11.CAPEX,a=CT scan baru,2027-02,5000000000
+L1.11.BULAN_SIAP,a=CT scan baru,*,2027-03
+L1.11.BULAN_LEPAS,a=kendaraan operasional,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional,2027-03,260000000
+L1.12.PREPAID_BAYAR,,2027-01,240000000
+L1.12.BAYAR_SEWA,l=genset sewa,2027-02,25000000
+L1.12.BAYAR_SEWA,l=genset sewa,2027-03,25000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.1
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=rekening koran,*,0.12
+L1.12.ANGSURAN,f=kredit investasi,2027-01,600000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,600000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,600000000
+L1.12.PLAFON,f=rekening koran,*,6000000000
+L1.12.KAS_MIN,,*,2000000000
+L1.13.PPH25,,2027-01,450000000
+L1.13.KOREKSI,,2027-01,15000000
+L1.13.PPH25,,2027-02,450000000
+L1.13.KOREKSI,,2027-02,15000000
+L1.13.PPH25,,2027-03,450000000
+L1.13.KOREKSI,,2027-03,15000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,30000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,32000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,31000000
+L1.13.BAYAR_PPH29,,2027-03,300000000
+L1.13.DIVIDEN,,2027-03,2500000000
+L2.E5.BASIS_UPAH,t=kamar kelas standar,*,BULANAN
+L2.E5.BASIS_UPAH,t=kamar kelas menengah,*,BULANAN
+L2.E5.BASIS_UPAH,t=kamar kelas utama,*,BULANAN
+L2.E5.BASIS_UPAH,t=ruang intensif,*,JAM
+L2.E5.LUAS_UNIT,t=kamar kelas standar,*,9
+L2.E5.LUAS_UNIT,t=kamar kelas menengah,*,14
+L2.E5.LUAS_UNIT,t=kamar kelas utama,*,22
+L2.E5.LUAS_UNIT,t=ruang intensif,*,18
+L2.E5.JAM_ALAT_UNIT,t=kamar kelas standar,*,6
+L2.E5.JAM_ALAT_UNIT,t=kamar kelas menengah,*,8
+L2.E5.JAM_ALAT_UNIT,t=kamar kelas utama,*,10
+L2.E5.JAM_ALAT_UNIT,t=ruang intensif,*,24
+L2.E5.JAM_ORANG_HARI,,*,8
+L2.E5.HC_HARIAN,,*,6
+L2.E5.RESEP_LAYANAN,q=tindakan keperawatan harian|m=BMHP bangsal,*,0.5
+L2.E5.ENERGI_UNIT_Q,q=tindakan keperawatan harian|j=listrik bangsal,*,0.3
+L2.E5.HARI_BELUM_TAGIH,c=pasien BPJS,*,6
+L2.E5.HARI_BELUM_TAGIH,c=asuransi swasta,*,3
+L2.E5.HARI_BELUM_TAGIH,c=perusahaan,*,3
+L2.E5.DEPOSIT_TERIMA,c=pasien umum,2027-01,180000000
+L2.E5.DEPOSIT_TERIMA,c=pasien umum,2027-02,130000000
+L2.E5.DEPOSIT_TERIMA,c=pasien umum,2027-03,210000000
+L2.E5.DEPOSIT_KEMBALI,c=pasien umum,2027-01,170000000
+L2.E5.DEPOSIT_KEMBALI,c=pasien umum,2027-02,140000000
+L2.E5.DEPOSIT_KEMBALI,c=pasien umum,2027-03,190000000
+L2.E5.TERIMA_MUKA,c=perusahaan,2027-01,120000000
+L2.E5.MASA_MUKA,c=perusahaan,*,6
+L2.E5.BEBAN_JUAL_LAIN,c=asuransi swasta,2027-01,6000000
+L2.E5.BEBAN_JUAL_LAIN,c=asuransi swasta,2027-02,5000000
+L2.E5.BEBAN_JUAL_LAIN,c=asuransi swasta,2027-03,7000000
+L2.E5.POOL_LISTRIK_DASAR,,*,55000000
+L2.E5.POOL_PEML_ALAT_DASAR,,*,30000000
+L2.E5.POOL_MUTU_DASAR,,*,15000000
+L2.E5.POOL_LISTRIK_TARIF,,*,900
+L2.E5.POOL_AIR_TARIF,,*,6000
+L2.E5.POOL_PEML_ALAT_TARIF,,*,300
+L2.E5.POOL_VAR_PCT,g=SDM tidak langsung,*,0.25
+L2.E5.POOL_VAR_PCT,g=listrik fasilitas,*,0.5
+L2.E5.POOL_VAR_PCT,g=air dan utilitas,*,0.4
+L2.E5.POOL_VAR_PCT,g=pemeliharaan peralatan,*,0.3
+L2.E5.POOL_VAR_PCT,g=kebersihan dan keamanan,*,0.2
+L2.E8.JAM_LEMBUR,r=dokter spesialis,*,40
+L2.E8.JAM_LEMBUR,r=perawat poli dan penunjang,*,300
+L2.E8.HC_HARIAN_R,r=perawat poli dan penunjang,*,4
+L2.E8.JAM_LEMBUR,r=analis dan radiografer,*,120
+L2.E8.HC_HARIAN_R,r=analis dan radiografer,*,2
+L2.E8.ULANG_PCT,p=pemeriksaan laboratorium,*,0.02
+L2.E8.ULANG_PCT,p=pemeriksaan radiologi,*,0.03
+L2.E8.QC_PCT,p=pemeriksaan laboratorium,*,0.05
+L2.E8.QC_PCT,p=tindakan operasi,*,0.1
+L2.E8.TUNGGU_PCT,p=kunjungan rawat jalan,*,0.08
+L2.E8.VOL_TAK_TAGIH,p=kunjungan rawat jalan|c=pasien umum,2027-01,60
+L2.E8.VOL_TAK_TAGIH,p=kunjungan rawat jalan|c=pasien umum,2027-02,50
+L2.E8.VOL_TAK_TAGIH,p=kunjungan rawat jalan|c=pasien umum,2027-03,70
+L2.E8.UM_KONTRAK_TERIMA,c=perusahaan,2027-01,300000000
+L2.E8.BIAYA_LAIN,p=tindakan operasi,2027-02,15000000
+L2.E8.POOL_KENDARAAN_DASAR,,*,18000000
+L2.E8.POOL_UTIL_OPS_DASAR,,*,35000000
+L2.E8.POOL_ASURANSI_OPS_DASAR,,*,25000000
+L2.E8.POOL_PELATIHAN_DASAR,,*,12000000
+L2.E8.POOL_PEML_FASILITAS_DASAR,,*,15000000
+L2.E8.POOL_PEML_ALAT_TARIF,,*,25000
+L2.E8.POOL_KENDARAAN_TARIF,,*,1500
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-01,18000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-02,18000
+L2.E8.POOL_UTIL_OPS_TARIF,,2027-03,19000
+L2.E8.POOL_VAR_PCT,g=upah tidak langsung,*,0.2
+L2.E8.POOL_VAR_PCT,g=pemeliharaan dan kalibrasi peralatan,*,0.4
+L2.E8.POOL_VAR_PCT,g=kendaraan operasional,*,0.5
+L2.E8.POOL_VAR_PCT,g=utilitas operasi,*,0.5
+L2.E8.LUAS_JASA,p=kunjungan rawat jalan,*,900
+L2.E8.LUAS_JASA,p=pemeriksaan laboratorium,*,300
+L2.E8.LUAS_JASA,p=pemeriksaan radiologi,*,350
+L2.E8.LUAS_JASA,p=tindakan operasi,*,600
+L2.E8.LUAS_JASA,p=resep farmasi,*,250
+L3.OPS49.PORSI_BERSAMA_E5,,*,0.45
+L3.OPS49.PORSI_BERSAMA_E8,,*,0.55
+L3.OPS49.TEMPAT_TIDUR,t=kamar kelas standar,*,80
+L3.OPS49.TEMPAT_TIDUR,t=kamar kelas menengah,*,40
+L3.OPS49.TEMPAT_TIDUR,t=kamar kelas utama,*,20
+L3.OPS49.TEMPAT_TIDUR,t=ruang intensif,*,10
+L3.OPS49.TT_TUTUP,t=kamar kelas menengah,2027-01,0
+L3.OPS49.TT_TUTUP,t=kamar kelas menengah,2027-02,8
+L3.OPS49.TT_TUTUP,t=kamar kelas menengah,2027-03,0
+L3.OPS49.ADMISI,t=kamar kelas standar|c=pasien BPJS,2027-01,399
+L3.OPS49.ADMISI,t=kamar kelas standar|c=pasien BPJS,2027-02,297
+L3.OPS49.ADMISI,t=kamar kelas standar|c=pasien BPJS,2027-03,456
+L3.OPS49.ADMISI,t=kamar kelas standar|c=pasien umum,2027-01,57
+L3.OPS49.ADMISI,t=kamar kelas standar|c=pasien umum,2027-02,40
+L3.OPS49.ADMISI,t=kamar kelas standar|c=pasien umum,2027-03,64
+L3.OPS49.ADMISI,t=kamar kelas standar|c=perusahaan,2027-01,24
+L3.OPS49.ADMISI,t=kamar kelas standar|c=perusahaan,2027-02,16
+L3.OPS49.ADMISI,t=kamar kelas standar|c=perusahaan,2027-03,27
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=pasien BPJS,2027-01,96
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=pasien BPJS,2027-02,50
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=pasien BPJS,2027-03,112
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=asuransi swasta,2027-01,83
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=asuransi swasta,2027-02,50
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=asuransi swasta,2027-03,97
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=perusahaan,2027-01,52
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=perusahaan,2027-02,32
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=perusahaan,2027-03,63
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=pasien umum,2027-01,39
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=pasien umum,2027-02,23
+L3.OPS49.ADMISI,t=kamar kelas menengah|c=pasien umum,2027-03,45
+L3.OPS49.ADMISI,t=kamar kelas utama|c=asuransi swasta,2027-01,82
+L3.OPS49.ADMISI,t=kamar kelas utama|c=asuransi swasta,2027-02,58
+L3.OPS49.ADMISI,t=kamar kelas utama|c=asuransi swasta,2027-03,99
+L3.OPS49.ADMISI,t=kamar kelas utama|c=perusahaan,2027-01,47
+L3.OPS49.ADMISI,t=kamar kelas utama|c=perusahaan,2027-02,34
+L3.OPS49.ADMISI,t=kamar kelas utama|c=perusahaan,2027-03,58
+L3.OPS49.ADMISI,t=kamar kelas utama|c=pasien umum,2027-01,26
+L3.OPS49.ADMISI,t=kamar kelas utama|c=pasien umum,2027-02,18
+L3.OPS49.ADMISI,t=kamar kelas utama|c=pasien umum,2027-03,32
+L3.OPS49.ADMISI,t=ruang intensif|c=pasien BPJS,2027-01,25
+L3.OPS49.ADMISI,t=ruang intensif|c=pasien BPJS,2027-02,18
+L3.OPS49.ADMISI,t=ruang intensif|c=pasien BPJS,2027-03,36
+L3.OPS49.ADMISI,t=ruang intensif|c=asuransi swasta,2027-01,15
+L3.OPS49.ADMISI,t=ruang intensif|c=asuransi swasta,2027-02,11
+L3.OPS49.ADMISI,t=ruang intensif|c=asuransi swasta,2027-03,21
+L3.OPS49.ADMISI,t=ruang intensif|c=perusahaan,2027-01,8
+L3.OPS49.ADMISI,t=ruang intensif|c=perusahaan,2027-02,5
+L3.OPS49.ADMISI,t=ruang intensif|c=perusahaan,2027-03,10
+L3.OPS49.ADMISI,t=ruang intensif|c=pasien umum,2027-01,6
+L3.OPS49.ADMISI,t=ruang intensif|c=pasien umum,2027-02,4
+L3.OPS49.ADMISI,t=ruang intensif|c=pasien umum,2027-03,8
+L3.OPS49.ALOS,t=kamar kelas standar,*,4
+L3.OPS49.ALOS,t=kamar kelas menengah,*,3.6
+L3.OPS49.ALOS,t=kamar kelas utama,*,3.2
+L3.OPS49.ALOS,t=ruang intensif,*,5
+L3.OPS49.TARIF_KAMAR,t=kamar kelas standar|c=pasien BPJS,*,300000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas standar|c=pasien umum,*,380000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas standar|c=perusahaan,*,360000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas menengah|c=pasien BPJS,*,520000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas menengah|c=asuransi swasta,*,650000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas menengah|c=perusahaan,*,620000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas menengah|c=pasien umum,*,600000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas utama|c=asuransi swasta,*,1250000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas utama|c=perusahaan,*,1200000
+L3.OPS49.TARIF_KAMAR,t=kamar kelas utama|c=pasien umum,*,1150000
+L3.OPS49.TARIF_KAMAR,t=ruang intensif|c=pasien BPJS,*,1800000
+L3.OPS49.TARIF_KAMAR,t=ruang intensif|c=asuransi swasta,*,2600000
+L3.OPS49.TARIF_KAMAR,t=ruang intensif|c=perusahaan,*,2500000
+L3.OPS49.TARIF_KAMAR,t=ruang intensif|c=pasien umum,*,2400000
+L3.OPS49.DISKON_KAMAR,t=kamar kelas menengah|c=asuransi swasta,*,0.05
+L3.OPS49.DISKON_KAMAR,t=kamar kelas utama|c=asuransi swasta,*,0.05
+L3.OPS49.DISKON_KAMAR,t=ruang intensif|c=asuransi swasta,*,0.03
+L3.OPS49.DISKON_KAMAR,t=kamar kelas standar|c=perusahaan,*,0.05
+L3.OPS49.DISKON_KAMAR,t=kamar kelas menengah|c=perusahaan,*,0.07
+L3.OPS49.DISKON_KAMAR,t=kamar kelas utama|c=perusahaan,*,0.07
+L3.OPS49.DISKON_KAMAR,t=ruang intensif|c=perusahaan,*,0.05
+L3.OPS49.TARIF_PAKET_KASUS,t=kamar kelas standar|c=pasien BPJS,*,1050000
+L3.OPS49.TARIF_PAKET_KASUS,t=kamar kelas menengah|c=pasien BPJS,*,1650000
+L3.OPS49.TARIF_PAKET_KASUS,t=ruang intensif|c=pasien BPJS,*,7650000
+L3.OPS49.KLAIM_DITOLAK,t=kamar kelas standar|c=pasien BPJS,*,0.02
+L3.OPS49.KLAIM_DITOLAK,t=kamar kelas menengah|c=pasien BPJS,*,0.02
+L3.OPS49.KLAIM_DITOLAK,t=ruang intensif|c=pasien BPJS,*,0.03
+L3.OPS49.KLAIM_DITOLAK,t=kamar kelas menengah|c=asuransi swasta,*,0.01
+L3.OPS49.KLAIM_DITOLAK,t=kamar kelas utama|c=asuransi swasta,*,0.01
+L3.OPS49.KLAIM_DITOLAK,t=ruang intensif|c=asuransi swasta,*,0.015
+L3.OPS49.VISITE_PER_HARI,q=visite dokter rawat inap|t=kamar kelas standar,*,1
+L3.OPS49.VISITE_PER_HARI,q=visite dokter rawat inap|t=kamar kelas menengah,*,1
+L3.OPS49.VISITE_PER_HARI,q=visite dokter rawat inap|t=kamar kelas utama,*,1
+L3.OPS49.VISITE_PER_HARI,q=visite dokter rawat inap|t=ruang intensif,*,2
+L3.OPS49.VISITE_PER_HARI,q=tindakan keperawatan harian|t=kamar kelas standar,*,3
+L3.OPS49.VISITE_PER_HARI,q=tindakan keperawatan harian|t=kamar kelas menengah,*,3
+L3.OPS49.VISITE_PER_HARI,q=tindakan keperawatan harian|t=kamar kelas utama,*,3
+L3.OPS49.VISITE_PER_HARI,q=tindakan keperawatan harian|t=ruang intensif,*,8
+L3.OPS49.TARIF_VISITE,q=visite dokter rawat inap|c=pasien BPJS,*,110000
+L3.OPS49.TARIF_VISITE,q=visite dokter rawat inap|c=asuransi swasta,*,180000
+L3.OPS49.TARIF_VISITE,q=visite dokter rawat inap|c=perusahaan,*,170000
+L3.OPS49.TARIF_VISITE,q=visite dokter rawat inap|c=pasien umum,*,160000
+L3.OPS49.TARIF_VISITE,q=tindakan keperawatan harian|c=pasien BPJS,*,35000
+L3.OPS49.TARIF_VISITE,q=tindakan keperawatan harian|c=asuransi swasta,*,60000
+L3.OPS49.TARIF_VISITE,q=tindakan keperawatan harian|c=perusahaan,*,55000
+L3.OPS49.TARIF_VISITE,q=tindakan keperawatan harian|c=pasien umum,*,50000
+L3.OPS49.RASIO_JASA_VISITE,q=visite dokter rawat inap,*,0.6
+L3.OPS49.RASIO_JASA_VISITE,q=tindakan keperawatan harian,*,0
+L3.OPS49.JAM_PERAWAT_HARI,t=kamar kelas standar,*,2.4
+L3.OPS49.JAM_PERAWAT_HARI,t=kamar kelas menengah,*,3
+L3.OPS49.JAM_PERAWAT_HARI,t=kamar kelas utama,*,3.6
+L3.OPS49.JAM_PERAWAT_HARI,t=ruang intensif,*,10
+L3.OPS49.BMHP_HARI,t=kamar kelas standar|m=BMHP bangsal,*,2.5
+L3.OPS49.BMHP_HARI,t=kamar kelas standar|m=makanan pasien,*,3
+L3.OPS49.BMHP_HARI,t=kamar kelas menengah|m=BMHP bangsal,*,3
+L3.OPS49.BMHP_HARI,t=kamar kelas menengah|m=makanan pasien,*,3
+L3.OPS49.BMHP_HARI,t=kamar kelas utama|m=BMHP bangsal,*,3.5
+L3.OPS49.BMHP_HARI,t=kamar kelas utama|m=makanan pasien,*,3
+L3.OPS49.BMHP_HARI,t=ruang intensif|m=BMHP bangsal,*,10
+L3.OPS49.BMHP_HARI,t=ruang intensif|m=makanan pasien,*,1
+L3.OPS49.HARGA_BMHP_BANGSAL,m=BMHP bangsal,*,14000
+L3.OPS49.HARGA_BMHP_BANGSAL,m=makanan pasien,2027-01,32000
+L3.OPS49.HARGA_BMHP_BANGSAL,m=makanan pasien,2027-02,32000
+L3.OPS49.HARGA_BMHP_BANGSAL,m=makanan pasien,2027-03,33500
+L3.OPS49.HARI_STOK_BANGSAL,m=BMHP bangsal,*,20
+L3.OPS49.HARI_STOK_BANGSAL,m=makanan pasien,*,3
+L3.OPS49.ENERGI_HARI,t=kamar kelas standar|j=listrik bangsal,*,10
+L3.OPS49.ENERGI_HARI,t=kamar kelas standar|j=gas medis,*,0.3
+L3.OPS49.ENERGI_HARI,t=kamar kelas menengah|j=listrik bangsal,*,16
+L3.OPS49.ENERGI_HARI,t=kamar kelas menengah|j=gas medis,*,0.3
+L3.OPS49.ENERGI_HARI,t=kamar kelas utama|j=listrik bangsal,*,24
+L3.OPS49.ENERGI_HARI,t=kamar kelas utama|j=gas medis,*,0.4
+L3.OPS49.ENERGI_HARI,t=ruang intensif|j=listrik bangsal,*,55
+L3.OPS49.ENERGI_HARI,t=ruang intensif|j=gas medis,*,5
+L3.OPS49.HARGA_ENERGI_RS,j=listrik bangsal,*,1450
+L3.OPS49.HARGA_ENERGI_RS,j=gas medis,*,22000
+L3.OPS49.BOR_NORMAL,,*,0.72
+L3.OPS49.POOL_AIR_RS,,*,35000000
+L3.OPS49.POOL_BANGUNAN_RS,,*,40000000
+L3.OPS49.POOL_BERSIH_RS,,*,65000000
+L3.OPS49.POOL_ASURANSI_RS,,*,18000000
+L3.OPS49.PORSI_PERAN,r=dokter spesialis,*,0.1
+L3.OPS49.JAM_KERJA_ORANG,r=dokter spesialis,*,6
+L3.OPS49.HARI_ABSEN_RS,r=dokter spesialis,*,1
+L3.OPS49.PORSI_PERAN,r=perawat poli dan penunjang,*,0.25
+L3.OPS49.JAM_KERJA_ORANG,r=perawat poli dan penunjang,*,7
+L3.OPS49.HARI_ABSEN_RS,r=perawat poli dan penunjang,*,1.5
+L3.OPS49.PORSI_PERAN,r=analis dan radiografer,*,0.11
+L3.OPS49.JAM_KERJA_ORANG,r=analis dan radiografer,*,7
+L3.OPS49.HARI_ABSEN_RS,r=analis dan radiografer,*,1
+L3.OPS49.JAM_PER_LAYANAN,p=kunjungan rawat jalan|r=dokter spesialis,*,0.12
+L3.OPS49.JAM_PER_LAYANAN,p=kunjungan rawat jalan|r=perawat poli dan penunjang,*,0.25
+L3.OPS49.JAM_PER_LAYANAN,p=pemeriksaan laboratorium|r=analis dan radiografer,*,0.12
+L3.OPS49.JAM_PER_LAYANAN,p=pemeriksaan radiologi|r=analis dan radiografer,*,0.4
+L3.OPS49.JAM_PER_LAYANAN,p=pemeriksaan radiologi|r=dokter spesialis,*,0.08
+L3.OPS49.JAM_PER_LAYANAN,p=tindakan operasi|r=dokter spesialis,*,2
+L3.OPS49.JAM_PER_LAYANAN,p=tindakan operasi|r=perawat poli dan penunjang,*,4.5
+L3.OPS49.JAM_PER_LAYANAN,p=resep farmasi|r=perawat poli dan penunjang,*,0.12
+L3.OPS49.UNIT_ALAT_RS,s=analyzer laboratorium,*,3
+L3.OPS49.UNIT_ALAT_RS,s=alat radiologi,2027-01,2
+L3.OPS49.UNIT_ALAT_RS,s=alat radiologi,2027-02,2
+L3.OPS49.UNIT_ALAT_RS,s=alat radiologi,2027-03,3
+L3.OPS49.UNIT_ALAT_RS,s=kamar operasi,*,3
+L3.OPS49.JAM_ALAT_HARI,s=analyzer laboratorium,*,20
+L3.OPS49.HENTI_ALAT_RS,s=analyzer laboratorium,*,0.05
+L3.OPS49.JAM_ALAT_HARI,s=alat radiologi,*,14
+L3.OPS49.HENTI_ALAT_RS,s=alat radiologi,*,0.08
+L3.OPS49.JAM_ALAT_HARI,s=kamar operasi,*,10
+L3.OPS49.HENTI_ALAT_RS,s=kamar operasi,*,0.1
+L3.OPS49.JAM_ALAT_LAYANAN,p=pemeriksaan laboratorium|s=analyzer laboratorium,*,0.06
+L3.OPS49.JAM_ALAT_LAYANAN,p=pemeriksaan radiologi|s=alat radiologi,*,0.22
+L3.OPS49.JAM_ALAT_LAYANAN,p=tindakan operasi|s=kamar operasi,*,2
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-01,3800
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-02,3100
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-03,4200
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=asuransi swasta,2027-01,1300
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=asuransi swasta,2027-02,1050
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=asuransi swasta,2027-03,1450
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=perusahaan,2027-01,900
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=perusahaan,2027-02,720
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=perusahaan,2027-03,1000
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=pasien umum,2027-01,1100
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=pasien umum,2027-02,880
+L3.OPS49.PERMINTAAN_LAYANAN,p=kunjungan rawat jalan|c=pasien umum,2027-03,1200
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=pasien BPJS,2027-01,5200
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=pasien BPJS,2027-02,4200
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=pasien BPJS,2027-03,5800
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=asuransi swasta,2027-01,2200
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=asuransi swasta,2027-02,1750
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=asuransi swasta,2027-03,2450
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=perusahaan,2027-01,1600
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=perusahaan,2027-02,1250
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=perusahaan,2027-03,1800
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=pasien umum,2027-01,1300
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=pasien umum,2027-02,1050
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan laboratorium|c=pasien umum,2027-03,1450
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=pasien BPJS,2027-01,900
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=pasien BPJS,2027-02,720
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=pasien BPJS,2027-03,1050
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=asuransi swasta,2027-01,420
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=asuransi swasta,2027-02,330
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=asuransi swasta,2027-03,480
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=perusahaan,2027-01,260
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=perusahaan,2027-02,210
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=perusahaan,2027-03,300
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=pasien umum,2027-01,220
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=pasien umum,2027-02,180
+L3.OPS49.PERMINTAAN_LAYANAN,p=pemeriksaan radiologi|c=pasien umum,2027-03,250
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-01,130
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-02,100
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-03,165
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=asuransi swasta,2027-01,70
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=asuransi swasta,2027-02,55
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=asuransi swasta,2027-03,82
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=perusahaan,2027-01,38
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=perusahaan,2027-02,30
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=perusahaan,2027-03,45
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=pasien umum,2027-01,25
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=pasien umum,2027-02,20
+L3.OPS49.PERMINTAAN_LAYANAN,p=tindakan operasi|c=pasien umum,2027-03,30
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=pasien BPJS,2027-01,4600
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=pasien BPJS,2027-02,3700
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=pasien BPJS,2027-03,5100
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=asuransi swasta,2027-01,1900
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=asuransi swasta,2027-02,1500
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=asuransi swasta,2027-03,2100
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=perusahaan,2027-01,1300
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=perusahaan,2027-02,1050
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=perusahaan,2027-03,1450
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=pasien umum,2027-01,1500
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=pasien umum,2027-02,1200
+L3.OPS49.PERMINTAAN_LAYANAN,p=resep farmasi|c=pasien umum,2027-03,1650
+L3.OPS49.DITOLAK_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-01,0
+L3.OPS49.DITOLAK_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-02,0
+L3.OPS49.DITOLAK_LAYANAN,p=tindakan operasi|c=pasien BPJS,2027-03,22
+L3.OPS49.DITOLAK_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-01,0
+L3.OPS49.DITOLAK_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-02,0
+L3.OPS49.DITOLAK_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,2027-03,150
+L3.OPS49.TARIF_LAYANAN_RS,p=kunjungan rawat jalan|c=pasien BPJS,*,190000
+L3.OPS49.TARIF_LAYANAN_RS,p=kunjungan rawat jalan|c=asuransi swasta,*,320000
+L3.OPS49.TARIF_LAYANAN_RS,p=kunjungan rawat jalan|c=perusahaan,*,300000
+L3.OPS49.TARIF_LAYANAN_RS,p=kunjungan rawat jalan|c=pasien umum,*,280000
+L3.OPS49.TARIF_LAYANAN_RS,p=pemeriksaan laboratorium|c=pasien BPJS,*,95000
+L3.OPS49.TARIF_LAYANAN_RS,p=pemeriksaan laboratorium|c=asuransi swasta,*,150000
+L3.OPS49.TARIF_LAYANAN_RS,p=pemeriksaan laboratorium|c=perusahaan,*,140000
+L3.OPS49.TARIF_LAYANAN_RS,p=pemeriksaan laboratorium|c=pasien umum,*,135000
+L3.OPS49.TARIF_LAYANAN_RS,p=pemeriksaan radiologi|c=pasien BPJS,*,300000
+L3.OPS49.TARIF_LAYANAN_RS,p=pemeriksaan radiologi|c=asuransi swasta,*,450000
+L3.OPS49.TARIF_LAYANAN_RS,p=pemeriksaan radiologi|c=perusahaan,*,430000
+L3.OPS49.TARIF_LAYANAN_RS,p=pemeriksaan radiologi|c=pasien umum,*,420000
+L3.OPS49.TARIF_LAYANAN_RS,p=tindakan operasi|c=pasien BPJS,*,7500000
+L3.OPS49.TARIF_LAYANAN_RS,p=tindakan operasi|c=asuransi swasta,*,13000000
+L3.OPS49.TARIF_LAYANAN_RS,p=tindakan operasi|c=perusahaan,*,12500000
+L3.OPS49.TARIF_LAYANAN_RS,p=tindakan operasi|c=pasien umum,*,12000000
+L3.OPS49.TARIF_LAYANAN_RS,p=resep farmasi|c=pasien BPJS,*,140000
+L3.OPS49.TARIF_LAYANAN_RS,p=resep farmasi|c=asuransi swasta,*,230000
+L3.OPS49.TARIF_LAYANAN_RS,p=resep farmasi|c=perusahaan,*,220000
+L3.OPS49.TARIF_LAYANAN_RS,p=resep farmasi|c=pasien umum,*,200000
+L3.OPS49.DISKON_LAYANAN,p=kunjungan rawat jalan|c=asuransi swasta,*,0.05
+L3.OPS49.DISKON_LAYANAN,p=kunjungan rawat jalan|c=perusahaan,*,0.08
+L3.OPS49.DISKON_LAYANAN,p=pemeriksaan laboratorium|c=asuransi swasta,*,0.05
+L3.OPS49.DISKON_LAYANAN,p=pemeriksaan laboratorium|c=perusahaan,*,0.08
+L3.OPS49.DISKON_LAYANAN,p=pemeriksaan radiologi|c=asuransi swasta,*,0.05
+L3.OPS49.DISKON_LAYANAN,p=pemeriksaan radiologi|c=perusahaan,*,0.08
+L3.OPS49.DISKON_LAYANAN,p=tindakan operasi|c=asuransi swasta,*,0.05
+L3.OPS49.DISKON_LAYANAN,p=tindakan operasi|c=perusahaan,*,0.08
+L3.OPS49.DISKON_LAYANAN,p=resep farmasi|c=asuransi swasta,*,0.05
+L3.OPS49.DISKON_LAYANAN,p=resep farmasi|c=perusahaan,*,0.08
+L3.OPS49.TARIF_PAKET_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,*,170000
+L3.OPS49.TARIF_PAKET_LAYANAN,p=pemeriksaan laboratorium|c=pasien BPJS,*,90000
+L3.OPS49.TARIF_PAKET_LAYANAN,p=pemeriksaan radiologi|c=pasien BPJS,*,280000
+L3.OPS49.TARIF_PAKET_LAYANAN,p=tindakan operasi|c=pasien BPJS,*,6600000
+L3.OPS49.TARIF_PAKET_LAYANAN,p=resep farmasi|c=pasien BPJS,*,135000
+L3.OPS49.KLAIM_DITOLAK_LAYANAN,p=kunjungan rawat jalan|c=pasien BPJS,*,0.02
+L3.OPS49.KLAIM_DITOLAK_LAYANAN,p=tindakan operasi|c=pasien BPJS,*,0.03
+L3.OPS49.KLAIM_DITOLAK_LAYANAN,p=resep farmasi|c=pasien BPJS,*,0.02
+L3.OPS49.KLAIM_DITOLAK_LAYANAN,p=tindakan operasi|c=asuransi swasta,*,0.015
+L3.OPS49.KLAIM_DITOLAK_LAYANAN,p=pemeriksaan radiologi|c=asuransi swasta,*,0.01
+L3.OPS49.HARI_BELUM_KLAIM,c=pasien BPJS,*,20
+L3.OPS49.HARI_BELUM_KLAIM,c=asuransi swasta,*,8
+L3.OPS49.HARI_BELUM_KLAIM,c=perusahaan,*,5
+L3.OPS49.HARI_BELUM_KLAIM,c=pasien umum,*,0
+L3.OPS49.PAKAI_LAYANAN_STD,p=pemeriksaan laboratorium|m=reagen laboratorium,*,1
+L3.OPS49.PAKAI_LAYANAN_STD,p=resep farmasi|m=obat farmasi,*,1
+L3.OPS49.PAKAI_LAYANAN_STD,p=tindakan operasi|m=BMHP kamar operasi,*,1
+L3.OPS49.PAKAI_LAYANAN_STD,p=tindakan operasi|m=implan,*,0.15
+L3.OPS49.PAKAI_LAYANAN_STD,p=pemeriksaan radiologi|m=BMHP kamar operasi,*,0.02
+L3.OPS49.SUSUT_ED,m=reagen laboratorium,*,0.03
+L3.OPS49.SUSUT_ED,m=obat farmasi,*,0.015
+L3.OPS49.SUSUT_ED,m=BMHP kamar operasi,*,0.01
+L3.OPS49.SUSUT_ED,m=implan,*,0
+L3.OPS49.HARGA_OBAT_BMHP,m=reagen laboratorium,*,32000
+L3.OPS49.HARGA_OBAT_BMHP,m=obat farmasi,2027-01,78000
+L3.OPS49.HARGA_OBAT_BMHP,m=obat farmasi,2027-02,78000
+L3.OPS49.HARGA_OBAT_BMHP,m=obat farmasi,2027-03,81000
+L3.OPS49.HARGA_OBAT_BMHP,m=BMHP kamar operasi,*,1100000
+L3.OPS49.HARGA_OBAT_BMHP,m=implan,*,14000000
+L3.OPS49.HARI_STOK_OBAT,m=reagen laboratorium,*,30
+L3.OPS49.HARI_STOK_OBAT,m=obat farmasi,*,25
+L3.OPS49.HARI_STOK_OBAT,m=BMHP kamar operasi,*,20
+L3.OPS49.HARI_STOK_OBAT,m=implan,*,45
+L3.OPS49.RASIO_JASA_MEDIS,p=kunjungan rawat jalan,*,0.35
+L3.OPS49.RASIO_JASA_MEDIS,p=pemeriksaan laboratorium,*,0.05
+L3.OPS49.RASIO_JASA_MEDIS,p=pemeriksaan radiologi,*,0.12
+L3.OPS49.RASIO_JASA_MEDIS,p=tindakan operasi,*,0.3
+L3.OPS49.RASIO_JASA_MEDIS,p=resep farmasi,*,0
+L3.OPS49.UTIL_NORMAL_RS,,*,0.8
+L3.OPS49.POOL_ALAT_MEDIS,,*,60000000
+L3.OPS49.POOL_LISENSI_RS,,*,22000000

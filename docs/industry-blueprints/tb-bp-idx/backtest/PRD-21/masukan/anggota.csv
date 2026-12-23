@@ -1,0 +1,50 @@
+dimensi,lingkup,anggota,atribut
+p,E2,garmen FOB atasan,
+p,E2,garmen FOB bawahan,
+p,E2,garmen CMT,
+p,E2,kain jadi,
+c,E2,pembeli merek FOB,
+c,E2,pembeli CMT,
+c,E2,distributor kain,
+c,E2,ritel dan daring,
+s,E2,potong,L3.PRD21.GRUP_STASIUN=LAIN;L3.PRD21.BASIS_UPAH_L3=JAM
+s,E2,jahit,L3.PRD21.GRUP_STASIUN=JAHIT;L3.PRD21.BASIS_UPAH_L3=BULANAN
+s,E2,washing dan finishing,L3.PRD21.GRUP_STASIUN=LAIN;L3.PRD21.BASIS_UPAH_L3=BULANAN
+s,E2,tenun atau rajut,L3.PRD21.GRUP_STASIUN=LAIN;L3.PRD21.BASIS_UPAH_L3=BULANAN
+s,E2,celup kain,L3.PRD21.GRUP_STASIUN=LAIN;L3.PRD21.BASIS_UPAH_L3=BULANAN
+s,E2,uji dan kemas,L3.PRD21.GRUP_STASIUN=LAIN;L3.PRD21.BASIS_UPAH_L3=BORONG
+m,E2,kain utama,
+m,E2,benang,
+m,E2,aksesori,
+m,E2,zat warna dan kimia,
+m,E2,karton dan kemasan,
+j,E2,listrik,
+j,E2,gas,
+j,E2,uap,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan sanitasi,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,mesin jahit dan potong,L1.11.TUJUAN=PABRIK
+a,L1,mesin rajut dan celup,L1.11.TUJUAN=PABRIK
+a,L1,mesin stenter baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan distribusi,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang barang jadi,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

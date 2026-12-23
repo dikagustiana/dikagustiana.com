@@ -1,0 +1,73 @@
+OPS-27 LULUS | KEBIJAKAN 652 baris 70 KB | POS-RINCI 40 pos 618 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-28 LULUS | KEBIJAKAN 651 baris 70 KB | POS-RINCI 40 pos 612 sel | MUTASI 24 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-29 LULUS | KEBIJAKAN 657 baris 74 KB | POS-RINCI 40 pos 615 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-30 LULUS | KEBIJAKAN 653 baris 76 KB | POS-RINCI 40 pos 594 sel | MUTASI 22 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+  catatan: CATATAN-PENULIS tanpa bagian "Cabang tak teruji"
+OPS-32 LULUS | KEBIJAKAN 670 baris 77 KB | POS-RINCI 40 pos 606 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-33 LULUS | KEBIJAKAN 832 baris 84 KB | POS-RINCI 39 pos 336 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-34 LULUS | KEBIJAKAN 673 baris 79 KB | POS-RINCI 39 pos 465 sel | MUTASI 22 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-35 LULUS | KEBIJAKAN 664 baris 79 KB | POS-RINCI 40 pos 651 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-36 LULUS | KEBIJAKAN 670 baris 79 KB | POS-RINCI 40 pos 597 sel | MUTASI 27 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-37 LULUS | KEBIJAKAN 699 baris 75 KB | POS-RINCI 40 pos 630 sel | MUTASI 30 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-38 LULUS | KEBIJAKAN 696 baris 78 KB | POS-RINCI 40 pos 474 sel | MUTASI 31 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-39 LULUS | KEBIJAKAN 761 baris 78 KB | POS-RINCI 40 pos 510 sel | MUTASI 29 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-40 LULUS | KEBIJAKAN 542 baris 51 KB | POS-RINCI 34 pos 417 sel | MUTASI 21 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+OPS-41 LULUS | KEBIJAKAN 588 baris 62 KB | POS-RINCI 40 pos 486 sel | MUTASI 33 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-42 LULUS | KEBIJAKAN 754 baris 82 KB | POS-RINCI 40 pos 357 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-43 LULUS | KEBIJAKAN 646 baris 66 KB | POS-RINCI 40 pos 345 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-44 LULUS | KEBIJAKAN 903 baris 99 KB | POS-RINCI 40 pos 351 sel | MUTASI 33 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+  catatan: CATATAN-PENULIS tanpa bagian "Cabang tak teruji"
+OPS-48 LULUS | KEBIJAKAN 633 baris 65 KB | POS-RINCI 40 pos 363 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-49 LULUS | KEBIJAKAN 812 baris 84 KB | POS-RINCI 40 pos 690 sel | MUTASI 29 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-51 LULUS | KEBIJAKAN 590 baris 60 KB | POS-RINCI 40 pos 267 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-55 LULUS | KEBIJAKAN 624 baris 67 KB | POS-RINCI 40 pos 345 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-56 LULUS | KEBIJAKAN 666 baris 71 KB | POS-RINCI 40 pos 423 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-58 LULUS | KEBIJAKAN 627 baris 68 KB | POS-RINCI 40 pos 402 sel | MUTASI 24 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-62 LULUS | KEBIJAKAN 810 baris 87 KB | POS-RINCI 40 pos 309 sel | MUTASI 33 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-63 LULUS | KEBIJAKAN 928 baris 103 KB | POS-RINCI 40 pos 291 sel | MUTASI 34 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+  catatan: CATATAN-PENULIS tanpa bagian "Cabang tak teruji"
+OPS-68 LULUS | KEBIJAKAN 912 baris 91 KB | POS-RINCI 40 pos 318 sel | MUTASI 32 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-69 LULUS | KEBIJAKAN 1238 baris 116 KB | POS-RINCI 39 pos 468 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+OPS-70 LULUS | KEBIJAKAN 989 baris 90 KB | POS-RINCI 40 pos 357 sel | MUTASI 28 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-73 LULUS | KEBIJAKAN 1127 baris 95 KB | POS-RINCI 40 pos 369 sel | MUTASI 33 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+OPS-75 LULUS | KEBIJAKAN 716 baris 83 KB | POS-RINCI 40 pos 633 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+OPS-76 LULUS | KEBIJAKAN 1286 baris 129 KB | POS-RINCI 40 pos 1104 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+  GAGAL: pindai: KENA tertutup/periksa_rev11.py nama:0 isi:1 | 38 berkas dipindai; 1 kena
+OPS-79 LULUS | KEBIJAKAN 807 baris 86 KB | POS-RINCI 40 pos 285 sel | MUTASI 30 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+  catatan: CATATAN-PENULIS tanpa bagian "Cabang tak teruji"
+PRD-02 LULUS | KEBIJAKAN 512 baris 54 KB | POS-RINCI 39 pos 423 sel | MUTASI 24 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-04 LULUS | KEBIJAKAN 971 baris 96 KB | POS-RINCI 40 pos 363 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-05 LULUS | KEBIJAKAN 480 baris 53 KB | POS-RINCI 39 pos 345 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-06 LULUS | KEBIJAKAN 592 baris 62 KB | POS-RINCI 40 pos 627 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+  catatan: CATATAN-PENULIS tanpa bagian "Cabang tak teruji"
+PRD-08 LULUS | KEBIJAKAN 884 baris 96 KB | POS-RINCI 40 pos 330 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-09 LULUS | KEBIJAKAN 1015 baris 100 KB | POS-RINCI 39 pos 279 sel | MUTASI 24 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-10 LULUS | KEBIJAKAN 1141 baris 103 KB | POS-RINCI 39 pos 489 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-11 LULUS | KEBIJAKAN 581 baris 64 KB | POS-RINCI 40 pos 351 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-12 LULUS | KEBIJAKAN 538 baris 58 KB | POS-RINCI 38 pos 432 sel | MUTASI 27 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-13 LULUS | KEBIJAKAN 670 baris 68 KB | POS-RINCI 40 pos 576 sel | MUTASI 23 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-14 LULUS | KEBIJAKAN 606 baris 75 KB | POS-RINCI 40 pos 639 sel | MUTASI 27 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-15 LULUS | KEBIJAKAN 1031 baris 105 KB | POS-RINCI 40 pos 387 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-16 LULUS | KEBIJAKAN 586 baris 69 KB | POS-RINCI 40 pos 369 sel | MUTASI 27 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-17 LULUS | KEBIJAKAN 607 baris 67 KB | POS-RINCI 40 pos 624 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-18 LULUS | KEBIJAKAN 505 baris 54 KB | POS-RINCI 38 pos 666 sel | MUTASI 27 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-19 LULUS | KEBIJAKAN 603 baris 70 KB | POS-RINCI 40 pos 315 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-20 LULUS | KEBIJAKAN 991 baris 102 KB | POS-RINCI 40 pos 315 sel | MUTASI 24 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-21 LULUS | KEBIJAKAN 612 baris 68 KB | POS-RINCI 40 pos 765 sel | MUTASI 28 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-22 LULUS | KEBIJAKAN 528 baris 56 KB | POS-RINCI 40 pos 660 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-23 LULUS | KEBIJAKAN 626 baris 70 KB | POS-RINCI 40 pos 870 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-24 LULUS | KEBIJAKAN 600 baris 64 KB | POS-RINCI 40 pos 777 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-25 LULUS | KEBIJAKAN 602 baris 64 KB | POS-RINCI 40 pos 723 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-26 LULUS | KEBIJAKAN 608 baris 66 KB | POS-RINCI 40 pos 636 sel | MUTASI 24 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+  GAGAL: pindai: KENA tertutup/periksa_rev11.py nama:0 isi:1 | 33 berkas dipindai; 1 kena
+PRD-47 LULUS | KEBIJAKAN 1007 baris 113 KB | POS-RINCI 39 pos 366 sel | MUTASI 27 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+  GAGAL: pindai: KENA tertutup/periksa_rev11.py nama:0 isi:1 | 33 berkas dipindai; 1 kena
+PRD-59 LULUS | KEBIJAKAN 1198 baris 114 KB | POS-RINCI 40 pos 273 sel | MUTASI 25 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-60 LULUS | KEBIJAKAN 732 baris 81 KB | POS-RINCI 40 pos 306 sel | MUTASI 28 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-61 LULUS | KEBIJAKAN 640 baris 75 KB | POS-RINCI 40 pos 318 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+  GAGAL: pindai: KENA tertutup/periksa_rev11.py nama:0 isi:1 | 33 berkas dipindai; 1 kena
+PRD-66 LULUS | KEBIJAKAN 663 baris 74 KB | POS-RINCI 40 pos 423 sel | MUTASI 28 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-71 LULUS | KEBIJAKAN 658 baris 74 KB | POS-RINCI 40 pos 465 sel | MUTASI 26 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-72 LULUS | KEBIJAKAN 799 baris 84 KB | POS-RINCI 39 pos 780 sel | MUTASI 28 (hanya rinci 0, mesin galat 0) | hitung_tangan TIDAK ADA
+PRD-77 LULUS | KEBIJAKAN 771 baris 87 KB | POS-RINCI 39 pos 150 sel | MUTASI 24 (hanya rinci 0, mesin galat 0) | hitung_tangan ada
+PRD-80 LULUS | KEBIJAKAN 653 baris 84 KB | POS-RINCI 40 pos 501 sel | MUTASI 33 (hanya rinci 0, mesin galat 0) | hitung_tangan ada

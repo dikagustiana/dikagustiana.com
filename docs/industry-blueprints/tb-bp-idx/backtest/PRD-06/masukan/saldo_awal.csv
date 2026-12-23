@@ -1,0 +1,126 @@
+id,indeks,nilai
+L1.15.KAS,,450000000
+L1.14.PIUTANG,c=agen dan pedagang telur,230000000
+L1.14.CKPN_SALDO,c=agen dan pedagang telur,1150000
+L1.14.PIUTANG,c=ritel modern,420000000
+L1.14.CKPN_SALDO,c=ritel modern,4200000
+L1.14.PIUTANG,c=industri dan horeka,120000000
+L1.14.CKPN_SALDO,c=industri dan horeka,1200000
+L1.14.PIUTANG,c=pengepul dan rumah potong ayam,70000000
+L1.14.CKPN_SALDO,c=pengepul dan rumah potong ayam,350000
+L2.E4.POP,h=flok layer berjalan,30000
+L2.E4.MASUK_KUM,h=flok layer berjalan,33000
+L2.E4.KELUAR_KUM,h=flok layer berjalan,2400
+L2.E4.UMUR,h=flok layer berjalan,450
+L2.E4.BOBOT,h=flok layer berjalan,1.85
+L2.E4.KG_HIDUP,h=flok layer berjalan,55500
+L2.E4.HASIL_KG_KUM,h=flok layer berjalan,580000
+L2.E4.BIO_BIAYA,h=flok layer berjalan,600000000
+L2.E4.ADJ_NW,h=flok layer berjalan,0
+L2.E4.POP,h=flok layer pengganti,6500
+L2.E4.MASUK_KUM,h=flok layer pengganti,6700
+L2.E4.KELUAR_KUM,h=flok layer pengganti,150
+L2.E4.UMUR,h=flok layer pengganti,84
+L2.E4.BOBOT,h=flok layer pengganti,1
+L2.E4.KG_HIDUP,h=flok layer pengganti,6500
+L2.E4.HASIL_KG_KUM,h=flok layer pengganti,0
+L2.E4.BIO_BIAYA,h=flok layer pengganti,234000000
+L2.E4.ADJ_NW,h=flok layer pengganti,0
+L2.E4.POP,h=flok broiler mandiri,18000
+L2.E4.MASUK_KUM,h=flok broiler mandiri,18100
+L2.E4.KELUAR_KUM,h=flok broiler mandiri,600
+L2.E4.UMUR,h=flok broiler mandiri,30
+L2.E4.BOBOT,h=flok broiler mandiri,1.75
+L2.E4.KG_HIDUP,h=flok broiler mandiri,31500
+L2.E4.HASIL_KG_KUM,h=flok broiler mandiri,0
+L2.E4.BIO_BIAYA,h=flok broiler mandiri,549000000
+L2.E4.ADJ_NW,h=flok broiler mandiri,24000000
+L2.E4.POP,h=flok broiler kemitraan,12000
+L2.E4.MASUK_KUM,h=flok broiler kemitraan,12100
+L2.E4.KELUAR_KUM,h=flok broiler kemitraan,400
+L2.E4.UMUR,h=flok broiler kemitraan,30
+L2.E4.BOBOT,h=flok broiler kemitraan,1.72
+L2.E4.KG_HIDUP,h=flok broiler kemitraan,20640
+L2.E4.HASIL_KG_KUM,h=flok broiler kemitraan,0
+L2.E4.BIO_BIAYA,h=flok broiler kemitraan,369600000
+L2.E4.ADJ_NW,h=flok broiler kemitraan,0
+L2.E4.STOK_UNIT,m=pakan pullet,3500
+L2.E4.SALDO_BAHAN,m=pakan pullet,25725000
+L2.E4.STOK_UNIT,m=pakan layer,25000
+L2.E4.SALDO_BAHAN,m=pakan layer,173750000
+L2.E4.STOK_UNIT,m=pakan broiler,14000
+L2.E4.SALDO_BAHAN,m=pakan broiler,114100000
+L2.E4.STOK_UNIT,m=vaksin,9000
+L2.E4.SALDO_BAHAN,m=vaksin,3060000
+L2.E4.STOK_UNIT,m=obat dan vitamin,120000
+L2.E4.SALDO_BAHAN,m=obat dan vitamin,17760000
+L2.E4.STOK_UNIT,m=desinfektan dan sanitasi,90
+L2.E4.SALDO_BAHAN,m=desinfektan dan sanitasi,2205000
+L2.E4.STOK_UNIT,m=sekam dan litter,6000
+L2.E4.SALDO_BAHAN,m=sekam dan litter,5700000
+L2.E4.STOK_KG,p=telur grade besar,4000
+L2.E4.SALDO_HASIL,p=telur grade besar,86000000
+L2.E4.STOK_KG,p=telur grade sedang,4400
+L2.E4.SALDO_HASIL,p=telur grade sedang,92400000
+L2.E4.STOK_KG,p=telur grade kecil,1500
+L2.E4.SALDO_HASIL,p=telur grade kecil,30000000
+L2.E4.STOK_KG,p=telur retak dan reject,300
+L2.E4.SALDO_HASIL,p=telur retak dan reject,3600000
+L2.E4.STOK_KG,p=ayam hidup broiler,0
+L2.E4.SALDO_HASIL,p=ayam hidup broiler,0
+L2.E4.STOK_KG,p=ayam afkir layer,0
+L2.E4.SALDO_HASIL,p=ayam afkir layer,0
+L2.E4.UTANG_PLASMA,,16000000
+L1.11.HARGA,a=kandang dan instalasi farm,4200000000
+L1.11.AKUM,a=kandang dan instalasi farm,1050000000
+L1.11.ADP,a=kandang dan instalasi farm,0
+L1.11.HARGA,a=mesin grading telur baru,0
+L1.11.AKUM,a=mesin grading telur baru,0
+L1.11.ADP,a=mesin grading telur baru,0
+L1.11.HARGA,a=kendaraan angkut lama,240000000
+L1.11.AKUM,a=kendaraan angkut lama,96000000
+L1.11.ADP,a=kendaraan angkut lama,0
+L1.11.HARGA,a=peralatan kantor,36000000
+L1.11.AKUM,a=peralatan kantor,18000000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,1200000000
+L1.12.PINJAMAN,f=rekening koran,200000000
+L1.12.ROU,l=lahan kandang sewaan,0
+L1.12.LIAB_SEWA,l=lahan kandang sewaan,0
+L1.12.PREPAID_SALDO,,6000000
+L1.12.AKRUAL,,8000000
+L1.12.PROVISI,,5000000
+L1.14.UTANG_BAHAN,,650000000
+L1.14.UTANG_LAIN,,60000000
+L1.14.UM_PEMASOK,,10000000
+L1.9.UTANG_GAJI,k=LANGSUNG,9000000
+L1.9.UTANG_BPJS,k=LANGSUNG,1500000
+L1.9.UTANG_THR,k=LANGSUNG,36000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,1500000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,300000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,6750000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,4000000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,800000
+L1.9.UTANG_THR,k=STAF_PABRIK,18000000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,2500000
+L1.9.UTANG_BPJS,k=JUAL,500000
+L1.9.UTANG_THR,k=JUAL,11250000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,8000000
+L1.9.UTANG_BPJS,k=UMUM,1500000
+L1.9.UTANG_THR,k=UMUM,37500000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,100000000
+L1.13.SALDO_PPN,,2000000
+L1.13.UTANG_PPH,,0
+L1.13.PAJAK_TANGGUHAN_SALDO,,10000000
+L1.13.MODAL,,3500000000
+L1.14.UM_PELANGGAN,c=agen dan pedagang telur,0
+L1.14.UM_PELANGGAN,c=ritel modern,5000000
+L1.14.UM_PELANGGAN,c=industri dan horeka,0
+L1.14.UM_PELANGGAN,c=pengepul dan rumah potong ayam,0
+L1.13.SALDO_LABA,,1066900000
+L1.13.AKUM_OCI,,0

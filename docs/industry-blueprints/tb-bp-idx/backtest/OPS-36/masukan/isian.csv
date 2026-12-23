@@ -1,0 +1,451 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,5
+L1.1.HARI_LIBUR,,2027-02,4
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.006
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,18000
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4200000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.GAJI_POKOK,k=JUAL,*,4500000
+L1.9.TUNJANGAN,k=JUAL,*,500000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,4000000
+L1.9.IMBALAN_KERJA,,2027-02,4000000
+L1.9.IMBALAN_KERJA,,2027-03,4000000
+L1.9.BAYAR_PESANGON,,2027-02,6000000
+L1.9.UKUR_ULANG,,2027-03,6000000
+L1.10.KOMUNIKASI_DASAR,d=keuangan dan umum,*,2000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,1500000
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=rak dan alat angkut gudang,*,PABRIK
+L1.11.UMUR,a=rak dan alat angkut gudang,*,120
+L1.11.TGL,a=rak dan alat angkut gudang,*,2022-01
+L1.11.HARGA_AWAL,a=rak dan alat angkut gudang,*,720000000
+L1.11.AKUM_AWAL,a=rak dan alat angkut gudang,*,360000000
+L1.11.TUJUAN,a=rak gudang tambahan,*,PABRIK
+L1.11.UMUR,a=rak gudang tambahan,*,60
+L1.11.NILAI_SISA,a=rak gudang tambahan,*,30000000
+L1.11.TUJUAN,a=kendaraan operasional lama,*,JUAL
+L1.11.UMUR,a=kendaraan operasional lama,*,96
+L1.11.NILAI_SISA,a=kendaraan operasional lama,*,48000000
+L1.11.TGL,a=kendaraan operasional lama,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan operasional lama,*,240000000
+L1.11.AKUM_AWAL,a=kendaraan operasional lama,*,96000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,36000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,18000000
+L1.11.BULAN_SIAP,a=rak gudang tambahan,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan operasional lama,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan operasional lama,2027-03,150000000
+L1.12.TUJUAN_SEWA,l=kantor cabang penjualan,*,JUAL
+L1.12.MULAI_SEWA,l=kantor cabang penjualan,*,2027-02
+L1.12.MASA_SEWA,l=kantor cabang penjualan,*,24
+L1.12.DISKONTO,l=kantor cabang penjualan,*,0.12
+L1.12.PREPAID_BAYAR,,2027-01,12000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.PROVISI_BEBAN,,2027-01,2000000
+L1.12.PROVISI_BEBAN,,2027-02,2000000
+L1.12.PROVISI_BEBAN,,2027-03,2000000
+L1.12.PROVISI_PAKAI,,2027-03,3000000
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.13.TARIF_PPN,,*,0.11
+L1.13.TARIF_PPH,,*,0.22
+L1.15.PDPT_BUNGA,,2027-01,300000
+L1.15.PDPT_BUNGA,,2027-02,300000
+L1.15.PDPT_BUNGA,,2027-03,300000
+L1.15.LAIN_LAIN,,2027-02,1000000
+L1.9.HC_DASAR,k=LANGSUNG,*,24
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,5
+L1.9.HC_DASAR,k=STAF_PABRIK,*,6
+L1.9.HC_DASAR,k=JUAL,*,28
+L1.9.HC_DASAR,k=UMUM,*,16
+L1.1.KURS,,2027-01,16000
+L1.1.KURS,,2027-02,16250
+L1.1.KURS,,2027-03,16150
+L1.11.CAPEX,a=rak gudang tambahan,2027-01,400000000
+L1.11.CAPEX,a=rak gudang tambahan,2027-02,300000000
+L1.12.BAYAR_SEWA,l=kantor cabang penjualan,2027-02,25000000
+L1.12.BAYAR_SEWA,l=kantor cabang penjualan,2027-03,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,25000000
+L1.12.PLAFON,f=rekening koran,*,15000000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,45000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,30000000
+L1.10.TI_DASAR,d=keuangan dan umum,*,25000000
+L1.13.PPH25,,2027-01,150000000
+L1.13.PPH25,,2027-02,150000000
+L1.13.PPH25,,2027-03,150000000
+L1.13.KOREKSI,,2027-01,8000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-01,40000000
+L1.13.KOREKSI,,2027-02,8000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-02,45000000
+L1.13.KOREKSI,,2027-03,8000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,2027-03,42000000
+L1.13.DIVIDEN,,2027-03,1000000000
+L1.8.PROMOSI_DASAR,,*,150000000
+L1.8.LISTING,c=reseller,2027-01,40000000
+L1.8.LISTING,c=reseller,2027-02,40000000
+L1.8.LISTING,c=reseller,2027-03,40000000
+L1.14.DPO_BAHAN,,*,30
+L1.12.KAS_MIN,,*,3000000000
+L1.13.PORSI_PPN_MASUKAN,,*,0.95
+L1.14.DSO,c=reseller,*,30
+L1.14.DSO,c=proyek special bid,*,50
+L1.14.DSO,c=system integrator,*,40
+L1.14.CKPN_PCT,c=reseller,*,0.004
+L1.14.CKPN_PCT,c=proyek special bid,*,0.002
+L1.14.CKPN_PCT,c=system integrator,*,0.003
+L1.14.UM_PELANGGAN,c=proyek special bid,2027-01,500000000
+L1.14.UM_PELANGGAN,c=proyek special bid,2027-02,600000000
+L1.14.UM_PELANGGAN,c=proyek special bid,2027-03,400000000
+L1.14.UM_PEMASOK,,2027-01,50000000
+L1.14.UM_PEMASOK,,2027-02,60000000
+L1.14.UM_PEMASOK,,2027-03,40000000
+L1.13.PORSI_KENA_PPN,c=reseller,*,1
+L1.13.PORSI_KENA_PPN,c=proyek special bid,*,1
+L1.13.PORSI_KENA_PPN,c=system integrator,*,1
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=reseller,2027-01,950
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=reseller,2027-02,980
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=reseller,2027-03,780
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=proyek special bid,2027-01,350
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=proyek special bid,2027-02,330
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=proyek special bid,2027-03,280
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=system integrator,2027-01,250
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=system integrator,2027-02,260
+L2.E1.VOL_PESAN,p=laptop dan desktop|c=system integrator,2027-03,200
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=reseller,2027-01,15
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=reseller,2027-02,16
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=reseller,2027-03,12
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=proyek special bid,2027-01,25
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=proyek special bid,2027-02,24
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=proyek special bid,2027-03,20
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=system integrator,2027-01,22
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=system integrator,2027-02,23
+L2.E1.VOL_PESAN,p=server dan penyimpanan|c=system integrator,2027-03,18
+L2.E1.VOL_PESAN,p=komponen|c=reseller,2027-01,6200
+L2.E1.VOL_PESAN,p=komponen|c=reseller,2027-02,6400
+L2.E1.VOL_PESAN,p=komponen|c=reseller,2027-03,5000
+L2.E1.VOL_PESAN,p=komponen|c=system integrator,2027-01,1800
+L2.E1.VOL_PESAN,p=komponen|c=system integrator,2027-02,1850
+L2.E1.VOL_PESAN,p=komponen|c=system integrator,2027-03,1450
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=reseller,2027-01,700
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=reseller,2027-02,720
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=reseller,2027-03,560
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=proyek special bid,2027-01,200
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=proyek special bid,2027-02,210
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=proyek special bid,2027-03,170
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=system integrator,2027-01,320
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=system integrator,2027-02,330
+L2.E1.VOL_PESAN,p=perangkat jaringan|c=system integrator,2027-03,260
+L2.E1.PROMO_PCT,p=laptop dan desktop|c=reseller,*,0.005
+L2.E1.KOMISI_SALURAN_PCT,c=reseller,*,0.003
+L2.E1.KOMISI_SALURAN_PCT,c=proyek special bid,*,0.005
+L2.E1.KOMISI_SALURAN_PCT,c=system integrator,*,0.004
+L2.E1.UKURAN_DROP,c=reseller,*,20
+L2.E1.KAP_MUAT,c=reseller,*,300
+L2.E1.UKURAN_DROP,c=proyek special bid,*,30
+L2.E1.KAP_MUAT,c=proyek special bid,*,200
+L2.E1.UKURAN_DROP,c=system integrator,*,15
+L2.E1.KAP_MUAT,c=system integrator,*,150
+L2.E1.PERAWATAN_KM,c=reseller,*,850
+L2.E1.PERAWATAN_KM,c=proyek special bid,*,900
+L2.E1.PERAWATAN_KM,c=system integrator,*,850
+L2.E1.TARIF_ANGKUT,c=reseller,*,25000
+L2.E1.TARIF_ANGKUT,c=system integrator,*,30000
+L2.E1.HARGA_BBM,,*,10000
+L2.E1.SHIFT,s=terima,*,1
+L2.E1.JAM_SHIFT,s=terima,*,8
+L2.E1.LINI,s=terima,*,1
+L2.E1.KAP_JAM,s=terima,*,60
+L2.E1.ORANG_PER_LINI,s=terima,*,3
+L2.E1.BASIS_UPAH,s=terima,*,BORONG
+L2.E1.HENTI_PCT,s=terima,*,0.05
+L2.E1.SHIFT,s=simpan,*,1
+L2.E1.JAM_SHIFT,s=simpan,*,8
+L2.E1.LINI,s=simpan,*,1
+L2.E1.KAP_JAM,s=simpan,*,80
+L2.E1.ORANG_PER_LINI,s=simpan,*,2
+L2.E1.BASIS_UPAH,s=simpan,*,BULANAN
+L2.E1.SHIFT,s=ambil dan kemas,*,1
+L2.E1.JAM_SHIFT,s=ambil dan kemas,*,8
+L2.E1.LINI,s=ambil dan kemas,*,1
+L2.E1.KAP_JAM,s=ambil dan kemas,*,60
+L2.E1.ORANG_PER_LINI,s=ambil dan kemas,*,4
+L2.E1.BASIS_UPAH,s=ambil dan kemas,*,JAM
+L2.E1.HENTI_PCT,s=ambil dan kemas,*,0.05
+L2.E1.SHIFT,s=muat dan kirim,*,1
+L2.E1.JAM_SHIFT,s=muat dan kirim,*,8
+L2.E1.LINI,s=muat dan kirim,*,1
+L2.E1.KAP_JAM,s=muat dan kirim,*,65
+L2.E1.ORANG_PER_LINI,s=muat dan kirim,*,4
+L2.E1.BASIS_UPAH,s=muat dan kirim,*,BULANAN
+L2.E1.HENTI_PCT,s=muat dan kirim,*,0.05
+L2.E1.SHIFT,s=retur,*,1
+L2.E1.JAM_SHIFT,s=retur,*,8
+L2.E1.LINI,s=retur,*,1
+L2.E1.KAP_JAM,s=retur,*,6
+L2.E1.ORANG_PER_LINI,s=retur,*,1
+L2.E1.BASIS_UPAH,s=retur,*,JAM
+L2.E1.BOBOT_MASUK,s=terima,*,1
+L2.E1.BOBOT_MASUK,s=simpan,*,1
+L2.E1.BOBOT_KELUAR,s=ambil dan kemas,*,1
+L2.E1.BOBOT_KELUAR,s=muat dan kirim,*,1
+L2.E1.BOBOT_RETUR,s=retur,*,1
+L2.E1.BOBOT_RETUR,s=simpan,*,0.5
+L2.E1.TARIF_BORONG,s=terima,*,500
+L2.E1.JAM_MESIN_UNIT,p=laptop dan desktop|s=terima,*,0.01
+L2.E1.JAM_MESIN_UNIT,p=server dan penyimpanan|s=terima,*,0.1
+L2.E1.JAM_MESIN_UNIT,p=komponen|s=terima,*,0.001
+L2.E1.JAM_MESIN_UNIT,p=perangkat jaringan|s=terima,*,0.003
+L2.E1.JAM_MESIN_UNIT,p=laptop dan desktop|s=simpan,*,0.005
+L2.E1.JAM_MESIN_UNIT,p=server dan penyimpanan|s=simpan,*,0.05
+L2.E1.JAM_MESIN_UNIT,p=komponen|s=simpan,*,0.0005
+L2.E1.JAM_MESIN_UNIT,p=perangkat jaringan|s=simpan,*,0.002
+L2.E1.JAM_MESIN_UNIT,p=laptop dan desktop|s=ambil dan kemas,*,0.01
+L2.E1.JAM_MESIN_UNIT,p=server dan penyimpanan|s=ambil dan kemas,*,0.1
+L2.E1.JAM_MESIN_UNIT,p=komponen|s=ambil dan kemas,*,0.001
+L2.E1.JAM_MESIN_UNIT,p=perangkat jaringan|s=ambil dan kemas,*,0.003
+L2.E1.JAM_MESIN_UNIT,p=laptop dan desktop|s=muat dan kirim,*,0.008
+L2.E1.JAM_MESIN_UNIT,p=server dan penyimpanan|s=muat dan kirim,*,0.08
+L2.E1.JAM_MESIN_UNIT,p=komponen|s=muat dan kirim,*,0.001
+L2.E1.JAM_MESIN_UNIT,p=perangkat jaringan|s=muat dan kirim,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=laptop dan desktop|s=terima,*,0.03
+L2.E1.JAM_ORANG_UNIT,p=server dan penyimpanan|s=terima,*,0.3
+L2.E1.JAM_ORANG_UNIT,p=komponen|s=terima,*,0.008
+L2.E1.JAM_ORANG_UNIT,p=perangkat jaringan|s=terima,*,0.015
+L2.E1.JAM_ORANG_UNIT,p=laptop dan desktop|s=simpan,*,0.01
+L2.E1.JAM_ORANG_UNIT,p=server dan penyimpanan|s=simpan,*,0.1
+L2.E1.JAM_ORANG_UNIT,p=komponen|s=simpan,*,0.002
+L2.E1.JAM_ORANG_UNIT,p=perangkat jaringan|s=simpan,*,0.005
+L2.E1.JAM_ORANG_UNIT,p=laptop dan desktop|s=ambil dan kemas,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=server dan penyimpanan|s=ambil dan kemas,*,0.5
+L2.E1.JAM_ORANG_UNIT,p=komponen|s=ambil dan kemas,*,0.012
+L2.E1.JAM_ORANG_UNIT,p=perangkat jaringan|s=ambil dan kemas,*,0.03
+L2.E1.JAM_ORANG_UNIT,p=laptop dan desktop|s=retur,*,0.3
+L2.E1.JAM_ORANG_UNIT,p=server dan penyimpanan|s=retur,*,1.5
+L2.E1.JAM_ORANG_UNIT,p=komponen|s=retur,*,0.05
+L2.E1.JAM_ORANG_UNIT,p=perangkat jaringan|s=retur,*,0.15
+L2.E1.RUANG_UNIT,p=laptop dan desktop,*,0.03
+L2.E1.RUANG_UNIT,p=server dan penyimpanan,*,0.5
+L2.E1.RUANG_UNIT,p=komponen,*,0.002
+L2.E1.RUANG_UNIT,p=perangkat jaringan,*,0.01
+L2.E1.KAP_RUANG,,*,300
+L2.E1.HC_HARIAN,,*,6
+L2.E1.KAP_NORMAL,,*,0.85
+L2.E1.HAPUS_PCT,p=komponen,*,0.001
+L2.E1.PORSI_PRINSIPAL,p=laptop dan desktop|r=prinsipal perangkat,*,1
+L2.E1.PORSI_PRINSIPAL,p=server dan penyimpanan|r=prinsipal perangkat,*,1
+L2.E1.PORSI_PRINSIPAL,p=komponen|r=prinsipal perangkat,*,0.6
+L2.E1.PORSI_PRINSIPAL,p=komponen|r=prinsipal jaringan,*,0.4
+L2.E1.PORSI_PRINSIPAL,p=perangkat jaringan|r=prinsipal jaringan,*,1
+L2.E1.UM_PRINSIPAL,r=prinsipal jaringan,*,1000000000
+L2.E1.PORSI_DIBIAYAI,p=laptop dan desktop,*,0.6
+L2.E1.PORSI_DIBIAYAI,p=server dan penyimpanan,*,0.6
+L2.E1.BUNGA_STOK_PCT,,*,0.09
+L2.E1.LUAS_PRODUK,p=laptop dan desktop,*,1000
+L2.E1.LUAS_PRODUK,p=server dan penyimpanan,*,500
+L2.E1.LUAS_PRODUK,p=komponen,*,300
+L2.E1.LUAS_PRODUK,p=perangkat jaringan,*,200
+L2.E1.PORSI_BERSAMA,,*,1
+L2.E1.POOL_LISTRIK_DASAR,,*,60000000
+L2.E1.POOL_AIR_DASAR,,*,8000000
+L2.E1.POOL_PEML_ALAT_DASAR,,*,20000000
+L2.E1.POOL_PEML_BANG_DASAR,,*,15000000
+L2.E1.POOL_KEAMANAN_DASAR,,*,30000000
+L2.E1.POOL_MUTU_DASAR,,*,10000000
+L2.E1.POOL_ASURANSI_STOK_DASAR,,*,45000000
+L2.E1.POOL_LISTRIK_TARIF,,*,20000
+L2.E1.POOL_AIR_TARIF,,*,3000
+L2.E1.POOL_PEML_ALAT_TARIF,,*,15000
+L2.E1.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E1.POOL_VAR_PCT,g=listrik,*,0.3
+L2.E1.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E1.POOL_VAR_PCT,g=pemeliharaan alat,*,0.4
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=reseller,2027-01,9600000
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=reseller,2027-02,9300000
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=reseller,2027-03,9300000
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=proyek special bid,2027-01,9200000
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=proyek special bid,2027-02,8900000
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=proyek special bid,2027-03,8900000
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=system integrator,2027-01,9500000
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=system integrator,2027-02,9200000
+L3.OPS36.HARGA_DAFTAR,p=laptop dan desktop|c=system integrator,2027-03,9200000
+L3.OPS36.HARGA_DAFTAR,p=server dan penyimpanan|c=reseller,*,126000000
+L3.OPS36.HARGA_DAFTAR,p=server dan penyimpanan|c=proyek special bid,*,122000000
+L3.OPS36.HARGA_DAFTAR,p=server dan penyimpanan|c=system integrator,*,124000000
+L3.OPS36.HARGA_DAFTAR,p=komponen|c=reseller,*,660000
+L3.OPS36.HARGA_DAFTAR,p=komponen|c=system integrator,*,650000
+L3.OPS36.HARGA_DAFTAR,p=perangkat jaringan|c=reseller,*,2750000
+L3.OPS36.HARGA_DAFTAR,p=perangkat jaringan|c=proyek special bid,*,2650000
+L3.OPS36.HARGA_DAFTAR,p=perangkat jaringan|c=system integrator,*,2700000
+L3.OPS36.DISKON_PELANGGAN,p=laptop dan desktop|c=reseller,*,0.03
+L3.OPS36.DISKON_PELANGGAN,p=laptop dan desktop|c=proyek special bid,*,0.01
+L3.OPS36.DISKON_PELANGGAN,p=laptop dan desktop|c=system integrator,*,0.04
+L3.OPS36.DISKON_PELANGGAN,p=server dan penyimpanan|c=reseller,*,0.02
+L3.OPS36.DISKON_PELANGGAN,p=server dan penyimpanan|c=proyek special bid,*,0.01
+L3.OPS36.DISKON_PELANGGAN,p=server dan penyimpanan|c=system integrator,*,0.03
+L3.OPS36.DISKON_PELANGGAN,p=komponen|c=reseller,*,0.02
+L3.OPS36.DISKON_PELANGGAN,p=komponen|c=system integrator,*,0.03
+L3.OPS36.DISKON_PELANGGAN,p=perangkat jaringan|c=reseller,*,0.03
+L3.OPS36.DISKON_PELANGGAN,p=perangkat jaringan|c=proyek special bid,*,0.01
+L3.OPS36.DISKON_PELANGGAN,p=perangkat jaringan|c=system integrator,*,0.03
+L3.OPS36.PORSI_TAHAN_KREDIT,c=reseller,*,0.03
+L3.OPS36.PORSI_TAHAN_KREDIT,c=proyek special bid,*,0.01
+L3.OPS36.PORSI_TAHAN_KREDIT,c=system integrator,*,0.02
+L3.OPS36.PEMENUHAN_STOK,p=laptop dan desktop,*,0.97
+L3.OPS36.PEMENUHAN_STOK,p=server dan penyimpanan,*,0.95
+L3.OPS36.PEMENUHAN_STOK,p=komponen,*,0.98
+L3.OPS36.PEMENUHAN_STOK,p=perangkat jaringan,*,0.96
+L3.OPS36.RMA_PCT,p=laptop dan desktop|c=reseller,*,0.01
+L3.OPS36.RMA_PCT,p=laptop dan desktop|c=proyek special bid,*,0.005
+L3.OPS36.RMA_PCT,p=laptop dan desktop|c=system integrator,*,0.008
+L3.OPS36.RMA_PCT,p=server dan penyimpanan|c=reseller,*,0.004
+L3.OPS36.RMA_PCT,p=server dan penyimpanan|c=proyek special bid,*,0.002
+L3.OPS36.RMA_PCT,p=server dan penyimpanan|c=system integrator,*,0.003
+L3.OPS36.RMA_PCT,p=komponen|c=reseller,*,0.015
+L3.OPS36.RMA_PCT,p=komponen|c=system integrator,*,0.01
+L3.OPS36.RMA_PCT,p=perangkat jaringan|c=reseller,*,0.01
+L3.OPS36.RMA_PCT,p=perangkat jaringan|c=proyek special bid,*,0.005
+L3.OPS36.RMA_PCT,p=perangkat jaringan|c=system integrator,*,0.008
+L3.OPS36.LAYAK_RMA_PCT,p=laptop dan desktop,*,0.5
+L3.OPS36.GARANSI_PCT_SERVIS,p=laptop dan desktop,*,0.002
+L3.OPS36.KLAIM_RUSAK_DITERIMA,p=laptop dan desktop,*,0.9
+L3.OPS36.LAYAK_RMA_PCT,p=server dan penyimpanan,*,0.6
+L3.OPS36.GARANSI_PCT_SERVIS,p=server dan penyimpanan,*,0.003
+L3.OPS36.KLAIM_RUSAK_DITERIMA,p=server dan penyimpanan,*,1
+L3.OPS36.LAYAK_RMA_PCT,p=komponen,*,0.4
+L3.OPS36.GARANSI_PCT_SERVIS,p=komponen,*,0.001
+L3.OPS36.KLAIM_RUSAK_DITERIMA,p=komponen,*,0.8
+L3.OPS36.LAYAK_RMA_PCT,p=perangkat jaringan,*,0.5
+L3.OPS36.GARANSI_PCT_SERVIS,p=perangkat jaringan,*,0.002
+L3.OPS36.KLAIM_RUSAK_DITERIMA,p=perangkat jaringan,*,0.9
+L3.OPS36.DROP_RUTE,c=reseller,*,8
+L3.OPS36.PORSI_ARMADA_SENDIRI,c=reseller,*,0.7
+L3.OPS36.KM_RUTE,c=reseller,*,80
+L3.OPS36.BBM_KM,c=reseller,*,0.12
+L3.OPS36.JAM_TRIP,c=reseller,*,8
+L3.OPS36.TOL_PER_TRIP,c=reseller,*,75000
+L3.OPS36.DROP_RUTE,c=proyek special bid,*,2
+L3.OPS36.PORSI_ARMADA_SENDIRI,c=proyek special bid,*,1
+L3.OPS36.KM_RUTE,c=proyek special bid,*,60
+L3.OPS36.BBM_KM,c=proyek special bid,*,0.13
+L3.OPS36.JAM_TRIP,c=proyek special bid,*,6
+L3.OPS36.TOL_PER_TRIP,c=proyek special bid,*,50000
+L3.OPS36.DROP_RUTE,c=system integrator,*,5
+L3.OPS36.PORSI_ARMADA_SENDIRI,c=system integrator,*,0.8
+L3.OPS36.KM_RUTE,c=system integrator,*,70
+L3.OPS36.BBM_KM,c=system integrator,*,0.12
+L3.OPS36.JAM_TRIP,c=system integrator,*,7
+L3.OPS36.TOL_PER_TRIP,c=system integrator,*,60000
+L3.OPS36.HARGA_USD_PO,p=laptop dan desktop,2027-01,520
+L3.OPS36.HARGA_USD_PO,p=laptop dan desktop,2027-02,502
+L3.OPS36.HARGA_USD_PO,p=laptop dan desktop,2027-03,502
+L3.OPS36.HARGA_USD_PO,p=server dan penyimpanan,*,7000
+L3.OPS36.HARGA_USD_PO,p=komponen,*,35
+L3.OPS36.HARGA_USD_PO,p=perangkat jaringan,*,150
+L3.OPS36.KURS_ACUAN_PO,,*,16000
+L3.OPS36.BEA_IMPOR_PCT,p=laptop dan desktop,*,0.02
+L3.OPS36.ANGKUT_IMPOR_UNIT,p=laptop dan desktop,*,60000
+L3.OPS36.BEA_IMPOR_PCT,p=server dan penyimpanan,*,0.01
+L3.OPS36.ANGKUT_IMPOR_UNIT,p=server dan penyimpanan,*,800000
+L3.OPS36.BEA_IMPOR_PCT,p=komponen,*,0.05
+L3.OPS36.ANGKUT_IMPOR_UNIT,p=komponen,*,5000
+L3.OPS36.BEA_IMPOR_PCT,p=perangkat jaringan,*,0.025
+L3.OPS36.ANGKUT_IMPOR_UNIT,p=perangkat jaringan,*,15000
+L3.OPS36.LEAD_TIME_PRINSIPAL,p=laptop dan desktop,*,30
+L3.OPS36.SIKLUS_PESAN_SKU,p=laptop dan desktop,*,14
+L3.OPS36.HARI_PENGAMAN_DASAR,p=laptop dan desktop,*,10
+L3.OPS36.LEAD_TIME_PRINSIPAL,p=server dan penyimpanan,*,45
+L3.OPS36.SIKLUS_PESAN_SKU,p=server dan penyimpanan,*,14
+L3.OPS36.HARI_PENGAMAN_DASAR,p=server dan penyimpanan,*,14
+L3.OPS36.LEAD_TIME_PRINSIPAL,p=komponen,*,30
+L3.OPS36.SIKLUS_PESAN_SKU,p=komponen,*,14
+L3.OPS36.HARI_PENGAMAN_DASAR,p=komponen,*,10
+L3.OPS36.LEAD_TIME_PRINSIPAL,p=perangkat jaringan,*,35
+L3.OPS36.SIKLUS_PESAN_SKU,p=perangkat jaringan,*,14
+L3.OPS36.HARI_PENGAMAN_DASAR,p=perangkat jaringan,*,10
+L3.OPS36.HARI_STOK_TAMBAH,p=perangkat jaringan,2027-01,0
+L3.OPS36.HARI_STOK_TAMBAH,p=perangkat jaringan,2027-02,7
+L3.OPS36.HARI_STOK_TAMBAH,p=perangkat jaringan,2027-03,0
+L3.OPS36.RUSAK_TERIMA_PCT,p=laptop dan desktop,*,0.002
+L3.OPS36.KURANG_TERIMA_PCT,p=laptop dan desktop,*,0.001
+L3.OPS36.SELISIH_OPNAME_PCT,p=laptop dan desktop,*,0.0005
+L3.OPS36.RUSAK_TERIMA_PCT,p=server dan penyimpanan,*,0.001
+L3.OPS36.KURANG_TERIMA_PCT,p=server dan penyimpanan,*,0.0005
+L3.OPS36.SELISIH_OPNAME_PCT,p=server dan penyimpanan,*,0.0002
+L3.OPS36.RUSAK_TERIMA_PCT,p=komponen,*,0.003
+L3.OPS36.KURANG_TERIMA_PCT,p=komponen,*,0.002
+L3.OPS36.SELISIH_OPNAME_PCT,p=komponen,*,0.002
+L3.OPS36.RUSAK_TERIMA_PCT,p=perangkat jaringan,*,0.002
+L3.OPS36.KURANG_TERIMA_PCT,p=perangkat jaringan,*,0.001
+L3.OPS36.SELISIH_OPNAME_PCT,p=perangkat jaringan,*,0.001
+L3.OPS36.PORSI_UMUR_LAMA,p=laptop dan desktop,*,0.08
+L3.OPS36.NRV_POTONGAN,p=laptop dan desktop,*,0.15
+L3.OPS36.PORSI_UMUR_LAMA,p=server dan penyimpanan,*,0.1
+L3.OPS36.NRV_POTONGAN,p=server dan penyimpanan,*,0.2
+L3.OPS36.PORSI_UMUR_LAMA,p=komponen,*,0.15
+L3.OPS36.NRV_POTONGAN,p=komponen,*,0.3
+L3.OPS36.PORSI_UMUR_LAMA,p=perangkat jaringan,*,0.08
+L3.OPS36.NRV_POTONGAN,p=perangkat jaringan,*,0.15
+L3.OPS36.SELISIH_HARGA_PRINSIPAL,p=laptop dan desktop,2027-01,0
+L3.OPS36.SELISIH_HARGA_PRINSIPAL,p=laptop dan desktop,2027-02,290000
+L3.OPS36.SELISIH_HARGA_PRINSIPAL,p=laptop dan desktop,2027-03,0
+L3.OPS36.PORSI_BERHAK_PP,p=laptop dan desktop,*,0.8
+L3.OPS36.SELISIH_HARGA_PRINSIPAL,p=komponen,2027-01,0
+L3.OPS36.SELISIH_HARGA_PRINSIPAL,p=komponen,2027-02,0
+L3.OPS36.SELISIH_HARGA_PRINSIPAL,p=komponen,2027-03,20000
+L3.OPS36.PORSI_BERHAK_PP,p=komponen,*,1
+L3.OPS36.TARGET_SELLIN,r=prinsipal perangkat,*,6000
+L3.OPS36.TARIF_REBATE_TARGET,r=prinsipal perangkat,*,0.02
+L3.OPS36.KLAIM_DITOLAK_PCT,r=prinsipal perangkat,*,0.02
+L3.OPS36.HARI_TAGIH,r=prinsipal perangkat,*,45
+L3.OPS36.TARGET_SELLIN,r=prinsipal jaringan,*,4200
+L3.OPS36.TARIF_REBATE_TARGET,r=prinsipal jaringan,*,0.025
+L3.OPS36.KLAIM_DITOLAK_PCT,r=prinsipal jaringan,*,0.04
+L3.OPS36.HARI_TAGIH,r=prinsipal jaringan,*,60
+L3.OPS36.MDF_UNIT,p=laptop dan desktop,*,40000
+L3.OPS36.BACKEND_BID_UNIT,p=laptop dan desktop,*,60000
+L3.OPS36.MDF_UNIT,p=server dan penyimpanan,*,500000
+L3.OPS36.BACKEND_BID_UNIT,p=server dan penyimpanan,*,1500000
+L3.OPS36.MDF_UNIT,p=komponen,*,3000
+L3.OPS36.MDF_UNIT,p=perangkat jaringan,*,15000
+L3.OPS36.BACKEND_BID_UNIT,p=perangkat jaringan,*,20000

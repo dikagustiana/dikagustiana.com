@@ -1,0 +1,724 @@
+id,indeks,periode,nilai
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,2027-01,70159.309607
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,2027-01,69808.513059
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=filling dan capping,2027-01,69808.513059
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=filling dan capping,2027-01,69110.427929
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=plodding dan stamping,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=plodding dan stamping,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,2027-01,69110.427929
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,2027-01,68903.096645
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,2027-01,68903.096645
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,2027-01,68834.193548
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=penimbangan dan mixing bulk,2027-01,53194.297494
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=penimbangan dan mixing bulk,2027-01,53034.714601
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=filling dan capping,2027-01,53034.714601
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=filling dan capping,2027-01,52398.298026
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=plodding dan stamping,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=plodding dan stamping,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=labeling dan packing,2027-01,52398.298026
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=labeling dan packing,2027-01,52188.704834
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=uji dan rilis,2027-01,52188.704834
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=uji dan rilis,2027-01,52136.516129
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=penimbangan dan mixing bulk,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=penimbangan dan mixing bulk,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=filling dan capping,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=filling dan capping,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=plodding dan stamping,2027-01,231077.872742
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=plodding dan stamping,2027-01,226456.315288
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=labeling dan packing,2027-01,226456.315288
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=labeling dan packing,2027-01,225324.033711
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=uji dan rilis,2027-01,225324.033711
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=uji dan rilis,2027-01,225098.709677
+L2.E2.INPUT_STASIUN,p=maklon private label|s=penimbangan dan mixing bulk,2027-01,20377.632029
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=penimbangan dan mixing bulk,2027-01,20275.743868
+L2.E2.INPUT_STASIUN,p=maklon private label|s=filling dan capping,2027-01,20275.743868
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=filling dan capping,2027-01,20072.986430
+L2.E2.INPUT_STASIUN,p=maklon private label|s=plodding dan stamping,2027-01,0.000000
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=plodding dan stamping,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=maklon private label|s=labeling dan packing,2027-01,20072.986430
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=labeling dan packing,2027-01,20012.767470
+L2.E2.INPUT_STASIUN,p=maklon private label|s=uji dan rilis,2027-01,20012.767470
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=uji dan rilis,2027-01,19972.741935
+L2.E2.INPUT_UNIT,p=produk cair (sampo dan sabun cair),2027-01,70159.309607
+L2.E2.VOL_PROD,p=produk cair (sampo dan sabun cair),2027-01,68834.193548
+L2.E2.UNIT_HAPUS,p=produk cair (sampo dan sabun cair),2027-01,60.000000
+L2.E2.STOK_JADI_UNIT,p=produk cair (sampo dan sabun cair),2027-01,36774.193548
+L2.E2.INPUT_UNIT,p=deterjen bubuk,2027-01,53194.297494
+L2.E2.VOL_PROD,p=deterjen bubuk,2027-01,52136.516129
+L2.E2.UNIT_HAPUS,p=deterjen bubuk,2027-01,72.000000
+L2.E2.STOK_JADI_UNIT,p=deterjen bubuk,2027-01,28064.516129
+L2.E2.INPUT_UNIT,p=sabun batangan,2027-01,231077.872742
+L2.E2.VOL_PROD,p=sabun batangan,2027-01,225098.709677
+L2.E2.UNIT_HAPUS,p=sabun batangan,2027-01,260.000000
+L2.E2.STOK_JADI_UNIT,p=sabun batangan,2027-01,154838.709677
+L2.E2.INPUT_UNIT,p=maklon private label,2027-01,20377.632029
+L2.E2.VOL_PROD,p=maklon private label,2027-01,19972.741935
+L2.E2.UNIT_HAPUS,p=maklon private label,2027-01,5.000000
+L2.E2.STOK_JADI_UNIT,p=maklon private label,2027-01,4967.741935
+L2.E2.JAM_TERSEDIA,s=penimbangan dan mixing bulk,2027-01,661.600000
+L2.E2.JAM_MESIN,s=penimbangan dan mixing bulk,2027-01,136.495191
+L2.E2.JAM_TERSEDIA,s=filling dan capping,2027-01,306.160000
+L2.E2.JAM_MESIN,s=filling dan capping,2027-01,247.707595
+L2.E2.JAM_TERSEDIA,s=plodding dan stamping,2027-01,322.520000
+L2.E2.JAM_MESIN,s=plodding dan stamping,2027-01,231.077873
+L2.E2.JAM_TERSEDIA,s=labeling dan packing,2027-01,393.520000
+L2.E2.JAM_MESIN,s=labeling dan packing,2027-01,81.285615
+L2.E2.JAM_TERSEDIA,s=uji dan rilis,2027-01,203.840000
+L2.E2.JAM_MESIN,s=uji dan rilis,2027-01,5.075332
+L2.E2.JAM_MESIN_P,p=produk cair (sampo dan sabun cair),2027-01,182.811440
+L2.E2.JAM_ORANG_P,p=produk cair (sampo dan sabun cair),2027-01,1308.890388
+L2.E2.JAM_MESIN_P,p=deterjen bubuk,2027-01,181.298737
+L2.E2.JAM_ORANG_P,p=deterjen bubuk,2027-01,1152.618968
+L2.E2.JAM_MESIN_P,p=sabun batangan,2027-01,255.976745
+L2.E2.JAM_ORANG_P,p=sabun batangan,2027-01,1671.277647
+L2.E2.JAM_MESIN_P,p=maklon private label,2027-01,81.554684
+L2.E2.JAM_ORANG_P,p=maklon private label,2027-01,521.994968
+L2.E2.UTIL_PENENTU,,2027-01,0.809079
+L2.E2.FAKTOR_SERAP,,2027-01,0.951858
+L2.E2.SHIFT_AKTIF,s=penimbangan dan mixing bulk,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=penimbangan dan mixing bulk,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=filling dan capping,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=filling dan capping,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=plodding dan stamping,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=plodding dan stamping,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=labeling dan packing,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=labeling dan packing,2027-01,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan rilis,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan rilis,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=produk cair (sampo dan sabun cair),2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=deterjen bubuk,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=sabun batangan,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=maklon private label,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-01,641700000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-01,569829600.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-01,520800000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-01,492286200.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=pemilik merek maklon,2027-01,0.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=pemilik merek maklon,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=daring,2027-01,223200000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=daring,2027-01,201237120.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=ritel modern,2027-01,307200000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=ritel modern,2027-01,273715200.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=distributor dan grosir,2027-01,382800000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=distributor dan grosir,2027-01,362205360.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=pemilik merek maklon,2027-01,0.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=pemilik merek maklon,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=daring,2027-01,39600000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=daring,2027-01,36432000.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=ritel modern,2027-01,343000000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=ritel modern,2027-01,306230400.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=distributor dan grosir,2027-01,540000000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=distributor dan grosir,2027-01,511461000.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=pemilik merek maklon,2027-01,0.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=pemilik merek maklon,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=daring,2027-01,51000000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=daring,2027-01,46450800.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=ritel modern,2027-01,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=ritel modern,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=distributor dan grosir,2027-01,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=distributor dan grosir,2027-01,0.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=pemilik merek maklon,2027-01,400000000.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=pemilik merek maklon,2027-01,398800000.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=daring,2027-01,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=daring,2027-01,0.000000
+L2.E2.PDPT_GRADE2,p=produk cair (sampo dan sabun cair),2027-01,0.000000
+L2.E2.PDPT_GRADE2,p=deterjen bubuk,2027-01,952003.228170
+L2.E2.PDPT_GRADE2,p=sabun batangan,2027-01,2391665.225999
+L2.E2.PDPT_GRADE2,p=maklon private label,2027-01,0.000000
+L3.PRD25.BULK_PER_PCS,p=produk cair (sampo dan sabun cair),2027-01,0.418557
+L3.PRD25.KARTON_PCS,p=produk cair (sampo dan sabun cair),2027-01,0.041667
+L3.PRD25.BULK_PER_PCS,p=deterjen bubuk,2027-01,0.515306
+L3.PRD25.KARTON_PCS,p=deterjen bubuk,2027-01,0.083333
+L3.PRD25.BULK_PER_PCS,p=sabun batangan,2027-01,0.000000
+L3.PRD25.KARTON_PCS,p=sabun batangan,2027-01,0.006944
+L3.PRD25.BULK_PER_PCS,p=maklon private label,2027-01,0.834639
+L3.PRD25.KARTON_PCS,p=maklon private label,2027-01,0.083333
+L3.PRD25.HARGA_LANDED,m=bahan baku bulk,2027-01,11228.686058
+L3.PRD25.HARGA_LANDED,m=noodle sabun,2027-01,21342.685371
+L3.PRD25.HARGA_LANDED,m=pewangi dan aktif,2027-01,242242.242242
+L3.PRD25.HARGA_LANDED,m=kemasan primer,2027-01,1005.000000
+L3.PRD25.HARGA_LANDED,m=label,2027-01,152.000000
+L3.PRD25.HARGA_LANDED,m=karton,2027-01,6072.144289
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=bahan baku bulk,2027-01,29511.009139
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=noodle sabun,2027-01,0.000000
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=pewangi dan aktif,2027-01,284.818733
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=kemasan primer,2027-01,112068.950516
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=label,2027-01,70217.760839
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=karton,2027-01,2882.431855
+L2.E2.PAKAI,p=deterjen bubuk|m=bahan baku bulk,2027-01,27685.460650
+L2.E2.PAKAI,p=deterjen bubuk|m=noodle sabun,2027-01,0.000000
+L2.E2.PAKAI,p=deterjen bubuk|m=pewangi dan aktif,2027-01,108.516367
+L2.E2.PAKAI,p=deterjen bubuk|m=kemasan primer,2027-01,31962.291213
+L2.E2.PAKAI,p=deterjen bubuk|m=label,2027-01,0.000000
+L2.E2.PAKAI,p=deterjen bubuk|m=karton,2027-01,4366.433226
+L2.E2.PAKAI,p=sabun batangan|m=bahan baku bulk,2027-01,0.000000
+L2.E2.PAKAI,p=sabun batangan|m=noodle sabun,2027-01,20264.605128
+L2.E2.PAKAI,p=sabun batangan|m=pewangi dan aktif,2027-01,271.525744
+L2.E2.PAKAI,p=sabun batangan|m=kemasan primer,2027-01,0.000000
+L2.E2.PAKAI,p=sabun batangan|m=label,2027-01,231896.690710
+L2.E2.PAKAI,p=sabun batangan|m=karton,2027-01,1571.001411
+L2.E2.PAKAI,p=maklon private label|m=bahan baku bulk,2027-01,17178.049690
+L2.E2.PAKAI,p=maklon private label|m=noodle sabun,2027-01,0.000000
+L2.E2.PAKAI,p=maklon private label|m=pewangi dan aktif,2027-01,62.355554
+L2.E2.PAKAI,p=maklon private label|m=kemasan primer,2027-01,22280.592266
+L2.E2.PAKAI,p=maklon private label|m=label,2027-01,20374.194048
+L2.E2.PAKAI,p=maklon private label|m=karton,2027-01,1672.717137
+L2.E2.PAKAI_M,m=bahan baku bulk,2027-01,74374.519479
+L2.E2.BELI_RP,m=bahan baku bulk,2027-01,802353859.546652
+L2.E2.HARGA_RATA,m=bahan baku bulk,2027-01,11261.235699
+L2.E2.SALDO_BAHAN,m=bahan baku bulk,2027-01,642804865.693845
+L2.E2.PAKAI_M,m=noodle sabun,2027-01,20264.605128
+L2.E2.BELI_RP,m=noodle sabun,2027-01,500152700.789316
+L2.E2.HARGA_RATA,m=noodle sabun,2027-01,21325.366325
+L2.E2.SALDO_BAHAN,m=noodle sabun,2027-01,408802573.012302
+L2.E2.PAKAI_M,m=pewangi dan aktif,2027-01,727.216398
+L2.E2.BELI_RP,m=pewangi dan aktif,2027-01,236794135.198042
+L2.E2.HARGA_RATA,m=pewangi dan aktif,2027-01,242119.743604
+L2.E2.SALDO_BAHAN,m=pewangi dan aktif,2027-01,302720687.426815
+L2.E2.PAKAI_M,m=kemasan primer,2027-01,166311.833995
+L2.E2.BELI_RP,m=kemasan primer,2027-01,259335630.004012
+L2.E2.HARGA_RATA,m=kemasan primer,2027-01,1005.000000
+L2.E2.SALDO_BAHAN,m=kemasan primer,2027-01,192692236.838875
+L2.E2.PAKAI_M,m=label,2027-01,322488.645597
+L2.E2.BELI_RP,m=label,2027-01,59290724.993996
+L2.E2.HARGA_RATA,m=label,2027-01,151.565262
+L2.E2.SALDO_BAHAN,m=label,2027-01,55712648.981281
+L2.E2.PAKAI_M,m=karton,2027-01,10492.583629
+L2.E2.BELI_RP,m=karton,2027-01,97346105.277800
+L2.E2.HARGA_RATA,m=karton,2027-01,6069.156918
+L2.E2.SALDO_BAHAN,m=karton,2027-01,48789968.761214
+L2.E2.UPAH_VARIABEL,,2027-01,49218121.412510
+L2.E2.UPAH_VAR_PRODUK,p=produk cair (sampo dan sabun cair),2027-01,17576625.657102
+L2.E2.UPAH_PRODUK,p=produk cair (sampo dan sabun cair),2027-01,112728973.946429
+L2.E2.ENERGI,p=produk cair (sampo dan sabun cair),2027-01,17140092.378789
+L2.E2.UPAH_VAR_PRODUK,p=deterjen bubuk,2027-01,14701249.426019
+L2.E2.UPAH_PRODUK,p=deterjen bubuk,2027-01,98493141.053019
+L2.E2.ENERGI,p=deterjen bubuk,2027-01,8911974.873049
+L2.E2.UPAH_VAR_PRODUK,p=sabun batangan,2027-01,10798654.315606
+L2.E2.UPAH_PRODUK,p=sabun batangan,2027-01,132295453.614716
+L2.E2.ENERGI,p=sabun batangan,2027-01,9450242.171936
+L2.E2.UPAH_VAR_PRODUK,p=maklon private label,2027-01,6141592.013783
+L2.E2.UPAH_PRODUK,p=maklon private label,2027-01,44089037.798346
+L2.E2.ENERGI,p=maklon private label,2027-01,7985140.378610
+L2.E2.POOL_LISTRIK_GERAK,,2027-01,14074930.602272
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-01,99123270.400000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-01,105075797.600000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-01,60000000.000000
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-01,40120000.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-01,15045000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-01,25075000.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-01,8024000.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-01,8024000.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-01,20060000.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-01,6018000.000000
+L2.E2.IDLE,,2027-01,16992587.839167
+L2.E2.OVH_PRODUK,p=produk cair (sampo dan sabun cair),2027-01,106234307.770727
+L2.E2.BIAYA_PROD,p=produk cair (sampo dan sabun cair),2027-01,778159842.213844
+L2.E2.SALDO_WIP,p=produk cair (sampo dan sabun cair),2027-01,50203860.787990
+L2.E2.HPP_UNIT,p=produk cair (sampo dan sabun cair),2027-01,10957.300733
+L2.E2.HPP,p=produk cair (sampo dan sabun cair),2027-01,679352645.453934
+L2.E2.AFKIR,p=produk cair (sampo dan sabun cair),2027-01,657438.043988
+L2.E2.SALDO_JADI,p=produk cair (sampo dan sabun cair),2027-01,402945897.927932
+L2.E2.OVH_PRODUK,p=deterjen bubuk,2027-01,97905001.850863
+L2.E2.BIAYA_PROD,p=deterjen bubuk,2027-01,601979241.602949
+L2.E2.SALDO_WIP,p=deterjen bubuk,2027-01,19418685.212998
+L2.E2.HPP_UNIT,p=deterjen bubuk,2027-01,11003.400195
+L2.E2.HPP,p=deterjen bubuk,2027-01,528163209.340542
+L2.E2.AFKIR,p=deterjen bubuk,2027-01,792244.814011
+L2.E2.SALDO_JADI,p=deterjen bubuk,2027-01,308805102.235397
+L2.E2.OVH_PRODUK,p=sabun batangan,2027-01,146803634.804060
+L2.E2.BIAYA_PROD,p=sabun batangan,2027-01,831123338.518954
+L2.E2.SALDO_WIP,p=sabun batangan,2027-01,53620860.549610
+L2.E2.HPP_UNIT,p=sabun batangan,2027-01,3431.447214
+L2.E2.HPP,p=sabun batangan,2027-01,686289442.772835
+L2.E2.AFKIR,p=sabun batangan,2027-01,892176.275605
+L2.E2.SALDO_JADI,p=sabun batangan,2027-01,531320858.920904
+L2.E2.OVH_PRODUK,p=maklon private label,2027-01,43964410.819273
+L2.E2.BIAYA_PROD,p=maklon private label,2027-01,340214164.219555
+L2.E2.SALDO_WIP,p=maklon private label,2027-01,21949300.917391
+L2.E2.HPP_UNIT,p=maklon private label,2027-01,16548.637886
+L2.E2.HPP,p=maklon private label,2027-01,330972757.713045
+L2.E2.AFKIR,p=maklon private label,2027-01,82743.189428
+L2.E2.SALDO_JADI,p=maklon private label,2027-01,82209362.399692
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,2027-02,83738.079303
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,2027-02,83319.388906
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=filling dan capping,2027-02,83319.388906
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=filling dan capping,2027-02,82486.195017
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=plodding dan stamping,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=plodding dan stamping,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,2027-02,82486.195017
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,2027-02,82238.736432
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,2027-02,82238.736432
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,2027-02,82156.497696
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=penimbangan dan mixing bulk,2027-02,63423.730659
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=penimbangan dan mixing bulk,2027-02,63233.459467
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=filling dan capping,2027-02,63233.459467
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=filling dan capping,2027-02,62474.657953
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=plodding dan stamping,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=plodding dan stamping,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=labeling dan packing,2027-02,62474.657953
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=labeling dan packing,2027-02,62224.759322
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=uji dan rilis,2027-02,62224.759322
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=uji dan rilis,2027-02,62162.534562
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=penimbangan dan mixing bulk,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=penimbangan dan mixing bulk,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=filling dan capping,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=filling dan capping,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=plodding dan stamping,2027-02,271055.997350
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=plodding dan stamping,2027-02,265634.877403
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=labeling dan packing,2027-02,265634.877403
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=labeling dan packing,2027-02,264306.703016
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=uji dan rilis,2027-02,264306.703016
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=uji dan rilis,2027-02,264042.396313
+L2.E2.INPUT_STASIUN,p=maklon private label|s=penimbangan dan mixing bulk,2027-02,24014.375593
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=penimbangan dan mixing bulk,2027-02,23894.303715
+L2.E2.INPUT_STASIUN,p=maklon private label|s=filling dan capping,2027-02,23894.303715
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=filling dan capping,2027-02,23655.360678
+L2.E2.INPUT_STASIUN,p=maklon private label|s=plodding dan stamping,2027-02,0.000000
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=plodding dan stamping,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=maklon private label|s=labeling dan packing,2027-02,23655.360678
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=labeling dan packing,2027-02,23584.394596
+L2.E2.INPUT_STASIUN,p=maklon private label|s=uji dan rilis,2027-02,23584.394596
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=uji dan rilis,2027-02,23537.225806
+L2.E2.INPUT_UNIT,p=produk cair (sampo dan sabun cair),2027-02,83738.079303
+L2.E2.VOL_PROD,p=produk cair (sampo dan sabun cair),2027-02,82156.497696
+L2.E2.UNIT_HAPUS,p=produk cair (sampo dan sabun cair),2027-02,73.548387
+L2.E2.STOK_JADI_UNIT,p=produk cair (sampo dan sabun cair),2027-02,42857.142857
+L2.E2.INPUT_UNIT,p=deterjen bubuk,2027-02,63423.730659
+L2.E2.VOL_PROD,p=deterjen bubuk,2027-02,62162.534562
+L2.E2.UNIT_HAPUS,p=deterjen bubuk,2027-02,84.193548
+L2.E2.STOK_JADI_UNIT,p=deterjen bubuk,2027-02,32142.857143
+L2.E2.INPUT_UNIT,p=sabun batangan,2027-02,271055.997350
+L2.E2.VOL_PROD,p=sabun batangan,2027-02,264042.396313
+L2.E2.UNIT_HAPUS,p=sabun batangan,2027-02,309.677419
+L2.E2.STOK_JADI_UNIT,p=sabun batangan,2027-02,178571.428571
+L2.E2.INPUT_UNIT,p=maklon private label,2027-02,24014.375593
+L2.E2.VOL_PROD,p=maklon private label,2027-02,23537.225806
+L2.E2.UNIT_HAPUS,p=maklon private label,2027-02,4.967742
+L2.E2.STOK_JADI_UNIT,p=maklon private label,2027-02,6500.000000
+L2.E2.JAM_TERSEDIA,s=penimbangan dan mixing bulk,2027-02,608.400000
+L2.E2.JAM_MESIN,s=penimbangan dan mixing bulk,2027-02,162.372888
+L2.E2.JAM_TERSEDIA,s=filling dan capping,2027-02,279.840000
+L2.E2.JAM_MESIN,s=filling dan capping,2027-02,294.919857
+L2.E2.JAM_TERSEDIA,s=plodding dan stamping,2027-02,296.480000
+L2.E2.JAM_MESIN,s=plodding dan stamping,2027-02,271.055997
+L2.E2.JAM_TERSEDIA,s=labeling dan packing,2027-02,362.480000
+L2.E2.JAM_MESIN,s=labeling dan packing,2027-02,96.375509
+L2.E2.JAM_TERSEDIA,s=uji dan rilis,2027-02,188.160000
+L2.E2.JAM_MESIN,s=uji dan rilis,2027-02,6.004025
+L2.E2.JAM_MESIN_P,p=produk cair (sampo dan sabun cair),2027-02,218.193123
+L2.E2.JAM_ORANG_P,p=produk cair (sampo dan sabun cair),2027-02,1562.215588
+L2.E2.JAM_MESIN_P,p=deterjen bubuk,2027-02,216.163062
+L2.E2.JAM_ORANG_P,p=deterjen bubuk,2027-02,1374.271274
+L2.E2.JAM_MESIN_P,p=sabun batangan,2027-02,300.262552
+L2.E2.JAM_ORANG_P,p=sabun batangan,2027-02,1960.420633
+L2.E2.JAM_MESIN_P,p=maklon private label,2027-02,96.109539
+L2.E2.JAM_ORANG_P,p=maklon private label,2027-02,615.154067
+L2.E2.UTIL_PENENTU,,2027-02,1.053887
+L2.E2.FAKTOR_SERAP,,2027-02,1.000000
+L2.E2.SHIFT_AKTIF,s=penimbangan dan mixing bulk,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=penimbangan dan mixing bulk,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=filling dan capping,2027-02,1.000000
+L2.E2.BIAYA_SHIFT,s=filling dan capping,2027-02,63900000.000000
+L2.E2.SHIFT_AKTIF,s=plodding dan stamping,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=plodding dan stamping,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=labeling dan packing,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=labeling dan packing,2027-02,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan rilis,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan rilis,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=produk cair (sampo dan sabun cair),2027-02,28884370.203212
+L2.E2.SHIFT_PRODUK,p=deterjen bubuk,2027-02,24661318.463829
+L2.E2.SHIFT_PRODUK,p=sabun batangan,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=maklon private label,2027-02,10354311.332958
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-02,786600000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-02,698500800.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-02,638400000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-02,603447600.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=pemilik merek maklon,2027-02,0.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=pemilik merek maklon,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=daring,2027-02,273600000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=daring,2027-02,246677760.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=ritel modern,2027-02,371200000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=ritel modern,2027-02,330739200.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=distributor dan grosir,2027-02,462550000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=distributor dan grosir,2027-02,437664810.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=pemilik merek maklon,2027-02,0.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=pemilik merek maklon,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=daring,2027-02,47850000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=daring,2027-02,44022000.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=ritel modern,2027-02,411600000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=ritel modern,2027-02,367476480.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=distributor dan grosir,2027-02,648000000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=distributor dan grosir,2027-02,613753200.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=pemilik merek maklon,2027-02,0.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=pemilik merek maklon,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=daring,2027-02,61200000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=daring,2027-02,55740960.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=ritel modern,2027-02,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=ritel modern,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=distributor dan grosir,2027-02,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=distributor dan grosir,2027-02,0.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=pemilik merek maklon,2027-02,440000000.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=pemilik merek maklon,2027-02,438680000.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=daring,2027-02,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=daring,2027-02,0.000000
+L2.E2.PDPT_GRADE2,p=produk cair (sampo dan sabun cair),2027-02,0.000000
+L2.E2.PDPT_GRADE2,p=deterjen bubuk,2027-02,1135076.487044
+L2.E2.PDPT_GRADE2,p=sabun batangan,2027-02,2805440.414817
+L2.E2.PDPT_GRADE2,p=maklon private label,2027-02,0.000000
+L3.PRD25.BULK_PER_PCS,p=produk cair (sampo dan sabun cair),2027-02,0.418557
+L3.PRD25.KARTON_PCS,p=produk cair (sampo dan sabun cair),2027-02,0.041667
+L3.PRD25.BULK_PER_PCS,p=deterjen bubuk,2027-02,0.515306
+L3.PRD25.KARTON_PCS,p=deterjen bubuk,2027-02,0.083333
+L3.PRD25.BULK_PER_PCS,p=sabun batangan,2027-02,0.000000
+L3.PRD25.KARTON_PCS,p=sabun batangan,2027-02,0.006944
+L3.PRD25.BULK_PER_PCS,p=maklon private label,2027-02,0.834639
+L3.PRD25.KARTON_PCS,p=maklon private label,2027-02,0.083333
+L3.PRD25.HARGA_LANDED,m=bahan baku bulk,2027-02,11228.686058
+L3.PRD25.HARGA_LANDED,m=noodle sabun,2027-02,21843.687375
+L3.PRD25.HARGA_LANDED,m=pewangi dan aktif,2027-02,242242.242242
+L3.PRD25.HARGA_LANDED,m=kemasan primer,2027-02,1005.000000
+L3.PRD25.HARGA_LANDED,m=label,2027-02,152.000000
+L3.PRD25.HARGA_LANDED,m=karton,2027-02,6072.144289
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=bahan baku bulk,2027-02,35222.627438
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=noodle sabun,2027-02,0.000000
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=pewangi dan aktif,2027-02,339.943107
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=kemasan primer,2027-02,133758.993899
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=label,2027-02,83807.843300
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=karton,2027-02,3440.303341
+L2.E2.PAKAI,p=deterjen bubuk|m=bahan baku bulk,2027-02,33009.463084
+L2.E2.PAKAI,p=deterjen bubuk|m=noodle sabun,2027-02,0.000000
+L2.E2.PAKAI,p=deterjen bubuk|m=pewangi dan aktif,2027-02,129.384411
+L2.E2.PAKAI,p=deterjen bubuk|m=kemasan primer,2027-02,38108.741813
+L2.E2.PAKAI,p=deterjen bubuk|m=label,2027-02,0.000000
+L2.E2.PAKAI,p=deterjen bubuk|m=karton,2027-02,5206.112270
+L2.E2.PAKAI,p=sabun batangan|m=bahan baku bulk,2027-02,0.000000
+L2.E2.PAKAI,p=sabun batangan|m=noodle sabun,2027-02,23770.526744
+L2.E2.PAKAI,p=sabun batangan|m=pewangi dan aktif,2027-02,318.501639
+L2.E2.PAKAI,p=sabun batangan|m=kemasan primer,2027-02,0.000000
+L2.E2.PAKAI,p=sabun batangan|m=label,2027-02,272016.476682
+L2.E2.PAKAI,p=sabun batangan|m=karton,2027-02,1842.795891
+L2.E2.PAKAI,p=maklon private label|m=bahan baku bulk,2027-02,20243.772025
+L2.E2.PAKAI,p=maklon private label|m=noodle sabun,2027-02,0.000000
+L2.E2.PAKAI,p=maklon private label|m=pewangi dan aktif,2027-02,73.483989
+L2.E2.PAKAI,p=maklon private label|m=kemasan primer,2027-02,26256.952248
+L2.E2.PAKAI,p=maklon private label|m=label,2027-02,24010.324045
+L2.E2.PAKAI,p=maklon private label|m=karton,2027-02,1971.242661
+L2.E2.PAKAI_M,m=bahan baku bulk,2027-02,88475.862548
+L2.E2.BELI_RP,m=bahan baku bulk,2027-02,1031405195.423502
+L2.E2.HARGA_RATA,m=bahan baku bulk,2027-02,11241.161057
+L2.E2.SALDO_BAHAN,m=bahan baku bulk,2027-02,679638640.515945
+L2.E2.PAKAI_M,m=noodle sabun,2027-02,23770.526744
+L2.E2.BELI_RP,m=noodle sabun,2027-02,509730326.113605
+L2.E2.HARGA_RATA,m=noodle sabun,2027-02,21609.925053
+L2.E2.SALDO_BAHAN,m=noodle sabun,2027-02,404853597.724018
+L2.E2.PAKAI_M,m=pewangi dan aktif,2027-02,861.313146
+L2.E2.BELI_RP,m=pewangi dan aktif,2027-02,214579885.738485
+L2.E2.HARGA_RATA,m=pewangi dan aktif,2027-02,242170.541853
+L2.E2.SALDO_BAHAN,m=pewangi dan aktif,2027-02,308715901.960080
+L2.E2.PAKAI_M,m=kemasan primer,2027-02,198124.687960
+L2.E2.BELI_RP,m=kemasan primer,2027-02,207652853.302932
+L2.E2.HARGA_RATA,m=kemasan primer,2027-02,1005.000000
+L2.E2.SALDO_BAHAN,m=kemasan primer,2027-02,201229778.741636
+L2.E2.PAKAI_M,m=label,2027-02,379834.644027
+L2.E2.BELI_RP,m=label,2027-02,57798484.895529
+L2.E2.HARGA_RATA,m=label,2027-02,151.786314
+L2.E2.SALDO_BAHAN,m=label,2027-02,55857433.325432
+L2.E2.PAKAI_M,m=karton,2027-02,12460.454163
+L2.E2.BELI_RP,m=karton,2027-02,77613059.167393
+L2.E2.HARGA_RATA,m=karton,2027-02,6070.990853
+L2.E2.SALDO_BAHAN,m=karton,2027-02,50755724.684386
+L2.E2.UPAH_VARIABEL,,2027-02,58411351.575925
+L2.E2.UPAH_VAR_PRODUK,p=produk cair (sampo dan sabun cair),2027-02,20978440.087098
+L2.E2.UPAH_PRODUK,p=produk cair (sampo dan sabun cair),2027-02,145768082.760028
+L2.E2.ENERGI,p=produk cair (sampo dan sabun cair),2027-02,20518791.564136
+L2.E2.UPAH_VAR_PRODUK,p=deterjen bubuk,2027-02,17528346.606262
+L2.E2.UPAH_PRODUK,p=deterjen bubuk,2027-02,126556932.974020
+L2.E2.ENERGI,p=deterjen bubuk,2027-02,10657653.409876
+L2.E2.UPAH_VAR_PRODUK,p=sabun batangan,2027-02,12666898.742060
+L2.E2.UPAH_PRODUK,p=sabun batangan,2027-02,133018197.497215
+L2.E2.ENERGI,p=sabun batangan,2027-02,11118457.258918
+L2.E2.UPAH_VAR_PRODUK,p=maklon private label,2027-02,7237666.140505
+L2.E2.UPAH_PRODUK,p=maklon private label,2027-02,55356623.344663
+L2.E2.ENERGI,p=maklon private label,2027-02,9438458.522773
+L2.E2.POOL_LISTRIK_GERAK,,2027-02,16714402.442943
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-02,99123270.400000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-02,105075797.600000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-02,70727910.565102
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-02,40240360.000000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-02,15090135.000000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-02,25150225.000000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-02,8048072.000000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-02,8048072.000000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-02,20120180.000000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-02,6036054.000000
+L2.E2.IDLE,,2027-02,0.000000
+L2.E2.OVH_PRODUK,p=produk cair (sampo dan sabun cair),2027-02,115867485.581746
+L2.E2.BIAYA_PROD,p=produk cair (sampo dan sabun cair),2027-02,928456516.766026
+L2.E2.SALDO_WIP,p=produk cair (sampo dan sabun cair),2027-02,66318322.626145
+L2.E2.HPP_UNIT,p=produk cair (sampo dan sabun cair),2027-02,11059.281159
+L2.E2.HPP,p=produk cair (sampo dan sabun cair),2027-02,840505368.053031
+L2.E2.AFKIR,p=produk cair (sampo dan sabun cair),2027-02,813392.291664
+L2.E2.SALDO_JADI,p=produk cair (sampo dan sabun cair),2027-02,473969192.511108
+L2.E2.OVH_PRODUK,p=deterjen bubuk,2027-02,106905966.679534
+L2.E2.BIAYA_PROD,p=deterjen bubuk,2027-02,716423882.313812
+L2.E2.SALDO_WIP,p=deterjen bubuk,2027-02,25586567.225493
+L2.E2.HPP_UNIT,p=deterjen bubuk,2027-02,11294.407772
+L2.E2.HPP,p=deterjen bubuk,2027-02,655075650.753429
+L2.E2.AFKIR,p=deterjen bubuk,2027-02,950916.267223
+L2.E2.SALDO_JADI,p=deterjen bubuk,2027-02,363034535.516063
+L2.E2.OVH_PRODUK,p=sabun batangan,2027-02,157510098.374648
+L2.E2.BIAYA_PROD,p=sabun batangan,2027-02,944933744.405085
+L2.E2.SALDO_WIP,p=sabun batangan,2027-02,67495267.457506
+L2.E2.HPP_UNIT,p=sabun batangan,2027-02,3491.158172
+L2.E2.HPP,p=sabun batangan,2027-02,837877961.361344
+L2.E2.AFKIR,p=sabun batangan,2027-02,1081132.853369
+L2.E2.SALDO_JADI,p=sabun batangan,2027-02,623421102.203381
+L2.E2.OVH_PRODUK,p=maklon private label,2027-02,47462450.326472
+L2.E2.BIAYA_PROD,p=maklon private label,2027-02,399616763.213385
+L2.E2.SALDO_WIP,p=maklon private label,2027-02,28544054.515242
+L2.E2.HPP_UNIT,p=maklon private label,2027-02,16671.878962
+L2.E2.HPP,p=maklon private label,2027-02,366781337.168602
+L2.E2.AFKIR,p=maklon private label,2027-02,82821.592264
+L2.E2.SALDO_JADI,p=maklon private label,2027-02,108367213.254360
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,2027-03,77400.123940
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=penimbangan dan mixing bulk,2027-03,77013.123321
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=filling dan capping,2027-03,77013.123321
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=filling dan capping,2027-03,76242.992087
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=plodding dan stamping,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=plodding dan stamping,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,2027-03,76242.992087
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=labeling dan packing,2027-03,76014.263111
+L2.E2.INPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,2027-03,76014.263111
+L2.E2.OUTPUT_STASIUN,p=produk cair (sampo dan sabun cair)|s=uji dan rilis,2027-03,75938.248848
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=penimbangan dan mixing bulk,2027-03,58141.997050
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=penimbangan dan mixing bulk,2027-03,57967.571059
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=filling dan capping,2027-03,57967.571059
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=filling dan capping,2027-03,57271.960206
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=plodding dan stamping,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=plodding dan stamping,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=labeling dan packing,2027-03,57271.960206
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=labeling dan packing,2027-03,57042.872365
+L2.E2.INPUT_STASIUN,p=deterjen bubuk|s=uji dan rilis,2027-03,57042.872365
+L2.E2.OUTPUT_STASIUN,p=deterjen bubuk|s=uji dan rilis,2027-03,56985.829493
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=penimbangan dan mixing bulk,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=penimbangan dan mixing bulk,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=filling dan capping,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=filling dan capping,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=plodding dan stamping,2027-03,239267.096926
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=plodding dan stamping,2027-03,234481.754988
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=labeling dan packing,2027-03,234481.754988
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=labeling dan packing,2027-03,233309.346213
+L2.E2.INPUT_STASIUN,p=sabun batangan|s=uji dan rilis,2027-03,233309.346213
+L2.E2.OUTPUT_STASIUN,p=sabun batangan|s=uji dan rilis,2027-03,233076.036866
+L2.E2.INPUT_STASIUN,p=maklon private label|s=penimbangan dan mixing bulk,2027-03,25891.923159
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=penimbangan dan mixing bulk,2027-03,25762.463543
+L2.E2.INPUT_STASIUN,p=maklon private label|s=filling dan capping,2027-03,25762.463543
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=filling dan capping,2027-03,25504.838907
+L2.E2.INPUT_STASIUN,p=maklon private label|s=plodding dan stamping,2027-03,0.000000
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=plodding dan stamping,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=maklon private label|s=labeling dan packing,2027-03,25504.838907
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=labeling dan packing,2027-03,25428.324391
+L2.E2.INPUT_STASIUN,p=maklon private label|s=uji dan rilis,2027-03,25428.324391
+L2.E2.OUTPUT_STASIUN,p=maklon private label|s=uji dan rilis,2027-03,25377.467742
+L2.E2.INPUT_UNIT,p=produk cair (sampo dan sabun cair),2027-03,77400.123940
+L2.E2.VOL_PROD,p=produk cair (sampo dan sabun cair),2027-03,75938.248848
+L2.E2.UNIT_HAPUS,p=produk cair (sampo dan sabun cair),2027-03,85.714286
+L2.E2.STOK_JADI_UNIT,p=produk cair (sampo dan sabun cair),2027-03,38709.677419
+L2.E2.INPUT_UNIT,p=deterjen bubuk,2027-03,58141.997050
+L2.E2.VOL_PROD,p=deterjen bubuk,2027-03,56985.829493
+L2.E2.UNIT_HAPUS,p=deterjen bubuk,2027-03,96.428571
+L2.E2.STOK_JADI_UNIT,p=deterjen bubuk,2027-03,29032.258065
+L2.E2.INPUT_UNIT,p=sabun batangan,2027-03,239267.096926
+L2.E2.VOL_PROD,p=sabun batangan,2027-03,233076.036866
+L2.E2.UNIT_HAPUS,p=sabun batangan,2027-03,357.142857
+L2.E2.STOK_JADI_UNIT,p=sabun batangan,2027-03,161290.322581
+L2.E2.INPUT_UNIT,p=maklon private label,2027-03,25891.923159
+L2.E2.VOL_PROD,p=maklon private label,2027-03,25377.467742
+L2.E2.UNIT_HAPUS,p=maklon private label,2027-03,6.500000
+L2.E2.STOK_JADI_UNIT,p=maklon private label,2027-03,5870.967742
+L2.E2.JAM_TERSEDIA,s=penimbangan dan mixing bulk,2027-03,608.400000
+L2.E2.JAM_MESIN,s=penimbangan dan mixing bulk,2027-03,155.048356
+L2.E2.JAM_TERSEDIA,s=filling dan capping,2027-03,279.840000
+L2.E2.JAM_MESIN,s=filling dan capping,2027-03,279.087552
+L2.E2.JAM_TERSEDIA,s=plodding dan stamping,2027-03,296.480000
+L2.E2.JAM_MESIN,s=plodding dan stamping,2027-03,239.267097
+L2.E2.JAM_TERSEDIA,s=labeling dan packing,2027-03,362.480000
+L2.E2.JAM_MESIN,s=labeling dan packing,2027-03,89.606576
+L2.E2.JAM_TERSEDIA,s=uji dan rilis,2027-03,188.160000
+L2.E2.JAM_MESIN,s=uji dan rilis,2027-03,5.502803
+L2.E2.JAM_MESIN_P,p=produk cair (sampo dan sabun cair),2027-03,201.678554
+L2.E2.JAM_ORANG_P,p=produk cair (sampo dan sabun cair),2027-03,1443.974845
+L2.E2.JAM_MESIN_P,p=deterjen bubuk,2027-03,198.161666
+L2.E2.JAM_ORANG_P,p=deterjen bubuk,2027-03,1259.826181
+L2.E2.JAM_MESIN_P,p=sabun batangan,2027-03,265.048366
+L2.E2.JAM_ORANG_P,p=sabun batangan,2027-03,1730.506457
+L2.E2.JAM_MESIN_P,p=maklon private label,2027-03,103.623798
+L2.E2.JAM_ORANG_P,p=maklon private label,2027-03,663.249468
+L2.E2.UTIL_PENENTU,,2027-03,0.997311
+L2.E2.FAKTOR_SERAP,,2027-03,1.000000
+L2.E2.SHIFT_AKTIF,s=penimbangan dan mixing bulk,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=penimbangan dan mixing bulk,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=filling dan capping,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=filling dan capping,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=plodding dan stamping,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=plodding dan stamping,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=labeling dan packing,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=labeling dan packing,2027-03,0.000000
+L2.E2.SHIFT_AKTIF,s=uji dan rilis,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=uji dan rilis,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=produk cair (sampo dan sabun cair),2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=deterjen bubuk,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=sabun batangan,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=maklon private label,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-03,828000000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=ritel modern,2027-03,735264000.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-03,672000000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=distributor dan grosir,2027-03,635208000.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=pemilik merek maklon,2027-03,0.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=pemilik merek maklon,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=produk cair (sampo dan sabun cair)|c=daring,2027-03,288000000.000000
+L2.E2.PDPT_NETO,p=produk cair (sampo dan sabun cair)|c=daring,2027-03,259660800.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=ritel modern,2027-03,384000000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=ritel modern,2027-03,342144000.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=distributor dan grosir,2027-03,478500000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=distributor dan grosir,2027-03,452756700.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=pemilik merek maklon,2027-03,0.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=pemilik merek maklon,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=deterjen bubuk|c=daring,2027-03,49500000.000000
+L2.E2.PDPT_NETO,p=deterjen bubuk|c=daring,2027-03,45540000.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=ritel modern,2027-03,428750000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=ritel modern,2027-03,382788000.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=distributor dan grosir,2027-03,675000000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=distributor dan grosir,2027-03,639326250.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=pemilik merek maklon,2027-03,0.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=pemilik merek maklon,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=sabun batangan|c=daring,2027-03,63750000.000000
+L2.E2.PDPT_NETO,p=sabun batangan|c=daring,2027-03,58063500.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=ritel modern,2027-03,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=ritel modern,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=distributor dan grosir,2027-03,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=distributor dan grosir,2027-03,0.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=pemilik merek maklon,2027-03,533000000.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=pemilik merek maklon,2027-03,531401000.000000
+L2.E2.PDPT_KOTOR,p=maklon private label|c=daring,2027-03,0.000000
+L2.E2.PDPT_NETO,p=maklon private label|c=daring,2027-03,0.000000
+L2.E2.PDPT_GRADE2,p=produk cair (sampo dan sabun cair),2027-03,0.000000
+L2.E2.PDPT_GRADE2,p=deterjen bubuk,2027-03,1040550.801344
+L2.E2.PDPT_GRADE2,p=sabun batangan,2027-03,2476424.023868
+L2.E2.PDPT_GRADE2,p=maklon private label,2027-03,0.000000
+L3.PRD25.BULK_PER_PCS,p=produk cair (sampo dan sabun cair),2027-03,0.418557
+L3.PRD25.KARTON_PCS,p=produk cair (sampo dan sabun cair),2027-03,0.041667
+L3.PRD25.BULK_PER_PCS,p=deterjen bubuk,2027-03,0.515306
+L3.PRD25.KARTON_PCS,p=deterjen bubuk,2027-03,0.083333
+L3.PRD25.BULK_PER_PCS,p=sabun batangan,2027-03,0.000000
+L3.PRD25.KARTON_PCS,p=sabun batangan,2027-03,0.006944
+L3.PRD25.BULK_PER_PCS,p=maklon private label,2027-03,0.834639
+L3.PRD25.KARTON_PCS,p=maklon private label,2027-03,0.083333
+L3.PRD25.HARGA_LANDED,m=bahan baku bulk,2027-03,11827.482447
+L3.PRD25.HARGA_LANDED,m=noodle sabun,2027-03,21843.687375
+L3.PRD25.HARGA_LANDED,m=pewangi dan aktif,2027-03,242242.242242
+L3.PRD25.HARGA_LANDED,m=kemasan primer,2027-03,1005.000000
+L3.PRD25.HARGA_LANDED,m=label,2027-03,152.000000
+L3.PRD25.HARGA_LANDED,m=karton,2027-03,6072.144289
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=bahan baku bulk,2027-03,32556.702421
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=noodle sabun,2027-03,0.000000
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=pewangi dan aktif,2027-03,314.213543
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=kemasan primer,2027-03,123635.062949
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=label,2027-03,77464.607650
+L2.E2.PAKAI,p=produk cair (sampo dan sabun cair)|m=karton,2027-03,3179.914171
+L2.E2.PAKAI,p=deterjen bubuk|m=bahan baku bulk,2027-03,30260.536322
+L2.E2.PAKAI,p=deterjen bubuk|m=noodle sabun,2027-03,0.000000
+L2.E2.PAKAI,p=deterjen bubuk|m=pewangi dan aktif,2027-03,118.609674
+L2.E2.PAKAI,p=deterjen bubuk|m=kemasan primer,2027-03,34935.162771
+L2.E2.PAKAI,p=deterjen bubuk|m=label,2027-03,0.000000
+L2.E2.PAKAI,p=deterjen bubuk|m=karton,2027-03,4772.563220
+L2.E2.PAKAI,p=sabun batangan|m=bahan baku bulk,2027-03,0.000000
+L2.E2.PAKAI,p=sabun batangan|m=noodle sabun,2027-03,20982.767332
+L2.E2.PAKAI,p=sabun batangan|m=pewangi dan aktif,2027-03,281.148410
+L2.E2.PAKAI,p=sabun batangan|m=kemasan primer,2027-03,0.000000
+L2.E2.PAKAI,p=sabun batangan|m=label,2027-03,240114.933180
+L2.E2.PAKAI,p=sabun batangan|m=karton,2027-03,1626.676507
+L2.E2.PAKAI,p=maklon private label|m=bahan baku bulk,2027-03,21826.517525
+L2.E2.PAKAI,p=maklon private label|m=noodle sabun,2027-03,0.000000
+L2.E2.PAKAI,p=maklon private label|m=pewangi dan aktif,2027-03,79.229285
+L2.E2.PAKAI,p=maklon private label|m=kemasan primer,2027-03,28309.834140
+L2.E2.PAKAI,p=maklon private label|m=label,2027-03,25887.554844
+L2.E2.PAKAI,p=maklon private label|m=karton,2027-03,2125.362923
+L2.E2.PAKAI_M,m=bahan baku bulk,2027-03,84643.756268
+L2.E2.BELI_RP,m=bahan baku bulk,2027-03,931920522.538825
+L2.E2.HARGA_RATA,m=bahan baku bulk,2027-03,11572.917138
+L2.E2.SALDO_BAHAN,m=bahan baku bulk,2027-03,631983985.511675
+L2.E2.PAKAI_M,m=noodle sabun,2027-03,20982.767332
+L2.E2.BELI_RP,m=noodle sabun,2027-03,418737812.001482
+L2.E2.HARGA_RATA,m=noodle sabun,2027-03,21728.147962
+L2.E2.SALDO_BAHAN,m=noodle sabun,2027-03,367674736.484598
+L2.E2.PAKAI_M,m=pewangi dan aktif,2027-03,793.200912
+L2.E2.BELI_RP,m=pewangi dan aktif,2027-03,162262189.492828
+L2.E2.HARGA_RATA,m=pewangi dan aktif,2027-03,242195.239403
+L2.E2.SALDO_BAHAN,m=pewangi dan aktif,2027-03,278868606.781327
+L2.E2.PAKAI_M,m=kemasan primer,2027-03,186880.059860
+L2.E2.BELI_RP,m=kemasan primer,2027-03,168340610.603218
+L2.E2.HARGA_RATA,m=kemasan primer,2027-03,1005.000000
+L2.E2.SALDO_BAHAN,m=kemasan primer,2027-03,181755929.185994
+L2.E2.PAKAI_M,m=label,2027-03,343467.095673
+L2.E2.BELI_RP,m=label,2027-03,46793830.490681
+L2.E2.HARGA_RATA,m=label,2027-03,151.883649
+L2.E2.SALDO_BAHAN,m=label,2027-03,50484228.106285
+L2.E2.PAKAI_M,m=karton,2027-03,11704.516821
+L2.E2.BELI_RP,m=karton,2027-03,66158737.434371
+L2.E2.HARGA_RATA,m=karton,2027-03,6071.643497
+L2.E2.SALDO_BAHAN,m=karton,2027-03,45848808.674023
+L2.E2.UPAH_VARIABEL,,2027-03,54444155.265916
+L2.E2.UPAH_VAR_PRODUK,p=produk cair (sampo dan sabun cair),2027-03,19390627.016173
+L2.E2.UPAH_PRODUK,p=produk cair (sampo dan sabun cair),2027-03,115245261.888372
+L2.E2.ENERGI,p=produk cair (sampo dan sabun cair),2027-03,19022665.607550
+L2.E2.UPAH_VAR_PRODUK,p=deterjen bubuk,2027-03,16068639.704523
+L2.E2.UPAH_PRODUK,p=deterjen bubuk,2027-03,99699029.090080
+L2.E2.ENERGI,p=deterjen bubuk,2027-03,9799427.098038
+L2.E2.UPAH_VAR_PRODUK,p=sabun batangan,2027-03,11181350.417238
+L2.E2.UPAH_PRODUK,p=sabun batangan,2027-03,126056664.949422
+L2.E2.ENERGI,p=sabun batangan,2027-03,9843950.547827
+L2.E2.UPAH_VAR_PRODUK,p=maklon private label,2027-03,7803538.127982
+L2.E2.UPAH_PRODUK,p=maklon private label,2027-03,51831684.338043
+L2.E2.ENERGI,p=maklon private label,2027-03,10206927.154495
+L2.E2.POOL_LISTRIK_GERAK,,2027-03,15508995.307130
+L2.E2.POOL_NILAI,g=SDM tidak langsung,2027-03,99123270.400000
+L2.E2.POOL_NILAI,g=staf pabrik,2027-03,105075797.600000
+L2.E2.POOL_NILAI,g=penyusutan pabrik,2027-03,73957077.231769
+L2.E2.POOL_NILAI,g=listrik pabrik,2027-03,40361081.080000
+L2.E2.POOL_NILAI,g=air dan utilitas,2027-03,15135405.405000
+L2.E2.POOL_NILAI,g=pemeliharaan mesin,2027-03,25225675.675000
+L2.E2.POOL_NILAI,g=pemeliharaan bangunan,2027-03,8072216.216000
+L2.E2.POOL_NILAI,g=rumah tangga pabrik,2027-03,8072216.216000
+L2.E2.POOL_NILAI,g=mutu dan sanitasi,2027-03,20180540.540000
+L2.E2.POOL_NILAI,g=asuransi pabrik,2027-03,6054162.162000
+L2.E2.IDLE,,2027-03,0.000000
+L2.E2.OVH_PRODUK,p=produk cair (sampo dan sabun cair),2027-03,116242780.978045
+L2.E2.BIAYA_PROD,p=produk cair (sampo dan sabun cair),2027-03,858713902.907205
+L2.E2.SALDO_WIP,p=produk cair (sampo dan sabun cair),2027-03,55400896.961755
+L2.E2.HPP_UNIT,p=produk cair (sampo dan sabun cair),2027-03,11310.207423
+L2.E2.HPP,p=produk cair (sampo dan sabun cair),2027-03,904816593.841237
+L2.E2.AFKIR,p=produk cair (sampo dan sabun cair),2027-03,969446.350544
+L2.E2.SALDO_JADI,p=produk cair (sampo dan sabun cair),2027-03,437814480.890921
+L2.E2.OVH_PRODUK,p=deterjen bubuk,2027-03,106397618.509836
+L2.E2.BIAYA_PROD,p=deterjen bubuk,2027-03,658912593.512899
+L2.E2.SALDO_WIP,p=deterjen bubuk,2027-03,21255244.952029
+L2.E2.HPP_UNIT,p=deterjen bubuk,2027-03,11514.569439
+L2.E2.HPP,p=deterjen bubuk,2027-03,690874166.357482
+L2.E2.AFKIR,p=deterjen bubuk,2027-03,1110333.481646
+L2.E2.SALDO_JADI,p=deterjen bubuk,2027-03,334293951.463298
+L2.E2.OVH_PRODUK,p=sabun batangan,2027-03,151159873.625110
+L2.E2.BIAYA_PROD,p=sabun batangan,2027-03,857416100.730834
+L2.E2.SALDO_WIP,p=sabun batangan,2027-03,55317167.789086
+L2.E2.HPP_UNIT,p=sabun batangan,2027-03,3626.926990
+L2.E2.HPP,p=sabun batangan,2027-03,906731747.403576
+L2.E2.AFKIR,p=sabun batangan,2027-03,1295331.067719
+L2.E2.SALDO_JADI,p=sabun batangan,2027-03,584988224.131339
+L2.E2.OVH_PRODUK,p=maklon private label,2027-03,55373360.965611
+L2.E2.BIAYA_PROD,p=maklon private label,2027-03,434485132.370491
+L2.E2.SALDO_WIP,p=maklon private label,2027-03,28031298.862612
+L2.E2.HPP_UNIT,p=maklon private label,2027-03,17045.428629
+L2.E2.HPP,p=maklon private label,2027-03,443181144.361397
+L2.E2.AFKIR,p=maklon private label,2027-03,110795.286090
+L2.E2.SALDO_JADI,p=maklon private label,2027-03,100073161.629993

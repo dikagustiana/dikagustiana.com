@@ -1,0 +1,508 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,23000
+L1.9.HC_DASAR,k=LANGSUNG,*,34
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4400000
+L1.9.TUNJANGAN,k=LANGSUNG,*,500000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,10
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4100000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,7
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,9
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,7
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,8000000
+L1.9.IMBALAN_KERJA,,2027-02,8000000
+L1.9.IMBALAN_KERJA,,2027-03,8000000
+L1.9.BAYAR_PESANGON,,2027-02,10000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,10000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,18000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2500000
+L1.8.PROMOSI_DASAR,,*,60000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini proses dan pengisian,*,PABRIK
+L1.11.UMUR,a=lini proses dan pengisian,*,120
+L1.11.TGL,a=lini proses dan pengisian,*,2022-01
+L1.11.HARGA_AWAL,a=lini proses dan pengisian,*,4200000000
+L1.11.AKUM_AWAL,a=lini proses dan pengisian,*,1500000000
+L1.11.TUJUAN,a=mesin pengisi aseptik baru,*,PABRIK
+L1.11.UMUR,a=mesin pengisi aseptik baru,*,120
+L1.11.NILAI_SISA,a=mesin pengisi aseptik baru,*,80000000
+L1.11.TUJUAN,a=kendaraan berpendingin,*,JUAL
+L1.11.UMUR,a=kendaraan berpendingin,*,96
+L1.11.NILAI_SISA,a=kendaraan berpendingin,*,90000000
+L1.11.TGL,a=kendaraan berpendingin,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan berpendingin,*,600000000
+L1.11.AKUM_AWAL,a=kendaraan berpendingin,*,240000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,70000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,35000000
+L1.11.BULAN_SIAP,a=mesin pengisi aseptik baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan berpendingin,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan berpendingin,2027-03,330000000
+L1.12.TUJUAN_SEWA,l=gudang dingin sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang dingin sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang dingin sewaan,*,24
+L1.12.DISKONTO,l=gudang dingin sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang dingin sewaan,2027-02,30000000
+L1.12.BAYAR_SEWA,l=gudang dingin sewaan,2027-03,30000000
+L1.12.PREPAID_BAYAR,,2027-01,30000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,35000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,35000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,35000000
+L1.12.PLAFON,f=rekening koran,*,1500000000
+L1.12.KAS_MIN,,*,600000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,5000000
+L1.13.PPH25,,2027-01,45000000
+L1.15.PDPT_BUNGA,,2027-01,700000
+L1.13.KOREKSI,,2027-02,5000000
+L1.13.PPH25,,2027-02,45000000
+L1.15.PDPT_BUNGA,,2027-02,700000
+L1.13.KOREKSI,,2027-03,5000000
+L1.13.PPH25,,2027-03,45000000
+L1.15.PDPT_BUNGA,,2027-03,700000
+L1.15.LAIN_LAIN,,2027-02,2500000
+L1.13.DIVIDEN,,2027-03,250000000
+L1.11.CAPEX,a=mesin pengisi aseptik baru,2027-01,400000000
+L1.11.CAPEX,a=mesin pengisi aseptik baru,2027-02,250000000
+L1.8.KIRIM_UNIT,c=ritel modern,*,260
+L1.8.LISTING,c=ritel modern,2027-01,25000000
+L1.8.LISTING,c=ritel modern,2027-02,25000000
+L1.8.LISTING,c=ritel modern,2027-03,25000000
+L1.14.CKPN_PCT,c=ritel modern,*,0.01
+L1.14.DSO,c=ritel modern,*,45
+L1.13.PORSI_KENA_PPN,c=ritel modern,*,1
+L1.8.KIRIM_UNIT,c=distributor dan pasar tradisional,*,180
+L1.8.KOMISI_PCT,c=distributor dan pasar tradisional,*,0.02
+L1.14.CKPN_PCT,c=distributor dan pasar tradisional,*,0.02
+L1.14.DSO,c=distributor dan pasar tradisional,*,30
+L1.13.PORSI_KENA_PPN,c=distributor dan pasar tradisional,*,1
+L1.8.KIRIM_UNIT,c=horeka dan institusi,*,220
+L1.14.CKPN_PCT,c=horeka dan institusi,*,0.015
+L1.14.DSO,c=horeka dan institusi,*,30
+L1.13.PORSI_KENA_PPN,c=horeka dan institusi,*,1
+L1.8.KIRIM_UNIT,c=daring,*,650
+L1.8.KOMISI_PCT,c=daring,*,0.06
+L1.14.CKPN_PCT,c=daring,*,0.005
+L1.14.DSO,c=daring,*,7
+L1.13.PORSI_KENA_PPN,c=daring,*,1
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=ritel modern,2027-01,16000
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=ritel modern,2027-02,11200
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=ritel modern,2027-03,17900
+L2.E3.HARGA,p=susu pasteurisasi dan yoghurt|c=ritel modern,*,24000
+L2.E3.KLAIM_PCT,p=susu pasteurisasi dan yoghurt|c=ritel modern,*,0.005
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=distributor dan pasar tradisional,2027-01,9000
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=distributor dan pasar tradisional,2027-02,6300
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=distributor dan pasar tradisional,2027-03,10100
+L2.E3.HARGA,p=susu pasteurisasi dan yoghurt|c=distributor dan pasar tradisional,*,22000
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=horeka dan institusi,2027-01,6000
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=horeka dan institusi,2027-02,4200
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=horeka dan institusi,2027-03,6700
+L2.E3.HARGA,p=susu pasteurisasi dan yoghurt|c=horeka dan institusi,*,21500
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=daring,2027-01,2500
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=daring,2027-02,1800
+L2.E3.VOL_JUAL,p=susu pasteurisasi dan yoghurt|c=daring,2027-03,2800
+L2.E3.HARGA,p=susu pasteurisasi dan yoghurt|c=daring,*,25000
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=ritel modern,2027-01,22000
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=ritel modern,2027-02,15400
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=ritel modern,2027-03,24600
+L2.E3.HARGA,p=susu UHT dan kental|c=ritel modern,*,19500
+L2.E3.KLAIM_PCT,p=susu UHT dan kental|c=ritel modern,*,0.005
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=distributor dan pasar tradisional,2027-01,20000
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=distributor dan pasar tradisional,2027-02,14000
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=distributor dan pasar tradisional,2027-03,22400
+L2.E3.HARGA,p=susu UHT dan kental|c=distributor dan pasar tradisional,*,18000
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=horeka dan institusi,2027-01,12000
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=horeka dan institusi,2027-02,8400
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=horeka dan institusi,2027-03,13400
+L2.E3.HARGA,p=susu UHT dan kental|c=horeka dan institusi,*,17500
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=daring,2027-01,3000
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=daring,2027-02,2100
+L2.E3.VOL_JUAL,p=susu UHT dan kental|c=daring,2027-03,3400
+L2.E3.HARGA,p=susu UHT dan kental|c=daring,*,20500
+L3.PRD04.TRADE_E3,c=ritel modern,*,0.08
+L3.PRD04.TRADE_E3,c=distributor dan pasar tradisional,*,0.1
+L3.PRD04.TRADE_E3,c=horeka dan institusi,*,0.03
+L3.PRD04.TRADE_E3,c=daring,*,0.05
+L3.PRD04.RETUR_E3,p=susu pasteurisasi dan yoghurt|c=ritel modern,*,0.02
+L3.PRD04.RETUR_E3,p=susu pasteurisasi dan yoghurt|c=distributor dan pasar tradisional,*,0.015
+L3.PRD04.RETUR_E3,p=susu UHT dan kental|c=ritel modern,*,0.005
+L2.E3.PORSI_INTERNAL,c=horeka dan institusi,*,0.25
+L3.PRD04.LEMAK,,*,0.038
+L3.PRD04.SNF,,*,0.082
+L3.PRD04.BJ_SUSU,,*,1.03
+L3.PRD04.HARGA_PADATAN,,2027-01,58000
+L3.PRD04.HARGA_PADATAN,,2027-02,58000
+L3.PRD04.HARGA_PADATAN,,2027-03,60000
+L3.PRD04.POTONGAN_MUTU,,*,120
+L3.PRD04.SUSUT_TERIMA_E3,,*,0.004
+L3.PRD04.HARGA_KRIM,,2027-01,26000
+L3.PRD04.HARGA_KRIM,,2027-02,26000
+L3.PRD04.HARGA_KRIM,,2027-03,27000
+L3.PRD04.BIAYA_KRIM_PCT,,*,0.08
+L2.E3.DIO_IKUTAN,b=krim terpisah,*,5
+L3.PRD04.KRIM_PCT,p=susu pasteurisasi dan yoghurt,*,0.04
+L3.PRD04.SUSUT_STD,p=susu pasteurisasi dan yoghurt,*,0.005
+L3.PRD04.LOSS_PANAS,p=susu pasteurisasi dan yoghurt,*,0.01
+L3.PRD04.LOSS_ISI_E3,p=susu pasteurisasi dan yoghurt,*,0.01
+L3.PRD04.FLUSH_CIP_E3,p=susu pasteurisasi dan yoghurt,*,0.006
+L3.PRD04.BATCH_GAGAL_E3,p=susu pasteurisasi dan yoghurt,*,0.012
+L3.PRD04.JAM_PANAS,p=susu pasteurisasi dan yoghurt,*,0.0041
+L3.PRD04.JAM_ISI_E3,p=susu pasteurisasi dan yoghurt,*,0.0028
+L3.PRD04.KULTUR_E3,p=susu pasteurisasi dan yoghurt,*,0.012
+L3.PRD04.PERISA_E3,p=susu pasteurisasi dan yoghurt,*,0.05
+L3.PRD04.KEMASAN_E3,p=susu pasteurisasi dan yoghurt,*,4
+L3.PRD04.KARTON_E3,p=susu pasteurisasi dan yoghurt,*,0.020833333333
+L3.PRD04.UAP_E3,p=susu pasteurisasi dan yoghurt,*,0.03
+L3.PRD04.LISTRIK_E3,p=susu pasteurisasi dan yoghurt,*,0.05
+L3.PRD04.PENDINGIN_E3,p=susu pasteurisasi dan yoghurt,*,0.06
+L3.PRD04.HARI_INKUBASI_E3,p=susu pasteurisasi dan yoghurt,*,1
+L3.PRD04.KEDALUWARSA_E3,p=susu pasteurisasi dan yoghurt,*,0.012
+L3.PRD04.UMUR_SIMPAN_E3,p=susu pasteurisasi dan yoghurt,*,14
+L3.PRD04.PADATAN_PRODUK,p=susu pasteurisasi dan yoghurt,*,0.125
+L3.PRD04.ISI_UNIT_E3,p=susu pasteurisasi dan yoghurt,*,0.25
+L3.PRD04.JAM_ORANG_E3,p=susu pasteurisasi dan yoghurt|s=penerimaan dan standardisasi,*,0.0015
+L3.PRD04.JAM_ORANG_E3,p=susu pasteurisasi dan yoghurt|s=perlakuan panas,*,0.002
+L3.PRD04.JAM_ORANG_E3,p=susu pasteurisasi dan yoghurt|s=pengisian,*,0.003
+L3.PRD04.JAM_ORANG_E3,p=susu pasteurisasi dan yoghurt|s=pengemasan,*,0.006
+L2.E3.JAM_MESIN_UNIT,p=susu pasteurisasi dan yoghurt|s=penerimaan dan standardisasi,*,0.0009
+L2.E3.JAM_MESIN_UNIT,p=susu pasteurisasi dan yoghurt|s=pengemasan,*,0.0016
+L2.E3.RESEP_MASUK,p=susu pasteurisasi dan yoghurt|m=susu segar,*,1
+L2.E3.ENERGI_UNIT,p=susu pasteurisasi dan yoghurt|s=pengisian|j=listrik,*,0.02
+L2.E3.DIO_JADI,p=susu pasteurisasi dan yoghurt,*,4
+L2.E3.LUAS_PRODUK,p=susu pasteurisasi dan yoghurt,*,300
+L3.PRD04.KRIM_PCT,p=susu UHT dan kental,*,0.025
+L3.PRD04.SUSUT_STD,p=susu UHT dan kental,*,0.005
+L3.PRD04.LOSS_PANAS,p=susu UHT dan kental,*,0.015
+L3.PRD04.LOSS_ISI_E3,p=susu UHT dan kental,*,0.008
+L3.PRD04.FLUSH_CIP_E3,p=susu UHT dan kental,*,0.01
+L3.PRD04.BATCH_GAGAL_E3,p=susu UHT dan kental,*,0.004
+L3.PRD04.JAM_PANAS,p=susu UHT dan kental,*,0.0039
+L3.PRD04.JAM_ISI_E3,p=susu UHT dan kental,*,0.0022
+L3.PRD04.KULTUR_E3,p=susu UHT dan kental,*,0.002
+L3.PRD04.PERISA_E3,p=susu UHT dan kental,*,0.03
+L3.PRD04.KEMASAN_E3,p=susu UHT dan kental,*,1
+L3.PRD04.KARTON_E3,p=susu UHT dan kental,*,0.041666666667
+L3.PRD04.UAP_E3,p=susu UHT dan kental,*,0.05
+L3.PRD04.LISTRIK_E3,p=susu UHT dan kental,*,0.07
+L3.PRD04.PENDINGIN_E3,p=susu UHT dan kental,*,0.02
+L3.PRD04.HARI_INKUBASI_E3,p=susu UHT dan kental,*,1
+L3.PRD04.KEDALUWARSA_E3,p=susu UHT dan kental,*,0.003
+L3.PRD04.UMUR_SIMPAN_E3,p=susu UHT dan kental,*,270
+L3.PRD04.PADATAN_PRODUK,p=susu UHT dan kental,*,0.12
+L3.PRD04.ISI_UNIT_E3,p=susu UHT dan kental,*,1
+L3.PRD04.JAM_ORANG_E3,p=susu UHT dan kental|s=penerimaan dan standardisasi,*,0.0012
+L3.PRD04.JAM_ORANG_E3,p=susu UHT dan kental|s=perlakuan panas,*,0.0018
+L3.PRD04.JAM_ORANG_E3,p=susu UHT dan kental|s=pengisian,*,0.0024
+L3.PRD04.JAM_ORANG_E3,p=susu UHT dan kental|s=pengemasan,*,0.004
+L2.E3.JAM_MESIN_UNIT,p=susu UHT dan kental|s=penerimaan dan standardisasi,*,0.0009
+L2.E3.JAM_MESIN_UNIT,p=susu UHT dan kental|s=pengemasan,*,0.0012
+L2.E3.RESEP_MASUK,p=susu UHT dan kental|m=susu segar,*,1
+L2.E3.ENERGI_UNIT,p=susu UHT dan kental|s=pengisian|j=listrik,*,0.03
+L2.E3.DIO_JADI,p=susu UHT dan kental,*,8
+L2.E3.LUAS_PRODUK,p=susu UHT dan kental,*,500
+L3.PRD04.PADATAN_KRIM,,*,0.42
+L3.PRD04.PADATAN_SUSUT,,*,0.1236
+L2.E3.LINI,s=penerimaan dan standardisasi,*,1
+L2.E3.SHIFT,s=penerimaan dan standardisasi,*,1
+L2.E3.JAM_SHIFT,s=penerimaan dan standardisasi,*,8
+L2.E3.BASIS_UPAH,s=penerimaan dan standardisasi,*,BULANAN
+L2.E3.ORANG_PER_LINI,s=penerimaan dan standardisasi,*,2
+L2.E3.HENTI_PCT,s=penerimaan dan standardisasi,*,0.03
+L2.E3.KAP_JAM,s=penerimaan dan standardisasi,*,900
+L2.E3.LINI,s=perlakuan panas,*,1
+L2.E3.SHIFT,s=perlakuan panas,*,2
+L2.E3.JAM_SHIFT,s=perlakuan panas,*,8
+L2.E3.BASIS_UPAH,s=perlakuan panas,*,BULANAN
+L2.E3.ORANG_PER_LINI,s=perlakuan panas,*,2
+L2.E3.HENTI_PCT,s=perlakuan panas,*,0.06
+L2.E3.KAP_JAM,s=perlakuan panas,*,420
+L2.E3.LINI,s=pengisian,*,1
+L2.E3.SHIFT,s=pengisian,*,2
+L2.E3.JAM_SHIFT,s=pengisian,*,8
+L2.E3.BASIS_UPAH,s=pengisian,*,JAM
+L2.E3.ORANG_PER_LINI,s=pengisian,*,2
+L2.E3.LINI,s=pengemasan,*,1
+L2.E3.SHIFT,s=pengemasan,*,2
+L2.E3.JAM_SHIFT,s=pengemasan,*,8
+L2.E3.BASIS_UPAH,s=pengemasan,*,BORONG
+L2.E3.ORANG_PER_LINI,s=pengemasan,*,2
+L2.E3.HENTI_PCT,s=pengemasan,*,0.04
+L2.E3.KAP_JAM,s=pengemasan,*,500
+L3.PRD04.HENTI_ISI_E3,,*,0.07
+L3.PRD04.KAP_ISI_E3,,*,300
+L3.PRD04.KAP_NORMAL_E3,,*,0.9
+L2.E3.SHIFT_CADANGAN,s=perlakuan panas,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=perlakuan panas,*,24000000
+L2.E3.HC_HARIAN,,*,5
+L2.E3.TARIF_BORONG,s=pengemasan,*,140
+L3.PRD04.SELISIH_PAKAI_E3,m=susu segar,*,0.002
+L3.PRD04.SELISIH_PAKAI_E3,m=kultur dan bahan penstabil,*,0.01
+L3.PRD04.SELISIH_PAKAI_E3,m=gula dan perisa susu,*,0.01
+L3.PRD04.SELISIH_PAKAI_E3,m=kemasan primer susu,*,0.005
+L3.PRD04.SELISIH_PAKAI_E3,m=karton dan palet susu,*,0.005
+L2.E3.HARGA_LOKAL,m=kultur dan bahan penstabil,*,85000
+L2.E3.HARGA_LOKAL,m=gula dan perisa susu,*,16000
+L2.E3.HARGA_LOKAL,m=kemasan primer susu,2027-01,550
+L2.E3.HARGA_LOKAL,m=kemasan primer susu,2027-02,550
+L2.E3.HARGA_LOKAL,m=kemasan primer susu,2027-03,580
+L2.E3.HARGA_LOKAL,m=karton dan palet susu,*,4200
+L3.PRD04.HARI_STOK_E3,m=susu segar,*,2
+L3.PRD04.HARI_STOK_E3,m=kultur dan bahan penstabil,*,30
+L3.PRD04.HARI_STOK_E3,m=gula dan perisa susu,*,20
+L3.PRD04.HARI_STOK_E3,m=kemasan primer susu,*,25
+L3.PRD04.HARI_STOK_E3,m=karton dan palet susu,*,25
+L3.PRD04.HARGA_ENERGI_E3,j=uap,*,450
+L3.PRD04.HARGA_ENERGI_E3,j=listrik,*,1450
+L3.PRD04.HARGA_ENERGI_E3,j=pendingin,*,1300
+L3.PRD04.PORSI_BERSAMA_E3,,*,0.55
+L2.E3.POOL_LISTRIK_DASAR,,*,16000000
+L2.E3.POOL_AIR_DASAR,,*,7000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,9000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,3000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,2500000
+L2.E3.POOL_MUTU_DASAR,,*,9000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,2500000
+L2.E3.POOL_LISTRIK_TARIF,,*,30000
+L2.E3.POOL_AIR_TARIF,,*,9000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,12000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.3
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=ritel modern,2027-01,40000
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=ritel modern,2027-02,34000
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=ritel modern,2027-03,52000
+L2.E2.HARGA,p=teh dan minuman siap minum|c=ritel modern,*,7800
+L2.E2.KLAIM_PCT,p=teh dan minuman siap minum|c=ritel modern,*,0.004
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=distributor dan pasar tradisional,2027-01,42000
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=distributor dan pasar tradisional,2027-02,36000
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=distributor dan pasar tradisional,2027-03,54000
+L2.E2.HARGA,p=teh dan minuman siap minum|c=distributor dan pasar tradisional,*,7000
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=horeka dan institusi,2027-01,14000
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=horeka dan institusi,2027-02,12000
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=horeka dan institusi,2027-03,17000
+L2.E2.HARGA,p=teh dan minuman siap minum|c=horeka dan institusi,*,7200
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=daring,2027-01,4000
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=daring,2027-02,3500
+L2.E2.VOL_JUAL,p=teh dan minuman siap minum|c=daring,2027-03,5000
+L2.E2.HARGA,p=teh dan minuman siap minum|c=daring,*,8200
+L2.E2.VOL_JUAL,p=sari buah|c=ritel modern,2027-01,14000
+L2.E2.VOL_JUAL,p=sari buah|c=ritel modern,2027-02,12000
+L2.E2.VOL_JUAL,p=sari buah|c=ritel modern,2027-03,17500
+L2.E2.HARGA,p=sari buah|c=ritel modern,*,15500
+L2.E2.KLAIM_PCT,p=sari buah|c=ritel modern,*,0.004
+L2.E2.VOL_JUAL,p=sari buah|c=distributor dan pasar tradisional,2027-01,9000
+L2.E2.VOL_JUAL,p=sari buah|c=distributor dan pasar tradisional,2027-02,7500
+L2.E2.VOL_JUAL,p=sari buah|c=distributor dan pasar tradisional,2027-03,11000
+L2.E2.HARGA,p=sari buah|c=distributor dan pasar tradisional,*,14000
+L2.E2.VOL_JUAL,p=sari buah|c=horeka dan institusi,2027-01,7000
+L2.E2.VOL_JUAL,p=sari buah|c=horeka dan institusi,2027-02,6000
+L2.E2.VOL_JUAL,p=sari buah|c=horeka dan institusi,2027-03,8500
+L2.E2.HARGA,p=sari buah|c=horeka dan institusi,*,14500
+L2.E2.VOL_JUAL,p=sari buah|c=daring,2027-01,2000
+L2.E2.VOL_JUAL,p=sari buah|c=daring,2027-02,1800
+L2.E2.VOL_JUAL,p=sari buah|c=daring,2027-03,2500
+L2.E2.HARGA,p=sari buah|c=daring,*,16000
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=ritel modern,2027-01,60000
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=ritel modern,2027-02,55000
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=ritel modern,2027-03,70000
+L2.E2.HARGA,p=air minum dalam kemasan|c=ritel modern,*,3000
+L2.E2.KLAIM_PCT,p=air minum dalam kemasan|c=ritel modern,*,0.004
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=distributor dan pasar tradisional,2027-01,90000
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=distributor dan pasar tradisional,2027-02,82000
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=distributor dan pasar tradisional,2027-03,105000
+L2.E2.HARGA,p=air minum dalam kemasan|c=distributor dan pasar tradisional,*,2600
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=horeka dan institusi,2027-01,45000
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=horeka dan institusi,2027-02,41000
+L2.E2.VOL_JUAL,p=air minum dalam kemasan|c=horeka dan institusi,2027-03,52000
+L2.E2.HARGA,p=air minum dalam kemasan|c=horeka dan institusi,*,2700
+L3.PRD04.TRADE_E2,c=ritel modern,*,0.09
+L3.PRD04.TRADE_E2,c=distributor dan pasar tradisional,*,0.11
+L3.PRD04.TRADE_E2,c=horeka dan institusi,*,0.04
+L3.PRD04.TRADE_E2,c=daring,*,0.06
+L3.PRD04.RETUR_E2,p=teh dan minuman siap minum|c=ritel modern,*,0.008
+L3.PRD04.RETUR_E2,p=sari buah|c=ritel modern,*,0.012
+L3.PRD04.RETUR_E2,p=sari buah|c=distributor dan pasar tradisional,*,0.01
+L3.PRD04.HARGA_PO_E2,m=gula dan pemanis,2027-01,13500
+L3.PRD04.HARGA_PO_E2,m=gula dan pemanis,2027-02,13500
+L3.PRD04.HARGA_PO_E2,m=gula dan pemanis,2027-03,14200
+L3.PRD04.ONGKOS_E2,m=gula dan pemanis,*,300
+L3.PRD04.POTONGAN_E2,m=gula dan pemanis,*,400
+L3.PRD04.PORSI_POTONG_E2,m=gula dan pemanis,*,0.5
+L3.PRD04.SUSUT_TERIMA_E2,m=gula dan pemanis,*,0.005
+L3.PRD04.HARI_STOK_E2,m=gula dan pemanis,*,20
+L3.PRD04.HARGA_PO_E2,m=konsentrat dan perisa,*,95000
+L3.PRD04.ONGKOS_E2,m=konsentrat dan perisa,*,1500
+L3.PRD04.SUSUT_TERIMA_E2,m=konsentrat dan perisa,*,0.002
+L3.PRD04.HARI_STOK_E2,m=konsentrat dan perisa,*,30
+L3.PRD04.HARGA_PO_E2,m=air proses dan bahan curah,*,35
+L3.PRD04.ONGKOS_E2,m=air proses dan bahan curah,*,0
+L3.PRD04.HARI_STOK_E2,m=air proses dan bahan curah,*,1
+L3.PRD04.HARGA_PO_E2,m=kemasan primer minuman,*,620
+L3.PRD04.ONGKOS_E2,m=kemasan primer minuman,*,15
+L3.PRD04.POTONGAN_E2,m=kemasan primer minuman,*,30
+L3.PRD04.PORSI_POTONG_E2,m=kemasan primer minuman,*,0.8
+L3.PRD04.SUSUT_TERIMA_E2,m=kemasan primer minuman,*,0.01
+L3.PRD04.HARI_STOK_E2,m=kemasan primer minuman,*,25
+L3.PRD04.HARGA_PO_E2,m=karton minuman,*,3800
+L3.PRD04.ONGKOS_E2,m=karton minuman,*,120
+L3.PRD04.SUSUT_TERIMA_E2,m=karton minuman,*,0.005
+L3.PRD04.HARI_STOK_E2,m=karton minuman,*,25
+L2.E2.SELISIH_PAKAI,m=kemasan primer minuman,*,0.006
+L2.E2.SELISIH_PAKAI,m=karton minuman,*,0.004
+L3.PRD04.BRIX_LEBIH_E2,,*,0.015
+L3.PRD04.GULA_E2,p=teh dan minuman siap minum,*,0.07
+L3.PRD04.KONSENTRAT_E2,p=teh dan minuman siap minum,*,0.004
+L3.PRD04.AIR_E2,p=teh dan minuman siap minum,*,0.95
+L3.PRD04.KEMASAN_E2,p=teh dan minuman siap minum,*,2
+L3.PRD04.KARTON_E2,p=teh dan minuman siap minum,*,0.020833333333
+L3.PRD04.SETEL_ULANG_E2,p=teh dan minuman siap minum,*,0.01
+L3.PRD04.REJECT_CAMPUR_E2,p=teh dan minuman siap minum,*,0.005
+L3.PRD04.LOSS_ISI_E2,p=teh dan minuman siap minum,*,0.008
+L3.PRD04.FLUSH_CIP_E2,p=teh dan minuman siap minum,*,0.004
+L3.PRD04.BATCH_GAGAL_E2,p=teh dan minuman siap minum,*,0.003
+L3.PRD04.LISTRIK_E2,p=teh dan minuman siap minum,*,0.03
+L3.PRD04.UAP_E2,p=teh dan minuman siap minum,*,0.02
+L3.PRD04.JAM_ISI_E2,p=teh dan minuman siap minum,*,0.0011
+L3.PRD04.KEDALUWARSA_E2,p=teh dan minuman siap minum,*,0.004
+L3.PRD04.JAM_ORANG_E2,p=teh dan minuman siap minum|s=pencampuran sirup,*,0.0006
+L3.PRD04.JAM_ORANG_E2,p=teh dan minuman siap minum|s=pengisian minuman,*,0.0008
+L3.PRD04.JAM_ORANG_E2,p=teh dan minuman siap minum|s=pengemasan minuman,*,0.0012
+L2.E2.JAM_MESIN_UNIT,p=teh dan minuman siap minum|s=pencampuran sirup,*,0.0007
+L2.E2.JAM_MESIN_UNIT,p=teh dan minuman siap minum|s=pengemasan minuman,*,0.0003
+L2.E2.DIO_JADI,p=teh dan minuman siap minum,*,12
+L2.E2.HARI_WIP,p=teh dan minuman siap minum,*,0.5
+L2.E2.LUAS_PRODUK,p=teh dan minuman siap minum,*,400
+L3.PRD04.GULA_E2,p=sari buah,*,0.09
+L3.PRD04.KONSENTRAT_E2,p=sari buah,*,0.03
+L3.PRD04.AIR_E2,p=sari buah,*,0.9
+L3.PRD04.KEMASAN_E2,p=sari buah,*,4
+L3.PRD04.KARTON_E2,p=sari buah,*,0.010416666667
+L3.PRD04.SETEL_ULANG_E2,p=sari buah,*,0.015
+L3.PRD04.REJECT_CAMPUR_E2,p=sari buah,*,0.008
+L3.PRD04.LOSS_ISI_E2,p=sari buah,*,0.01
+L3.PRD04.FLUSH_CIP_E2,p=sari buah,*,0.006
+L3.PRD04.BATCH_GAGAL_E2,p=sari buah,*,0.004
+L3.PRD04.LISTRIK_E2,p=sari buah,*,0.035
+L3.PRD04.UAP_E2,p=sari buah,*,0.04
+L3.PRD04.JAM_ISI_E2,p=sari buah,*,0.0013
+L3.PRD04.KEDALUWARSA_E2,p=sari buah,*,0.008
+L3.PRD04.JAM_ORANG_E2,p=sari buah|s=pencampuran sirup,*,0.0008
+L3.PRD04.JAM_ORANG_E2,p=sari buah|s=pengisian minuman,*,0.001
+L3.PRD04.JAM_ORANG_E2,p=sari buah|s=pengemasan minuman,*,0.0015
+L2.E2.JAM_MESIN_UNIT,p=sari buah|s=pencampuran sirup,*,0.0009
+L2.E2.JAM_MESIN_UNIT,p=sari buah|s=pengemasan minuman,*,0.0004
+L2.E2.DIO_JADI,p=sari buah,*,15
+L2.E2.HARI_WIP,p=sari buah,*,0.5
+L2.E2.LUAS_PRODUK,p=sari buah,*,200
+L3.PRD04.KONSENTRAT_E2,p=air minum dalam kemasan,*,0.0001
+L3.PRD04.AIR_E2,p=air minum dalam kemasan,*,1.05
+L3.PRD04.KEMASAN_E2,p=air minum dalam kemasan,*,0.666666666667
+L3.PRD04.KARTON_E2,p=air minum dalam kemasan,*,0.0625
+L3.PRD04.SETEL_ULANG_E2,p=air minum dalam kemasan,*,0.002
+L3.PRD04.LOSS_ISI_E2,p=air minum dalam kemasan,*,0.004
+L3.PRD04.FLUSH_CIP_E2,p=air minum dalam kemasan,*,0.002
+L3.PRD04.BATCH_GAGAL_E2,p=air minum dalam kemasan,*,0.002
+L3.PRD04.LISTRIK_E2,p=air minum dalam kemasan,*,0.02
+L3.PRD04.JAM_ISI_E2,p=air minum dalam kemasan,*,0.0009
+L3.PRD04.KEDALUWARSA_E2,p=air minum dalam kemasan,*,0.001
+L3.PRD04.JAM_ORANG_E2,p=air minum dalam kemasan|s=pengisian minuman,*,0.0005
+L3.PRD04.JAM_ORANG_E2,p=air minum dalam kemasan|s=pengemasan minuman,*,0.0008
+L2.E2.JAM_MESIN_UNIT,p=air minum dalam kemasan|s=pengemasan minuman,*,0.00025
+L2.E2.TIDAK_LEWAT,p=air minum dalam kemasan|s=pencampuran sirup,*,YA
+L2.E2.DIO_JADI,p=air minum dalam kemasan,*,7
+L2.E2.HARI_WIP,p=air minum dalam kemasan,*,0.25
+L2.E2.LUAS_PRODUK,p=air minum dalam kemasan,*,600
+L2.E2.LINI,s=pencampuran sirup,*,1
+L2.E2.SHIFT,s=pencampuran sirup,*,1
+L2.E2.JAM_SHIFT,s=pencampuran sirup,*,8
+L2.E2.BASIS_UPAH,s=pencampuran sirup,*,BULANAN
+L2.E2.ORANG_PER_LINI,s=pencampuran sirup,*,2
+L2.E2.KAP_JAM,s=pencampuran sirup,*,1500
+L2.E2.HENTI_PCT,s=pencampuran sirup,*,0.05
+L2.E2.LINI,s=pengisian minuman,*,2
+L2.E2.SHIFT,s=pengisian minuman,*,1
+L2.E2.JAM_SHIFT,s=pengisian minuman,*,8
+L2.E2.BASIS_UPAH,s=pengisian minuman,*,JAM
+L2.E2.ORANG_PER_LINI,s=pengisian minuman,*,2
+L2.E2.KAP_JAM,s=pengisian minuman,*,1400
+L2.E2.LINI,s=pengemasan minuman,*,1
+L2.E2.SHIFT,s=pengemasan minuman,*,2
+L2.E2.JAM_SHIFT,s=pengemasan minuman,*,8
+L2.E2.BASIS_UPAH,s=pengemasan minuman,*,BORONG
+L2.E2.ORANG_PER_LINI,s=pengemasan minuman,*,2
+L2.E2.KAP_JAM,s=pengemasan minuman,*,1600
+L2.E2.HENTI_PCT,s=pengemasan minuman,*,0.04
+L3.PRD04.HENTI_ISI_E2,,*,0.08
+L3.PRD04.KAP_NORMAL_E2,,*,0.8
+L2.E2.SHIFT_CADANGAN,s=pengisian minuman,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=pengisian minuman,*,20000000
+L2.E2.HC_HARIAN,,*,4
+L2.E2.TARIF_BORONG,s=pengemasan minuman,*,45
+L3.PRD04.HARGA_ENERGI_E2,j=listrik,*,1450
+L3.PRD04.HARGA_ENERGI_E2,j=uap,*,450
+L3.PRD04.PORSI_BERSAMA_E2,,*,0.45
+L2.E2.POOL_LISTRIK_DASAR,,*,12000000
+L2.E2.POOL_AIR_DASAR,,*,9000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,7000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,2500000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,2000000
+L2.E2.POOL_MUTU_DASAR,,*,5000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,2000000
+L2.E2.POOL_LISTRIK_TARIF,,*,25000
+L2.E2.POOL_AIR_TARIF,,*,10000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,8000
+L2.E2.POOL_VAR_PCT,g=SDM tidak langsung,*,0.15
+L2.E2.POOL_VAR_PCT,g=listrik pabrik,*,0.6
+L2.E2.POOL_VAR_PCT,g=air dan utilitas,*,0.6
+L2.E2.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E2.POOL_VAR_PCT,g=mutu dan sanitasi,*,0.25

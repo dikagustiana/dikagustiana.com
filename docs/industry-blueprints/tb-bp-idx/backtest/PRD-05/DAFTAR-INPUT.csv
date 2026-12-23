@@ -1,0 +1,271 @@
+id,lapis,bagian,label_id,satuan,tipe,arus_saldo,dimensi,sifat,basis,masuk_ke,langkah,fsli,akun_penampung,catatan
+L1.0.NOL,1,0,Konstanta nol,-,KONSTANTA,MEMO,-,,,,,,,"Konstanta konversi, bukan asumsi bisnis"
+L1.0.SATU,1,0,Konstanta satu,-,KONSTANTA,MEMO,-,,,,,,,Persen disimpan sebagai pecahan
+L1.0.BULAN_PER_TAHUN,1,0,Bulan per tahun,-,KONSTANTA,MEMO,-,,,,,,,
+L1.0.GRAM_PER_KG,1,0,Gram per kilogram,-,KONSTANTA,MEMO,-,,,,,,,
+L1.1.PERIODE,1,1,Periode (bulan),bulan,DIMENSI,TEKS,-,,,,,,,Kolom waktu; tiap bulan bertanda AKTUAL atau BP
+L1.1.STATUS,1,1,Status periode,teks,ASUMSI,TEKS,-,,,,FSCP FS-K,,,"AKTUAL sampai bulan tutup buku terakhir, BP sesudahnya; penjaga baris aktual, dibaca engine"
+L1.1.HARI_LIBUR,1,1,Hari libur dan hari tidak bekerja,hari,ASUMSI,KUANTITAS,-,,,,PAY P-B,,,Kalender libur nasional dan kebijakan hari kerja; dibaca engine
+L1.1.INFLASI,1,1,Inflasi bulanan,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Proyeksi resmi atau konsensus
+L1.1.NAIK_UPAH,1,1,Kenaikan upah minimum,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Diisi pada bulan berlakunya upah minimum
+L1.1.KURS,1,1,Kurs Rp per USD,Rp/USD,ASUMSI,TARIF,-,,,,FSCP FS-E,,,
+L1.8.KIRIM_UNIT,1,8,Biaya kirim per unit terjual,Rp/unit,ASUMSI,TARIF,c,VAR,,,R2C R-E,,,
+L1.8.KOMISI_PCT,1,8,Komisi penjualan,%,ASUMSI,TARIF,c,VAR,,,PAY P-D,,,
+L1.8.PROMOSI_DASAR,1,8,"Promosi dan iklan, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,,,EXP E-A,,,
+L1.8.LISTING,1,8,Biaya pajang dan listing,Rp,ASUMSI,ARUS,c,SEMI,,,R2C R-B,Beban penjualan – program dagang,TB:Beban penjualan – program dagang,Hanya bila tidak dipotong dari pendapatan
+L1.9.KELOMPOK,1,9,Kelompok SDM,daftar,DIMENSI,TEKS,k,,,,,,,"LANGSUNG, TIDAK_LANGSUNG, STAF_PABRIK, JUAL, UMUM"
+L1.9.HC_DASAR,1,9,Karyawan bulanan yang diisi langsung,orang,ASUMSI,KUANTITAS,k,,,,PAY P-A,,,Pekerja harian dan borongan dihitung di blok engine
+L1.9.HC_KHUSUS,1,9,Karyawan bulanan yang dihitung lapis khusus,orang,ASUMSI,KUANTITAS,k,,,,PAY P-A,,,"diisi lapis khusus bila ada, mis. tenaga penjualan per rute atau teknisi per bengkel; kosong bila tidak ada"
+L1.9.GAJI_POKOK,1,9,Gaji pokok per orang,Rp/orang,ASUMSI,TARIF,k,TETAP,,,PAY P-D,,,
+L1.9.TUNJANGAN,1,9,Tunjangan tetap per orang,Rp/orang,ASUMSI,TARIF,k,TETAP,,,PAY P-D,,,
+L1.9.LEMBUR_PCT,1,9,Lembur terhadap gaji,%,ASUMSI,TARIF,k,SEMI,,,PAY P-B,,,
+L1.9.TARIF_JAM_HARIAN,1,9,Tarif upah harian per jam,Rp/jam,ASUMSI,TARIF,-,VAR,,,PAY P-C,,,Hanya dibaca engine yang memakai pekerja harian
+L1.9.FAKTOR_THR,1,9,THR dalam kelipatan gaji,x,ASUMSI,TARIF,k,,,,PAY P-D,,,
+L1.9.BULAN_THR,1,9,Bulan pembayaran THR,bulan,ASUMSI,TEKS,-,,,,PAY P-D,,,
+L1.9.HARI_BAYAR_GAJI,1,9,Hari gaji dan upah belum dibayar pada akhir bulan,hari,ASUMSI,KUANTITAS,-,,,,PAY P-E,,,
+L1.9.HARI_BAYAR_BPJS,1,9,Hari iuran BPJS belum disetor pada akhir bulan,hari,ASUMSI,KUANTITAS,-,,,,PAY P-E,,,
+L1.9.FAKTOR_BONUS,1,9,Bonus dalam kelipatan gaji,x,ASUMSI,TARIF,k,,,,ACR E,,,
+L1.9.BULAN_BONUS,1,9,Bulan pembayaran bonus,bulan,ASUMSI,TEKS,-,,,,ACR E,,,
+L1.9.TARIF_KES,1,9,Tarif BPJS Kesehatan porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_KES,1,9,Batas atas dasar iuran BPJS Kesehatan,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.TARIF_JHT,1,9,Tarif BPJS TK JHT porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_JHT,1,9,Batas atas dasar iuran BPJS TK JHT,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.TARIF_JKK,1,9,Tarif BPJS TK JKK porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_JKK,1,9,Batas atas dasar iuran BPJS TK JKK,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.TARIF_JKM,1,9,Tarif BPJS TK JKM porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_JKM,1,9,Batas atas dasar iuran BPJS TK JKM,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.TARIF_JP,1,9,Tarif BPJS TK JP porsi pemberi kerja,%,ASUMSI,TARIF,-,,,,PAY P-D,,,Menurut peraturan; JKK menurut kelompok risiko
+L1.9.BATAS_JP,1,9,Batas atas dasar iuran BPJS TK JP,Rp/orang,ASUMSI,TARIF,-,,,,PAY P-D,,,Kosong berarti tanpa batas (MIN_BATAS)
+L1.9.IMBALAN_KERJA,1,9,Beban imbalan pascakerja,Rp,ASUMSI,ARUS,-,TETAP,,,PAY P-H,Beban umum – imbalan kerja,TB:Beban imbalan kerja,"Dari laporan aktuaria, dibagi per bulan"
+L1.9.BAYAR_PESANGON,1,9,Pembayaran pesangon,Rp,ASUMSI,ARUS,-,,,,PAY P-H,Liabilitas imbalan kerja,TB:Liabilitas imbalan kerja,
+L1.9.UKUR_ULANG,1,9,Kerugian (keuntungan) pengukuran kembali imbalan kerja,Rp,ASUMSI,ARUS,-,,,,PAY P-H,Penghasilan komprehensif lain,TB:Liabilitas imbalan kerja,Diisi pada bulan laporan aktuaria; positif menambah liabilitas dan mengurangi OCI
+L1.10.DEPT,1,10,Departemen,daftar,DIMENSI,TEKS,d,,,,,,,Direksi; keuangan; SDM dan umum; TI; pengadaan
+L1.10.TUJUAN,1,10,Tujuan beban,daftar,DIMENSI,TEKS,u,,,,,,,PABRIK; JUAL; UMUM
+L1.10.SEWA_KANTOR_DASAR,1,10,"Sewa kantor jangka pendek, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,LSE A,,,Rata-rata aktual bulanan
+L1.10.UTIL_KANTOR_DASAR,1,10,"Listrik dan air kantor, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-B,,,Rata-rata aktual bulanan
+L1.10.KOMUNIKASI_DASAR,1,10,"Telepon dan internet, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-B,,,Rata-rata aktual bulanan
+L1.10.ATK_DASAR,1,10,"Alat tulis dan cetakan, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.PERJALANAN_DASAR,1,10,"Perjalanan dinas, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-C,,,Rata-rata aktual bulanan
+L1.10.PROFESIONAL_DASAR,1,10,"Jasa profesional, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,P2P F,,,Rata-rata aktual bulanan
+L1.10.IZIN_DASAR,1,10,"Perizinan dan retribusi, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.ASURANSI_DASAR,1,10,"Asuransi non-pabrik, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,ACR A,,,Rata-rata aktual bulanan
+L1.10.TI_DASAR,1,10,"Langganan perangkat lunak dan TI, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,ITGC G-E,,,Rata-rata aktual bulanan
+L1.10.PEML_KANTOR_DASAR,1,10,"Pemeliharaan kantor dan kendaraan, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.REPRESENTASI_DASAR,1,10,"Jamuan dan representasi, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.SUMBANGAN_DASAR,1,10,"Sumbangan dan CSR, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.10.BANK_DASAR,1,10,"Biaya administrasi bank, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,TRS T-B,,,Rata-rata aktual bulanan
+L1.10.LAIN_UMUM_DASAR,1,10,"Beban umum lainnya, dasar harga awal",Rp,ASUMSI,MEMO,d,TETAP,,,EXP E-E,,,Rata-rata aktual bulanan
+L1.11.ASET,1,11,Daftar aset,daftar,DIMENSI,TEKS,a,,,,FA FA-B,,,"Tiap aset berlabel kelas (tanah, bangunan, mesin, peralatan, kendaraan, inventaris kantor) yang menentukan akun per kelas"
+L1.11.TUJUAN,1,11,Tujuan beban penyusutan,teks,ASUMSI,TEKS,a,,,,FA FA-D,,,"PABRIK, JUAL, UMUM"
+L1.11.TGL,1,11,Tanggal perolehan aset lama,tanggal,AKTUAL,TEKS,a,,,,,,,
+L1.11.HARGA_AWAL,1,11,Harga perolehan saldo awal,Rp,AKTUAL,SALDO,a,,,,,Aset tetap,TB:Aset tetap – harga perolehan per kelas,
+L1.11.AKUM_AWAL,1,11,Akumulasi penyusutan saldo awal,Rp,AKTUAL,SALDO,a,,,,,Aset tetap,TB:Akumulasi penyusutan per kelas,
+L1.11.UMUR,1,11,Umur manfaat,bulan,ASUMSI,KUANTITAS,a,,,,FA FA-B,,,
+L1.11.NILAI_SISA,1,11,Nilai sisa,Rp,ASUMSI,MEMO,a,,,,FA FA-B,,,
+L1.11.CAPEX,1,11,Pembayaran capex,Rp,ASUMSI,ARUS,a,,,,FA FA-A,Aset dalam penyelesaian,TB:Aset dalam penyelesaian,
+L1.11.BULAN_SIAP,1,11,Bulan siap pakai,bulan,ASUMSI,TEKS,a,,,,FA FA-C,,,
+L1.11.BULAN_LEPAS,1,11,Bulan pelepasan,bulan,ASUMSI,TEKS,a,,,,FA FA-F,,,
+L1.11.HASIL_JUAL,1,11,Hasil pelepasan,Rp,ASUMSI,ARUS,a,,,,FA FA-F,Arus kas investasi,TB:Kas dan bank,
+L1.11.PENY_GL,1,11,Penyusutan menurut GL,Rp,AKTUAL,ARUS,-,,,,,Beban penyusutan,TB:Beban penyusutan,
+L1.12.SEWA,1,12,Kontrak sewa,daftar,DIMENSI,TEKS,l,,,,LSE A,,,
+L1.12.TUJUAN_SEWA,1,12,Tujuan beban sewa,teks,ASUMSI,TEKS,l,,,,LSE A,,,"PABRIK, JUAL, UMUM"
+L1.12.MULAI_SEWA,1,12,Bulan mulai sewa,bulan,ASUMSI,TEKS,l,,,,LSE B,,,
+L1.12.MASA_SEWA,1,12,Masa sewa,bulan,ASUMSI,KUANTITAS,l,,,,LSE B,,,
+L1.12.BAYAR_SEWA,1,12,Pembayaran sewa,Rp,ASUMSI,ARUS,l,,,,LSE C,Liabilitas sewa,TB:Liabilitas sewa,
+L1.12.DISKONTO,1,12,Suku bunga inkremental tahunan,%,ASUMSI,TARIF,l,,,,LSE B,,,
+L1.12.FASILITAS,1,12,Fasilitas pinjaman,daftar,DIMENSI,TEKS,f,,,,TRS T-E,,,
+L1.12.JENIS,1,12,Jenis fasilitas,teks,ASUMSI,TEKS,f,,,,TRS T-E,,,BERJANGKA atau REVOLVER
+L1.12.PLAFON,1,12,Plafon fasilitas,Rp,ASUMSI,MEMO,f,,,,TRS T-E,,,
+L1.12.CAIR,1,12,Pencairan pinjaman berjangka,Rp,ASUMSI,ARUS,f,,,,TRS T-E,Pinjaman bank,TB:Utang bank,
+L1.12.ANGSURAN,1,12,Angsuran pokok,Rp,ASUMSI,ARUS,f,,,,TRS T-E,Pinjaman bank,TB:Utang bank,Dari jadwal angsuran perjanjian
+L1.12.BUNGA_PCT,1,12,Suku bunga tahunan,%,ASUMSI,TARIF,f,,,,TRS T-E,,,
+L1.12.KAS_MIN,1,12,Saldo kas minimum,Rp,ASUMSI,MEMO,-,,,,TRS T-D,,,
+L1.12.PORSI_VALAS,1,12,Porsi saldo pinjaman dalam valas,%,ASUMSI,TARIF,f,,,,TRS T-I,,,Kosong untuk pinjaman Rupiah
+L1.12.PORSI_VALAS_SEWA,1,12,Porsi liabilitas sewa dalam valas,%,ASUMSI,TARIF,l,,,,LSE B,,,Kosong untuk sewa Rupiah
+L1.12.PORSI_KAS_VALAS,1,12,Porsi kas dalam valas,%,ASUMSI,TARIF,-,,,,TRS T-I,,,
+L1.12.DERIVATIF_NW,1,12,Nilai wajar derivatif neto,Rp,ASUMSI,SALDO,-,,,,TRS T-I,Aset (liabilitas) derivatif,TB:Aset (liabilitas) derivatif neto,Negatif berarti liabilitas; di luar modal kerja
+L1.12.DERIVATIF_KAS,1,12,Kas penyelesaian derivatif diterima (dibayar),Rp,ASUMSI,ARUS,-,,,,TRS T-I,Aset (liabilitas) derivatif,TB:Aset (liabilitas) derivatif neto,Klasifikasi arus kas operasi
+L1.12.PORSI_LINDUNG,1,12,Porsi efektif lindung nilai arus kas,%,ASUMSI,TARIF,-,,,,TRS T-I,,,Kosong bila derivatif bukan lindung nilai; reklasifikasi saat item dilindungi memengaruhi laba rugi belum dimodelkan
+L1.12.KAS_DIBATASI_LAIN,1,12,Kas dibatasi lain,Rp,ASUMSI,SALDO,-,,,,TRS T-A,Kas dibatasi,TB:Kas dibatasi lain,"Cadangan pembayaran utang, jaminan reklamasi, dana pemulihan, dana ditahan bank; mutasinya arus kas investasi"
+L1.12.PREPAID_BAYAR,1,12,Pembayaran di muka,Rp,ASUMSI,ARUS,-,,,,ACR A,Biaya dibayar di muka,TB:Biaya dibayar di muka,
+L1.12.MASA_MANFAAT,1,12,Masa manfaat pembayaran di muka,bulan,ASUMSI,KUANTITAS,-,,,,ACR B,,,
+L1.12.SISA_MASA_AWAL,1,12,Sisa masa saldo pembuka biaya dibayar di muka,bulan,ASUMSI,KUANTITAS,-,,,,ACR B,,,Kosong berarti sama dengan masa manfaat pembayaran di muka
+L1.12.HARI_AKRUAL,1,12,Hari beban belum ditagih,hari,ASUMSI,KUANTITAS,-,,,,ACR C,,,
+L1.12.PROVISI_BEBAN,1,12,Pembentukan provisi,Rp,ASUMSI,ARUS,-,,,,ACR F,Beban lain-lain – provisi,TB:Beban provisi,
+L1.12.PROVISI_PAKAI,1,12,Pemakaian provisi,Rp,ASUMSI,ARUS,-,,,,ACR F,Provisi,TB:Provisi,
+L1.13.TARIF_PPH,1,13,Tarif PPh badan,%,ASUMSI,TARIF,-,,,,TAX T-H,,,Termasuk fasilitas tarif bila memenuhi syarat
+L1.13.KOREKSI,1,13,Koreksi fiskal,Rp,ASUMSI,MEMO,-,,,,TAX T-H,,,"Beban tidak dapat dikurangkan, penghasilan final"
+L1.13.RUGI_FISKAL_AWAL,1,13,Rugi fiskal dapat dikompensasi,Rp,ASUMSI,MEMO,-,,,,TAX T-H,,,
+L1.13.PPH25,1,13,Angsuran PPh 25,Rp,ASUMSI,ARUS,-,,,,TAX T-G,Pajak dibayar di muka,TB:Pajak dibayar di muka – PPh 25,
+L1.13.BAYAR_PPH29,1,13,Pelunasan PPh 29,Rp,ASUMSI,ARUS,-,,,,TAX T-H,Utang pajak,TB:Utang PPh badan,
+L1.13.PAJAK_TANGGUHAN_SALDO,1,13,Aset (liabilitas) pajak tangguhan neto,Rp,ASUMSI,SALDO,-,,,,TAX T-D,Aset pajak tangguhan,TB:Aset (liabilitas) pajak tangguhan neto,Negatif berarti liabilitas; diisi dari rekonsiliasi beda temporer
+L1.13.TARIF_PPN,1,13,Tarif PPN,%,ASUMSI,TARIF,-,,,,TAX T-B,,,
+L1.13.PORSI_KENA_PPN,1,13,Porsi penjualan kena PPN,%,ASUMSI,TARIF,c,,,,TAX T-B,,,
+L1.13.PORSI_PPN_MASUKAN,1,13,Porsi pembelian dengan PPN dapat dikreditkan,%,ASUMSI,TARIF,-,,,,TAX T-C,,,
+L1.13.SETOR_MODAL,1,13,Setoran modal,Rp,ASUMSI,ARUS,-,,,,EQ A,Modal disetor,TB:Modal disetor,
+L1.13.DIVIDEN,1,13,Dividen dibayar,Rp,ASUMSI,ARUS,-,,,,EQ C,Saldo laba,TB:Saldo laba,
+L1.14.DSO,1,14,Hari piutang,hari,ASUMSI,KUANTITAS,c,,,,R2C R-J,,,
+L1.14.CKPN_PCT,1,14,Tingkat kerugian kredit,%,ASUMSI,TARIF,c,,,,R2C R-K,,,
+L1.14.TALANGAN,1,14,Dana talangan atas nama pelanggan per bulan,Rp,ASUMSI,MEMO,-,,,,R2C R-J,,,Bukan pendapatan dan bukan beban; diisi lapis khusus lewat masuk_ke
+L1.14.HARI_TAGIH_TALANGAN,1,14,Hari tagih dana talangan,hari,ASUMSI,KUANTITAS,-,,,,R2C R-J,,,diisi lapis khusus bila ada lewat masuk_ke
+L1.14.DPO_BAHAN,1,14,Hari utang pemasok bahan,hari,ASUMSI,KUANTITAS,-,,,,P2P K,,,
+L1.14.DPO_LAIN,1,14,Hari utang opex,hari,ASUMSI,KUANTITAS,-,,,,P2P K,,,
+L1.14.UM_PELANGGAN,1,14,Uang muka pelanggan,Rp,ASUMSI,SALDO,c,,,,R2C R-D,Uang muka pelanggan,TB:Uang muka pelanggan,
+L1.14.UM_PEMASOK,1,14,Uang muka pemasok,Rp,ASUMSI,SALDO,-,,,,P2P J,Uang muka pembelian,TB:Uang muka pembelian,
+L1.15.LAIN_LAIN,1,15,Pendapatan (beban) lain-lain lainnya,Rp,ASUMSI,ARUS,-,,,,FSCP FS-B,Lain-lain,TB:Pendapatan (beban) lain-lain,
+L1.15.PDPT_BUNGA,1,15,Pendapatan bunga,Rp,ASUMSI,ARUS,-,,,,TRS T-B,Pendapatan keuangan,TB:Pendapatan bunga,
+L1.16.MAP_GL,1,16,Pemetaan akun GL ke baris BP,daftar,DIMENSI,TEKS,n,,,,FSCP FS-A,,,Kunci: akun templat TB berlapis
+L1.16.POSISI,1,16,Posisi normal akun,teks,AKTUAL,TEKS,n,,,,,,,DEBIT atau KREDIT
+L1.16.AKTUAL_GL,1,16,Saldo atau mutasi GL,Rp,AKTUAL,SALDO,n,,,,,Semua pos menurut pemetaan,TB:Akun menurut pemetaan GL,Akun penampung mengikuti L1.16.MAP_GL
+L1.17.SKEN_VOL,1,17,Perubahan volume,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.17.SKEN_HARGA,1,17,Perubahan harga jual,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.17.SKEN_BAHAN,1,17,Perubahan harga bahan,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.17.SKEN_ENERGI,1,17,Perubahan harga energi,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.17.SKEN_UPAH,1,17,Perubahan upah,%,ASUMSI,TARIF,-,,,,LAP L-B,,,Kosong pada skenario dasar; hanya dibaca engine
+L1.18.ENTITAS,1,18,Entitas,daftar,DIMENSI,TEKS,e,,,,IC IC-A,,,Opsional; model terpisah per entitas
+L1.18.BIAYA_BERSAMA,1,18,Biaya bersama grup,Rp,ASUMSI,MEMO,-,,,,IC IC-E,,,
+L1.18.PORSI_ENTITAS,1,18,Porsi entitas ini,%,ASUMSI,TARIF,-,,,,IC IC-E,,,
+L2.E3.STASIUN,2,2,Tahap proses,daftar,DIMENSI,TEKS,s,,,,PRD PR-E,,,Urutan anggota = urutan proses dari bahan masuk ke barang jadi
+L2.E3.LINI,2,2,Jumlah lini per tahap,lini,ASUMSI,KUANTITAS,s,,,,PRD PR-G,,,
+L2.E3.KAP_JAM,2,2,Kapasitas input per jam per lini,unit/jam,ASUMSI,TARIF,s,,,,PRD PR-G,,,"Dalam satuan input tahap itu, bukan output"
+L2.E3.JAM_SHIFT,2,2,Jam efektif per shift,jam,ASUMSI,KUANTITAS,s,,,,PRD PR-G,,,
+L2.E3.SHIFT,2,2,Shift per hari,shift,ASUMSI,KUANTITAS,s,,,,PRD PR-A,,,
+L2.E3.HENTI_PCT,2,2,Waktu henti dan ganti jenis,%,ASUMSI,TARIF,s,,,,PRD PR-G,,,
+L2.E3.TIDAK_LEWAT,2,2,Produk tidak melalui tahap,teks,ASUMSI,TEKS,"p,s",,,,PRD PR-E,,,"YA bila produk tidak melalui tahap ini; kosong berarti produk melaluinya. Produk yang tidak lewat tidak masuk tahap itu: rendemennya penuh, tanpa jam, upah borongan, energi, produk ikutan, dan kapasitas di sana"
+L2.E3.REND_PCT,2,6,Rendemen produk utama per tahap,%,ASUMSI,TARIF,"p,s",,,,PRD PR-E; PRD PR-F,,,Unit keluar bagus ÷ unit masuk tahap; kosong berarti rendemen penuh. Tahap yang tidak dilalui ditandai di penanda rute
+L2.E3.IKUTAN,2,3,Produk ikutan dan limbah bernilai,daftar,DIMENSI,TEKS,b,,,,PRD PR-F,,,Diisi lapis khusus; dinilai pada nilai realisasi neto
+L2.E3.KOEF_IKUTAN,2,6,Porsi produk ikutan dari input tahap,%,ASUMSI,TARIF,"p,b,s",,,,PRD PR-F,,,Kosong bila tahap tidak menghasilkan produk ikutan
+L2.E3.SUSUT_UKUR,2,6,Susut terukur per tahap,unit,AKTUAL,KUANTITAS,"p,s",,,,,,,Selisih timbang masuk dan keluar tahap setelah produk ikutan; hanya bulan AKTUAL
+L2.E3.JAM_MESIN_UNIT,2,2,Jam mesin per unit masuk,jam/unit,ASUMSI,TARIF,"p,s",,,,PRD PR-B,,,
+L2.E3.SHIFT_CADANGAN,2,2,Shift cadangan yang dapat dibuka,shift,ASUMSI,KUANTITAS,s,,,,PRD PR-A,,,Kosong berarti tidak ada shift yang bisa ditambah dan blok ini netral
+L2.E3.BIAYA_SHIFT_DASAR,2,2,Biaya per shift tambahan per bulan,Rp/shift,ASUMSI,TARIF,s,SEMI,,,PAY P-C,,,Upah regu dan pengawas untuk shift penuh pada tingkat upah awal; diindeks upah
+L2.E3.ORANG_PER_LINI,2,2,Operator per lini per shift,orang,ASUMSI,KUANTITAS,s,,,,PRD PR-A; PAY P-A,,,
+L2.E3.HC_HARIAN,2,2,Pekerja harian dan borongan,orang,ASUMSI,KUANTITAS,-,,,,PAY P-C,,,
+L2.E3.JAM_ORANG_UNIT,2,2,Jam orang per unit masuk,jam/unit,ASUMSI,TARIF,"p,s",,,,PRD PR-H; PAY P-B,,,
+L2.E3.PRODUK,2,3,Produk,daftar,DIMENSI,TEKS,p,,,,PRD PR-B,,,
+L2.E3.KANAL,2,3,Kanal atau pelanggan,daftar,DIMENSI,TEKS,c,,,,R2C R-A,,,
+L2.E3.VOL_JUAL,2,3,Volume penjualan,unit,ASUMSI,KUANTITAS,"p,c",,,,R2C R-C,,,Rata-rata aktual × pola musiman; target pelanggan bila ada kontrak
+L2.E3.HARGA,2,3,Harga jual daftar,Rp/unit,ASUMSI,TARIF,"p,c",,,,R2C R-B,,,
+L2.E3.DISKON_PCT,2,3,Potongan dan program dagang,%,ASUMSI,TARIF,"p,c",,,,R2C R-B,,,
+L2.E3.KLAIM_PCT,2,3,Klaim pelanggan,%,ASUMSI,TARIF,"p,c",,,,R2C R-H,,,
+L2.E3.RETUR_PCT,2,3,Retur penjualan,%,ASUMSI,TARIF,"p,c",,,,R2C R-H,,,
+L2.E3.BEBAN_JUAL_LAIN,2,3,Beban penjualan khusus,Rp,ASUMSI,ARUS,c,,,,R2C R-E,Beban penjualan,TB:Beban penjualan khusus engine,Diisi lapis khusus bila ada; selain itu kosong
+L2.E3.HARGA_IKUTAN,2,3,Harga jual produk ikutan,Rp/unit,ASUMSI,TARIF,b,,,,R2C R-B,,,
+L2.E3.BIAYA_IKUTAN_PCT,2,3,Biaya olah dan jual produk ikutan,%,ASUMSI,TARIF,b,,,,PRD PR-F,,,Porsi dari harga jual; pengurang menuju nilai realisasi neto
+L2.E3.DIO_IKUTAN,2,6,Hari stok produk ikutan,hari,ASUMSI,KUANTITAS,b,,,,INV I-C,,,
+L2.E3.POOL,2,4,Pool biaya pabrik,daftar,DIMENSI,TEKS,g,,,,PRD PR-H,,,
+L2.E3.POOL_LISTRIK_DASAR,2,4,"Listrik pabrik, dasar harga awal",Rp,ASUMSI,MEMO,-,SEMI,JAM_MESIN,,EXP E-B,,,Rata-rata aktual bulanan
+L2.E3.POOL_LISTRIK_TARIF,2,4,"Listrik pabrik, tarif per satuan basis",Rp/jam,ASUMSI,TARIF,-,VAR,JAM_MESIN,,EXP E-B,,,Kosong berarti pool ini tidak mengikuti kegiatan dan blok ini netral; diisi pada harga awal per satuan basis alokasinya
+L2.E3.POOL_AIR_DASAR,2,4,"Air dan utilitas pabrik, dasar harga awal",Rp,ASUMSI,MEMO,-,SEMI,JAM_MESIN,,EXP E-B,,,Rata-rata aktual bulanan
+L2.E3.POOL_AIR_TARIF,2,4,"Air dan utilitas pabrik, tarif per satuan basis",Rp/jam,ASUMSI,TARIF,-,VAR,JAM_MESIN,,EXP E-B,,,Kosong berarti pool ini tidak mengikuti kegiatan dan blok ini netral; diisi pada harga awal per satuan basis alokasinya
+L2.E3.POOL_PEML_MESIN_DASAR,2,4,"Pemeliharaan mesin, dasar harga awal",Rp,ASUMSI,MEMO,-,SEMI,JAM_MESIN,,FA FA-E,,,Rata-rata aktual bulanan
+L2.E3.POOL_PEML_MESIN_TARIF,2,4,"Pemeliharaan mesin, tarif per satuan basis",Rp/jam,ASUMSI,TARIF,-,VAR,JAM_MESIN,,FA FA-E,,,Kosong berarti pool ini tidak mengikuti kegiatan dan blok ini netral; diisi pada harga awal per satuan basis alokasinya
+L2.E3.POOL_PEML_BANG_DASAR,2,4,"Pemeliharaan bangunan pabrik, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,LUAS,,FA FA-E,,,Rata-rata aktual bulanan
+L2.E3.POOL_RT_PABRIK_DASAR,2,4,"Rumah tangga pabrik, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,JAM_ORANG,,EXP E-E,,,Rata-rata aktual bulanan
+L2.E3.POOL_MUTU_DASAR,2,4,"Mutu, laboratorium, sanitasi, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,VOL_OUTPUT,,PRD PR-F,,,Rata-rata aktual bulanan
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,2,4,"Asuransi pabrik, dasar harga awal",Rp,ASUMSI,MEMO,-,TETAP,JAM_MESIN,,ACR A,,,Rata-rata aktual bulanan
+L2.E3.POOL_VAR_PCT,2,4,Porsi variabel pool,%,ASUMSI,TARIF,g,,,,PRD PR-H,,,Kosong untuk pool TETAP; dari regresi biaya aktual terhadap jam mesin untuk SEMI
+L2.E3.KAP_NORMAL,2,4,Utilisasi kapasitas normal,%,ASUMSI,TARIF,-,,,,PRD PR-G,,,Dasar pembebanan overhead tetap ke persediaan
+L2.E3.LUAS_PRODUK,2,4,Luas area per produk,m²,ASUMSI,KUANTITAS,p,,,,PRD PR-B,,,
+L2.E3.BAHAN,2,5,Bahan masuk dan kemasan,daftar,DIMENSI,TEKS,m,,,,PRD PR-B,,,
+L2.E3.RESEP_MASUK,2,5,Pemakaian per unit masuk tahap pertama,satuan/unit,ASUMSI,TARIF,"p,m",,,,PRD PR-B,,,Bahan baku utama dan bahan penolong yang mengikuti massa masuk
+L2.E3.RESEP_KELUAR,2,5,Pemakaian per unit barang jadi,satuan/unit,ASUMSI,TARIF,"p,m",,,,PRD PR-B,,,Kemasan dan bahan yang mengikuti barang jadi
+L2.E3.REWORK_PCT,2,5,Porsi proses ulang menggantikan bahan baru,%,ASUMSI,TARIF,p,,,,PRD PR-D,,,
+L2.E3.SELISIH_PAKAI,2,5,Selisih pemakaian,%,ASUMSI,TARIF,m,,,,PRD PR-D,,,
+L2.E3.HARGA_LOKAL,2,5,Harga beli rupiah,Rp/satuan,ASUMSI,TARIF,m,,,,P2P C,,,"Isi harga rupiah atau harga USD, bukan keduanya"
+L2.E3.HARGA_USD,2,5,Harga beli USD,USD/satuan,ASUMSI,TARIF,m,,,,P2P G,,,
+L2.E3.REFAKSI_PCT,2,5,Potongan berat atau refaksi mutu bahan,%,ASUMSI,TARIF,m,,,,PRD PR-D,,,Harga efektif per unit bayar naik sebesar pembagi sisa berat
+L2.E3.DIO_BAHAN,2,5,Hari stok bahan,hari,ASUMSI,KUANTITAS,m,,,,P2P A; INV I-C,,,
+L2.E3.PAKAI_GL,2,5,Pemakaian bahan menurut GL,Rp,AKTUAL,ARUS,m,,,,,Persediaan bahan,TB:Persediaan bahan baku dan kemasan,
+L2.E3.DIO_JADI,2,6,Hari stok barang jadi,hari,ASUMSI,KUANTITAS,p,,,,INV I-C,,,
+L2.E3.PENGHAPUSAN_PCT,2,6,Persediaan jadi dihapus,%,ASUMSI,TARIF,p,,,,INV I-H,,,
+L2.E3.BASIS_UPAH,2,6,Basis upah tahap,teks,ASUMSI,TEKS,s,,,,PAY P-C,,,"JAM, BORONG, atau BULANAN"
+L2.E3.TARIF_BORONG,2,6,Tarif borongan per unit keluar,Rp/unit,ASUMSI,TARIF,s,,,,PAY P-C,,,
+L2.E3.TARIF_BORONG_PRODUK,2,6,Tarif borongan per produk di tahap,Rp/unit,ASUMSI,TARIF,"p,s",,,,PAY P-C,,,Kosong berarti memakai tarif borongan tahap. Hanya berlaku di tahap berbasis upah borongan
+L2.E3.JENIS_ENERGI,2,6,Jenis energi proses,daftar,DIMENSI,TEKS,j,,,,PRD PR-E,,,
+L2.E3.ENERGI_UNIT,2,6,Energi per unit masuk tahap,satuan energi/unit,ASUMSI,TARIF,"p,s,j",,,,PRD PR-E,,,
+L2.E3.HARGA_ENERGI,2,6,Harga energi,Rp/satuan,ASUMSI,TARIF,j,,,,P2P C,,,
+L2.E3.HARI_WIP,2,6,Hari barang dalam proses,hari,ASUMSI,KUANTITAS,p,,,,PRD PR-I,,,
+L2.E3.COGM_KARTU,2,6,Biaya produksi menurut kartu biaya,Rp,AKTUAL,ARUS,p,,,,,Biaya produksi,TB:Persediaan barang dalam proses,
+L2.E3.COGM_GL,2,6,Biaya produksi menurut GL,Rp,AKTUAL,ARUS,-,,,,,Biaya produksi,TB:Persediaan barang dalam proses,
+L2.E3.CAPEX_ASET_LAIN,2,11,Pengeluaran aset tetap yang dikelola engine,Rp,ASUMSI,ARUS,-,,,,FA FA-C,Aset tetap yang dikelola engine,TB:Aset tetap yang dikelola engine,Diisi lapis khusus (mis. properti pertambangan); selain itu kosong
+L2.E3.DEPLESI_ASET_LAIN,2,11,Deplesi dan amortisasi aset yang dikelola engine,Rp,ASUMSI,ARUS,-,,,,FA FA-D,Beban pokok penjualan – deplesi dan amortisasi,TB:Beban pokok – deplesi dan amortisasi aset engine,Diisi lapis khusus; masuk beban pokok dan menambah EBITDA lewat IF_PENY_LAIN
+L2.E3.BAYAR_HAK_BAHAN,2,14,Pembayaran hak ambil-atau-bayar bahan,Rp,ASUMSI,ARUS,-,,,,P2P D,Uang muka – hak bahan,TB:Uang muka – hak ambil-atau-bayar bahan,Diisi lapis khusus; kosong berarti tidak ada kontrak ambil-atau-bayar
+L2.E3.PAKAI_HAK_BAHAN,2,14,Pemakaian hak ambil-atau-bayar bahan,Rp,ASUMSI,ARUS,-,,,,P2P D,Beban pokok penjualan – ambil-atau-bayar bahan,TB:Beban pokok – ambil-atau-bayar bahan,Diisi lapis khusus; kosong berarti tidak ada kontrak ambil-atau-bayar
+L2.E3.HANGUS_HAK_BAHAN,2,14,Hak ambil-atau-bayar bahan yang hangus,Rp,ASUMSI,ARUS,-,,,,P2P D,Beban pokok penjualan – ambil-atau-bayar bahan,TB:Beban pokok – ambil-atau-bayar bahan,Diisi lapis khusus; kosong berarti tidak ada kontrak ambil-atau-bayar
+L2.E3.BEBAN_PROVISI,2,12,Penambahan provisi ke beban pokok,Rp,ASUMSI,ARUS,-,,,,ACR A,Beban pokok penjualan – penambahan provisi,TB:Beban pokok – penambahan provisi engine,Diisi lapis khusus (mis. reklamasi per ton); selain itu kosong
+L2.E3.AKRESI_LAIN,2,12,Akresi provisi,Rp,ASUMSI,ARUS,-,,,,ACR A,Beban keuangan – akresi provisi,TB:Beban keuangan – akresi provisi engine,"Diisi lapis khusus; masuk beban keuangan, bukan beban pokok"
+L2.E3.REALISASI_PROVISI,2,12,Pencairan provisi untuk kegiatan yang dijanjikan,Rp,ASUMSI,ARUS,-,,,,ACR A,Provisi,TB:Provisi yang dikelola engine,Mengurangi saldo provisi; kasnya keluar lewat perubahan liabilitas modal kerja
+L2.E3.BEBAN_ROYALTI,2,3,Royalti dan iuran atas penjualan,Rp,ASUMSI,ARUS,-,VAR,,,R2C R-E,Beban pokok penjualan – royalti dan iuran,TB:Beban pokok – royalti dan iuran atas penjualan,"Beban pokok sebesar tarif kali dasar pendapatan; bukan bahan, tanpa persediaan dan tanpa skenario bahan; diisi lapis khusus"
+L2.E3.HARI_BAYAR_ROYALTI,2,3,Hari antara beban royalti dan setoran,hari,ASUMSI,KUANTITAS,-,,,,R2C R-E,,,Diisi lapis khusus; kosong berarti royalti dibayar pada bulan yang sama
+L2.E3.NILAI_KONTRAK,2,3,Nilai kontrak diakui menurut progres per kanal,Rp,ASUMSI,MEMO,c,,,,R2C R-C,,,"Diisi lapis khusus untuk kanal proyek; kosong untuk kanal lain, dan kanal yang kosong tidak ikut pengakuan menurut progres"
+L2.E3.PCT_SELESAI,2,3,Kemajuan kontrak bulan berjalan per kanal,%,ASUMSI,TARIF,c,,,,R2C R-C,,,Selisih persentase selesai kumulatif bulan ini terhadap bulan lalu
+L2.E3.PORSI_BERSAMA,2,4,Porsi biaya bersama yang dipikul engine ini,%,ASUMSI,TARIF,-,,,,PRD PR-H,,,"SDM langsung, SDM pabrik, dan penyusutan pabrik di lapis umum; isi penuh bila paket hanya berisi engine ini; jumlah antar-engine diperiksa L1.9.CEK_SDM_BERSAMA"
+L2.E3.PORSI_INTERNAL,2,3,Porsi penjualan ke engine lain dalam paket,%,ASUMSI,TARIF,c,,,,IC IC-C,,,"Isi hanya untuk kanal transfer internal; dieliminasi dari pendapatan, beban pokok, piutang, dan PPN di lapis umum"
+L2.E3.PUNGUT_TARIF,2,6,Tarif cukai per unit produk,Rp/unit,ASUMSI,TARIF,p,,,,TAX T-A,,,Kosong bila produk bukan barang kena cukai; blok pungutan seluruhnya netral bila kosong. Tarif perlu dikonfirmasi ke aturan berlaku
+L2.E3.PUNGUT_PAJAK_PCT,2,6,Pajak rokok sebagai persen dari cukai,%,ASUMSI,TARIF,p,,,,TAX T-A,,,Kosong untuk produk tanpa pajak rokok; dipungut bersama cukai dan menempel ke barang jadi
+L2.E3.PUNGUT_PORSI_KELUAR,2,6,Porsi pungutan yang dilunasi saat barang keluar pabrik,%,ASUMSI,TARIF,p,,,,TAX T-D,,,Pemicu keluar: pungutan atas porsi ini timbul saat barang keluar dan langsung menjadi beban pokok tanpa persediaan pita. Sisanya memakai pemicu tebus pita. Kosong berarti seluruhnya lewat tebus pita
+L2.E3.PUNGUT_RUSAK_PCT,2,6,Pita rusak terhadap pita terpakai pada barang baik,%,ASUMSI,TARIF,p,,,,INV I-H,,,Nilai pita rusak ikut menempel ke biaya barang jadi
+L2.E3.PUNGUT_DIO_PITA,2,6,Hari persediaan pita target,hari,ASUMSI,KUANTITAS,p,,,,INV I-C,,,
+L2.E3.PUNGUT_TUNDA_PCT,2,12,Porsi pungutan yang ditunda dengan jaminan,%,ASUMSI,TARIF,p,,,,P2P K,,,Kosong berarti dibayar tunai saat ditebus atau saat keluar
+L2.E3.PUNGUT_HARI_TUNDA,2,12,Hari penundaan pelunasan pungutan,hari,ASUMSI,KUANTITAS,p,,,,P2P K,,,
+L2.E3.PUNGUT_JAMINAN_PCT,2,12,"Biaya jaminan bank atas penundaan, persen per tahun",%,ASUMSI,TARIF,-,,,,TRS T-E,,,"Biaya jaminan masuk beban keuangan, bukan beban pokok"
+L2.E3.PUNGUT_REFUND_PCT,2,6,Porsi pungutan atas barang musnah yang dimintakan kembali,%,ASUMSI,TARIF,p,,,,INV I-H,,,
+L2.E3.PPN_HT_HJE,2,3,Harga jual eceran per unit untuk dasar PPN hasil tembakau,Rp/unit,ASUMSI,TARIF,p,,,,TAX T-B,,,Harga banderol per unit; kosong untuk produk yang memakai dasar tagihan biasa
+L2.E3.PPN_HT_TARIF,2,3,Tarif efektif PPN hasil tembakau atas harga jual eceran,%,ASUMSI,TARIF,p,,,,TAX T-B,,,Penanda produk: terisi berarti dasar PPN keluaran memakai harga jual eceran. Tarif efektif perlu dikonfirmasi ke aturan berlaku
+L2.E3.CAD_NRV_UNIT,2,6,Nilai bersih terealisasi per unit barang jadi,Rp/unit,ASUMSI,TARIF,p,,,,INV I-H,,,Kosong berarti tidak ada cadangan; biaya per unit termasuk pungutan melekat
+L2.E3.KEMASAN,2,11,Jenis kemasan beredar,daftar,DIMENSI,TEKS,q,,,,INV I-C,,,"Botol, krat, dan keg yang kembali ke pabrik; diisi lapis khusus"
+L2.E3.KEM_HARGA,2,11,Harga perolehan per kemasan beredar baru,Rp/unit,ASUMSI,TARIF,q,,,,FA FA-B,,,
+L2.E3.KEM_BELI,2,11,Kemasan beredar baru dibeli,unit,ASUMSI,KUANTITAS,q,,,,FA FA-B,,,
+L2.E3.KEM_KELUAR,2,11,Kemasan keluar bersama produk terjual,unit,ASUMSI,KUANTITAS,q,,,,INV I-D,,,
+L2.E3.KEM_KEMBALI_PCT,2,11,Porsi kemasan di pasar yang kembali per bulan,%,ASUMSI,TARIF,q,,,,INV I-E,,,
+L2.E3.KEM_HILANG_PCT,2,11,Porsi kemasan di pasar yang hilang atau pecah per bulan,%,ASUMSI,TARIF,q,,,,INV I-H,,,
+L2.E3.KEM_PUTARAN,2,11,Jumlah putaran per umur manfaat kemasan,putaran,ASUMSI,KUANTITAS,q,,,,FA FA-D,,,
+L2.E3.KEM_JAMINAN_UNIT,2,12,Uang jaminan per kemasan,Rp/unit,ASUMSI,TARIF,q,,,,R2C R-D,,,
+L3.PRD05.PRODUK,3,3,Anggota produk,daftar,DIMENSI,TEKS,p,,,L2.E3.PRODUK,PR-E5.3,,,pakan unggas; pakan ruminansia; pakan akuakultur
+L3.PRD05.STASIUN,3,2,Anggota tahap,daftar,DIMENSI,TEKS,s,,,L2.E3.STASIUN,PR-E3.1; PR-E3.2; PR-E4.1; PR-E5.1,,,penggilingan; pencampuran; pelet dan pendinginan; pengemasan
+L3.PRD05.BAHAN,3,5,Anggota bahan,daftar,DIMENSI,TEKS,m,,,L2.E3.BAHAN,PR-E1.1; PR-E2.1; PR-E5.2,,,jagung dan bahan kasar; bungkil dan sumber protein; premix dan aditif; karung
+L3.PRD05.KANAL,3,3,Anggota kanal,daftar,DIMENSI,TEKS,c,,,L2.E3.KANAL,PR-E5.3,,,peternak mitra; distributor dan toko pakan; peternak mandiri
+L3.PRD05.JENIS_ENERGI,3,6,Anggota energi,daftar,DIMENSI,TEKS,j,,,L2.E3.JENIS_ENERGI,PR-E3.1; PR-E4.1,,,listrik; uap
+L3.PRD05.IKUTAN,3,6,Anggota produk ikutan,daftar,DIMENSI,TEKS,b,,,L2.E3.IKUTAN,PR-E3.1,,,debu dan sisa giling
+L3.PRD05.TERIMA_AKTUAL,3,5,Bahan diterima netto aktual,kg,AKTUAL,KUANTITAS,m,,,,PR-E1.1,,,
+L3.PRD05.KA_BAHAN,3,5,Kadar air bahan basah,%,ASUMSI,TARIF,-,,,L2.E3.REFAKSI_PCT[m=jagung dan bahan kasar],PR-E1.2,,,kg bahan kering = netto × sisa setelah kadar air; protein dan aflatoksin dinilai di luar BP
+L3.PRD05.REFAKSI_RP,3,5,Potongan harga refaksi kadar air,Rp/unit,ASUMSI,TARIF,-,,,,PR-E1.4,,,
+L3.PRD05.HARGA_JAGUNG,3,5,Harga jagung basah per kg,Rp/unit,ASUMSI,TARIF,-,,,,PR-E1.4; PR-E2.1,,,
+L3.PRD05.BBM_DRYER,3,6,Bahan bakar pengering per kg basah,kg/unit,ASUMSI,TARIF,-,,,,PR-E1.5,,,
+L3.PRD05.HARGA_BBM_DRYER,3,6,Harga bahan bakar pengering,Rp/satuan,ASUMSI,TARIF,-,,,,PR-E1.5,,,
+L3.PRD05.BASAH_AKTUAL,3,6,Bahan basah masuk dryer aktual,kg,AKTUAL,KUANTITAS,m,,,,PR-E1.5,,,
+L3.PRD05.KERING_AKTUAL,3,6,Bahan kering keluar dryer aktual,kg,AKTUAL,KUANTITAS,m,,,,PR-E1.5,,,
+L3.PRD05.HARGA_BUNGKIL,3,5,Harga bungkil dan sumber protein,Rp/unit,ASUMSI,TARIF,-,,,L2.E3.HARGA_LOKAL[m=bungkil dan sumber protein],PR-E2.1,,,
+L3.PRD05.HARGA_PREMIX,3,5,Harga premix dan aditif,Rp/unit,ASUMSI,TARIF,-,,,L2.E3.HARGA_LOKAL[m=premix dan aditif],PR-E2.1,,,
+L3.PRD05.HARGA_KARUNG,3,5,Harga karung,Rp/unit,ASUMSI,TARIF,-,,,L2.E3.HARGA_LOKAL[m=karung],PR-E5.2,,,
+L3.PRD05.PORSI_FORMULA,3,5,Porsi bahan per kg campuran formula,kg/kg,ASUMSI,TARIF,"p,m",,,L2.E3.RESEP_MASUK,PR-E2.1; PR-E2.2,,,Hasil formulasi biaya terendah dengan batas gizi; batas gizi dipegang program formulasi
+L3.PRD05.LISTRIK_GILING,3,6,Listrik giling per ton masuk,kWh/unit,ASUMSI,TARIF,p,,,"L2.E3.ENERGI_UNIT[p,s=penggilingan,j=listrik]",PR-E3.1,,,
+L3.PRD05.LOSS_GILING,3,6,Loss penggilingan dan pencampuran,%,ASUMSI,TARIF,p,,,,PR-E3.1; PR-E3.2,,,
+L3.PRD05.KOEF_DEBU,3,6,Porsi debu dan sisa giling,%,ASUMSI,TARIF,p,,,"L2.E3.KOEF_IKUTAN[p,b=debu dan sisa giling,s=penggilingan]",PR-E3.1,,,
+L3.PRD05.HARGA_DEBU,3,3,Harga jual debu dan sisa giling,Rp/unit,ASUMSI,TARIF,b,,,L2.E3.HARGA_IKUTAN,PR-E3.1,,,
+L3.PRD05.JAM_GILING,3,2,Jam mesin giling per ton masuk,jam/unit,ASUMSI,TARIF,p,,,"L2.E3.JAM_MESIN_UNIT[p,s=penggilingan]",PR-E3.1,,,
+L3.PRD05.REND_CAMPUR,3,6,Rendemen pencampuran,%,ASUMSI,TARIF,p,,,"L2.E3.REND_PCT[p,s=pencampuran]",PR-E3.2,,,
+L3.PRD05.DOSING_AKTUAL,3,5,Dosing aktual per bahan,satuan,AKTUAL,KUANTITAS,m,,,,PR-E3.2,,,
+L3.PRD05.SELISIH_DOSING,3,5,Selisih dosing terhadap formula,%,ASUMSI,TARIF,m,,,L2.E3.SELISIH_PAKAI,PR-E3.2,,,
+L3.PRD05.UAP_TON,3,6,Uap pelet per ton masuk,satuan energi/unit,ASUMSI,TARIF,p,,,"L2.E3.ENERGI_UNIT[p,s=pelet dan pendinginan,j=uap]",PR-E4.1,,,
+L3.PRD05.LISTRIK_PELET,3,6,Listrik pelet per ton masuk,kWh/unit,ASUMSI,TARIF,p,,,"L2.E3.ENERGI_UNIT[p,s=pelet dan pendinginan,j=listrik]",PR-E4.1,,,
+L3.PRD05.HARGA_ENERGI_L3,3,6,Harga energi per jenis,Rp/satuan,ASUMSI,TARIF,j,,,L2.E3.HARGA_ENERGI,PR-E3.1; PR-E4.1,,,
+L3.PRD05.LAJU_PELET,3,2,Laju pellet mill per jam per lini,unit/jam,ASUMSI,TARIF,-,,,L2.E3.KAP_JAM[s=pelet dan pendinginan],PR-E4.1,,,
+L3.PRD05.FINES,3,5,Fines kembali ke pellet mill,%,ASUMSI,TARIF,p,,,L2.E3.REWORK_PCT,PR-E4.2,,,Durabilitas pelet dan kadar air akhir dinilai di luar BP
+L3.PRD05.SHRINK,3,6,Shrink pelet dan pendinginan,%,ASUMSI,TARIF,p,,,,PR-E4.3,,,
+L3.PRD05.MASH_AKTUAL,3,6,Campuran masuk pelet aktual,ton,AKTUAL,KUANTITAS,p,,,,PR-E4.3,,,
+L3.PRD05.JADI_AKTUAL,3,6,Pakan jadi aktual setelah cooler,ton,AKTUAL,KUANTITAS,p,,,,PR-E4.3,,,
+L3.PRD05.REJECT_KARUNG,3,6,Reject kemas dan karung rusak,%,ASUMSI,TARIF,p,,,,PR-E5.2,,,
+L3.PRD05.OVERWEIGHT,3,6,Kelebihan berat per karung,%,ASUMSI,TARIF,p,,,,PR-E5.1,,,
+L3.PRD05.KARUNG_TON,3,5,Karung per ton barang jadi,satuan/unit,ASUMSI,TARIF,p,,,"L2.E3.RESEP_KELUAR[p,m=karung]",PR-E5.2,,,
+L3.PRD05.KARUNG_AKTUAL,3,6,Karung terisi aktual,karung,AKTUAL,KUANTITAS,p,,,,PR-E5.1,,,
+L3.PRD05.HENTI_TAHAP,3,2,Waktu henti dan ganti formula per tahap,%,ASUMSI,TARIF,s,,,L2.E3.HENTI_PCT,PR-E6.1,,,
+L3.PRD05.JAM_ORANG_TAHAP,3,2,Jam orang per ton masuk per tahap,jam/unit,ASUMSI,TARIF,"p,s",,,L2.E3.JAM_ORANG_UNIT,PR-E6.2,,,
+L3.PRD05.KAP_NORMAL_L3,3,4,Utilisasi kapasitas normal pembebanan,%,ASUMSI,TARIF,-,,,L2.E3.KAP_NORMAL,PR-E6.3,,,
+L3.PRD05.JAM_JALAN_AKTUAL,3,2,Jam jalan aktual per tahap,jam,AKTUAL,KUANTITAS,s,,,,PR-E6.1,,,
+L3.PRD05.HARI_STOK_BAHAN,3,5,Hari stok bahan di silo,hari,ASUMSI,TARIF,m,,,L2.E3.DIO_BAHAN,PR-E6.4,,,
+L3.PRD05.HARI_STOK_JADI,3,6,Hari stok barang jadi,hari,ASUMSI,TARIF,p,,,L2.E3.DIO_JADI,PR-E6.4,,,
+L3.PRD05.STOK_SILO_AKTUAL,3,5,Stok silo akhir aktual,ton,AKTUAL,KUANTITAS,m,,,,PR-E6.4,,,
+L3.PRD05.PINDAH_GL,3,16,Biaya pindah ke barang jadi menurut buku besar,Rp,AKTUAL,ARUS,-,,,,PR-E5.3,,TB:Persediaan barang jadi,Hanya bulan AKTUAL
+L3.PRD05.HPP_GL,3,16,Beban pokok penjualan produk menurut buku besar,Rp,AKTUAL,ARUS,-,,,,PR-E6.4,,TB:Beban pokok penjualan – per produk,Hanya bulan AKTUAL

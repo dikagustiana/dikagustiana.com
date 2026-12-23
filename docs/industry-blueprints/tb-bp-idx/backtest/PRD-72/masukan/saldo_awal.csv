@@ -1,0 +1,230 @@
+id,indeks,nilai
+L1.15.KAS,,45000000000
+L1.14.PIUTANG,c=penjualan rumah tapak,420000000
+L1.14.CKPN_SALDO,c=penjualan rumah tapak,900000
+L1.14.PIUTANG,c=penjualan apartemen dan ruko,0
+L1.14.CKPN_SALDO,c=penjualan apartemen dan ruko,0
+L1.14.PIUTANG,c=sewa ritel,1900000000
+L1.14.CKPN_SALDO,c=sewa ritel,19000000
+L1.14.PIUTANG,c=sewa perkantoran,1400000000
+L1.14.CKPN_SALDO,c=sewa perkantoran,14000000
+L2.E5.STOK_UNIT,m=bahan pemeliharaan gedung,250
+L2.E5.SALDO_BAHAN,m=bahan pemeliharaan gedung,62500000
+L2.E5.ASET_KONTRAK,c=sewa ritel,270000000
+L2.E5.SALDO_MUKA,c=sewa ritel,2000000000
+L2.E5.SALDO_DEPOSIT,c=sewa ritel,8500000000
+L2.E5.SALDO_PUNGUT,c=sewa ritel,0
+L2.E5.SALDO_SEWA_GL,c=sewa ritel,0
+L2.E5.SALDO_INSENTIF,c=sewa ritel,0
+L2.E5.ASET_KONTRAK,c=sewa perkantoran,0
+L2.E5.SALDO_MUKA,c=sewa perkantoran,600000000
+L2.E5.SALDO_DEPOSIT,c=sewa perkantoran,5500000000
+L2.E5.SALDO_PUNGUT,c=sewa perkantoran,0
+L2.E5.SALDO_SEWA_GL,c=sewa perkantoran,1500000000
+L2.E5.SALDO_INSENTIF,c=sewa perkantoran,0
+L2.E5.SALDO_PROPERTI,,380000000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,50
+L2.E11.STOK_PPJB,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,40
+L2.E11.STOK_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,30
+L2.E11.STOK_SELESAI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,40
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,200
+L2.E11.KUM_SERAH,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,150
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,114800000
+L2.E11.AKRESI_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,0
+L2.E11.KUM_PDPT_WAKTU,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,0
+L2.E11.KUM_HPP_WAKTU,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,0
+L2.E11.NETO_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,-114800000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,0
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,114800000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,70000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,1200000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,0
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,81000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,0
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,35
+L2.E11.STOK_PPJB,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,30
+L2.E11.STOK_BANGUN,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,30
+L2.E11.STOK_SELESAI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,40
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,120
+L2.E11.KUM_SERAH,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,85
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,3325000000
+L2.E11.AKRESI_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,0
+L2.E11.KUM_PDPT_WAKTU,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,0
+L2.E11.KUM_HPP_WAKTU,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,0
+L2.E11.NETO_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,-3325000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,0
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,3325000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,294000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,3500000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,50000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,581875000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,194000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,40
+L2.E11.STOK_PPJB,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,10
+L2.E11.STOK_BANGUN,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.STOK_SELESAI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,40
+L2.E11.KUM_SERAH,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,56200000
+L2.E11.AKRESI_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.KUM_PDPT_WAKTU,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.KUM_HPP_WAKTU,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.NETO_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,-56200000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,56200000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,64800000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,0
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,60
+L2.E11.STOK_PPJB,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,25
+L2.E11.STOK_BANGUN,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,20
+L2.E11.STOK_SELESAI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,60
+L2.E11.KUM_SERAH,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,1642500000
+L2.E11.AKRESI_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,15000000
+L2.E11.KUM_PDPT_WAKTU,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.KUM_HPP_WAKTU,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.NETO_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,-1657500000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,1657500000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,1071000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,0
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=unit apartemen,200
+L2.E11.STOK_PPJB,r=kawasan apartemen dan ruko|y=unit apartemen,180
+L2.E11.STOK_BANGUN,r=kawasan apartemen dan ruko|y=unit apartemen,320
+L2.E11.STOK_SELESAI,r=kawasan apartemen dan ruko|y=unit apartemen,0
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=unit apartemen,200
+L2.E11.KUM_SERAH,r=kawasan apartemen dan ruko|y=unit apartemen,0
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=unit apartemen,40500000000
+L2.E11.AKRESI_KUM,r=kawasan apartemen dan ruko|y=unit apartemen,1200000000
+L2.E11.KUM_PDPT_WAKTU,r=kawasan apartemen dan ruko|y=unit apartemen,97200000000
+L2.E11.KUM_HPP_WAKTU,r=kawasan apartemen dan ruko|y=unit apartemen,63180000000
+L2.E11.NETO_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,55500000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,55500000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,0
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=unit apartemen,0
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=unit apartemen,0
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=unit apartemen,0
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=unit apartemen,4860000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=unit apartemen,0
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=ruko,24
+L2.E11.STOK_PPJB,r=kawasan apartemen dan ruko|y=ruko,22
+L2.E11.STOK_BANGUN,r=kawasan apartemen dan ruko|y=ruko,40
+L2.E11.STOK_SELESAI,r=kawasan apartemen dan ruko|y=ruko,0
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=ruko,24
+L2.E11.KUM_SERAH,r=kawasan apartemen dan ruko|y=ruko,0
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=ruko,12960000000
+L2.E11.AKRESI_KUM,r=kawasan apartemen dan ruko|y=ruko,350000000
+L2.E11.KUM_PDPT_WAKTU,r=kawasan apartemen dan ruko|y=ruko,25920000000
+L2.E11.KUM_HPP_WAKTU,r=kawasan apartemen dan ruko|y=ruko,16848000000
+L2.E11.NETO_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,12610000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,12610000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,0
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=ruko,0
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=ruko,0
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=ruko,0
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=ruko,1296000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=ruko,0
+L2.E11.BANK_M2,r=kluster rumah tapak tahap awal,0
+L2.E11.BANK_RP,r=kluster rumah tapak tahap awal,0
+L2.E11.KEMBANG_M2,r=kluster rumah tapak tahap awal,3000
+L2.E11.KEMBANG_RP,r=kluster rumah tapak tahap awal,3300000000
+L2.E11.RE_M2,r=kluster rumah tapak tahap awal,13440
+L2.E11.RE_NETO,r=kluster rumah tapak tahap awal,34500000000
+L2.E11.RE_RP,r=kluster rumah tapak tahap awal,34500000000
+L2.E11.TAKSIRAN_BIAYA,r=kluster rumah tapak tahap awal,0
+L2.E11.UM_LAHAN,r=kluster rumah tapak tahap awal,0
+L2.E11.UM_KONTR,r=kluster rumah tapak tahap awal,0
+L2.E11.UTANG_RETENSI,r=kluster rumah tapak tahap awal,3500000000
+L2.E11.UTANG_KONTRAKTOR,r=kluster rumah tapak tahap awal,1900000000
+L2.E11.PROVISI_GARANSI,r=kluster rumah tapak tahap awal,900000000
+L2.E11.KUM_TAGIH_K,r=kluster rumah tapak tahap awal,77500000000
+L2.E11.KUM_BIAYA,r=kluster rumah tapak tahap awal,96100000000
+L2.E11.BANK_M2,r=kluster rumah tapak tahap lanjutan,30000
+L2.E11.BANK_RP,r=kluster rumah tapak tahap lanjutan,22500000000
+L2.E11.KEMBANG_M2,r=kluster rumah tapak tahap lanjutan,5000
+L2.E11.KEMBANG_RP,r=kluster rumah tapak tahap lanjutan,5000000000
+L2.E11.RE_M2,r=kluster rumah tapak tahap lanjutan,2400
+L2.E11.RE_NETO,r=kluster rumah tapak tahap lanjutan,3000000000
+L2.E11.RE_RP,r=kluster rumah tapak tahap lanjutan,3000000000
+L2.E11.TAKSIRAN_BIAYA,r=kluster rumah tapak tahap lanjutan,0
+L2.E11.UM_LAHAN,r=kluster rumah tapak tahap lanjutan,0
+L2.E11.UM_KONTR,r=kluster rumah tapak tahap lanjutan,0
+L2.E11.UTANG_RETENSI,r=kluster rumah tapak tahap lanjutan,400000000
+L2.E11.UTANG_KONTRAKTOR,r=kluster rumah tapak tahap lanjutan,2000000000
+L2.E11.PROVISI_GARANSI,r=kluster rumah tapak tahap lanjutan,0
+L2.E11.KUM_TAGIH_K,r=kluster rumah tapak tahap lanjutan,8400000000
+L2.E11.KUM_BIAYA,r=kluster rumah tapak tahap lanjutan,29400000000
+L2.E11.BANK_M2,r=kawasan apartemen dan ruko,0
+L2.E11.BANK_RP,r=kawasan apartemen dan ruko,0
+L2.E11.KEMBANG_M2,r=kawasan apartemen dan ruko,0
+L2.E11.KEMBANG_RP,r=kawasan apartemen dan ruko,0
+L2.E11.RE_M2,r=kawasan apartemen dan ruko,6400
+L2.E11.RE_NETO,r=kawasan apartemen dan ruko,62972000000
+L2.E11.RE_RP,r=kawasan apartemen dan ruko,62972000000
+L2.E11.TAKSIRAN_BIAYA,r=kawasan apartemen dan ruko,0
+L2.E11.UM_LAHAN,r=kawasan apartemen dan ruko,0
+L2.E11.UM_KONTR,r=kawasan apartemen dan ruko,4000000000
+L2.E11.UTANG_RETENSI,r=kawasan apartemen dan ruko,5400000000
+L2.E11.UTANG_KONTRAKTOR,r=kawasan apartemen dan ruko,5500000000
+L2.E11.PROVISI_GARANSI,r=kawasan apartemen dan ruko,0
+L2.E11.KUM_TAGIH_K,r=kawasan apartemen dan ruko,108000000000
+L2.E11.KUM_BIAYA,r=kawasan apartemen dan ruko,143000000000
+L1.11.HARGA,a=kantor proyek dan galeri pemasaran,9000000000
+L1.11.AKUM,a=kantor proyek dan galeri pemasaran,4500000000
+L1.11.ADP,a=kantor proyek dan galeri pemasaran,0
+L1.11.HARGA,a=alat berat proyek,18000000000
+L1.11.AKUM,a=alat berat proyek,10312500000
+L1.11.ADP,a=alat berat proyek,0
+L1.11.HARGA,a=alat berat baru,0
+L1.11.AKUM,a=alat berat baru,0
+L1.11.ADP,a=alat berat baru,0
+L1.11.HARGA,a=kendaraan operasional,1200000000
+L1.11.AKUM,a=kendaraan operasional,550000000
+L1.11.ADP,a=kendaraan operasional,0
+L1.11.HARGA,a=peralatan kantor,900000000
+L1.11.AKUM,a=peralatan kantor,562500000
+L1.11.ADP,a=peralatan kantor,0
+L1.12.PINJAMAN,f=kredit investasi,150000000000
+L1.12.PINJAMAN,f=rekening koran,0
+L1.12.ROU,l=kendaraan proyek sewa,0
+L1.12.LIAB_SEWA,l=kendaraan proyek sewa,0
+L1.12.PREPAID_SALDO,,120000000
+L1.12.AKRUAL,,900000000
+L1.12.PROVISI,,200000000
+L1.14.UTANG_BAHAN,,70000000
+L1.14.UTANG_LAIN,,1800000000
+L1.9.UTANG_GAJI,k=LANGSUNG,87741935
+L1.9.UTANG_BPJS,k=LANGSUNG,28954839
+L1.9.UTANG_THR,k=LANGSUNG,510000000
+L1.9.UTANG_BONUS,k=LANGSUNG,0
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,35419355
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,11688387
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,205875000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,0
+L1.9.UTANG_GAJI,k=STAF_PABRIK,42580645
+L1.9.UTANG_BPJS,k=STAF_PABRIK,14051613
+L1.9.UTANG_THR,k=STAF_PABRIK,247500000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,0
+L1.9.UTANG_GAJI,k=JUAL,38709677
+L1.9.UTANG_BPJS,k=JUAL,12774194
+L1.9.UTANG_THR,k=JUAL,225000000
+L1.9.UTANG_BONUS,k=JUAL,0
+L1.9.UTANG_GAJI,k=UMUM,60967742
+L1.9.UTANG_BPJS,k=UMUM,20119355
+L1.9.UTANG_THR,k=UMUM,354375000
+L1.9.UTANG_BONUS,k=UMUM,0
+L1.9.LIAB_IMBALAN,,3500000000
+L1.13.SALDO_PPN,,650000000
+L1.13.UTANG_PPH,,300000000
+L1.13.SALDO_PPH_FINAL,,250000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,58000000
+L1.13.MODAL,,300000000000
+L1.13.AKUM_OCI,,0
+L1.13.SALDO_LABA,,158745017258

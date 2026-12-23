@@ -1,0 +1,620 @@
+{
+ "slug": "prd03",
+ "file_code": "PRD-03-snacks-and-bakery",
+ "title": "Makanan ringan dan roti (Snacks and bakery)",
+ "summary": {
+  "ringkasan": "Kerangka E2 untuk pabrik roti, biskuit, dan makanan ringan: resep tetap (BOM) per SKU menetapkan takaran tepung, gula, lemak, telur, dan bumbu; adonan dibentuk, dipanggang atau digoreng, didinginkan, dikemas, dengan reject yang sebagian dipakai ulang (regrind/rework). Untuk keripik singkong yang berbasis rendemen, lihat PRD-KERIPIK (E3).",
+  "batas": "Mulai dari rilis resep dan rencana produksi; berhenti saat barang jadi masuk gudang dan retur kedaluwarsa dari pasar diterima kembali. Bukan bagian siklus ini: pembelian (P2P), penjualan dan potongan dagang (R2C).",
+  "varian": "roti tawar dan manis (umur simpan 3-7 hari, retur tinggi) · biskuit dan wafer (oven kontinu, umur simpan panjang) · makanan ringan goreng atau ekstrusi (minyak dan energi besar)",
+  "sumber": "Engine E2 konversi BOM; archetype branded_consumer (average_selling_price, trade_spend_ratio, gross_margin) dan process_manufacturer (cogs_per_unit, capacity_utilisation); dasar langkah goreng dari PRD-KERIPIK. Belum ada angka klien.",
+  "cara_baca": "<CARA_PRD>"
+ },
+ "connections": [
+  "P2P tepung, gula, minyak, kemasan -> PR-E2",
+  "PR-E6 transfer -> INV dan R2C",
+  "R2C retur kedaluwarsa -> PR-E7",
+  "PAY dan FA -> PR-E6 (upah, overhead oven)"
+ ],
+ "pages": [
+  {
+   "pid": "PR-E1",
+   "name": "Resep (BOM) dan rencana produksi",
+   "varian": "semua varian",
+   "tujuan": "Menetapkan resep standar per SKU dan rencana produksi harian",
+   "pemicu": "Pesanan dan stok barang jadi",
+   "frek": "Harian; resep per perubahan",
+   "ue_ringkas": "Resep menetapkan biaya bahan standar per pak; rencana menentukan utilisasi oven.",
+   "start": "Pesanan dan stok",
+   "end": "Rencana dan resep dirilis",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "R&D / kepala produksi",
+     "text": "Menyusun dan menyetujui resep per SKU: bahan, takaran per batch, berat adonan per pak, kemasan.",
+     "doc": "Kartu resep (BOM)",
+     "data": "takaran per batch, berat per pak",
+     "ue": "biaya resep standar per pak = Σ takaran × harga acuan",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "PPIC",
+     "text": "Menyusun rencana per lini dan shift dari pesanan, stok, dan umur simpan.",
+     "doc": "Rencana produksi harian",
+     "data": "pak rencana per SKU",
+     "ue": "utilisasi rencana per lini",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "text": "Sistem meledakkan resep menjadi kebutuhan bahan dan memeriksa stok.",
+     "data": "kg kebutuhan per bahan",
+     "ue": "kekurangan bahan ditandai sebelum shift",
+     "_t": "A"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E2",
+   "name": "Penimbangan dan pencampuran adonan",
+   "varian": "semua varian",
+   "tujuan": "Menimbang bahan sesuai resep dan mencampur adonan",
+   "pemicu": "Rencana dirilis",
+   "frek": "Per batch",
+   "ue_ringkas": "Penyimpangan takaran langsung menggeser biaya bahan per pak dari standar.",
+   "start": "Bahan dikeluarkan gudang",
+   "end": "Adonan siap",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Staf gudang bahan",
+     "text": "Mengeluarkan bahan per kebutuhan resep (FEFO).",
+     "doc": "Bon keluar bahan",
+     "data": "kg per bahan",
+     "fsli": "Persediaan bahan baku → Barang dalam proses",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Operator timbang",
+     "text": "Menimbang tiap bahan per batch.",
+     "doc": "Lembar timbang resep",
+     "data": "kg aktual per bahan",
+     "ue": "selisih pemakaian = aktual − resep × batch",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "q": "Takaran di luar toleransi?",
+     "yes": 4,
+     "no": 5,
+     "_t": "D"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Kepala shift",
+     "text": "Mengoreksi sebelum mixing; dicatat per operator.",
+     "doc": "Catatan koreksi timbang",
+     "next": 5,
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Operator mixer",
+     "text": "Mencampur, menguleni, mencatat suhu dan waktu adonan; mencampurkan rework yang diizinkan.",
+     "doc": "Lembar mixing",
+     "data": "kg adonan, kg rework dipakai",
+     "ue": "porsi rework % (batas resep)",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "text": "Sistem menghitung selisih pemakaian bahan per batch dalam rupiah.",
+     "fsli": "Barang dalam proses – adonan",
+     "ue": "selisih harga dan selisih pemakaian bahan",
+     "_t": "A"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E3",
+   "name": "Fermentasi dan pembentukan",
+   "varian": "roti; biskuit (sheeting dan cutting)",
+   "tujuan": "Fermentasi (roti), membagi dan membentuk, atau sheeting dan cetak (biskuit)",
+   "pemicu": "Adonan siap",
+   "frek": "Per batch",
+   "ue_ringkas": "Berat per potong di atas standar adalah pemberian gratis; trim adonan dipakai ulang.",
+   "start": "Adonan siap",
+   "end": "Adonan terbentuk siap panggang/goreng",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pemrosesan",
+     "actor": "Operator divider/sheeter",
+     "text": "Membagi atau mencetak; menimbang sampel berat per potong.",
+     "doc": "Lembar berat potong",
+     "data": "gram per potong (sampel)",
+     "ue": "overweight % = (aktual − standar) ÷ standar",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Operator proofer",
+     "text": "Fermentasi pada suhu dan kelembapan target (roti).",
+     "doc": "Lembar proofing",
+     "data": "menit, suhu, RH",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Operator",
+     "text": "Menimbang trim adonan yang kembali ke mixer.",
+     "doc": "Lembar trim",
+     "data": "kg trim",
+     "ue": "trim % (rework)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "text": "Sistem menghitung potong terbentuk vs rencana.",
+     "ue": "potong per kg adonan",
+     "_t": "A"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E4",
+   "name": "Pemanggangan atau penggorengan",
+   "varian": "semua varian",
+   "tujuan": "Memanggang di oven atau menggoreng (snack); mengukur energi dan minyak",
+   "pemicu": "Adonan terbentuk",
+   "frek": "Per jam",
+   "ue_ringkas": "Energi oven atau minyak goreng per kg adalah biaya konversi terbesar; bake loss menentukan berat jadi.",
+   "start": "Adonan terbentuk",
+   "end": "Produk matang",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "Operator oven/fryer",
+     "text": "Mencatat meter gas/listrik/CNG awal dan akhir, suhu, kecepatan belt.",
+     "doc": "Lembar energi oven",
+     "data": "m³ gas, kWh, menit per batch",
+     "fsli": "Beban pokok – overhead energi",
+     "ue": "energi per kg hasil",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator fryer",
+     "text": "Mencatat penambahan dan penggantian minyak goreng (snack).",
+     "doc": "Lembar minyak",
+     "data": "liter tambah, liter buang",
+     "fsli": "Persediaan bahan penolong → Barang dalam proses",
+     "ue": "minyak per kg hasil (oil uptake)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Operator",
+     "text": "Menimbang produk matang dan memisahkan gosong/pecah.",
+     "doc": "Lembar hasil oven",
+     "data": "kg matang, kg reject",
+     "ue": "bake/fry loss % ; reject oven %",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pelaporan",
+     "text": "Sistem menghitung energi dan minyak per kg terhadap standar.",
+     "ue": "selisih energi Rp",
+     "_t": "A"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E5",
+   "name": "Pendinginan, pengemasan, dan reject",
+   "varian": "semua varian",
+   "tujuan": "Mendinginkan, mengiris (roti), mengemas, dan mengelola reject",
+   "pemicu": "Produk matang",
+   "frek": "Per jam",
+   "ue_ringkas": "Reject kemas dan pemberian gratis berat menentukan pak bagus per batch.",
+   "start": "Produk matang",
+   "end": "Pak bagus siap gudang",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pemrosesan",
+     "actor": "Operator kemas",
+     "text": "Mengemas per SKU, timbang cek, metal detector.",
+     "doc": "Lembar kemas",
+     "data": "pak bagus, reject berat, reject seal",
+     "ue": "pak bagus per batch = potong × (1 − reject)",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Operator kemas",
+     "text": "Mencatat kemasan terpakai termasuk rusak.",
+     "doc": "Lembar kemasan",
+     "data": "lembar kemasan terpakai",
+     "fsli": "Persediaan kemasan → Barang dalam proses",
+     "ue": "kemasan per pak (termasuk rusak)",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "q": "Reject bisa diolah ulang?",
+     "yes": 4,
+     "no": 5,
+     "_t": "D"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Kepala shift",
+     "text": "Mengirim reject ke rework (remah roti, regrind biskuit) dengan nilai rendah.",
+     "doc": "Bon rework",
+     "data": "kg rework",
+     "ue": "nilai rework per kg",
+     "next": 6,
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Kepala shift",
+     "text": "Mencatat reject sebagai afkir atau pakan ternak.",
+     "doc": "Berita acara afkir",
+     "fsli": "Beban pokok – afkir; Pendapatan lain-lain (penjualan sisa)",
+     "next": 6,
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pelaporan",
+     "text": "Sistem memindahkan biaya ke barang jadi per SKU.",
+     "fsli": "Persediaan barang jadi (BS)",
+     "ue": "cogs_per_unit per SKU",
+     "_t": "A"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E6",
+   "name": "Kapasitas oven dan biaya konversi",
+   "varian": "semua varian",
+   "tujuan": "Mengukur utilisasi oven dan membebankan upah serta overhead",
+   "pemicu": "Akhir shift dan bulan",
+   "frek": "Per shift, bulanan",
+   "ue_ringkas": "Oven adalah titik sempit; jam henti oven langsung memotong volume.",
+   "start": "Akhir shift",
+   "end": "Biaya konversi per SKU",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "Kepala shift",
+     "text": "Mencatat jam oven jalan, ganti SKU, dan henti per sebab.",
+     "doc": "Lembar waktu henti",
+     "data": "jam jalan, jam changeover, jam henti",
+     "ue": "capacity_utilisation oven; OEE",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf HR",
+     "text": "Rekap orang dan jam per lini.",
+     "doc": "Rekap absensi",
+     "fsli": "Beban pokok – upah langsung",
+     "ue": "upah per pak",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "text": "Sistem membagi overhead per jam oven pada kapasitas normal.",
+     "fsli": "Beban pokok – overhead pabrik; Beban kapasitas tidak terpakai",
+     "ue": "overhead per pak",
+     "_t": "A"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "PR-E7",
+   "name": "Gudang, umur simpan, dan retur pasar",
+   "varian": "roti (retur tinggi); semua varian",
+   "tujuan": "Menyimpan per tanggal produksi, mengirim FEFO, dan menerima retur kedaluwarsa",
+   "pemicu": "Pak bagus; retur dari R2C",
+   "frek": "Harian",
+   "ue_ringkas": "Retur roti dari toko bisa memakan margin; harus terbaca per SKU dan per rute.",
+   "start": "Pak bagus masuk gudang",
+   "end": "Retur dicatat dan dimusnahkan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Menerima per SKU dan tanggal produksi.",
+     "doc": "Bukti terima barang jadi",
+     "data": "pak per tanggal",
+     "fsli": "Persediaan barang jadi (BS)",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pencatatan",
+     "actor": "Staf gudang",
+     "text": "Menerima retur kedaluwarsa per toko dan rute.",
+     "doc": "Nota retur",
+     "data": "pak retur per SKU per rute",
+     "fsli": "Retur penjualan (pengurang Pendapatan)",
+     "ue": "retur % per SKU = pak retur ÷ pak kirim",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pelaporan",
+     "text": "Sistem menghitung retur dan afkir per SKU dan rute.",
+     "fsli": "Beban pokok – afkir kedaluwarsa",
+     "ue": "biaya retur per pak terjual",
+     "_t": "A"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Margin per pak = harga bersih (setelah potongan dan retur) − (biaya resep × (1 + selisih pemakaian) ÷ (1 − reject) + energi/minyak + kemasan + upah + overhead)",
+  "nodes": [
+   {
+    "i": "m",
+    "label": "Margin kotor per pak",
+    "formula": "harga bersih − cogs_per_unit",
+    "unit": "Rp/pak",
+    "lever": "hasil",
+    "fsli": "Laba kotor",
+    "_t": "N"
+   },
+   {
+    "i": "p",
+    "label": "Harga bersih per pak",
+    "formula": "harga daftar × (1 − trade_spend_ratio) × (1 − retur %)",
+    "unit": "Rp/pak",
+    "lever": "harga",
+    "_t": "N",
+    "_rest": [
+     "m",
+     "R2C, PR-E7.2",
+     "Pendapatan usaha – retur"
+    ]
+   },
+   {
+    "i": "c",
+    "label": "Biaya per pak",
+    "formula": "cogs_per_unit",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "fsli": "Beban pokok penjualan",
+    "_t": "N",
+    "_rest": [
+     "m"
+    ]
+   },
+   {
+    "i": "rm",
+    "label": "Bahan per pak",
+    "formula": "biaya resep standar × (1 + selisih pemakaian) × (1 + overweight)",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "_t": "N",
+    "_rest": [
+     "c",
+     "PR-E1.1, PR-E2.6, PR-E3.1",
+     "Bahan baku"
+    ]
+   },
+   {
+    "i": "rj",
+    "label": "Faktor reject",
+    "formula": "1 ÷ (1 − reject oven − reject kemas) − nilai rework",
+    "unit": "x",
+    "lever": "biaya",
+    "_t": "N",
+    "_rest": [
+     "c",
+     "PR-E4.3, PR-E5.1, PR-E5.4"
+    ]
+   },
+   {
+    "i": "en",
+    "label": "Energi dan minyak per pak",
+    "formula": "energi per kg + oil uptake × harga minyak",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "_t": "N",
+    "_rest": [
+     "c",
+     "PR-E4.1, PR-E4.2",
+     "Overhead energi; bahan penolong"
+    ]
+   },
+   {
+    "i": "pk",
+    "label": "Kemasan per pak",
+    "formula": "kemasan terpakai × harga ÷ pak bagus",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "_t": "N",
+    "_rest": [
+     "c",
+     "PR-E5.2",
+     "Bahan penolong"
+    ]
+   },
+   {
+    "i": "lab",
+    "label": "Upah per pak",
+    "formula": "upah lini ÷ pak",
+    "unit": "Rp/pak",
+    "lever": "biaya",
+    "_t": "N",
+    "_rest": [
+     "c",
+     "PR-E6.2",
+     "Upah langsung"
+    ]
+   },
+   {
+    "i": "oh",
+    "label": "Overhead per pak",
+    "formula": "overhead tetap ÷ pak pada kapasitas normal",
+    "unit": "Rp/pak",
+    "lever": "kapasitas",
+    "_t": "N",
+    "_rest": [
+     "c",
+     "PR-E6.3",
+     "Overhead pabrik"
+    ]
+   },
+   {
+    "i": "oee",
+    "label": "Utilisasi oven",
+    "formula": "jam jalan ÷ jam tersedia × laju",
+    "unit": "%",
+    "lever": "kapasitas",
+    "_t": "N",
+    "_rest": [
+     "oh",
+     "PR-E6.1"
+    ]
+   }
+  ],
+  "catatan": "Untuk roti, tuas terbesar biasanya retur per rute dan utilisasi oven; untuk snack goreng, oil uptake dan energi per kg; untuk biskuit, overweight dan reject pecah."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan usaha (bersih retur dan potongan)",
+    "lk": "P&L",
+    "steps": "R2C, PR-E7.2",
+    "driver": "pak × harga bersih",
+    "var": "average_selling_price, trade_spend_ratio",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan bahan baku dan kemasan",
+    "lk": "BS",
+    "steps": "PR-E2.1",
+    "driver": "kg × harga",
+    "var": "input_unit_cost",
+    "_t": "R"
+   },
+   {
+    "fsli": "Barang dalam proses",
+    "lk": "BS",
+    "steps": "PR-E2.6, PR-E5.6",
+    "driver": "kg adonan × biaya",
+    "var": "—",
+    "_t": "R"
+   },
+   {
+    "fsli": "Persediaan barang jadi",
+    "lk": "BS",
+    "steps": "PR-E5.6, PR-E7.1",
+    "driver": "pak × cogs_per_unit",
+    "var": "inventory_days",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok – bahan baku",
+    "lk": "P&L",
+    "steps": "PR-E2.6",
+    "driver": "resep × batch + selisih",
+    "var": "raw_material_cost",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok – upah langsung",
+    "lk": "P&L",
+    "steps": "PR-E6.2",
+    "driver": "orang × jam × tarif",
+    "var": "direct_labour_cost",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok – overhead (energi oven, penyusutan)",
+    "lk": "P&L",
+    "steps": "PR-E4.1, PR-E6.3",
+    "driver": "energi + tetap",
+    "var": "energy_cost",
+    "_t": "R"
+   },
+   {
+    "fsli": "Beban pokok – afkir dan kedaluwarsa",
+    "lk": "P&L",
+    "steps": "PR-E5.5, PR-E7.3",
+    "driver": "pak afkir × biaya",
+    "var": "—",
+    "_t": "R"
+   }
+  ],
+  "tie": [
+   {
+    "_call": "T",
+    "args": [
+     "Pemakaian bahan vs resep",
+     "Σ resep × batch",
+     "Σ timbang aktual",
+     "Selisih pemakaian dijelaskan per batch"
+    ],
+    "kw": {}
+   },
+   {
+    "_call": "T",
+    "args": [
+     "Keseimbangan potong",
+     "potong terbentuk − reject oven − reject kemas",
+     "pak bagus",
+     "Cek struktural per shift"
+    ],
+    "kw": {}
+   },
+   {
+    "_call": "T",
+    "args": [
+     "Retur vs pengiriman",
+     "pak retur ÷ pak kirim per rute",
+     "laporan R2C",
+     "Cek silang mingguan"
+    ],
+    "kw": {}
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+nama,id,lama,baru
+retur dihitung dari pendapatan kotor bukan setelah potongan dan promo,L2.E1.RETUR,"(L2.E1.PDPT_KOTOR[p,c] - L2.E1.DISKON[p,c] - L2.E1.PROMO[p,c]) * ","L2.E1.PDPT_KOTOR[p,c] * "
+promo dihitung dari pendapatan kotor bukan setelah potongan,L2.E1.PROMO,"(L2.E1.PDPT_KOTOR[p,c] - L2.E1.DISKON[p,c]) * ","L2.E1.PDPT_KOTOR[p,c] * "
+biaya saluran dari pendapatan kotor bukan neto,L2.E1.BIAYA_SALURAN,"L2.E1.PDPT_NETO[p,c]","L2.E1.PDPT_KOTOR[p,c]"
+trip memakai hitungan yang lebih kecil,L2.E1.TRIP,MAKS(JIKA(L2.E1.DROP_TRIP,MIN(JIKA(L2.E1.DROP_TRIP
+jasa angkut pihak ketiga untuk seluruh unit kanal,L2.E1.BIAYA_ANGKUT, * (L1.0.SATU - L2.E1.PORSI_SENDIRI[c]),
+BBM armada lupa indeks inflasi,L2.E1.BIAYA_BBM, * L1.1.IDX_INFL * (L1.0.SATU + L1.17.SKEN_ENERGI), * (L1.0.SATU + L1.17.SKEN_ENERGI)
+target stok memakai penjualan bulan itu bukan bulan berikut,L2.E1.STOK_TARGET,BERIKUT(L2.E1.VOL_JUAL_P[p]),L2.E1.VOL_JUAL_P[p]
+kebutuhan beli lupa retur layak kembali ke stok,L2.E1.KEBUTUHAN,L2.E1.VOL_JUAL_P[p] - L2.E1.UNIT_RETUR_LAYAK[p] + ,L2.E1.VOL_JUAL_P[p] + 
+biaya rata-rata lupa mengurangi rabat pembelian,L2.E1.HPP_UNIT, - L2.E1.RABAT_BELI_RP[p] - L2.E1.PP_RP[p]) / , - L2.E1.PP_RP[p]) / 
+beban pokok barang tidak dikurangi unit retur,L2.E1.HPP_BARANG,(L2.E1.VOL_JUAL_P[p] - L2.E1.UNIT_RETUR[p]),L2.E1.VOL_JUAL_P[p]
+faktor serap tanpa batas atas satu,L2.E1.FAKTOR_SERAP,"MIN(L1.0.SATU, MAKS(L2.E1.UTIL_PENENTU, L2.E1.UTIL_RUANG) / L2.E1.KAP_NORMAL)","MAKS(L2.E1.UTIL_PENENTU, L2.E1.UTIL_RUANG) / L2.E1.KAP_NORMAL"
+insentif prinsipal dari unit terjual setelah retur,L2.E1.INSENTIF_RP,L2.E1.VOL_JUAL_P[p] * ,(L2.E1.VOL_JUAL_P[p] - L2.E1.UNIT_RETUR[p]) * 
+piutang prinsipal tidak dikurangi klaim ditolak,L2.E1.PIUTANG_PRINSIPAL,(L2.E1.KLAIM_TERHITUNG[r] - L2.E1.KLAIM_DITOLAK[r]),L2.E1.KLAIM_TERHITUNG[r]
+bunga pembiayaan persediaan dari saldo akhir bulan itu,L2.E1.BUNGA_PEMBIAYAAN,AWAL(L2.E1.SALDO_PEMBIAYAAN),L2.E1.SALDO_PEMBIAYAAN
+pemenuhan lupa porsi pesanan ditahan kredit,L3.OPS36.PEMENUHAN_GABUNG, * (L1.0.SATU - L3.OPS36.PORSI_TAHAN_KREDIT[c]),
+jam awak per unit lupa jam per trip,L3.OPS36.JAM_AWAK_UNIT,L2.E1.TRIP[c] * L3.OPS36.JAM_TRIP[c],L2.E1.TRIP[c]
+hari pengaman lupa hari stok tambahan,L3.OPS36.PENGAMAN_TOTAL, + L3.OPS36.HARI_STOK_TAMBAH[p],
+selisih terima lupa unit kurang saat terima,L3.OPS36.SELISIH_TERIMA, + L3.OPS36.KURANG_TERIMA_PCT[p],
+persen rabat lupa pencapaian target sell-in,L3.OPS36.REBATE_RATE,L3.OPS36.PENCAPAIAN_TARGET[r] * ,
+pencapaian target dari unit layak bukan unit dibeli,L3.OPS36.PENCAPAIAN_TARGET,JUMLAH_p(L2.E1.BELI_UNIT[p] * ,JUMLAH_p(L2.E1.TERIMA_LAYAK[p] * 
+harga perolehan lupa bea masuk,L2.E1.HARGA_BELI, * (L1.0.SATU + L2.E1.BEA_PCT[p]),
+insentif per unit lupa backend special bid,L3.OPS36.INSENTIF_TOTAL," + JIKA(L2.E1.VOL_JUAL_P[p], L3.OPS36.BACKEND_BID_UNIT[p] * L2.E1.VOL_JUAL_BP[p,c=proyek special bid] / L2.E1.VOL_JUAL_P[p], L1.0.NOL)",
+backend special bid dibayar atas unit semua kanal,L3.OPS36.INSENTIF_TOTAL," * L2.E1.VOL_JUAL_BP[p,c=proyek special bid] / L2.E1.VOL_JUAL_P[p]",
+backend special bid dihitung atas unit kanal system integrator,L3.OPS36.INSENTIF_TOTAL,c=proyek special bid,c=system integrator
+jam awak dibagi unit ditangani aktivitas terima,L3.OPS36.JAM_AWAK_UNIT,"/ JUMLAH_p(L2.E1.UNIT_AKTIVITAS[p,s=muat dan kirim])","/ JUMLAH_p(L2.E1.UNIT_AKTIVITAS[p,s=terima])"
+kompensasi per unit lupa porsi berhak price protection,L3.OPS36.PP_PER_UNIT, * L3.OPS36.PORSI_BERHAK_PP[p],
+beban garansi dari pendapatan kotor bukan neto,L2.E1.BEBAN_GARANSI,"L2.E1.PDPT_NETO[p,c]","L2.E1.PDPT_KOTOR[p,c]"

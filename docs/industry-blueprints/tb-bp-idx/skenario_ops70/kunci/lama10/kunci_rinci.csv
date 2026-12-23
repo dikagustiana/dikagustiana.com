@@ -1,0 +1,358 @@
+id,indeks,periode,nilai
+L2.E1.VOL_JUAL_BP,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-01,29100.000000
+L2.E1.PDPT_KOTOR,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-01,1309500000.000000
+L2.E1.RETUR,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-01,12448107.000000
+L2.E1.PDPT_NETO,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-01,1232362593.000000
+L2.E1.VOL_JUAL_BP,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-01,7600.000000
+L2.E1.PDPT_KOTOR,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-01,334400000.000000
+L2.E1.RETUR,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-01,4622244.000000
+L2.E1.PDPT_NETO,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-01,303527356.000000
+L2.E1.VOL_JUAL_BP,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-01,2450.000000
+L2.E1.PDPT_KOTOR,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-01,2082500000.000000
+L2.E1.RETUR,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-01,60613245.000000
+L2.E1.PDPT_NETO,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-01,1959828255.000000
+L2.E1.VOL_JUAL_BP,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-01,864.000000
+L2.E1.PDPT_KOTOR,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-01,717120000.000000
+L2.E1.RETUR,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-01,26986659.840000
+L2.E1.PDPT_NETO,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-01,647679836.160000
+L2.E1.VOL_JUAL_BP,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-01,5760.000000
+L2.E1.PDPT_KOTOR,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-01,1036800000.000000
+L2.E1.RETUR,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-01,74019225.600000
+L2.E1.PDPT_NETO,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-01,851221094.400000
+L2.E1.VOL_JUAL_BP,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-01,2820.000000
+L2.E1.PDPT_KOTOR,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-01,493500000.000000
+L2.E1.RETUR,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-01,41690880.000000
+L2.E1.PDPT_NETO,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-01,375217920.000000
+L2.E1.BIAYA_KIRIM,c=penjualan langsung situs dan aplikasi,2027-01,335790000.000000
+L2.E1.BIAYA_KIRIM,c=penjualan langsung siaran langsung dan homeshop,2027-01,99098778.800000
+L2.E1.BELI_UNIT,p=barang konsumen cepat laku,2027-01,36035.094829
+L2.E1.BELI_RP,p=barang konsumen cepat laku,2027-01,1293659904.360512
+L2.E1.HPP_UNIT,p=barang konsumen cepat laku,2027-01,35526.541176
+L2.E1.HPP_BARANG,p=barang konsumen cepat laku,2027-01,1289435811.984879
+L2.E1.SALDO_DAGANG,p=barang konsumen cepat laku,2027-01,506339163.068066
+L2.E1.PENYISIHAN_SALDO,p=barang konsumen cepat laku,2027-01,7595087.446021
+L2.E1.OVH_PRODUK,p=barang konsumen cepat laku,2027-01,296391134.310420
+L2.E1.BIAYA_LAYAN,p=barang konsumen cepat laku,2027-01,558722411.836124
+L2.E1.BELI_UNIT,p=elektronik dan rumah tangga,2027-01,3014.569450
+L2.E1.BELI_RP,p=elektronik dan rumah tangga,2027-01,2085177688.763063
+L2.E1.HPP_UNIT,p=elektronik dan rumah tangga,2027-01,689083.754577
+L2.E1.HPP_BARANG,p=elektronik dan rumah tangga,2027-01,2209161172.149683
+L2.E1.SALDO_DAGANG,p=elektronik dan rumah tangga,2027-01,1971446393.337562
+L2.E1.PENYISIHAN_SALDO,p=elektronik dan rumah tangga,2027-01,39428927.866751
+L2.E1.OVH_PRODUK,p=elektronik dan rumah tangga,2027-01,74925898.702399
+L2.E1.BIAYA_LAYAN,p=elektronik dan rumah tangga,2027-01,127135625.445850
+L2.E1.BELI_UNIT,p=fashion dan perlengkapan,2027-01,7541.991247
+L2.E1.BELI_RP,p=fashion dan perlengkapan,2027-01,754199124.655536
+L2.E1.HPP_UNIT,p=fashion dan perlengkapan,2027-01,99371.687534
+L2.E1.HPP_BARANG,p=fashion dan perlengkapan,2027-01,778795789.542887
+L2.E1.SALDO_DAGANG,p=fashion dan perlengkapan,2027-01,638081633.348517
+L2.E1.PENYISIHAN_SALDO,p=fashion dan perlengkapan,2027-01,30627918.400729
+L2.E1.OVH_PRODUK,p=fashion dan perlengkapan,2027-01,91032276.962982
+L2.E1.BIAYA_LAYAN,p=fashion dan perlengkapan,2027-01,176201464.479144
+L2.E1.KLAIM_TERHITUNG,r=pemasok utama,2027-01,104075836.185377
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok utama,2027-01,95682623.589782
+L2.E1.KLAIM_TERHITUNG,r=pemasok lokal,2027-01,23898598.861379
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok lokal,2027-01,13876605.790478
+L2.E1.JAM_ORANG,s=terima,2027-01,511.123962
+L2.E1.UTILISASI,s=terima,2027-01,0.589469
+L2.E1.JAM_ORANG,s=simpan,2027-01,154.317217
+L2.E1.UTILISASI,s=simpan,2027-01,0.579576
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-01,3286.080000
+L2.E1.UTILISASI,s=ambil dan kemas,2027-01,0.811198
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-01,519.080000
+L2.E1.UTILISASI,s=muat dan kirim,2027-01,0.745215
+L2.E1.JAM_ORANG,s=retur,2027-01,252.534000
+L2.E1.UTILISASI,s=retur,2027-01,0.404702
+L2.E1.UPAH_VARIABEL,,2027-01,93972292.975529
+L2.E1.FAKTOR_SERAP,,2027-01,1.000000
+L2.E1.IDLE,,2027-01,0.000000
+L2.E12.GTV,c=marketplace barang konsumen,2027-01,26400000000.000000
+L2.E12.KOMISI_BATAL,c=marketplace barang konsumen,2027-01,42240000.000000
+L2.E12.PENGURANG_PROMO,c=marketplace barang konsumen,2027-01,132000000.000000
+L2.E12.BEBAN_PROMO,c=marketplace barang konsumen,2027-01,343200000.000000
+L2.E12.PDPT_NETO,c=marketplace barang konsumen,2027-01,2381360000.000000
+L2.E12.TAGIH_KREDIT,c=marketplace barang konsumen,2027-01,7893600000.000000
+L2.E12.IF_DASAR_PPN,c=marketplace barang konsumen,2027-01,2509760000.000000
+L2.E12.BIAYA_TUR,c=marketplace barang konsumen,2027-01,0.000000
+L2.E12.LIAB_POIN,c=marketplace barang konsumen,2027-01,165600000.000000
+L2.E12.DANA_TITIPAN,c=marketplace barang konsumen,2027-01,3845747612.903226
+L2.E12.UTANG_PEMASOK,c=marketplace barang konsumen,2027-01,1151721290.322581
+L2.E12.KAS_DIBATASI_E,c=marketplace barang konsumen,2027-01,3762289548.387097
+L2.E12.UM_PELANGGAN,c=marketplace barang konsumen,2027-01,0.000000
+L2.E12.UTANG_BIAYA,c=marketplace barang konsumen,2027-01,0.000000
+L2.E12.OVH_KANAL,c=marketplace barang konsumen,2027-01,1170643264.249259
+L2.E12.BIAYA_LANGSUNG,c=marketplace barang konsumen,2027-01,1491058850.924577
+L2.E12.GTV,c=marketplace elektronik dan rumah tangga,2027-01,63000000000.000000
+L2.E12.KOMISI_BATAL,c=marketplace elektronik dan rumah tangga,2027-01,75600000.000000
+L2.E12.PENGURANG_PROMO,c=marketplace elektronik dan rumah tangga,2027-01,126000000.000000
+L2.E12.BEBAN_PROMO,c=marketplace elektronik dan rumah tangga,2027-01,441000000.000000
+L2.E12.PDPT_NETO,c=marketplace elektronik dan rumah tangga,2027-01,2436300000.000000
+L2.E12.TAGIH_KREDIT,c=marketplace elektronik dan rumah tangga,2027-01,27550125000.000000
+L2.E12.IF_DASAR_PPN,c=marketplace elektronik dan rumah tangga,2027-01,2556900000.000000
+L2.E12.BIAYA_TUR,c=marketplace elektronik dan rumah tangga,2027-01,0.000000
+L2.E12.LIAB_POIN,c=marketplace elektronik dan rumah tangga,2027-01,255600000.000000
+L2.E12.DANA_TITIPAN,c=marketplace elektronik dan rumah tangga,2027-01,9669361935.483871
+L2.E12.UTANG_PEMASOK,c=marketplace elektronik dan rumah tangga,2027-01,5961181935.483871
+L2.E12.KAS_DIBATASI_E,c=marketplace elektronik dan rumah tangga,2027-01,9334039354.838710
+L2.E12.UM_PELANGGAN,c=marketplace elektronik dan rumah tangga,2027-01,0.000000
+L2.E12.UTANG_BIAYA,c=marketplace elektronik dan rumah tangga,2027-01,48051116.129032
+L2.E12.OVH_KANAL,c=marketplace elektronik dan rumah tangga,2027-01,416841891.024983
+L2.E12.BIAYA_LANGSUNG,c=marketplace elektronik dan rumah tangga,2027-01,820820799.718986
+L2.E12.GTV,c=iklan penjual,2027-01,1000000000.000000
+L2.E12.KOMISI_BATAL,c=iklan penjual,2027-01,0.000000
+L2.E12.PENGURANG_PROMO,c=iklan penjual,2027-01,30000000.000000
+L2.E12.BEBAN_PROMO,c=iklan penjual,2027-01,0.000000
+L2.E12.PDPT_NETO,c=iklan penjual,2027-01,960000000.000000
+L2.E12.TAGIH_KREDIT,c=iklan penjual,2027-01,297000000.000000
+L2.E12.IF_DASAR_PPN,c=iklan penjual,2027-01,871200000.000000
+L2.E12.BIAYA_TUR,c=iklan penjual,2027-01,218671200.000000
+L2.E12.LIAB_POIN,c=iklan penjual,2027-01,0.000000
+L2.E12.DANA_TITIPAN,c=iklan penjual,2027-01,0.000000
+L2.E12.UTANG_PEMASOK,c=iklan penjual,2027-01,0.000000
+L2.E12.KAS_DIBATASI_E,c=iklan penjual,2027-01,0.000000
+L2.E12.UM_PELANGGAN,c=iklan penjual,2027-01,411290322.580645
+L2.E12.UTANG_BIAYA,c=iklan penjual,2027-01,155044934.709677
+L2.E12.OVH_KANAL,c=iklan penjual,2027-01,176888479.925759
+L2.E12.BIAYA_LANGSUNG,c=iklan penjual,2027-01,417004020.746648
+L2.E12.UPAH_VARIABEL,,2027-01,28828800.000000
+L2.E12.FAKTOR_SERAP,,2027-01,1.000000
+L2.E12.IDLE,,2027-01,0.000000
+L2.IF.PDPT_INTERNAL,,2027-01,115200000.000000
+L2.E1.VOL_JUAL_BP,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-02,23280.000000
+L2.E1.PDPT_KOTOR,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-02,1047600000.000000
+L2.E1.RETUR,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-02,9958485.600000
+L2.E1.PDPT_NETO,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-02,985890074.400000
+L2.E1.VOL_JUAL_BP,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-02,6175.000000
+L2.E1.PDPT_KOTOR,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-02,271700000.000000
+L2.E1.RETUR,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-02,3755573.250000
+L2.E1.PDPT_NETO,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-02,246615976.750000
+L2.E1.VOL_JUAL_BP,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-02,1862.000000
+L2.E1.PDPT_KOTOR,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-02,1582700000.000000
+L2.E1.RETUR,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-02,46066066.200000
+L2.E1.PDPT_NETO,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-02,1489469473.800000
+L2.E1.VOL_JUAL_BP,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-02,672.000000
+L2.E1.PDPT_KOTOR,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-02,557760000.000000
+L2.E1.RETUR,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-02,20989624.320000
+L2.E1.PDPT_NETO,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-02,503750983.680000
+L2.E1.VOL_JUAL_BP,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-02,4608.000000
+L2.E1.PDPT_KOTOR,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-02,829440000.000000
+L2.E1.RETUR,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-02,59215380.480000
+L2.E1.PDPT_NETO,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-02,680976875.520000
+L2.E1.VOL_JUAL_BP,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-02,2256.000000
+L2.E1.PDPT_KOTOR,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-02,394800000.000000
+L2.E1.RETUR,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-02,33352704.000000
+L2.E1.PDPT_NETO,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-02,300174336.000000
+L2.E1.BIAYA_KIRIM,c=penjualan langsung situs dan aplikasi,2027-02,267750000.000000
+L2.E1.BIAYA_KIRIM,c=penjualan langsung siaran langsung dan homeshop,2027-02,79991222.261831
+L2.E1.BELI_UNIT,p=barang konsumen cepat laku,2027-02,39131.722263
+L2.E1.BELI_RP,p=barang konsumen cepat laku,2027-02,1404828829.255726
+L2.E1.HPP_UNIT,p=barang konsumen cepat laku,2027-02,35350.919067
+L2.E1.HPP_BARANG,p=barang konsumen cepat laku,2027-02,1029757248.284556
+L2.E1.SALDO_DAGANG,p=barang konsumen cepat laku,2027-02,841225620.515036
+L2.E1.PENYISIHAN_SALDO,p=barang konsumen cepat laku,2027-02,12618384.307726
+L2.E1.OVH_PRODUK,p=barang konsumen cepat laku,2027-02,310199428.790780
+L2.E1.BIAYA_LAYAN,p=barang konsumen cepat laku,2027-02,564050092.169941
+L2.E1.BELI_UNIT,p=elektronik dan rumah tangga,2027-02,4383.988158
+L2.E1.BELI_RP,p=elektronik dan rumah tangga,2027-02,3051255757.983628
+L2.E1.HPP_UNIT,p=elektronik dan rumah tangga,2027-02,684825.434023
+L2.E1.HPP_BARANG,p=elektronik dan rumah tangga,2027-02,1678685193.403418
+L2.E1.SALDO_DAGANG,p=elektronik dan rumah tangga,2027-02,3252920811.609635
+L2.E1.PENYISIHAN_SALDO,p=elektronik dan rumah tangga,2027-02,65058416.232193
+L2.E1.OVH_PRODUK,p=elektronik dan rumah tangga,2027-02,79251280.206583
+L2.E1.BIAYA_LAYAN,p=elektronik dan rumah tangga,2027-02,131902675.559751
+L2.E1.BELI_UNIT,p=fashion dan perlengkapan,2027-02,11182.467138
+L2.E1.BELI_RP,p=fashion dan perlengkapan,2027-02,1118246713.753097
+L2.E1.HPP_UNIT,p=fashion dan perlengkapan,2027-02,99005.371630
+L2.E1.HPP_BARANG,p=fashion dan perlengkapan,2027-02,620739918.832765
+L2.E1.SALDO_DAGANG,p=fashion dan perlengkapan,2027-02,1104574644.030176
+L2.E1.PENYISIHAN_SALDO,p=fashion dan perlengkapan,2027-02,53019582.913448
+L2.E1.OVH_PRODUK,p=fashion dan perlengkapan,2027-02,95313479.536470
+L2.E1.BIAYA_LAYAN,p=fashion dan perlengkapan,2027-02,178525272.184674
+L2.E1.KLAIM_TERHITUNG,r=pemasok utama,2027-02,123437509.629442
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok utama,2027-02,125641750.872825
+L2.E1.KLAIM_TERHITUNG,r=pemasok lokal,2027-02,26956983.974311
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok lokal,2027-02,17329489.697771
+L2.E1.JAM_ORANG,s=terima,2027-02,612.296604
+L2.E1.UTILISASI,s=terima,2027-02,0.749701
+L2.E1.JAM_ORANG,s=simpan,2027-02,152.331466
+L2.E1.UTILISASI,s=simpan,2027-02,0.615583
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-02,2620.500000
+L2.E1.UTILISASI,s=ambil dan kemas,2027-02,0.702637
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-02,413.870000
+L2.E1.UTILISASI,s=muat dan kirim,2027-02,0.645484
+L2.E1.JAM_ORANG,s=retur,2027-02,200.757750
+L2.E1.UTILISASI,s=retur,2027-02,0.348538
+L2.E1.UPAH_VARIABEL,,2027-02,79529325.634223
+L2.E1.FAKTOR_SERAP,,2027-02,0.937126
+L2.E1.IDLE,,2027-02,27037475.600803
+L2.E12.GTV,c=marketplace barang konsumen,2027-02,20650000000.000000
+L2.E12.KOMISI_BATAL,c=marketplace barang konsumen,2027-02,33040000.000000
+L2.E12.PENGURANG_PROMO,c=marketplace barang konsumen,2027-02,103250000.000000
+L2.E12.BEBAN_PROMO,c=marketplace barang konsumen,2027-02,268450000.000000
+L2.E12.PDPT_NETO,c=marketplace barang konsumen,2027-02,1870678000.000000
+L2.E12.TAGIH_KREDIT,c=marketplace barang konsumen,2027-02,6176100000.000000
+L2.E12.IF_DASAR_PPN,c=marketplace barang konsumen,2027-02,1968960000.000000
+L2.E12.BIAYA_TUR,c=marketplace barang konsumen,2027-02,0.000000
+L2.E12.LIAB_POIN,c=marketplace barang konsumen,2027-02,181182000.000000
+L2.E12.DANA_TITIPAN,c=marketplace barang konsumen,2027-02,3330432000.000000
+L2.E12.UTANG_PEMASOK,c=marketplace barang konsumen,2027-02,997395000.000000
+L2.E12.KAS_DIBATASI_E,c=marketplace barang konsumen,2027-02,3258157000.000000
+L2.E12.UM_PELANGGAN,c=marketplace barang konsumen,2027-02,0.000000
+L2.E12.UTANG_BIAYA,c=marketplace barang konsumen,2027-02,0.000000
+L2.E12.OVH_KANAL,c=marketplace barang konsumen,2027-02,1070147550.648610
+L2.E12.BIAYA_LANGSUNG,c=marketplace barang konsumen,2027-02,1352119069.450865
+L2.E12.GTV,c=marketplace elektronik dan rumah tangga,2027-02,50400000000.000000
+L2.E12.KOMISI_BATAL,c=marketplace elektronik dan rumah tangga,2027-02,60480000.000000
+L2.E12.PENGURANG_PROMO,c=marketplace elektronik dan rumah tangga,2027-02,100800000.000000
+L2.E12.BEBAN_PROMO,c=marketplace elektronik dan rumah tangga,2027-02,352800000.000000
+L2.E12.PDPT_NETO,c=marketplace elektronik dan rumah tangga,2027-02,1952388000.000000
+L2.E12.TAGIH_KREDIT,c=marketplace elektronik dan rumah tangga,2027-02,22040100000.000000
+L2.E12.IF_DASAR_PPN,c=marketplace elektronik dan rumah tangga,2027-02,2045520000.000000
+L2.E12.BIAYA_TUR,c=marketplace elektronik dan rumah tangga,2027-02,0.000000
+L2.E12.LIAB_POIN,c=marketplace elektronik dan rumah tangga,2027-02,284832000.000000
+L2.E12.DANA_TITIPAN,c=marketplace elektronik dan rumah tangga,2027-02,8564292000.000000
+L2.E12.UTANG_PEMASOK,c=marketplace elektronik dan rumah tangga,2027-02,5279904000.000000
+L2.E12.KAS_DIBATASI_E,c=marketplace elektronik dan rumah tangga,2027-02,8267292000.000000
+L2.E12.UM_PELANGGAN,c=marketplace elektronik dan rumah tangga,2027-02,0.000000
+L2.E12.UTANG_BIAYA,c=marketplace elektronik dan rumah tangga,2027-02,42814917.360000
+L2.E12.OVH_KANAL,c=marketplace elektronik dan rumah tangga,2027-02,388308067.040324
+L2.E12.BIAYA_LANGSUNG,c=marketplace elektronik dan rumah tangga,2027-02,725897262.057214
+L2.E12.GTV,c=iklan penjual,2027-02,850000000.000000
+L2.E12.KOMISI_BATAL,c=iklan penjual,2027-02,0.000000
+L2.E12.PENGURANG_PROMO,c=iklan penjual,2027-02,25500000.000000
+L2.E12.BEBAN_PROMO,c=iklan penjual,2027-02,0.000000
+L2.E12.PDPT_NETO,c=iklan penjual,2027-02,816000000.000000
+L2.E12.TAGIH_KREDIT,c=iklan penjual,2027-02,252450000.000000
+L2.E12.IF_DASAR_PPN,c=iklan penjual,2027-02,740520000.000000
+L2.E12.BIAYA_TUR,c=iklan penjual,2027-02,186985743.120000
+L2.E12.LIAB_POIN,c=iklan penjual,2027-02,0.000000
+L2.E12.DANA_TITIPAN,c=iklan penjual,2027-02,0.000000
+L2.E12.UTANG_PEMASOK,c=iklan penjual,2027-02,0.000000
+L2.E12.KAS_DIBATASI_E,c=iklan penjual,2027-02,0.000000
+L2.E12.UM_PELANGGAN,c=iklan penjual,2027-02,694285714.285714
+L2.E12.UTANG_BIAYA,c=iklan penjual,2027-02,146783808.349200
+L2.E12.OVH_KANAL,c=iklan penjual,2027-02,174931064.891545
+L2.E12.BIAYA_LANGSUNG,c=iklan penjual,2027-02,383469124.446088
+L2.E12.UPAH_VARIABEL,,2027-02,26611200.000000
+L2.E12.FAKTOR_SERAP,,2027-02,0.910501
+L2.E12.IDLE,,2027-02,109116553.239489
+L2.IF.PDPT_INTERNAL,,2027-02,97920000.000000
+L2.E1.VOL_JUAL_BP,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-03,34920.000000
+L2.E1.PDPT_KOTOR,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-03,1571400000.000000
+L2.E1.RETUR,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-03,14937728.400000
+L2.E1.PDPT_NETO,p=barang konsumen cepat laku|c=penjualan langsung situs dan aplikasi,2027-03,1478835111.600000
+L2.E1.VOL_JUAL_BP,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-03,9500.000000
+L2.E1.PDPT_KOTOR,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-03,418000000.000000
+L2.E1.RETUR,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-03,5777805.000000
+L2.E1.PDPT_NETO,p=barang konsumen cepat laku|c=penjualan langsung siaran langsung dan homeshop,2027-03,379409195.000000
+L2.E1.VOL_JUAL_BP,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-03,2744.000000
+L2.E1.PDPT_KOTOR,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-03,2332400000.000000
+L2.E1.RETUR,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-03,67886834.400000
+L2.E1.PDPT_NETO,p=elektronik dan rumah tangga|c=penjualan langsung situs dan aplikasi,2027-03,2195007645.600000
+L2.E1.VOL_JUAL_BP,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-03,1056.000000
+L2.E1.PDPT_KOTOR,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-03,876480000.000000
+L2.E1.RETUR,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-03,32983695.360000
+L2.E1.PDPT_NETO,p=elektronik dan rumah tangga|c=penjualan langsung siaran langsung dan homeshop,2027-03,791608688.640000
+L2.E1.VOL_JUAL_BP,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-03,7200.000000
+L2.E1.PDPT_KOTOR,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-03,1332000000.000000
+L2.E1.RETUR,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-03,95094144.000000
+L2.E1.PDPT_NETO,p=fashion dan perlengkapan|c=penjualan langsung situs dan aplikasi,2027-03,1093582656.000000
+L2.E1.VOL_JUAL_BP,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-03,3572.000000
+L2.E1.PDPT_KOTOR,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-03,642960000.000000
+L2.E1.RETUR,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-03,54317260.800000
+L2.E1.PDPT_NETO,p=fashion dan perlengkapan|c=penjualan langsung siaran langsung dan homeshop,2027-03,488855347.200000
+L2.E1.BIAYA_KIRIM,c=penjualan langsung situs dan aplikasi,2027-03,403776000.000000
+L2.E1.BIAYA_KIRIM,c=penjualan langsung siaran langsung dan homeshop,2027-03,124208151.001550
+L2.E1.BELI_UNIT,p=barang konsumen cepat laku,2027-03,42249.090267
+L2.E1.BELI_RP,p=barang konsumen cepat laku,2027-03,1537866885.718917
+L2.E1.HPP_UNIT,p=barang konsumen cepat laku,2027-03,35623.685264
+L2.E1.HPP_BARANG,p=barang konsumen cepat laku,2027-03,1564887933.397298
+L2.E1.SALDO_DAGANG,p=barang konsumen cepat laku,2027-03,765679402.955696
+L2.E1.PENYISIHAN_SALDO,p=barang konsumen cepat laku,2027-03,11485191.044335
+L2.E1.OVH_PRODUK,p=barang konsumen cepat laku,2027-03,340091699.371737
+L2.E1.BIAYA_LAYAN,p=barang konsumen cepat laku,2027-03,609913288.103496
+L2.E1.BELI_UNIT,p=elektronik dan rumah tangga,2027-03,3272.447924
+L2.E1.BELI_RP,p=elektronik dan rumah tangga,2027-03,2305766807.545216
+L2.E1.HPP_UNIT,p=elektronik dan rumah tangga,2027-03,682379.516633
+L2.E1.HPP_BARANG,p=elektronik dan rumah tangga,2027-03,2508044970.614452
+L2.E1.SALDO_DAGANG,p=elektronik dan rumah tangga,2027-03,2927628248.781293
+L2.E1.PENYISIHAN_SALDO,p=elektronik dan rumah tangga,2027-03,58552564.975626
+L2.E1.OVH_PRODUK,p=elektronik dan rumah tangga,2027-03,79188866.994923
+L2.E1.BIAYA_LAYAN,p=elektronik dan rumah tangga,2027-03,129853776.399993
+L2.E1.BELI_UNIT,p=fashion dan perlengkapan,2027-03,8999.880949
+L2.E1.BELI_RP,p=fashion dan perlengkapan,2027-03,899988094.852141
+L2.E1.HPP_UNIT,p=fashion dan perlengkapan,2027-03,98911.242953
+L2.E1.HPP_BARANG,p=fashion dan perlengkapan,2027-03,973167937.169058
+L2.E1.SALDO_DAGANG,p=fashion dan perlengkapan,2027-03,996731785.925793
+L2.E1.PENYISIHAN_SALDO,p=fashion dan perlengkapan,2027-03,47843125.724438
+L2.E1.OVH_PRODUK,p=fashion dan perlengkapan,2027-03,105539211.616938
+L2.E1.BIAYA_LAYAN,p=fashion dan perlengkapan,2027-03,196470113.934649
+L2.E1.KLAIM_TERHITUNG,r=pemasok utama,2027-03,157235728.218122
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok utama,2027-03,144555427.555370
+L2.E1.KLAIM_TERHITUNG,r=pemasok lokal,2027-03,28832751.383405
+L2.E1.PIUTANG_PRINSIPAL,r=pemasok lokal,2027-03,16741597.577461
+L2.E1.JAM_ORANG,s=terima,2027-03,592.663388
+L2.E1.UTILISASI,s=terima,2027-03,0.689795
+L2.E1.JAM_ORANG,s=simpan,2027-03,183.389831
+L2.E1.UTILISASI,s=simpan,2027-03,0.691484
+L2.E1.JAM_ORANG,s=ambil dan kemas,2027-03,3982.960000
+L2.E1.UTILISASI,s=ambil dan kemas,2027-03,0.984776
+L2.E1.JAM_ORANG,s=muat dan kirim,2027-03,627.920000
+L2.E1.UTILISASI,s=muat dan kirim,2027-03,0.904674
+L2.E1.JAM_ORANG,s=retur,2027-03,310.219000
+L2.E1.UTILISASI,s=retur,2027-03,0.497146
+L2.E1.UPAH_VARIABEL,,2027-03,113484307.424235
+L2.E1.FAKTOR_SERAP,,2027-03,1.000000
+L2.E1.IDLE,,2027-03,0.000000
+L2.E12.GTV,c=marketplace barang konsumen,2027-03,31875000000.000000
+L2.E12.KOMISI_BATAL,c=marketplace barang konsumen,2027-03,51000000.000000
+L2.E12.PENGURANG_PROMO,c=marketplace barang konsumen,2027-03,159375000.000000
+L2.E12.BEBAN_PROMO,c=marketplace barang konsumen,2027-03,733125000.000000
+L2.E12.PDPT_NETO,c=marketplace barang konsumen,2027-03,2855060460.000000
+L2.E12.TAGIH_KREDIT,c=marketplace barang konsumen,2027-03,9524250000.000000
+L2.E12.IF_DASAR_PPN,c=marketplace barang konsumen,2027-03,3009000000.000000
+L2.E12.BIAYA_TUR,c=marketplace barang konsumen,2027-03,0.000000
+L2.E12.LIAB_POIN,c=marketplace barang konsumen,2027-03,226076040.000000
+L2.E12.DANA_TITIPAN,c=marketplace barang konsumen,2027-03,4643303225.806452
+L2.E12.UTANG_PEMASOK,c=marketplace barang konsumen,2027-03,1390572580.645161
+L2.E12.KAS_DIBATASI_E,c=marketplace barang konsumen,2027-03,4542537096.774194
+L2.E12.UM_PELANGGAN,c=marketplace barang konsumen,2027-03,0.000000
+L2.E12.UTANG_BIAYA,c=marketplace barang konsumen,2027-03,0.000000
+L2.E12.OVH_KANAL,c=marketplace barang konsumen,2027-03,1242200721.760141
+L2.E12.BIAYA_LANGSUNG,c=marketplace barang konsumen,2027-03,1598830483.154430
+L2.E12.GTV,c=marketplace elektronik dan rumah tangga,2027-03,72800000000.000000
+L2.E12.KOMISI_BATAL,c=marketplace elektronik dan rumah tangga,2027-03,87360000.000000
+L2.E12.PENGURANG_PROMO,c=marketplace elektronik dan rumah tangga,2027-03,145600000.000000
+L2.E12.BEBAN_PROMO,c=marketplace elektronik dan rumah tangga,2027-03,509600000.000000
+L2.E12.PDPT_NETO,c=marketplace elektronik dan rumah tangga,2027-03,2817584960.000000
+L2.E12.TAGIH_KREDIT,c=marketplace elektronik dan rumah tangga,2027-03,31835700000.000000
+L2.E12.IF_DASAR_PPN,c=marketplace elektronik dan rumah tangga,2027-03,2954640000.000000
+L2.E12.BIAYA_TUR,c=marketplace elektronik dan rumah tangga,2027-03,0.000000
+L2.E12.LIAB_POIN,c=marketplace elektronik dan rumah tangga,2027-03,350679040.000000
+L2.E12.DANA_TITIPAN,c=marketplace elektronik dan rumah tangga,2027-03,11173484903.225806
+L2.E12.UTANG_PEMASOK,c=marketplace elektronik dan rumah tangga,2027-03,6888476903.225806
+L2.E12.KAS_DIBATASI_E,c=marketplace elektronik dan rumah tangga,2027-03,10786001032.258065
+L2.E12.UM_PELANGGAN,c=marketplace elektronik dan rumah tangga,2027-03,0.000000
+L2.E12.UTANG_BIAYA,c=marketplace elektronik dan rumah tangga,2027-03,56138183.041703
+L2.E12.OVH_KANAL,c=marketplace elektronik dan rumah tangga,2027-03,446105443.918454
+L2.E12.BIAYA_LANGSUNG,c=marketplace elektronik dan rumah tangga,2027-03,903219667.308471
+L2.E12.GTV,c=iklan penjual,2027-03,1296000000.000000
+L2.E12.KOMISI_BATAL,c=iklan penjual,2027-03,0.000000
+L2.E12.PENGURANG_PROMO,c=iklan penjual,2027-03,38880000.000000
+L2.E12.BEBAN_PROMO,c=iklan penjual,2027-03,0.000000
+L2.E12.PDPT_NETO,c=iklan penjual,2027-03,1244160000.000000
+L2.E12.TAGIH_KREDIT,c=iklan penjual,2027-03,384912000.000000
+L2.E12.IF_DASAR_PPN,c=iklan penjual,2027-03,1129075200.000000
+L2.E12.BIAYA_TUR,c=iklan penjual,2027-03,265299772.003200
+L2.E12.LIAB_POIN,c=iklan penjual,2027-03,0.000000
+L2.E12.DANA_TITIPAN,c=iklan penjual,2027-03,0.000000
+L2.E12.UTANG_PEMASOK,c=iklan penjual,2027-03,0.000000
+L2.E12.KAS_DIBATASI_E,c=iklan penjual,2027-03,0.000000
+L2.E12.UM_PELANGGAN,c=iklan penjual,2027-03,627096774.193548
+L2.E12.UTANG_BIAYA,c=iklan penjual,2027-03,188106096.407430
+L2.E12.OVH_KANAL,c=iklan penjual,2027-03,197101149.051173
+L2.E12.BIAYA_LANGSUNG,c=iklan penjual,2027-03,486030984.599762
+L2.E12.UPAH_VARIABEL,,2027-03,28828800.000000
+L2.E12.FAKTOR_SERAP,,2027-03,1.000000
+L2.E12.IDLE,,2027-03,0.000000
+L2.IF.PDPT_INTERNAL,,2027-03,149299200.000000

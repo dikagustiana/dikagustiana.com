@@ -1,0 +1,1032 @@
+{
+  "slug": "prd57",
+  "file_code": "PRD-57-oil-and-gas-upstream",
+  "title": "Migas hulu (Oil and gas upstream)",
+  "summary": {
+    "ringkasan": "Perusahaan minyak dan gas hulu: dari program survei dan sumur eksplorasi, cadangan, pengeboran pengembangan, produksi dan alokasi, penjualan gas (perjanjian jual beli, ambil-atau-bayar, LNG), operasi bersama dengan mitra, sampai lifting, bagi hasil, dan pendapatan diakui. Satuan penggerak: barel setara minyak (boe) untuk minyak dan gas, mmbtu untuk gas yang dijual.",
+    "batas": "Mulai dari program eksplorasi dan rencana kerja; berhenti saat pendapatan diakui di titik serah dan nota terbit. Bukan bagian siklus ini: pembelian rig, jasa, dan bahan kimia (P2P), penagihan dan kas (R2C), aset tetap umum dan kapitalisasi bunga (FA), pajak penghasilan migas dan pajak kontraktor (TAX), pendanaan (TRS). Di luar paket: kilang, petrokimia, dan pupuk (paket PRD-80) serta jasa pengeboran bagi pihak ketiga (OPS-58). Mata uang fungsional USD adalah batas templat Rupiah: pelaku yang membukukan dalam USD perlu lapis penerjemah tersendiri. Kompensasi berbasis saham tidak dimodelkan.",
+    "varian": "kontrak bagi hasil dengan pemulihan biaya · gross split · gas (jual pipa atau LNG, ambil-atau-bayar) · operasi bersama (operator atau non-operator) · panas bumi dan varian lain di luar paket",
+    "sumber": "Rujukan standar: PSAK 106 (eksplorasi dan evaluasi sumber daya mineral), PSAK 115 (pendapatan dari kontrak dengan pelanggan), PSAK 216 (aset tetap), PSAK 237 (provisi dan liabilitas kontinjensi), PSAK 111 (pengaturan bersama: operasi bersama), PSAK 236 (penurunan nilai aset), PSAK 109 (instrumen keuangan: kerugian kredit). Tidak ada angka benchmark.",
+    "cara_baca": "PR-E1 sampai E3 adalah hulu (cadangan, sumur, produksi); PR-E4 penjualan gas; PR-E5 operasi bersama dan mitra; PR-E6 lifting dan pendapatan; PR-E7 perawatan besar, deplesi, provisi, dan penurunan nilai. Engine final: E3 (konversi dan aset kelolaan: deplesi, provisi, royalti), pemilik pendapatan semua kanal (minyak, gas, LNG). Batas tertulis laba kotor (akar ue_tree): HPP memuat biaya angkat, perawatan besar dan workover, penyusutan dan deplesi, serta royalti dan pungutan untuk rezim non-bagi-hasil; di luar HPP (memo): beban eksplorasi sumur kering, penurunan nilai aset migas, pelepasan diskonto provisi, dan beban keuangan. Syarat lapis 3: E3 hanya menjadi cangkang bila cadangan 1P dan 2P, kurva penurunan produksi, tarif unit produksi, dan hak kontraktor (pemulihan biaya, bagian ekuitas, kewajiban pasar domestik) diisi sebagai masukan nyata, bukan skalar asumsi. Usul tambahan lapis 1: aset eksplorasi dan evaluasi, provisi pembongkaran dan restorasi, kas dibatasi dana pemulihan lokasi (arus investasi), posisi over/underlifting, piutang dan utang operasi bersama."
+  },
+  "connections": [
+    "P2P rig, jasa sumur, bahan kimia -> PR-E2, PR-E3",
+    "FA kapitalisasi aset migas dan bunga -> PR-E1, PR-E2, PR-E7",
+    "R2C nota lifting, penjualan gas, dan tagihan mitra -> PR-E4, PR-E5, PR-E6",
+    "TAX pajak penghasilan migas dan pajak kontraktor -> PR-E6",
+    "TRS dana pemulihan lokasi dan cash call -> PR-E5, PR-E7"
+  ],
+  "pages": [
+    {
+      "pid": "PR-E1",
+      "name": "Eksplorasi, cadangan, dan rencana pengembangan",
+      "varian": "hulu (bagi hasil atau gross split)",
+      "tujuan": "Menemukan dan menilai cadangan, menetapkan rencana kerja dan anggaran, dan menentukan biaya eksplorasi yang dikapitalisasi atau dibebankan",
+      "pemicu": "Siklus rencana kerja dan anggaran tahunan; hasil sumur eksplorasi",
+      "frek": "Tahunan; per sumur eksplorasi",
+      "ue_ringkas": "Menetapkan cadangan terbukti (pembagi deplesi) dan biaya penemuan per barel; sumur kering langsung menjadi beban.",
+      "start": "Program survei dan sumur eksplorasi",
+      "end": "Cadangan dan anggaran disahkan",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Geolog dan geofisikawan",
+          "text": "Menyusun prospek dari survei seismik dan menetapkan lokasi sumur eksplorasi.",
+          "doc": "Usulan prospek, peta struktur",
+          "data": "luas survei (km), kandidat sumur",
+          "ue": "biaya survei per km sebagai biaya eksplorasi",
+          "sistem": "Perangkat lunak subsurface",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan aset migas",
+          "text": "Mencatat biaya survei dan pengeboran eksplorasi sebagai aset eksplorasi dan evaluasi (PSAK 106) sesuai kebijakan (successful efforts atau full cost) per area kerja.",
+          "doc": "Voucher biaya eksplorasi, laporan harian pengeboran",
+          "data": "biaya sumur eksplorasi (Rp), area kerja",
+          "ue": "biaya penemuan (finding cost) = biaya eksplorasi ÷ cadangan baru [Rp/boe]",
+          "sistem": "ERP aset migas",
+          "fsli": "Aset eksplorasi dan evaluasi bertambah",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Sumur eksplorasi menemukan hidrokarbon yang layak komersial?",
+          "yes": 5,
+          "no": 4,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset migas",
+          "text": "Sumur kering atau tidak layak dihapus: biaya sumur dipindah menjadi beban eksplorasi pada periode keputusan.",
+          "doc": "Berita acara sumur kering, jurnal penghapusan",
+          "data": "biaya sumur dihapus (Rp)",
+          "ue": "porsi biaya eksplorasi dihapus [%]",
+          "fsli": "Beban eksplorasi; Aset eksplorasi dan evaluasi berkurang",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Insinyur reservoir",
+          "text": "Menghitung cadangan terbukti dan terbukti-mungkin dari data sumur dan simulasi; hasil direview penilai independen dan dilaporkan ke regulator.",
+          "doc": "Laporan cadangan (1P/2P), laporan penilai",
+          "data": "cadangan 1P dan 2P (MMboe)",
+          "ue": "cadangan terbukti = pembagi deplesi unit produksi",
+          "sistem": "Simulator reservoir",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Manajer perencanaan",
+          "text": "Menyusun rencana kerja dan anggaran: sumur baru, workover, target produksi, dan belanja modal; menunggu persetujuan regulator hulu.",
+          "doc": "Dokumen rencana kerja dan anggaran",
+          "data": "target produksi (boe/hari), belanja modal (Rp)",
+          "ue": "belanja modal per boe cadangan = biaya pengembangan per boe",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E2",
+      "name": "Pengeboran dan penyelesaian sumur pengembangan",
+      "varian": "hulu (bagi hasil atau gross split)",
+      "tujuan": "Mengebor dan menyelesaikan sumur sampai siap produksi dan menjaga biaya per sumur sesuai persetujuan pengeluaran",
+      "pemicu": "Persetujuan pengeluaran dana (AFE) untuk sumur",
+      "frek": "Per sumur; harian selama pengeboran",
+      "ue_ringkas": "Biaya per sumur dan hari pengeboran menentukan biaya pengembangan per boe yang kelak didepresiasi.",
+      "start": "AFE sumur disetujui",
+      "end": "Sumur siap produksi dan dikapitalisasi",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer pengeboran",
+          "text": "Menyusun AFE per sumur: kedalaman, hari pengeboran, sewa rig, lumpur, casing, dan komplesi.",
+          "doc": "AFE, program pengeboran",
+          "data": "hari rencana, biaya rencana per sumur (Rp)",
+          "ue": "biaya sumur rencana = hari × tarif rig + material",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Pengawas pengeboran",
+          "text": "Mencatat laporan harian: kedalaman, hari kerja, non-productive time, dan konsumsi material.",
+          "doc": "Laporan pengeboran harian",
+          "data": "hari aktual, NPT (jam), material (unit)",
+          "ue": "NPT ÷ jam total [%]; biaya per meter dibor",
+          "sistem": "Aplikasi laporan pengeboran",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pencatatan",
+          "actor": "Akuntan aset migas",
+          "text": "Mengakumulasikan biaya sumur (sewa rig, jasa, material) sebagai aset dalam penyelesaian per sumur.",
+          "doc": "Jurnal biaya sumur dalam pengerjaan",
+          "data": "biaya aktual per sumur (Rp)",
+          "ue": "realisasi ÷ AFE [%]",
+          "sistem": "ERP aset migas",
+          "fsli": "Aset minyak dan gas dalam penyelesaian",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Biaya aktual melampaui AFE yang disetujui?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Manajer pengeboran",
+          "text": "Mengajukan AFE tambahan dengan sebab (kondisi lubang, NPT, kenaikan tarif) sebelum biaya dilanjutkan.",
+          "doc": "Permohonan AFE tambahan",
+          "data": "selisih biaya (Rp), sebab",
+          "ue": "porsi biaya di atas AFE [%]",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan aset migas",
+          "text": "Setelah uji produksi, sumur sukses dipindah dari aset dalam penyelesaian ke aset minyak dan gas yang dideplesi; sumur gagal dihapus dan biayanya dibebankan sebagai beban eksplorasi (kebijakan successful efforts).",
+          "doc": "Berita acara selesai sumur, jurnal reklasifikasi",
+          "data": "biaya sumur dikapitalisasi (Rp), laju awal (boe/hari)",
+          "ue": "biaya pengembangan per boe cadangan",
+          "sistem": "ERP aset migas",
+          "fsli": "Aset minyak dan gas dideplesi; Aset minyak dan gas dalam penyelesaian berkurang; Beban eksplorasi (sumur kering dan survei)",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E3",
+      "name": "Produksi, alokasi, dan biaya angkat",
+      "varian": "hulu (minyak dan gas)",
+      "tujuan": "Memproduksi minyak dan gas, mengalokasikan hasil ke sumur dan mencatat biaya angkat",
+      "pemicu": "Jadwal produksi harian",
+      "frek": "Harian; alokasi bulanan",
+      "ue_ringkas": "Produksi dikali (1 − penurunan alami) dibagi biaya angkat menentukan biaya per boe; alokasi menentukan hak kontraktor.",
+      "start": "Sumur berproduksi",
+      "end": "Produksi bulanan teralokasi dan biaya angkat tercatat",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Superintenden produksi",
+          "text": "Menetapkan target produksi harian per sumur dan jadwal perawatan sumur serta workover.",
+          "doc": "Rencana produksi harian",
+          "data": "target (boe/hari), jadwal workover",
+          "ue": "produksi target × hari efektif",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Operator produksi",
+          "text": "Mencatat tekanan, laju alir, dan water cut tiap sumur dari uji separator dan meter.",
+          "doc": "Laporan uji sumur, log meter",
+          "data": "laju minyak, gas, air (bbl/hari, mmscfd), water cut (%)",
+          "ue": "laju penurunan alami = 1 − produksi periode ÷ periode lalu [%]",
+          "sistem": "SCADA, historian",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Insinyur produksi",
+          "text": "Mengalokasikan produksi terukur di titik serah (fiscal meter) kembali ke tiap sumur menurut uji terakhir.",
+          "doc": "Laporan alokasi produksi",
+          "data": "produksi fiskal (boe), faktor alokasi",
+          "ue": "produksi netto = Σ alokasi sumur; selisih alokasi [%]",
+          "sistem": "Perangkat lunak alokasi",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Selisih alokasi terhadap meter fiskal di luar batas kebijakan?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Insinyur produksi",
+          "text": "Menguji ulang meter dan sumur, mencatat penyebab (kalibrasi, uji lama) dan mengoreksi faktor alokasi.",
+          "doc": "Catatan koreksi alokasi",
+          "data": "selisih (boe), penyebab",
+          "ue": "porsi produksi tak teralokasi [%]",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan biaya",
+          "text": "Menghimpun biaya angkat (upah, bahan kimia, listrik, sewa fasilitas, perawatan) dan membaginya per boe untuk kontrak biaya yang dapat dipulihkan.",
+          "doc": "Laporan biaya produksi bulanan",
+          "data": "biaya angkat (Rp), produksi netto (boe)",
+          "ue": "biaya angkat per boe = biaya angkat ÷ produksi netto",
+          "sistem": "ERP biaya",
+          "fsli": "Beban pokok – biaya produksi dan angkat",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E4",
+      "name": "Penjualan gas: perjanjian, ambil-atau-bayar, dan LNG",
+      "varian": "gas pipa, LNG",
+      "tujuan": "Menjual gas menurut perjanjian jual beli gas (volume harian, harga, ambil-atau-bayar, gas susulan) dan mengakui pendapatan gas dan LNG per titik serah",
+      "pemicu": "Perjanjian jual beli gas efektif; nominasi bulanan pembeli",
+      "frek": "Harian (meter); bulanan (nominasi dan tagihan); per kargo (LNG)",
+      "ue_ringkas": "Volume gas terserah (mmbtu) dikali harga kontrak adalah pendapatan; kekurangan serah di bawah komitmen ambil-atau-bayar menjadi tagihan atau liabilitas kontrak bila pembeli berhak gas susulan.",
+      "start": "Perjanjian jual beli gas ditandatangani",
+      "end": "Pendapatan gas bulan itu diakui dan berita acara serah ditandatangani",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Pemasaran gas",
+          "text": "Menyusun dan menegosiasikan perjanjian jual beli gas: volume kontrak harian (DCQ), harga (tetap berenskalasi atau formula terhadap harga acuan), persentase ambil-atau-bayar, masa gas susulan, dan titik serah.",
+          "doc": "Perjanjian jual beli gas, nominasi bulanan",
+          "data": "DCQ (mmscfd), harga (USD per mmbtu), ambil-atau-bayar (%), masa gas susulan (bulan)",
+          "ue": "pendapatan gas = volume terserah × harga kontrak",
+          "sistem": "Sistem kontrak penjualan",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Petugas meter gas",
+          "text": "Mengukur volume gas di meter serah, mengonversi mmscf ke mmbtu dengan nilai kalor hasil uji komposisi, dan membuat berita acara serah bulanan bersama pembeli.",
+          "doc": "Berita acara serah gas, laporan kromatografi",
+          "data": "volume terserah (mmscf), nilai kalor (btu/scf)",
+          "ue": "volume (mmbtu) = mmscf × nilai kalor",
+          "sistem": "SCADA, historian meter",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "q": "Volume terserah di bawah komitmen ambil-atau-bayar bulan ini?",
+          "yes": 4,
+          "no": 5,
+          "_t": "D"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menagih kekurangan serah sebesar persentase ambil-atau-bayar × selisih volume × harga; bagian yang masih dapat diambil pembeli sebagai gas susulan dalam masa susulan ditahan sebagai liabilitas kontrak dan baru diakui pendapatan saat gas susulan diserahkan atau hak pembeli gugur.",
+          "doc": "Tagihan ambil-atau-bayar, register gas susulan",
+          "data": "selisih volume (mmbtu), hak gas susulan (mmbtu)",
+          "ue": "porsi kekurangan serah yang menjadi liabilitas kontrak [%]",
+          "fsli": "Liabilitas kontrak – gas ambil-atau-bayar",
+          "nxt": 5,
+          "_t": "S"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Mengakui pendapatan gas pipa bulanan menurut berita acara serah (volume × harga, bagian kontraktor untuk kontrak bagi hasil) dan pendapatan LNG per kargo pada titik serah menurut syarat jual (volume muat × harga formula atau indeks).",
+          "doc": "Nota penjualan gas, bill of lading kargo LNG",
+          "data": "volume terserah (mmbtu), harga (USD per mmbtu), bagian kontraktor (%)",
+          "ue": "pendapatan gas = volume terserah × harga × bagian kontraktor",
+          "sistem": "ERP pendapatan migas",
+          "fsli": "Pendapatan usaha – minyak mentah dan gas; Piutang usaha",
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan pendapatan",
+          "text": "Merekonsiliasi berita acara serah dengan pembeli dan operator pipa, mencatat selisih meter di luar toleransi dan menyusun laporan volume gas ke regulator hulu.",
+          "doc": "Rekonsiliasi serah gas, laporan volume gas",
+          "data": "selisih meter (mmscf), toleransi (%)",
+          "ue": "selisih meter ÷ volume serah [%]",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E5",
+      "name": "Operasi bersama: cash call, tagihan mitra, dan rekonsiliasi",
+      "varian": "operator, non-operator",
+      "tujuan": "Mengelola hak partisipasi pada operasi bersama: cash call, penagihan biaya mitra, pengakuan bagian sendiri, dan penyelesaian posisi mitra",
+      "pemicu": "Perjanjian operasi bersama (JOA) efektif; anggaran kerja tahunan disahkan",
+      "frek": "Bulanan (cash call dan tagihan biaya bersama)",
+      "ue_ringkas": "Hanya bagian sendiri atas aset, liabilitas, pendapatan, dan biaya yang diakui; tagihan ke mitra dan uang muka mitra adalah posisi kas, bukan pendapatan.",
+      "start": "JOA dan anggaran kerja disahkan",
+      "end": "Posisi mitra direkonsiliasi dan laporan biaya bersama terbit",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer operasi bersama",
+          "text": "Menetapkan hak partisipasi tiap mitra (%), operator, dan anggaran kerja yang menjadi dasar cash call menurut perjanjian operasi bersama.",
+          "doc": "JOA, anggaran kerja",
+          "data": "hak partisipasi (%), anggaran bulanan (Rp)",
+          "ue": "bagian sendiri = biaya bersama × hak partisipasi",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan operasi bersama",
+          "text": "Operator menerbitkan cash call bulanan sebesar kebutuhan kas bulan depan dikali hak partisipasi tiap mitra; non-operator mencatat cash call yang dibayarkan sebagai uang muka kepada operator.",
+          "doc": "Surat cash call, bukti bayar",
+          "data": "cash call per mitra (Rp)",
+          "ue": "saldo uang muka mitra = cash call diterima − bagian biaya aktual mitra",
+          "sistem": "ERP operasi bersama",
+          "fsli": "Piutang operasi bersama (tagihan ke mitra); Utang operasi bersama (uang muka mitra)",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan operasi bersama",
+          "text": "Membagi biaya aktual (joint interest billing): mengakui bagian sendiri sebagai aset atau biaya, dan menagihkan atau mengurangkan dari uang muka bagian mitra; hanya bagian sendiri yang diakui (PSAK 111).",
+          "doc": "Laporan penagihan biaya bersama",
+          "data": "biaya bersama (Rp), hak partisipasi (%)",
+          "ue": "biaya sendiri = biaya bersama × hak partisipasi",
+          "sistem": "ERP operasi bersama",
+          "fsli": "Piutang operasi bersama (tagihan ke mitra)",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Mitra belum membayar cash call atau tagihan lewat jatuh tempo?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan operasi bersama",
+          "text": "Menerapkan ketentuan gagal bayar dalam JOA (bunga, penyerapan bagian oleh mitra lain) dan menilai kerugian kredit ekspektasian atas piutang mitra (PSAK 109).",
+          "doc": "Notifikasi gagal bayar, penilaian kerugian kredit",
+          "data": "saldo menunggak (Rp), probabilitas gagal",
+          "ue": "kerugian kredit = saldo menunggak × probabilitas gagal × kerugian bila gagal",
+          "fsli": "Kerugian kredit ekspektasian – piutang mitra",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan operasi bersama",
+          "text": "Merekonsiliasi saldo tiap mitra dengan konfirmasi mitra dan menerbitkan pernyataan biaya bersama bulanan.",
+          "doc": "Pernyataan biaya bersama, konfirmasi saldo mitra",
+          "data": "saldo piutang dan utang per mitra (Rp)",
+          "ue": "saldo per mitra = cash call + tagihan − pembayaran",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E6",
+      "name": "Lifting, bagi hasil, penjualan, dan pengakuan pendapatan",
+      "varian": "hulu (bagi hasil atau gross split)",
+      "tujuan": "Mengangkut hasil ke pembeli, menghitung hak kontraktor, menerbitkan nota, dan mengakui pendapatan sebesar hak kontraktor",
+      "pemicu": "Jadwal lifting; penetapan harga acuan bulanan",
+      "frek": "Per lifting; bulanan",
+      "ue_ringkas": "Volume lifting dikali harga realisasi dikali hak kontraktor adalah pendapatan; lifting yang tidak sama dengan hak menimbulkan over atau underlifting.",
+      "start": "Jadwal lifting dikonfirmasi",
+      "end": "Pendapatan diakui dan nota terbit",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Pemasaran dan penjualan",
+          "text": "Menetapkan jadwal lifting dan pembeli menurut kontrak jual dan hak bagian kontraktor.",
+          "doc": "Jadwal lifting, kontrak jual",
+          "data": "volume jadwal (bbl), pembeli",
+          "ue": "volume lifting target",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Surveyor independen",
+          "text": "Mengukur volume saat muat di titik serah dan menerbitkan sertifikat kuantitas dan kualitas (bill of lading).",
+          "doc": "Bill of lading, sertifikat kuantitas",
+          "data": "volume lifting (bbl), API",
+          "ue": "lifting = Σ volume bill of lading",
+          "sistem": "Tangki dan meter fiskal",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menghitung pendapatan = volume × harga realisasi (acuan harga minyak mentah ± diskon atau premi) × hak kontraktor. Hak kontraktor pada skema pemulihan biaya = pemulihan biaya + bagian ekuitas kontraktor − kewajiban pasar domestik; pada gross split = persentase bagian dasar ± komponen variabel dan progresif. Pendapatan diakui sebesar hak kontraktor pada titik serah; bagian pemerintah bukan beban dan bukan pendapatan.",
+          "doc": "Lembar hitung lifting dan bagi hasil, nota penjualan",
+          "data": "harga acuan, diskon, pemulihan biaya (Rp), bagian ekuitas kontraktor (%), kewajiban pasar domestik (bbl)",
+          "ue": "pendapatan = lifting × harga × hak kontraktor",
+          "sistem": "ERP pendapatan migas",
+          "fsli": "Pendapatan usaha – minyak mentah dan gas; Piutang usaha",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Volume lifting menyimpang dari hak kontraktor periode ini?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan pendapatan",
+          "text": "Mencatat posisi underlifting (piutang atas hak lifting yang belum diambil) atau overlifting (liabilitas) pada nilai pasar dan menyusun jadwal penyeimbangan lifting berikutnya.",
+          "doc": "Register posisi lifting",
+          "data": "selisih lifting vs hak (bbl)",
+          "ue": "posisi over/underlifting = Σ lifting − Σ hak",
+          "fsli": "Piutang underlifting; Liabilitas overlifting",
+          "nxt": 6,
+          "_t": "S"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan pendapatan",
+          "text": "Menghitung penyesuaian harga kewajiban pasar domestik (volume wajib × selisih harga acuan dan harga domestik) sebagai pengurang pendapatan; untuk rezim non-bagi-hasil, mencatat royalti dan pungutan atas produksi sebagai beban pokok.",
+          "doc": "Lembar hitung kewajiban pasar domestik, tagihan royalti",
+          "data": "volume kewajiban pasar domestik (bbl), selisih harga, tarif royalti (%)",
+          "ue": "penyesuaian harga domestik = volume wajib × selisih harga",
+          "sistem": "ERP pendapatan migas",
+          "fsli": "Pendapatan usaha – penyesuaian kewajiban pasar domestik; Beban royalti dan pungutan (rezim non-bagi-hasil)",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    },
+    {
+      "pid": "PR-E7",
+      "name": "Perawatan besar, deplesi, kewajiban pembongkaran, dan penurunan nilai",
+      "varian": "hulu (bagi hasil atau gross split)",
+      "tujuan": "Merencanakan perawatan besar fasilitas, menghitung deplesi unit produksi, mengakui provisi pembongkaran, dan menguji penurunan nilai aset migas",
+      "pemicu": "Jadwal perawatan besar dan workover; akhir bulan; revisi cadangan; indikator penurunan nilai",
+      "frek": "Per turnaround; bulanan; tahunan",
+      "ue_ringkas": "Deplesi per boe, biaya perawatan besar, dan provisi pembongkaran adalah biaya non-kas yang menggeser margin per boe.",
+      "start": "Jadwal perawatan besar dan revisi cadangan",
+      "end": "Deplesi, provisi, dan hasil uji penurunan nilai diakui",
+      "steps": [
+        {
+          "n": 1,
+          "lane": "Inisiasi",
+          "actor": "Manajer pemeliharaan",
+          "text": "Menyusun lingkup dan anggaran perawatan besar fasilitas produksi dan workover sumur.",
+          "doc": "Lingkup dan anggaran perawatan besar",
+          "data": "hari henti produksi, anggaran (Rp)",
+          "ue": "kerugian produksi = hari henti × produksi harian",
+          "_t": "S"
+        },
+        {
+          "n": 2,
+          "lane": "Pencatatan",
+          "actor": "Akuntan biaya",
+          "text": "Mengakumulasi biaya perawatan besar dan workover: yang menambah umur atau kapasitas dikapitalisasi, sisanya dibebankan.",
+          "doc": "Voucher perawatan, daftar kapitalisasi",
+          "data": "biaya dikapitalisasi vs dibebankan (Rp)",
+          "ue": "biaya perawatan besar per boe",
+          "sistem": "ERP aset",
+          "fsli": "Beban pokok – perawatan besar dan workover; Aset minyak dan gas",
+          "_t": "S"
+        },
+        {
+          "n": 3,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset migas",
+          "text": "Menghitung deplesi unit produksi per kelompok aset: saldo biaya sumur dan fasilitas ÷ cadangan terbukti dikembangkan awal periode × produksi periode (biaya hak dan akuisisi atas cadangan terbukti).",
+          "doc": "Lembar hitung deplesi",
+          "data": "saldo biaya (Rp), cadangan 1P, produksi (boe)",
+          "ue": "DD&A per boe = saldo ÷ cadangan × produksi",
+          "sistem": "ERP aset migas",
+          "fsli": "Beban pokok – penyusutan dan deplesi; Akumulasi deplesi",
+          "_t": "S"
+        },
+        {
+          "n": 4,
+          "lane": "Pemrosesan",
+          "q": "Cadangan atau estimasi biaya pembongkaran berubah dari periode lalu?",
+          "yes": 5,
+          "no": 6,
+          "_t": "D"
+        },
+        {
+          "n": 5,
+          "lane": "Pemrosesan",
+          "actor": "Akuntan aset migas",
+          "text": "Menerapkan perubahan estimasi secara prospektif: tarif deplesi baru dan penyesuaian provisi pembongkaran terhadap nilai tercatat aset terkait.",
+          "doc": "Memo perubahan estimasi",
+          "data": "cadangan baru, estimasi biaya baru (Rp)",
+          "ue": "dampak tarif deplesi baru [Rp/boe]",
+          "nxt": 6,
+          "_t": "S",
+          "fsli": "Aset minyak dan gas (penyesuaian provisi pembongkaran)"
+        },
+        {
+          "n": 6,
+          "lane": "Pelaporan",
+          "actor": "Akuntan aset migas",
+          "text": "Mengakui provisi pembongkaran dan restorasi sebesar nilai kini estimasi biaya (PSAK 237) dan pelepasan diskonto sebagai beban keuangan; bila kontrak mensyaratkan dana pemulihan lokasi, setoran dicatat sebagai kas dibatasi.",
+          "doc": "Perhitungan provisi pembongkaran",
+          "data": "estimasi biaya (Rp), tingkat diskonto, jangka waktu, setoran dana pemulihan (Rp)",
+          "ue": "provisi = estimasi ÷ (1+diskonto)^tahun",
+          "sistem": "ERP aset migas",
+          "fsli": "Provisi pembongkaran dan restorasi; Beban keuangan – pelepasan diskonto provisi; Kas dibatasi – dana pemulihan lokasi",
+          "_t": "S"
+        },
+        {
+          "n": 7,
+          "lane": "Pelaporan",
+          "actor": "Akuntan aset migas",
+          "text": "Menguji penurunan nilai per unit penghasil kas bila harga acuan atau cadangan turun: nilai terpulihkan (nilai kini arus kas dari cadangan 2P) dibandingkan nilai tercatat (PSAK 236); selisih dibebankan.",
+          "doc": "Uji penurunan nilai, model arus kas",
+          "data": "nilai tercatat (Rp), nilai terpulihkan (Rp), tingkat diskonto",
+          "ue": "rugi penurunan nilai = nilai tercatat − nilai terpulihkan",
+          "sistem": "Model arus kas aset migas",
+          "fsli": "Penurunan nilai aset minyak dan gas",
+          "_t": "S"
+        }
+      ],
+      "_t": "P"
+    }
+  ],
+  "ue_tree": {
+    "inti": "Laba kotor per boe = (harga realisasi × hak kontraktor) − (biaya angkat + perawatan besar + DD&A + royalti non-bagi-hasil); batas HPP: biaya angkat, perawatan besar dan workover, penyusutan dan deplesi, royalti dan pungutan rezim non-bagi-hasil. Di luar laba kotor (memo): beban eksplorasi sumur kering, penurunan nilai, pelepasan diskonto provisi. DD&A per boe turun bila cadangan terbukti naik.",
+    "nodes": [
+      {
+        "id": "m",
+        "parent": null,
+        "label": "Laba kotor per boe terjual",
+        "formula": "(harga realisasi × hak kontraktor) − biaya per boe dalam batas HPP",
+        "unit": "Rp/boe",
+        "lever": "hasil",
+        "steps": "PR-E6.3",
+        "fsli": "Laba kotor",
+        "_t": "N",
+        "i": "m"
+      },
+      {
+        "id": "p",
+        "parent": "m",
+        "label": "Harga realisasi per boe",
+        "formula": "acuan harga ± diskon atau premi",
+        "unit": "Rp/boe",
+        "lever": "harga",
+        "steps": "PR-E6.3",
+        "fsli": "Pendapatan usaha",
+        "_t": "N",
+        "i": "p"
+      },
+      {
+        "id": "pg",
+        "parent": "p",
+        "label": "Harga gas per mmbtu",
+        "formula": "harga kontrak (tetap berenskalasi atau formula) ± penyesuaian",
+        "unit": "Rp/mmbtu",
+        "lever": "harga",
+        "steps": "PR-E4.5",
+        "fsli": "Pendapatan usaha",
+        "_t": "N",
+        "i": "pg"
+      },
+      {
+        "id": "sh",
+        "parent": "m",
+        "label": "Hak kontraktor",
+        "formula": "pemulihan biaya + bagian ekuitas kontraktor − kewajiban pasar domestik; atau bagian dasar gross split ± komponen variabel",
+        "unit": "%",
+        "lever": "harga",
+        "steps": "PR-E6.3",
+        "_t": "N",
+        "i": "sh"
+      },
+      {
+        "id": "vol",
+        "parent": "m",
+        "label": "Volume lifting",
+        "formula": "Σ volume bill of lading",
+        "unit": "boe",
+        "lever": "volume",
+        "steps": "PR-E6.2",
+        "_t": "N",
+        "i": "vol"
+      },
+      {
+        "id": "prod",
+        "parent": "vol",
+        "label": "Produksi netto teralokasi",
+        "formula": "Σ alokasi sumur di titik serah",
+        "unit": "boe",
+        "lever": "volume",
+        "steps": "PR-E3.3",
+        "_t": "N",
+        "i": "prod"
+      },
+      {
+        "id": "dec",
+        "parent": "prod",
+        "label": "Laju penurunan alami",
+        "formula": "1 − produksi periode ÷ periode lalu",
+        "unit": "%",
+        "lever": "volume",
+        "steps": "PR-E3.2",
+        "_t": "N",
+        "i": "dec"
+      },
+      {
+        "id": "ul",
+        "parent": "vol",
+        "label": "Posisi over/underlifting",
+        "formula": "Σ lifting − Σ hak",
+        "unit": "bbl",
+        "lever": "volume",
+        "steps": "PR-E6.5",
+        "_t": "N",
+        "i": "ul"
+      },
+      {
+        "id": "gv",
+        "parent": "vol",
+        "label": "Volume gas terserah",
+        "formula": "mmscf × nilai kalor",
+        "unit": "mmbtu",
+        "lever": "volume",
+        "steps": "PR-E4.2",
+        "_t": "N",
+        "i": "gv"
+      },
+      {
+        "id": "top",
+        "parent": "gv",
+        "label": "Kekurangan serah di bawah ambil-atau-bayar",
+        "formula": "(DCQ × persentase ambil-atau-bayar) − volume terserah",
+        "unit": "mmbtu",
+        "lever": "volume",
+        "steps": "PR-E4.4",
+        "fsli": "Liabilitas kontrak",
+        "_t": "N",
+        "i": "top"
+      },
+      {
+        "id": "c",
+        "parent": "m",
+        "label": "Biaya per boe (dalam batas HPP)",
+        "formula": "angkat + perawatan besar + deplesi + royalti non-bagi-hasil",
+        "unit": "Rp/boe",
+        "lever": "biaya",
+        "steps": "PR-E3.6",
+        "fsli": "Beban pokok pendapatan",
+        "_t": "N",
+        "i": "c"
+      },
+      {
+        "id": "lc",
+        "parent": "c",
+        "label": "Biaya angkat per boe",
+        "formula": "biaya angkat ÷ produksi netto",
+        "unit": "Rp/boe",
+        "lever": "biaya",
+        "steps": "PR-E3.6",
+        "_t": "N",
+        "i": "lc"
+      },
+      {
+        "id": "jv",
+        "parent": "lc",
+        "label": "Biaya sendiri operasi bersama",
+        "formula": "biaya bersama × hak partisipasi",
+        "unit": "Rp",
+        "lever": "biaya",
+        "steps": "PR-E5.3",
+        "_t": "N",
+        "i": "jv"
+      },
+      {
+        "id": "mt",
+        "parent": "c",
+        "label": "Perawatan besar dan workover per boe",
+        "formula": "biaya dibebankan ÷ produksi netto",
+        "unit": "Rp/boe",
+        "lever": "biaya",
+        "steps": "PR-E7.2",
+        "_t": "N",
+        "i": "mt"
+      },
+      {
+        "id": "dda",
+        "parent": "c",
+        "label": "DD&A per boe",
+        "formula": "saldo biaya ÷ cadangan 1P × produksi",
+        "unit": "Rp/boe",
+        "lever": "biaya",
+        "steps": "PR-E7.3",
+        "_t": "N",
+        "i": "dda"
+      },
+      {
+        "id": "dev",
+        "parent": "dda",
+        "label": "Biaya pengembangan per boe cadangan",
+        "formula": "biaya sumur dikapitalisasi ÷ cadangan",
+        "unit": "Rp/boe",
+        "lever": "biaya",
+        "steps": "PR-E2.3, PR-E2.6",
+        "_t": "N",
+        "i": "dev"
+      },
+      {
+        "id": "find",
+        "parent": "dda",
+        "label": "Biaya penemuan per boe",
+        "formula": "biaya eksplorasi dikapitalisasi ÷ cadangan baru",
+        "unit": "Rp/boe",
+        "lever": "biaya",
+        "steps": "PR-E1.2, PR-E1.5",
+        "_t": "N",
+        "i": "find"
+      },
+      {
+        "id": "ro",
+        "parent": "c",
+        "label": "Royalti dan pungutan non-bagi-hasil per boe",
+        "formula": "tarif royalti × nilai produksi ÷ produksi",
+        "unit": "Rp/boe",
+        "lever": "biaya",
+        "steps": "PR-E6.6",
+        "_t": "N",
+        "i": "ro"
+      },
+      {
+        "id": "ex",
+        "parent": "m",
+        "label": "Memo: beban eksplorasi sumur kering (di luar laba kotor)",
+        "formula": "biaya sumur dihapus pada keputusan tidak layak",
+        "unit": "Rp",
+        "lever": "memo",
+        "steps": "PR-E1.4, PR-E2.6",
+        "_t": "N",
+        "i": "ex"
+      },
+      {
+        "id": "pn",
+        "parent": "m",
+        "label": "Memo: penurunan nilai aset migas (di luar laba kotor)",
+        "formula": "nilai tercatat − nilai terpulihkan",
+        "unit": "Rp",
+        "lever": "memo",
+        "steps": "PR-E7.7",
+        "_t": "N",
+        "i": "pn"
+      },
+      {
+        "id": "ac",
+        "parent": "m",
+        "label": "Memo: pelepasan diskonto provisi (di luar laba kotor)",
+        "formula": "provisi awal × tingkat diskonto",
+        "unit": "Rp",
+        "lever": "memo",
+        "steps": "PR-E7.6",
+        "_t": "N",
+        "i": "ac"
+      }
+    ]
+  },
+  "fsli_map": {
+    "rows": [
+      {
+        "fsli": "Aset eksplorasi dan evaluasi",
+        "lk": "BS",
+        "steps": "PR-E1.2",
+        "driver": "biaya survei dan sumur eksplorasi sebelum penetapan layak komersial",
+        "var": "finding cost"
+      },
+      {
+        "fsli": "Beban eksplorasi (sumur kering dan survei)",
+        "lk": "P&L",
+        "steps": "PR-E1.4, PR-E2.6",
+        "driver": "biaya sumur dihapus pada keputusan tidak layak",
+        "var": "—"
+      },
+      {
+        "fsli": "Aset minyak dan gas dalam penyelesaian",
+        "lk": "BS",
+        "steps": "PR-E2.3",
+        "driver": "biaya sumur aktual terkumpul per sumur",
+        "var": "biaya per sumur"
+      },
+      {
+        "fsli": "Aset minyak dan gas dideplesi",
+        "lk": "BS",
+        "steps": "PR-E2.6",
+        "driver": "reklasifikasi sumur sukses",
+        "var": "biaya pengembangan per boe"
+      },
+      {
+        "fsli": "Beban pokok – biaya produksi dan angkat",
+        "lk": "P&L",
+        "steps": "PR-E3.6",
+        "driver": "biaya angkat bulanan",
+        "var": "biaya angkat per boe"
+      },
+      {
+        "fsli": "Beban pokok – perawatan besar dan workover",
+        "lk": "P&L",
+        "steps": "PR-E7.2",
+        "driver": "biaya perawatan besar dan workover dibebankan",
+        "var": "biaya perawatan per boe"
+      },
+      {
+        "fsli": "Beban pokok – penyusutan dan deplesi",
+        "lk": "P&L",
+        "steps": "PR-E7.3",
+        "driver": "saldo ÷ cadangan × produksi",
+        "var": "DD&A per boe"
+      },
+      {
+        "fsli": "Aset minyak dan gas (penyesuaian provisi pembongkaran)",
+        "lk": "BS",
+        "steps": "PR-E7.5",
+        "driver": "perubahan estimasi provisi pembongkaran ditambahkan ke atau dikurangkan dari nilai tercatat aset",
+        "var": "estimasi biaya dan diskonto"
+      },
+      {
+        "fsli": "Penurunan nilai aset minyak dan gas",
+        "lk": "P&L",
+        "steps": "PR-E7.7",
+        "driver": "nilai tercatat − nilai terpulihkan per unit penghasil kas",
+        "var": "harga acuan dan cadangan 2P"
+      },
+      {
+        "fsli": "Pendapatan usaha – minyak mentah dan gas",
+        "lk": "P&L",
+        "steps": "PR-E4.5, PR-E6.3",
+        "driver": "lifting × harga × hak kontraktor; gas terserah × harga kontrak",
+        "var": "pendapatan per boe"
+      },
+      {
+        "fsli": "Pendapatan usaha – penyesuaian kewajiban pasar domestik",
+        "lk": "P&L",
+        "steps": "PR-E6.6",
+        "driver": "volume wajib × selisih harga acuan dan harga domestik",
+        "var": "volume kewajiban"
+      },
+      {
+        "fsli": "Beban royalti dan pungutan (rezim non-bagi-hasil)",
+        "lk": "P&L",
+        "steps": "PR-E6.6",
+        "driver": "tarif royalti atas produksi; tidak berlaku pada kontrak bagi hasil karena bagian pemerintah bukan beban",
+        "var": "tarif royalti"
+      },
+      {
+        "fsli": "Piutang usaha",
+        "lk": "BS",
+        "steps": "PR-E4.5, PR-E6.3",
+        "driver": "pendapatan bulan berjalan belum ditagih",
+        "var": "hari tagih"
+      },
+      {
+        "fsli": "Piutang underlifting",
+        "lk": "BS",
+        "steps": "PR-E6.5",
+        "driver": "lifting kurang dari hak × nilai pasar",
+        "var": "posisi lifting"
+      },
+      {
+        "fsli": "Liabilitas overlifting",
+        "lk": "BS",
+        "steps": "PR-E6.5",
+        "driver": "lifting melebihi hak × nilai pasar",
+        "var": "posisi lifting"
+      },
+      {
+        "fsli": "Liabilitas kontrak – gas ambil-atau-bayar",
+        "lk": "BS",
+        "steps": "PR-E4.4",
+        "driver": "kekurangan serah yang masih dapat diambil sebagai gas susulan × harga",
+        "var": "hak gas susulan"
+      },
+      {
+        "fsli": "Piutang operasi bersama (tagihan ke mitra)",
+        "lk": "BS",
+        "steps": "PR-E5.2, PR-E5.3",
+        "driver": "biaya bersama × (1 − hak partisipasi operator) dikurangi cash call diterima",
+        "var": "saldo per mitra"
+      },
+      {
+        "fsli": "Utang operasi bersama (uang muka mitra)",
+        "lk": "BS",
+        "steps": "PR-E5.2",
+        "driver": "cash call diterima melebihi bagian biaya aktual mitra",
+        "var": "saldo per mitra"
+      },
+      {
+        "fsli": "Kerugian kredit ekspektasian – piutang mitra",
+        "lk": "P&L",
+        "steps": "PR-E5.5",
+        "driver": "saldo menunggak × probabilitas gagal × kerugian bila gagal",
+        "var": "umur piutang mitra"
+      },
+      {
+        "fsli": "Provisi pembongkaran dan restorasi",
+        "lk": "BS",
+        "steps": "PR-E7.6",
+        "driver": "estimasi biaya didiskontokan",
+        "var": "estimasi biaya dan diskonto"
+      },
+      {
+        "fsli": "Beban keuangan – pelepasan diskonto provisi",
+        "lk": "P&L",
+        "steps": "PR-E7.6",
+        "driver": "provisi awal × tingkat diskonto",
+        "var": "tingkat diskonto"
+      },
+      {
+        "fsli": "Kas dibatasi – dana pemulihan lokasi",
+        "lk": "BS",
+        "steps": "PR-E7.6",
+        "driver": "setoran dana pemulihan menurut kontrak",
+        "var": "setoran per boe"
+      }
+    ],
+    "tie": [
+      {
+        "cek": "Produksi teralokasi lawan produksi resmi",
+        "model": "Σ alokasi per sumur (PR-E3.3)",
+        "lapor": "Laporan produksi bulanan yang disahkan regulator hulu dan pembacaan meter fiskal di titik serah",
+        "selisih": "Dijelaskan oleh selisih alokasi dan koreksi meter yang tercatat; di luar toleransi diselidiki",
+        "status": "Pembanding eksternal: meter fiskal dan laporan regulator"
+      },
+      {
+        "cek": "Volume lifting lawan dokumen pengapalan dan pembeli",
+        "model": "Σ volume lifting model (PR-E6.2)",
+        "lapor": "Bill of lading, sertifikat kuantitas surveyor independen, dan pernyataan lifting pembeli",
+        "selisih": "Dijelaskan oleh selisih ukur dan waktu cut-off",
+        "status": "Pembanding eksternal: dokumen pihak ketiga"
+      },
+      {
+        "cek": "Cadangan 1P dan 2P model lawan laporan penilai independen",
+        "model": "Cadangan pembagi deplesi dan basis uji penurunan nilai (PR-E1.5, PR-E7.3)",
+        "lapor": "Laporan cadangan penilai independen dan laporan cadangan ke regulator",
+        "selisih": "Selisih diperlakukan sebagai perubahan estimasi prospektif dengan memo persetujuan",
+        "status": "Pembanding eksternal: laporan penilai"
+      },
+      {
+        "cek": "Pendapatan model lawan buku besar dan laporan bagi hasil",
+        "model": "Lifting × harga × hak kontraktor (PR-E6.3)",
+        "lapor": "Saldo akun pendapatan di buku besar dan laporan keuangan triwulanan kontraktor ke regulator",
+        "selisih": "Dijelaskan oleh waktu pengakuan dan posisi over/underlifting",
+        "status": "Rekonsiliasi model lawan GL dan laporan regulator"
+      },
+      {
+        "cek": "Volume gas terserah lawan berita acara pembeli",
+        "model": "Volume gas model (mmbtu, PR-E4.2)",
+        "lapor": "Berita acara serah gas yang ditandatangani pembeli dan operator pipa",
+        "selisih": "Dijelaskan oleh selisih meter di dalam toleransi",
+        "status": "Pembanding eksternal: berita acara pihak ketiga"
+      },
+      {
+        "cek": "Saldo operasi bersama lawan konfirmasi mitra",
+        "model": "Saldo piutang dan utang per mitra model (PR-E5.6)",
+        "lapor": "Konfirmasi saldo mitra dan pernyataan biaya bersama operator",
+        "selisih": "Dijelaskan oleh biaya dalam perjalanan dan cash call belum diterima",
+        "status": "Pembanding eksternal: konfirmasi mitra"
+      },
+      {
+        "cek": "Provisi pembongkaran lawan estimasi pihak ketiga",
+        "model": "Estimasi biaya × faktor diskonto (PR-E7.6)",
+        "lapor": "Studi biaya pembongkaran pihak ketiga dan rencana pembongkaran yang disetujui regulator hulu; saldo provisi di buku besar",
+        "selisih": "Dijelaskan oleh pelepasan diskonto dan perubahan estimasi",
+        "status": "Pembanding eksternal: studi biaya dan persetujuan regulator"
+      }
+    ],
+    "catatan": "Di hulu, pendapatan yang diakui adalah hak kontraktor; bagian pemerintah pada kontrak bagi hasil bukan beban dan bukan pendapatan, dan biaya yang dipulihkan melalui skema bagi hasil bukan pendapatan tambahan. Standar pengakuan aset eksplorasi (successful efforts atau full cost) harus ditetapkan dulu karena mengubah pos aset dan beban. Kegiatan kilang tidak termasuk paket ini (PRD-80)."
+  }
+}

@@ -1,0 +1,146 @@
+kunci,nama,lapis,jenis
+KAS,Kas dan bank,1,aset
+PIUTANG_TALANGAN,Piutang dana talangan pelanggan,1,aset
+PIUTANG,Piutang usaha,1,aset
+CKPN,Cadangan kerugian piutang,1,aset
+UM_BELI,Uang muka pembelian,1,aset
+PREPAID,Biaya dibayar di muka,1,aset
+PPH25,Pajak dibayar di muka – PPh 25,1,aset
+PPN_MASUK,PPN masukan,1,aset
+ASET_TETAP,Aset tetap – harga perolehan per kelas,1,aset
+AKUM,Akumulasi penyusutan per kelas,1,aset
+ADP,Aset dalam penyelesaian,1,aset
+ROU,Aset hak guna,1,aset
+UTANG_USAHA,Utang usaha,1,liabilitas
+UTANG_LAIN,Utang lain-lain dan utang capex,1,liabilitas
+UM_JUAL,Uang muka pelanggan,1,liabilitas
+AKRUAL,Beban akrual,1,liabilitas
+UTANG_THR,Utang THR,1,liabilitas
+UTANG_GAJI,Utang gaji dan upah,1,liabilitas
+UTANG_BPJS,Utang iuran BPJS,1,liabilitas
+ASET_PAJAK_TANGGUHAN,Aset (liabilitas) pajak tangguhan neto,1,aset
+UTANG_BONUS,Utang bonus,1,liabilitas
+LIAB_IMBALAN,Liabilitas imbalan kerja,1,liabilitas
+UTANG_PPH,Utang PPh badan,1,liabilitas
+UTANG_PPN,Utang PPN (PPN keluaran),1,liabilitas
+UTANG_BANK,Utang bank,1,liabilitas
+LIAB_SEWA,Liabilitas sewa,1,liabilitas
+PROVISI,Provisi,1,liabilitas
+MODAL,Modal disetor,1,ekuitas
+AKUM_OCI,Penghasilan komprehensif lain – akumulasi,1,ekuitas
+UTANG_PPH_FINAL,Utang (dibayar di muka) PPh final,1,liabilitas
+PPH_FINAL,Beban pajak final,1,beban
+SELISIH_KURS,Laba (rugi) selisih kurs,1,pendapatan
+DERIVATIF,Aset (liabilitas) derivatif neto,1,aset
+DERIVATIF_LR,Laba (rugi) perubahan nilai wajar derivatif,1,pendapatan
+KAS_DIBATASI_LAIN,Kas dibatasi lain,1,aset
+SALDO_LABA,Saldo laba,1,ekuitas
+GAJI_POKOK,"Beban gaji per kelompok – gaji, tunjangan, lembur",1,beban
+UPAH_HARIAN,Beban gaji – upah harian dan borongan,1,beban
+THR,Beban gaji per kelompok – THR,1,beban
+BONUS,Beban gaji per kelompok – bonus,1,beban
+BPJS_KES,Beban gaji per kelompok – BPJS Kesehatan,1,beban
+BPJS_JHT,Beban gaji per kelompok – BPJS TK JHT,1,beban
+BPJS_JKK,Beban gaji per kelompok – BPJS TK JKK,1,beban
+BPJS_JKM,Beban gaji per kelompok – BPJS TK JKM,1,beban
+BPJS_JP,Beban gaji per kelompok – BPJS TK JP,1,beban
+IMBALAN,Beban imbalan kerja,1,beban
+KIRIM,Beban penjualan – pengiriman,1,beban
+KOMISI,Beban penjualan – komisi,1,beban
+PROMOSI,Beban penjualan – iklan dan promosi,1,beban
+LISTING,Beban penjualan – program dagang,1,beban
+CKPN_BEBAN,Beban kerugian piutang,1,beban
+PENY,Beban penyusutan,1,beban
+PENY_ROU,Beban penyusutan aset hak guna,1,beban
+BUNGA_SEWA,Beban bunga sewa,1,beban
+BUNGA_BANK,Beban bunga pinjaman bank,1,beban
+PDPT_BUNGA,Pendapatan bunga,1,pendapatan
+LABA_JUAL_ASET,Laba rugi pelepasan aset tetap,1,pendapatan
+LAIN_LAIN,Pendapatan (beban) lain-lain,1,pendapatan
+PROVISI_BEBAN,Beban provisi,1,beban
+PAJAK_KINI,Beban pajak kini,1,beban
+PAJAK_TANGGUHAN,Beban (manfaat) pajak tangguhan,1,beban
+JASA_MANAJEMEN,Beban jasa manajemen antarperusahaan,1,beban
+ELIMINASI,Eliminasi antarperusahaan,1,memo
+MAP,Akun menurut pemetaan GL,1,memo
+AMORT_PREPAID,Beban amortisasi biaya dibayar di muka,1,beban
+POTONGAN,Potongan penjualan,2,pendapatan
+IDLE,Beban kapasitas menganggur,2,beban
+VARIANS,Varians produksi,2,beban
+JUAL_KHUSUS,Beban penjualan khusus engine,2,beban
+GA_SEWA_KANTOR,Beban umum – sewa kantor jangka pendek,1,beban
+GA_UTIL_KANTOR,Beban umum – listrik dan air kantor,1,beban
+GA_KOMUNIKASI,Beban umum – telepon dan internet,1,beban
+GA_ATK,Beban umum – alat tulis dan cetakan,1,beban
+GA_PERJALANAN,Beban umum – perjalanan dinas,1,beban
+GA_PROFESIONAL,Beban umum – jasa profesional,1,beban
+GA_IZIN,Beban umum – perizinan dan retribusi,1,beban
+GA_ASURANSI,Beban umum – asuransi non-pabrik,1,beban
+GA_TI,Beban umum – langganan perangkat lunak dan ti,1,beban
+GA_PEML_KANTOR,Beban umum – pemeliharaan kantor dan kendaraan,1,beban
+GA_REPRESENTASI,Beban umum – jamuan dan representasi,1,beban
+GA_SUMBANGAN,Beban umum – sumbangan dan csr,1,beban
+GA_BANK,Beban umum – biaya administrasi bank,1,beban
+GA_LAIN_UMUM,Beban umum – beban umum lainnya,1,beban
+K14_PDPT_LANGGANAN,Pendapatan langganan – paket tetap berulang,2,pendapatan
+K14_PDPT_PEMAKAIAN,Pendapatan langganan – pemakaian tarif berjenjang,2,pendapatan
+K14_PDPT_KOMPENSASI,Pendapatan langganan – kompensasi tarif dari pemerintah,2,pendapatan
+K14_PDPT_LISENSI,Pendapatan lisensi perpetual – alokasi harga,2,pendapatan
+K14_PDPT_PEMELIHARAAN,Pendapatan pemeliharaan dan dukungan berulang,2,pendapatan
+K14_PDPT_PERANGKAT,Pendapatan perangkat bundel – alokasi harga transaksi,2,pendapatan
+K14_PDPT_AKTIVASI,Pendapatan aktivasi – diakui bertahap,2,pendapatan
+K14_PDPT_KEDALUWARSA,Pendapatan saldo prabayar kedaluwarsa,2,pendapatan
+K14_POT_DISKON,Potongan langganan – diskon dan promo,2,pendapatan
+K14_POT_SLA,Potongan langganan – kredit SLA,2,pendapatan
+K14_POT_BUNDEL,Potongan langganan – realisasi aset kontrak bundel,2,pendapatan
+K14_HPP_PEMAKAIAN,Beban pokok langganan – biaya per pemakaian,2,beban
+K14_HPP_DUKUNGAN,Beban pokok langganan – dukungan pelanggan,2,beban
+K14_HPP_PASOKAN,Beban pokok langganan – pasokan dari engine lain,2,beban
+K14_HPP_PERANGKAT,Beban pokok langganan – perangkat bundel terjual,2,beban
+K14_PENY_PERANGKAT,Beban pokok langganan – penyusutan perangkat di lokasi pelanggan,2,beban
+K14_AMORT_PL,Beban amortisasi perangkat lunak,2,beban
+K14_BEBAN_GARANSI,Beban pokok langganan – garansi,2,beban
+K14_HPP_PUNGUTAN,Beban pokok langganan – pungutan regulator atas pendapatan kotor,2,beban
+K14_HPP_RUGI,Beban pokok langganan – kerugian kontrak,2,beban
+K14_HPP_KARTU,Beban pokok langganan – kontrol kartu biaya,2,beban
+K14_BEBAN_RD,Beban penelitian dan pengembangan,2,beban
+K14_KOMISI_AMORT,Beban penjualan – amortisasi biaya memperoleh kontrak,2,beban
+K14_KOMISI_PERP,Beban penjualan – komisi perpanjangan,2,beban
+K14_OVH_PUSAT_DATA,Overhead layanan – pusat data dan kolokasi,2,beban
+K14_OVH_KEAMANAN,Overhead layanan – keamanan siber dan kepatuhan,2,beban
+K14_OVH_PEML_PLATFORM,Overhead layanan – pemeliharaan platform dan jaringan,2,beban
+K14_OVH_ASURANSI,Overhead layanan – asuransi layanan dan tanggung gugat,2,beban
+K14_PERS_PERANGKAT,Persediaan perangkat bundel,2,aset
+K14_ASET_PERANGKAT,"Aset tetap – perangkat di lokasi pelanggan, nilai buku (kelolaan engine)",2,aset
+K14_ASET_PL_DEV,Aset takberwujud – perangkat lunak dalam pengembangan,2,aset
+K14_ASET_PL_SIAP,"Aset takberwujud – perangkat lunak siap pakai, nilai buku",2,aset
+K14_ASET_KOMISI,Aset biaya memperoleh kontrak,2,aset
+K14_ASET_BELUM_TAGIH,Aset kontrak – pendapatan langganan belum ditagih,2,aset
+K14_ASET_BUNDEL,Aset kontrak – alokasi harga bundel perangkat,2,aset
+K14_LIAB_MUKA,Liabilitas kontrak – pendapatan langganan diterima di muka,2,liabilitas
+K14_LIAB_AKTIVASI,Liabilitas kontrak – pendapatan aktivasi ditangguhkan,2,liabilitas
+K14_UTANG_PUNGUTAN,Utang pungutan regulator,2,liabilitas
+K14_PROVISI_GARANSI,Provisi garansi langganan dan perangkat,2,liabilitas
+K14_PROVISI_RUGI,Provisi kontrak merugi,2,liabilitas
+K18_ASET_PENGEMBANGAN,Aset pengembangan produk – nilai tercatat neto,2,aset
+K18_BEBAN_AMORT_PENGEMBANGAN,Beban pokok – amortisasi pengembangan produk,2,beban
+K8_PDPT_JASA,Pendapatan jasa jam orang – per lini jasa,2,pendapatan
+K8_POT_SLA,Potongan SLA dan KPI jasa jam orang,2,pendapatan
+K8_PDPT_ULANG,Pendapatan penagihan ulang biaya perjalanan jasa jam orang,2,pendapatan
+K8_ASET_KONTRAK,Aset kontrak – pekerjaan jasa belum ditagih,2,aset
+K8_LIAB_MUKA,Liabilitas kontrak – pendapatan jasa diterima di muka,2,liabilitas
+K8_UM_DINAS,Uang muka dinas jasa,2,aset
+K8_PERS_HABIS,"Persediaan reagen, material, dan perlengkapan habis pakai jasa",2,aset
+K8_HPP,Beban pokok jasa – per lini jasa,2,beban
+K8_BENCH,Beban pokok jasa – tenaga menganggur,2,beban
+K8_DINAS,Beban pokok jasa – perjalanan dinas,2,beban
+K8_SUBKON,Beban pokok jasa – subkontraktor,2,beban
+K8_LAIN,Beban pokok jasa – biaya langsung lain,2,beban
+K8_OVH_PEML_ALAT,Overhead jasa jam orang – pemeliharaan dan kalibrasi peralatan,2,beban
+K8_OVH_KENDARAAN,Overhead jasa jam orang – kendaraan operasional,2,beban
+K8_OVH_LISENSI,Overhead jasa jam orang – akreditasi dan lisensi layanan,2,beban
+K8_OVH_UTIL_OPS,Overhead jasa jam orang – utilitas operasi,2,beban
+K8_OVH_ASURANSI_OPS,Overhead jasa jam orang – asuransi operasi dan tanggung gugat,2,beban
+K8_OVH_PELATIHAN,Overhead jasa jam orang – pelatihan dan sertifikasi personel,2,beban
+K8_OVH_PEML_FASILITAS,Overhead jasa jam orang – pemeliharaan fasilitas operasi,2,beban
+KAPITALISASI_BIAYA,Pengurang beban – biaya dikapitalisasi ke aset,2,beban

@@ -1,0 +1,151 @@
+id,indeks,periode,nilai
+L3.PRD77.HENTI_TOTAL_PCT,s=unit pembangkit,2027-01,0.020000
+L2.E3.JAM_TERSEDIA,s=unit pembangkit,2027-01,1458.240000
+L2.E3.INPUT_UNIT,p=listrik neto terkirim,2027-01,59782608.695652
+L2.E3.FAKTOR_SERAP,,2027-01,1.000000
+L2.E3.PAKAI_M,m=bahan bakar utama,2027-01,600815.217391
+L2.E3.PAKAI_M,m=bahan kimia dan penolong,2027-01,23913.043478
+L2.E3.BELI_UNIT,m=bahan bakar utama,2027-01,511674.263675
+L2.E3.BELI_UNIT,m=bahan kimia dan penolong,2027-01,15901.823282
+L2.E3.HARGA_RATA,m=bahan bakar utama,2027-01,54450.000000
+L2.E3.HARGA_RATA,m=bahan kimia dan penolong,2027-01,12000.000000
+L2.E3.SALDO_BAHAN,m=bahan bakar utama,2027-01,10936775070.126226
+L2.E3.SALDO_BAHAN,m=bahan kimia dan penolong,2027-01,191865357.643759
+L2.E3.ENERGI,p=listrik neto terkirim,2027-01,540195652.173913
+L2.E3.UPAH_PRODUK,p=listrik neto terkirim,2027-01,440845020.000000
+L2.E3.OVH_PRODUK,p=listrik neto terkirim,2027-01,8095353860.434783
+L2.E3.IDLE,,2027-01,0.000000
+L2.E3.KREDIT_IKUTAN,p=listrik neto terkirim,2027-01,125543478.260870
+L2.E3.BIAYA_PROD,p=listrik neto terkirim,2027-01,41952196163.043480
+L2.E3.HPP_IKUTAN,b=abu sisa pembakaran,2027-01,135363113.604488
+L3.PRD77.TOP_BAHAN_BAKAR,,2027-01,1542336342.917251
+L3.PRD77.DEPLESI_KOMPONEN,,2027-01,666666666.666667
+L3.PRD77.PROVISI_BONGKAR_BULAN,,2027-01,5000000.000000
+L2.E3.SALDO_PROVISI_LAIN,,2027-01,30180000000.000000
+L2.E5.KAP_BULAN,t=kapasitas kontrak tersedia,2027-01,66960.000000
+L2.E5.KAP_BULAN,t=energi neto terkirim,2027-01,68448000.000000
+L2.E5.TERJUAL,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-01,66960.000000
+L2.E5.TERJUAL,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-01,55000000.000000
+L2.E5.TAGIH,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-01,66960.000000
+L2.E5.TAGIH,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-01,55000000.000000
+L3.PRD77.TARIF_ENERGI_EFEKTIF,c=pembeli tunggal tenaga listrik,2027-01,782.925000
+L2.E5.PDPT_NETO,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-01,10874304000.000000
+L2.E5.PDPT_NETO,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-01,42888631500.000000
+L2.E5.ASET_KONTRAK,c=pembeli tunggal tenaga listrik,2027-01,17342882419.354839
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.803722
+L2.E5.UPAH_T,t=kapasitas kontrak tersedia,2027-01,12013173.112355
+L2.E5.UPAH_T,t=energi neto terkirim,2027-01,65783006.887645
+L2.E5.OVH_T,t=kapasitas kontrak tersedia,2027-01,55638784.530903
+L2.E5.OVH_T,t=energi neto terkirim,2027-01,275634038.861097
+L2.E5.HPP_T,t=kapasitas kontrak tersedia,2027-01,118072837.643257
+L2.E5.HPP_T,t=energi neto terkirim,2027-01,368917045.748743
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.PDPT_KONSTRUKSI,o=perjanjian jual beli tenaga listrik,2027-01,9450000000.000000
+L2.E5.UTANG_KONTRAKTOR,o=perjanjian jual beli tenaga listrik,2027-01,14501612903.225807
+L2.E5.BUNGA_KAPITAL,o=perjanjian jual beli tenaga listrik,2027-01,1583333333.333333
+L2.E5.AMORT_HAK,o=perjanjian jual beli tenaga listrik,2027-01,3326568945.694327
+L2.E5.SALDO_HAK,o=perjanjian jual beli tenaga listrik,2027-01,952036764387.639038
+L2.E5.BUNGA_EFEKTIF,o=perjanjian jual beli tenaga listrik,2027-01,14437500000.000000
+L3.PRD77.PENERIMAAN_KAPASITAS_DIJAMIN,o=perjanjian jual beli tenaga listrik,2027-01,16311456000.000000
+L2.E5.SALDO_PIUT_KONS,o=perjanjian jual beli tenaga listrik,2027-01,1653796044000.000000
+L2.IF.HPP,,2027-01,57115121115.318214
+L3.PRD77.HENTI_TOTAL_PCT,s=unit pembangkit,2027-02,0.127143
+L2.E3.JAM_TERSEDIA,s=unit pembangkit,2027-02,1173.120000
+L2.E3.INPUT_UNIT,p=listrik neto terkirim,2027-02,41304347.826087
+L2.E3.FAKTOR_SERAP,,2027-02,0.880224
+L2.E3.PAKAI_M,m=bahan bakar utama,2027-02,415108.695652
+L2.E3.PAKAI_M,m=bahan kimia dan penolong,2027-02,16521.739130
+L2.E3.BELI_UNIT,m=bahan bakar utama,2027-02,547819.136947
+L2.E3.BELI_UNIT,m=bahan kimia dan penolong,2027-02,27085.754358
+L2.E3.HARGA_RATA,m=bahan bakar utama,2027-02,54450.000000
+L2.E3.HARGA_RATA,m=bahan kimia dan penolong,2027-02,12000.000000
+L2.E3.SALDO_BAHAN,m=bahan bakar utama,2027-02,18162858598.602486
+L2.E3.SALDO_BAHAN,m=bahan kimia dan penolong,2027-02,318633540.372671
+L2.E3.ENERGI,p=listrik neto terkirim,2027-02,374345765.217391
+L2.E3.UPAH_PRODUK,p=listrik neto terkirim,2027-02,458478820.800000
+L2.E3.OVH_PRODUK,p=listrik neto terkirim,2027-02,6959603270.812234
+L2.E3.IDLE,,2027-02,613980004.617103
+L2.E3.KREDIT_IKUTAN,p=listrik neto terkirim,2027-02,86739130.434783
+L2.E3.BIAYA_PROD,p=listrik neto terkirim,2027-02,30506618074.220928
+L2.E3.HPP_IKUTAN,b=abu sisa pembakaran,2027-02,68252103.786816
+L3.PRD77.TOP_BAHAN_BAKAR,,2027-02,0.000000
+L3.PRD77.DEPLESI_KOMPONEN,,2027-02,3148148148.148148
+L3.PRD77.PROVISI_BONGKAR_BULAN,,2027-02,4414715.719064
+L2.E3.SALDO_PROVISI_LAIN,,2027-02,30360464715.719063
+L2.E5.KAP_BULAN,t=kapasitas kontrak tersedia,2027-02,54000.000000
+L2.E5.KAP_BULAN,t=energi neto terkirim,2027-02,61824000.000000
+L2.E5.TERJUAL,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-02,54000.000000
+L2.E5.TERJUAL,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-02,38000000.000000
+L2.E5.TAGIH,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-02,54000.000000
+L2.E5.TAGIH,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-02,40000000.000000
+L3.PRD77.TARIF_ENERGI_EFEKTIF,c=pembeli tunggal tenaga listrik,2027-02,782.925000
+L2.E5.PDPT_NETO,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-02,8769600000.000000
+L2.E5.PDPT_NETO,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-02,31191732000.000000
+L2.E5.ASET_KONTRAK,c=pembeli tunggal tenaga listrik,2027-02,14271904285.714285
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.614984
+L2.E5.UPAH_T,t=kapasitas kontrak tersedia,2027-02,14215944.041649
+L2.E5.UPAH_T,t=energi neto terkirim,2027-02,66692083.158351
+L2.E5.OVH_T,t=kapasitas kontrak tersedia,2027-02,52380794.909463
+L2.E5.OVH_T,t=energi neto terkirim,2027-02,233711369.679265
+L2.E5.HPP_T,t=kapasitas kontrak tersedia,2027-02,107380724.951112
+L2.E5.HPP_T,t=energi neto terkirim,2027-02,319403452.837617
+L2.E5.IDLE,,2027-02,53101684.129411
+L2.E5.PDPT_KONSTRUKSI,o=perjanjian jual beli tenaga listrik,2027-02,6300000000.000000
+L2.E5.UTANG_KONTRAKTOR,o=perjanjian jual beli tenaga listrik,2027-02,10703571428.571428
+L2.E5.BUNGA_KAPITAL,o=perjanjian jual beli tenaga listrik,2027-02,1586727940.646065
+L2.E5.AMORT_HAK,o=perjanjian jual beli tenaga listrik,2027-02,2566050889.682250
+L2.E5.SALDO_HAK,o=perjanjian jual beli tenaga listrik,2027-02,953577441438.602783
+L2.E5.BUNGA_EFEKTIF,o=perjanjian jual beli tenaga listrik,2027-02,14470715385.000000
+L3.PRD77.PENERIMAAN_KAPASITAS_DIJAMIN,o=perjanjian jual beli tenaga listrik,2027-02,13154400000.000000
+L2.E5.SALDO_PIUT_KONS,o=perjanjian jual beli tenaga listrik,2027-02,1658892359385.000000
+L2.IF.HPP,,2027-02,43387349798.092453
+L3.PRD77.HENTI_TOTAL_PCT,s=unit pembangkit,2027-03,0.020000
+L2.E3.JAM_TERSEDIA,s=unit pembangkit,2027-03,1458.240000
+L2.E3.INPUT_UNIT,p=listrik neto terkirim,2027-03,61956521.739130
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.PAKAI_M,m=bahan bakar utama,2027-03,622663.043478
+L2.E3.PAKAI_M,m=bahan kimia dan penolong,2027-03,24782.608696
+L2.E3.BELI_UNIT,m=bahan bakar utama,2027-03,590382.125326
+L2.E3.BELI_UNIT,m=bahan kimia dan penolong,2027-03,22212.983370
+L2.E3.HARGA_RATA,m=bahan bakar utama,2027-03,55493.765916
+L2.E3.HARGA_RATA,m=bahan kimia dan penolong,2027-03,12000.000000
+L2.E3.SALDO_BAHAN,m=bahan bakar utama,2027-03,16719637344.880432
+L2.E3.SALDO_BAHAN,m=bahan kimia dan penolong,2027-03,287798036.465638
+L2.E3.ENERGI,p=listrik neto terkirim,2027-03,564326241.065217
+L2.E3.UPAH_PRODUK,p=listrik neto terkirim,2027-03,458478820.800000
+L2.E3.OVH_PRODUK,p=listrik neto terkirim,2027-03,8358962595.298903
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.KREDIT_IKUTAN,p=listrik neto terkirim,2027-03,130108695.652174
+L2.E3.BIAYA_PROD,p=listrik neto terkirim,2027-03,44102967445.279327
+L2.E3.HPP_IKUTAN,b=abu sisa pembakaran,2027-03,134605539.971950
+L3.PRD77.TOP_BAHAN_BAKAR,,2027-03,0.000000
+L3.PRD77.DEPLESI_KOMPONEN,,2027-03,810699588.477366
+L3.PRD77.PROVISI_BONGKAR_BULAN,,2027-03,3823943.906983
+L2.E3.SALDO_PROVISI_LAIN,,2027-03,30461391370.467743
+L2.E5.KAP_BULAN,t=kapasitas kontrak tersedia,2027-03,63240.000000
+L2.E5.KAP_BULAN,t=energi neto terkirim,2027-03,64728000.000000
+L2.E5.TERJUAL,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-03,63240.000000
+L2.E5.TERJUAL,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-03,57000000.000000
+L2.E5.TAGIH,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-03,63240.000000
+L2.E5.TAGIH,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-03,57000000.000000
+L3.PRD77.TARIF_ENERGI_EFEKTIF,c=pembeli tunggal tenaga listrik,2027-03,800.475000
+L2.E5.PDPT_NETO,t=kapasitas kontrak tersedia|c=pembeli tunggal tenaga listrik,2027-03,10167474240.000000
+L2.E5.PDPT_NETO,t=energi neto terkirim|c=pembeli tunggal tenaga listrik,2027-03,45444566700.000000
+L2.E5.ASET_KONTRAK,c=pembeli tunggal tenaga listrik,2027-03,17939368045.161289
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.880725
+L2.E5.UPAH_T,t=kapasitas kontrak tersedia,2027-03,11543686.580922
+L2.E5.UPAH_T,t=energi neto terkirim,2027-03,69364340.619078
+L2.E5.OVH_T,t=kapasitas kontrak tersedia,2027-03,55898325.681704
+L2.E5.OVH_T,t=energi neto terkirim,2027-03,300620473.689560
+L2.E5.HPP_T,t=kapasitas kontrak tersedia,2027-03,115443404.318426
+L2.E5.HPP_T,t=energi neto terkirim,2027-03,398484814.308637
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.PDPT_KONSTRUKSI,o=perjanjian jual beli tenaga listrik,2027-03,12600000000.000000
+L2.E5.UTANG_KONTRAKTOR,o=perjanjian jual beli tenaga listrik,2027-03,19335483870.967743
+L2.E5.BUNGA_KAPITAL,o=perjanjian jual beli tenaga listrik,2027-03,1589295735.731005
+L2.E5.AMORT_HAK,o=perjanjian jual beli tenaga listrik,2027-03,3455651518.441722
+L2.E5.SALDO_HAK,o=perjanjian jual beli tenaga listrik,2027-03,956751085655.892090
+L2.E5.BUNGA_EFEKTIF,o=perjanjian jual beli tenaga listrik,2027-03,14515308144.618750
+L3.PRD77.PENERIMAAN_KAPASITAS_DIJAMIN,o=perjanjian jual beli tenaga listrik,2027-03,15405264000.000000
+L2.E5.SALDO_PIUT_KONS,o=perjanjian jual beli tenaga listrik,2027-03,1665562403529.618652
+L2.IF.HPP,,2027-03,61021676254.704414

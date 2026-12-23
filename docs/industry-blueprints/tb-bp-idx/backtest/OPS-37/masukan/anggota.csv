@@ -1,0 +1,40 @@
+dimensi,lingkup,anggota,atribut
+v,E6,truk engkel,
+v,E6,truk tronton,
+v,E6,trailer kontainer,
+v,E6,truk tangki,
+c,E6,kontrak dedicated,
+c,E6,order spot,
+c,E6,muatan balik,
+m,E6,solar,L3.OPS37.KELOMPOK_INPUT=BBM
+m,E6,ban,L3.OPS37.KELOMPOK_INPUT=PERAWATAN
+m,E6,pelumas,L3.OPS37.KELOMPOK_INPUT=PERAWATAN
+g,E6,sdm tidak langsung,
+g,E6,staf armada,
+g,E6,penyusutan armada,
+g,E6,asuransi armada,
+g,E6,izin dan uji berkala,
+g,E6,pemeliharaan pool,
+g,E6,telematika,
+g,E6,utilitas pool,
+g,E6,rumah tangga pool,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan,
+d,L1,SDM dan umum,
+l,L1,lahan pool,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER
+a,L1,armada lama truk engkel,L1.11.TUJUAN=PABRIK
+a,L1,armada lama truk tronton,L1.11.TUJUAN=PABRIK
+a,L1,armada lama trailer kontainer,L1.11.TUJUAN=PABRIK
+a,L1,armada lama truk tangki,L1.11.TUJUAN=PABRIK
+a,L1,peralatan bengkel baru,L1.11.TUJUAN=PABRIK
+a,L1,kendaraan pemasaran,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM

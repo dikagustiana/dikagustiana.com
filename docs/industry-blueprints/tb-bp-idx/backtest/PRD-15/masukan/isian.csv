@@ -1,0 +1,536 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.005
+L1.1.INFLASI,,2027-02,0.005
+L1.1.INFLASI,,2027-03,0.005
+L1.1.NAIK_UPAH,,2027-01,0.05
+L1.9.TARIF_JAM_HARIAN,,*,24000
+L1.9.HC_DASAR,k=LANGSUNG,*,70
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,16
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4100000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,10
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7000000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,20
+L1.9.GAJI_POKOK,k=JUAL,*,5000000
+L1.9.TUNJANGAN,k=JUAL,*,1000000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,14
+L1.9.GAJI_POKOK,k=UMUM,*,8000000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,2027-01,12000000
+L1.9.IMBALAN_KERJA,,2027-02,12000000
+L1.9.IMBALAN_KERJA,,2027-03,12000000
+L1.9.BAYAR_PESANGON,,2027-02,15000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,25000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,40000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,4000000
+L1.8.PROMOSI_DASAR,,*,220000000
+L1.14.DPO_BAHAN,,*,20
+L1.14.DPO_LAIN,,*,20
+L1.11.TUJUAN,a=lini press dan kiln,*,PABRIK
+L1.11.UMUR,a=lini press dan kiln,*,180
+L1.11.TGL,a=lini press dan kiln,*,2021-01
+L1.11.HARGA_AWAL,a=lini press dan kiln,*,16000000000
+L1.11.AKUM_AWAL,a=lini press dan kiln,*,5300000000
+L1.11.TUJUAN,a=kiln sanitasi baru,*,PABRIK
+L1.11.UMUR,a=kiln sanitasi baru,*,120
+L1.11.NILAI_SISA,a=kiln sanitasi baru,*,100000000
+L1.11.TUJUAN,a=truk pengiriman,*,JUAL
+L1.11.UMUR,a=truk pengiriman,*,96
+L1.11.NILAI_SISA,a=truk pengiriman,*,150000000
+L1.11.TGL,a=truk pengiriman,*,2023-01
+L1.11.HARGA_AWAL,a=truk pengiriman,*,900000000
+L1.11.AKUM_AWAL,a=truk pengiriman,*,360000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,90000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,45000000
+L1.11.BULAN_SIAP,a=kiln sanitasi baru,*,2027-02
+L1.11.BULAN_LEPAS,a=truk pengiriman,*,2027-03
+L1.11.HASIL_JUAL,a=truk pengiriman,2027-03,520000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi sewaan,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi sewaan,*,2027-02
+L1.12.MASA_SEWA,l=gudang barang jadi sewaan,*,24
+L1.12.DISKONTO,l=gudang barang jadi sewaan,*,0.12
+L1.12.BAYAR_SEWA,l=gudang barang jadi sewaan,2027-02,45000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi sewaan,2027-03,45000000
+L1.12.PREPAID_BAYAR,,2027-01,48000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.12
+L1.12.BUNGA_PCT,f=rekening koran,*,0.15
+L1.12.ANGSURAN,f=kredit investasi,2027-01,110000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,110000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,110000000
+L1.12.PLAFON,f=rekening koran,*,3000000000
+L1.12.KAS_MIN,,*,1200000000
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,8000000
+L1.13.PPH25,,2027-01,110000000
+L1.15.PDPT_BUNGA,,2027-01,1500000
+L1.13.KOREKSI,,2027-02,8000000
+L1.13.PPH25,,2027-02,110000000
+L1.15.PDPT_BUNGA,,2027-02,1500000
+L1.13.KOREKSI,,2027-03,8000000
+L1.13.PPH25,,2027-03,110000000
+L1.15.PDPT_BUNGA,,2027-03,1500000
+L1.15.LAIN_LAIN,,2027-02,4000000
+L1.13.DIVIDEN,,2027-03,600000000
+L1.11.CAPEX,a=kiln sanitasi baru,2027-01,700000000
+L1.11.CAPEX,a=kiln sanitasi baru,2027-02,450000000
+L1.8.KIRIM_UNIT,c=toko bangunan dan distributor,*,1800
+L1.8.KOMISI_PCT,c=toko bangunan dan distributor,*,0.015
+L1.8.LISTING,c=toko bangunan dan distributor,2027-01,20000000
+L1.8.LISTING,c=toko bangunan dan distributor,2027-02,20000000
+L1.8.LISTING,c=toko bangunan dan distributor,2027-03,20000000
+L1.14.CKPN_PCT,c=toko bangunan dan distributor,*,0.015
+L1.14.DSO,c=toko bangunan dan distributor,*,40
+L1.13.PORSI_KENA_PPN,c=toko bangunan dan distributor,*,1
+L1.8.KIRIM_UNIT,c=proyek dan pengembang,*,2500
+L1.14.CKPN_PCT,c=proyek dan pengembang,*,0.02
+L1.14.DSO,c=proyek dan pengembang,*,45
+L1.13.PORSI_KENA_PPN,c=proyek dan pengembang,*,1
+L1.13.PORSI_KENA_PPN,c=transfer ke lini sanitasi,*,1
+L2.E3.VOL_JUAL,p=ubin keramik|c=toko bangunan dan distributor,2027-01,30000
+L2.E3.VOL_JUAL,p=ubin keramik|c=toko bangunan dan distributor,2027-02,24000
+L2.E3.VOL_JUAL,p=ubin keramik|c=toko bangunan dan distributor,2027-03,33600
+L2.E3.VOL_JUAL,p=ubin keramik|c=proyek dan pengembang,2027-01,12000
+L2.E3.VOL_JUAL,p=ubin keramik|c=proyek dan pengembang,2027-02,9600
+L2.E3.VOL_JUAL,p=ubin keramik|c=proyek dan pengembang,2027-03,13400
+L2.E3.VOL_JUAL,p=ubin granit porselen|c=toko bangunan dan distributor,2027-01,7000
+L2.E3.VOL_JUAL,p=ubin granit porselen|c=toko bangunan dan distributor,2027-02,5600
+L2.E3.VOL_JUAL,p=ubin granit porselen|c=toko bangunan dan distributor,2027-03,7800
+L2.E3.VOL_JUAL,p=ubin granit porselen|c=proyek dan pengembang,2027-01,5000
+L2.E3.VOL_JUAL,p=ubin granit porselen|c=proyek dan pengembang,2027-02,4000
+L2.E3.VOL_JUAL,p=ubin granit porselen|c=proyek dan pengembang,2027-03,5600
+L2.E3.VOL_JUAL,p=ubin keramik|c=transfer ke lini sanitasi,2027-01,1016.920246766761
+L2.E3.VOL_JUAL,p=ubin keramik|c=transfer ke lini sanitasi,2027-02,1270.484295695385
+L2.E3.VOL_JUAL,p=ubin keramik|c=transfer ke lini sanitasi,2027-03,1355.602786213341
+L2.E3.KLAIM_PCT,p=ubin granit porselen|c=proyek dan pengembang,*,0.005
+L3.PRD15.TRADE_E3,c=toko bangunan dan distributor,*,0.12
+L3.PRD15.TRADE_E3,c=proyek dan pengembang,*,0.06
+L3.PRD15.TRADE_E3,c=transfer ke lini sanitasi,*,0.2
+L3.PRD15.RETUR_E3,p=ubin keramik|c=toko bangunan dan distributor,*,0.01
+L3.PRD15.RETUR_E3,p=ubin granit porselen|c=toko bangunan dan distributor,*,0.006
+L3.PRD15.RETUR_E3,p=ubin granit porselen|c=proyek dan pengembang,*,0.004
+L2.E3.PORSI_INTERNAL,c=transfer ke lini sanitasi,*,1
+L3.PRD15.HARGA_PO_E3,m=tanah liat,*,330
+L3.PRD15.ONGKOS_E3,m=tanah liat,*,60
+L3.PRD15.SUSUT_TERIMA_E3,m=tanah liat,*,0.03
+L3.PRD15.HARI_STOK_E3,m=tanah liat,*,25
+L3.PRD15.KELOMPOK_BAHAN_E3,m=tanah liat,*,BODY
+L2.E3.SELISIH_PAKAI,m=tanah liat,*,0.01
+L3.PRD15.HARGA_PO_E3,m=feldspar,2027-01,900
+L3.PRD15.HARGA_PO_E3,m=feldspar,2027-02,900
+L3.PRD15.HARGA_PO_E3,m=feldspar,2027-03,940
+L3.PRD15.ONGKOS_E3,m=feldspar,*,70
+L3.PRD15.POTONGAN_E3,m=feldspar,*,40
+L3.PRD15.PORSI_POTONG_E3,m=feldspar,*,0.5
+L3.PRD15.SUSUT_TERIMA_E3,m=feldspar,*,0.01
+L3.PRD15.HARI_STOK_E3,m=feldspar,*,30
+L3.PRD15.KELOMPOK_BAHAN_E3,m=feldspar,*,BODY
+L2.E3.SELISIH_PAKAI,m=feldspar,*,0.005
+L3.PRD15.HARGA_PO_E3,m=pasir silika dan frit,*,1150
+L3.PRD15.ONGKOS_E3,m=pasir silika dan frit,*,60
+L3.PRD15.SUSUT_TERIMA_E3,m=pasir silika dan frit,*,0.01
+L3.PRD15.HARI_STOK_E3,m=pasir silika dan frit,*,30
+L3.PRD15.KELOMPOK_BAHAN_E3,m=pasir silika dan frit,*,BODY
+L3.PRD15.HARGA_PO_E3,m=glasir,*,9000
+L3.PRD15.ONGKOS_E3,m=glasir,*,200
+L3.PRD15.POTONGAN_E3,m=glasir,*,300
+L3.PRD15.PORSI_POTONG_E3,m=glasir,*,0.6
+L3.PRD15.HARI_STOK_E3,m=glasir,*,20
+L3.PRD15.KELOMPOK_BAHAN_E3,m=glasir,*,GLASIR
+L2.E3.SELISIH_PAKAI,m=glasir,*,0.01
+L3.PRD15.HARGA_PO_E3,m=tinta digital,*,180000
+L3.PRD15.ONGKOS_E3,m=tinta digital,*,0
+L3.PRD15.HARI_STOK_E3,m=tinta digital,*,30
+L3.PRD15.KELOMPOK_BAHAN_E3,m=tinta digital,*,GLASIR
+L3.PRD15.HARGA_PO_E3,m=kemasan dan karton ubin,*,3400
+L3.PRD15.ONGKOS_E3,m=kemasan dan karton ubin,*,50
+L3.PRD15.HARI_STOK_E3,m=kemasan dan karton ubin,*,15
+L3.PRD15.KELOMPOK_BAHAN_E3,m=kemasan dan karton ubin,*,KEMASAN
+L2.E3.SELISIH_PAKAI,m=kemasan dan karton ubin,*,0.005
+L3.PRD15.KG_BODY_M2,p=ubin keramik,*,18
+L3.PRD15.GAS_SPRAY,p=ubin keramik,*,0.9
+L3.PRD15.LISTRIK_GILING,p=ubin keramik,*,1.6
+L3.PRD15.SUSUT_BODY,p=ubin keramik,*,0.06
+L3.PRD15.JAM_GILING,p=ubin keramik,*,0.0035
+L3.PRD15.JAM_PRESS,p=ubin keramik,*,0.0054
+L3.PRD15.REJECT_MENTAH,p=ubin keramik,*,0.02
+L3.PRD15.PORSI_DAUR_MENTAH,p=ubin keramik,*,0.8
+L3.PRD15.GLASIR_M2,p=ubin keramik,*,0.55
+L3.PRD15.TINTA_M2,p=ubin keramik,*,0.008
+L3.PRD15.KEMASAN_M2,p=ubin keramik,*,0.694444444444
+L3.PRD15.HARGA_DASAR_SERI,p=ubin keramik,*,62000
+L3.PRD15.PREMIUM_SERI,p=ubin keramik,*,0
+L3.PRD15.GAS_KILN,p=ubin keramik,*,1.2
+L3.PRD15.JAM_KILN,p=ubin keramik,*,0.0066
+L3.PRD15.SUSUT_BAKAR,p=ubin keramik,*,0.015
+L3.PRD15.PORSI_GRADE_B,p=ubin keramik,*,0.05
+L3.PRD15.PORSI_AFAL,p=ubin keramik,*,0.01
+L3.PRD15.REGRIND_RATE,p=ubin keramik,*,0.01
+L3.PRD15.SAMPEL_UJI,p=ubin keramik,*,0.002
+L3.PRD15.PORSI_BODY,p=ubin keramik|m=tanah liat,*,0.62
+L3.PRD15.PORSI_BODY,p=ubin keramik|m=feldspar,*,0.24
+L3.PRD15.PORSI_BODY,p=ubin keramik|m=pasir silika dan frit,*,0.14
+L3.PRD15.JAM_ORANG_E3,p=ubin keramik|s=giling dan spray dryer,*,0.0012
+L3.PRD15.JAM_ORANG_E3,p=ubin keramik|s=press,*,0.001
+L3.PRD15.JAM_ORANG_E3,p=ubin keramik|s=glasir dan dekorasi,*,0.0018
+L3.PRD15.JAM_ORANG_E3,p=ubin keramik|s=kiln,*,0.0008
+L3.PRD15.JAM_ORANG_E3,p=ubin keramik|s=sortir,*,0.003
+L2.E3.JAM_MESIN_UNIT,p=ubin keramik|s=glasir dan dekorasi,*,0.0045
+L2.E3.JAM_MESIN_UNIT,p=ubin keramik|s=sortir,*,0.0042
+L2.E3.ENERGI_UNIT,p=ubin keramik|s=press|j=listrik,*,0.5
+L2.E3.ENERGI_UNIT,p=ubin keramik|s=glasir dan dekorasi|j=listrik,*,0.3
+L2.E3.ENERGI_UNIT,p=ubin keramik|s=kiln|j=listrik,*,0.4
+L2.E3.REND_PCT,p=ubin keramik|s=glasir dan dekorasi,*,0.99
+L2.E3.DIO_JADI,p=ubin keramik,*,20
+L2.E3.HARI_WIP,p=ubin keramik,*,1
+L2.E3.LUAS_PRODUK,p=ubin keramik,*,4000
+L3.PRD15.KG_BODY_M2,p=ubin granit porselen,*,22
+L3.PRD15.GAS_SPRAY,p=ubin granit porselen,*,1.1
+L3.PRD15.LISTRIK_GILING,p=ubin granit porselen,*,2.2
+L3.PRD15.SUSUT_BODY,p=ubin granit porselen,*,0.07
+L3.PRD15.JAM_GILING,p=ubin granit porselen,*,0.0042
+L3.PRD15.JAM_PRESS,p=ubin granit porselen,*,0.0074
+L3.PRD15.REJECT_MENTAH,p=ubin granit porselen,*,0.03
+L3.PRD15.PORSI_DAUR_MENTAH,p=ubin granit porselen,*,0.8
+L3.PRD15.GLASIR_M2,p=ubin granit porselen,*,0.35
+L3.PRD15.TINTA_M2,p=ubin granit porselen,*,0.012
+L3.PRD15.KEMASAN_M2,p=ubin granit porselen,*,0.925925925926
+L3.PRD15.HARGA_DASAR_SERI,p=ubin granit porselen,*,100000
+L3.PRD15.PREMIUM_SERI,p=ubin granit porselen,*,0.15
+L3.PRD15.GAS_KILN,p=ubin granit porselen,*,1.6
+L3.PRD15.JAM_KILN,p=ubin granit porselen,*,0.0083
+L3.PRD15.SUSUT_BAKAR,p=ubin granit porselen,*,0.02
+L3.PRD15.PORSI_GRADE_B,p=ubin granit porselen,*,0.06
+L3.PRD15.PORSI_AFAL,p=ubin granit porselen,*,0.012
+L3.PRD15.REGRIND_RATE,p=ubin granit porselen,*,0.012
+L3.PRD15.SAMPEL_UJI,p=ubin granit porselen,*,0.003
+L3.PRD15.PORSI_BODY,p=ubin granit porselen|m=tanah liat,*,0.45
+L3.PRD15.PORSI_BODY,p=ubin granit porselen|m=feldspar,*,0.38
+L3.PRD15.PORSI_BODY,p=ubin granit porselen|m=pasir silika dan frit,*,0.17
+L3.PRD15.JAM_ORANG_E3,p=ubin granit porselen|s=giling dan spray dryer,*,0.0014
+L3.PRD15.JAM_ORANG_E3,p=ubin granit porselen|s=press,*,0.0012
+L3.PRD15.JAM_ORANG_E3,p=ubin granit porselen|s=glasir dan dekorasi,*,0.002
+L3.PRD15.JAM_ORANG_E3,p=ubin granit porselen|s=kiln,*,0.001
+L3.PRD15.JAM_ORANG_E3,p=ubin granit porselen|s=sortir,*,0.0036
+L2.E3.JAM_MESIN_UNIT,p=ubin granit porselen|s=glasir dan dekorasi,*,0.0045
+L2.E3.JAM_MESIN_UNIT,p=ubin granit porselen|s=sortir,*,0.005
+L2.E3.ENERGI_UNIT,p=ubin granit porselen|s=press|j=listrik,*,0.8
+L2.E3.ENERGI_UNIT,p=ubin granit porselen|s=glasir dan dekorasi|j=listrik,*,0.3
+L2.E3.ENERGI_UNIT,p=ubin granit porselen|s=kiln|j=listrik,*,0.5
+L2.E3.REND_PCT,p=ubin granit porselen|s=glasir dan dekorasi,*,0.995
+L2.E3.DIO_JADI,p=ubin granit porselen,*,20
+L2.E3.HARI_WIP,p=ubin granit porselen,*,1.5
+L2.E3.LUAS_PRODUK,p=ubin granit porselen,*,2500
+L3.PRD15.KETUKAN_JAM,,*,600
+L3.PRD15.KEPING_KETUKAN,,*,2
+L3.PRD15.M2_KEPING,,*,0.16
+L3.PRD15.HENTI_PRESS,,*,0.08
+L3.PRD15.KAP_KILN,,*,160
+L3.PRD15.HENTI_KILN,,*,0.05
+L3.PRD15.HARGA_GRADE_B,,*,32000
+L3.PRD15.HARGA_AFAL,,*,1500
+L3.PRD15.BIAYA_IKUT_E3,b=ubin grade kedua,*,0.05
+L3.PRD15.BIAYA_IKUT_E3,b=afal dan pecahan,*,0.2
+L2.E3.DIO_IKUTAN,b=ubin grade kedua,*,20
+L2.E3.DIO_IKUTAN,b=afal dan pecahan,*,10
+L3.PRD15.HARGA_ENERGI_E3,j=gas,*,4500
+L3.PRD15.HARGA_ENERGI_E3,j=listrik,*,1450
+L3.PRD15.KAP_NORMAL_E3,,*,0.85
+L2.E3.LINI,s=giling dan spray dryer,*,1
+L2.E3.SHIFT,s=giling dan spray dryer,*,3
+L2.E3.JAM_SHIFT,s=giling dan spray dryer,*,8
+L2.E3.BASIS_UPAH,s=giling dan spray dryer,*,BULANAN
+L2.E3.ORANG_PER_LINI,s=giling dan spray dryer,*,3
+L2.E3.HENTI_PCT,s=giling dan spray dryer,*,0.05
+L2.E3.KAP_JAM,s=giling dan spray dryer,*,320
+L2.E3.LINI,s=press,*,1
+L2.E3.SHIFT,s=press,*,2
+L2.E3.JAM_SHIFT,s=press,*,8
+L2.E3.BASIS_UPAH,s=press,*,BULANAN
+L2.E3.ORANG_PER_LINI,s=press,*,2
+L2.E3.LINI,s=glasir dan dekorasi,*,1
+L2.E3.SHIFT,s=glasir dan dekorasi,*,2
+L2.E3.JAM_SHIFT,s=glasir dan dekorasi,*,8
+L2.E3.BASIS_UPAH,s=glasir dan dekorasi,*,JAM
+L2.E3.ORANG_PER_LINI,s=glasir dan dekorasi,*,3
+L2.E3.HENTI_PCT,s=glasir dan dekorasi,*,0.06
+L2.E3.KAP_JAM,s=glasir dan dekorasi,*,260
+L2.E3.LINI,s=kiln,*,1
+L2.E3.SHIFT,s=kiln,*,3
+L2.E3.JAM_SHIFT,s=kiln,*,8
+L2.E3.BASIS_UPAH,s=kiln,*,BULANAN
+L2.E3.ORANG_PER_LINI,s=kiln,*,2
+L2.E3.LINI,s=sortir,*,1
+L2.E3.SHIFT,s=sortir,*,2
+L2.E3.JAM_SHIFT,s=sortir,*,8
+L2.E3.BASIS_UPAH,s=sortir,*,BORONG
+L2.E3.ORANG_PER_LINI,s=sortir,*,4
+L2.E3.HENTI_PCT,s=sortir,*,0.04
+L2.E3.KAP_JAM,s=sortir,*,280
+L2.E3.SHIFT_CADANGAN,s=press,*,1
+L2.E3.BIAYA_SHIFT_DASAR,s=press,*,45000000
+L2.E3.HC_HARIAN,,*,6
+L2.E3.TARIF_BORONG,s=sortir,*,450
+L3.PRD15.PORSI_BERSAMA_E3,,*,0.6
+L2.E3.POOL_LISTRIK_DASAR,,*,48000000
+L2.E3.POOL_AIR_DASAR,,*,14000000
+L2.E3.POOL_PEML_MESIN_DASAR,,*,36000000
+L2.E3.POOL_PEML_BANG_DASAR,,*,8000000
+L2.E3.POOL_RT_PABRIK_DASAR,,*,7000000
+L2.E3.POOL_MUTU_DASAR,,*,14000000
+L2.E3.POOL_ASURANSI_PABRIK_DASAR,,*,9000000
+L2.E3.POOL_LISTRIK_TARIF,,*,15000
+L2.E3.POOL_AIR_TARIF,,*,3000
+L2.E3.POOL_PEML_MESIN_TARIF,,*,20000
+L2.E3.POOL_VAR_PCT,g=SDM tidak langsung,*,0.2
+L2.E3.POOL_VAR_PCT,g=listrik pabrik,*,0.5
+L2.E3.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E3.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.4
+L2.E3.POOL_VAR_PCT,g=mutu dan laboratorium,*,0.2
+L2.E2.VOL_JUAL,p=kloset|c=toko bangunan dan distributor,2027-01,1400
+L2.E2.VOL_JUAL,p=kloset|c=toko bangunan dan distributor,2027-02,1120
+L2.E2.VOL_JUAL,p=kloset|c=toko bangunan dan distributor,2027-03,1570
+L2.E2.HARGA,p=kloset|c=toko bangunan dan distributor,*,620000
+L2.E2.VOL_JUAL,p=kloset|c=proyek dan pengembang,2027-01,700
+L2.E2.VOL_JUAL,p=kloset|c=proyek dan pengembang,2027-02,560
+L2.E2.VOL_JUAL,p=kloset|c=proyek dan pengembang,2027-03,780
+L2.E2.HARGA,p=kloset|c=proyek dan pengembang,*,590000
+L2.E2.VOL_JUAL,p=wastafel dan perlengkapan|c=toko bangunan dan distributor,2027-01,1200
+L2.E2.VOL_JUAL,p=wastafel dan perlengkapan|c=toko bangunan dan distributor,2027-02,960
+L2.E2.VOL_JUAL,p=wastafel dan perlengkapan|c=toko bangunan dan distributor,2027-03,1340
+L2.E2.HARGA,p=wastafel dan perlengkapan|c=toko bangunan dan distributor,*,280000
+L2.E2.VOL_JUAL,p=wastafel dan perlengkapan|c=proyek dan pengembang,2027-01,500
+L2.E2.VOL_JUAL,p=wastafel dan perlengkapan|c=proyek dan pengembang,2027-02,400
+L2.E2.VOL_JUAL,p=wastafel dan perlengkapan|c=proyek dan pengembang,2027-03,560
+L2.E2.HARGA,p=wastafel dan perlengkapan|c=proyek dan pengembang,*,265000
+L2.E2.VOL_JUAL,p=paket kloset dan ubin proyek|c=proyek dan pengembang,2027-01,400
+L2.E2.VOL_JUAL,p=paket kloset dan ubin proyek|c=proyek dan pengembang,2027-02,300
+L2.E2.VOL_JUAL,p=paket kloset dan ubin proyek|c=proyek dan pengembang,2027-03,480
+L2.E2.HARGA,p=paket kloset dan ubin proyek|c=proyek dan pengembang,*,900000
+L2.E2.KLAIM_PCT,p=kloset|c=proyek dan pengembang,*,0.004
+L2.E2.KLAIM_PCT,p=paket kloset dan ubin proyek|c=proyek dan pengembang,*,0.004
+L3.PRD15.TRADE_E2,c=toko bangunan dan distributor,*,0.1
+L3.PRD15.TRADE_E2,c=proyek dan pengembang,*,0.05
+L3.PRD15.RETUR_E2,p=kloset|c=toko bangunan dan distributor,*,0.008
+L3.PRD15.RETUR_E2,p=wastafel dan perlengkapan|c=toko bangunan dan distributor,*,0.01
+L3.PRD15.HARGA_PO_E2,m=slip tanah liat dan kaolin,2027-01,850
+L3.PRD15.HARGA_PO_E2,m=slip tanah liat dan kaolin,2027-02,850
+L3.PRD15.HARGA_PO_E2,m=slip tanah liat dan kaolin,2027-03,880
+L3.PRD15.ONGKOS_E2,m=slip tanah liat dan kaolin,*,50
+L3.PRD15.SUSUT_TERIMA_E2,m=slip tanah liat dan kaolin,*,0.02
+L3.PRD15.HARI_STOK_E2,m=slip tanah liat dan kaolin,*,25
+L3.PRD15.KELOMPOK_BAHAN_E2,m=slip tanah liat dan kaolin,*,SLIP
+L2.E2.SELISIH_PAKAI,m=slip tanah liat dan kaolin,*,0.01
+L3.PRD15.HARGA_PO_E2,m=feldspar dan silika sanitasi,*,1600
+L3.PRD15.ONGKOS_E2,m=feldspar dan silika sanitasi,*,80
+L3.PRD15.SUSUT_TERIMA_E2,m=feldspar dan silika sanitasi,*,0.01
+L3.PRD15.HARI_STOK_E2,m=feldspar dan silika sanitasi,*,30
+L3.PRD15.KELOMPOK_BAHAN_E2,m=feldspar dan silika sanitasi,*,SLIP
+L3.PRD15.HARGA_PO_E2,m=glasir sanitasi,*,15000
+L3.PRD15.ONGKOS_E2,m=glasir sanitasi,*,250
+L3.PRD15.POTONGAN_E2,m=glasir sanitasi,*,600
+L3.PRD15.PORSI_POTONG_E2,m=glasir sanitasi,*,0.5
+L3.PRD15.HARI_STOK_E2,m=glasir sanitasi,*,20
+L3.PRD15.KELOMPOK_BAHAN_E2,m=glasir sanitasi,*,GLASIR
+L2.E2.SELISIH_PAKAI,m=glasir sanitasi,*,0.015
+L3.PRD15.HARGA_PO_E2,m=cetakan gips,*,1500000
+L3.PRD15.ONGKOS_E2,m=cetakan gips,*,0
+L3.PRD15.HARI_STOK_E2,m=cetakan gips,*,30
+L3.PRD15.KELOMPOK_BAHAN_E2,m=cetakan gips,*,CETAKAN
+L3.PRD15.HARGA_PO_E2,m=kemasan sanitasi,*,22000
+L3.PRD15.ONGKOS_E2,m=kemasan sanitasi,*,500
+L3.PRD15.HARI_STOK_E2,m=kemasan sanitasi,*,15
+L3.PRD15.KELOMPOK_BAHAN_E2,m=kemasan sanitasi,*,KEMASAN
+L3.PRD15.HARGA_PO_E2,m=ubin lantai paket proyek,*,49600
+L3.PRD15.ONGKOS_E2,m=ubin lantai paket proyek,*,0
+L3.PRD15.HARI_STOK_E2,m=ubin lantai paket proyek,*,10
+L2.E2.SELISIH_PAKAI,m=ubin lantai paket proyek,*,0.01
+L2.E2.BASIS_PAKAI,m=ubin lantai paket proyek,*,BAGUS
+L3.PRD15.BERAT_SLIP,p=kloset,*,24
+L3.PRD15.UMUR_TUANG,p=kloset,*,90
+L3.PRD15.GLASIR_UNIT,p=kloset,*,1.3
+L3.PRD15.KEMASAN_UNIT_E2,p=kloset,*,1
+L3.PRD15.TUANG_REJECT,p=kloset,*,0.04
+L3.PRD15.RETAK_KERING,p=kloset,*,0.05
+L3.PRD15.REJECT_GLASIR_E2,p=kloset,*,0.02
+L3.PRD15.REJECT_BAKAR_E2,p=kloset,*,0.06
+L3.PRD15.REJECT_SORTIR_E2,p=kloset,*,0.03
+L3.PRD15.DAUR_SLIP,p=kloset,*,0.06
+L3.PRD15.GRADE_B_E2,p=kloset,*,0.35
+L3.PRD15.NRV_B_E2,p=kloset,*,380000
+L3.PRD15.GAS_SAN,p=kloset,*,7.5
+L3.PRD15.LISTRIK_SLIP,p=kloset,*,2.5
+L3.PRD15.JAM_KILN_E2,p=kloset,*,0.118
+L3.PRD15.PORSI_SLIP,p=kloset|m=slip tanah liat dan kaolin,*,0.72
+L3.PRD15.PORSI_SLIP,p=kloset|m=feldspar dan silika sanitasi,*,0.28
+L3.PRD15.JAM_ORANG_E2,p=kloset|s=slip casting,*,0.03
+L3.PRD15.JAM_ORANG_E2,p=kloset|s=pengeringan dan rapikan,*,0.012
+L3.PRD15.JAM_ORANG_E2,p=kloset|s=glasir sanitasi,*,0.015
+L3.PRD15.JAM_ORANG_E2,p=kloset|s=pembakaran sanitasi,*,0.006
+L3.PRD15.JAM_ORANG_E2,p=kloset|s=sortir sanitasi,*,0.012
+L2.E2.JAM_MESIN_UNIT,p=kloset|s=slip casting,*,0.065
+L2.E2.JAM_MESIN_UNIT,p=kloset|s=pengeringan dan rapikan,*,0.058
+L2.E2.JAM_MESIN_UNIT,p=kloset|s=glasir sanitasi,*,0.072
+L2.E2.JAM_MESIN_UNIT,p=kloset|s=sortir sanitasi,*,0.06
+L2.E2.ENERGI_UNIT,p=kloset|s=pengeringan dan rapikan|j=gas,*,1.2
+L2.E2.DIO_JADI,p=kloset,*,20
+L2.E2.HARI_WIP,p=kloset,*,4
+L2.E2.LUAS_PRODUK,p=kloset,*,1500
+L3.PRD15.BERAT_SLIP,p=wastafel dan perlengkapan,*,10
+L3.PRD15.UMUR_TUANG,p=wastafel dan perlengkapan,*,110
+L3.PRD15.GLASIR_UNIT,p=wastafel dan perlengkapan,*,0.6
+L3.PRD15.KEMASAN_UNIT_E2,p=wastafel dan perlengkapan,*,1
+L3.PRD15.TUANG_REJECT,p=wastafel dan perlengkapan,*,0.03
+L3.PRD15.RETAK_KERING,p=wastafel dan perlengkapan,*,0.03
+L3.PRD15.REJECT_GLASIR_E2,p=wastafel dan perlengkapan,*,0.015
+L3.PRD15.REJECT_BAKAR_E2,p=wastafel dan perlengkapan,*,0.04
+L3.PRD15.REJECT_SORTIR_E2,p=wastafel dan perlengkapan,*,0.02
+L3.PRD15.DAUR_SLIP,p=wastafel dan perlengkapan,*,0.045
+L3.PRD15.GRADE_B_E2,p=wastafel dan perlengkapan,*,0.3
+L3.PRD15.NRV_B_E2,p=wastafel dan perlengkapan,*,140000
+L3.PRD15.GAS_SAN,p=wastafel dan perlengkapan,*,3.5
+L3.PRD15.LISTRIK_SLIP,p=wastafel dan perlengkapan,*,1.2
+L3.PRD15.JAM_KILN_E2,p=wastafel dan perlengkapan,*,0.083
+L3.PRD15.PORSI_SLIP,p=wastafel dan perlengkapan|m=slip tanah liat dan kaolin,*,0.72
+L3.PRD15.PORSI_SLIP,p=wastafel dan perlengkapan|m=feldspar dan silika sanitasi,*,0.28
+L3.PRD15.JAM_ORANG_E2,p=wastafel dan perlengkapan|s=slip casting,*,0.02
+L3.PRD15.JAM_ORANG_E2,p=wastafel dan perlengkapan|s=pengeringan dan rapikan,*,0.008
+L3.PRD15.JAM_ORANG_E2,p=wastafel dan perlengkapan|s=glasir sanitasi,*,0.01
+L3.PRD15.JAM_ORANG_E2,p=wastafel dan perlengkapan|s=pembakaran sanitasi,*,0.005
+L3.PRD15.JAM_ORANG_E2,p=wastafel dan perlengkapan|s=sortir sanitasi,*,0.009
+L2.E2.JAM_MESIN_UNIT,p=wastafel dan perlengkapan|s=slip casting,*,0.043
+L2.E2.JAM_MESIN_UNIT,p=wastafel dan perlengkapan|s=pengeringan dan rapikan,*,0.043
+L2.E2.JAM_MESIN_UNIT,p=wastafel dan perlengkapan|s=glasir sanitasi,*,0.05
+L2.E2.JAM_MESIN_UNIT,p=wastafel dan perlengkapan|s=sortir sanitasi,*,0.04
+L2.E2.ENERGI_UNIT,p=wastafel dan perlengkapan|s=pengeringan dan rapikan|j=gas,*,0.6
+L2.E2.DIO_JADI,p=wastafel dan perlengkapan,*,20
+L2.E2.HARI_WIP,p=wastafel dan perlengkapan,*,3
+L2.E2.LUAS_PRODUK,p=wastafel dan perlengkapan,*,900
+L3.PRD15.BERAT_SLIP,p=paket kloset dan ubin proyek,*,24
+L3.PRD15.UMUR_TUANG,p=paket kloset dan ubin proyek,*,90
+L3.PRD15.GLASIR_UNIT,p=paket kloset dan ubin proyek,*,1.3
+L3.PRD15.KEMASAN_UNIT_E2,p=paket kloset dan ubin proyek,*,1
+L3.PRD15.TUANG_REJECT,p=paket kloset dan ubin proyek,*,0.04
+L3.PRD15.RETAK_KERING,p=paket kloset dan ubin proyek,*,0.05
+L3.PRD15.REJECT_GLASIR_E2,p=paket kloset dan ubin proyek,*,0.02
+L3.PRD15.REJECT_BAKAR_E2,p=paket kloset dan ubin proyek,*,0.06
+L3.PRD15.REJECT_SORTIR_E2,p=paket kloset dan ubin proyek,*,0.02
+L3.PRD15.DAUR_SLIP,p=paket kloset dan ubin proyek,*,0.06
+L3.PRD15.GRADE_B_E2,p=paket kloset dan ubin proyek,*,0.35
+L3.PRD15.NRV_B_E2,p=paket kloset dan ubin proyek,*,380000
+L3.PRD15.GAS_SAN,p=paket kloset dan ubin proyek,*,7.5
+L3.PRD15.LISTRIK_SLIP,p=paket kloset dan ubin proyek,*,2.5
+L3.PRD15.JAM_KILN_E2,p=paket kloset dan ubin proyek,*,0.118
+L3.PRD15.PORSI_SLIP,p=paket kloset dan ubin proyek|m=slip tanah liat dan kaolin,*,0.72
+L3.PRD15.PORSI_SLIP,p=paket kloset dan ubin proyek|m=feldspar dan silika sanitasi,*,0.28
+L2.E2.RESEP,p=paket kloset dan ubin proyek|m=ubin lantai paket proyek,*,3
+L3.PRD15.JAM_ORANG_E2,p=paket kloset dan ubin proyek|s=slip casting,*,0.03
+L3.PRD15.JAM_ORANG_E2,p=paket kloset dan ubin proyek|s=pengeringan dan rapikan,*,0.012
+L3.PRD15.JAM_ORANG_E2,p=paket kloset dan ubin proyek|s=glasir sanitasi,*,0.015
+L3.PRD15.JAM_ORANG_E2,p=paket kloset dan ubin proyek|s=pembakaran sanitasi,*,0.006
+L3.PRD15.JAM_ORANG_E2,p=paket kloset dan ubin proyek|s=sortir sanitasi,*,0.014
+L2.E2.JAM_MESIN_UNIT,p=paket kloset dan ubin proyek|s=slip casting,*,0.065
+L2.E2.JAM_MESIN_UNIT,p=paket kloset dan ubin proyek|s=pengeringan dan rapikan,*,0.058
+L2.E2.JAM_MESIN_UNIT,p=paket kloset dan ubin proyek|s=glasir sanitasi,*,0.072
+L2.E2.JAM_MESIN_UNIT,p=paket kloset dan ubin proyek|s=sortir sanitasi,*,0.065
+L2.E2.ENERGI_UNIT,p=paket kloset dan ubin proyek|s=pengeringan dan rapikan|j=gas,*,1.2
+L2.E2.DIO_JADI,p=paket kloset dan ubin proyek,*,10
+L2.E2.HARI_WIP,p=paket kloset dan ubin proyek,*,4
+L2.E2.LUAS_PRODUK,p=paket kloset dan ubin proyek,*,400
+L3.PRD15.TUANG_CETAKAN_HARI,,*,1
+L3.PRD15.CETAKAN_AKTIF,,*,280
+L3.PRD15.KAP_KILN_E2,,*,9.5
+L3.PRD15.HENTI_KILN_E2,,*,0.05
+L3.PRD15.HARGA_ENERGI_E2,j=gas,*,4500
+L3.PRD15.HARGA_ENERGI_E2,j=listrik,*,1450
+L3.PRD15.KAP_NORMAL_E2,,*,0.8
+L2.E2.LINI,s=slip casting,*,1
+L2.E2.SHIFT,s=slip casting,*,2
+L2.E2.JAM_SHIFT,s=slip casting,*,8
+L2.E2.BASIS_UPAH,s=slip casting,*,BORONG
+L2.E2.ORANG_PER_LINI,s=slip casting,*,9
+L2.E2.HENTI_PCT,s=slip casting,*,0.05
+L2.E2.LINI,s=pengeringan dan rapikan,*,1
+L2.E2.SHIFT,s=pengeringan dan rapikan,*,2
+L2.E2.JAM_SHIFT,s=pengeringan dan rapikan,*,8
+L2.E2.BASIS_UPAH,s=pengeringan dan rapikan,*,JAM
+L2.E2.ORANG_PER_LINI,s=pengeringan dan rapikan,*,3
+L2.E2.HENTI_PCT,s=pengeringan dan rapikan,*,0.03
+L2.E2.KAP_JAM,s=pengeringan dan rapikan,*,20
+L2.E2.LINI,s=glasir sanitasi,*,1
+L2.E2.SHIFT,s=glasir sanitasi,*,2
+L2.E2.JAM_SHIFT,s=glasir sanitasi,*,8
+L2.E2.BASIS_UPAH,s=glasir sanitasi,*,BULANAN
+L2.E2.ORANG_PER_LINI,s=glasir sanitasi,*,4
+L2.E2.HENTI_PCT,s=glasir sanitasi,*,0.05
+L2.E2.KAP_JAM,s=glasir sanitasi,*,16
+L2.E2.LINI,s=pembakaran sanitasi,*,1
+L2.E2.SHIFT,s=pembakaran sanitasi,*,3
+L2.E2.JAM_SHIFT,s=pembakaran sanitasi,*,8
+L2.E2.BASIS_UPAH,s=pembakaran sanitasi,*,BULANAN
+L2.E2.ORANG_PER_LINI,s=pembakaran sanitasi,*,2
+L2.E2.LINI,s=sortir sanitasi,*,1
+L2.E2.SHIFT,s=sortir sanitasi,*,1
+L2.E2.JAM_SHIFT,s=sortir sanitasi,*,8
+L2.E2.BASIS_UPAH,s=sortir sanitasi,*,BULANAN
+L2.E2.ORANG_PER_LINI,s=sortir sanitasi,*,5
+L2.E2.HENTI_PCT,s=sortir sanitasi,*,0.03
+L2.E2.KAP_JAM,s=sortir sanitasi,*,18
+L2.E2.SHIFT_CADANGAN,s=sortir sanitasi,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=sortir sanitasi,*,25000000
+L2.E2.HC_HARIAN,,*,6
+L2.E2.TARIF_BORONG,s=slip casting,*,9000
+L3.PRD15.PORSI_BERSAMA_E2,,*,0.4
+L2.E2.POOL_LISTRIK_DASAR,,*,22000000
+L2.E2.POOL_AIR_DASAR,,*,10000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,15000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,6000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,5000000
+L2.E2.POOL_MUTU_DASAR,,*,10000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,5500000
+L2.E2.POOL_LISTRIK_TARIF,,*,9000
+L2.E2.POOL_AIR_TARIF,,*,2500
+L2.E2.POOL_PEML_MESIN_TARIF,,*,8000
+L2.E2.POOL_VAR_PCT,g=SDM tidak langsung,*,0.15
+L2.E2.POOL_VAR_PCT,g=listrik pabrik,*,0.5
+L2.E2.POOL_VAR_PCT,g=air dan utilitas,*,0.5
+L2.E2.POOL_VAR_PCT,g=pemeliharaan mesin,*,0.35
+L2.E2.POOL_VAR_PCT,g=mutu dan laboratorium,*,0.2

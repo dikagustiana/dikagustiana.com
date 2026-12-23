@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L3.OPS50.SAMPEL_UJI,"p,c",sampel,Sampel masuk antrean uji
+L3.OPS50.HENTI_PCT,s,%,Porsi waktu henti dan kalibrasi
+L3.OPS50.JAM_ANALIS_PARAM,p,jam/parameter,Jam analis per parameter
+L3.OPS50.JAM_SAMPLING_PARAM,p,jam/parameter,Jam petugas sampling per parameter
+L3.OPS50.PORSI_QC,p,%,Porsi sampel QC
+L3.OPS50.KM_PER_PARAM,p,km/parameter,Jarak sampling per parameter
+L3.OPS50.GAS_PER_PARAM,p,m³/parameter,Gas per parameter
+L2.E8.JAM_TERSEDIA,r,jam,Jam tersedia reguler
+L2.E8.VOL_KERJA_P,p,unit,Unit dikerjakan per lini jasa
+L2.E8.PDPT_KOTOR,"p,c",Rp,Pendapatan kotor jasa
+L2.E8.POTONGAN_SLA,"p,c",Rp,Potongan SLA dan KPI
+L2.E8.PDPT_NETO,"p,c",Rp,Pendapatan bersih jasa
+L2.E8.PDPT_TAGIH_DINAS,p,Rp,Pendapatan penagihan ulang biaya perjalanan
+L2.E8.ASET_BELUM_TAGIH,c,Rp,Aset kontrak – pekerjaan belum ditagih
+L2.E8.DIAKUI_DARI_MUKA,c,Rp,Pendapatan diakui dari uang muka
+L2.E8.PDPT_MUKA,c,Rp,Liabilitas kontrak – pendapatan diterima di muka
+L2.E8.TAGIHAN,c,Rp,Dasar tagihan ke pelanggan
+L2.E8.IF_DASAR_PPN,c,Rp,"Ekspor: dasar PPN keluaran per kanal, termasuk uang muka diterima"
+L2.E8.JAM_DIBUTUHKAN,r,jam,Jam dibutuhkan
+L2.E8.UTIL_PENENTU,-,%,Utilisasi peran penentu
+L2.E8.TERSERAP_PCT,-,%,Porsi kapasitas orang terserap
+L2.E8.JAM_ORANG_P,p,jam,Jam orang per lini jasa
+L2.E8.JAM_ALAT_P,p,jam,Jam alat per lini jasa
+L2.E8.PAKAI,"p,m",satuan,Pemakaian rencana
+L2.E8.BELI_RP,m,Rp,Nilai pembelian bahan
+L2.E8.HARGA_RATA,m,Rp/satuan,Harga rata-rata tertimbang
+L2.E8.SALDO_BAHAN,m,Rp,Saldo persediaan bahan habis pakai
+L2.E8.BIAYA_DINAS,p,Rp,Biaya perjalanan dinas
+L2.E8.BIAYA_SUBKON,p,Rp,Biaya subkontraktor
+L2.E8.KAPITAL_PENGEMBANGAN,-,Rp,Biaya pengembangan dikapitalisasi dari pool SDM
+L2.E8.AMORT_PENGEMBANGAN,-,Rp,Amortisasi aset pengembangan
+L2.E8.SALDO_PENGEMBANGAN,-,Rp,Saldo aset pengembangan produk
+L2.E8.UPAH_VARIABEL,-,Rp,Upah harian dan pengganti
+L2.E8.OVH_GERAK,p,Rp,Overhead mengikuti kegiatan per objek biaya
+L2.E8.FAKTOR_SERAP,-,x,Faktor serap overhead tetap
+L2.E8.IDLE,-,Rp,Beban kapasitas menganggur
+L2.E8.OVH_PRODUK,p,Rp,Overhead per lini jasa
+L2.E8.UPAH_PRODUK,p,Rp,Upah langsung per lini jasa
+L2.E8.BENCH,-,Rp,Beban tenaga menganggur
+L2.E8.HPP,p,Rp,Beban pokok jasa per lini jasa

@@ -1,0 +1,781 @@
+id,indeks,periode,nilai
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,14.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,43.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,207.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,24200000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,103051724.137931
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,2268000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,1127730000.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,79848275.862069
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,2321070000.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,103051724.137931
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,2156896.551724
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,239655.172414
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,117543020.320021
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,1645602284.480300
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,69660000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,8.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,33.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,126.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,409500000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,3005817073.170732
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,5320000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,3400600000.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,335317073.170732
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,5058900000.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,3005817073.170732
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,25000000.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,482506842.671693
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,3860054741.373545
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,548625000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-01,212534213.358465
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=ruko,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,50.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,50.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,19720000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,75920000.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,112400.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,19720000.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,76032400.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,113683994.042696
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,81000000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,71.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,71.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,495600000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,2108404166.666667
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,3285000.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,495600000.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,2126435208.333333
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,20787083.333333
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,9162708.333333
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,501051677.447439
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,1267350000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,205.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,205.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,1700000000.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,41995145631.067963
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,135000000.000000
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,7596000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,1700000000.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,61472334951.456314
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,143398058.252427
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,67936893.203883
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,527149716.556691
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,5021458884.290122
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,4981500000.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=unit apartemen,2027-01,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=ruko,2027-01,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=ruko,2027-01,25.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=ruko,2027-01,25.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=ruko,2027-01,665000000.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=ruko,2027-01,13625000000.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=ruko,2027-01,43200000.000000
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=ruko,2027-01,2480000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=ruko,2027-01,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=ruko,2027-01,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=ruko,2027-01,665000000.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,2027-01,14381800000.000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,2027-01,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=ruko,2027-01,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=ruko,2027-01,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=ruko,2027-01,1171443814.570425
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=ruko,2027-01,1634780185.444478
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=ruko,2027-01,1350000000.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=ruko,2027-01,0.000000
+L2.E11.PCT_SELESAI,r=kluster rumah tapak tahap awal,2027-01,0.935882
+L2.E11.BANK_RP,r=kluster rumah tapak tahap awal,2027-01,0.000000
+L2.E11.KEMBANG_RP,r=kluster rumah tapak tahap awal,2027-01,2470800000.000000
+L2.E11.RE_RP,r=kluster rumah tapak tahap awal,2027-01,32752962678.422195
+L2.E11.UTANG_KONTRAKTOR,r=kluster rumah tapak tahap awal,2027-01,2059258064.516129
+L2.E11.UTANG_RETENSI,r=kluster rumah tapak tahap awal,2027-01,3427500000.000000
+L2.E11.EST_BIAYA,r=kluster rumah tapak tahap awal,2027-01,105411419704.276047
+L2.E11.PROVISI_GARANSI,r=kluster rumah tapak tahap awal,2027-01,908000000.000000
+L2.E11.OVH_KAPITAL,r=kluster rumah tapak tahap awal,2027-01,564419704.276041
+L2.E11.PCT_SELESAI,r=kluster rumah tapak tahap lanjutan,2027-01,0.080000
+L2.E11.BANK_RP,r=kluster rumah tapak tahap lanjutan,2027-01,16500000000.000000
+L2.E11.KEMBANG_RP,r=kluster rumah tapak tahap lanjutan,2027-01,9159384615.384615
+L2.E11.RE_RP,r=kluster rumah tapak tahap lanjutan,2027-01,9262069801.788618
+L2.E11.UTANG_KONTRAKTOR,r=kluster rumah tapak tahap lanjutan,2027-01,3267870967.741935
+L2.E11.UTANG_RETENSI,r=kluster rumah tapak tahap lanjutan,2027-01,560000000.000000
+L2.E11.EST_BIAYA,r=kluster rumah tapak tahap lanjutan,2027-01,120673454417.173233
+L2.E11.PROVISI_GARANSI,r=kluster rumah tapak tahap lanjutan,2027-01,0.000000
+L2.E11.OVH_KAPITAL,r=kluster rumah tapak tahap lanjutan,2027-01,754787750.506568
+L2.E11.PCT_SELESAI,r=kawasan apartemen dan ruko,2027-01,0.631111
+L2.E11.BANK_RP,r=kawasan apartemen dan ruko,2027-01,0.000000
+L2.E11.KEMBANG_RP,r=kawasan apartemen dan ruko,2027-01,0.000000
+L2.E11.RE_RP,r=kawasan apartemen dan ruko,2027-01,62631422811.223534
+L2.E11.UTANG_KONTRAKTOR,r=kawasan apartemen dan ruko,2027-01,5083354838.709678
+L2.E11.UTANG_RETENSI,r=kawasan apartemen dan ruko,2027-01,5410000000.000000
+L2.E11.EST_BIAYA,r=kawasan apartemen dan ruko,2027-01,215545661880.958130
+L2.E11.PROVISI_GARANSI,r=kawasan apartemen dan ruko,2027-01,0.000000
+L2.E11.OVH_KAPITAL,r=kawasan apartemen dan ruko,2027-01,526162806.884058
+L2.E11.BUNGA_KAP_TOTAL,,2027-01,571165740.740741
+L2.E11.FAKTOR_SERAP,,2027-01,1.000000
+L2.E11.IDLE,,2027-01,0.000000
+L2.E11.IF_KOREKSI_FISKAL,,2027-01,-5068056504.411555
+L2.E5.OKUPANSI_TOTAL,,2027-01,0.775578
+L2.E5.PDPT_NETO_KANAL,c=sewa ritel,2027-01,3963475000.000000
+L2.E5.SELISIH_SEWA,c=sewa ritel,2027-01,0.000000
+L2.E5.SALDO_INSENTIF,c=sewa ritel,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=sewa ritel,2027-01,7000000000.000000
+L2.E5.PDPT_NETO_KANAL,c=sewa perkantoran,2027-01,2853900000.000000
+L2.E5.SELISIH_SEWA,c=sewa perkantoran,2027-01,111600000.000000
+L2.E5.SALDO_INSENTIF,c=sewa perkantoran,2027-01,0.000000
+L2.E5.SALDO_MUKA,c=sewa perkantoran,2027-01,600000000.000000
+L2.E5.IDLE,,2027-01,0.000000
+L2.E5.HPP_T,t=ruang sewa ritel,2027-01,1940163072.441781
+L2.E5.HPP_T,t=ruang sewa perkantoran,2027-01,1698005179.224886
+L2.IF.PDPT_INTERNAL,,2027-01,503800000.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,10.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,39.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,213.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,18960000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,97111372.273047
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,1620000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,1035520500.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,56099648.135116
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,1730017775.862069
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,97111372.273047
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,1078448.275862
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,118512271.589563
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,1185122715.895635
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,63180000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,6.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,30.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,129.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,354250000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,2724378707.976269
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,3990000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,3209710000.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,253124258.404746
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,4072457073.170732
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,2724378707.976269
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,76068836.519446
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,27243787.079763
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,486485559.302838
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,2918913355.817027
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,498750000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-02,325398915.119864
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=ruko,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,57.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,57.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,15100000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,91020000.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,151840.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,15100000.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,91284240.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,114014746.819000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,92340000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,79.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,79.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,446200000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,2554604166.666667
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,4216808.333333
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,446200000.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,2576852016.666667
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,10393541.666667
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,502509439.683739
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,1410150000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,209.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,209.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,1672000000.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,43667145631.067963
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,139983818.770227
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,6559200000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,1672000000.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,66219551132.686081
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,71699029.126214
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,527853193.626918
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,4365452161.344710
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,5078700000.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=unit apartemen,2027-02,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=ruko,2027-02,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=ruko,2027-02,26.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=ruko,2027-02,26.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=ruko,2027-02,690000000.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=ruko,2027-02,14315000000.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=ruko,2027-02,45416666.666667
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=ruko,2027-02,2384000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=ruko,2027-02,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=ruko,2027-02,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=ruko,2027-02,690000000.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,2027-02,16030383333.333334
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,2027-02,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=ruko,2027-02,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=ruko,2027-02,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=ruko,2027-02,1173007096.948707
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=ruko,2027-02,1578247854.816082
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=ruko,2027-02,1404000000.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=ruko,2027-02,0.000000
+L2.E11.PCT_SELESAI,r=kluster rumah tapak tahap awal,2027-02,0.952941
+L2.E11.BANK_RP,r=kluster rumah tapak tahap awal,2027-02,0.000000
+L2.E11.KEMBANG_RP,r=kluster rumah tapak tahap awal,2027-02,2720800000.000000
+L2.E11.RE_RP,r=kluster rumah tapak tahap awal,2027-02,30788141572.382771
+L2.E11.UTANG_KONTRAKTOR,r=kluster rumah tapak tahap awal,2027-02,1612607142.857143
+L2.E11.UTANG_RETENSI,r=kluster rumah tapak tahap awal,2027-02,3328625000.000000
+L2.E11.EST_BIAYA,r=kluster rumah tapak tahap awal,2027-02,106280634669.949280
+L2.E11.PROVISI_GARANSI,r=kluster rumah tapak tahap awal,2027-02,901600000.000000
+L2.E11.OVH_KAPITAL,r=kluster rumah tapak tahap awal,2027-02,645683610.019717
+L2.E11.PCT_SELESAI,r=kluster rumah tapak tahap lanjutan,2027-02,0.092000
+L2.E11.BANK_RP,r=kluster rumah tapak tahap lanjutan,2027-02,35900000000.000000
+L2.E11.KEMBANG_RP,r=kluster rumah tapak tahap lanjutan,2027-02,9759384615.384615
+L2.E11.RE_RP,r=kluster rumah tapak tahap lanjutan,2027-02,10933157748.783129
+L2.E11.UTANG_KONTRAKTOR,r=kluster rumah tapak tahap lanjutan,2027-02,1809000000.000000
+L2.E11.UTANG_RETENSI,r=kluster rumah tapak tahap lanjutan,2027-02,622000000.000000
+L2.E11.EST_BIAYA,r=kluster rumah tapak tahap lanjutan,2027-02,121024542364.167740
+L2.E11.PROVISI_GARANSI,r=kluster rumah tapak tahap lanjutan,2027-02,0.000000
+L2.E11.OVH_KAPITAL,r=kluster rumah tapak tahap lanjutan,2027-02,394331886.922954
+L2.E11.PCT_SELESAI,r=kawasan apartemen dan ruko,2027-02,0.657778
+L2.E11.BANK_RP,r=kawasan apartemen dan ruko,2027-02,0.000000
+L2.E11.KEMBANG_RP,r=kawasan apartemen dan ruko,2027-02,0.000000
+L2.E11.RE_RP,r=kawasan apartemen dan ruko,2027-02,62225366752.666763
+L2.E11.UTANG_KONTRAKTOR,r=kawasan apartemen dan ruko,2027-02,4824000000.000000
+L2.E11.UTANG_RETENSI,r=kawasan apartemen dan ruko,2027-02,5379500000.000000
+L2.E11.EST_BIAYA,r=kawasan apartemen dan ruko,2027-02,215833305838.562164
+L2.E11.PROVISI_GARANSI,r=kawasan apartemen dan ruko,2027-02,0.000000
+L2.E11.OVH_KAPITAL,r=kawasan apartemen dan ruko,2027-02,556418775.858584
+L2.E11.BUNGA_KAP_TOTAL,,2027-02,551512597.470512
+L2.E11.FAKTOR_SERAP,,2027-02,0.772727
+L2.E11.IDLE,,2027-02,312329544.000369
+L2.E11.IF_KOREKSI_FISKAL,,2027-02,-4144119778.356320
+L2.E5.OKUPANSI_TOTAL,,2027-02,0.752475
+L2.E5.PDPT_NETO_KANAL,c=sewa ritel,2027-02,3653866666.666667
+L2.E5.SELISIH_SEWA,c=sewa ritel,2027-02,0.000000
+L2.E5.SALDO_INSENTIF,c=sewa ritel,2027-02,1166666666.666667
+L2.E5.SALDO_MUKA,c=sewa ritel,2027-02,6000000000.000000
+L2.E5.PDPT_NETO_KANAL,c=sewa perkantoran,2027-02,2708100000.000000
+L2.E5.SELISIH_SEWA,c=sewa perkantoran,2027-02,99120000.000000
+L2.E5.SALDO_INSENTIF,c=sewa perkantoran,2027-02,0.000000
+L2.E5.SALDO_MUKA,c=sewa perkantoran,2027-02,600000000.000000
+L2.E5.IDLE,,2027-02,41788414.673305
+L2.E5.HPP_T,t=ruang sewa ritel,2027-02,1861133325.692044
+L2.E5.HPP_T,t=ruang sewa perkantoran,2027-02,1670858883.000448
+L2.IF.PDPT_INTERNAL,,2027-02,447160000.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,16.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,32.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,222.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,29440000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,82645794.137500
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,2592000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,1003312425.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,88277102.931250
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,2580147723.135116
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,82645794.137500
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,2863637.098048
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,258268.106680
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,119361356.367345
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,1909781701.877515
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,51840000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,9.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,28.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,136.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,457000000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,2407529833.063122
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,5985000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,3207053500.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,423151125.086854
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,5500780758.404746
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,2407529833.063122
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,38034418.259723
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,489970999.902989
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,4409738999.126901
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,465500000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=rumah tapak komersial,2027-03,399767999.223912
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=unit apartemen,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap awal|y=ruko,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,69.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,69.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,24960000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,115980000.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,182040.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,24960000.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,116426280.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,112409037.038945
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,111780000.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,93.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,93.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,660000000.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,3180406250.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,5109208.333333
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,660000000.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,3207472275.797873
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,29135312.500000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,10550407.535461
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,510003964.343361
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,1667841223.404255
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=unit apartemen,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.KUM_JUAL,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.PEN_UM,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.UM_KUM,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.AKRESI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.PDPT_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.ASET_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.UTANG_REFUND,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.PDPT_HANGUS,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.HPP_PROPERTI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.ASET_KOMISI,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.CAD_NRV,r=kluster rumah tapak tahap lanjutan|y=ruko,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=rumah tapak subsidi,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=rumah tapak komersial,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,217.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,217.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,1864000000.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,45531145631.067963
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,145557152.103560
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,10512000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,1864000000.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,74721993980.582520
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,35849514.563107
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,528522171.368492
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,6951011377.326076
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,5273100000.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=unit apartemen,2027-03,0.000000
+L2.E11.SERAH_UNIT,r=kawasan apartemen dan ruko|y=ruko,2027-03,0.000000
+L2.E11.STOK_TERJUAL,r=kawasan apartemen dan ruko|y=ruko,2027-03,28.000000
+L2.E11.KUM_JUAL,r=kawasan apartemen dan ruko|y=ruko,2027-03,28.000000
+L2.E11.PEN_UM,r=kawasan apartemen dan ruko|y=ruko,2027-03,740000000.000000
+L2.E11.UM_KUM,r=kawasan apartemen dan ruko|y=ruko,2027-03,15055000000.000000
+L2.E11.AKRESI,r=kawasan apartemen dan ruko|y=ruko,2027-03,47716666.666667
+L2.E11.PDPT_PROPERTI,r=kawasan apartemen dan ruko|y=ruko,2027-03,4160000000.000000
+L2.E11.KPR_TAHAN_SALDO,r=kawasan apartemen dan ruko|y=ruko,2027-03,0.000000
+L2.E11.TAGIHAN_SISA,r=kawasan apartemen dan ruko|y=ruko,2027-03,0.000000
+L2.E11.KAS_DITERIMA,r=kawasan apartemen dan ruko|y=ruko,2027-03,740000000.000000
+L2.E11.ASET_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,2027-03,19402666666.666668
+L2.E11.LIAB_KONTRAK,r=kawasan apartemen dan ruko|y=ruko,2027-03,0.000000
+L2.E11.UTANG_REFUND,r=kawasan apartemen dan ruko|y=ruko,2027-03,0.000000
+L2.E11.PDPT_HANGUS,r=kawasan apartemen dan ruko|y=ruko,2027-03,0.000000
+L2.E11.BIAYA_UNIT,r=kawasan apartemen dan ruko|y=ruko,2027-03,1174493714.152205
+L2.E11.HPP_PROPERTI,r=kawasan apartemen dan ruko|y=ruko,2027-03,2739809930.480919
+L2.E11.ASET_KOMISI,r=kawasan apartemen dan ruko|y=ruko,2027-03,1512000000.000000
+L2.E11.CAD_NRV,r=kawasan apartemen dan ruko|y=ruko,2027-03,0.000000
+L2.E11.PCT_SELESAI,r=kluster rumah tapak tahap awal,2027-03,0.977059
+L2.E11.BANK_RP,r=kluster rumah tapak tahap awal,2027-03,0.000000
+L2.E11.KEMBANG_RP,r=kluster rumah tapak tahap awal,2027-03,1878091954.022989
+L2.E11.RE_RP,r=kluster rumah tapak tahap awal,2027-03,28192779760.047043
+L2.E11.UTANG_KONTRAKTOR,r=kluster rumah tapak tahap awal,2027-03,2059258064.516129
+L2.E11.UTANG_RETENSI,r=kluster rumah tapak tahap awal,2027-03,3264693750.000000
+L2.E11.EST_BIAYA,r=kluster rumah tapak tahap awal,2027-03,107042085512.640945
+L2.E11.PROVISI_GARANSI,r=kluster rumah tapak tahap awal,2027-03,916520000.000000
+L2.E11.OVH_KAPITAL,r=kluster rumah tapak tahap awal,2027-03,552209662.921819
+L2.E11.PCT_SELESAI,r=kluster rumah tapak tahap lanjutan,2027-03,0.126000
+L2.E11.BANK_RP,r=kluster rumah tapak tahap lanjutan,2027-03,30771428571.428570
+L2.E11.KEMBANG_RP,r=kluster rumah tapak tahap lanjutan,2027-03,13018858481.619904
+L2.E11.RE_RP,r=kluster rumah tapak tahap lanjutan,2027-03,18903561054.062332
+L2.E11.UTANG_KONTRAKTOR,r=kluster rumah tapak tahap lanjutan,2027-03,4629483870.967742
+L2.E11.UTANG_RETENSI,r=kluster rumah tapak tahap lanjutan,2027-03,845900000.000000
+L2.E11.EST_BIAYA,r=kluster rumah tapak tahap lanjutan,2027-03,122234419535.682236
+L2.E11.PROVISI_GARANSI,r=kluster rumah tapak tahap lanjutan,2027-03,0.000000
+L2.E11.OVH_KAPITAL,r=kluster rumah tapak tahap lanjutan,2027-03,828867889.908330
+L2.E11.PCT_SELESAI,r=kawasan apartemen dan ruko,2027-03,0.693333
+L2.E11.BANK_RP,r=kawasan apartemen dan ruko,2027-03,0.000000
+L2.E11.KEMBANG_RP,r=kawasan apartemen dan ruko,2027-03,0.000000
+L2.E11.RE_RP,r=kawasan apartemen dan ruko,2027-03,59658083010.303391
+L2.E11.UTANG_KONTRAKTOR,r=kawasan apartemen dan ruko,2027-03,5809548387.096774
+L2.E11.UTANG_RETENSI,r=kawasan apartemen dan ruko,2027-03,5430525000.000000
+L2.E11.EST_BIAYA,r=kawasan apartemen dan ruko,2027-03,216106843404.005768
+L2.E11.PROVISI_GARANSI,r=kawasan apartemen dan ruko,2027-03,0.000000
+L2.E11.OVH_KAPITAL,r=kawasan apartemen dan ruko,2027-03,557891334.504808
+L2.E11.BUNGA_KAP_TOTAL,,2027-03,617325263.743400
+L2.E11.FAKTOR_SERAP,,2027-03,1.000000
+L2.E11.IDLE,,2027-03,0.000000
+L2.E11.IF_KOREKSI_FISKAL,,2027-03,-6784994147.489285
+L2.E5.OKUPANSI_TOTAL,,2027-03,0.816311
+L2.E5.PDPT_NETO_KANAL,c=sewa ritel,2027-03,4171396666.666667
+L2.E5.SELISIH_SEWA,c=sewa ritel,2027-03,0.000000
+L2.E5.SALDO_INSENTIF,c=sewa ritel,2027-03,1133333333.333333
+L2.E5.SALDO_MUKA,c=sewa ritel,2027-03,5000000000.000000
+L2.E5.PDPT_NETO_KANAL,c=sewa perkantoran,2027-03,2972812500.000000
+L2.E5.SELISIH_SEWA,c=sewa perkantoran,2027-03,116250000.000000
+L2.E5.SALDO_INSENTIF,c=sewa perkantoran,2027-03,0.000000
+L2.E5.SALDO_MUKA,c=sewa perkantoran,2027-03,2600000000.000000
+L2.E5.IDLE,,2027-03,0.000000
+L2.E5.HPP_T,t=ruang sewa ritel,2027-03,2026036563.139403
+L2.E5.HPP_T,t=ruang sewa perkantoran,2027-03,1730634416.530988
+L2.IF.PDPT_INTERNAL,,2027-03,733600000.000000

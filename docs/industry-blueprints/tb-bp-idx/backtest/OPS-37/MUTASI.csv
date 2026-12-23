@@ -1,0 +1,31 @@
+nama,id,lama,baru
+hari siap memakai hari kalender bukan hari kerja,L2.E6.HARI_SIAP,L1.1.HARI_KERJA + ,L1.1.HARI_KAL + 
+tarif per ton dikali tonase bongkar bukan muatan efektif,L3.OPS37.HARGA_TRIP,"L2.E6.MUATAN_EFEKTIF[v,c]","L3.OPS37.TON_BONGKAR[v,c]"
+surcharge hanya dari trip armada sendiri,L2.E6.PDPT_TAMBAHAN,"L2.E6.VOL_BP[v,c]","L2.E6.VOL_SENDIRI[v,c]"
+klaim susut lupa rasio klaim terhadap tarif,L3.OPS37.KLAIM_SUSUT_PCT," * L3.OPS37.PORSI_TANGGUNG[v,c]",
+porsi km kosong lupa perjalanan balik yang dapat muatan,L3.OPS37.KOSONG_BALIK, * (L1.0.SATU - L3.OPS37.ORDER_BALIK_PCT[v]),
+km kosong ditambahkan sebagai persen km bermuatan,L2.E6.JARAK_TOTAL,L2.E6.JARAK_MUAT[v] / (L1.0.SATU - L2.E6.KOSONG_PCT[v]),L2.E6.JARAK_MUAT[v] * (L1.0.SATU + L2.E6.KOSONG_PCT[v])
+ban per km lupa jumlah ban per truk,L3.OPS37.BAN_PER_KM,L3.OPS37.JUMLAH_BAN[v] / ,L1.0.SATU / 
+target stok memakai pemakaian bulan itu bukan bulan berikut,L2.E6.STOK_TARGET,BERIKUT(L2.E6.PAKAI_M[m]),L2.E6.PAKAI_M[m]
+beban input dinilai harga beli bulan itu bukan harga rata-rata,L2.E6.BIAYA_INPUT,L2.E6.HARGA_RATA[m],L2.E6.HARGA_INPUT[m]
+uang jalan dari seluruh trip termasuk trip vendor,L2.E6.BEBAN_UJ,"L2.E6.VOL_SENDIRI[v,c]","L2.E6.VOL_BP[v,c]"
+tarif vendor dikali seluruh trip,L2.E6.SEWA_VENDOR,"L2.E6.VOL_SUBKON[v,c]","L2.E6.VOL_BP[v,c]"
+servis lupa indeks inflasi,L2.E6.BEBAN_SERVIS, * L1.1.IDX_INFL,
+kasbon dibagi hari kerja bukan hari kalender,L2.E6.KASBON_SALDO,L1.1.HARI_KAL,L1.1.HARI_KERJA
+piutang klaim dari biaya darurat bruto,L2.E6.PIUTANG_KLAIM,"JUMLAH_v(L2.E6.KLAIM_PULIH[v]) * MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KAL) + JIKA(BULAN_PERTAMA(L1.1.PERIODE), L1.0.NOL, AWAL(JUMLAH_v(L2.E6.KLAIM_PULIH[v]))","JUMLAH_v(L2.E6.DARURAT[v]) * MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KAL) + JIKA(BULAN_PERTAMA(L1.1.PERIODE), L1.0.NOL, AWAL(JUMLAH_v(L2.E6.DARURAT[v]))"
+laba pelepasan unit tanpa mengurangkan nilai buku,L2.E6.LABA_LEPAS, - L2.E6.BUKU_LEPAS[v],
+penyusutan saldo pembuka unit dari nilai buku bulan lalu,L2.E6.PENY_UNIT_BUKA,L2.E6.UNIT_BUKA_ASAL[v] / L2.E6.UNIT_SISA_UMUR[v],AWAL(L2.E6.ASET_UNIT_SALDO[v]) / L2.E6.UNIT_SISA_UMUR[v]
+pembelian truk tidak masuk dasar PPN masukan,L2.E6.IF_DASAR_PPN_MASUKAN,L2.E6.IF_CAPEX_LAIN,L1.0.NOL
+jam awak lupa jam henti,L3.OPS37.JAM_AWAK_TRIP," + L3.OPS37.JAM_HENTI_TRIP[v,c]",
+upah harian dan premi lupa indeks upah,L2.E6.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+upah awak dibagi menurut unit tersedia bukan kebutuhan awak,L2.E6.UPAH_ARMADA,L2.E6.HC_V[v] / JUMLAH_v(L2.E6.HC_V[v]),L2.E6.UNIT_TERSEDIA[v] / JUMLAH_v(L2.E6.UNIT_TERSEDIA[v])
+asuransi armada lupa dibagi dua belas,L2.E6.POOL_ASURANSI, / L1.0.BULAN_PER_TAHUN,
+tarif bengkel dikali hari jalan bukan unit-hari siap,L2.E6.POOL_BENGKEL_GERAK,JUMLAH_v(L2.E6.UNIT_HARI_SIAP[v]),JUMLAH_v(L2.E6.HARI_JALAN[v])
+bagian mengikuti kegiatan tidak masuk overhead per kelas,L2.E6.OVH_ARMADA, + L2.E6.OVH_GERAK[v],
+utilisasi memakai seluruh trip termasuk trip vendor,L2.E6.HARI_JALAN,L2.E6.VOL_SENDIRI_V[v],L2.E6.VOL_JUAL_V[v]
+cicilan saldo pembuka unit tidak turun sesudah unit dilepas,L2.E6.UNIT_BUKA_ASAL, * (L1.0.SATU - L2.E6.PORSI_LEPAS[v]),
+porsi unit dilepas dibagi seluruh armada bukan unit kelolaan,L2.E6.PORSI_LEPAS,L2.E6.LEPAS_KELOLA[v] / AWAL(L2.E6.UNIT_KELOLA[v]),L2.E6.LEPAS_KELOLA[v] / AWAL(L2.E6.UNIT_AKHIR[v])
+uang jalan ikut akrual utang lain dan PPN masukan,L2.E6.IF_OVH_TUNAI,L2.E6.BEBAN_SERVIS[v] + ,L2.E6.BEBAN_SERVIS[v] + L2.E6.BEBAN_UJ[v] + 
+piutang klaim tanpa sisa klaim bulan lalu,L2.E6.PIUTANG_KLAIM," * MIN(L1.0.SATU, MAKS(L1.0.NOL, L2.E6.HARI_KLAIM - L1.1.HARI_KAL) / AWAL(L1.1.HARI_KAL))", * L1.0.NOL
+porsi klaim bulan itu tidak dibatasi satu,L2.E6.PIUTANG_KLAIM,"MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KAL)",L2.E6.HARI_KLAIM / L1.1.HARI_KAL
+kelebihan hari klaim dibagi hari kalender bulan itu,L2.E6.PIUTANG_KLAIM,AWAL(L1.1.HARI_KAL),L1.1.HARI_KAL

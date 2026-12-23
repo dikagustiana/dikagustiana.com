@@ -1,0 +1,78 @@
+dimensi,lingkup,anggota,atribut
+c,L1,toko bangunan dan distributor,
+c,L1,proyek dan pengembang,
+c,L1,transfer ke lini sanitasi,
+p,E3,ubin keramik,
+p,E3,ubin granit porselen,
+c,E3,toko bangunan dan distributor,
+c,E3,proyek dan pengembang,
+c,E3,transfer ke lini sanitasi,
+s,E3,giling dan spray dryer,L2.E3.BASIS_UPAH=BULANAN
+s,E3,press,L2.E3.BASIS_UPAH=BULANAN
+s,E3,glasir dan dekorasi,L2.E3.BASIS_UPAH=JAM
+s,E3,kiln,L2.E3.BASIS_UPAH=BULANAN
+s,E3,sortir,L2.E3.BASIS_UPAH=BORONG
+m,E3,tanah liat,L3.PRD15.KELOMPOK_BAHAN_E3=BODY
+m,E3,feldspar,L3.PRD15.KELOMPOK_BAHAN_E3=BODY
+m,E3,pasir silika dan frit,L3.PRD15.KELOMPOK_BAHAN_E3=BODY
+m,E3,glasir,L3.PRD15.KELOMPOK_BAHAN_E3=GLASIR
+m,E3,tinta digital,L3.PRD15.KELOMPOK_BAHAN_E3=GLASIR
+m,E3,kemasan dan karton ubin,L3.PRD15.KELOMPOK_BAHAN_E3=KEMASAN
+j,E3,gas,
+j,E3,listrik,
+g,E3,SDM tidak langsung,
+g,E3,staf pabrik,
+g,E3,penyusutan pabrik,
+g,E3,listrik pabrik,
+g,E3,air dan utilitas,
+g,E3,pemeliharaan mesin,
+g,E3,pemeliharaan bangunan,
+g,E3,rumah tangga pabrik,
+g,E3,mutu dan laboratorium,
+g,E3,asuransi pabrik,
+b,E3,ubin grade kedua,
+b,E3,afal dan pecahan,
+p,E2,kloset,
+p,E2,wastafel dan perlengkapan,
+p,E2,paket kloset dan ubin proyek,
+c,E2,toko bangunan dan distributor,
+c,E2,proyek dan pengembang,
+s,E2,slip casting,L2.E2.BASIS_UPAH=BORONG
+s,E2,pengeringan dan rapikan,L2.E2.BASIS_UPAH=JAM
+s,E2,glasir sanitasi,L2.E2.BASIS_UPAH=BULANAN
+s,E2,pembakaran sanitasi,L2.E2.BASIS_UPAH=BULANAN
+s,E2,sortir sanitasi,L2.E2.BASIS_UPAH=BULANAN
+m,E2,slip tanah liat dan kaolin,L3.PRD15.KELOMPOK_BAHAN_E2=SLIP
+m,E2,feldspar dan silika sanitasi,L3.PRD15.KELOMPOK_BAHAN_E2=SLIP
+m,E2,glasir sanitasi,L3.PRD15.KELOMPOK_BAHAN_E2=GLASIR
+m,E2,cetakan gips,L3.PRD15.KELOMPOK_BAHAN_E2=CETAKAN
+m,E2,kemasan sanitasi,L3.PRD15.KELOMPOK_BAHAN_E2=KEMASAN
+m,E2,ubin lantai paket proyek,
+j,E2,gas,
+j,E2,listrik,
+g,E2,SDM tidak langsung,
+g,E2,staf pabrik,
+g,E2,penyusutan pabrik,
+g,E2,listrik pabrik,
+g,E2,air dan utilitas,
+g,E2,pemeliharaan mesin,
+g,E2,pemeliharaan bangunan,
+g,E2,rumah tangga pabrik,
+g,E2,mutu dan laboratorium,
+g,E2,asuransi pabrik,
+k,L1,LANGSUNG,
+k,L1,TIDAK_LANGSUNG,
+k,L1,STAF_PABRIK,
+k,L1,JUAL,
+k,L1,UMUM,
+u,L1,PABRIK,
+u,L1,JUAL,
+u,L1,UMUM,
+d,L1,keuangan dan umum,
+a,L1,lini press dan kiln,L1.11.TUJUAN=PABRIK
+a,L1,kiln sanitasi baru,L1.11.TUJUAN=PABRIK
+a,L1,truk pengiriman,L1.11.TUJUAN=JUAL
+a,L1,peralatan kantor,L1.11.TUJUAN=UMUM
+l,L1,gudang barang jadi sewaan,L1.12.TUJUAN_SEWA=PABRIK
+f,L1,kredit investasi,L1.12.JENIS=BERJANGKA
+f,L1,rekening koran,L1.12.JENIS=REVOLVER

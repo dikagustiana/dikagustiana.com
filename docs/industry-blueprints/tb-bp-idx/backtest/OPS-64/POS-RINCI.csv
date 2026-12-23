@@ -1,0 +1,41 @@
+id,dimensi,satuan,label_id
+L2.E9.PDPT_JASA,c,Rp,Pendapatan jasa manajemen
+L2.E9.BEBAN_BERSAMA,-,Rp,Beban SDM dan penyusutan bersama yang dipikul engine
+L2.E9.BEBAN_PENDUKUNG,-,Rp,Beban jasa pendukung investasi setelah indeks inflasi
+L3.OPS64.LEMBAR_BELI_MODEL,b,lembar,Lembar dibeli dari anggaran dan harga
+L2.E9.LEMBAR_AKHIR,b,lembar,Lembar dimiliki akhir bulan
+L3.OPS64.PERSEN_DIMILIKI,b,%,Persentase kepemilikan dari lembar dimiliki
+L2.E9.HARGA_AKUIS,b,Rp,Harga akuisisi (lembar × harga)
+L3.OPS64.TRANS_MODEL,b,Rp,Biaya transaksi dari anggaran
+L2.E9.KAS_AKUIS,b,Rp,Kas akuisisi dikapitalisasi
+L2.E9.BEBAN_TRANS,b,Rp,Beban biaya transaksi investasi NW_LR
+L3.OPS64.DPS_MODEL,b,Rp/lembar,"Dividen per lembar dari laba, rasio pembayaran, dan lembar beredar"
+L2.E9.DIVIDEN,b,Rp,Dividen diumumkan (lembar × dividen per lembar)
+L2.E9.DIV_PDPT,b,Rp,"Dividen sebagai pendapatan (BIAYA, NW_LR, NW_OCI)"
+L2.E9.DIV_POTONG,b,Rp,Dividen pengurang nilai tercatat (EKUITAS)
+L2.E9.PIUT_DIV,b,Rp,Piutang dividen
+L2.E9.KAS_DIV,b,Rp,Kas dividen diterima
+L2.E9.BAGIAN_LABA,b,Rp,Bagian laba asosiasi dan ventura bersama
+L2.E9.HASIL_LEPAS,b,Rp,Hasil pelepasan (lembar × harga jual)
+L2.E9.PORSI_LEPAS,b,%,Porsi nilai tercatat yang dilepas
+L2.E9.LABA_LEPAS,b,Rp,Laba (rugi) pelepasan ke laba rugi
+L2.E9.UBAH_LR,b,Rp,Perubahan nilai wajar ke laba rugi (NW_LR)
+L2.E9.OCI_NW,b,Rp,OCI investasi nilai wajar termasuk selisih pelepasan
+L2.E9.BUNGA_SURAT,b,Rp,Bunga obligasi dan surat utang
+L3.OPS64.PENURUNAN_MODEL,b,Rp,Penurunan nilai (tercatat dikurangi terpulihkan)
+L2.E9.BEBAN_PENURUNAN,b,Rp,Beban penurunan nilai penyertaan
+L2.E9.NILAI_PNY,b,Rp,Nilai tercatat penyertaan (BIAYA dan EKUITAS)
+L2.E9.NILAI_NW,b,Rp,Nilai tercatat investasi nilai wajar (NW_LR dan NW_OCI)
+L2.E9.POKOK,q,Rp,Saldo pokok pinjaman kepada entitas anak
+L3.OPS64.SUKU_MODEL,q,%,Suku bunga efektif pinjaman anak (acuan dan margin)
+L2.E9.BUNGA_ANAK,q,Rp,Bunga pinjaman kepada entitas anak
+L2.E9.CKPN_SALDO,q,Rp,Cadangan kerugian kredit pinjaman anak
+L2.E9.BEBAN_CKPN,q,Rp,Beban kerugian kredit pinjaman anak
+L2.E9.TITIPAN_SALDO,-,Rp,Saldo utang pihak berelasi (titipan kas)
+L2.E9.HASIL_BURSA,b,Rp,Hasil pelepasan melalui bursa
+L2.E9.PPH_FINAL_HITUNG,-,Rp,Beban PPh final diakui
+L2.E9.KOREKSI_TOTAL,-,Rp,Koreksi fiskal dari investasi
+L2.E9.PDPT_INV_TOTAL,-,Rp,Pendapatan investasi neto
+L2.E9.KAS_TERIMA_OPS,-,Rp,Kas diterima dari investasi di operasi
+L2.E9.ARUS_INVESTASI,-,Rp,Arus kas investasi neto engine
+L2.E9.INVESTASI_TOTAL,-,Rp,"Saldo investasi, piutang dividen, dan pinjaman ke anak"

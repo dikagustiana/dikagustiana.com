@@ -1,0 +1,388 @@
+id,indeks,periode,nilai
+L1.1.STATUS,,*,BP
+L1.1.HARI_LIBUR,,2027-01,6
+L1.1.HARI_LIBUR,,2027-02,5
+L1.1.HARI_LIBUR,,2027-03,5
+L1.1.INFLASI,,2027-01,0.004
+L1.1.INFLASI,,2027-02,0.004
+L1.1.INFLASI,,2027-03,0.004
+L1.1.NAIK_UPAH,,2027-01,0.06
+L2.E2.VOL_JUAL,p=ember dan tutup|c=distributor dan grosir,2027-01,44000
+L2.E2.VOL_JUAL,p=ember dan tutup|c=distributor dan grosir,2027-02,35000
+L2.E2.VOL_JUAL,p=ember dan tutup|c=distributor dan grosir,2027-03,58000
+L2.E2.VOL_JUAL,p=ember dan tutup|c=pabrik pengguna kemasan,2027-01,17600
+L2.E2.VOL_JUAL,p=ember dan tutup|c=pabrik pengguna kemasan,2027-02,14000
+L2.E2.VOL_JUAL,p=ember dan tutup|c=pabrik pengguna kemasan,2027-03,23200
+L2.E2.VOL_JUAL,p=ember dan tutup|c=ritel modern,2027-01,26400
+L2.E2.VOL_JUAL,p=ember dan tutup|c=ritel modern,2027-02,21000
+L2.E2.VOL_JUAL,p=ember dan tutup|c=ritel modern,2027-03,34800
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=distributor dan grosir,2027-01,60000
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=distributor dan grosir,2027-02,51000
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=distributor dan grosir,2027-03,75000
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-01,120000
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-02,102000
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=pabrik pengguna kemasan,2027-03,150000
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=ritel modern,2027-01,20000
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=ritel modern,2027-02,17000
+L2.E2.VOL_JUAL,p=botol dan jeriken|c=ritel modern,2027-03,25000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=distributor dan grosir,2027-01,360000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=distributor dan grosir,2027-02,300000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=distributor dan grosir,2027-03,390000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=pabrik pengguna kemasan,2027-01,600000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=pabrik pengguna kemasan,2027-02,500000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=pabrik pengguna kemasan,2027-03,650000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=ritel modern,2027-01,240000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=ritel modern,2027-02,200000
+L2.E2.VOL_JUAL,p=kantong film cetak|c=ritel modern,2027-03,260000
+L2.E2.KLAIM_PCT,p=botol dan jeriken|c=pabrik pengguna kemasan,*,0.005
+L2.E2.KLAIM_PCT,p=kantong film cetak|c=pabrik pengguna kemasan,*,0.005
+L3.PRD17.HARGA_KONVERSI,p=ember dan tutup,*,5400
+L3.PRD17.HARGA_KONVERSI,p=botol dan jeriken,*,2300
+L3.PRD17.HARGA_KONVERSI,p=kantong film cetak,*,600
+L3.PRD17.PASS_THROUGH,p=ember dan tutup,*,1
+L3.PRD17.PASS_THROUGH,p=botol dan jeriken,*,0.8
+L3.PRD17.PASS_THROUGH,p=kantong film cetak,*,1
+L3.PRD17.DISKON_KANAL,c=distributor dan grosir,*,0.06
+L3.PRD17.DISKON_KANAL,c=pabrik pengguna kemasan,*,0.02
+L3.PRD17.DISKON_KANAL,c=ritel modern,*,0.1
+L3.PRD17.RETUR_KANAL,p=ember dan tutup|c=distributor dan grosir,*,0.01
+L3.PRD17.RETUR_KANAL,p=ember dan tutup|c=pabrik pengguna kemasan,*,0.005
+L3.PRD17.RETUR_KANAL,p=ember dan tutup|c=ritel modern,*,0.02
+L3.PRD17.RETUR_KANAL,p=botol dan jeriken|c=distributor dan grosir,*,0.01
+L3.PRD17.RETUR_KANAL,p=botol dan jeriken|c=pabrik pengguna kemasan,*,0.005
+L3.PRD17.RETUR_KANAL,p=botol dan jeriken|c=ritel modern,*,0.02
+L3.PRD17.RETUR_KANAL,p=kantong film cetak|c=distributor dan grosir,*,0.01
+L3.PRD17.RETUR_KANAL,p=kantong film cetak|c=pabrik pengguna kemasan,*,0.005
+L3.PRD17.RETUR_KANAL,p=kantong film cetak|c=ritel modern,*,0.02
+L3.PRD17.AFAL_JUAL_PCT,p=ember dan tutup,*,0.4
+L3.PRD17.AFAL_JUAL_PCT,p=botol dan jeriken,*,0.3
+L3.PRD17.AFAL_JUAL_PCT,p=kantong film cetak,*,0.5
+L3.PRD17.NRV_AFAL,p=ember dan tutup,*,1800
+L3.PRD17.NRV_AFAL,p=botol dan jeriken,*,600
+L3.PRD17.NRV_AFAL,p=kantong film cetak,*,60
+L3.PRD17.GRUP_STASIUN,s=pencampuran,*,LAIN
+L3.PRD17.BASIS_UPAH_L3,s=pencampuran,*,BULANAN
+L3.PRD17.LINI_L3,s=pencampuran,*,1
+L3.PRD17.SHIFT_L3,s=pencampuran,*,2
+L3.PRD17.JAM_SHIFT_L3,s=pencampuran,*,7.5
+L3.PRD17.KAP_JAM_L3,s=pencampuran,*,400000
+L3.PRD17.HENTI_LAIN_PCT,s=pencampuran,*,0.05
+L3.PRD17.ORANG_LINI,s=pencampuran,*,2
+L3.PRD17.GRUP_STASIUN,s=molding,*,SIKLUS
+L3.PRD17.BASIS_UPAH_L3,s=molding,*,BULANAN
+L3.PRD17.LINI_L3,s=molding,*,3
+L3.PRD17.SHIFT_L3,s=molding,*,2
+L3.PRD17.JAM_SHIFT_L3,s=molding,*,7.5
+L3.PRD17.KAP_JAM_L3,s=molding,*,400
+L3.PRD17.HENTI_LAIN_PCT,s=molding,*,0.06
+L3.PRD17.ORANG_LINI,s=molding,*,2
+L3.PRD17.SETUP_JAM,s=molding,*,3
+L3.PRD17.SETUP_KALI,s=molding,*,20
+L3.PRD17.GRUP_STASIUN,s=ekstrusi film,*,LAIN
+L3.PRD17.BASIS_UPAH_L3,s=ekstrusi film,*,BULANAN
+L3.PRD17.LINI_L3,s=ekstrusi film,*,1
+L3.PRD17.SHIFT_L3,s=ekstrusi film,*,2
+L3.PRD17.JAM_SHIFT_L3,s=ekstrusi film,*,7.5
+L3.PRD17.KAP_JAM_L3,s=ekstrusi film,*,14000
+L3.PRD17.HENTI_LAIN_PCT,s=ekstrusi film,*,0.05
+L3.PRD17.ORANG_LINI,s=ekstrusi film,*,2
+L3.PRD17.SETUP_JAM,s=ekstrusi film,*,2
+L3.PRD17.SETUP_KALI,s=ekstrusi film,*,6
+L3.PRD17.GRUP_STASIUN,s=cetak dan laminasi,*,LAIN
+L3.PRD17.BASIS_UPAH_L3,s=cetak dan laminasi,*,BULANAN
+L3.PRD17.LINI_L3,s=cetak dan laminasi,*,1
+L3.PRD17.SHIFT_L3,s=cetak dan laminasi,*,2
+L3.PRD17.JAM_SHIFT_L3,s=cetak dan laminasi,*,7.5
+L3.PRD17.KAP_JAM_L3,s=cetak dan laminasi,*,12000
+L3.PRD17.HENTI_LAIN_PCT,s=cetak dan laminasi,*,0.06
+L3.PRD17.ORANG_LINI,s=cetak dan laminasi,*,3
+L3.PRD17.SETUP_JAM,s=cetak dan laminasi,*,4
+L3.PRD17.SETUP_KALI,s=cetak dan laminasi,*,12
+L3.PRD17.GRUP_STASIUN,s=potong dan kantong,*,LAIN
+L3.PRD17.BASIS_UPAH_L3,s=potong dan kantong,*,BORONG
+L3.PRD17.LINI_L3,s=potong dan kantong,*,2
+L3.PRD17.SHIFT_L3,s=potong dan kantong,*,2
+L3.PRD17.JAM_SHIFT_L3,s=potong dan kantong,*,7.5
+L3.PRD17.KAP_JAM_L3,s=potong dan kantong,*,9000
+L3.PRD17.HENTI_LAIN_PCT,s=potong dan kantong,*,0.05
+L3.PRD17.ORANG_LINI,s=potong dan kantong,*,2
+L3.PRD17.SETUP_JAM,s=potong dan kantong,*,1
+L3.PRD17.SETUP_KALI,s=potong dan kantong,*,8
+L3.PRD17.GRUP_STASIUN,s=uji dan kemas,*,LAIN
+L3.PRD17.BASIS_UPAH_L3,s=uji dan kemas,*,BORONG
+L3.PRD17.LINI_L3,s=uji dan kemas,*,1
+L3.PRD17.SHIFT_L3,s=uji dan kemas,*,2
+L3.PRD17.JAM_SHIFT_L3,s=uji dan kemas,*,7.5
+L3.PRD17.KAP_JAM_L3,s=uji dan kemas,*,160000
+L3.PRD17.HENTI_LAIN_PCT,s=uji dan kemas,*,0.04
+L3.PRD17.ORANG_LINI,s=uji dan kemas,*,5
+L2.E2.SHIFT_CADANGAN,s=molding,*,1
+L2.E2.BIAYA_SHIFT_DASAR,s=molding,*,42000000
+L2.E2.HC_HARIAN,,*,14
+L3.PRD17.UTIL_NORMAL,,*,0.85
+L2.E2.TIDAK_LEWAT,p=ember dan tutup|s=ekstrusi film,*,YA
+L2.E2.TIDAK_LEWAT,p=ember dan tutup|s=cetak dan laminasi,*,YA
+L2.E2.TIDAK_LEWAT,p=ember dan tutup|s=potong dan kantong,*,YA
+L2.E2.TIDAK_LEWAT,p=botol dan jeriken|s=ekstrusi film,*,YA
+L2.E2.TIDAK_LEWAT,p=botol dan jeriken|s=cetak dan laminasi,*,YA
+L2.E2.TIDAK_LEWAT,p=botol dan jeriken|s=potong dan kantong,*,YA
+L2.E2.TIDAK_LEWAT,p=kantong film cetak|s=molding,*,YA
+L3.PRD17.CAVITY_AKTIF,p=ember dan tutup,*,2
+L3.PRD17.CAVITY_AKTIF,p=botol dan jeriken,*,4
+L3.PRD17.WAKTU_SIKLUS,p=ember dan tutup,*,0.0125
+L3.PRD17.WAKTU_SIKLUS,p=botol dan jeriken,*,0.0055
+L3.PRD17.JAM_MESIN_LAIN,p=ember dan tutup|s=pencampuran,*,0.0002
+L3.PRD17.JAM_MESIN_LAIN,p=botol dan jeriken|s=pencampuran,*,0.00008
+L3.PRD17.JAM_MESIN_LAIN,p=kantong film cetak|s=pencampuran,*,0.000006
+L3.PRD17.JAM_MESIN_LAIN,p=kantong film cetak|s=ekstrusi film,*,0.00008
+L3.PRD17.JAM_MESIN_LAIN,p=kantong film cetak|s=cetak dan laminasi,*,0.00009
+L3.PRD17.JAM_MESIN_LAIN,p=kantong film cetak|s=potong dan kantong,*,0.00011
+L3.PRD17.JAM_MESIN_LAIN,p=ember dan tutup|s=uji dan kemas,*,0.000012
+L3.PRD17.JAM_MESIN_LAIN,p=botol dan jeriken|s=uji dan kemas,*,0.000008
+L3.PRD17.JAM_MESIN_LAIN,p=kantong film cetak|s=uji dan kemas,*,0.000005
+L3.PRD17.JAM_ORANG_STD,p=ember dan tutup|s=pencampuran,*,0.0008
+L3.PRD17.JAM_ORANG_STD,p=botol dan jeriken|s=pencampuran,*,0.0003
+L3.PRD17.JAM_ORANG_STD,p=kantong film cetak|s=pencampuran,*,0.00002
+L3.PRD17.JAM_ORANG_STD,p=ember dan tutup|s=molding,*,0.006
+L3.PRD17.JAM_ORANG_STD,p=botol dan jeriken|s=molding,*,0.003
+L3.PRD17.JAM_ORANG_STD,p=kantong film cetak|s=ekstrusi film,*,0.0003
+L3.PRD17.JAM_ORANG_STD,p=kantong film cetak|s=cetak dan laminasi,*,0.0005
+L3.PRD17.JAM_ORANG_STD,p=kantong film cetak|s=potong dan kantong,*,0.0009
+L3.PRD17.JAM_ORANG_STD,p=ember dan tutup|s=uji dan kemas,*,0.003
+L3.PRD17.JAM_ORANG_STD,p=botol dan jeriken|s=uji dan kemas,*,0.0015
+L3.PRD17.JAM_ORANG_STD,p=kantong film cetak|s=uji dan kemas,*,0.0006
+L3.PRD17.REJECT_STASIUN,p=ember dan tutup|s=molding,*,0.03
+L3.PRD17.REJECT_STASIUN,p=ember dan tutup|s=uji dan kemas,*,0.01
+L3.PRD17.REJECT_STASIUN,p=botol dan jeriken|s=molding,*,0.04
+L3.PRD17.REJECT_STASIUN,p=botol dan jeriken|s=uji dan kemas,*,0.01
+L3.PRD17.REJECT_STASIUN,p=kantong film cetak|s=ekstrusi film,*,0.03
+L3.PRD17.REJECT_STASIUN,p=kantong film cetak|s=cetak dan laminasi,*,0.04
+L3.PRD17.REJECT_STASIUN,p=kantong film cetak|s=potong dan kantong,*,0.03
+L3.PRD17.REJECT_STASIUN,p=kantong film cetak|s=uji dan kemas,*,0.01
+L3.PRD17.TARIF_BORONG_L3,s=uji dan kemas,*,14
+L3.PRD17.TARIF_BORONG_L3,s=potong dan kantong,*,20
+L1.9.TARIF_JAM_HARIAN,,*,22000
+L3.PRD17.GRAM_PCS,p=ember dan tutup,*,350
+L3.PRD17.GRAM_PCS,p=botol dan jeriken,*,120
+L3.PRD17.GRAM_PCS,p=kantong film cetak,*,11.5
+L3.PRD17.PORSI_CAMPURAN,p=ember dan tutup|m=resin,*,0.97
+L3.PRD17.PORSI_CAMPURAN,p=ember dan tutup|m=masterbatch,*,0.03
+L3.PRD17.PORSI_CAMPURAN,p=botol dan jeriken|m=resin,*,0.98
+L3.PRD17.PORSI_CAMPURAN,p=botol dan jeriken|m=masterbatch,*,0.02
+L3.PRD17.PORSI_CAMPURAN,p=kantong film cetak|m=resin,*,0.99
+L3.PRD17.PORSI_CAMPURAN,p=kantong film cetak|m=masterbatch,*,0.01
+L3.PRD17.REGRIND_PCT,p=ember dan tutup,*,0.08
+L3.PRD17.REGRIND_PCT,p=botol dan jeriken,*,0.05
+L3.PRD17.REGRIND_PCT,p=kantong film cetak,*,0.03
+L3.PRD17.TINTA_PCS,p=kantong film cetak,*,0.0004
+L3.PRD17.PEREKAT_PCS,p=kantong film cetak,*,0.00015
+L3.PRD17.FILM_LAMINASI_PCS,p=kantong film cetak,*,0.12
+L3.PRD17.SELISIH_PAKAI_STD,m=resin,*,0.01
+L3.PRD17.SELISIH_PAKAI_STD,m=masterbatch,*,0.02
+L3.PRD17.SELISIH_PAKAI_STD,m=tinta cetak,*,0.03
+L3.PRD17.SELISIH_PAKAI_STD,m=film laminasi,*,0.02
+L3.PRD17.SELISIH_PAKAI_STD,m=perekat,*,0.03
+L3.PRD17.KELOMPOK_BAHAN,m=resin,*,CAMPURAN
+L2.E2.BASIS_PAKAI,m=resin,*,MASUK
+L3.PRD17.KELOMPOK_BAHAN,m=masterbatch,*,CAMPURAN
+L2.E2.BASIS_PAKAI,m=masterbatch,*,MASUK
+L3.PRD17.KELOMPOK_BAHAN,m=tinta cetak,*,PENOLONG
+L2.E2.BASIS_PAKAI,m=tinta cetak,*,PROSES
+L3.PRD17.KELOMPOK_BAHAN,m=film laminasi,*,LAMINASI
+L2.E2.BASIS_PAKAI,m=film laminasi,*,PROSES
+L3.PRD17.KELOMPOK_BAHAN,m=perekat,*,PENOLONG
+L2.E2.BASIS_PAKAI,m=perekat,*,PROSES
+L2.E2.STASIUN_PROSES,s=cetak dan laminasi,*,YA
+L3.PRD17.TEBAL_FILM,p=kantong film cetak,*,50
+L3.PRD17.DENSITAS_RESIN,m=resin,*,0.92
+L3.PRD17.LUAS_FILM_PCS,p=kantong film cetak,*,0.25
+L3.PRD17.HARGA_PO,m=resin,2027-01,18500
+L3.PRD17.HARGA_PO,m=resin,2027-02,19300
+L3.PRD17.HARGA_PO,m=resin,2027-03,19000
+L3.PRD17.ONGKOS_ANGKUT,m=resin,*,250
+L3.PRD17.POTONGAN_LOT,m=resin,*,0.005
+L3.PRD17.SUSUT_TERIMA,m=resin,*,0.003
+L3.PRD17.HARI_STOK,m=resin,*,15
+L3.PRD17.HARGA_PO,m=masterbatch,*,45000
+L3.PRD17.ONGKOS_ANGKUT,m=masterbatch,*,400
+L3.PRD17.POTONGAN_LOT,m=masterbatch,*,0.01
+L3.PRD17.HARI_STOK,m=masterbatch,*,30
+L3.PRD17.HARGA_PO,m=tinta cetak,*,85000
+L3.PRD17.ONGKOS_ANGKUT,m=tinta cetak,*,600
+L3.PRD17.SUSUT_TERIMA,m=tinta cetak,*,0.005
+L3.PRD17.HARI_STOK,m=tinta cetak,*,25
+L3.PRD17.HARGA_PO,m=film laminasi,*,900
+L3.PRD17.ONGKOS_ANGKUT,m=film laminasi,*,10
+L3.PRD17.POTONGAN_LOT,m=film laminasi,*,0.01
+L3.PRD17.SUSUT_TERIMA,m=film laminasi,*,0.02
+L3.PRD17.HARI_STOK,m=film laminasi,*,30
+L3.PRD17.HARGA_PO,m=perekat,*,42000
+L3.PRD17.ONGKOS_ANGKUT,m=perekat,*,500
+L3.PRD17.SUSUT_TERIMA,m=perekat,*,0.005
+L3.PRD17.HARI_STOK,m=perekat,*,30
+L3.PRD17.ENERGI_STD,p=ember dan tutup|s=molding|j=listrik,*,0.35
+L3.PRD17.ENERGI_STD,p=botol dan jeriken|s=molding|j=listrik,*,0.12
+L3.PRD17.ENERGI_STD,p=ember dan tutup|s=pencampuran|j=listrik,*,0.01
+L3.PRD17.ENERGI_STD,p=botol dan jeriken|s=pencampuran|j=listrik,*,0.004
+L3.PRD17.ENERGI_STD,p=kantong film cetak|s=pencampuran|j=listrik,*,0.0004
+L3.PRD17.ENERGI_STD,p=kantong film cetak|s=ekstrusi film|j=listrik,*,0.012
+L3.PRD17.ENERGI_STD,p=kantong film cetak|s=cetak dan laminasi|j=listrik,*,0.003
+L3.PRD17.ENERGI_STD,p=kantong film cetak|s=cetak dan laminasi|j=gas,*,0.0008
+L3.PRD17.ENERGI_STD,p=kantong film cetak|s=potong dan kantong|j=listrik,*,0.002
+L3.PRD17.ENERGI_STD,p=ember dan tutup|s=uji dan kemas|j=listrik,*,0.004
+L3.PRD17.ENERGI_STD,p=botol dan jeriken|s=uji dan kemas|j=listrik,*,0.002
+L3.PRD17.ENERGI_STD,p=kantong film cetak|s=uji dan kemas|j=listrik,*,0.0002
+L3.PRD17.HARGA_ENERGI_L3,j=listrik,*,1450
+L3.PRD17.HARGA_ENERGI_L3,j=gas,*,6500
+L3.PRD17.HARI_FG,p=ember dan tutup,*,15
+L3.PRD17.HARI_FG,p=botol dan jeriken,*,10
+L3.PRD17.HARI_FG,p=kantong film cetak,*,12
+L3.PRD17.HARI_BDP,p=ember dan tutup,*,1
+L3.PRD17.HARI_BDP,p=botol dan jeriken,*,1
+L3.PRD17.HARI_BDP,p=kantong film cetak,*,2
+L2.E2.LUAS_PRODUK,p=ember dan tutup,*,400
+L2.E2.LUAS_PRODUK,p=botol dan jeriken,*,250
+L2.E2.LUAS_PRODUK,p=kantong film cetak,*,350
+L3.PRD17.UMUR_SHOT,p=ember dan tutup,*,500000
+L3.PRD17.UMUR_SHOT,p=botol dan jeriken,*,800000
+L3.PRD17.UMUR_SHOT,p=kantong film cetak,*,3000000
+L3.PRD17.PORSI_CETAKAN,p=ember dan tutup,*,0.5
+L3.PRD17.PORSI_CETAKAN,p=botol dan jeriken,*,0.35
+L3.PRD17.PORSI_CETAKAN,p=kantong film cetak,*,0.15
+L3.PRD17.KELAS_CETAKAN,a=cetakan dan silinder cetak,*,CETAKAN
+L2.E2.PORSI_BERSAMA,,*,1
+L2.E2.POOL_LISTRIK_DASAR,,*,35000000
+L2.E2.POOL_AIR_DASAR,,*,12000000
+L2.E2.POOL_PEML_MESIN_DASAR,,*,30000000
+L2.E2.POOL_PEML_BANG_DASAR,,*,8000000
+L2.E2.POOL_RT_PABRIK_DASAR,,*,6000000
+L2.E2.POOL_MUTU_DASAR,,*,10000000
+L2.E2.POOL_ASURANSI_PABRIK_DASAR,,*,5000000
+L2.E2.POOL_LISTRIK_TARIF,,*,25000
+L2.E2.POOL_AIR_TARIF,,*,3000
+L2.E2.POOL_PEML_MESIN_TARIF,,*,15000
+L3.PRD17.POOL_VAR_L3,g=listrik pabrik,*,0.5
+L3.PRD17.POOL_VAR_L3,g=air dan utilitas,*,0.4
+L3.PRD17.POOL_VAR_L3,g=pemeliharaan mesin,*,0.3
+L1.9.HC_DASAR,k=LANGSUNG,*,30
+L1.9.GAJI_POKOK,k=LANGSUNG,*,4300000
+L1.9.TUNJANGAN,k=LANGSUNG,*,400000
+L1.9.LEMBUR_PCT,k=LANGSUNG,*,0.1
+L1.9.FAKTOR_THR,k=LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=LANGSUNG,*,1
+L1.9.HC_DASAR,k=TIDAK_LANGSUNG,*,10
+L1.9.GAJI_POKOK,k=TIDAK_LANGSUNG,*,4000000
+L1.9.TUNJANGAN,k=TIDAK_LANGSUNG,*,300000
+L1.9.LEMBUR_PCT,k=TIDAK_LANGSUNG,*,0.05
+L1.9.FAKTOR_THR,k=TIDAK_LANGSUNG,*,1
+L1.9.FAKTOR_BONUS,k=TIDAK_LANGSUNG,*,1
+L1.9.HC_DASAR,k=STAF_PABRIK,*,6
+L1.9.GAJI_POKOK,k=STAF_PABRIK,*,7500000
+L1.9.TUNJANGAN,k=STAF_PABRIK,*,1000000
+L1.9.FAKTOR_THR,k=STAF_PABRIK,*,1
+L1.9.FAKTOR_BONUS,k=STAF_PABRIK,*,1
+L1.9.HC_DASAR,k=JUAL,*,8
+L1.9.GAJI_POKOK,k=JUAL,*,5500000
+L1.9.TUNJANGAN,k=JUAL,*,1200000
+L1.9.FAKTOR_THR,k=JUAL,*,1
+L1.9.FAKTOR_BONUS,k=JUAL,*,1
+L1.9.HC_DASAR,k=UMUM,*,7
+L1.9.GAJI_POKOK,k=UMUM,*,8500000
+L1.9.TUNJANGAN,k=UMUM,*,2000000
+L1.9.FAKTOR_THR,k=UMUM,*,1
+L1.9.FAKTOR_BONUS,k=UMUM,*,1
+L1.9.BULAN_THR,,*,3
+L1.9.BULAN_BONUS,,*,12
+L1.9.TARIF_KES,,*,0.04
+L1.9.BATAS_KES,,*,12000000
+L1.9.TARIF_JHT,,*,0.037
+L1.9.TARIF_JKK,,*,0.0024
+L1.9.TARIF_JKM,,*,0.003
+L1.9.TARIF_JP,,*,0.02
+L1.9.BATAS_JP,,*,10000000
+L1.9.HARI_BAYAR_GAJI,,*,5
+L1.9.HARI_BAYAR_BPJS,,*,10
+L1.12.HARI_AKRUAL,,*,5
+L1.9.IMBALAN_KERJA,,*,6000000
+L1.9.BAYAR_PESANGON,,2027-02,9000000
+L1.10.SEWA_KANTOR_DASAR,d=keuangan dan umum,*,9000000
+L1.10.PROFESIONAL_DASAR,d=keuangan dan umum,*,15000000
+L1.10.ATK_DASAR,d=keuangan dan umum,*,2000000
+L1.8.KIRIM_UNIT,c=distributor dan grosir,*,30
+L1.8.KIRIM_UNIT,c=pabrik pengguna kemasan,*,45
+L1.8.KIRIM_UNIT,c=ritel modern,*,40
+L1.8.KOMISI_PCT,c=distributor dan grosir,*,0.01
+L1.8.PROMOSI_DASAR,,*,20000000
+L1.8.LISTING,c=ritel modern,*,8000000
+L1.14.DSO,c=distributor dan grosir,*,30
+L1.14.CKPN_PCT,c=distributor dan grosir,*,0.01
+L1.13.PORSI_KENA_PPN,c=distributor dan grosir,*,1
+L1.14.DSO,c=pabrik pengguna kemasan,*,45
+L1.14.CKPN_PCT,c=pabrik pengguna kemasan,*,0.01
+L1.13.PORSI_KENA_PPN,c=pabrik pengguna kemasan,*,1
+L1.14.DSO,c=ritel modern,*,60
+L1.14.CKPN_PCT,c=ritel modern,*,0.02
+L1.13.PORSI_KENA_PPN,c=ritel modern,*,1
+L1.14.DPO_BAHAN,,*,30
+L1.14.DPO_LAIN,,*,20
+L1.13.TARIF_PPN,,*,0.11
+L1.13.PORSI_PPN_MASUKAN,,*,0.9
+L1.13.TARIF_PPH,,*,0.22
+L1.13.KOREKSI,,2027-01,3000000
+L1.13.PPH25,,2027-01,12000000
+L1.15.PDPT_BUNGA,,2027-01,400000
+L1.13.KOREKSI,,2027-02,3000000
+L1.13.PPH25,,2027-02,12000000
+L1.15.PDPT_BUNGA,,2027-02,400000
+L1.13.KOREKSI,,2027-03,3000000
+L1.13.PPH25,,2027-03,12000000
+L1.15.PDPT_BUNGA,,2027-03,400000
+L1.15.LAIN_LAIN,,2027-02,1500000
+L1.13.DIVIDEN,,2027-03,300000000
+L1.11.TUJUAN,a=mesin injeksi dan tiup,*,PABRIK
+L1.11.UMUR,a=mesin injeksi dan tiup,*,120
+L1.11.TGL,a=mesin injeksi dan tiup,*,2021-01
+L1.11.HARGA_AWAL,a=mesin injeksi dan tiup,*,2400000000
+L1.11.AKUM_AWAL,a=mesin injeksi dan tiup,*,1440000000
+L1.11.TUJUAN,a=cetakan dan silinder cetak,*,PABRIK
+L1.11.UMUR,a=cetakan dan silinder cetak,*,60
+L1.11.TGL,a=cetakan dan silinder cetak,*,2024-01
+L1.11.HARGA_AWAL,a=cetakan dan silinder cetak,*,900000000
+L1.11.AKUM_AWAL,a=cetakan dan silinder cetak,*,540000000
+L1.11.TUJUAN,a=mesin ekstrusi baru,*,PABRIK
+L1.11.UMUR,a=mesin ekstrusi baru,*,96
+L1.11.NILAI_SISA,a=mesin ekstrusi baru,*,40000000
+L1.11.TUJUAN,a=kendaraan distribusi,*,JUAL
+L1.11.UMUR,a=kendaraan distribusi,*,96
+L1.11.NILAI_SISA,a=kendaraan distribusi,*,72000000
+L1.11.TGL,a=kendaraan distribusi,*,2023-01
+L1.11.HARGA_AWAL,a=kendaraan distribusi,*,360000000
+L1.11.AKUM_AWAL,a=kendaraan distribusi,*,144000000
+L1.11.TUJUAN,a=peralatan kantor,*,UMUM
+L1.11.UMUR,a=peralatan kantor,*,36
+L1.11.TGL,a=peralatan kantor,*,2025-07
+L1.11.HARGA_AWAL,a=peralatan kantor,*,48000000
+L1.11.AKUM_AWAL,a=peralatan kantor,*,24000000
+L1.11.CAPEX,a=mesin ekstrusi baru,2027-01,400000000
+L1.11.CAPEX,a=mesin ekstrusi baru,2027-02,200000000
+L1.11.BULAN_SIAP,a=mesin ekstrusi baru,*,2027-02
+L1.11.BULAN_LEPAS,a=kendaraan distribusi,*,2027-03
+L1.11.HASIL_JUAL,a=kendaraan distribusi,2027-03,230000000
+L1.12.TUJUAN_SEWA,l=gudang barang jadi,*,PABRIK
+L1.12.MULAI_SEWA,l=gudang barang jadi,*,2027-02
+L1.12.MASA_SEWA,l=gudang barang jadi,*,24
+L1.12.DISKONTO,l=gudang barang jadi,*,0.12
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-02,15000000
+L1.12.BAYAR_SEWA,l=gudang barang jadi,2027-03,15000000
+L1.12.PREPAID_BAYAR,,2027-01,24000000
+L1.12.MASA_MANFAAT,,*,12
+L1.12.JENIS,f=kredit investasi,*,BERJANGKA
+L1.12.JENIS,f=rekening koran,*,REVOLVER
+L1.12.BUNGA_PCT,f=kredit investasi,*,0.11
+L1.12.BUNGA_PCT,f=rekening koran,*,0.14
+L1.12.CAIR,f=kredit investasi,2027-01,300000000
+L1.12.ANGSURAN,f=kredit investasi,2027-01,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-02,25000000
+L1.12.ANGSURAN,f=kredit investasi,2027-03,25000000
+L1.12.PLAFON,f=rekening koran,*,1000000000
+L1.12.KAS_MIN,,*,400000000

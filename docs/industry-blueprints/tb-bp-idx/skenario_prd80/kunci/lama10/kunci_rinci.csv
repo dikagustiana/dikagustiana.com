@@ -1,0 +1,502 @@
+id,indeks,periode,nilai
+L2.E3.INPUT_STASIUN,p=produk ringan|s=unit proses utama,2027-01,28130.508440
+L2.E3.INPUT_STASIUN,p=produk ringan|s=blending dan tangki penerima,2027-01,25880.067765
+L2.E3.INPUT_STASIUN,p=produk ringan|s=unit amonia dan urea,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=produk tengah|s=unit proses utama,2027-01,41699.687393
+L2.E3.INPUT_STASIUN,p=produk tengah|s=blending dan tangki penerima,2027-01,38363.712402
+L2.E3.INPUT_STASIUN,p=produk tengah|s=unit amonia dan urea,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=produk berat|s=unit proses utama,2027-01,19092.691348
+L2.E3.INPUT_STASIUN,p=produk berat|s=blending dan tangki penerima,2027-01,17565.276040
+L2.E3.INPUT_STASIUN,p=produk berat|s=unit amonia dan urea,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=unit proses utama,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=blending dan tangki penerima,2027-01,21140.487163
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=unit amonia dan urea,2027-01,21140.487163
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=unit proses utama,2027-01,25000.000000
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=blending dan tangki penerima,2027-01,25000.000000
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=unit amonia dan urea,2027-01,0.000000
+L2.E3.VOL_PROD,p=produk ringan,2027-01,25802.427561
+L2.E3.VOL_PROD,p=produk tengah,2027-01,38248.621265
+L2.E3.VOL_PROD,p=produk berat,2027-01,17512.580212
+L2.E3.VOL_PROD,p=pupuk urea,2027-01,20717.677419
+L2.E3.VOL_PROD,p=jasa olah umpan pelanggan,2027-01,25000.000000
+L2.E3.JAM_MESIN,s=unit proses utama,2027-01,637.559092
+L2.E3.JAM_MESIN,s=blending dan tangki penerima,2027-01,426.498478
+L2.E3.JAM_MESIN,s=unit amonia dan urea,2027-01,528.512179
+L2.E3.JAM_TERSEDIA,s=unit proses utama,2027-01,721.680000
+L2.E3.JAM_TERSEDIA,s=blending dan tangki penerima,2027-01,729.120000
+L2.E3.JAM_TERSEDIA,s=unit amonia dan urea,2027-01,714.240000
+L2.E3.UTIL_PENENTU,,2027-01,0.883437
+L2.E3.JAM_MESIN_P,p=produk ringan,2027-01,257.959731
+L2.E3.JAM_MESIN_P,p=produk tengah,2027-01,380.474311
+L2.E3.JAM_MESIN_P,p=produk berat,2027-01,132.933015
+L2.E3.JAM_MESIN_P,p=pupuk urea,2027-01,598.980470
+L2.E3.JAM_MESIN_P,p=jasa olah umpan pelanggan,2027-01,222.222222
+L2.E3.JAM_ORANG_P,p=produk ringan,2027-01,2242.483669
+L2.E3.JAM_ORANG_P,p=produk tengah,2027-01,3303.484597
+L2.E3.JAM_ORANG_P,p=produk berat,2027-01,1066.805770
+L2.E3.JAM_ORANG_P,p=pupuk urea,2027-01,4545.204740
+L2.E3.JAM_ORANG_P,p=jasa olah umpan pelanggan,2027-01,1875.000000
+L2.E3.VOL_IKUTAN,b=belerang,2027-01,620.980020
+L2.E3.VOL_IKUTAN,b=gas sisa terjual,2027-01,2667.686615
+L2.E3.KREDIT_IKUTAN,p=produk ringan,2027-01,3264939331.552920
+L2.E3.KREDIT_IKUTAN,p=produk tengah,2027-01,5116051246.893893
+L2.E3.KREDIT_IKUTAN,p=produk berat,2027-01,2721854078.504574
+L2.E3.KREDIT_IKUTAN,p=pupuk urea,2027-01,0.000000
+L2.E3.KREDIT_IKUTAN,p=jasa olah umpan pelanggan,2027-01,0.000000
+L2.E3.VOL_JUAL_IKUTAN,b=belerang,2027-01,1909.035356
+L2.E3.PDPT_IKUTAN,b=belerang,2027-01,4581684854.178308
+L2.E3.HPP_IKUTAN,b=belerang,2027-01,4204349198.294115
+L2.E3.SALDO_IKUTAN,b=belerang,2027-01,466774685.626033
+L2.E3.VOL_JUAL_IKUTAN,b=gas sisa terjual,2027-01,2667.686615
+L2.E3.PDPT_IKUTAN,b=gas sisa terjual,2027-01,10137209138.574207
+L2.E3.HPP_IKUTAN,b=gas sisa terjual,2027-01,9731720773.031240
+L2.E3.SALDO_IKUTAN,b=gas sisa terjual,2027-01,0.000000
+L2.E3.PAKAI_M,m=umpan olah,2027-01,89399.413036
+L2.E3.HARGA_BAHAN,m=umpan olah,2027-01,8949400.000000
+L2.E3.BELI_RP,m=umpan olah,2027-01,549866573419.839722
+L2.E3.HARGA_RATA,m=umpan olah,2027-01,8972102.448304
+L2.E3.SALDO_BAHAN,m=umpan olah,2027-01,197765880844.847595
+L2.E3.PAKAI_M,m=gas umpan,2027-01,465090.717577
+L2.E3.HARGA_BAHAN,m=gas umpan,2027-01,105300.000000
+L2.E3.BELI_RP,m=gas umpan,2027-01,48974052560.895325
+L2.E3.HARGA_RATA,m=gas umpan,2027-01,105300.000000
+L2.E3.SALDO_BAHAN,m=gas umpan,2027-01,0.000000
+L2.E3.PAKAI_M,m=katalis dan bahan kimia penolong,2027-01,147143.907551
+L2.E3.HARGA_BAHAN,m=katalis dan bahan kimia penolong,2027-01,25000.000000
+L2.E3.BELI_RP,m=katalis dan bahan kimia penolong,2027-01,1456324920.724097
+L2.E3.HARGA_RATA,m=katalis dan bahan kimia penolong,2027-01,24225.565618
+L2.E3.SALDO_BAHAN,m=katalis dan bahan kimia penolong,2027-01,2691680533.059836
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=umpan olah,2027-01,277280232162.994446
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=gas umpan,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=katalis dan bahan kimia penolong,2027-01,937617602.984429
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=umpan olah,2027-01,405896234940.359009
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=gas umpan,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=katalis dan bahan kimia penolong,2027-01,926594484.241401
+L2.E3.BIAYA_BAHAN,p=produk berat|m=umpan olah,2027-01,118924225471.638672
+L2.E3.BIAYA_BAHAN,p=produk berat|m=gas umpan,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=produk berat|m=katalis dan bahan kimia penolong,2027-01,212126080.528421
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=umpan olah,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=gas umpan,2027-01,48974052560.895325
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=katalis dan bahan kimia penolong,2027-01,1003794907.550097
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=umpan olah,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=gas umpan,2027-01,0.000000
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=katalis dan bahan kimia penolong,2027-01,484511312.359914
+L2.E3.FAKTOR_SERAP,,2027-01,1.000000
+L2.E3.IDLE,,2027-01,0.000000
+L2.E3.ENERGI,p=produk ringan,2027-01,4574093455.358831
+L2.E3.UPAH_PRODUK,p=produk ringan,2027-01,206373308.716627
+L2.E3.OVH_GERAK,p=produk ringan,2027-01,609236394.178238
+L2.E3.OVH_PRODUK,p=produk ringan,2027-01,4383246253.196952
+L2.E3.BIAYA_PROD,p=produk ringan,2027-01,284116623451.698364
+L2.E3.SALDO_WIP,p=produk ringan,2027-01,9165052369.409624
+L2.E3.HPP_UNIT,p=produk ringan,2027-01,11606994.091745
+L2.E3.HPP,p=produk ringan,2027-01,329093827759.684326
+L2.E3.AFKIR,p=produk ringan,2027-01,208925893.651414
+L2.E3.SALDO_JADI,p=produk ringan,2027-01,74648817428.952988
+L2.E3.PDPT_NETO,p=produk ringan|c=pembeli komersial,2027-01,352060558476.232300
+L2.E3.PDPT_NETO,p=produk ringan|c=pemerintah penugasan,2027-01,0.000000
+L2.E3.PDPT_NETO,p=produk ringan|c=pelanggan jasa olah,2027-01,0.000000
+L2.E3.ENERGI,p=produk tengah,2027-01,6729426696.680363
+L2.E3.UPAH_PRODUK,p=produk tengah,2027-01,304016058.571655
+L2.E3.OVH_GERAK,p=produk tengah,2027-01,898585203.713269
+L2.E3.OVH_PRODUK,p=produk tengah,2027-01,6443085522.553391
+L2.E3.BIAYA_PROD,p=produk tengah,2027-01,415183306455.511902
+L2.E3.SALDO_WIP,p=produk tengah,2027-01,13393009885.661674
+L2.E3.HPP_UNIT,p=produk tengah,2027-01,11427534.053128
+L2.E3.HPP,p=produk tengah,2027-01,432007448115.275269
+L2.E3.AFKIR,p=produk tengah,2027-01,125702874.584405
+L2.E3.SALDO_JADI,p=produk tengah,2027-01,130657145579.990585
+L2.E3.PDPT_NETO,p=produk tengah|c=pembeli komersial,2027-01,273708923579.080719
+L2.E3.PDPT_NETO,p=produk tengah|c=pemerintah penugasan,2027-01,180536159634.647308
+L2.E3.PDPT_NETO,p=produk tengah|c=pelanggan jasa olah,2027-01,0.000000
+L2.E3.ENERGI,p=produk berat,2027-01,1981624037.381416
+L2.E3.UPAH_PRODUK,p=produk berat,2027-01,98176963.103820
+L2.E3.OVH_GERAK,p=produk berat,2027-01,313954549.184892
+L2.E3.OVH_PRODUK,p=produk berat,2027-01,2301694769.089728
+L2.E3.BIAYA_PROD,p=produk berat,2027-01,120795993243.237488
+L2.E3.SALDO_WIP,p=produk berat,2027-01,5844967414.995362
+L2.E3.HPP_UNIT,p=produk berat,2027-01,7382672.558635
+L2.E3.HPP,p=produk berat,2027-01,153502342204.741394
+L2.E3.AFKIR,p=produk berat,2027-01,29530690.234539
+L2.E3.SALDO_JADI,p=produk berat,2027-01,34819152933.266182
+L2.E3.PDPT_NETO,p=produk berat|c=pembeli komersial,2027-01,158819869679.591583
+L2.E3.PDPT_NETO,p=produk berat|c=pemerintah penugasan,2027-01,0.000000
+L2.E3.PDPT_NETO,p=produk berat|c=pelanggan jasa olah,2027-01,0.000000
+L2.E3.ENERGI,p=pupuk urea,2027-01,11186118823.568136
+L2.E3.UPAH_PRODUK,p=pupuk urea,2027-01,418290199.300001
+L2.E3.OVH_GERAK,p=pupuk urea,2027-01,1414642124.078156
+L2.E3.OVH_PRODUK,p=pupuk urea,2027-01,9653263294.129662
+L2.E3.BIAYA_PROD,p=pupuk urea,2027-01,71235519785.443222
+L2.E3.SALDO_WIP,p=pupuk urea,2027-01,1148959996.539407
+L2.E3.HPP_UNIT,p=pupuk urea,2027-01,3499118.620268
+L2.E3.HPP,p=pupuk urea,2027-01,87477965506.690781
+L2.E3.AFKIR,p=pupuk urea,2027-01,27992948.962141
+L2.E3.SALDO_JADI,p=pupuk urea,2027-01,12980601333.250891
+L2.E3.PDPT_NETO,p=pupuk urea|c=pembeli komersial,2027-01,46777500000.000000
+L2.E3.PDPT_NETO,p=pupuk urea|c=pemerintah penugasan,2027-01,66798372771.348862
+L2.E3.PDPT_NETO,p=pupuk urea|c=pelanggan jasa olah,2027-01,0.000000
+L2.E3.ENERGI,p=jasa olah umpan pelanggan,2027-01,3700158750.000000
+L2.E3.UPAH_PRODUK,p=jasa olah umpan pelanggan,2027-01,172554190.307897
+L2.E3.OVH_GERAK,p=jasa olah umpan pelanggan,2027-01,524833333.339894
+L2.E3.OVH_PRODUK,p=jasa olah umpan pelanggan,2027-01,3703541145.524717
+L2.E3.BIAYA_PROD,p=jasa olah umpan pelanggan,2027-01,8060765398.192529
+L2.E3.SALDO_WIP,p=jasa olah umpan pelanggan,2027-01,0.000000
+L2.E3.HPP_UNIT,p=jasa olah umpan pelanggan,2027-01,322430.615928
+L2.E3.HPP,p=jasa olah umpan pelanggan,2027-01,8060765398.192529
+L2.E3.AFKIR,p=jasa olah umpan pelanggan,2027-01,0.000000
+L2.E3.SALDO_JADI,p=jasa olah umpan pelanggan,2027-01,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pembeli komersial,2027-01,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pemerintah penugasan,2027-01,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pelanggan jasa olah,2027-01,23750000000.000000
+L2.E3.SALDO_ASET_LAIN,,2027-01,41063265163.636360
+L2.E3.SALDO_PROVISI_LAIN,,2027-01,140741666666.666656
+L3.PRD80.UMPAN_OLAH,,2027-01,94510.208000
+L3.PRD80.BOBOT_RSV,p=produk ringan,2027-01,1.098619
+L3.PRD80.BOBOT_RSV,p=produk tengah,2027-01,1.090347
+L3.PRD80.BOBOT_RSV,p=produk berat,2027-01,0.701251
+L3.PRD80.BOBOT_RSV,p=pupuk urea,2027-01,1.000000
+L3.PRD80.BOBOT_RSV,p=jasa olah umpan pelanggan,2027-01,1.000000
+L3.PRD80.SUBSIDI_TON,p=produk ringan,2027-01,0.000000
+L3.PRD80.SUBSIDI_TON,p=produk tengah,2027-01,2998910.755784
+L3.PRD80.SUBSIDI_TON,p=produk berat,2027-01,0.000000
+L3.PRD80.SUBSIDI_TON,p=pupuk urea,2027-01,1599030.482294
+L3.PRD80.SUBSIDI_TON,p=jasa olah umpan pelanggan,2027-01,0.000000
+L3.PRD80.BAYAR_TOP,,2027-01,0.000000
+L3.PRD80.DEPLESI_TOTAL,,2027-01,6936734836.363636
+L3.PRD80.BEBAN_DIST,c=pembeli komersial,2027-01,11899163712.000000
+L3.PRD80.BEBAN_DIST,c=pemerintah penugasan,2027-01,13048653312.000000
+L3.PRD80.BEBAN_DIST,c=pelanggan jasa olah,2027-01,0.000000
+L2.E3.INPUT_STASIUN,p=produk ringan|s=unit proses utama,2027-02,15008.501122
+L2.E3.INPUT_STASIUN,p=produk ringan|s=blending dan tangki penerima,2027-02,13807.821032
+L2.E3.INPUT_STASIUN,p=produk ringan|s=unit amonia dan urea,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=produk tengah|s=unit proses utama,2027-02,19751.817614
+L2.E3.INPUT_STASIUN,p=produk tengah|s=blending dan tangki penerima,2027-02,18171.672204
+L2.E3.INPUT_STASIUN,p=produk tengah|s=unit amonia dan urea,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=produk berat|s=unit proses utama,2027-02,10998.521342
+L2.E3.INPUT_STASIUN,p=produk berat|s=blending dan tangki penerima,2027-02,10118.639635
+L2.E3.INPUT_STASIUN,p=produk berat|s=unit amonia dan urea,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=unit proses utama,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=blending dan tangki penerima,2027-02,10577.000846
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=unit amonia dan urea,2027-02,10577.000846
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=unit proses utama,2027-02,15000.000000
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=blending dan tangki penerima,2027-02,15000.000000
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=unit amonia dan urea,2027-02,0.000000
+L2.E3.VOL_PROD,p=produk ringan,2027-02,13766.397569
+L2.E3.VOL_PROD,p=produk tengah,2027-02,18117.157188
+L2.E3.VOL_PROD,p=produk berat,2027-02,10088.283716
+L2.E3.VOL_PROD,p=pupuk urea,2027-02,10365.460829
+L2.E3.VOL_PROD,p=jasa olah umpan pelanggan,2027-02,15000.000000
+L2.E3.JAM_MESIN,s=unit proses utama,2027-02,337.427308
+L2.E3.JAM_MESIN,s=blending dan tangki penerima,2027-02,225.583779
+L2.E3.JAM_MESIN,s=unit amonia dan urea,2027-02,264.425021
+L2.E3.JAM_TERSEDIA,s=unit proses utama,2027-02,411.840000
+L2.E3.JAM_TERSEDIA,s=blending dan tangki penerima,2027-02,418.560000
+L2.E3.JAM_TERSEDIA,s=unit amonia dan urea,2027-02,405.120000
+L2.E3.UTIL_PENENTU,,2027-02,0.819317
+L2.E3.JAM_MESIN_P,p=produk ringan,2027-02,138.538608
+L2.E3.JAM_MESIN_P,p=produk tengah,2027-02,180.619453
+L2.E3.JAM_MESIN_P,p=produk berat,2027-02,75.263023
+L2.E3.JAM_MESIN_P,p=pupuk urea,2027-02,299.681691
+L2.E3.JAM_MESIN_P,p=jasa olah umpan pelanggan,2027-02,133.333333
+L2.E3.JAM_ORANG_P,p=produk ringan,2027-02,1206.252727
+L2.E3.JAM_ORANG_P,p=produk tengah,2027-02,1569.084974
+L2.E3.JAM_ORANG_P,p=produk berat,2027-02,600.349217
+L2.E3.JAM_ORANG_P,p=pupuk urea,2027-02,2274.055182
+L2.E3.JAM_ORANG_P,p=jasa olah umpan pelanggan,2027-02,1125.000000
+L2.E3.VOL_IKUTAN,b=belerang,2027-02,328.514229
+L2.E3.VOL_IKUTAN,b=gas sisa terjual,2027-02,1372.765202
+L2.E3.KREDIT_IKUTAN,p=produk ringan,2027-02,1744017847.364579
+L2.E3.KREDIT_IKUTAN,p=produk tengah,2027-02,2428762501.030082
+L2.E3.KREDIT_IKUTAN,p=produk berat,2027-02,1575538182.222263
+L2.E3.KREDIT_IKUTAN,p=pupuk urea,2027-02,0.000000
+L2.E3.KREDIT_IKUTAN,p=jasa olah umpan pelanggan,2027-02,0.000000
+L2.E3.VOL_JUAL_IKUTAN,b=belerang,2027-02,65.324077
+L2.E3.PDPT_IKUTAN,b=belerang,2027-02,160043987.824306
+L2.E3.HPP_IKUTAN,b=belerang,2027-02,145917137.190432
+L2.E3.SALDO_IKUTAN,b=belerang,2027-02,1061328620.995604
+L2.E3.VOL_JUAL_IKUTAN,b=gas sisa terjual,2027-02,1372.765202
+L2.E3.PDPT_IKUTAN,b=gas sisa terjual,2027-02,5216507768.809293
+L2.E3.HPP_IKUTAN,b=gas sisa terjual,2027-02,5007847458.056921
+L2.E3.SALDO_IKUTAN,b=gas sisa terjual,2027-02,0.000000
+L2.E3.PAKAI_M,m=umpan olah,2027-02,45554.111325
+L2.E3.HARGA_BAHAN,m=umpan olah,2027-02,9166100.000000
+L2.E3.BELI_RP,m=umpan olah,2027-02,668690090078.441162
+L2.E3.HARGA_RATA,m=umpan olah,2027-02,9121085.397852
+L2.E3.SALDO_BAHAN,m=umpan olah,2027-02,450953031308.117554
+L2.E3.PAKAI_M,m=gas umpan,2027-02,232694.018621
+L2.E3.HARGA_BAHAN,m=gas umpan,2027-02,105950.000000
+L2.E3.BELI_RP,m=gas umpan,2027-02,24653931272.923916
+L2.E3.HARGA_RATA,m=gas umpan,2027-02,105950.000000
+L2.E3.SALDO_BAHAN,m=gas umpan,2027-02,0.000000
+L2.E3.PAKAI_M,m=katalis dan bahan kimia penolong,2027-02,76541.817058
+L2.E3.HARGA_BAHAN,m=katalis dan bahan kimia penolong,2027-02,25000.000000
+L2.E3.BELI_RP,m=katalis dan bahan kimia penolong,2027-02,5537514140.983461
+L2.E3.HARGA_RATA,m=katalis dan bahan kimia penolong,2027-02,24741.298253
+L2.E3.SALDO_BAHAN,m=katalis dan bahan kimia penolong,2027-02,6335450749.402030
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=umpan olah,2027-02,151886656869.893524
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=gas umpan,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=katalis dan bahan kimia penolong,2027-02,510897822.181373
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=umpan olah,2027-02,196107492522.284393
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=gas umpan,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=katalis dan bahan kimia penolong,2027-02,448241989.475572
+L2.E3.BIAYA_BAHAN,p=produk berat|m=umpan olah,2027-02,67508790222.993263
+L2.E3.BIAYA_BAHAN,p=produk berat|m=gas umpan,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=produk berat|m=katalis dan bahan kimia penolong,2027-02,124798618.133007
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=umpan olah,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=gas umpan,2027-02,24653931272.923916
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=katalis dan bahan kimia penolong,2027-02,512909915.818703
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=umpan olah,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=gas umpan,2027-02,0.000000
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=katalis dan bahan kimia penolong,2027-02,296895579.032613
+L2.E3.FAKTOR_SERAP,,2027-02,0.963902
+L2.E3.IDLE,,2027-02,866227866.606215
+L2.E3.ENERGI,p=produk ringan,2027-02,2486802185.121187
+L2.E3.UPAH_PRODUK,p=produk ringan,2027-02,213556830.703933
+L2.E3.OVH_GERAK,p=produk ringan,2027-02,328829525.731028
+L2.E3.OVH_PRODUK,p=produk ringan,2027-02,5854747884.919540
+L2.E3.BIAYA_PROD,p=produk ringan,2027-02,159208643745.454987
+L2.E3.SALDO_WIP,p=produk ringan,2027-02,5686022990.909107
+L2.E3.HPP_UNIT,p=produk ringan,2027-02,11750632.667677
+L2.E3.HPP,p=produk ringan,2027-02,156183393094.830902
+L2.E3.AFKIR,p=produk ringan,2027-02,151145219.124030
+L2.E3.SALDO_JADI,p=produk ringan,2027-02,81001952238.953568
+L2.E3.PDPT_NETO,p=produk ringan|c=pembeli komersial,2027-02,169273503120.173767
+L2.E3.PDPT_NETO,p=produk ringan|c=pemerintah penugasan,2027-02,0.000000
+L2.E3.PDPT_NETO,p=produk ringan|c=pelanggan jasa olah,2027-02,0.000000
+L2.E3.ENERGI,p=produk tengah,2027-02,3226953617.969477
+L2.E3.UPAH_PRODUK,p=produk tengah,2027-02,277793207.640746
+L2.E3.OVH_GERAK,p=produk tengah,2027-02,428710882.734231
+L2.E3.OVH_PRODUK,p=produk tengah,2027-02,7639090682.168946
+L2.E3.BIAYA_PROD,p=produk tengah,2027-02,205270809518.509064
+L2.E3.SALDO_WIP,p=produk tengah,2027-02,7331100339.946752
+L2.E3.HPP_UNIT,p=produk tengah,2027-02,11572988.781610
+L2.E3.HPP,p=produk tengah,2027-02,205096322019.865601
+L2.E3.AFKIR,p=produk tengah,2027-02,132320207.754752
+L2.E3.SALDO_JADI,p=produk tengah,2027-02,136761222416.594223
+L2.E3.PDPT_NETO,p=produk tengah|c=pembeli komersial,2027-02,130801374973.463043
+L2.E3.PDPT_NETO,p=produk tengah|c=pemerintah penugasan,2027-02,85693628991.376678
+L2.E3.PDPT_NETO,p=produk tengah|c=pelanggan jasa olah,2027-02,0.000000
+L2.E3.ENERGI,p=produk berat,2027-02,1116469203.312444
+L2.E3.UPAH_PRODUK,p=produk berat,2027-02,106286745.048038
+L2.E3.OVH_GERAK,p=produk berat,2027-02,178641206.951756
+L2.E3.OVH_PRODUK,p=produk berat,2027-02,3220950148.517829
+L2.E3.BIAYA_PROD,p=produk berat,2027-02,70501756755.782318
+L2.E3.SALDO_WIP,p=produk berat,2027-02,3776879826.202624
+L2.E3.HPP_UNIT,p=produk berat,2027-02,7253749.881613
+L2.E3.HPP,p=produk berat,2027-02,70702961638.072021
+L2.E3.AFKIR,p=produk berat,2027-02,17105555.235017
+L2.E3.SALDO_JADI,p=produk berat,2027-02,36668930084.534203
+L2.E3.PDPT_NETO,p=produk berat|c=pembeli komersial,2027-02,73367365748.402878
+L2.E3.PDPT_NETO,p=produk berat|c=pemerintah penugasan,2027-02,0.000000
+L2.E3.PDPT_NETO,p=produk berat|c=pelanggan jasa olah,2027-02,0.000000
+L2.E3.ENERGI,p=pupuk urea,2027-02,5659337939.530677
+L2.E3.UPAH_PRODUK,p=pupuk urea,2027-02,402602213.161267
+L2.E3.OVH_GERAK,p=pupuk urea,2027-02,711312099.045432
+L2.E3.OVH_PRODUK,p=pupuk urea,2027-02,12201226926.395180
+L2.E3.BIAYA_PROD,p=pupuk urea,2027-02,43430008267.829742
+L2.E3.SALDO_WIP,p=pupuk urea,2027-02,775535861.925531
+L2.E3.HPP_UNIT,p=pupuk urea,2027-02,4034349.981631
+L2.E3.HPP,p=pupuk urea,2027-02,46395024788.757393
+L2.E3.AFKIR,p=pupuk urea,2027-02,14966137.028631
+L2.E3.SALDO_JADI,p=pupuk urea,2027-02,10374042809.908485
+L2.E3.PDPT_NETO,p=pupuk urea|c=pembeli komersial,2027-02,22212825000.000000
+L2.E3.PDPT_NETO,p=pupuk urea|c=pemerintah penugasan,2027-02,35371935705.596329
+L2.E3.PDPT_NETO,p=pupuk urea|c=pelanggan jasa olah,2027-02,0.000000
+L2.E3.ENERGI,p=jasa olah umpan pelanggan,2027-02,2240058695.625000
+L2.E3.UPAH_PRODUK,p=jasa olah umpan pelanggan,2027-02,199171723.446016
+L2.E3.OVH_GERAK,p=jasa olah umpan pelanggan,2027-02,316474500.003956
+L2.E3.OVH_PRODUK,p=jasa olah umpan pelanggan,2027-02,5551193739.829783
+L2.E3.BIAYA_PROD,p=jasa olah umpan pelanggan,2027-02,8287319737.933412
+L2.E3.SALDO_WIP,p=jasa olah umpan pelanggan,2027-02,0.000000
+L2.E3.HPP_UNIT,p=jasa olah umpan pelanggan,2027-02,552487.982529
+L2.E3.HPP,p=jasa olah umpan pelanggan,2027-02,8287319737.933412
+L2.E3.AFKIR,p=jasa olah umpan pelanggan,2027-02,0.000000
+L2.E3.SALDO_JADI,p=jasa olah umpan pelanggan,2027-02,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pembeli komersial,2027-02,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pemerintah penugasan,2027-02,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pelanggan jasa olah,2027-02,14250000000.000000
+L2.E3.SALDO_ASET_LAIN,,2027-02,153944316394.957031
+L2.E3.SALDO_PROVISI_LAIN,,2027-02,141483951388.888885
+L3.PRD80.UMPAN_OLAH,,2027-02,44304.960000
+L3.PRD80.BOBOT_RSV,p=produk ringan,2027-02,1.109522
+L3.PRD80.BOBOT_RSV,p=produk tengah,2027-02,1.094000
+L3.PRD80.BOBOT_RSV,p=produk berat,2027-02,0.679742
+L3.PRD80.BOBOT_RSV,p=pupuk urea,2027-02,1.000000
+L3.PRD80.BOBOT_RSV,p=jasa olah umpan pelanggan,2027-02,1.000000
+L3.PRD80.SUBSIDI_TON,p=produk ringan,2027-02,0.000000
+L3.PRD80.SUBSIDI_TON,p=produk tengah,2027-02,3151638.220690
+L3.PRD80.SUBSIDI_TON,p=produk berat,2027-02,0.000000
+L3.PRD80.SUBSIDI_TON,p=pupuk urea,2027-02,2187784.979794
+L3.PRD80.SUBSIDI_TON,p=jasa olah umpan pelanggan,2027-02,0.000000
+L3.PRD80.BAYAR_TOP,,2027-02,18065108727.076084
+L3.PRD80.DEPLESI_TOTAL,,2027-02,10184057495.755405
+L3.PRD80.BEBAN_DIST,c=pembeli komersial,2027-02,5568265440.000000
+L3.PRD80.BEBAN_DIST,c=pemerintah penugasan,2027-02,6055517440.000000
+L3.PRD80.BEBAN_DIST,c=pelanggan jasa olah,2027-02,0.000000
+L2.E3.INPUT_STASIUN,p=produk ringan|s=unit proses utama,2027-03,30319.003699
+L2.E3.INPUT_STASIUN,p=produk ringan|s=blending dan tangki penerima,2027-03,27893.483403
+L2.E3.INPUT_STASIUN,p=produk ringan|s=unit amonia dan urea,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=produk tengah|s=unit proses utama,2027-03,40141.115860
+L2.E3.INPUT_STASIUN,p=produk tengah|s=blending dan tangki penerima,2027-03,36929.826592
+L2.E3.INPUT_STASIUN,p=produk tengah|s=unit amonia dan urea,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=produk berat|s=unit proses utama,2027-03,22225.669122
+L2.E3.INPUT_STASIUN,p=produk berat|s=blending dan tangki penerima,2027-03,20447.615592
+L2.E3.INPUT_STASIUN,p=produk berat|s=unit amonia dan urea,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=unit proses utama,2027-03,0.000000
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=blending dan tangki penerima,2027-03,25818.480203
+L2.E3.INPUT_STASIUN,p=pupuk urea|s=unit amonia dan urea,2027-03,25818.480203
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=unit proses utama,2027-03,25000.000000
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=blending dan tangki penerima,2027-03,25000.000000
+L2.E3.INPUT_STASIUN,p=jasa olah umpan pelanggan|s=unit amonia dan urea,2027-03,0.000000
+L2.E3.VOL_PROD,p=produk ringan,2027-03,27809.802953
+L2.E3.VOL_PROD,p=produk tengah,2027-03,36819.037112
+L2.E3.VOL_PROD,p=produk berat,2027-03,20386.272746
+L2.E3.VOL_PROD,p=pupuk urea,2027-03,25302.110599
+L2.E3.VOL_PROD,p=jasa olah umpan pelanggan,2027-03,25000.000000
+L2.E3.JAM_MESIN,s=unit proses utama,2027-03,653.686098
+L2.E3.JAM_MESIN,s=blending dan tangki penerima,2027-03,453.631353
+L2.E3.JAM_MESIN,s=unit amonia dan urea,2027-03,645.462005
+L2.E3.JAM_TERSEDIA,s=unit proses utama,2027-03,721.680000
+L2.E3.JAM_TERSEDIA,s=blending dan tangki penerima,2027-03,729.120000
+L2.E3.JAM_TERSEDIA,s=unit amonia dan urea,2027-03,714.240000
+L2.E3.UTIL_PENENTU,,2027-03,0.905784
+L2.E3.JAM_MESIN_P,p=produk ringan,2027-03,278.697170
+L2.E3.JAM_MESIN_P,p=produk tengah,2027-03,365.530204
+L2.E3.JAM_MESIN_P,p=produk berat,2027-03,154.806254
+L2.E3.JAM_MESIN_P,p=pupuk urea,2027-03,731.523606
+L2.E3.JAM_MESIN_P,p=jasa olah umpan pelanggan,2027-03,222.222222
+L2.E3.JAM_ORANG_P,p=produk ringan,2027-03,2424.166288
+L2.E3.JAM_ORANG_P,p=produk tengah,2027-03,3172.199846
+L2.E3.JAM_ORANG_P,p=produk berat,2027-03,1242.507611
+L2.E3.JAM_ORANG_P,p=pupuk urea,2027-03,5550.973244
+L2.E3.JAM_ORANG_P,p=jasa olah umpan pelanggan,2027-03,1875.000000
+L2.E3.VOL_IKUTAN,b=belerang,2027-03,665.188743
+L2.E3.VOL_IKUTAN,b=gas sisa terjual,2027-03,2780.573660
+L2.E3.KREDIT_IKUTAN,p=produk ringan,2027-03,3527312890.362144
+L2.E3.KREDIT_IKUTAN,p=produk tengah,2027-03,4946991118.638702
+L2.E3.KREDIT_IKUTAN,p=produk berat,2027-03,3199162813.456309
+L2.E3.KREDIT_IKUTAN,p=pupuk urea,2027-03,0.000000
+L2.E3.KREDIT_IKUTAN,p=jasa olah umpan pelanggan,2027-03,0.000000
+L2.E3.VOL_JUAL_IKUTAN,b=belerang,2027-03,711.169532
+L2.E3.PDPT_IKUTAN,b=belerang,2027-03,1777923829.467266
+L2.E3.HPP_IKUTAN,b=belerang,2027-03,1616056326.305981
+L2.E3.SALDO_IKUTAN,b=belerang,2027-03,975206403.805333
+L2.E3.VOL_JUAL_IKUTAN,b=gas sisa terjual,2027-03,2780.573660
+L2.E3.PDPT_IKUTAN,b=gas sisa terjual,2027-03,10566179909.730671
+L2.E3.HPP_IKUTAN,b=gas sisa terjual,2027-03,10143532713.341444
+L2.E3.SALDO_IKUTAN,b=gas sisa terjual,2027-03,0.000000
+L2.E3.PAKAI_M,m=umpan olah,2027-03,92289.344421
+L2.E3.HARGA_BAHAN,m=umpan olah,2027-03,9057500.000000
+L2.E3.BELI_RP,m=umpan olah,2027-03,792574350953.083618
+L2.E3.HARGA_RATA,m=umpan olah,2027-03,9080455.908386
+L2.E3.SALDO_BAHAN,m=umpan olah,2027-03,405498059433.000366
+L2.E3.PAKAI_M,m=gas umpan,2027-03,568006.564469
+L2.E3.HARGA_BAHAN,m=gas umpan,2027-03,105625.000000
+L2.E3.BELI_RP,m=gas umpan,2027-03,59995693372.049278
+L2.E3.HARGA_RATA,m=gas umpan,2027-03,105625.000000
+L2.E3.SALDO_BAHAN,m=gas umpan,2027-03,0.000000
+L2.E3.PAKAI_M,m=katalis dan bahan kimia penolong,2027-03,159331.099112
+L2.E3.HARGA_BAHAN,m=katalis dan bahan kimia penolong,2027-03,25000.000000
+L2.E3.BELI_RP,m=katalis dan bahan kimia penolong,2027-03,3363758515.246665
+L2.E3.HARGA_RATA,m=katalis dan bahan kimia penolong,2027-03,24830.409334
+L2.E3.SALDO_BAHAN,m=katalis dan bahan kimia penolong,2027-03,5742952854.068306
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=umpan olah,2027-03,303554198377.408203
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=gas umpan,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=produk ringan|m=katalis dan bahan kimia penolong,2027-03,1035793186.228378
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=umpan olah,2027-03,394267521161.916382
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=gas umpan,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=produk tengah|m=katalis dan bahan kimia penolong,2027-03,914231762.766474
+L2.E3.BIAYA_BAHAN,p=produk berat|m=umpan olah,2027-03,140207603288.876190
+L2.E3.BIAYA_BAHAN,p=produk berat|m=gas umpan,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=produk berat|m=katalis dan bahan kimia penolong,2027-03,253099748.534020
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=umpan olah,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=gas umpan,2027-03,59995693372.049278
+L2.E3.BIAYA_BAHAN,p=pupuk urea|m=katalis dan bahan kimia penolong,2027-03,1256523526.373498
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=umpan olah,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=gas umpan,2027-03,0.000000
+L2.E3.BIAYA_BAHAN,p=jasa olah umpan pelanggan|m=katalis dan bahan kimia penolong,2027-03,496608186.678019
+L2.E3.FAKTOR_SERAP,,2027-03,1.000000
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.ENERGI,p=produk ringan,2027-03,5007290404.045537
+L2.E3.UPAH_PRODUK,p=produk ringan,2027-03,203827705.653695
+L2.E3.OVH_GERAK,p=produk ringan,2027-03,664811627.825634
+L2.E3.OVH_PRODUK,p=produk ringan,2027-03,4640558422.544977
+L2.E3.BIAYA_PROD,p=produk ringan,2027-03,310914355205.518616
+L2.E3.SALDO_WIP,p=produk ringan,2027-03,10029495329.210278
+L2.E3.HPP_UNIT,p=produk ringan,2027-03,11168211.234340
+L2.E3.HPP,p=produk ringan,2027-03,307948325365.336914
+L2.E3.AFKIR,p=produk ringan,2027-03,153974162.682668
+L2.E3.SALDO_JADI,p=produk ringan,2027-03,79470535578.151459
+L2.E3.PDPT_NETO,p=produk ringan|c=pembeli komersial,2027-03,347870764843.172974
+L2.E3.PDPT_NETO,p=produk ringan|c=pemerintah penugasan,2027-03,0.000000
+L2.E3.PDPT_NETO,p=produk ringan|c=pelanggan jasa olah,2027-03,0.000000
+L2.E3.ENERGI,p=produk tengah,2027-03,6536337330.003538
+L2.E3.UPAH_PRODUK,p=produk tengah,2027-03,266723541.006451
+L2.E3.OVH_GERAK,p=produk tengah,2027-03,871945451.355199
+L2.E3.OVH_PRODUK,p=produk tengah,2027-03,6091420713.078288
+L2.E3.BIAYA_PROD,p=produk tengah,2027-03,403129243390.132446
+L2.E3.SALDO_WIP,p=produk tengah,2027-03,13004169141.617176
+L2.E3.HPP_UNIT,p=produk tengah,2027-03,10983920.120493
+L2.E3.HPP,p=produk tengah,2027-03,403822329416.795776
+L2.E3.AFKIR,p=produk tengah,2027-03,129800034.455399
+L2.E3.SALDO_JADI,p=produk tengah,2027-03,130265267553.805084
+L2.E3.PDPT_NETO,p=produk tengah|c=pembeli komersial,2027-03,268762952765.735992
+L2.E3.PDPT_NETO,p=produk tengah|c=pemerintah penugasan,2027-03,168860340995.953125
+L2.E3.PDPT_NETO,p=produk tengah|c=pelanggan jasa olah,2027-03,0.000000
+L2.E3.ENERGI,p=produk berat,2027-03,2336161737.669359
+L2.E3.UPAH_PRODUK,p=produk berat,2027-03,104471989.764124
+L2.E3.OVH_GERAK,p=produk berat,2027-03,369278946.431049
+L2.E3.OVH_PRODUK,p=produk berat,2027-03,2616924717.260507
+L2.E3.BIAYA_PROD,p=produk berat,2027-03,142319098668.647888
+L2.E3.SALDO_WIP,p=produk berat,2027-03,6886408000.095866
+L2.E3.HPP_UNIT,p=produk berat,2027-03,6913071.347134
+L2.E3.HPP,p=produk berat,2027-03,139786970344.817139
+L2.E3.AFKIR,p=produk berat,2027-03,17473371.293102
+L2.E3.SALDO_JADI,p=produk berat,2027-03,36074056863.178619
+L2.E3.PDPT_NETO,p=produk berat|c=pembeli komersial,2027-03,156527908026.890411
+L2.E3.PDPT_NETO,p=produk berat|c=pemerintah penugasan,2027-03,0.000000
+L2.E3.PDPT_NETO,p=produk berat|c=pelanggan jasa olah,2027-03,0.000000
+L2.E3.ENERGI,p=pupuk urea,2027-03,13840939988.430590
+L2.E3.UPAH_PRODUK,p=pupuk urea,2027-03,466734541.222135
+L2.E3.OVH_GERAK,p=pupuk urea,2027-03,1744995826.528747
+L2.E3.OVH_PRODUK,p=pupuk urea,2027-03,11543447823.718262
+L2.E3.BIAYA_PROD,p=pupuk urea,2027-03,87103339251.793762
+L2.E3.SALDO_WIP,p=pupuk urea,2027-03,1404892568.577319
+L2.E3.HPP_UNIT,p=pupuk urea,2027-03,3474550.711433
+L2.E3.HPP,p=pupuk urea,2027-03,83389217074.400681
+L2.E3.AFKIR,p=pupuk urea,2027-03,8934558.972257
+L2.E3.SALDO_JADI,p=pupuk urea,2027-03,13449873721.677528
+L2.E3.PDPT_NETO,p=pupuk urea|c=pembeli komersial,2027-03,45630000000.000000
+L2.E3.PDPT_NETO,p=pupuk urea|c=pemerintah penugasan,2027-03,63681503204.342751
+L2.E3.PDPT_NETO,p=pupuk urea|c=pelanggan jasa olah,2027-03,0.000000
+L2.E3.ENERGI,p=jasa olah umpan pelanggan,2027-03,3744675578.320312
+L2.E3.UPAH_PRODUK,p=jasa olah umpan pelanggan,2027-03,157652942.353596
+L2.E3.OVH_GERAK,p=jasa olah umpan pelanggan,2027-03,530094787.506626
+L2.E3.OVH_PRODUK,p=jasa olah umpan pelanggan,2027-03,3637205709.516312
+L2.E3.BIAYA_PROD,p=jasa olah umpan pelanggan,2027-03,8036142416.868239
+L2.E3.SALDO_WIP,p=jasa olah umpan pelanggan,2027-03,0.000000
+L2.E3.HPP_UNIT,p=jasa olah umpan pelanggan,2027-03,321445.696675
+L2.E3.HPP,p=jasa olah umpan pelanggan,2027-03,8036142416.868239
+L2.E3.AFKIR,p=jasa olah umpan pelanggan,2027-03,0.000000
+L2.E3.SALDO_JADI,p=jasa olah umpan pelanggan,2027-03,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pembeli komersial,2027-03,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pemerintah penugasan,2027-03,0.000000
+L2.E3.PDPT_NETO,p=jasa olah umpan pelanggan|c=pelanggan jasa olah,2027-03,23750000000.000000
+L2.E3.SALDO_ASET_LAIN,,2027-03,145406196118.767639
+L2.E3.SALDO_PROVISI_LAIN,,2027-03,141626854681.712952
+L3.PRD80.UMPAN_OLAH,,2027-03,91912.160000
+L3.PRD80.BOBOT_RSV,p=produk ringan,2027-03,1.102589
+L3.PRD80.BOBOT_RSV,p=produk tengah,2027-03,1.087103
+L3.PRD80.BOBOT_RSV,p=produk berat,2027-03,0.701736
+L3.PRD80.BOBOT_RSV,p=pupuk urea,2027-03,1.000000
+L3.PRD80.BOBOT_RSV,p=jasa olah umpan pelanggan,2027-03,1.000000
+L3.PRD80.SUBSIDI_TON,p=produk ringan,2027-03,0.000000
+L3.PRD80.SUBSIDI_TON,p=produk tengah,2027-03,2533116.126518
+L3.PRD80.SUBSIDI_TON,p=produk berat,2027-03,0.000000
+L3.PRD80.SUBSIDI_TON,p=pupuk urea,2027-03,1572005.782577
+L3.PRD80.SUBSIDI_TON,p=jasa olah umpan pelanggan,2027-03,0.000000
+L3.PRD80.BAYAR_TOP,,2027-03,0.000000
+L3.PRD80.DEPLESI_TOTAL,,2027-03,8538120276.189404
+L3.PRD80.BEBAN_DIST,c=pembeli komersial,2027-03,11557986240.000000
+L3.PRD80.BEBAN_DIST,c=pemerintah penugasan,2027-03,12602378240.000000
+L3.PRD80.BEBAN_DIST,c=pelanggan jasa olah,2027-03,0.000000

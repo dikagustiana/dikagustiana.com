@@ -1,0 +1,91 @@
+id,indeks,nilai
+L1.15.KAS,,900000000
+L1.14.PIUTANG,c=jasa manajemen ke entitas anak,420000000
+L1.14.CKPN_SALDO,c=jasa manajemen ke entitas anak,4200000
+L1.14.PIUTANG,c=jasa pendukung ke pihak berelasi lain,95000000
+L1.14.CKPN_SALDO,c=jasa pendukung ke pihak berelasi lain,1900000
+L2.E9.LEMBAR_AKHIR,b=entitas anak operasi,9000000
+L2.E9.NILAI_PNY,b=entitas anak operasi,13500000000
+L2.E9.NILAI_NW,b=entitas anak operasi,0
+L2.E9.PIUT_DIV,b=entitas anak operasi,300000000
+L2.E9.LEMBAR_AKHIR,b=entitas anak jasa,4000000
+L2.E9.NILAI_PNY,b=entitas anak jasa,4800000000
+L2.E9.NILAI_NW,b=entitas anak jasa,0
+L2.E9.PIUT_DIV,b=entitas anak jasa,0
+L2.E9.LEMBAR_AKHIR,b=asosiasi,3000000
+L2.E9.NILAI_PNY,b=asosiasi,7500000000
+L2.E9.NILAI_NW,b=asosiasi,0
+L2.E9.PIUT_DIV,b=asosiasi,0
+L2.E9.LEMBAR_AKHIR,b=ventura bersama,2000000
+L2.E9.NILAI_PNY,b=ventura bersama,3000000000
+L2.E9.NILAI_NW,b=ventura bersama,0
+L2.E9.PIUT_DIV,b=ventura bersama,0
+L2.E9.LEMBAR_AKHIR,b=saham tercatat nilai wajar laba rugi,1000000
+L2.E9.NILAI_PNY,b=saham tercatat nilai wajar laba rugi,0
+L2.E9.NILAI_NW,b=saham tercatat nilai wajar laba rugi,5000000000
+L2.E9.PIUT_DIV,b=saham tercatat nilai wajar laba rugi,0
+L2.E9.LEMBAR_AKHIR,b=saham tercatat nilai wajar OCI,2000000
+L2.E9.NILAI_PNY,b=saham tercatat nilai wajar OCI,0
+L2.E9.NILAI_NW,b=saham tercatat nilai wajar OCI,6000000000
+L2.E9.PIUT_DIV,b=saham tercatat nilai wajar OCI,0
+L2.E9.LEMBAR_AKHIR,b=obligasi tercatat nilai wajar,1000000
+L2.E9.NILAI_PNY,b=obligasi tercatat nilai wajar,0
+L2.E9.NILAI_NW,b=obligasi tercatat nilai wajar,1010000000
+L2.E9.PIUT_DIV,b=obligasi tercatat nilai wajar,0
+L2.E9.POKOK,q=pinjaman modal kerja ke entitas anak,3000000000
+L2.E9.CKPN_SALDO,q=pinjaman modal kerja ke entitas anak,50000000
+L2.E9.POKOK,q=pinjaman investasi ke entitas anak,6000000000
+L2.E9.CKPN_SALDO,q=pinjaman investasi ke entitas anak,90000000
+L2.E9.TITIPAN_SALDO,,400000000
+L1.11.HARGA,a=peralatan unit investasi,600000000
+L1.11.AKUM,a=peralatan unit investasi,240000000
+L1.11.ADP,a=peralatan unit investasi,0
+L1.11.HARGA,a=kendaraan pemasaran,330000000
+L1.11.AKUM,a=kendaraan pemasaran,210000000
+L1.11.ADP,a=kendaraan pemasaran,0
+L1.11.HARGA,a=kendaraan direksi,880000000
+L1.11.AKUM,a=kendaraan direksi,300000000
+L1.11.ADP,a=kendaraan direksi,0
+L1.11.HARGA,a=perangkat TI kantor,0
+L1.11.AKUM,a=perangkat TI kantor,0
+L1.11.ADP,a=perangkat TI kantor,0
+L1.12.PINJAMAN,f=kredit investasi,4000000000
+L1.12.PINJAMAN,f=rekening koran,300000000
+L1.12.ROU,l=ruang kerja unit investasi,0
+L1.12.LIAB_SEWA,l=ruang kerja unit investasi,0
+L1.12.PREPAID_SALDO,,9000000
+L1.12.AKRUAL,,9000000
+L1.12.PROVISI,,10000000
+L1.14.UTANG_BAHAN,,12000000
+L1.14.UTANG_LAIN,,45000000
+L1.14.UM_PELANGGAN,c=jasa manajemen ke entitas anak,0
+L1.14.UM_PELANGGAN,c=jasa pendukung ke pihak berelasi lain,9000000
+L1.14.UM_PEMASOK,,4000000
+L1.9.UTANG_GAJI,k=LANGSUNG,21000000
+L1.9.UTANG_BPJS,k=LANGSUNG,5500000
+L1.9.UTANG_THR,k=LANGSUNG,108000000
+L1.9.UTANG_BONUS,k=LANGSUNG,240000000
+L1.9.UTANG_GAJI,k=TIDAK_LANGSUNG,3800000
+L1.9.UTANG_BPJS,k=TIDAK_LANGSUNG,900000
+L1.9.UTANG_THR,k=TIDAK_LANGSUNG,17250000
+L1.9.UTANG_BONUS,k=TIDAK_LANGSUNG,19166667
+L1.9.UTANG_GAJI,k=STAF_PABRIK,6900000
+L1.9.UTANG_BPJS,k=STAF_PABRIK,1700000
+L1.9.UTANG_THR,k=STAF_PABRIK,31500000
+L1.9.UTANG_BONUS,k=STAF_PABRIK,35000000
+L1.9.UTANG_GAJI,k=JUAL,3900000
+L1.9.UTANG_BPJS,k=JUAL,1000000
+L1.9.UTANG_THR,k=JUAL,18000000
+L1.9.UTANG_BONUS,k=JUAL,20000000
+L1.9.UTANG_GAJI,k=UMUM,14500000
+L1.9.UTANG_BPJS,k=UMUM,3600000
+L1.9.UTANG_THR,k=UMUM,67500000
+L1.9.UTANG_BONUS,k=UMUM,75000000
+L1.9.LIAB_IMBALAN,,150000000
+L1.13.SALDO_PPN,,25000000
+L1.13.UTANG_PPH,,15000000
+L1.13.SALDO_PPH_FINAL,,-3000000
+L1.13.PAJAK_TANGGUHAN_SALDO,,5000000
+L1.13.MODAL,,30000000000
+L1.13.SALDO_LABA,,16790683333
+L1.13.AKUM_OCI,,0

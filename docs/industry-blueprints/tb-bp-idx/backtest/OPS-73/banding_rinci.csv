@@ -1,0 +1,370 @@
+id,indeks,periode,kunci,model,selisih,status
+L2.E12.GTV,c=komisi transaksi platform,2027-01,148500000000.000000,148500000000,0.0,OK
+L2.E12.KOMISI,c=komisi transaksi platform,2027-01,6682500000.000000,6682500000,0.0,OK
+L2.E12.KOMISI_BATAL,c=komisi transaksi platform,2027-01,167062500.000000,167062500,0.0,OK
+L2.E12.PENGURANG_PROMO,c=komisi transaksi platform,2027-01,594000000.000000,594000000,0.0,OK
+L2.E12.BEBAN_PROMO,c=komisi transaksi platform,2027-01,1188000000.000000,1188000000,0.0,OK
+L2.E12.PDPT_NETO,c=komisi transaksi platform,2027-01,7027437500.000000,7027437500,0.0,OK
+L2.E12.TAGIH_KREDIT,c=komisi transaksi platform,2027-01,7294375000.000000,7294375000,0.0,OK
+L2.E12.DANA_TITIPAN,c=komisi transaksi platform,2027-01,21755699092.741936,21755699092.74193548387096773,0.0,OK
+L2.E12.UTANG_PEMASOK,c=komisi transaksi platform,2027-01,2230194556.451613,2230194556.451612903225806452,0.0,OK
+L2.E12.KAS_DIBATASI_E,c=komisi transaksi platform,2027-01,20959307963.709679,20959307963.7096774193548387,0.0,OK
+L2.E12.UPAH_VARIABEL,,2027-01,112000000.000000,112000000,0.0,OK
+L2.E12.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E12.BIAYA_LANGSUNG,c=komisi transaksi platform,2027-01,5859347150.000000,5859347150,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,215100.000000,215100,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,92100.000000,92100,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,2522000.000000,2522000,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,225600.000000,225600,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,95100.000000,95100,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,2652000.000000,2652000,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,8388900000.000000,8388900000,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,3453750000.000000,3453750000,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,4035200000.000000,4035200000,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.DISKON,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,335556000.000000,335556000,0.0,OK
+L2.E10.DISKON,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.DISKON,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,345375000.000000,345375000,0.0,OK
+L2.E10.DISKON,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.DISKON,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.DISKON,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,484224000.000000,484224000,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,16000000.000000,16000000,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,7986767483.870968,7986767483.870967741935483871,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,2654302419.354839,2654302419.35483870967741935,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,3117423483.870968,3117423483.87096774193548387,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,17045927419.354839,17045927419.35483870967741935,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,1374571354.838710,1374571354.838709677419354839,-4.76837158203125e-07,OK
+L2.E10.PDPT_NETO,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,8069344000.000000,8069344000,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,3108375000.000000,3108375000,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,3550976000.000000,3550976000,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,3576404645.161290,3576404645.161290322580645161,0.0,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,16666666.666667,16666666.66666666666666666667,-3.334134817123413e-07,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,50000000.000000,50000000,0.0,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,18000000.000000,18000000,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen bulanan|c=langganan konsumen,2027-01,451333333.333333,451333333.3333333333333333333,2.980232238769531e-07,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen bulanan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-01,1630000000.000000,1630000000,0.0,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-01,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-01,0.000000,0,0.0,OK
+L2.E10.BIAYA_JAM,,2027-01,133023.699422,133023.6994219653179190751445,-3.4691765904426575e-08,OK
+L2.E10.KAPITAL_TOTAL,,2027-01,518792427.745665,518792427.7456647398843930636,-2.980232238769531e-07,OK
+L2.E10.RD_TOTAL,,2027-01,611909017.341040,611909017.3410404624277456647,4.76837158203125e-07,OK
+L2.E10.AMORT_PL,,2027-01,166666666.666667,166666666.6666666666666666667,-3.5762786865234375e-07,OK
+L2.E10.ASET_PL_SIAP,,2027-01,5833333333.333333,5833333333.333333333333333333,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=langganan konsumen bulanan,2027-01,275328000.000000,275328000,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=langganan konsumen tahunan prabayar,2027-01,117888000.000000,117888000,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=pengguna gratis dengan iklan,2027-01,1235780000.000000,1235780000,0.0,OK
+L2.E10.BIAYA_DUKUNGAN,o=langganan konsumen bulanan,2027-01,64788120.000000,64788120,0.0,OK
+L2.E10.BIAYA_DUKUNGAN,o=langganan konsumen tahunan prabayar,2027-01,20805390.000000,20805390,0.0,OK
+L2.E10.BIAYA_DUKUNGAN,o=pengguna gratis dengan iklan,2027-01,40513408.000000,40513408,0.0,OK
+L2.E10.POOL_SDM_OPS,,2027-01,1170608554.913295,1170608554.913294797687861271,-2.384185791015625e-07,OK
+L2.E10.FAKTOR_SERAP,,2027-01,1.000000,1,0.0,OK
+L2.E10.IDLE,,2027-01,0.000000,0,0.0,OK
+L2.E10.OVH_PLAN,o=langganan konsumen bulanan,2027-01,1374145154.477520,1374145154.477519524378090169,-4.76837158203125e-07,OK
+L2.E10.OVH_PLAN,o=langganan konsumen tahunan prabayar,2027-01,607323164.562170,607323164.5621700461729588203,0.0,OK
+L2.E10.OVH_PLAN,o=pengguna gratis dengan iklan,2027-01,1916918605.873605,1916918605.873605227136812282,2.384185791015625e-07,OK
+L2.E10.HPP_O,o=langganan konsumen bulanan,2027-01,1714261274.477520,1714261274.477519524378090169,-4.76837158203125e-07,OK
+L2.E10.HPP_O,o=langganan konsumen tahunan prabayar,2027-01,746016554.562170,746016554.5621700461729588203,0.0,OK
+L2.E10.HPP_O,o=pengguna gratis dengan iklan,2027-01,3193212013.873605,3193212013.873605227136812282,4.76837158203125e-07,OK
+L2.E12.GTV,c=komisi transaksi platform,2027-02,108240000000.000000,108240000000,0.0,OK
+L2.E12.KOMISI,c=komisi transaksi platform,2027-02,4870800000.000000,4870800000,0.0,OK
+L2.E12.KOMISI_BATAL,c=komisi transaksi platform,2027-02,121770000.000000,121770000,0.0,OK
+L2.E12.PENGURANG_PROMO,c=komisi transaksi platform,2027-02,432960000.000000,432960000,0.0,OK
+L2.E12.BEBAN_PROMO,c=komisi transaksi platform,2027-02,865920000.000000,865920000,0.0,OK
+L2.E12.PDPT_NETO,c=komisi transaksi platform,2027-02,5146090000.000000,5146090000,0.0,OK
+L2.E12.TAGIH_KREDIT,c=komisi transaksi platform,2027-02,5317700000.000000,5317700000,0.0,OK
+L2.E12.DANA_TITIPAN,c=komisi transaksi platform,2027-02,17556503839.285713,17556503839.28571428571428568,0.0,OK
+L2.E12.UTANG_PEMASOK,c=komisi transaksi platform,2027-02,1799731607.142857,1799731607.142857142857142857,0.0,OK
+L2.E12.KAS_DIBATASI_E,c=komisi transaksi platform,2027-02,16913828839.285715,16913828839.28571428571428571,0.0,OK
+L2.E12.UPAH_VARIABEL,,2027-02,107161600.000000,107161600,0.0,OK
+L2.E12.IDLE,,2027-02,295409313.499776,295409313.499775537679004736,-4.76837158203125e-07,OK
+L2.E12.BIAYA_LANGSUNG,c=komisi transaksi platform,2027-02,5217566267.111694,5217566267.111694727759627243,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,215552.000000,215552,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,95899.000000,95899,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,2539840.000000,2539840,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,223552.000000,223552,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,97649.000000,97649,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,2639840.000000,2639840,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,8406528000.000000,8406528000,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,3596212500.000000,3596212500,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,3657369600.000000,3657369600,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,67898880.000000,67898880,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,30208185.000000,30208185,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.DISKON,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,336261120.000000,336261120,0.0,OK
+L2.E10.DISKON,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.DISKON,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,215772750.000000,215772750,0.0,OK
+L2.E10.DISKON,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.DISKON,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.DISKON,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,438884352.000000,438884352,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,15587117.419355,15587117.41935483870967741935,-1.601874828338623e-07,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,8330117919.262672,8330117919.262672811059907835,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,6644995790.288018,6644995790.28801843317972351,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,3429586285.714286,3429586285.714285714285714281,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,20340691644.642857,20340691644.64285714285714286,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,1379350820.571429,1379350820.571428571428571429,-4.76837158203125e-07,OK
+L2.E10.PDPT_NETO,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,8017955117.419354,8017955117.419354838709677419,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,3350231565.000000,3350231565,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,3218485248.000000,3218485248,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,0.000000,-0.00000000000000000035,-3.5e-19,OK
+L2.E10.TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,3213705782.267281,3213705782.26728110599078341,0.0,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,25074074.074074,25074074.07407407407407407407,7.450580596923828e-08,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,54333333.333333,54333333.33333333333333333333,3.3527612686157227e-07,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,19020000.000000,19020000,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen bulanan|c=langganan konsumen,2027-02,554259259.259259,554259259.2592592592592592592,2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen bulanan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-02,1680666666.666667,1680666666.666666666666666667,-2.384185791015625e-07,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-02,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-02,0.000000,0,0.0,OK
+L2.E10.BIAYA_JAM,,2027-02,141978.885714,141978.8857142857142857142857,2.8571230359375477e-07,OK
+L2.E10.KAPITAL_TOTAL,,2027-02,532420821.428571,532420821.4285714285714285714,4.172325134277344e-07,OK
+L2.E10.RD_TOTAL,,2027-02,631806041.428571,631806041.4285714285714285714,4.76837158203125e-07,OK
+L2.E10.AMORT_PL,,2027-02,162037037.037037,162037037.037037037037037037,5.960464477539063e-08,OK
+L2.E10.ASET_PL_SIAP,,2027-02,5671296296.296296,5671296296.296296296296296296,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=langganan konsumen bulanan,2027-02,275906560.000000,275906560,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=langganan konsumen tahunan prabayar,2027-02,122750720.000000,122750720,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=pengguna gratis dengan iklan,2027-02,1244521600.000000,1244521600,0.0,OK
+L2.E10.BIAYA_DUKUNGAN,o=langganan konsumen bulanan,2027-02,65119035.187200,65119035.1872,0.0,OK
+L2.E10.BIAYA_DUKUNGAN,o=langganan konsumen tahunan prabayar,2027-02,21728574.852300,21728574.8523,0.0,OK
+L2.E10.BIAYA_DUKUNGAN,o=pengguna gratis dengan iklan,2027-02,40922389.729280,40922389.72928,0.0,OK
+L2.E10.POOL_SDM_OPS,,2027-02,1221018417.142857,1221018417.142857142857142858,0.0,OK
+L2.E10.FAKTOR_SERAP,,2027-02,1.000000,1,0.0,OK
+L2.E10.IDLE,,2027-02,0.000000,0,0.0,OK
+L2.E10.OVH_PLAN,o=langganan konsumen bulanan,2027-02,1429388305.445018,1429388305.445018122098467182,0.0,OK
+L2.E10.OVH_PLAN,o=langganan konsumen tahunan prabayar,2027-02,634990971.158336,634990971.1583356801861989653,-3.5762786865234375e-07,OK
+L2.E10.OVH_PLAN,o=pengguna gratis dengan iklan,2027-02,1937007131.412489,1937007131.412489220553026907,2.384185791015625e-07,OK
+L2.E10.HPP_O,o=langganan konsumen bulanan,2027-02,1770413900.632218,1770413900.632218122098467182,2.384185791015625e-07,OK
+L2.E10.HPP_O,o=langganan konsumen tahunan prabayar,2027-02,779470266.010636,779470266.0106356801861989653,-2.384185791015625e-07,OK
+L2.E10.HPP_O,o=pengguna gratis dengan iklan,2027-02,3222451121.141769,3222451121.141769220553026907,4.76837158203125e-07,OK
+L2.E12.GTV,c=komisi transaksi platform,2027-03,175000000000.000000,175000000000,0.0,OK
+L2.E12.KOMISI,c=komisi transaksi platform,2027-03,7875000000.000000,7875000000,0.0,OK
+L2.E12.KOMISI_BATAL,c=komisi transaksi platform,2027-03,196875000.000000,196875000,0.0,OK
+L2.E12.PENGURANG_PROMO,c=komisi transaksi platform,2027-03,700000000.000000,700000000,0.0,OK
+L2.E12.BEBAN_PROMO,c=komisi transaksi platform,2027-03,2450000000.000000,2450000000,0.0,OK
+L2.E12.PDPT_NETO,c=komisi transaksi platform,2027-03,8239268200.000000,8239268200,0.0,OK
+L2.E12.TAGIH_KREDIT,c=komisi transaksi platform,2027-03,8593750000.000000,8593750000,0.0,OK
+L2.E12.DANA_TITIPAN,c=komisi transaksi platform,2027-03,25638029233.870968,25638029233.87096774193548392,0.0,OK
+L2.E12.UTANG_PEMASOK,c=komisi transaksi platform,2027-03,2628175403.225806,2628175403.225806451612903226,0.0,OK
+L2.E12.KAS_DIBATASI_E,c=komisi transaksi platform,2027-03,24699521169.354839,24699521169.35483870967741941,0.0,OK
+L2.E12.UPAH_VARIABEL,,2027-03,121139200.000000,121139200,0.0,OK
+L2.E12.IDLE,,2027-03,0.000000,0,0.0,OK
+L2.E12.BIAYA_LANGSUNG,c=komisi transaksi platform,2027-03,6383130494.581470,6383130494.581470265438631979,9.5367431640625e-07,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,221021.120000,221021.12,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,99172.510000,99172.51,0.0,OK
+L2.E10.PEL_TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,2568652.800000,2568652.8,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,233021.120000,233021.12,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,101672.510000,101672.51,0.0,OK
+L2.E10.PEL_AKHIR,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.PEL_AKHIR,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,2708652.800000,2708652.8,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,9282887040.000000,9282887040,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,3718969125.000000,3718969125,0.0,OK
+L2.E10.PDPT_TETAP,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_TETAP,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_PAKAI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,4315336704.000000,4315336704,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.KREDIT_SLA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.DISKON,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,371315481.600000,371315481.6,0.0,OK
+L2.E10.DISKON,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.DISKON,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,223138147.500000,223138147.5,0.0,OK
+L2.E10.DISKON,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.DISKON,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.DISKON,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,517840404.480000,517840404.48,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,17147931.428571,17147931.4285714285714285714,4.284083843231201e-07,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.KEDALUWARSA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,8948773807.365898,8948773807.365898617511520742,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,2325825338.502304,2325825338.50230414746543779,0.0,OK
+L2.E10.TERIMA_MUKA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.TERIMA_MUKA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,3449640603.251613,3449640603.251612903225806449,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,19170686005.645161,19170686005.64516129032258065,0.0,OK
+L2.E10.SALDO_MUKA,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.SALDO_MUKA,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_BELUM_TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,1469998567.556129,1469998567.556129032258064516,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,8928719489.828571,8928719489.828571428571428571,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,3495830977.500000,3495830977.5,0.0,OK
+L2.E10.PDPT_NETO,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.PDPT_NETO,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,3797496299.520000,3797496299.52,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,0.000000,-0.0000000000000000004,-4e-19,OK
+L2.E10.TAGIH,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.TAGIH,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,3706848552.535299,3706848552.535299539170506913,4.76837158203125e-07,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,30792181.069959,30792181.0699588477366255144,-1.5273690223693848e-07,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,56022222.222222,56022222.22222222222222222223,2.2351741790771484e-07,OK
+L2.E10.AMORT_KOMISI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.AMORT_KOMISI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,19529800.000000,19529800,0.0,OK
+L2.E10.KOMISI_PERP,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.KOMISI_PERP,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen bulanan|c=langganan konsumen,2027-03,715467078.189300,715467078.1893004115226337448,4.76837158203125e-07,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen bulanan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen tahunan prabayar|c=langganan konsumen,2027-03,1774644444.444444,1774644444.444444444444444445,4.76837158203125e-07,OK
+L2.E10.ASET_KOMISI,o=langganan konsumen tahunan prabayar|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=pengguna gratis dengan iklan|c=langganan konsumen,2027-03,0.000000,0,0.0,OK
+L2.E10.ASET_KOMISI,o=pengguna gratis dengan iklan|c=iklan tayang,2027-03,0.000000,0,0.0,OK
+L2.E10.BIAYA_JAM,,2027-03,136739.026286,136739.0262857142857142857143,-2.8571230359375477e-07,OK
+L2.E10.KAPITAL_TOTAL,,2027-03,553793056.457143,553793056.4571428571428571429,-1.1920928955078125e-07,OK
+L2.E10.RD_TOTAL,,2027-03,635836472.228571,635836472.2285714285714285714,3.5762786865234375e-07,OK
+L2.E10.AMORT_PL,,2027-03,157536008.230453,157536008.2304526748971193416,-3.2782554626464844e-07,OK
+L2.E10.ASET_PL_SIAP,,2027-03,7976764071.444671,7976764071.444671036758384221,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=langganan konsumen bulanan,2027-03,282907033.600000,282907033.6,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=langganan konsumen tahunan prabayar,2027-03,126940812.800000,126940812.8,0.0,OK
+L2.E10.BIAYA_PAKAI_O,o=pengguna gratis dengan iklan,2027-03,1258639872.000000,1258639872,0.0,OK
+L2.E10.BIAYA_DUKUNGAN,o=langganan konsumen bulanan,2027-03,67105132.408172,67105132.40817216,1.6391277313232422e-07,OK
+L2.E10.BIAYA_DUKUNGAN,o=langganan konsumen tahunan prabayar,2027-03,22582630.615122,22582630.615122135,1.341104507446289e-07,OK
+L2.E10.BIAYA_DUKUNGAN,o=pengguna gratis dengan iklan,2027-03,41593560.230412,41593560.230412288,2.905726432800293e-07,OK
+L2.E10.POOL_SDM_OPS,,2027-03,1203303431.314286,1203303431.314285714285714286,-2.384185791015625e-07,OK
+L2.E10.FAKTOR_SERAP,,2027-03,0.692565,0.6925647428571428571428571428,-2.571428571185308e-07,OK
+L2.E10.IDLE,,2027-03,961918878.928519,961918878.928518707552135166,-3.5762786865234375e-07,OK
+L2.E10.OVH_PLAN,o=langganan konsumen bulanan,2027-03,1061832992.444949,1061832992.444948743261499305,-2.384185791015625e-07,OK
+L2.E10.OVH_PLAN,o=langganan konsumen tahunan prabayar,2027-03,464065241.313685,464065241.3136853236483986276,2.980232238769531e-07,OK
+L2.E10.OVH_PLAN,o=pengguna gratis dengan iklan,2027-03,1607129316.159977,1607129316.159977048137564718,0.0,OK
+L2.E10.HPP_O,o=langganan konsumen bulanan,2027-03,1411845158.453121,1411845158.453120903261499305,0.0,OK
+L2.E10.HPP_O,o=langganan konsumen tahunan prabayar,2027-03,613588684.728807,613588684.7288074586483986276,4.76837158203125e-07,OK
+L2.E10.HPP_O,o=pengguna gratis dengan iklan,2027-03,2907362748.390389,2907362748.390389336137564718,4.76837158203125e-07,OK

@@ -1,0 +1,364 @@
+id,indeks,periode,nilai
+L3.PRD04.HARGA_SUSU_LITER,,2027-01,7048.800000
+L3.PRD04.REND_STD,p=susu pasteurisasi dan yoghurt,2027-01,0.955000
+L3.PRD04.REND_STD,p=susu UHT dan kental,2027-01,0.970000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=ritel modern,2027-01,344294400.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=distributor dan pasar tradisional,2027-01,175527000.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=horeka dan institusi,2027-01,125130000.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=daring,2027-01,59375000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=ritel modern,2027-01,390561600.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=distributor dan pasar tradisional,2027-01,324000000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=horeka dan institusi,2027-01,203700000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=daring,2027-01,58425000.000000
+L2.E3.VOL_PROD,p=susu pasteurisasi dan yoghurt,2027-01,32086.258065
+L2.E3.VOL_PROD,p=susu UHT dan kental,2027-01,50347.774194
+L2.E3.INPUT_UNIT,p=susu pasteurisasi dan yoghurt,2027-01,34908.280976
+L2.E3.INPUT_UNIT,p=susu UHT dan kental,2027-01,53876.761763
+L2.E3.UTIL_PENENTU,,2027-01,0.905583
+L2.E3.BIAYA_SHIFT,s=penerimaan dan standardisasi,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=perlakuan panas,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pengisian,2027-01,0.000000
+L2.E3.BIAYA_SHIFT,s=pengemasan,2027-01,0.000000
+L2.E3.UPAH_VARIABEL,,2027-01,17492525.978718
+L2.E3.BELI_RP,m=susu segar,2027-01,552668517.534034
+L2.E3.BELI_RP,m=kultur dan bahan penstabil,2027-01,13774000.436440
+L2.E3.BELI_RP,m=gula dan perisa susu,2027-01,45011774.575268
+L2.E3.BELI_RP,m=kemasan primer susu,2027-01,39720329.971718
+L2.E3.BELI_RP,m=karton dan palet susu,2027-01,13999101.533089
+L2.E3.SALDO_BAHAN,m=susu segar,2027-01,36324163.299365
+L2.E3.SALDO_BAHAN,m=kultur dan bahan penstabil,2027-01,36560849.380107
+L2.E3.SALDO_BAHAN,m=gula dan perisa susu,2027-01,30686429.443867
+L2.E3.SALDO_BAHAN,m=kemasan primer susu,2027-01,67447881.205589
+L2.E3.SALDO_BAHAN,m=karton dan palet susu,2027-01,8622601.428225
+L2.E3.ENERGI,p=susu pasteurisasi dan yoghurt,2027-01,6456574.219503
+L2.E3.ENERGI,p=susu UHT dan kental,2027-01,10128690.343901
+L2.E3.KREDIT_IKUTAN,p=susu pasteurisasi dan yoghurt,2027-01,33400243.237989
+L2.E3.KREDIT_IKUTAN,p=susu UHT dan kental,2027-01,32218303.534227
+L2.E3.PDPT_IKUTAN,b=krim terpisah,2027-01,82035378.230882
+L2.E3.HPP_IKUTAN,b=krim terpisah,2027-01,75173345.427127
+L2.E3.IDLE,,2027-01,0.000000
+L2.E3.OVH_PRODUK,p=susu pasteurisasi dan yoghurt,2027-01,78939801.312527
+L2.E3.OVH_PRODUK,p=susu UHT dan kental,2027-01,101975697.446630
+L2.E3.UPAH_PRODUK,p=susu pasteurisasi dan yoghurt,2027-01,70025546.353135
+L2.E3.UPAH_PRODUK,p=susu UHT dan kental,2027-01,82161471.836848
+L2.E3.BIAYA_PROD,p=susu pasteurisasi dan yoghurt,2027-01,507634327.800365
+L2.E3.BIAYA_PROD,p=susu UHT dan kental,2027-01,616366706.233359
+L2.E3.HPP_UNIT,p=susu pasteurisasi dan yoghurt,2027-01,15333.872787
+L2.E3.HPP_UNIT,p=susu UHT dan kental,2027-01,11744.766902
+L2.E3.HPP,p=susu pasteurisasi dan yoghurt,2027-01,513684738.355285
+L2.E3.HPP,p=susu UHT dan kental,2027-01,669451713.402433
+L2.E3.IF_PDPT_INTERNAL,,2027-01,82207500.000000
+L2.E3.IF_HPP,,2027-01,1259736809.427319
+L3.PRD04.HARGA_LANDED_E2,m=gula dan pemanis,2027-01,13668.341709
+L3.PRD04.HARGA_LANDED_E2,m=konsentrat dan perisa,2027-01,96693.386774
+L3.PRD04.HARGA_LANDED_E2,m=air proses dan bahan curah,2027-01,35.000000
+L3.PRD04.HARGA_LANDED_E2,m=kemasan primer minuman,2027-01,617.171717
+L3.PRD04.HARGA_LANDED_E2,m=karton minuman,2027-01,3939.698492
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=ritel modern,2027-01,280400640.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=distributor dan pasar tradisional,2027-01,261660000.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=horeka dan institusi,2027-01,96768000.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=daring,2027-01,30832000.000000
+L2.E2.PDPT_NETO,p=sari buah|c=ritel modern,2027-01,194232360.000000
+L2.E2.PDPT_NETO,p=sari buah|c=distributor dan pasar tradisional,2027-01,111018600.000000
+L2.E2.PDPT_NETO,p=sari buah|c=horeka dan institusi,2027-01,97440000.000000
+L2.E2.PDPT_NETO,p=sari buah|c=daring,2027-01,30080000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=ritel modern,2027-01,163080000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=distributor dan pasar tradisional,2027-01,208260000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=horeka dan institusi,2027-01,116640000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=daring,2027-01,0.000000
+L2.E2.VOL_PROD,p=teh dan minuman siap minum,2027-01,93256.774194
+L2.E2.VOL_PROD,p=sari buah,2027-01,30329.677419
+L2.E2.VOL_PROD,p=air minum dalam kemasan,2027-01,190238.548387
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pencampuran sirup,2027-01,95149.214038
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pengisian minuman,2027-01,94673.467968
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pengemasan minuman,2027-01,93537.386353
+L2.E2.INPUT_STASIUN,p=sari buah|s=pencampuran sirup,2027-01,31196.199016
+L2.E2.INPUT_STASIUN,p=sari buah|s=pengisian minuman,2027-01,30946.629424
+L2.E2.INPUT_STASIUN,p=sari buah|s=pengemasan minuman,2027-01,30451.483353
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pencampuran sirup,2027-01,0.000000
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pengisian minuman,2027-01,191770.410426
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pengemasan minuman,2027-01,190619.787963
+L2.E2.UTIL_PENENTU,,2027-01,0.861317
+L2.E2.BIAYA_SHIFT,s=pencampuran sirup,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=pengisian minuman,2027-01,0.000000
+L2.E2.BIAYA_SHIFT,s=pengemasan minuman,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=teh dan minuman siap minum,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=sari buah,2027-01,0.000000
+L2.E2.SHIFT_PRODUK,p=air minum dalam kemasan,2027-01,0.000000
+L2.E2.UPAH_VARIABEL,,2027-01,19720311.457613
+L2.E2.UPAH_VAR_PRODUK,p=teh dan minuman siap minum,2027-01,6235473.981791
+L2.E2.UPAH_VAR_PRODUK,p=sari buah,2027-01,2180438.358643
+L2.E2.UPAH_VAR_PRODUK,p=air minum dalam kemasan,2027-01,11304399.117179
+L2.E2.UPAH_PRODUK,p=teh dan minuman siap minum,2027-01,49397254.624982
+L2.E2.UPAH_PRODUK,p=sari buah,2027-01,20070641.766093
+L2.E2.UPAH_PRODUK,p=air minum dalam kemasan,2027-01,55048754.855274
+L2.E2.PAKAI_M,m=gula dan pemanis,2027-01,9499.774329
+L2.E2.PAKAI_M,m=konsentrat dan perisa,2027-01,1317.777255
+L2.E2.PAKAI_M,m=air proses dan bahan curah,2027-01,318099.479315
+L2.E2.PAKAI_M,m=kemasan primer minuman,2027-01,441533.112607
+L2.E2.PAKAI_M,m=karton minuman,2027-01,14301.194762
+L2.E2.BELI_RP,m=gula dan pemanis,2027-01,35309952.424918
+L2.E2.BELI_RP,m=konsentrat dan perisa,2027-01,183389267.074813
+L2.E2.BELI_RP,m=air proses dan bahan curah,2027-01,11098314.197839
+L2.E2.BELI_RP,m=kemasan primer minuman,2027-01,283698830.040852
+L2.E2.BELI_RP,m=karton minuman,2027-01,82103710.115981
+L2.E2.ENERGI,p=teh dan minuman siap minum,2027-01,4945542.205643
+L2.E2.ENERGI,p=sari buah,2027-01,2112964.370326
+L2.E2.ENERGI,p=air minum dalam kemasan,2027-01,5555613.720182
+L2.E2.OVH_PRODUK,p=teh dan minuman siap minum,2027-01,55142015.346098
+L2.E2.OVH_PRODUK,p=sari buah,2027-01,22535401.626743
+L2.E2.OVH_PRODUK,p=air minum dalam kemasan,2027-01,60360715.949312
+L2.E2.BIAYA_PROD,p=teh dan minuman siap minum,2027-01,363301824.886002
+L2.E2.BIAYA_PROD,p=sari buah,2027-01,249439364.830025
+L2.E2.BIAYA_PROD,p=air minum dalam kemasan,2027-01,255279928.541912
+L2.E2.HPP_UNIT,p=teh dan minuman siap minum,2027-01,4048.140301
+L2.E2.HPP_UNIT,p=sari buah,2027-01,8237.785277
+L2.E2.HPP_UNIT,p=air minum dalam kemasan,2027-01,1371.889181
+L2.E2.HPP,p=teh dan minuman siap minum,2027-01,404814030.129148
+L2.E2.HPP,p=sari buah,2027-01,263609128.872421
+L2.E2.HPP,p=air minum dalam kemasan,2027-01,267518390.257171
+L2.E2.AFKIR,p=teh dan minuman siap minum,2027-01,647702.448207
+L2.E2.AFKIR,p=sari buah,2027-01,988534.233272
+L2.E2.AFKIR,p=air minum dalam kemasan,2027-01,61735.013136
+L3.PRD04.HARGA_SUSU_LITER,,2027-02,7048.800000
+L3.PRD04.REND_STD,p=susu pasteurisasi dan yoghurt,2027-02,0.955000
+L3.PRD04.REND_STD,p=susu UHT dan kental,2027-02,0.970000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=ritel modern,2027-02,241006080.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=distributor dan pasar tradisional,2027-02,122868900.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=horeka dan institusi,2027-02,87591000.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=daring,2027-02,42750000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=ritel modern,2027-02,273393120.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=distributor dan pasar tradisional,2027-02,226800000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=horeka dan institusi,2027-02,142590000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=daring,2027-02,40897500.000000
+L2.E3.VOL_PROD,p=susu pasteurisasi dan yoghurt,2027-02,25861.271889
+L2.E3.VOL_PROD,p=susu UHT dan kental,2027-02,47862.687558
+L2.E3.INPUT_UNIT,p=susu pasteurisasi dan yoghurt,2027-02,28135.800183
+L2.E3.INPUT_UNIT,p=susu UHT dan kental,2027-02,51217.489873
+L2.E3.UTIL_PENENTU,,2027-02,0.878589
+L2.E3.BIAYA_SHIFT,s=penerimaan dan standardisasi,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=perlakuan panas,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pengisian,2027-02,0.000000
+L2.E3.BIAYA_SHIFT,s=pengemasan,2027-02,0.000000
+L2.E3.UPAH_VARIABEL,,2027-02,15600980.040109
+L2.E3.BELI_RP,m=susu segar,2027-02,580480072.887172
+L2.E3.BELI_RP,m=kultur dan bahan penstabil,2027-02,57928843.882458
+L2.E3.BELI_RP,m=gula dan perisa susu,2027-02,63146904.739127
+L2.E3.BELI_RP,m=kemasan primer susu,2027-02,119963362.842617
+L2.E3.BELI_RP,m=karton dan palet susu,2027-02,14728271.915530
+L2.E3.SALDO_BAHAN,m=susu segar,2027-02,54070996.366778
+L2.E3.SALDO_BAHAN,m=kultur dan bahan penstabil,2027-02,56710148.903121
+L2.E3.SALDO_BAHAN,m=gula dan perisa susu,2027-02,46269368.545000
+L2.E3.SALDO_BAHAN,m=kemasan primer susu,2027-02,103775871.353275
+L2.E3.SALDO_BAHAN,m=karton dan palet susu,2027-02,12658847.572756
+L2.E3.ENERGI,p=susu pasteurisasi dan yoghurt,2027-02,5229967.830280
+L2.E3.ENERGI,p=susu UHT dan kental,2027-02,9676897.952457
+L2.E3.KREDIT_IKUTAN,p=susu pasteurisasi dan yoghurt,2027-02,26920333.614876
+L2.E3.KREDIT_IKUTAN,p=susu UHT dan kental,2027-02,30628058.943911
+L2.E3.PDPT_IKUTAN,b=krim terpisah,2027-02,57444587.573884
+L2.E3.HPP_IKUTAN,b=krim terpisah,2027-02,52819921.390166
+L2.E3.IDLE,,2027-02,3196567.853885
+L2.E3.OVH_PRODUK,p=susu pasteurisasi dan yoghurt,2027-02,75745173.491342
+L2.E3.OVH_PRODUK,p=susu UHT dan kental,2027-02,115566278.305761
+L2.E3.UPAH_PRODUK,p=susu pasteurisasi dan yoghurt,2027-02,68609946.654186
+L2.E3.UPAH_PRODUK,p=susu UHT dan kental,2027-02,94947773.187856
+L2.E3.BIAYA_PROD,p=susu pasteurisasi dan yoghurt,2027-02,433362238.370010
+L2.E3.BIAYA_PROD,p=susu UHT dan kental,2027-02,621269554.776211
+L2.E3.HPP_UNIT,p=susu pasteurisasi dan yoghurt,2027-02,16638.900704
+L2.E3.HPP_UNIT,p=susu UHT dan kental,2027-02,12721.874375
+L2.E3.HPP,p=susu pasteurisasi dan yoghurt,2027-02,391014166.539447
+L2.E3.HPP,p=susu UHT dan kental,2027-02,507602787.558732
+L2.E3.IF_PDPT_INTERNAL,,2027-02,57545250.000000
+L2.E3.IF_HPP,,2027-02,955631867.435627
+L3.PRD04.HARGA_LANDED_E2,m=gula dan pemanis,2027-02,13668.341709
+L3.PRD04.HARGA_LANDED_E2,m=konsentrat dan perisa,2027-02,96693.386774
+L3.PRD04.HARGA_LANDED_E2,m=air proses dan bahan curah,2027-02,35.000000
+L3.PRD04.HARGA_LANDED_E2,m=kemasan primer minuman,2027-02,617.171717
+L3.PRD04.HARGA_LANDED_E2,m=karton minuman,2027-02,3939.698492
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=ritel modern,2027-02,238340544.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=distributor dan pasar tradisional,2027-02,224280000.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=horeka dan institusi,2027-02,82944000.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=daring,2027-02,26978000.000000
+L2.E2.PDPT_NETO,p=sari buah|c=ritel modern,2027-02,166484880.000000
+L2.E2.PDPT_NETO,p=sari buah|c=distributor dan pasar tradisional,2027-02,92515500.000000
+L2.E2.PDPT_NETO,p=sari buah|c=horeka dan institusi,2027-02,83520000.000000
+L2.E2.PDPT_NETO,p=sari buah|c=daring,2027-02,27072000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=ritel modern,2027-02,149490000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=distributor dan pasar tradisional,2027-02,189748000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=horeka dan institusi,2027-02,106272000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=daring,2027-02,0.000000
+L2.E2.VOL_PROD,p=teh dan minuman siap minum,2027-02,107392.755760
+L2.E2.VOL_PROD,p=sari buah,2027-02,35356.714286
+L2.E2.VOL_PROD,p=air minum dalam kemasan,2027-02,194596.645161
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pencampuran sirup,2027-02,109572.054067
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pengisian minuman,2027-02,109024.193796
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pengemasan minuman,2027-02,107715.903471
+L2.E2.INPUT_STASIUN,p=sari buah|s=pencampuran sirup,2027-02,36366.858775
+L2.E2.INPUT_STASIUN,p=sari buah|s=pengisian minuman,2027-02,36075.923905
+L2.E2.INPUT_STASIUN,p=sari buah|s=pengemasan minuman,2027-02,35498.709122
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pencampuran sirup,2027-02,0.000000
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pengisian minuman,2027-02,196163.599998
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pengemasan minuman,2027-02,194986.618398
+L2.E2.UTIL_PENENTU,,2027-02,1.014215
+L2.E2.BIAYA_SHIFT,s=pencampuran sirup,2027-02,0.000000
+L2.E2.BIAYA_SHIFT,s=pengisian minuman,2027-02,21000000.000000
+L2.E2.BIAYA_SHIFT,s=pengemasan minuman,2027-02,0.000000
+L2.E2.SHIFT_PRODUK,p=teh dan minuman siap minum,2027-02,7334479.257359
+L2.E2.SHIFT_PRODUK,p=sari buah,2027-02,2868233.673329
+L2.E2.SHIFT_PRODUK,p=air minum dalam kemasan,2027-02,10797287.069312
+L2.E2.UPAH_VARIABEL,,2027-02,21285860.399968
+L2.E2.UPAH_VAR_PRODUK,p=teh dan minuman siap minum,2027-02,7180655.133823
+L2.E2.UPAH_VAR_PRODUK,p=sari buah,2027-02,2541838.312298
+L2.E2.UPAH_VAR_PRODUK,p=air minum dalam kemasan,2027-02,11563366.953848
+L2.E2.UPAH_PRODUK,p=teh dan minuman siap minum,2027-02,53972138.262393
+L2.E2.UPAH_PRODUK,p=sari buah,2027-02,21965847.900487
+L2.E2.UPAH_PRODUK,p=air minum dalam kemasan,2027-02,57881966.435155
+L2.E2.PAKAI_M,m=gula dan pemanis,2027-02,10979.524358
+L2.E2.PAKAI_M,m=konsentrat dan perisa,2027-02,1528.123138
+L2.E2.PAKAI_M,m=air proses dan bahan curah,2027-02,340851.573592
+L2.E2.PAKAI_M,m=kemasan primer minuman,2027-02,493696.786125
+L2.E2.PAKAI_M,m=karton minuman,2027-02,14928.242358
+L2.E2.BELI_RP,m=gula dan pemanis,2027-02,173364813.146476
+L2.E2.BELI_RP,m=konsentrat dan perisa,2027-02,176988047.100532
+L2.E2.BELI_RP,m=air proses dan bahan curah,2027-02,12027841.295244
+L2.E2.BELI_RP,m=kemasan primer minuman,2027-02,363516109.170369
+L2.E2.BELI_RP,m=karton minuman,2027-02,71120782.551501
+L2.E2.ENERGI,p=teh dan minuman siap minum,2027-02,5723669.812086
+L2.E2.ENERGI,p=sari buah,2027-02,2475496.652571
+L2.E2.ENERGI,p=air minum dalam kemasan,2027-02,5711299.418178
+L2.E2.OVH_PRODUK,p=teh dan minuman siap minum,2027-02,64730566.277214
+L2.E2.OVH_PRODUK,p=sari buah,2027-02,26740170.675659
+L2.E2.OVH_PRODUK,p=air minum dalam kemasan,2027-02,63187561.847902
+L2.E2.BIAYA_PROD,p=teh dan minuman siap minum,2027-02,418079470.132219
+L2.E2.BIAYA_PROD,p=sari buah,2027-02,290757568.743552
+L2.E2.BIAYA_PROD,p=air minum dalam kemasan,2027-02,264844946.795054
+L2.E2.HPP_UNIT,p=teh dan minuman siap minum,2027-02,3918.113028
+L2.E2.HPP_UNIT,p=sari buah,2027-02,8203.351269
+L2.E2.HPP_UNIT,p=air minum dalam kemasan,2027-02,1361.556282
+L2.E2.HPP,p=teh dan minuman siap minum,2027-02,334998663.898283
+L2.E2.HPP,p=sari buah,2027-02,223951489.644546
+L2.E2.HPP,p=air minum dalam kemasan,2027-02,242357018.244445
+L2.E2.AFKIR,p=teh dan minuman siap minum,2027-02,518707.608617
+L2.E2.AFKIR,p=sari buah,2027-02,866908.992172
+L2.E2.AFKIR,p=air minum dalam kemasan,2027-02,54725.778313
+L3.PRD04.HARGA_SUSU_LITER,,2027-03,7296.000000
+L3.PRD04.REND_STD,p=susu pasteurisasi dan yoghurt,2027-03,0.955000
+L3.PRD04.REND_STD,p=susu UHT dan kental,2027-03,0.970000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=ritel modern,2027-03,385179360.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=distributor dan pasar tradisional,2027-03,196980300.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=horeka dan institusi,2027-03,139728500.000000
+L2.E3.PDPT_NETO,p=susu pasteurisasi dan yoghurt|c=daring,2027-03,66500000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=ritel modern,2027-03,436718880.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=distributor dan pasar tradisional,2027-03,362880000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=horeka dan institusi,2027-03,227465000.000000
+L2.E3.PDPT_NETO,p=susu UHT dan kental|c=daring,2027-03,66215000.000000
+L2.E3.VOL_PROD,p=susu pasteurisasi dan yoghurt,2027-03,37045.852535
+L2.E3.VOL_PROD,p=susu UHT dan kental,2027-03,62090.630415
+L2.E3.INPUT_UNIT,p=susu pasteurisasi dan yoghurt,2027-03,40304.077424
+L2.E3.INPUT_UNIT,p=susu UHT dan kental,2027-03,66442.700917
+L2.E3.UTIL_PENENTU,,2027-03,1.046347
+L2.E3.BIAYA_SHIFT,s=penerimaan dan standardisasi,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=perlakuan panas,2027-03,25200000.000000
+L2.E3.BIAYA_SHIFT,s=pengisian,2027-03,0.000000
+L2.E3.BIAYA_SHIFT,s=pengemasan,2027-03,0.000000
+L2.E3.UPAH_VARIABEL,,2027-03,21013261.795212
+L2.E3.BELI_RP,m=susu segar,2027-03,778100197.939187
+L2.E3.BELI_RP,m=kultur dan bahan penstabil,2027-03,47441393.383471
+L2.E3.BELI_RP,m=gula dan perisa susu,2027-03,60299435.136065
+L2.E3.BELI_RP,m=kemasan primer susu,2027-03,111978121.455074
+L2.E3.BELI_RP,m=karton dan palet susu,2027-03,12952859.516381
+L2.E3.SALDO_BAHAN,m=susu segar,2027-03,50434617.836725
+L2.E3.SALDO_BAHAN,m=kultur dan bahan penstabil,2027-03,51222069.977013
+L2.E3.SALDO_BAHAN,m=gula dan perisa susu,2027-03,41791687.718065
+L2.E3.SALDO_BAHAN,m=kemasan primer susu,2027-03,96318746.789442
+L2.E3.SALDO_BAHAN,m=karton dan palet susu,2027-03,11433797.807651
+L2.E3.ENERGI,p=susu pasteurisasi dan yoghurt,2027-03,7529303.311871
+L2.E3.ENERGI,p=susu UHT dan kental,2027-03,12616276.866445
+L2.E3.KREDIT_IKUTAN,p=susu pasteurisasi dan yoghurt,2027-03,40046131.328460
+L2.E3.KREDIT_IKUTAN,p=susu UHT dan kental,2027-03,41260917.269288
+L2.E3.PDPT_IKUTAN,b=krim terpisah,2027-03,89904482.959091
+L2.E3.HPP_IKUTAN,b=krim terpisah,2027-03,82241326.237945
+L2.E3.IDLE,,2027-03,0.000000
+L2.E3.OVH_PRODUK,p=susu pasteurisasi dan yoghurt,2027-03,86604147.274469
+L2.E3.OVH_PRODUK,p=susu UHT dan kental,2027-03,120194591.879627
+L2.E3.UPAH_PRODUK,p=susu pasteurisasi dan yoghurt,2027-03,80743923.457147
+L2.E3.UPAH_PRODUK,p=susu UHT dan kental,2027-03,101192150.447512
+L2.E3.BIAYA_PROD,p=susu pasteurisasi dan yoghurt,2027-03,591501861.498855
+L2.E3.BIAYA_PROD,p=susu UHT dan kental,2027-03,769127803.182684
+L2.E3.HPP_UNIT,p=susu pasteurisasi dan yoghurt,2027-03,15966.686808
+L2.E3.HPP_UNIT,p=susu UHT dan kental,2027-03,12430.489847
+L2.E3.HPP,p=susu pasteurisasi dan yoghurt,2027-03,598750755.303384
+L2.E3.HPP,p=susu UHT dan kental,2027-03,793065252.228356
+L2.E3.IF_PDPT_INTERNAL,,2027-03,91798375.000000
+L2.E3.IF_HPP,,2027-03,1475763533.852115
+L3.PRD04.HARGA_LANDED_E2,m=gula dan pemanis,2027-03,14371.859296
+L3.PRD04.HARGA_LANDED_E2,m=konsentrat dan perisa,2027-03,96693.386774
+L3.PRD04.HARGA_LANDED_E2,m=air proses dan bahan curah,2027-03,35.000000
+L3.PRD04.HARGA_LANDED_E2,m=kemasan primer minuman,2027-03,617.171717
+L3.PRD04.HARGA_LANDED_E2,m=karton minuman,2027-03,3939.698492
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=ritel modern,2027-03,364520832.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=distributor dan pasar tradisional,2027-03,336420000.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=horeka dan institusi,2027-03,117504000.000000
+L2.E2.PDPT_NETO,p=teh dan minuman siap minum|c=daring,2027-03,38540000.000000
+L2.E2.PDPT_NETO,p=sari buah|c=ritel modern,2027-03,242790450.000000
+L2.E2.PDPT_NETO,p=sari buah|c=distributor dan pasar tradisional,2027-03,135689400.000000
+L2.E2.PDPT_NETO,p=sari buah|c=horeka dan institusi,2027-03,118320000.000000
+L2.E2.PDPT_NETO,p=sari buah|c=daring,2027-03,37600000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=ritel modern,2027-03,190260000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=distributor dan pasar tradisional,2027-03,242970000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=horeka dan institusi,2027-03,134784000.000000
+L2.E2.PDPT_NETO,p=air minum dalam kemasan|c=daring,2027-03,0.000000
+L2.E2.VOL_PROD,p=teh dan minuman siap minum,2027-03,122910.672811
+L2.E2.VOL_PROD,p=sari buah,2027-03,37621.474654
+L2.E2.VOL_PROD,p=air minum dalam kemasan,2027-03,221564.814516
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pencampuran sirup,2027-03,125404.872901
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pengisian minuman,2027-03,124777.848537
+L2.E2.INPUT_STASIUN,p=teh dan minuman siap minum|s=pengemasan minuman,2027-03,123280.514354
+L2.E2.INPUT_STASIUN,p=sari buah|s=pencampuran sirup,2027-03,38696.323550
+L2.E2.INPUT_STASIUN,p=sari buah|s=pengisian minuman,2027-03,38386.752961
+L2.E2.INPUT_STASIUN,p=sari buah|s=pengemasan minuman,2027-03,37772.564914
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pencampuran sirup,2027-03,0.000000
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pengisian minuman,2027-03,223348.925735
+L2.E2.INPUT_STASIUN,p=air minum dalam kemasan|s=pengemasan minuman,2027-03,222008.832180
+L2.E2.UTIL_PENENTU,,2027-03,1.014247
+L2.E2.BIAYA_SHIFT,s=pencampuran sirup,2027-03,0.000000
+L2.E2.BIAYA_SHIFT,s=pengisian minuman,2027-03,21000000.000000
+L2.E2.BIAYA_SHIFT,s=pengemasan minuman,2027-03,0.000000
+L2.E2.SHIFT_PRODUK,p=teh dan minuman siap minum,2027-03,7425484.047981
+L2.E2.SHIFT_PRODUK,p=sari buah,2027-03,2699723.713678
+L2.E2.SHIFT_PRODUK,p=air minum dalam kemasan,2027-03,10874792.238341
+L2.E2.UPAH_VARIABEL,,2027-03,24088767.849623
+L2.E2.UPAH_VAR_PRODUK,p=teh dan minuman siap minum,2027-03,8218237.324049
+L2.E2.UPAH_VAR_PRODUK,p=sari buah,2027-03,2704654.761438
+L2.E2.UPAH_VAR_PRODUK,p=air minum dalam kemasan,2027-03,13165875.764136
+L2.E2.UPAH_PRODUK,p=teh dan minuman siap minum,2027-03,61042467.815927
+L2.E2.UPAH_PRODUK,p=sari buah,2027-03,23114380.166915
+L2.E2.UPAH_PRODUK,p=air minum dalam kemasan,2027-03,64699939.757334
+L2.E2.PAKAI_M,m=gula dan pemanis,2027-03,12302.801576
+L2.E2.PAKAI_M,m=konsentrat dan perisa,2027-03,1662.369880
+L2.E2.PAKAI_M,m=air proses dan bahan curah,2027-03,386294.913068
+L2.E2.PAKAI_M,m=kemasan primer minuman,2027-03,552662.848276
+L2.E2.PAKAI_M,m=karton minuman,2027-03,16982.564770
+L2.E2.BELI_RP,m=gula dan pemanis,2027-03,164591958.101392
+L2.E2.BELI_RP,m=konsentrat dan perisa,2027-03,144073565.920792
+L2.E2.BELI_RP,m=air proses dan bahan curah,2027-03,13473592.734024
+L2.E2.BELI_RP,m=kemasan primer minuman,2027-03,311616000.134319
+L2.E2.BELI_RP,m=karton minuman,2027-03,61125120.465573
+L2.E2.ENERGI,p=teh dan minuman siap minum,2027-03,6583475.794841
+L2.E2.ENERGI,p=sari buah,2027-03,2647233.930965
+L2.E2.ENERGI,p=air minum dalam kemasan,2027-03,6535313.649225
+L2.E2.OVH_PRODUK,p=teh dan minuman siap minum,2027-03,67089220.354098
+L2.E2.OVH_PRODUK,p=sari buah,2027-03,25791355.861971
+L2.E2.OVH_PRODUK,p=air minum dalam kemasan,2027-03,65165293.214073
+L2.E2.BIAYA_PROD,p=teh dan minuman siap minum,2027-03,474837604.918145
+L2.E2.BIAYA_PROD,p=sari buah,2027-03,308197471.179993
+L2.E2.BIAYA_PROD,p=air minum dalam kemasan,2027-03,293859717.901620
+L2.E2.HPP_UNIT,p=teh dan minuman siap minum,2027-03,3879.111200
+L2.E2.HPP_UNIT,p=sari buah,2027-03,8199.888857
+L2.E2.HPP_UNIT,p=air minum dalam kemasan,2027-03,1333.464365
+L2.E2.HPP,p=teh dan minuman siap minum,2027-03,496526233.633830
+L2.E2.HPP,p=sari buah,2027-03,323895609.835851
+L2.E2.HPP,p=air minum dalam kemasan,2027-03,302696410.938184
+L2.E2.AFKIR,p=teh dan minuman siap minum,2027-03,851187.829087
+L2.E2.AFKIR,p=sari buah,2027-03,1388124.042154
+L2.E2.AFKIR,p=air minum dalam kemasan,2027-03,75674.102735

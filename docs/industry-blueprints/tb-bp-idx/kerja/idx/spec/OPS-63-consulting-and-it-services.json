@@ -1,0 +1,857 @@
+{
+ "slug": "ops63",
+ "file_code": "OPS-63-consulting-and-it-services",
+ "title": "Konsultan dan jasa TI (Consulting and IT services)",
+ "summary": {
+  "ringkasan": "Perusahaan konsultan dan jasa TI yang menjual jam orang (time and material), proyek harga tetap per milestone, retainer, dan layanan terkelola berlangganan. Siklusnya: prospek dan proposal, kontrak dan lingkup kerja, penugasan tim, pelaksanaan dan timesheet, pengakuan pendapatan proyek, penagihan, sampai pengelolaan subkontraktor dan aset pengembangan. Laba ditentukan utilisasi jam tertagih, tarif jam, biaya orang, dan kontrol lingkup (scope creep).",
+  "batas": "Mulai dari prospek dan proposal; berhenti saat jam atau milestone diakui sebagai pendapatan dan ditagih. Bukan bagian siklus ini: penagihan dan piutang (R2C), pembelian perangkat dan lisensi (P2P, FA), penggajian bulanan (PAY). Batas HPP untuk pohon UE: HPP = gaji dan tunjangan staf proyek (termasuk jam bench), subkontraktor, biaya langsung proyek, perangkat dan lisensi pihak ketiga yang dijual, amortisasi perangkat lunak yang dikembangkan, cadangan kontrak merugi; di luar HPP = biaya proposal dan pemasaran, manajemen dan overhead nonproyek, bunga, pajak, modal kerja.",
+  "varian": "konsultan manajemen dan riset (jam orang) · pengembang perangkat lunak proyek (milestone) · layanan terkelola dan dukungan TI (berlangganan) · integrator sistem (perangkat + jasa)",
+  "sumber": "Engine final: E8 (jam orang) pemilik pendapatan kanal jam orang (T&M, retainer jam, konsultansi); E7 (proyek dan kontrak) pemilik pendapatan kanal harga tetap per milestone (persentase penyelesaian), termasuk layanan terkelola berlangganan dan penjualan perangkat atau lisensi pihak ketiga dalam proyek integrasi. Engine yang bukan pemilik kanal mengekspor nol untuk kanal itu. Archetype b2b_services dan contractor_epc dipakai sebagai pembanding struktur. Tidak ada modul IDX yang sudah jadi; angka contoh dikosongkan. Standar: PSAK 115 (pendapatan sepanjang waktu, prinsipal atau agen, aset dan liabilitas kontrak), PSAK 238 (perangkat lunak dikembangkan), PSAK 237 (kontrak merugi).",
+  "cara_baca": "Tiap halaman OP-E adalah satu tahap operasi. Engine final: E8 menggerakkan biaya orang (jam tersedia × utilisasi × biaya per jam) dan pendapatan kanal jam orang; E7 menggerakkan pendapatan kanal harga tetap (persentase penyelesaian), layanan terkelola berlangganan, penjualan perangkat dan lisensi pihak ketiga, aset kontrak, dan liabilitas kontrak. Satu kanal satu pemilik pendapatan: E8 mengekspor nol untuk kanal harga tetap, E7 nol untuk kanal jam orang. Penjualan perangkat dan lisensi dinilai dulu prinsipal atau agen (OP-E7.4): prinsipal mengakui bruto dengan beban pokok, agen mengakui komisi neto. Usul tambahan lapis 1: aset kontrak dan liabilitas kontrak terpisah dari piutang, biaya pengembangan perangkat lunak yang dikapitalisasi dan amortisasinya, pendapatan berlangganan diterima di muka. Akar pohon UE adalah laba kotor dengan batas HPP tertulis di batas; FSLI map memuat pembanding model lawan buku besar dan dokumen pemasok."
+ },
+ "connections": [
+  "OP-E6 faktur dan milestone -> R2C (piutang dan aset kontrak)",
+  "OP-E7 subkontraktor dan lisensi -> P2P",
+  "OP-E4 gaji dan lembur -> PAY",
+  "OP-E7 amortisasi aset tak berwujud dan penyusutan perangkat -> FA",
+  "OP-E4 timesheet -> UE (utilisasi jam)"
+ ],
+ "pages": [
+  {
+   "pid": "OP-E1",
+   "name": "Prospek dan proposal",
+   "varian": "semua varian",
+   "tujuan": "Menjaring prospek, memperkirakan upaya, dan mengajukan penawaran harga",
+   "pemicu": "Permintaan proposal atau prospek dari pipeline",
+   "frek": "Per peluang",
+   "ue_ringkas": "Estimasi jam dan tarif jam menentukan margin proyek sejak awal; estimasi terlalu rendah adalah sumber utama proyek rugi.",
+   "start": "Peluang masuk pipeline",
+   "end": "Proposal terkirim",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer akun",
+     "text": "Mencatat peluang: kebutuhan klien, anggaran, jadwal keputusan, pesaing; menilai kelayakan dan konflik kepentingan.",
+     "doc": "Catatan peluang",
+     "data": "peluang, nilai perkiraan, peluang menang",
+     "sistem": "CRM",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Konsultan senior",
+     "text": "Memecah lingkup menjadi tugas dan memperkirakan jam per peran (senior, menengah, junior).",
+     "doc": "Lembar estimasi",
+     "data": "jam per peran, tugas",
+     "ue": "jam estimasi per peran",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Menghitung biaya orang per jam dan menetapkan tarif jual dengan margin target dan cadangan risiko.",
+     "doc": "Model harga proposal",
+     "data": "biaya per jam, tarif jam, cadangan",
+     "ue": "billing_rate = biaya per jam ÷ (1 − margin)",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Direktur",
+     "text": "Menelaah proposal harga tetap vs T&M dan menyetujui syarat pembayaran dan batas tanggung jawab.",
+     "doc": "Persetujuan proposal",
+     "data": "syarat bayar, batas tanggung jawab",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer akun",
+     "text": "Mengirim proposal dan mencatat hasil menang atau kalah.",
+     "doc": "Proposal",
+     "data": "tanggal kirim, hasil",
+     "ue": "win rate = menang ÷ proposal",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E2",
+   "name": "Kontrak dan lingkup kerja",
+   "varian": "semua varian",
+   "tujuan": "Menetapkan kontrak, lingkup kerja (SOW), jadwal penagihan, dan kewajiban pelaksanaan",
+   "pemicu": "Proposal diterima",
+   "frek": "Per kontrak",
+   "ue_ringkas": "Jenis kontrak (T&M, harga tetap, berlangganan) menentukan kapan pendapatan diakui dan siapa menanggung risiko jam yang meleset.",
+   "start": "Proposal diterima klien",
+   "end": "Kontrak aktif dan proyek dibuka",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Legal",
+     "text": "Menyusun kontrak dan SOW: lingkup, produk serah (deliverable), kriteria penerimaan, perubahan lingkup, kekayaan intelektual.",
+     "doc": "Kontrak dan SOW",
+     "data": "lingkup, deliverable, kriteria terima",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Menetapkan jadwal penagihan: per jam, per milestone, atau bulanan; mengidentifikasi kewajiban pelaksanaan terpisah dalam kontrak.",
+     "doc": "Jadwal penagihan",
+     "data": "milestone, nilai per milestone",
+     "ue": "harga transaksi per kewajiban pelaksanaan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Akuntan proyek",
+     "text": "Membuka kode proyek, anggaran jam, dan anggaran biaya; mencatat uang muka klien bila ada.",
+     "doc": "Kode proyek dan anggaran",
+     "data": "anggaran jam, anggaran biaya, uang muka",
+     "fsli": "Liabilitas kontrak – penagihan di muka",
+     "sistem": "Sistem proyek",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Direktur",
+     "text": "Menyetujui kontrak dengan cadangan kerugian untuk kontrak yang diperkirakan merugi.",
+     "doc": "Persetujuan kontrak",
+     "data": "kontrak rugi (onerous)",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer proyek",
+     "text": "Mengadakan rapat awal dan menerbitkan rencana proyek.",
+     "doc": "Rencana proyek",
+     "data": "jadwal, peran",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E3",
+   "name": "Penugasan tim dan kapasitas",
+   "varian": "semua varian",
+   "tujuan": "Menugaskan orang ke proyek sesuai keahlian dan menjaga utilisasi",
+   "pemicu": "Proyek dibuka",
+   "frek": "Mingguan",
+   "ue_ringkas": "Jam tersedia dikali utilisasi adalah kapasitas yang terjual; jam menganggur (bench) tetap dibayar gaji.",
+   "start": "Proyek dibuka",
+   "end": "Tim ditugaskan",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer sumber daya",
+     "text": "Meninjau kapasitas bersih: jam tersedia dikurangi cuti, pelatihan, dan jam internal.",
+     "doc": "Papan kapasitas",
+     "data": "jam tersedia per orang",
+     "ue": "billable_utilisation = jam tertagih ÷ jam tersedia",
+     "sistem": "Aplikasi sumber daya",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Manajer sumber daya",
+     "text": "Menugaskan orang ke proyek dengan peran dan persentase alokasi.",
+     "doc": "Surat penugasan",
+     "data": "orang, peran, % alokasi",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Memutuskan memakai subkontraktor atau freelancer bila kapasitas atau keahlian kurang.",
+     "doc": "SPK subkontraktor",
+     "data": "tarif subkon (Rp/jam)",
+     "fsli": "Beban pokok – subkontraktor",
+     "ue": "margin subkon = tarif jual − tarif subkon",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "HR",
+     "text": "Mencatat tarif biaya per orang (gaji, tunjangan, BPJS) untuk dasar biaya proyek.",
+     "doc": "Tabel biaya per jam",
+     "data": "biaya per jam per peran",
+     "fsli": "Beban pokok – gaji dan tunjangan staf proyek",
+     "ue": "employee_cost_ratio",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Manajer sumber daya",
+     "text": "Melaporkan utilisasi dan jam bench per minggu.",
+     "doc": "Laporan utilisasi",
+     "data": "jam bench, utilisasi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E4",
+   "name": "Pelaksanaan dan timesheet",
+   "varian": "semua varian",
+   "tujuan": "Mengerjakan proyek dan mencatat jam serta biaya langsung",
+   "pemicu": "Tim mulai bekerja",
+   "frek": "Harian",
+   "ue_ringkas": "Timesheet adalah sumber jam tertagih dan jam biaya; jam tak tercatat adalah pendapatan T&M yang hilang.",
+   "start": "Tim mulai bekerja",
+   "end": "Jam dan biaya periode tercatat",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Pencatatan",
+     "actor": "Konsultan atau teknisi",
+     "text": "Mengisi timesheet harian per proyek dan jenis kegiatan.",
+     "doc": "Timesheet",
+     "data": "jam per proyek per orang",
+     "ue": "jam tertagih",
+     "sistem": "Sistem timesheet",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Menyetujui timesheet dan memisahkan jam yang boleh ditagih dari jam yang ditanggung sendiri (write-off, rework).",
+     "doc": "Timesheet disetujui",
+     "data": "jam tertagih, jam write-off",
+     "fsli": "Beban pokok – gaji dan tunjangan staf proyek",
+     "ue": "realisasi = jam tertagih ÷ jam dicatat",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Konsultan atau teknisi",
+     "text": "Mencatat biaya langsung proyek: perjalanan, lisensi, perangkat cloud, dan dapat dibebankan balik ke klien.",
+     "doc": "Klaim biaya proyek",
+     "data": "biaya langsung (Rp), dapat ditagih",
+     "fsli": "Beban pokok – biaya langsung proyek",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Manajer proyek",
+     "text": "Meninjau perubahan lingkup; permintaan di luar SOW dicatat sebagai change request dan dihargai terpisah.",
+     "doc": "Change request",
+     "data": "jam tambahan, nilai tambahan",
+     "ue": "scope creep = jam di luar SOW ÷ jam SOW",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Akuntan proyek",
+     "text": "Merekap jam, biaya, dan sisa anggaran per proyek.",
+     "doc": "Laporan proyek bulanan",
+     "data": "jam aktual vs anggaran",
+     "ue": "estimasi biaya sampai selesai (EAC)",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E5",
+   "name": "Milestone, penerimaan, dan pengakuan pendapatan",
+   "varian": "proyek harga tetap, integrator",
+   "tujuan": "Menilai kemajuan proyek, memperoleh penerimaan klien, dan mengakui pendapatan sepanjang waktu",
+   "pemicu": "Deliverable selesai atau akhir periode",
+   "frek": "Per milestone; bulanan",
+   "ue_ringkas": "Pendapatan proyek harga tetap diakui menurut persentase penyelesaian; estimasi biaya sampai selesai yang meleset mengubah margin seluruh proyek.",
+   "start": "Deliverable selesai",
+   "end": "Pendapatan periode diakui",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer proyek",
+     "text": "Menyerahkan deliverable dan meminta penerimaan klien sesuai kriteria terima.",
+     "doc": "Berita acara serah terima",
+     "data": "deliverable, tanggal",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Klien",
+     "text": "Menguji dan menerima atau menolak dengan daftar perbaikan.",
+     "doc": "Berita acara penerimaan",
+     "data": "diterima atau perbaikan",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Menghitung persentase penyelesaian = biaya aktual ÷ estimasi biaya total (metode input) atau milestone (metode output).",
+     "doc": "Kertas kerja pendapatan proyek",
+     "data": "persen selesai",
+     "fsli": "Pendapatan usaha – jasa proyek",
+     "ue": "pendapatan diakui = persen selesai × harga kontrak",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan proyek",
+     "text": "Membandingkan pendapatan diakui dengan penagihan: kelebihan diakui aset kontrak, kekurangan diakui liabilitas kontrak.",
+     "doc": "Jurnal aset dan liabilitas kontrak",
+     "data": "pendapatan − tagihan",
+     "fsli": "Aset kontrak (tagihan belum ditagih); Liabilitas kontrak – penagihan di muka",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Mencatat kerugian proyek penuh segera bila estimasi biaya melebihi harga kontrak.",
+     "doc": "Jurnal kontrak merugi",
+     "data": "kerugian (Rp)",
+     "fsli": "Beban pokok – cadangan kontrak merugi",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E6",
+   "name": "Penagihan dan layanan berlangganan",
+   "varian": "semua varian",
+   "tujuan": "Menagih jam, milestone, retainer, dan layanan terkelola berlangganan",
+   "pemicu": "Akhir periode atau milestone tercapai",
+   "frek": "Bulanan",
+   "ue_ringkas": "Tagihan T&M mengikuti jam disetujui; layanan berlangganan ditagih di muka dan diakui bertahap; jarak jam kerja ke faktur menentukan kebutuhan modal kerja.",
+   "start": "Akhir periode tagih",
+   "end": "Faktur terbit",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Akuntan proyek",
+     "text": "Menarik jam disetujui dan milestone tercapai untuk periode ini.",
+     "doc": "Rekap jam tertagih",
+     "data": "jam × tarif, milestone",
+     "_t": "S"
+    },
+    {
+     "n": 2,
+     "lane": "Pemrosesan",
+     "actor": "Admin penagihan",
+     "text": "Menyusun faktur T&M, milestone, retainer, dan biaya yang ditagih balik.",
+     "doc": "Draf faktur",
+     "data": "nilai faktur (Rp)",
+     "fsli": "Pendapatan usaha – jasa konsultasi dan T&M",
+     "_t": "S"
+    },
+    {
+     "n": 3,
+     "lane": "Pencatatan",
+     "actor": "Admin penagihan",
+     "text": "Menagih layanan terkelola atau lisensi berlangganan di muka dan mencatatnya sebagai pendapatan diterima di muka.",
+     "doc": "Faktur berlangganan",
+     "data": "periode langganan, nilai",
+     "fsli": "Pendapatan diterima di muka",
+     "ue": "pendapatan bulanan = nilai ÷ bulan layanan",
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Mengakui porsi langganan yang sudah berjalan sebagai pendapatan.",
+     "doc": "Jurnal amortisasi pendapatan",
+     "data": "bulan terlayani",
+     "fsli": "Pendapatan usaha – layanan terkelola berlangganan",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pelaporan",
+     "actor": "Admin penagihan",
+     "text": "Mengirim faktur dan memantau umur piutang dan WIP.",
+     "doc": "Aging piutang dan WIP",
+     "data": "hari piutang, umur WIP",
+     "fsli": "Piutang usaha",
+     "ue": "hari WIP + hari piutang",
+     "sistem": "Modul R2C",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  },
+  {
+   "pid": "OP-E7",
+   "name": "Subkontraktor, perangkat, dan aset pengembangan",
+   "varian": "varian pengembang dan integrator",
+   "tujuan": "Mengelola biaya pihak ketiga dan mengkapitalisasi pengembangan produk bila memenuhi syarat",
+   "pemicu": "Pesanan pihak ketiga atau pengembangan internal",
+   "frek": "Per proyek; bulanan",
+   "ue_ringkas": "Biaya pihak ketiga dan perangkat memotong margin; biaya pengembangan yang dikapitalisasi mengubah laba periode.",
+   "start": "Kebutuhan pihak ketiga atau pengembangan internal",
+   "end": "Biaya tercatat atau dikapitalisasi",
+   "steps": [
+    {
+     "n": 1,
+     "lane": "Inisiasi",
+     "actor": "Manajer proyek",
+     "text": "Membeli perangkat keras atau lisensi untuk dijual kembali ke klien dalam proyek integrasi; barang yang belum diserahkan ditahan sebagai persediaan.",
+     "doc": "Pesanan pembelian",
+     "data": "unit, harga beli",
+     "fsli": "Persediaan perangkat untuk proyek",
+     "ue": "margin perangkat = harga jual − harga beli",
+     "sistem": "Modul P2P",
+     "_t": "S"
+    },
+    {
+     "lane": "Pemrosesan",
+     "actor": "Akuntan proyek",
+     "text": "Menilai peran sebagai prinsipal atau agen atas perangkat dan lisensi pihak ketiga: prinsipal bila mengendalikan barang atau lisensi sebelum diserahkan ke klien (risiko persediaan, penetapan harga sendiri), agen bila hanya mengatur pasokan.",
+     "doc": "Memo penilaian prinsipal atau agen",
+     "data": "indikator kendali, risiko persediaan, kebebasan harga",
+     "ue": "bruto bila prinsipal; komisi neto bila agen",
+     "n": 2,
+     "_t": "S"
+    },
+    {
+     "lane": "Pencatatan",
+     "actor": "Akuntan proyek",
+     "text": "Mengakui penjualan perangkat dan lisensi saat kendali berpindah ke klien: pendapatan bruto dan beban pokok perangkat bila prinsipal; hanya selisih (komisi) sebagai pendapatan bila agen.",
+     "doc": "Berita acara serah terima perangkat dan faktur",
+     "data": "unit diserahkan, harga jual, harga pokok",
+     "fsli": "Pendapatan usaha – penjualan perangkat dan lisensi pihak ketiga; Beban pokok – perangkat dan lisensi dijual; Persediaan perangkat untuk proyek",
+     "ue": "margin perangkat = harga jual − harga pokok",
+     "sistem": "Modul P2P",
+     "n": 3,
+     "_t": "S"
+    },
+    {
+     "n": 4,
+     "lane": "Pencatatan",
+     "actor": "Akuntan",
+     "text": "Mencatat biaya subkontraktor dan lisensi pihak ketiga ke proyek terkait.",
+     "doc": "Faktur vendor",
+     "data": "biaya vendor (Rp)",
+     "fsli": "Beban pokok – subkontraktor",
+     "_t": "S"
+    },
+    {
+     "n": 5,
+     "lane": "Pemrosesan",
+     "actor": "Akuntan",
+     "text": "Menilai pengembangan internal: tahap riset dibebankan; tahap pengembangan memenuhi syarat dikapitalisasi bila layak teknis dan komersial.",
+     "doc": "Kertas kerja kapitalisasi",
+     "data": "jam pengembangan, biaya dikapitalisasi",
+     "fsli": "Aset tak berwujud – perangkat lunak dikembangkan",
+     "_t": "S"
+    },
+    {
+     "n": 6,
+     "lane": "Pencatatan",
+     "actor": "Akuntan aset",
+     "text": "Mengamortisasi aset tak berwujud selama umur manfaat dan menguji penurunan nilai.",
+     "doc": "Jadwal amortisasi",
+     "data": "umur manfaat, amortisasi",
+     "fsli": "Beban pokok – amortisasi perangkat lunak",
+     "sistem": "Modul FA",
+     "_t": "S"
+    },
+    {
+     "n": 7,
+     "lane": "Pelaporan",
+     "actor": "Manajer proyek",
+     "text": "Mereview margin akhir proyek terhadap anggaran dan mencatat pembelajaran untuk estimasi berikut.",
+     "doc": "Laporan penutupan proyek",
+     "data": "margin aktual vs anggaran",
+     "_t": "S"
+    }
+   ],
+   "_t": "P"
+  }
+ ],
+ "ue_tree": {
+  "inti": "Laba kotor = (jam tertagih × tarif jam + pendapatan proyek harga tetap + langganan + penjualan perangkat) − HPP (biaya orang + subkontraktor + biaya langsung + perangkat dijual + amortisasi + cadangan kontrak merugi); di luar HPP: proposal, pemasaran, overhead, bunga, pajak; utilisasi jam dan kontrol lingkup adalah penggerak utama",
+  "nodes": [
+   {
+    "id": "m",
+    "label": "Laba kotor per proyek atau per jam tertagih",
+    "formula": "pendapatan − HPP",
+    "unit": "Rp/jam",
+    "lever": "hasil",
+    "fsli": "Laba kotor",
+    "_t": "N",
+    "i": "m"
+   },
+   {
+    "id": "rev",
+    "parent": "m",
+    "label": "Pendapatan",
+    "formula": "jam tertagih × tarif + milestone + langganan + perangkat",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E4.2, OP-E5.3, OP-E6.2, OP-E7.3",
+    "fsli": "Pendapatan usaha",
+    "_t": "N",
+    "i": "rev"
+   },
+   {
+    "id": "hrs",
+    "parent": "rev",
+    "label": "Jam tertagih",
+    "formula": "jam tersedia × utilisasi × realisasi",
+    "unit": "jam",
+    "lever": "volume",
+    "steps": "OP-E3.1, OP-E4.2",
+    "_t": "N",
+    "i": "hrs"
+   },
+   {
+    "id": "rate",
+    "parent": "rev",
+    "label": "Tarif jam",
+    "formula": "biaya per jam ÷ (1 − margin target)",
+    "unit": "Rp/jam",
+    "lever": "harga",
+    "steps": "OP-E1.3",
+    "_t": "N",
+    "i": "rate"
+   },
+   {
+    "id": "fix",
+    "parent": "rev",
+    "label": "Pendapatan proyek harga tetap",
+    "formula": "persen selesai × harga kontrak",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E5.3",
+    "fsli": "Pendapatan usaha – jasa proyek",
+    "_t": "N",
+    "i": "fix"
+   },
+   {
+    "id": "hw",
+    "parent": "rev",
+    "label": "Penjualan perangkat dan lisensi pihak ketiga",
+    "formula": "unit diserahkan × harga jual (bruto bila prinsipal; komisi bila agen)",
+    "unit": "Rp",
+    "lever": "harga",
+    "steps": "OP-E7.2, OP-E7.3",
+    "fsli": "Pendapatan usaha – penjualan perangkat dan lisensi pihak ketiga",
+    "_t": "N",
+    "i": "hw"
+   },
+   {
+    "id": "sub",
+    "parent": "rev",
+    "label": "Pendapatan berlangganan",
+    "formula": "nilai langganan ÷ bulan layanan",
+    "unit": "Rp/bulan",
+    "lever": "harga",
+    "steps": "OP-E6.3, OP-E6.4",
+    "fsli": "Pendapatan usaha – layanan terkelola berlangganan",
+    "_t": "N",
+    "i": "sub"
+   },
+   {
+    "id": "cost",
+    "parent": "m",
+    "label": "HPP",
+    "formula": "orang + subkontraktor + langsung + perangkat dijual + amortisasi + cadangan kontrak merugi",
+    "unit": "Rp",
+    "lever": "biaya",
+    "fsli": "Beban pokok pendapatan",
+    "_t": "N",
+    "i": "cost"
+   },
+   {
+    "id": "staff",
+    "parent": "cost",
+    "label": "Biaya orang",
+    "formula": "jam tersedia × biaya per jam",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.4, OP-E4.2",
+    "fsli": "Beban pokok – gaji dan tunjangan staf proyek",
+    "_t": "N",
+    "i": "staff"
+   },
+   {
+    "id": "bench",
+    "parent": "staff",
+    "label": "Jam bench",
+    "formula": "jam tersedia − jam tertagih",
+    "unit": "jam",
+    "lever": "kapasitas",
+    "steps": "OP-E3.5",
+    "_t": "N",
+    "i": "bench"
+   },
+   {
+    "id": "thirdp",
+    "parent": "cost",
+    "label": "Biaya subkontraktor dan lisensi proyek",
+    "formula": "subkontraktor + lisensi proyek",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E3.3, OP-E7.4",
+    "fsli": "Beban pokok – subkontraktor",
+    "_t": "N",
+    "i": "thirdp"
+   },
+   {
+    "id": "direct",
+    "parent": "cost",
+    "label": "Biaya langsung proyek",
+    "formula": "perjalanan + cloud − ditagih balik",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E4.3",
+    "fsli": "Beban pokok – biaya langsung proyek",
+    "_t": "N",
+    "i": "direct"
+   },
+   {
+    "id": "amort",
+    "parent": "cost",
+    "label": "Amortisasi perangkat lunak",
+    "formula": "aset dikapitalisasi ÷ umur manfaat",
+    "unit": "Rp",
+    "lever": "modal",
+    "steps": "OP-E7.5, OP-E7.6",
+    "fsli": "Beban pokok – amortisasi perangkat lunak",
+    "_t": "N",
+    "i": "amort"
+   },
+   {
+    "id": "creep",
+    "parent": "m",
+    "label": "Memo: Jam di luar lingkup",
+    "formula": "jam di luar SOW ÷ jam SOW",
+    "unit": "%",
+    "lever": "volume",
+    "steps": "OP-E4.4",
+    "_t": "N",
+    "i": "creep"
+   },
+   {
+    "id": "eac",
+    "parent": "m",
+    "label": "Memo: Estimasi biaya sampai selesai",
+    "formula": "biaya aktual + sisa jam × biaya per jam",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E4.5, OP-E5.3",
+    "_t": "N",
+    "i": "eac"
+   },
+   {
+    "id": "wc",
+    "parent": "m",
+    "label": "Memo: Modal kerja",
+    "formula": "hari WIP + hari piutang",
+    "unit": "hari",
+    "lever": "modal",
+    "steps": "OP-E6.5",
+    "fsli": "Piutang usaha",
+    "_t": "N",
+    "i": "wc"
+   },
+   {
+    "id": "hwc",
+    "parent": "cost",
+    "label": "Harga pokok perangkat dan lisensi",
+    "formula": "unit diserahkan × harga pokok",
+    "unit": "Rp",
+    "lever": "biaya",
+    "steps": "OP-E7.3",
+    "fsli": "Beban pokok – perangkat dan lisensi dijual",
+    "_t": "N",
+    "i": "hwc"
+   }
+  ],
+  "catatan": "Biaya orang bersifat tetap per bulan sedangkan pendapatan bergantung utilisasi; margin sangat sensitif terhadap jam bench. Proyek harga tetap memindahkan risiko jam meleset ke penyedia jasa."
+ },
+ "fsli_map": {
+  "rows": [
+   {
+    "fsli": "Pendapatan usaha – jasa konsultasi dan T&M",
+    "lk": "P&L",
+    "steps": "OP-E6.2",
+    "driver": "jam tertagih × tarif jam",
+    "var": "billable_utilisation"
+   },
+   {
+    "fsli": "Pendapatan usaha – jasa proyek",
+    "lk": "P&L",
+    "steps": "OP-E5.3",
+    "driver": "persen selesai × harga kontrak",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – layanan terkelola berlangganan",
+    "lk": "P&L",
+    "steps": "OP-E6.4",
+    "driver": "nilai langganan ÷ bulan layanan",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – gaji dan tunjangan staf proyek",
+    "lk": "P&L",
+    "steps": "OP-E3.4, OP-E4.2",
+    "driver": "jam × biaya per jam",
+    "var": "employee_cost_ratio"
+   },
+   {
+    "fsli": "Beban pokok – subkontraktor",
+    "lk": "P&L",
+    "steps": "OP-E3.3, OP-E7.4",
+    "driver": "jam subkon × tarif subkon",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – biaya langsung proyek",
+    "lk": "P&L",
+    "steps": "OP-E4.3",
+    "driver": "klaim biaya − ditagih balik",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – cadangan kontrak merugi",
+    "lk": "P&L",
+    "steps": "OP-E5.5",
+    "driver": "estimasi biaya − harga kontrak",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – amortisasi perangkat lunak",
+    "lk": "P&L",
+    "steps": "OP-E7.6",
+    "driver": "aset ÷ umur manfaat",
+    "var": "—"
+   },
+   {
+    "fsli": "Piutang usaha",
+    "lk": "BS",
+    "steps": "OP-E6.5",
+    "driver": "faktur belum tertagih",
+    "var": "—"
+   },
+   {
+    "fsli": "Aset kontrak (tagihan belum ditagih)",
+    "lk": "BS",
+    "steps": "OP-E5.4",
+    "driver": "pendapatan diakui − tagihan, bila positif",
+    "var": "—"
+   },
+   {
+    "fsli": "Liabilitas kontrak – penagihan di muka",
+    "lk": "BS",
+    "steps": "OP-E2.3, OP-E5.4",
+    "driver": "tagihan − pendapatan diakui, bila positif",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan diterima di muka",
+    "lk": "BS",
+    "steps": "OP-E6.3, OP-E6.4",
+    "driver": "langganan ditagih − bulan terlayani",
+    "var": "—"
+   },
+   {
+    "fsli": "Persediaan perangkat untuk proyek",
+    "lk": "BS",
+    "steps": "OP-E7.1, OP-E7.3",
+    "driver": "unit dibeli − unit diserahkan (kendali berpindah)",
+    "var": "—"
+   },
+   {
+    "fsli": "Aset tak berwujud – perangkat lunak dikembangkan",
+    "lk": "BS",
+    "steps": "OP-E7.5, OP-E7.6",
+    "driver": "biaya pengembangan dikapitalisasi − amortisasi",
+    "var": "—"
+   },
+   {
+    "fsli": "Pendapatan usaha – penjualan perangkat dan lisensi pihak ketiga",
+    "lk": "P&L",
+    "steps": "OP-E7.2, OP-E7.3",
+    "driver": "unit diserahkan × harga jual bila prinsipal; hanya komisi bila agen",
+    "var": "—"
+   },
+   {
+    "fsli": "Beban pokok – perangkat dan lisensi dijual",
+    "lk": "P&L",
+    "steps": "OP-E7.3",
+    "driver": "unit diserahkan × harga pokok (hanya bila prinsipal)",
+    "var": "—"
+   }
+  ],
+  "tie": [
+   {
+    "cek": "Jam tertagih = jam di faktur",
+    "model": "Σ jam disetujui di timesheet (OP-E4.2)",
+    "lapor": "Σ jam di faktur T&M (OP-E6.2)",
+    "selisih": "selisih = jam lupa ditagih atau write-off sah",
+    "status": "Pembanding timesheet lawan faktur, bulanan"
+   },
+   {
+    "cek": "Pendapatan proyek model lawan buku besar",
+    "model": "persen selesai × harga kontrak + jam tertagih × tarif per proyek (OP-E5.3, OP-E6.2)",
+    "lapor": "saldo akun pendapatan proyek di buku besar",
+    "selisih": "selisih di luar pembulatan = diselidiki",
+    "status": "Pembanding model lawan GL, bulanan"
+   },
+   {
+    "cek": "Tagihan subkontraktor model lawan faktur pemasok",
+    "model": "jam subkon × tarif subkon per SPK (OP-E3.3)",
+    "lapor": "faktur dan rekap tagihan pemasok subkontraktor",
+    "selisih": "selisih = jam belum ditagih pemasok atau salah tarif, diselidiki",
+    "status": "Pembanding model lawan dokumen pihak luar, bulanan"
+   },
+   {
+    "cek": "Biaya orang proyek vs penggajian",
+    "model": "jam timesheet × biaya per jam (OP-E3.4, OP-E4.2)",
+    "lapor": "gaji dan tunjangan staf proyek di buku besar",
+    "selisih": "selisih = jam bench atau tarif biaya usang, diselidiki",
+    "status": "Pembanding model lawan GL penggajian, bulanan"
+   },
+   {
+    "cek": "Aset dan liabilitas kontrak vs kertas kerja",
+    "model": "pendapatan diakui − tagihan per proyek (OP-E5.4)",
+    "lapor": "saldo aset dan liabilitas kontrak di buku besar",
+    "selisih": "harus 0 setelah jurnal penyesuaian",
+    "status": "Cek sub-ledger lawan GL, bulanan"
+   },
+   {
+    "cek": "Pendapatan langganan ditangguhkan",
+    "model": "nilai ditagih − bulan terlayani (OP-E6.4)",
+    "lapor": "saldo pendapatan diterima di muka",
+    "selisih": "harus 0 setelah jurnal penyesuaian",
+    "status": "Cek sub-ledger lawan GL, bulanan"
+   }
+  ],
+  "catatan": "Belum ada angka klien dan tidak ada modul IDX untuk sub-industri ini. Kontrak merugi hanya muncul pada proyek harga tetap. Kapitalisasi biaya pengembangan hanya untuk varian pengembang yang memenuhi syarat standar akuntansi. Penjualan perangkat dan lisensi pihak ketiga diakui bruto hanya bila perusahaan prinsipal."
+ }
+}

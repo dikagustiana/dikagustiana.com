@@ -1,0 +1,34 @@
+nama,id,lama,baru
+unit armada baru langsung beroperasi bulan pembelian,L2.E6.UNIT_TERSEDIA,AWAL(L2.E6.UNIT_AKHIR[v]),L2.E6.UNIT_AKHIR[v]
+hari libur yang tetap bekerja tidak dihitung hari siap,L2.E6.HARI_SIAP, + L2.E6.HARI_LIBUR_JALAN[v],
+pemakaian solar tanpa selisih pemakaian,L2.E6.PAKAI, * (L1.0.SATU + L2.E6.SELISIH_PAKAI[m]),
+"beban input pada harga beli bulan itu, bukan rata-rata",L2.E6.BIAYA_INPUT,L2.E6.HARGA_RATA[m],L2.E6.HARGA_INPUT[m]
+servis dan suku cadang tanpa indeks inflasi,L2.E6.BEBAN_SERVIS, * L1.1.IDX_INFL,
+premi operator dan upah harian tanpa indeks upah,L2.E6.UPAH_VARIABEL, * L1.1.IDX_UPAH,
+upah operator armada tanpa porsi biaya bersama,L2.E6.UPAH_ARMADA,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E6.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+faktor serap armada tanpa batas atas 1,L2.E6.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E6.UTIL_ARMADA / L2.E6.KAP_NORMAL)",L2.E6.UTIL_ARMADA / L2.E6.KAP_NORMAL
+bagian mengikuti kegiatan armada tidak masuk overhead kelas,L2.E6.OVH_ARMADA, + L2.E6.OVH_GERAK[v],
+pembelian unit armada tidak masuk dasar PPN masukan,L2.E6.IF_DASAR_PPN_MASUKAN,L2.E6.IF_CAPEX_LAIN,L1.0.NOL
+penyusutan unit armada baru tidak masuk penyusutan total,L2.E6.IF_PENY_LAIN, + L2.E6.PENY_UNIT[v],
+biaya armada tidak masuk biaya kontrak kumulatif,L2.E7.BIAYA_KUM, + L2.E7.BIAYA_ENGINE_LAIN[r],
+beban kapasitas menganggur armada ikut dibagi ke kontrak,L3.OPS44.BIAYA_ARMADA_E7,JUMLAH_v(L2.E6.HPP[v]) *,(JUMLAH_v(L2.E6.HPP[v]) + L2.E6.IDLE) *
+nilai kontrak tanpa eskalasi solar,L3.OPS44.TARIF_EFEKTIF," + L3.OPS44.ESKALASI_BBM[r,i]",
+demobilisasi tidak diakui saat serah terima akhir,L3.OPS44.BEBAN_MOBIL,"SAMA(L1.1.PERIODE, L2.E7.BULAN_FHO[r]), L1.0.SATU, L1.0.NOL","SAMA(L1.1.PERIODE, L2.E7.BULAN_FHO[r]), L1.0.NOL, L1.0.NOL"
+seluruh pekerjaan tambah dianggap sah,L2.E7.NILAI_VO_SAH, * L2.E7.VO_SAH_PCT[r],
+jam orang kontrak tidak dikurangi porsi alat sewa,L2.E7.JAM_ORANG," * (L1.0.SATU - L2.E7.PORSI_SUBKON[r,i])",
+upah langsung kontrak tanpa porsi biaya bersama,L2.E7.UPAH_PROYEK,(L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA),L1.9.BIAYA_SDM[k=LANGSUNG]
+faktor serap kontrak tanpa batas atas 1,L2.E7.FAKTOR_SERAP,"MIN(L1.0.SATU, L2.E7.UTIL_PENENTU / L2.E7.KAP_NORMAL)",L2.E7.UTIL_PENENTU / L2.E7.KAP_NORMAL
+sisa overhead lapangan tidak dikurangi progres,L2.E7.SISA_OVH, * (L1.0.SATU - L2.E7.PROGRES_KUM[r]),
+retensi ditagih tanpa retensi ditahan bulan itu,L2.E7.RETENSI_CAIR, + L2.E7.RETENSI_DITAHAN[r],
+dasar PPN kontrak tanpa uang muka diterima,L2.E7.IF_DASAR_PPN,L2.E7.UM_DITERIMA[r: L2.E7.PEMILIK=c] + ,
+"beban pemeliharaan dari termin, bukan pendapatan",L2.E7.BEBAN_PEML,L2.E7.PDPT_POC[r],L2.E7.TERMIN_BRUTO[r]
+nilai kontrak langsung ikut terkunci sejak kontrak berlaku,L2.E7.NILAI_KONTRAK_AWAL,"JIKA(KOSONG(L2.E7.NILAI_KONTRAK_LANGSUNG[r]), JIKA(AWAL(L2.E7.KONTRAK_BERLAKU[r]), AWAL(L2.E7.NILAI_KONTRAK_AWAL[r]), L2.E7.NILAI_RAB[r] * (L1.0.SATU - L2.E7.DISKON_NEGO[r])), L2.E7.NILAI_KONTRAK_LANGSUNG[r])","JIKA(AWAL(L2.E7.KONTRAK_BERLAKU[r]), AWAL(L2.E7.NILAI_KONTRAK_AWAL[r]), L2.E7.NILAI_KONTRAK_LANGSUNG[r])"
+"dasar penyusutan unit baru memakai seluruh harga perolehan, bukan tambahan bulan itu",L2.E6.CAPEX_SUSUT,L2.E6.CAPEX_UNIT[v] - L2.E6.BRUTO_LEPAS[v],L2.E6.BRUTO_BARU[v]
+servis dan suku cadang tidak masuk overhead tunai armada,L2.E6.IF_OVH_TUNAI,L2.E6.BEBAN_SERVIS[v] + ,
+seluruh upah tidak langsung lapangan dikapitalisasi sebagai pengembangan,L2.E7.KAPITAL_SDM_TL, * L2.E7.PORSI_KAPITAL,
+piutang klaim tanpa batas satu bulan klaim,L2.E6.PIUTANG_KLAIM,"MIN(L1.0.SATU, L2.E6.HARI_KLAIM / L1.1.HARI_KAL)",L2.E6.HARI_KLAIM / L1.1.HARI_KAL
+sisa klaim bulan lalu tidak ikut piutang klaim,L2.E6.PIUTANG_KLAIM,L2.E6.HARI_KLAIM - L1.1.HARI_KAL,L1.0.NOL
+kenaikan tarif berlaku surut atas seluruh volume kontrak,L3.OPS44.NILAI_TARIF," * (L1.0.SATU - AWAL(L2.E7.KURVA_S_KUM[r,i]))",
+volume bulan itu dianggap sudah dikerjakan saat tarif naik,L3.OPS44.NILAI_TARIF,"AWAL(L2.E7.KURVA_S_KUM[r,i])","L2.E7.KURVA_S_KUM[r,i]"
+pekerjaan tambah dinilai pada harga sebaran anggaran,L2.E7.HARGA_VO_EFEKTIF,"JIKA(KOSONG(L2.E7.HARGA_VO[r,i]), L2.E7.HARGA_KONTRAK[r,i], L2.E7.HARGA_VO[r,i])","L2.E7.HARGA_KONTRAK[r,i]"
+tenaga langsung kontrak masuk beban menganggur walau ada jam orang,L2.E7.SDM_TANPA_JAM,"JIKA(SAMA(L2.E7.JAM_ORANG_TOTAL, L1.0.NOL), L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA, L1.0.NOL)",L1.9.BIAYA_SDM[k=LANGSUNG] * L2.E7.PORSI_BERSAMA
