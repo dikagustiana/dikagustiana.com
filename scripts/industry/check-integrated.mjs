@@ -3,7 +3,7 @@ import { chromium } from 'playwright';
 
 const browser = await chromium.launch();
 const origin = process.argv[2] ?? 'http://127.0.0.1:5195';
-assert.match(origin,/^http:\/\/127\.0\.0\.1:\d+$/);
+assert.match(origin, /^http:\/\/127\.0\.0\.1:\d+$/);
 const base = origin + '/industry/index.html';
 try {
   for (const width of [1440, 390]) {
@@ -16,7 +16,12 @@ try {
       if (r.url().endsWith('.json')) requests.push(r.url());
     });
     await page.route('**/*', (r) =>
-      r.request().url().startsWith(origin+'/') ? r.continue() : r.abort(),
+      r
+        .request()
+        .url()
+        .startsWith(origin + '/')
+        ? r.continue()
+        : r.abort(),
     );
     await page.goto(new URL('/', base).href);
     if (width === 390) await page.getByLabel('Open navigation menu').click();
@@ -29,11 +34,43 @@ try {
     await page.goto(base + '#katalog');
     await page.locator('#matches a').first().waitFor();
     const links = page.locator('#matches a');
-    const hrefs = await links.evaluateAll((items) => items.map((a) => a.hash));
-    assert.equal(new Set(hrefs).size, 80);
-    assert(hrefs.every((x) => /^#report\/(PRD|OPS)-\d\d$/.test(x)));
+    const targets = {
+      'PRD-06': 'kasus',
+      'PRD-16': 'pt/Plant',
+      'OPS-35': 'pt/Trade',
+      'OPS-37': 'pt/Land',
+      'OPS-38': 'pt/Barge',
+      'OPS-43': 'pt/Port',
+      'OPS-44': 'pt/Contract',
+      'PRD-45': 'pt/Mine',
+      'OPS-64': 'pt/Parent',
+      'PRD-77': 'pt/Power',
+    };
+    const cards = await links.evaluateAll((items) =>
+      items.map((a) => ({
+        code: a.querySelector('small').textContent.trim(),
+        hash: a.hash,
+        labels: [...a.querySelectorAll('.cSt span')].map((el) => el.textContent.trim()),
+      })),
+    );
+    assert.equal(new Set(cards.map((c) => c.code)).size, 80);
+    for (const { code, hash, labels } of cards) {
+      assert.equal(hash, '#' + (targets[code] ?? 'paket/' + Number(code.slice(4))), code);
+      assert.deepEqual(labels, ['Process', 'Business plan', 'Contribution']);
+    }
     assert.equal(requests.length, 0);
-    await page.locator('#matches a[href="#report/OPS-38"]').click();
+    await page.locator('#matches a[href="#paket/1"]').click();
+    await page.locator('.leadD h1').waitFor();
+    assert((await page.locator('.pairD .readD').count()) > 0);
+    await page.locator('.pairD a[href="#report/PRD-01"]').waitFor();
+    await page.goBack();
+    await page.locator('#matches a[href="#kasus"]').click();
+    await page.locator('#industry-finance nav a[href="#report/PRD-06"]').waitFor();
+    await page.goBack();
+    await page.locator('#matches a[href="#pt/Barge"]').click();
+    await page.locator('#ptCompany').waitFor();
+    assert.equal(requests.length, 0);
+    await page.locator('#industry-finance nav a[href="#report/OPS-38"]').click();
     const report = page.locator('#report');
     await report.locator('table').first().waitFor();
     assert.equal(requests.length, 1);
@@ -69,7 +106,12 @@ try {
     await page.goBack();
     await report.locator('table').first().waitFor();
     if (width === 1440) {
-      for (const hash of hrefs) {
+      for (const { code, hash: destination } of cards) {
+        const hash = '#report/' + code;
+        if (destination.startsWith('#paket/')) {
+          await page.goto(base + destination);
+          await page.locator('.pairD a[href="' + hash + '"]').waitFor();
+        }
         await page.goto(base + hash);
         await report
           .locator('small')

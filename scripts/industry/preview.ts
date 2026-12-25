@@ -178,13 +178,10 @@ export function demoAssets(env: NodeJS.ProcessEnv, reader?: string) {
       .split('</style>')[0];
     page.js =
       page.js
-        .replaceAll("'Model PT'", "'Interactive illustrations'")
-        .replace("['Proses','Business plan','Kontribusi']", "['DI-Lab', 'Illustration']")
-        .replace("m?'ok':''", "m||x==='DI-Lab'?'ok':''")
-        .replaceAll('href="#${d.href}"', 'href="#report/${d.id}"')
+        // Keep the mockup's card, list and group routes. Add the report inside the profile.
         .replace(
-          "cta('Buka Business Plan','grup/0/plan'",
-          "cta('Buka Business Plan','report/grup/0/plan'",
+          "'Simulasi keuangan untuk industri ini masih dalam persiapan.'",
+          "cta('DI-Lab financial statements','report/'+id,true)",
         )
         .replace(
           "if(integrated){if(!['kasus'",

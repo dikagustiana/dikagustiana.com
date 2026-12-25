@@ -43,15 +43,10 @@ function createPanel(css, library) {
         id === 'pt/' + route || (scope && id.startsWith('nickel/') && id.endsWith('/' + scope)),
     );
     const group = id.startsWith('nickel/') || /^grup\/0\/(plan|kasus|peta)$/.test(id);
-    const profile = /^paket\/(\d+)$/.exec(id);
+
     const code = Object.hasOwn(entries, id)
       ? id
-      : (pt?.[0] ??
-        (profile
-          ? codes[Number(profile[1]) - 1]
-          : ['kasus', 'proses', 'plan', 'kontribusi'].includes(id)
-            ? 'PRD-06'
-            : null));
+      : (pt?.[0] ?? (['kasus', 'proses', 'plan', 'kontribusi'].includes(id) ? 'PRD-06' : null));
     host.hidden = !report && !code && !group;
     root.parentElement.hidden = !report;
     root.replaceChildren();
