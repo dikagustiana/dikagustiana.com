@@ -25,14 +25,14 @@ export function english(doc: ReturnType<typeof original>, glossary: string, outl
   const dictionary = JSON.parse(readFileSync(glossary, 'utf8'));
   const essays = parseEssays(readFileSync(outline, 'utf8'));
   const runtime = readFileSync('scripts/industry/english-runtime.js', 'utf8');
-  const style = readFileSync('scripts/industry/reading.css', 'utf8');
+  const style = readFileSync('scripts/industry/reading.css', 'utf8').replace(/\r\n/g, '\n');
   const payload = JSON.stringify({ dictionary, essays, volumes });
   // Keep all source identifiers, formulae, routing and event delegation intact.
   const js = doc.js
     .replace("toLocaleDateString('id-ID'", "toLocaleDateString('en-GB'")
     .replace(
       'function notesPage(){',
-      'function notesPage(){return industryEnglish.index()} function originalNotes(){',
+      "function notesPage(){return headingD(3,'How Indonesia makes things, what it learns in the process, and who benefits when a new factory opens.')+industryEnglish.index()} function originalNotes(){",
     )
     .replace(
       "const tl=s=>String(s).split(' · ').map(x=>uNM[x]||x).join(' · ');",

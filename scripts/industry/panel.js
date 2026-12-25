@@ -1,7 +1,17 @@
 function createPanel(css, library) {
   const host = document.createElement('div');
   host.id = 'industry-finance';
-  document.querySelector('#main').before(host);
+  // Inherit v2's responsive gutters without adding a toolbar above the original content.
+  host.className = 'bound';
+  const main = document.querySelector('#main');
+  function placePanel() {
+    const footer = main.querySelector(':scope > footer');
+    if (footer) {
+      if (footer.previousElementSibling !== host) footer.before(host);
+    } else if (main.nextElementSibling !== host) main.after(host);
+  }
+  placePanel();
+  new MutationObserver(placePanel).observe(main, { childList: true });
   const shadow = host.attachShadow({ mode: 'open' });
   shadow.innerHTML =
     '<style>' +
@@ -9,10 +19,10 @@ function createPanel(css, library) {
     `
     :host {display:block; color:#202a3b; font:16px/1.5 system-ui,sans-serif}
     :host([hidden]) {display:none}
-    nav {max-width:72rem; padding:1rem 2rem; margin:auto; display:flex; gap:.6rem 1rem; align-items:center; flex-wrap:wrap; font-size:.875rem}
+    nav {padding:1rem 0; margin:auto; display:flex; gap:.6rem 1rem; align-items:center; flex-wrap:wrap; font-size:.875rem}
     nav a {color:#1e2761; font-weight:600}
     nav span {color:#934526; margin-right:auto}
-    main {margin:1rem auto 5rem}
+    main {max-width:none; padding:0; margin:1rem auto 5rem}
     details {margin:1rem 0; max-width:48rem}
     summary {cursor:pointer; color:#1e2761}
     form {background:#f1f3f6; padding:1rem; border-radius:.5rem; margin:1rem 0}
