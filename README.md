@@ -22,6 +22,29 @@ npm run dev            # Vite dev server
 
 Scripts: `npm run build`, `npm run typecheck`, `npm run test:unit`, `npm run lint`.
 
+### Industry & Reindustrialisation
+
+Run `npm run dev:industry` from the website checkout to open the integrated
+site at [Industry](http://127.0.0.1:5195/industry). In another terminal,
+run `npm run test:industry` to exercise desktop and mobile navigation,
+the catalogue, CSV export, and local DI-Lab calculations in Chromium.
+
+The launcher uses the private `Industry-Project` directory in the user's
+home folder. Set `INDUSTRY_PROJECT_ROOT` to use another location. See
+[scripts/industry/dev.mjs](scripts/industry/dev.mjs) for the expected input
+layout, including the English glossary, essay outlines, model releases,
+Python environment and two pinned DI-Lab source checkouts. Keep these
+files outside the website repo. The local server uses loopback only.
+Vercel builds serve the approved static release from `data/industry`. The
+site verifies the release hashes before emitting the 80 annual reports,
+eight nickel reports and English interface. Set `INDUSTRY_PUBLISHED=1`
+for a local release build or `INDUSTRY_PUBLISHED=0` on Vercel for rollback.
+The published reports support scenario selection and CSV downloads.
+Only the local development command enables the Python calculator.
+Keep private inputs and sources out of public releases. Review and approve
+new data revisions before regenerating a release with
+`npx vite-node scripts/industry/release.ts` and `INDUSTRY_PROJECT_ROOT`.
+
 ## Environment variables
 
 The client reads exactly two (see `src/integrations/supabase/client.ts`):

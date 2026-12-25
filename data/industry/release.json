@@ -1,0 +1,819 @@
+{
+  "channel": "published",
+  "publication_approved": true,
+  "release_id": "industry-d35ff877a0f14a6b",
+  "model_commit": "43928444bcefc201a73a8232288c335cddfd416d",
+  "nickel_commit": "54e4c9ebabdefbf0781ea2e9d0895a9481e1bc6c",
+  "nickel_release": "nikel-54e4c9ebabde-7d91567cfa56",
+  "schema_version": "1.1",
+  "adapter_version": 1,
+  "registry_version": "195469b5443d7c70ed56a891e9515cd8c25c558e27da9131ebaf01ff26d9d1c2",
+  "capabilities": {
+    "live_recalculation": false,
+    "csv": true
+  },
+  "entries": [
+    {
+      "file": "industry-data/cab187650fe99db0d5d66a5598e06383fd4fc757ad24ea6c40bf74fb8a5690c4.json",
+      "sha256": "cab187650fe99db0d5d66a5598e06383fd4fc757ad24ea6c40bf74fb8a5690c4",
+      "bytes": 7599,
+      "id": "OPS-27",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "5c215550f97d8e6a89efdb1c9856607b93536eb44e9214b8716c8e571392074e"
+    },
+    {
+      "file": "industry-data/749a3fa06b625067566b59e0b7c51beecb043c42615c1642e76837a037f36cb6.json",
+      "sha256": "749a3fa06b625067566b59e0b7c51beecb043c42615c1642e76837a037f36cb6",
+      "bytes": 7503,
+      "id": "OPS-28",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "4b216d28cc05d620c04ccc98091e8976d6b5de6550069d4b816868961ee1b1d9"
+    },
+    {
+      "file": "industry-data/c59383e07b20c4ae0400613df2a90bdb7a03766c73fdd14ea3c800e2025a8902.json",
+      "sha256": "c59383e07b20c4ae0400613df2a90bdb7a03766c73fdd14ea3c800e2025a8902",
+      "bytes": 7473,
+      "id": "OPS-29",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "4af38e45790e399f1895290f1eb0a2ba82df904f966fcb56c5342fdc80d63b13"
+    },
+    {
+      "file": "industry-data/0133102243148e1dc9700445fc251e18c3f81bd94496943ce36455b6da4758b7.json",
+      "sha256": "0133102243148e1dc9700445fc251e18c3f81bd94496943ce36455b6da4758b7",
+      "bytes": 7666,
+      "id": "OPS-30",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "07356f98ab6a8894ef159c884893cd7335ed0cfbf8b904f57d8375860d5b81b0"
+    },
+    {
+      "file": "industry-data/834e1cddb42c9d5b80f0f6c6364265405c5047115441ca01ab3fc380b5dace7f.json",
+      "sha256": "834e1cddb42c9d5b80f0f6c6364265405c5047115441ca01ab3fc380b5dace7f",
+      "bytes": 7628,
+      "id": "OPS-31",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "a8c202b0334b21ad4df273e860a5fb96e9c4bfcbde55ea3e65c8593a84f66c49"
+    },
+    {
+      "file": "industry-data/2dd6c1caab5fa7a7403b535a9a31e3c425587257d79e82071f8e8733128295dc.json",
+      "sha256": "2dd6c1caab5fa7a7403b535a9a31e3c425587257d79e82071f8e8733128295dc",
+      "bytes": 7760,
+      "id": "OPS-32",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "437f0caa34d4254fbe9c1a5edb9e2477b105bedd899580f5c2193a98030d60c4"
+    },
+    {
+      "file": "industry-data/9ad81c3d0ea3ca976da99fe44a488c6b0e8f409a700a22e64471c5f204130871.json",
+      "sha256": "9ad81c3d0ea3ca976da99fe44a488c6b0e8f409a700a22e64471c5f204130871",
+      "bytes": 7315,
+      "id": "OPS-33",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "2f407998ccb7046270cd77d4949dfb0f288b5da35f8116cf909aff7f0c2495fe"
+    },
+    {
+      "file": "industry-data/135272eaa5d9fa95e5cbdc97ab696f12d28802142c05963bfc763d77f6078da1.json",
+      "sha256": "135272eaa5d9fa95e5cbdc97ab696f12d28802142c05963bfc763d77f6078da1",
+      "bytes": 7705,
+      "id": "OPS-34",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "d5c65f81ac29114a3edc6f3cd82ef66c1bb08ec237a43c734e3eda1754dc092f"
+    },
+    {
+      "file": "industry-data/24a34ee67d358d51e1e22627ca32f64b356941dfc27ed73540362690cbb0bba1.json",
+      "sha256": "24a34ee67d358d51e1e22627ca32f64b356941dfc27ed73540362690cbb0bba1",
+      "bytes": 7712,
+      "id": "OPS-35",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "e44e77959d99e0ff7cd6e8930e5d92f2971002d1b151044c4a113aed16c2c3f3"
+    },
+    {
+      "file": "industry-data/cea0e2ac0d7bbab3ef5cb1cb37ba0b756b2750f9b3e4d6c5ba7826b9d61ca57c.json",
+      "sha256": "cea0e2ac0d7bbab3ef5cb1cb37ba0b756b2750f9b3e4d6c5ba7826b9d61ca57c",
+      "bytes": 7922,
+      "id": "OPS-36",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "490a4e9df5854eabe725e7f000ecd90b2b7962f63a8fee617bf3b58f41c42067"
+    },
+    {
+      "file": "industry-data/bf7cebbe84802253645ee88d9da3aa966b6d7d6812d0b360a4f7b84029adb8b6.json",
+      "sha256": "bf7cebbe84802253645ee88d9da3aa966b6d7d6812d0b360a4f7b84029adb8b6",
+      "bytes": 8063,
+      "id": "OPS-37",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "122afd9058781074b2e1a65b86450fc766ef96c4d32c1f0a21b0ba3136420013"
+    },
+    {
+      "file": "industry-data/bd1e1d665268069cabf03c326d2fa75e1e9d90f54b9330ae4d19a757605c07f0.json",
+      "sha256": "bd1e1d665268069cabf03c326d2fa75e1e9d90f54b9330ae4d19a757605c07f0",
+      "bytes": 8339,
+      "id": "OPS-38",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "ca830c00de1d1ce2f5086bf690202f59a8a3bc94dd5aa86d8437d1bc60e2ad72"
+    },
+    {
+      "file": "industry-data/2088d342e021d1e05ca3672c8f5d05a46d496c52c61f8a9de1c708dc6a7e5e6a.json",
+      "sha256": "2088d342e021d1e05ca3672c8f5d05a46d496c52c61f8a9de1c708dc6a7e5e6a",
+      "bytes": 7704,
+      "id": "OPS-39",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "4c0a8e6cb37d6dd8dcfbba70942f72b2d88a9017b8c81b30a9e824449c30b68d"
+    },
+    {
+      "file": "industry-data/ab31868c867f6604d24aa1321c04428c754000c3d559839a41c25eddc586ddd2.json",
+      "sha256": "ab31868c867f6604d24aa1321c04428c754000c3d559839a41c25eddc586ddd2",
+      "bytes": 7556,
+      "id": "OPS-40",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "65fdf80d0547dd5e064f33b54491c5e2cf9f415d550750452fb076408c1cc70e"
+    },
+    {
+      "file": "industry-data/dd28c2efa6fa1bd397c26ce334cfeca59786a5e3761fd230f1d4721fbeacedb1.json",
+      "sha256": "dd28c2efa6fa1bd397c26ce334cfeca59786a5e3761fd230f1d4721fbeacedb1",
+      "bytes": 8056,
+      "id": "OPS-41",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "23ccd6aa60ce7ac434e3b359e0d242b0d1c818b5c6bccb4be4d38138da54c7ab"
+    },
+    {
+      "file": "industry-data/7aa7037f702eedfa46ac4723a56bb10d023ae9519fb187223ca38d68f98fa9ce.json",
+      "sha256": "7aa7037f702eedfa46ac4723a56bb10d023ae9519fb187223ca38d68f98fa9ce",
+      "bytes": 8076,
+      "id": "OPS-42",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "ea1274b4460eaaf36c460c0932769a8ac2c2ce76011e96b19cfad17ccdeece07"
+    },
+    {
+      "file": "industry-data/f69daed30d0926b7fa52af38364e147bdabcd6440e3d0a349e6ece124dd5254b.json",
+      "sha256": "f69daed30d0926b7fa52af38364e147bdabcd6440e3d0a349e6ece124dd5254b",
+      "bytes": 7816,
+      "id": "OPS-43",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "b68d69151347cf39ec8fc3bbd9b3c77beb04f657ec8f02038a5b5883a09b9e57"
+    },
+    {
+      "file": "industry-data/7525665503adffa7093c7039a3d83105c4e94c8a179ac7e50b5c553edc3825ec.json",
+      "sha256": "7525665503adffa7093c7039a3d83105c4e94c8a179ac7e50b5c553edc3825ec",
+      "bytes": 8308,
+      "id": "OPS-44",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "fc7e6c93a0fe688aa39f7089c8088fa46f6c06e88b1644e4292ce358bde3bf9c"
+    },
+    {
+      "file": "industry-data/5ae3ba5f16145767e7f54446a156ad5f8d385877d96d1dd811a9405a4de1ae2c.json",
+      "sha256": "5ae3ba5f16145767e7f54446a156ad5f8d385877d96d1dd811a9405a4de1ae2c",
+      "bytes": 7719,
+      "id": "OPS-46",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "26bc75f699b56772621697c9d41ec2a04b735fbed6bae6d0b8e56269998da49b"
+    },
+    {
+      "file": "industry-data/dd680f78ee88a65d2bc01981ed758720d7eb121f35a1a4c0912c944a53664f03.json",
+      "sha256": "dd680f78ee88a65d2bc01981ed758720d7eb121f35a1a4c0912c944a53664f03",
+      "bytes": 7927,
+      "id": "OPS-48",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "d8c820be9b30b4c048a9ab9a540edb9792bbe8027643d3bdc7d5647c86cd2075"
+    },
+    {
+      "file": "industry-data/32a669333d83fa91d7a763cc62ed0030592cac33913d631bc3b178b512c23727.json",
+      "sha256": "32a669333d83fa91d7a763cc62ed0030592cac33913d631bc3b178b512c23727",
+      "bytes": 8110,
+      "id": "OPS-49",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "406821dca3d379fcab24c9c15e0a479c436dabe4d73db20e95ae4303c83f11c4"
+    },
+    {
+      "file": "industry-data/5ae76196155ea25fea3c1becc41a24f7aa998302b28a1dad75b62e5597d7cdad.json",
+      "sha256": "5ae76196155ea25fea3c1becc41a24f7aa998302b28a1dad75b62e5597d7cdad",
+      "bytes": 7715,
+      "id": "OPS-50",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "5ac50eafeb647f94e429eee53c652e08af3d41168d335598681abc2cf44b5163"
+    },
+    {
+      "file": "industry-data/f23c47ac7f3b4191b7fb571a5c27537729656ab889fe132b3ff0ca9b3fd4f82d.json",
+      "sha256": "f23c47ac7f3b4191b7fb571a5c27537729656ab889fe132b3ff0ca9b3fd4f82d",
+      "bytes": 7757,
+      "id": "OPS-51",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "e2ce24fbe1d98990c72684d912d095d63a2426beae0e5e14172e6bf7c7438389"
+    },
+    {
+      "file": "industry-data/1ef12eeac74e3260cd2f65b625c995dff854f038776f71ff90a36df778c93b8c.json",
+      "sha256": "1ef12eeac74e3260cd2f65b625c995dff854f038776f71ff90a36df778c93b8c",
+      "bytes": 7706,
+      "id": "OPS-52",
+      "status": "GAGAL",
+      "periods": "Y",
+      "source_sha256": "3b682032ea8785d99a0829cf59469c8651f319594aaf6f9ea515d3f3b7d0280e"
+    },
+    {
+      "file": "industry-data/ced1e4405c4b837ca288a24f16b33c40d7b1407eefaa7daae481ca1dc7afc22c.json",
+      "sha256": "ced1e4405c4b837ca288a24f16b33c40d7b1407eefaa7daae481ca1dc7afc22c",
+      "bytes": 7892,
+      "id": "OPS-53",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "7476d3ee592cad4ba39e0db60a15526019cb35797e533d45a5d3d43a3c14b61e"
+    },
+    {
+      "file": "industry-data/effdddf0c382eb9f245f2ed66d81b908c0eb0c042bc5ae43c9263d4d28ea4cbc.json",
+      "sha256": "effdddf0c382eb9f245f2ed66d81b908c0eb0c042bc5ae43c9263d4d28ea4cbc",
+      "bytes": 7721,
+      "id": "OPS-54",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "fc7320b1f62ee315f6d7cb528a95ed4bb51f9bfb642b5470507a27fb86aced67"
+    },
+    {
+      "file": "industry-data/a2a2e46ec517daefd8791ecb0df2295588335cfb1380c471c12232268281d8ca.json",
+      "sha256": "a2a2e46ec517daefd8791ecb0df2295588335cfb1380c471c12232268281d8ca",
+      "bytes": 7880,
+      "id": "OPS-55",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "91f974fbeb114ec2229cd958d255fa164fda309183c1569f9994a0960609141f"
+    },
+    {
+      "file": "industry-data/96646d1f7587d22bb057ccb607e91cb0b039b5fe3865432172a22bbe374c8cab.json",
+      "sha256": "96646d1f7587d22bb057ccb607e91cb0b039b5fe3865432172a22bbe374c8cab",
+      "bytes": 8291,
+      "id": "OPS-56",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "8a7f9c6ba74fa061572907adbbb14f44bdd1bef0ce28e4d5104740577f00f982"
+    },
+    {
+      "file": "industry-data/34efbc349e95dfa2e55e7b70facf58c39cb5dcbb21fec71e9f812b1af9f279f5.json",
+      "sha256": "34efbc349e95dfa2e55e7b70facf58c39cb5dcbb21fec71e9f812b1af9f279f5",
+      "bytes": 8135,
+      "id": "OPS-58",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "fa1f45d11a2d78abce54ecae8ce9911183c7e37c2ffece2c4cb0494283ebf210"
+    },
+    {
+      "file": "industry-data/51c5b716a52765e62c6c49d77ef64c9e84009db900d6530c4637f3c01c0b6fa2.json",
+      "sha256": "51c5b716a52765e62c6c49d77ef64c9e84009db900d6530c4637f3c01c0b6fa2",
+      "bytes": 8213,
+      "id": "OPS-62",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "d6949b3b81a6247b1f1fe93bc6600937078eb03da5b92fcd93e6f8d82f6a0db5"
+    },
+    {
+      "file": "industry-data/81d65893efb1708b4647561b732a727bcec9bbb5f86142dbf5e0d84b00a07095.json",
+      "sha256": "81d65893efb1708b4647561b732a727bcec9bbb5f86142dbf5e0d84b00a07095",
+      "bytes": 7963,
+      "id": "OPS-63",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "3a4c7735762ebd628ad694fb8efe659ca8eb11c09eb75c00a411d492fffc9002"
+    },
+    {
+      "file": "industry-data/9385ca12612410cbd3d21d0672170df79ff6438cbb73e25a255e7960a051078d.json",
+      "sha256": "9385ca12612410cbd3d21d0672170df79ff6438cbb73e25a255e7960a051078d",
+      "bytes": 7761,
+      "id": "OPS-64",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "9feacfcd9a2d72f7beaa5098c53734586caf516b3c48f4b57052f1e9ddf35271"
+    },
+    {
+      "file": "industry-data/5855b9b5b8fa4e5ccba529c85394a722bbf7c4eb807198258d50cf00b76e840b.json",
+      "sha256": "5855b9b5b8fa4e5ccba529c85394a722bbf7c4eb807198258d50cf00b76e840b",
+      "bytes": 7777,
+      "id": "OPS-67",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "431033018ec9a544af981982dfe6a1c84f4ae324d5a11bd608de9fcc2788854a"
+    },
+    {
+      "file": "industry-data/29512f1f7b657e41bf8c5bbedf93eeebebc13b4d11b2aa5069d39d8034d3ada7.json",
+      "sha256": "29512f1f7b657e41bf8c5bbedf93eeebebc13b4d11b2aa5069d39d8034d3ada7",
+      "bytes": 7834,
+      "id": "OPS-68",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "d812ff721f9bb10cd01c084802c327e3b68761973f0412756c605cc48d9567ba"
+    },
+    {
+      "file": "industry-data/943f66a05c2c81efeb9166e621a616c60205e4ba2e68134e2fe6f9600f35fd0e.json",
+      "sha256": "943f66a05c2c81efeb9166e621a616c60205e4ba2e68134e2fe6f9600f35fd0e",
+      "bytes": 8260,
+      "id": "OPS-69",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "5af1978a917aefbe718437e73931bebf01d2bb88d8151c3dc5d62019fafda599"
+    },
+    {
+      "file": "industry-data/c1220b3841f15c6c91c39fcd1e1e03d87df97eb0953929e8c91122ff30c11ad1.json",
+      "sha256": "c1220b3841f15c6c91c39fcd1e1e03d87df97eb0953929e8c91122ff30c11ad1",
+      "bytes": 7911,
+      "id": "OPS-70",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "c788bf205135d5b756848c9eece09c011d4c6e7e02d78ca70298313502988fc2"
+    },
+    {
+      "file": "industry-data/14eab63177f7a3b062dd27321d8c955783478129403124fd95c3bcb2c4f49447.json",
+      "sha256": "14eab63177f7a3b062dd27321d8c955783478129403124fd95c3bcb2c4f49447",
+      "bytes": 8214,
+      "id": "OPS-73",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "7702c49629baff123b85655363050a202148fe67db453b94b4c01cf489339b6d"
+    },
+    {
+      "file": "industry-data/ea9a68c560c6632d17594ebd831a89a4fcc7631151c712e52195777206e4bd50.json",
+      "sha256": "ea9a68c560c6632d17594ebd831a89a4fcc7631151c712e52195777206e4bd50",
+      "bytes": 8140,
+      "id": "OPS-74",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "01a8e8fed4b764f6e289b6eb6086fcda8a7b5371dedd4e032f4b173f64606cba"
+    },
+    {
+      "file": "industry-data/a0d6e6de5427c6fa111ccfbf2403b72234dac0fdc78305eefbb8462ef5835f88.json",
+      "sha256": "a0d6e6de5427c6fa111ccfbf2403b72234dac0fdc78305eefbb8462ef5835f88",
+      "bytes": 8915,
+      "id": "OPS-75",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "8c340dd987e3f9f3268c0cea6292af56589f0a90fff4283ccd8bc7a296e06abf"
+    },
+    {
+      "file": "industry-data/8180a29592b1dbfe1a4963a8540db64d8f9898a3a60c6265cff5576835ab3c3f.json",
+      "sha256": "8180a29592b1dbfe1a4963a8540db64d8f9898a3a60c6265cff5576835ab3c3f",
+      "bytes": 8474,
+      "id": "OPS-76",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "ac6d16c5f510d90c32a37f5934375a61f94be0aed2a51848dfdc203451e6fe77"
+    },
+    {
+      "file": "industry-data/54384e9a90bab7aa028bb33e1e9b1cd102a3d5d9db3fd2b872b158faf1b86140.json",
+      "sha256": "54384e9a90bab7aa028bb33e1e9b1cd102a3d5d9db3fd2b872b158faf1b86140",
+      "bytes": 8635,
+      "id": "OPS-78",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "e996b900870a5b0fe8466cb71fc7d2e1531a692a8e481d66b1e2a6ec77d54cde"
+    },
+    {
+      "file": "industry-data/54054d307096240e83775499311521b68ed7d4dc9105521b251c7136f03ebe66.json",
+      "sha256": "54054d307096240e83775499311521b68ed7d4dc9105521b251c7136f03ebe66",
+      "bytes": 8227,
+      "id": "OPS-79",
+      "status": "GAGAL",
+      "periods": "Y",
+      "source_sha256": "0c3649255aab0be2a89a4ea123f7b2f15c3a576d4a18b2cd9b729ed1fecc1400"
+    },
+    {
+      "file": "industry-data/807da4610417a9f02de87790c1d4025ec890d492179642209f83ea8c9d90853a.json",
+      "sha256": "807da4610417a9f02de87790c1d4025ec890d492179642209f83ea8c9d90853a",
+      "bytes": 7383,
+      "id": "PRD-01",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "294b3370b04bc3c1c7b32ad6aa02bc5ff65cda73a795bfcec346cd5aafa1d1e2"
+    },
+    {
+      "file": "industry-data/b20820b27643483564b38a638ae208cf5f53daa2f1c2e6b2507fe4c36594e13d.json",
+      "sha256": "b20820b27643483564b38a638ae208cf5f53daa2f1c2e6b2507fe4c36594e13d",
+      "bytes": 7549,
+      "id": "PRD-02",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "dd8b5107dd6cbeb9bef2f27048390774b9d3d2acc75a7ea576ce8c2ce64c5dc1"
+    },
+    {
+      "file": "industry-data/7e7146e370962df238f28e6bc481a98df08f3de32ee633cfddae6ba6d3fc0ba0.json",
+      "sha256": "7e7146e370962df238f28e6bc481a98df08f3de32ee633cfddae6ba6d3fc0ba0",
+      "bytes": 7359,
+      "id": "PRD-03",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "5de905510852bd84a01eef5322f3fbee1d3a679b6032679d1a35e6800f52c513"
+    },
+    {
+      "file": "industry-data/8f7d858924f3ee792bb0b7dd11e98ed3db587fcedb850da0f034f30ae11c022c.json",
+      "sha256": "8f7d858924f3ee792bb0b7dd11e98ed3db587fcedb850da0f034f30ae11c022c",
+      "bytes": 7460,
+      "id": "PRD-04",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "0fc3802faa8ee0d8249ddc36d1be3f1ebce595a8b67620238c6805e147cb88c0"
+    },
+    {
+      "file": "industry-data/7b8d3f8756128df4e1efd1eb3b9121cd953b3097548ab1329e0085fd1561ee24.json",
+      "sha256": "7b8d3f8756128df4e1efd1eb3b9121cd953b3097548ab1329e0085fd1561ee24",
+      "bytes": 7631,
+      "id": "PRD-05",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "d98e8ee2cca066cc0ac31fd56413156d4d8a8e81fad448d4f6356ff5d8e5d371"
+    },
+    {
+      "file": "industry-data/fc74debb08ccadc9543394b8dbe2c820a00c0040ab8cfc03860890c7874de72d.json",
+      "sha256": "fc74debb08ccadc9543394b8dbe2c820a00c0040ab8cfc03860890c7874de72d",
+      "bytes": 7565,
+      "id": "PRD-06",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "1d321a908d16cf6e977122497503f731765db135614cf7089e1df2fe5f4a9d59"
+    },
+    {
+      "file": "industry-data/cb3ab069a71841f991cc7f4bac420762db60539e9c4d6eb02bd1b5ce59cd63d7.json",
+      "sha256": "cb3ab069a71841f991cc7f4bac420762db60539e9c4d6eb02bd1b5ce59cd63d7",
+      "bytes": 7731,
+      "id": "PRD-07",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "45cb6b61ee8e599032769c752bd4de1dbb0c157e5ea71f04838079b056bb6bba"
+    },
+    {
+      "file": "industry-data/4fb888cd43cbf245f7f972c2dd6f0abc354d35c9bc59e5e0373c0c2722f60f6a.json",
+      "sha256": "4fb888cd43cbf245f7f972c2dd6f0abc354d35c9bc59e5e0373c0c2722f60f6a",
+      "bytes": 7812,
+      "id": "PRD-08",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "a2636638df6d5c584cba9d8505bc9de176fe8fccdf793396bd076d8c2a11e092"
+    },
+    {
+      "file": "industry-data/3271165b20e4aa3673375600e4937f21abe369459138595e0e9348c3f54991aa.json",
+      "sha256": "3271165b20e4aa3673375600e4937f21abe369459138595e0e9348c3f54991aa",
+      "bytes": 7967,
+      "id": "PRD-09",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "52493622afe0717380c1164f7ceea7954394d1d8dc16807cab07246aecd949b3"
+    },
+    {
+      "file": "industry-data/7e3086ce7b4ed6cb63e7b6618da86c2eb9ac6fffe3a7ae416b3383cacd5ea639.json",
+      "sha256": "7e3086ce7b4ed6cb63e7b6618da86c2eb9ac6fffe3a7ae416b3383cacd5ea639",
+      "bytes": 7976,
+      "id": "PRD-10",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "694f7df562123deb861b378ad237a7f4305694d010675ce3f3d8413f877d4e9f"
+    },
+    {
+      "file": "industry-data/941a020041513a2a7fac1e4f46d98e4103cba6c8d09e8ed06326919ba0d94925.json",
+      "sha256": "941a020041513a2a7fac1e4f46d98e4103cba6c8d09e8ed06326919ba0d94925",
+      "bytes": 7487,
+      "id": "PRD-11",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "d56ce93a22524ae7621cde4cd5cbae7d5f789109899bf0ba8f5fe59e77cb4caa"
+    },
+    {
+      "file": "industry-data/b270b5cf7d37e754d4172f18ec0b43915cb099b2f8a1bb0a6ce29a90b28f1ccd.json",
+      "sha256": "b270b5cf7d37e754d4172f18ec0b43915cb099b2f8a1bb0a6ce29a90b28f1ccd",
+      "bytes": 7475,
+      "id": "PRD-12",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "b83f35cac43ae60609e1578925eb0b297ac6fc2c13d4b54d41c6f6e85211825d"
+    },
+    {
+      "file": "industry-data/9cb98e70674d6c4b112c4c04f6d3ce6730baf9dee2113dd49ac2c56a448422f9.json",
+      "sha256": "9cb98e70674d6c4b112c4c04f6d3ce6730baf9dee2113dd49ac2c56a448422f9",
+      "bytes": 7462,
+      "id": "PRD-13",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "e6e2b78283a149f810286e5bbccb1cb45c64f6493afafe821eb11cde145e0659"
+    },
+    {
+      "file": "industry-data/d034b4c3eccb5e4ff2b4d2edee47865e2fbea91bc90d49a3a2669b3a64511707.json",
+      "sha256": "d034b4c3eccb5e4ff2b4d2edee47865e2fbea91bc90d49a3a2669b3a64511707",
+      "bytes": 7945,
+      "id": "PRD-14",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "8569196cd80c2dff5dc33990d94e451a73e78ec6a0c0fd90d003dcbbcf822593"
+    },
+    {
+      "file": "industry-data/afd9bf0c287bc39de8bba39d43fcebafd24aeb3d8ad7f137ada6f89e2b2e487f.json",
+      "sha256": "afd9bf0c287bc39de8bba39d43fcebafd24aeb3d8ad7f137ada6f89e2b2e487f",
+      "bytes": 7722,
+      "id": "PRD-15",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "582edce845f7eba3682385522bf028fb84627ef0377d6f3d43de53b12bbe795c"
+    },
+    {
+      "file": "industry-data/f6b23f298dc71585ce330d83817a09fc2fd5b89dea257e27b9c1683e89aaad4b.json",
+      "sha256": "f6b23f298dc71585ce330d83817a09fc2fd5b89dea257e27b9c1683e89aaad4b",
+      "bytes": 7792,
+      "id": "PRD-16",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "b25b35aa816c77386689510eedbd87a2a8d608aebe2f30f031c12b0acef3a6d1"
+    },
+    {
+      "file": "industry-data/18c6598532ea48ba08240e8126ea3fdd86db3338a46e26e6a3aa4bef916f0669.json",
+      "sha256": "18c6598532ea48ba08240e8126ea3fdd86db3338a46e26e6a3aa4bef916f0669",
+      "bytes": 7531,
+      "id": "PRD-17",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "d885817fd09ada622a541a64a42c5f2014b4602e40b04d237a94f718c35a1873"
+    },
+    {
+      "file": "industry-data/98dd4caf383b0831719e7708d483be7569f2f8c232b54a84adcccdc7930a1427.json",
+      "sha256": "98dd4caf383b0831719e7708d483be7569f2f8c232b54a84adcccdc7930a1427",
+      "bytes": 7493,
+      "id": "PRD-18",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "b8c3dd267d9dc9f670221cf43b6f08951460631a8216bdb61abcdf39f321c109"
+    },
+    {
+      "file": "industry-data/e320f7b97ada0319cb7daa97d0cfc196c4c9af09d62f4a990498834b33f30727.json",
+      "sha256": "e320f7b97ada0319cb7daa97d0cfc196c4c9af09d62f4a990498834b33f30727",
+      "bytes": 7941,
+      "id": "PRD-19",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "f5cd678141e06fba87cf63d645e36143952e22fe5351cbd93fd8b6a766a48b44"
+    },
+    {
+      "file": "industry-data/78fd0884d6be6810781f58897a5fc3c1e67d6ada458118b80f8cb21c5f1e98c8.json",
+      "sha256": "78fd0884d6be6810781f58897a5fc3c1e67d6ada458118b80f8cb21c5f1e98c8",
+      "bytes": 7670,
+      "id": "PRD-20",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "be7ac0d5593972609f65bd14405d4dd3c75ab4ea760b505bf32436678a76e70a"
+    },
+    {
+      "file": "industry-data/0c40a56160dfc73839ad170f65b7d605713020953f871d92fbf5b682d4e794ab.json",
+      "sha256": "0c40a56160dfc73839ad170f65b7d605713020953f871d92fbf5b682d4e794ab",
+      "bytes": 7720,
+      "id": "PRD-21",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "eea09d779d1272784bfbba1e5785c389156ac08e668a9f0d5e514351ece69408"
+    },
+    {
+      "file": "industry-data/e647b51e57683aff62319a0a2d625fb518451dee23763c4271ccc0e6e5629769.json",
+      "sha256": "e647b51e57683aff62319a0a2d625fb518451dee23763c4271ccc0e6e5629769",
+      "bytes": 7802,
+      "id": "PRD-22",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "48eaed0563ddfcf276f11d7de0553be9a1f930477c30f8f83c7a94fd59c77f64"
+    },
+    {
+      "file": "industry-data/d44e47ef913fa065db12697633660e0482dd9d99b5d7b3f1dcace0f79a2166fc.json",
+      "sha256": "d44e47ef913fa065db12697633660e0482dd9d99b5d7b3f1dcace0f79a2166fc",
+      "bytes": 7823,
+      "id": "PRD-23",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "941f924170ba1c1a9517b68188129b019263c5543064b877c0271548eb7547b6"
+    },
+    {
+      "file": "industry-data/e483211efabd5fa5c79d678ff34d6805a180fb9b8bed151acb0bb03b9a037e04.json",
+      "sha256": "e483211efabd5fa5c79d678ff34d6805a180fb9b8bed151acb0bb03b9a037e04",
+      "bytes": 7512,
+      "id": "PRD-24",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "37b165cebdea5db92779caa1341f4cf4f69d32fabc0b2e90aace8f7ae4238768"
+    },
+    {
+      "file": "industry-data/90cfd878978075ce7cb02113d42ebeb7d35fcc7a5081f31340f5fde1b3a56e02.json",
+      "sha256": "90cfd878978075ce7cb02113d42ebeb7d35fcc7a5081f31340f5fde1b3a56e02",
+      "bytes": 7521,
+      "id": "PRD-25",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "3cd1976ec13055437975c388daae13cd30c36b4c72d968f89df316d6258c3973"
+    },
+    {
+      "file": "industry-data/a54df06ee5e29cbe3bb89636acb7eedd7ddd875ed6f94cbb92f1fbb2063d777e.json",
+      "sha256": "a54df06ee5e29cbe3bb89636acb7eedd7ddd875ed6f94cbb92f1fbb2063d777e",
+      "bytes": 7572,
+      "id": "PRD-26",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "c65b0d9da2e122dfe280a6bfc20c24812533fd64fd673d7b154f2ed837dd8e82"
+    },
+    {
+      "file": "industry-data/80cde745d30ddc39a1be10098b33ee301b536df045fced85bf4dde69194dc493.json",
+      "sha256": "80cde745d30ddc39a1be10098b33ee301b536df045fced85bf4dde69194dc493",
+      "bytes": 8019,
+      "id": "PRD-45",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "e1d0f006d3b0b7e0eb8db1aef7b8b56edf90141d1a8d7b09854867ab16d06b5a"
+    },
+    {
+      "file": "industry-data/16e3bbd2206a7e8846217127078659cfa4f1051caf8642877deb24f1e840138c.json",
+      "sha256": "16e3bbd2206a7e8846217127078659cfa4f1051caf8642877deb24f1e840138c",
+      "bytes": 7990,
+      "id": "PRD-47",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "0e4bfda057ce822182f8147d9370045dccf134c37070151241dc029bde1925aa"
+    },
+    {
+      "file": "industry-data/bebb1eebf4bc9ae4f09605d563ea0659115a5990e6d3246841a8b5c90a9eee7b.json",
+      "sha256": "bebb1eebf4bc9ae4f09605d563ea0659115a5990e6d3246841a8b5c90a9eee7b",
+      "bytes": 8450,
+      "id": "PRD-57",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "7ea6b1c29b4979255aaf62a5c0f6bf61958e0b45ffc86545d7ca4c35891375c5"
+    },
+    {
+      "file": "industry-data/19d5b6ab55e33a4ba4afbf08cf9e61373b58c5cfa806f2cda2601cc686de1565.json",
+      "sha256": "19d5b6ab55e33a4ba4afbf08cf9e61373b58c5cfa806f2cda2601cc686de1565",
+      "bytes": 8099,
+      "id": "PRD-59",
+      "status": "GAGAL",
+      "periods": "Y",
+      "source_sha256": "ec9b04b2c03b58de8151c77175e96c4e162f2f3912456751015fbba0c675db29"
+    },
+    {
+      "file": "industry-data/d323cd07b843ab8ae7c3668527e99bfc9919caee1ce7703713437d5e689ceef8.json",
+      "sha256": "d323cd07b843ab8ae7c3668527e99bfc9919caee1ce7703713437d5e689ceef8",
+      "bytes": 8118,
+      "id": "PRD-60",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "415c0dfba69240bb6bf4e821fcced491d05518bd86b5ab43dec194b3d1854a01"
+    },
+    {
+      "file": "industry-data/0430b582dc095f3e75231755a7a70c69a3cae39b1d0e41363519d7e83fb19a3d.json",
+      "sha256": "0430b582dc095f3e75231755a7a70c69a3cae39b1d0e41363519d7e83fb19a3d",
+      "bytes": 8090,
+      "id": "PRD-61",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "90318bf6c5f1773ec4dca75d985aaf8654b294466f0f30c83d61e874a9923d5d"
+    },
+    {
+      "file": "industry-data/20d7243de09c86e3a361645892e0216104834faea68c4792a5adc67ea388f719.json",
+      "sha256": "20d7243de09c86e3a361645892e0216104834faea68c4792a5adc67ea388f719",
+      "bytes": 7924,
+      "id": "PRD-65",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "8ea68a30ba6f3769ffb6b8050c0e4b95197ea411f54b4ab482c03ae181b0d346"
+    },
+    {
+      "file": "industry-data/d90a989ea9ca9719d7b6f7b6d982475a46e1ef26fd25bf122e2e10cfee4f8c14.json",
+      "sha256": "d90a989ea9ca9719d7b6f7b6d982475a46e1ef26fd25bf122e2e10cfee4f8c14",
+      "bytes": 7648,
+      "id": "PRD-66",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "a60e7bbbbdf43a3cd53e4a77d2335af8e90566525f9de0f4eec5e9a065a5ef1b"
+    },
+    {
+      "file": "industry-data/3742f20cc3e5ba95d41870e7cdb8e1e7fa4c7c98d4835f136ee26f6b54dfc727.json",
+      "sha256": "3742f20cc3e5ba95d41870e7cdb8e1e7fa4c7c98d4835f136ee26f6b54dfc727",
+      "bytes": 7991,
+      "id": "PRD-71",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "bc612360c540e3bb91ff050fbaaf6e30404660248bc19d284451556bb10bf91d"
+    },
+    {
+      "file": "industry-data/a8fb1e33fd8788c8cb55f741576a02853410fbb4785f98dddd0a67aff82af676.json",
+      "sha256": "a8fb1e33fd8788c8cb55f741576a02853410fbb4785f98dddd0a67aff82af676",
+      "bytes": 8428,
+      "id": "PRD-72",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "0fa35166ee08c6f4153df6ae42820385d8ce3d9f8f57d7327f8e2bf4af9db2ce"
+    },
+    {
+      "file": "industry-data/3d236181a1b72b8b6e45de5d5a25a6dd57138eabaef2c41d56b187c133949f99.json",
+      "sha256": "3d236181a1b72b8b6e45de5d5a25a6dd57138eabaef2c41d56b187c133949f99",
+      "bytes": 8832,
+      "id": "PRD-77",
+      "status": "LOLOS RAPUH",
+      "periods": "Y",
+      "source_sha256": "d5fb01c92033a99f7eba011164fd7218ab762444f9ca80f03ec6eb08bc0e5f29"
+    },
+    {
+      "file": "industry-data/da572c6dc5da9c201f0cd6da346abc7d0e75b5915f56f398277fc491527ebb6a.json",
+      "sha256": "da572c6dc5da9c201f0cd6da346abc7d0e75b5915f56f398277fc491527ebb6a",
+      "bytes": 8869,
+      "id": "PRD-80",
+      "status": "LOLOS",
+      "periods": "Y",
+      "source_sha256": "74bdd0f38a3a69275bc10513f39afb425bbb861ead59fc7410f7af2daa25b6f6"
+    },
+    {
+      "file": "industry-data/38d4f4c66e763bfe6ea69a3a6566e93e924ac93e07a32368b8f6c4eda7a170b3.json",
+      "sha256": "38d4f4c66e763bfe6ea69a3a6566e93e924ac93e07a32368b8f6c4eda7a170b3",
+      "bytes": 1084762,
+      "id": "nickel-downstream SK-100",
+      "status": "SIMULASI",
+      "periods": "M/Q/Y",
+      "source_sha256": "6c2ff2695f5eacebb393654f1a1a707648a046698083ce66b8338d3242aa2f95"
+    },
+    {
+      "file": "industry-data/5b9d8be4de50189dcb74133f31c33cccc5816644876a1bd78e8e62c57aa059fe.json",
+      "sha256": "5b9d8be4de50189dcb74133f31c33cccc5816644876a1bd78e8e62c57aa059fe",
+      "bytes": 1086705,
+      "id": "nickel-downstream SK-80",
+      "status": "SIMULASI",
+      "periods": "M/Q/Y",
+      "source_sha256": "f50abb29d9cc22af70366158f276021f104c86e905dcb52fe29aa80cd3c0939b"
+    },
+    {
+      "file": "industry-data/da0606c910baa9c3df4dfb05ab5ec96cd138674ec96bba746b1d0360ce74146f.json",
+      "sha256": "da0606c910baa9c3df4dfb05ab5ec96cd138674ec96bba746b1d0360ce74146f",
+      "bytes": 2627113,
+      "id": "nickel-integrated SK-100",
+      "status": "GAGAL",
+      "periods": "M/Q/Y",
+      "source_sha256": "c3d699c4b4c04625d4e9fd9afcf57208eec9d61e4bf78255bc8e079997d284b2"
+    },
+    {
+      "file": "industry-data/c32e59f8117840bfd72b716de2bbdf73d46527d8e1611915f9a201f2ead9387a.json",
+      "sha256": "c32e59f8117840bfd72b716de2bbdf73d46527d8e1611915f9a201f2ead9387a",
+      "bytes": 2628567,
+      "id": "nickel-integrated SK-80",
+      "status": "GAGAL",
+      "periods": "M/Q/Y",
+      "source_sha256": "062e90bfa029a74439ad152bc8cc3fd0c0619a94c9a1368e91ecfde7556753a3"
+    },
+    {
+      "file": "industry-data/7e9f63f4dadc7883ac080314f80486d3b7b4d07b24bc84509dee94b1423aaf4c.json",
+      "sha256": "7e9f63f4dadc7883ac080314f80486d3b7b4d07b24bc84509dee94b1423aaf4c",
+      "bytes": 1343013,
+      "id": "nickel-to-mhp SK-100",
+      "status": "GAGAL",
+      "periods": "M/Q/Y",
+      "source_sha256": "0553a7b9519170af764756ea07d6435df6a17e4b28f60fcf4b3103205aa4ca2e"
+    },
+    {
+      "file": "industry-data/77f6cfc7b84e5c7270bbbcf22eb5f17a449be42ce74b00f12a51ddaf7cb93be6.json",
+      "sha256": "77f6cfc7b84e5c7270bbbcf22eb5f17a449be42ce74b00f12a51ddaf7cb93be6",
+      "bytes": 1344374,
+      "id": "nickel-to-mhp SK-80",
+      "status": "GAGAL",
+      "periods": "M/Q/Y",
+      "source_sha256": "b650f8f2a6c16f3b593cbc4319cba230734696b9d89c059f81f19f4a9f1799bb"
+    },
+    {
+      "file": "industry-data/c1e7a6301ffbb3660e2abad4e88e4507db81f7238de36c323274061883a89f86.json",
+      "sha256": "c1e7a6301ffbb3660e2abad4e88e4507db81f7238de36c323274061883a89f86",
+      "bytes": 1327897,
+      "id": "nickel-to-stainless SK-100",
+      "status": "SIMULASI",
+      "periods": "M/Q/Y",
+      "source_sha256": "aaff28622fa2bac4af27d752e033d09326d60df067689bc0bf4239882c57d5f1"
+    },
+    {
+      "file": "industry-data/9b810a211882a3a26ec3a5038de0803078dfa7fa035b840c4fd6c68341e285bb.json",
+      "sha256": "9b810a211882a3a26ec3a5038de0803078dfa7fa035b840c4fd6c68341e285bb",
+      "bytes": 1328860,
+      "id": "nickel-to-stainless SK-80",
+      "status": "SIMULASI",
+      "periods": "M/Q/Y",
+      "source_sha256": "6de5d3c3dfe6f828c715c90d956ce428ea7516ff31840b1531bca835a2530396"
+    },
+    {
+      "file": "industry/app-e835d88d0172.js",
+      "sha256": "e835d88d0172056bfbf464f26f4825af60cdda86acff1681c0e0ebb1e14962a9",
+      "bytes": 13878383
+    },
+    {
+      "file": "industry/index.html",
+      "sha256": "42a2b209e61569252d7ca189465649a1164014c299f7dfd1882c4f51ef29004b",
+      "bytes": 3707023
+    }
+  ]
+}

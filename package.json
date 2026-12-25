@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:industry": "node scripts/industry/dev.mjs",
+    "test:industry": "node scripts/industry/check-integrated.mjs && node scripts/industry/check-engine.mjs",
     "build": "node --experimental-strip-types scripts/world/render-poster.mjs && vite build && node scripts/assert-no-synthetic.mjs && node scripts/world/assert-world-flag.mjs && node scripts/prerender.mjs",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
