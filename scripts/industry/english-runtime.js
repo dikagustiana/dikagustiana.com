@@ -30,8 +30,7 @@ function createEnglish({ dictionary, essays, volumes }) {
       );
     });
     return (
-      '<div class="essay-index" lang="en"><small><a href="#industry">Industry</a> / Reindustrialisation</small>' +
-      '<h1>Reindustrialisation</h1><p>How Indonesia makes things, what it learns in the process, and who benefits when a new factory opens.</p>' +
+      '<div class="bound essay-index" lang="en">' +
       '<small>7 volumes · 49 planned essays</small><nav aria-label="Filter volumes">' +
       [['', 'All volumes'], ...volumes]
         .map(
