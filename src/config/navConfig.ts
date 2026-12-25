@@ -117,3 +117,8 @@ export const navSections: NavSection[] = [
     items: learningItems,
   },
 ];
+
+/** Full document navigation. Kept separate from React Router sections. */
+export const industryLink = __INDUSTRY_PREVIEW__
+  ? { label: 'Industry', href: __INDUSTRY_ENTRY__ }
+  : null;

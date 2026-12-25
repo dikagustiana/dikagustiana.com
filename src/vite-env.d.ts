@@ -7,3 +7,6 @@ declare const __FIA_LIVE__: boolean;
 
 /** VITE_WORLD_KAWASAN === "true" at build time; see vite.config.ts and src/lib/world/flag.ts. */
 declare const __WORLD_KAWASAN__: boolean;
+
+declare const __INDUSTRY_PREVIEW__: boolean;
+declare const __INDUSTRY_ENTRY__: string;

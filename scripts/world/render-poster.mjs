@@ -167,7 +167,7 @@ export function renderPoster(layout, c = POSTER_COLOURS) {
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-  const { LAYOUT } = await import(path.join(ROOT, 'src/world/placement/layout.generated.ts'));
+  const { LAYOUT } = await import('../../src/world/placement/layout.generated.ts');
   const svg = renderPoster(LAYOUT);
   const target = path.join(ROOT, 'public/world/poster-far.svg');
   const same = fs.existsSync(target) && fs.readFileSync(target, 'utf8') === svg;

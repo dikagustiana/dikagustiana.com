@@ -10,3 +10,5 @@ docs/consolidation/build-report.md text eol=lf
 # The audited source statements (data/fs/<company>/<period>/source.pdf); each
 # folder's README records the file's sha256.
 data/fs/**/*.pdf binary
+# The release manifest pins the exact UTF-8 bytes of each public Industry asset.
+data/industry/** -text

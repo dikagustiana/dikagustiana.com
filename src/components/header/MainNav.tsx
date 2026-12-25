@@ -5,6 +5,7 @@ import { cn } from '@/lib/utils';
 import {
   accountingItems,
   financeItems,
+  industryLink,
   greenTransitionItems,
   learningItems,
   nextBigThingItems,
@@ -76,6 +77,10 @@ export function MainNav() {
         width="w-72"
         basePath="/finance"
       />
+
+      {industryLink && (
+        <a className="nav-link" href={industryLink.href}>{industryLink.label}</a>
+      )}
 
       {isCollapsed({ essaySection: 'green-transition' }) ? (
         sectionLink('Green Transition', '/green-transition', '/green-transition/now')

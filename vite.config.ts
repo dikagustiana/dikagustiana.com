@@ -1,4 +1,5 @@
 import { defineConfig, loadEnv } from "vite";
+import { industryPreview } from "./scripts/industry/preview";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 
@@ -29,6 +30,7 @@ export default defineConfig(({ mode }) => ({
     port: 8080,
   },
   plugins: [
+    industryPreview(),
     react(),
     // With the world on, its poster is the landing page's largest paint and
     // would otherwise be discovered only after three lazy chunks; the preload

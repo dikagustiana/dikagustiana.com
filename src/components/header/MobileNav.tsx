@@ -11,7 +11,7 @@ import {
 } from '@/components/ui/sheet';
 import { useAuth } from '@/contexts/AuthContext';
 import { cn } from '@/lib/utils';
-import { navSections, type NavSection } from '@/config/navConfig';
+import { industryLink, navSections, type NavSection } from '@/config/navConfig';
 import { useNavSectionCollapsed } from '@/hooks/useNavSectionCollapsed';
 
 export function MobileNav() {
@@ -145,6 +145,12 @@ export function MobileNav() {
                     >
                       {section.label}
                     </Link>
+                  )}
+                  {section.basePath === '/finance' && industryLink && (
+                    <a href={industryLink.href} onClick={() => setIsOpen(false)}
+                      className="flex min-h-[44px] items-center py-3 px-4 font-medium hover:bg-secondary rounded-lg">
+                      {industryLink.label}
+                    </a>
                   )}
                 </div>
               );

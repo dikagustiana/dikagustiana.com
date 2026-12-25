@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Industry Blueprints · DI-Lab</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #202a3b;
+        background: #fcfbf8;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      header {
+        background: #202a3b;
+        color: #fff;
+        padding: 0.75rem 2rem;
+        min-height: 65px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 0.2em;
+      }
+      header a {
+        text-decoration: none;
+        font:
+          bold 1.25rem Georgia,
+          serif;
+      }
+      main {
+        max-width: 72rem;
+        margin: 2.5rem auto;
+        padding: 0 2rem;
+      }
+      main:has(.list) {
+        max-width: 48rem;
+      }
+      h1,
+      h2 {
+        font-family: Georgia, serif;
+        line-height: 1.08;
+        color: #1e2761;
+        letter-spacing: -0.025em;
+      }
+      h1 {
+        font-size: 2.25rem;
+        line-height: 2.5rem;
+        overflow-wrap: anywhere;
+        margin: 0.8rem 0;
+      }
+      h2 {
+        font-size: 1.55rem;
+        margin: 2.2rem 0 0.8rem;
+      }
+      p {
+        max-width: 48rem;
+        color: #495469;
+      }
+      small,
+      .code {
+        font:
+          0.82rem/1.6 ui-monospace,
+          monospace;
+        letter-spacing: 0.04em;
+        color: #883e24;
+      }
+      input,
+      select,
+      button {
+        font: inherit;
+        padding: 0.65rem;
+        border: 1px solid #c4c8ce;
+        border-radius: 0.35rem;
+        color: #202a3b;
+        background: white;
+        max-width: 100%;
+      }
+      input {
+        width: 100%;
+        margin: 1rem 0;
+      }
+      button {
+        cursor: pointer;
+      }
+      label {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin: 0.5rem 1rem 0.5rem 0;
+        max-width: 100%;
+      }
+      .list a {
+        display: grid;
+        grid-template-columns: 5rem 1fr auto;
+        align-items: baseline;
+        gap: 1rem;
+        padding: 1rem 0.4rem;
+        border-top: 1px solid #d7d8d9;
+        text-decoration: none;
+      }
+      .list a:hover {
+        background: #f0eee7;
+      }
+      .list strong {
+        color: #1e2761;
+      }
+      .list span:last-child {
+        color: #48566b;
+        font-size: 0.875rem;
+      }
+      .scroll {
+        overflow: auto;
+        border-block: 1px solid #d2d6dd;
+      }
+      table {
+        font-size: 0.9rem;
+        border-spacing: 0;
+        white-space: nowrap;
+        min-width: 100%;
+        font-variant-numeric: tabular-nums;
+      }
+      th,
+      td {
+        padding: 0.65rem 0.8rem;
+        text-align: right;
+        border-bottom: 1px solid #e6e7ea;
+      }
+      th:first-child {
+        position: sticky;
+        left: 0;
+        text-align: left;
+        background: #fcfbf8;
+        white-space: normal;
+        min-width: 10rem;
+        max-width: 35vw;
+      }
+      thead th,
+      thead th:first-child {
+        background: #edf0f6;
+        color: #1e2761;
+      }
+      tr:hover > * {
+        background: #f4f2ec;
+      }
+      @media (max-width: 600px) {
+        h1 {
+          font-size: 1.875rem;
+          line-height: 2.25rem;
+        }
+        .list a {
+          grid-template-columns: 4rem 1fr;
+          gap: 0.35rem;
+        }
+        .list span:last-child {
+          grid-column: 2;
+        }
+        header {
+          font-size: 0.8rem;
+        }
+        label {
+          display: flex;
+          flex-wrap: wrap;
+        }
+        th:first-child {
+          min-width: 8rem;
+        }
+        td,
+        th {
+          padding: 0.55rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><a href="/">Dika Gustiana</a><span>DI-Lab · Local review</span></header>
+    <main>
+      <a href="#katalog">Industry Blueprints</a> &nbsp; / &nbsp; <a href="#grup/0/plan">Nickel group</a>
+      <div id="report" aria-live="polite"></div>
+    </main>
+    <script src="./READER_JS"></script>
+  </body>
+</html>
