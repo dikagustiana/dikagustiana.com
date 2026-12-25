@@ -1,7 +1,7 @@
 {
   "channel": "published",
   "publication_approved": true,
-  "release_id": "industry-d35ff877a0f14a6b",
+  "release_id": "industry-64b83ee1b8c62500",
   "model_commit": "43928444bcefc201a73a8232288c335cddfd416d",
   "nickel_commit": "54e4c9ebabdefbf0781ea2e9d0895a9481e1bc6c",
   "nickel_release": "nikel-54e4c9ebabde-7d91567cfa56",
@@ -806,13 +806,13 @@
       "source_sha256": "6de5d3c3dfe6f828c715c90d956ce428ea7516ff31840b1531bca835a2530396"
     },
     {
-      "file": "industry/app-e835d88d0172.js",
-      "sha256": "e835d88d0172056bfbf464f26f4825af60cdda86acff1681c0e0ebb1e14962a9",
-      "bytes": 13878383
+      "file": "industry/app-9dd73cba1e6c.js",
+      "sha256": "9dd73cba1e6c72dc21fe0f3d0d2cf245d153cade91e94c715df44d5583021c28",
+      "bytes": 13878227
     },
     {
       "file": "industry/index.html",
-      "sha256": "42a2b209e61569252d7ca189465649a1164014c299f7dfd1882c4f51ef29004b",
+      "sha256": "112261b32192143f39a9205a74d82e073b5b9159098289003b64f7d3261df61f",
       "bytes": 3707023
     }
   ]
